@@ -1,0 +1,164 @@
+// jpackage org.allbinary.game.layer.hud.basic
+// jclass PositionWidget extends BasicHud
+// jfield PositionWidget position positionString
+var PositionWidget__sinit: Integer = 0;
+function PositionWidget__clinit: Integer;
+begin
+  Result := 0;
+  if (PositionWidget__sinit <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  PositionWidget__sinit := 1;
+  BasicHud__clinit();
+  Result := 0;
+end;
+function PositionWidget__initFields(this: Integer): Integer;
+begin
+  Result := 0;
+  PositionWidget__uset_positionString(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function PositionWidget__init_4(this: Integer; p_position: Integer; p_location: Integer; p_direction: Integer; p_basicColor: Integer): Integer;
+var
+  l_position: Integer;
+  l_location: Integer;
+  l_direction: Integer;
+  l_basicColor: Integer;
+begin
+  Result := 0;
+  l_position := p_position;
+  l_location := p_location;
+  l_direction := p_direction;
+  l_basicColor := p_basicColor;
+  BasicHud__init_4(this, l_location, l_direction, 2, l_basicColor);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  PositionWidget__initFields(this);
+  PositionWidget__uset_updateMaxHeight(this, 10);
+  PositionWidget__uset_updateMaxWidth(this, 40);
+  Result := 0;
+end;
+function PositionWidget__new_4(p_position: Integer; p_location: Integer; p_direction: Integer; p_basicColor: Integer): Integer;
+var
+  this: Integer;
+begin
+  Result := 0;
+  PositionWidget__clinit();
+  this := jnew(jcid_PositionWidget, jsize_PositionWidget);
+  PositionWidget__init_4(this, p_position, p_location, p_direction, p_basicColor);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := this;
+end;
+function PositionWidget__m_get_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := PositionWidget__uget_position(this);
+  Exit;
+end;
+function PositionWidget__m_set_1__pI(this: Integer; p_position: Integer): Integer;
+var
+  l_position: Integer;
+begin
+  Result := 0;
+  l_position := p_position;
+  PositionWidget__uset_position(this, l_position);
+  PositionWidget__uset_positionString(this, PositionWidget__s_toString_1__hI(jm_get_0(this)));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function PositionWidget__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+var
+  l_graphics: Integer;
+begin
+  Result := 0;
+  l_graphics := p_graphics;
+  BasicHud__m_paintString_2__hOS(this, l_graphics, PositionWidget__uget_positionString(this));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function PositionWidget__s_toString_1__pI(p_position: Integer): Integer;
+var
+  l_position: Integer;
+  l_stringBuffer: Integer;
+begin
+  Result := 0;
+  PositionWidget__clinit();
+  l_position := p_position;
+  l_stringBuffer := StringMaker__new_0();
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jm_append_1__hS(l_stringBuffer, jr_strOfLong(l_position));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  if (l_position = 1) then
+  begin
+    jm_append_1__hS(l_stringBuffer, jr_str(jls_627fcdb6cc9a5e16));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end
+  else if (l_position = 2) then
+  begin
+    jm_append_1__hS(l_stringBuffer, jr_str(jls_a69913f66f2cfd4b));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end
+  else if (l_position = 3) then
+  begin
+    jm_append_1__hS(l_stringBuffer, jr_str(jls_eeec033a2c4d56d7));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end
+  else
+  begin
+    jm_append_1__hS(l_stringBuffer, jr_str(jls_1fdc0f893412ce55));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  Result := jm_toString_0(l_stringBuffer);
+  Exit;
+end;
+// jstr jls_1fdc0f893412ce55 "th"
+// jstr jls_627fcdb6cc9a5e16 "st"
+// jstr jls_a69913f66f2cfd4b "nd"
+// jstr jls_eeec033a2c4d56d7 "rd"
+

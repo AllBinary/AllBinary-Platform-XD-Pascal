@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPXdPascal</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPXdPascal</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryXdPascalM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryXdPascalM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryXdPascalM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryXdPascalM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryXdPascalM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryXdPascalM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryXdPascalM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryXdPascalM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryXdPascalM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryXdPascalM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryXdPascalM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryXdPascalM</module>-->
+        <module>../j2me/PCResourceLibraryXdPascalM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryXdPascalM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryXdPascalM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryXdPascalM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryXdPascalM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryXdPascalM</module>
+        -->
+    </modules>
+
+</project>
+

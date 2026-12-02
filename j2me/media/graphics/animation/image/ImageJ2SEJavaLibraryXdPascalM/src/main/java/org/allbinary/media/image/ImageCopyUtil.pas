@@ -1,0 +1,199 @@
+// jpackage org.allbinary.media.image
+// jclass ImageCopyUtil extends Object
+// jfield ImageCopyUtil logUtil imageUtil imageCreationUtil anchor
+var ImageCopyUtil__sinit: Integer = 0;
+var ImageCopyUtil__sv_instance: Integer = 0;
+function ImageCopyUtil__sget_instance: Integer;
+begin
+  Result := 0;
+  ImageCopyUtil__clinit();
+  Result := ImageCopyUtil__sv_instance;
+end;
+function ImageCopyUtil__sset_instance(v: Integer): Integer;
+begin
+  Result := 0;
+  ImageCopyUtil__clinit();
+  ImageCopyUtil__sv_instance := v;
+  Result := v;
+end;
+function ImageCopyUtil__clinit: Integer;
+begin
+  Result := 0;
+  if (ImageCopyUtil__sinit <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  ImageCopyUtil__sinit := 1;
+  Object__clinit();
+  ImageCopyUtil__sv_instance := ImageCopyUtil__new_0();
+  Result := 0;
+end;
+function ImageCopyUtil__initFields(this: Integer): Integer;
+begin
+  Result := 0;
+  ImageCopyUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  ImageCopyUtil__uset_imageUtil(this, ImageUtil__s_getInstance_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  ImageCopyUtil__uset_imageCreationUtil(this, ImageCreationUtil__s_getInstance_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  ImageCopyUtil__uset_anchor(this, Anchor__sget_TOP_LEFT());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function ImageCopyUtil__s_getInstance_0: Integer;
+begin
+  Result := 0;
+  ImageCopyUtil__clinit();
+  Result := ImageCopyUtil__sget_instance();
+  Exit;
+end;
+function ImageCopyUtil__init_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Object__init_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  ImageCopyUtil__initFields(this);
+  Result := 0;
+end;
+function ImageCopyUtil__new_0: Integer;
+var
+  this: Integer;
+begin
+  Result := 0;
+  ImageCopyUtil__clinit();
+  this := jnew(jcid_ImageCopyUtil, jsize_ImageCopyUtil);
+  ImageCopyUtil__init_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := this;
+end;
+function ImageCopyUtil__m_createImageForRotation_1__pO(this: Integer; p_originalImage: Integer): Integer;
+var
+  l_originalImage: Integer;
+begin
+  Result := 0;
+  l_originalImage := p_originalImage;
+  Result := jm_createImage_1__hO(this, l_originalImage);
+  Exit;
+end;
+function ImageCopyUtil__m_createImage_1__pO(this: Integer; p_originalImage: Integer): Integer;
+var
+  l_originalImage: Integer;
+  l_image: Integer;
+begin
+  Result := 0;
+  l_originalImage := p_originalImage;
+  l_image := jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  if (jm_isMutable_0(l_image) <> 0) then
+  begin
+    jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    Result := l_image;
+    Exit;
+  end
+  else
+  begin
+    jthrow(Exception__new_1(jr_str(jls_5254bde1f0a29e13)));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  Result := 0;
+end;
+function ImageCopyUtil__m_createImageScale_3__pODZ(this: Integer; p_originalImage: Integer; p_canvasScale: Integer; p_resize: Integer): Integer;
+var
+  l_originalImage: Integer;
+  l_canvasScale: Integer;
+  l_resize: Integer;
+  l_newWidth: Integer;
+  l_newHeight: Integer;
+  l_originalBufferedImage: Integer;
+  l_bufferedImage: Integer;
+  l_image: Integer;
+begin
+  Result := 0;
+  l_originalImage := p_originalImage;
+  l_canvasScale := p_canvasScale;
+  l_resize := p_resize;
+  l_newWidth := jr_d2i((jd((jf(jl2d(jm_getWidth_0(l_originalImage))) * jf(l_canvasScale)))));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_newHeight := jr_d2i((jd((jf(jl2d(jm_getHeight_0(l_originalImage))) * jf(l_canvasScale)))));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  if (l_resize <> 0) then
+  begin
+    if (l_newWidth < l_newHeight) then
+    begin
+      l_newWidth := l_newHeight;
+    end;
+    if (l_newHeight < l_newWidth) then
+    begin
+      l_newHeight := l_newWidth;
+    end;
+  end;
+  l_originalBufferedImage := jm_getBufferedImage_1__hO(ImageCopyUtil__uget_imageUtil(this), l_originalImage);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_bufferedImage := jm_createBufferedImageWithLargerCanvas_3__hOII(ImageCopyUtil__uget_imageUtil(this), l_originalBufferedImage, l_newWidth, l_newHeight);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_image := J2SEImmutableImage__new_1(l_bufferedImage);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := l_image;
+  Exit;
+end;
+// jstr jls_5254bde1f0a29e13 "Not Mutable"
+

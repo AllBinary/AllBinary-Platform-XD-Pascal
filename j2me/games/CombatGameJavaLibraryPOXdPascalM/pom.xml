@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMXdPascal</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMXdPascal</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryXdPascalM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryXdPascalM</module>
+
+        <module>../../../physics/MovementJavaLibraryXdPascalM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryXdPascalM</module>
+        <module>../../games/PickupGameJavaLibraryXdPascalM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryXdPascalM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryXdPascalM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryXdPascalM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryXdPascalM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryXdPascalM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryXdPascalM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryXdPascalM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryXdPascalM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryXdPascalM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryXdPascalM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryXdPascalM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryXdPascalM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryXdPascalM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryXdPascalM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryXdPascalM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryXdPascalM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryXdPascalM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryXdPascalM</module>
+        <module>../../games/CollisionLibraryXdPascalM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryXdPascalM</module>
+
+        <module>../../games/PickupLayerJavaLibraryXdPascalM</module>
+
+        <module>../../games/DamageGameJavaLibraryXdPascalM</module>
+        <module>../../games/DropJavaLibraryXdPascalM</module>
+        <module>../../games/WeaponLayerJavaLibraryXdPascalM</module>
+
+        <module>../../games/CombatGameJavaLibraryXdPascalM</module>
+        <module>../../games/LifeJavaLibraryXdPascalM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryXdPascalM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryXdPascalM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryXdPascalM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryXdPascalM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryXdPascalM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryXdPascalM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryXdPascalM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryXdPascalM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackXdPascalP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workxdpascal/j2me/games/strategy/rts/RTSGameJavaLibraryXdPascalP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryXdPascalP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryXdPascalM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryXdPascalM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryXdPascalM</module>
+
+        <module>../../input/TrackingEventJavaLibraryXdPascalM</module>
+        <module>../../../game/behavior/BehaviorLibraryXdPascalP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryXdPascalP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryXdPascalM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryXdPascalM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryXdPascalM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryXdPascalM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

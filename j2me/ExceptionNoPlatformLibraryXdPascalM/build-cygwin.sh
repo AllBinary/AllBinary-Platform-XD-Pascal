@@ -1,0 +1,155 @@
+#!/usr/bin/env bash
+
+# Compiles the XD Pascal files the XD Pascal converter generated with xdpw (XD Pascal 0.12). The XD Pascal files are the
+# Goose converter's output translated to XD Pascal, so a project is one program like Goose: the hand written runtime, the
+# XD Pascal sources of the dependencies (META-INF/xdpascal/src of their jars) and this project are copied to one tree and
+# XdPascalProgramGenerator writes jprogram.pas (class ids, globals, forward declarations, the runtime, every file, method
+# dispatchers, field accessors, String literals, the main block, and stubs for classes of dependencies Maven does not add,
+# which are reported).
+# XD Pascal allows 2000 identifiers in a compilation, fewer than a program has, so the generator also writes the program as
+# check programs allbinary_xd_<artifact>_<n>.pas (every function in one of them, with empty declarations of the functions
+# of other check programs it calls) and each is compiled. xdpw always writes a 32 bit exe: it is not run and is removed.
+# This project's sources are written to <output>/src.
+# Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
+
+set -uo pipefail
+
+export PATH="/usr/local/bin:/usr/bin:/bin:$PATH"
+export LC_ALL=C
+
+source_dir="$(cygpath -u "$1")"
+output_dir="$(cygpath -u "$2")"
+object_dir="$(cygpath -u "$3")"
+dependency_dir="$(cygpath -u "$4")"
+runtime_dir="$(cygpath -u "$5")"
+compiler="$(cygpath -u "$6")"
+# The flags (check) are not passed to xdpw: it takes only the source file
+flags="${7:-}"
+artifact="$8"
+fail_on_error="${9:-true}"
+generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/xdpascal/XdPascalProgramGenerator.java"
+
+if [ ! -d "$source_dir" ]; then
+    echo "No XD Pascal sources: $source_dir"
+    exit 0
+fi
+
+rm -rf "$output_dir" "$object_dir"
+tree="$object_dir/tree"
+mkdir -p "$output_dir/src" "$output_dir/modules/$artifact" "$tree"
+cp -R "$source_dir/." "$output_dir/src/"
+# The sources again under modules/<artifactId>: all dependency jars are unpacked into one folder, so a class two modules
+# have (a platform variant and its No*/Null*/None* stub) is only told apart there
+cp -R "$source_dir/." "$output_dir/modules/$artifact/"
+cp -R "$runtime_dir/." "$tree/"
+if [ -d "$dependency_dir/src" ]; then
+    cp -R "$dependency_dir/src/." "$tree/"
+fi
+# A file more dependency modules have: the one of a module that is not a No*/Null*/None* stub, else the one with more
+# functions (a superset satisfies code written against the smaller one), as for Goose
+if [ -d "$dependency_dir/modules" ]; then
+    perl -e '
+        use strict;
+        my ($modules, $target) = @ARGV;
+        my %candidates;
+        opendir(my $dir, $modules) or exit 0;
+        my @names = sort grep { !/^\./ && -d "$modules/$_" } readdir($dir);
+        closedir($dir);
+        for my $module (@names) {
+            my @stack = ("");
+            while (@stack) {
+                my $relative = shift @stack;
+                my $path = $relative eq "" ? "$modules/$module" : "$modules/$module/$relative";
+                if (-d $path) {
+                    opendir(my $sub, $path) or next;
+                    push @stack, map { $relative eq "" ? $_ : "$relative/$_" } grep { !/^\./ } readdir($sub);
+                    closedir($sub);
+                } elsif ($relative =~ /\.pas$/) {
+                    push @{$candidates{$relative}}, $module;
+                }
+            }
+        }
+        sub stub { return $_[0] =~ /^(No|Null|None)[A-Z]/ ? 1 : 0; }
+        sub members {
+            my ($file) = @_;
+            open(my $in, "<", $file) or return 0;
+            my $count = 0;
+            while (my $line = <$in>) { $count++ if $line =~ /^function /; }
+            close($in);
+            return $count;
+        }
+        for my $relative (sort keys %candidates) {
+            my @list = @{$candidates{$relative}};
+            next if @list < 2;
+            my $best = $list[0];
+            for my $module (@list[1..$#list]) {
+                my ($a, $b) = (stub($best), stub($module));
+                if ($a != $b) {
+                    $best = $module if $a;
+                } elsif (members("$modules/$module/$relative") > members("$modules/$best/$relative")) {
+                    $best = $module;
+                }
+            }
+            print "XdPascal duplicate file $relative: using $best (of @list)\n";
+            system("cp", "$modules/$best/$relative", "$target/$relative");
+        }
+    ' "$dependency_dir/modules" "$tree"
+fi
+cp -R "$source_dir/." "$tree/"
+echo "XD Pascal files: $(find "$source_dir" -type f -name '*.pas' | wc -l)"
+
+# A deep project folder plus a deep package can pass the Windows 260 character path limit, so the program is made in a
+# short temporary copy of the tree
+short_tree="$(mktemp -d /tmp/xdpXXXXXX)"
+trap 'rm -rf "$short_tree"' EXIT
+cp -R "$tree/." "$short_tree/"
+cd "$short_tree" || exit 1
+prefix="allbinary_xd_$(echo "$artifact" | sed 's/[^A-Za-z0-9_]/_/g')"
+generated="$(java "$generator" . jprogram.pas "-chunks=$prefix")" || { echo "$generated"; exit 1; }
+echo "$generated"
+# The classes the program has, so an optional dependency adder adds only classes no file defines
+grep -h -o -E "^// j(class|interface) [A-Za-z0-9_]+" -r --include='*.pas' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+cp jprogram.pas "$object_dir/"
+
+# xdpw <file>.pas: parse, check and generate the whole check program. It stops at the first error and prints
+# "<file> (<line>) Error: <message>"; any exit code other than 0 fails. The exe it writes is removed (never run).
+errors=0
+compiled=0
+for program in "$prefix"_*.pas; do
+    [ -f "$program" ] || continue
+    output="$("$compiler" "$program" 2>&1)"
+    status=$?
+    rm -f "${program%.pas}.exe"
+    if [ "$status" != "0" ] || echo "$output" | grep -q -E ' Error: '; then
+        errors=$((errors + 1))
+        echo "$output" | grep -E 'Error' | head -5
+        line="$(echo "$output" | grep -o -E '\(([0-9]+)\) Error' | head -1 | grep -o -E '[0-9]+')"
+        if [ -n "$line" ]; then
+            echo "XD Pascal error in $program line $line:"
+            sed -n "$((line > 3 ? line - 3 : 1)),$((line + 1))p" "$program"
+            cp "$program" "$object_dir/"
+        fi
+    else
+        compiled=$((compiled + 1))
+    fi
+done
+echo "XD Pascal check programs compiled: $compiled"
+if [ "$compiled" = "0" ] && [ "$errors" = "0" ]; then
+    echo "XD Pascal: no check program was written"
+    errors=1
+fi
+# A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
+# does not have), a member or virtual method no class of the program has, a name defined twice or a file the translator
+# could not read: the module fails, so the dependency is added or the converter is fixed
+stubbed="$(echo "$generated" | grep -c -E '^XdPascal (missing class|unresolved|duplicate|translation failed):')"
+errors=$((errors + stubbed))
+if [ "$errors" = "0" ]; then
+    echo "XD Pascal compiled: $artifact"
+    exit 0
+fi
+echo "XD Pascal errors: $errors"
+echo "XD Pascal build failed: $artifact" >&2
+if [ "$fail_on_error" = "true" ]; then
+    exit 1
+fi
+exit 0

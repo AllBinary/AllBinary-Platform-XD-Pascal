@@ -1,0 +1,168 @@
+// jpackage views.business.context.modules.storefront.customizer.includes.meta
+// jclass InsertMetaValidationView extends MetaView implements ValidationComponentInterface
+// jfield InsertMetaValidationView logUtil
+var InsertMetaValidationView__sinit: Integer = 0;
+function InsertMetaValidationView__clinit: Integer;
+begin
+  Result := 0;
+  if (InsertMetaValidationView__sinit <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  InsertMetaValidationView__sinit := 1;
+  MetaView__clinit();
+  Result := 0;
+end;
+function InsertMetaValidationView__initFields(this: Integer): Integer;
+begin
+  Result := 0;
+  InsertMetaValidationView__uset_logUtil(this, LogUtil__s_getInstance_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function InsertMetaValidationView__init_1(this: Integer; p_transformInfoInterface: Integer): Integer;
+var
+  l_transformInfoInterface: Integer;
+begin
+  Result := 0;
+  l_transformInfoInterface := p_transformInfoInterface;
+  MetaView__init_1(this, l_transformInfoInterface);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  InsertMetaValidationView__initFields(this);
+  Result := 0;
+end;
+function InsertMetaValidationView__new_1(p_transformInfoInterface: Integer): Integer;
+var
+  this: Integer;
+begin
+  Result := 0;
+  InsertMetaValidationView__clinit();
+  this := jnew(jcid_InsertMetaValidationView, jsize_InsertMetaValidationView);
+  InsertMetaValidationView__init_1(this, p_transformInfoInterface);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := this;
+end;
+function InsertMetaValidationView__m_toXmlDoc_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := 0;
+  Exit;
+end;
+function InsertMetaValidationView__m_isValid_0(this: Integer): Integer;
+var
+  l_isValid: Integer;
+  l_e: Integer;
+begin
+  Result := 0;
+  while True do
+  begin
+    l_isValid := 1;
+    jm_insert_2(CustomizerUtil__s_getInstance_0(), jm_getTransformInfoInterface_0(this), jr_strOf(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := l_isValid;
+    Exit;
+  end;
+  if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
+  begin
+    l_e := jexc;
+    jexc := 0;
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
+    begin
+      jm_put_4__hSOSU(InsertMetaValidationView__uget_logUtil(this), jr_str(jls_fa7c2c1185ef4b84), this, jgetf_IS_VALID(InsertMetaValidationView__uget_commonStrings(this)), l_e);
+      if (jexc <> 0) then
+      begin
+        Result := 0;
+        Exit;
+      end;
+    end;
+    Result := 0;
+    Exit;
+  end;
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function InsertMetaValidationView__m_validationInfo_0(this: Integer): Integer;
+var
+  l_stringBuffer: Integer;
+  l_e: Integer;
+begin
+  Result := 0;
+  while True do
+  begin
+    l_stringBuffer := StringMaker__new_0();
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jm_toString_0(l_stringBuffer);
+    Exit;
+  end;
+  if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
+  begin
+    l_e := jexc;
+    jexc := 0;
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
+    begin
+      jm_put_4__hSOSU(InsertMetaValidationView__uget_logUtil(this), jr_str(jls_9ecf65e27f9ebd5e), this, jr_str(jls_214e90bdefb51a26), l_e);
+      if (jexc <> 0) then
+      begin
+        Result := 0;
+        Exit;
+      end;
+    end;
+    Result := jr_str(jls_159b8b9cf207cd12);
+    Exit;
+  end;
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function InsertMetaValidationView__m_toValidationInfoDoc_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := 0;
+  Exit;
+end;
+function InsertMetaValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+var
+  l_document: Integer;
+begin
+  Result := 0;
+  l_document := p_document;
+  Result := 0;
+  Exit;
+end;
+function InsertMetaValidationView__m_getTransformInfoInterface_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := MetaView__m_getTransformInfoInterface_0(this);
+  Exit;
+end;
+// jstr jls_159b8b9cf207cd12 "Error Getting Validation Info"
+// jstr jls_214e90bdefb51a26 "validationInfo()"
+// jstr jls_9ecf65e27f9ebd5e "Failed to generate validation error info"
+// jstr jls_fa7c2c1185ef4b84 "Failed to validate"
+

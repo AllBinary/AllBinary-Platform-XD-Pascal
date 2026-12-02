@@ -1,0 +1,161 @@
+// jpackage views.admin.workflow
+// jclass WorkflowsValidationView extends WorkFlowsView implements ValidationComponentInterface
+// jfield WorkflowsValidationView logUtil
+var WorkflowsValidationView__sinit: Integer = 0;
+function WorkflowsValidationView__clinit: Integer;
+begin
+  Result := 0;
+  if (WorkflowsValidationView__sinit <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  WorkflowsValidationView__sinit := 1;
+  WorkFlowsView__clinit();
+  Result := 0;
+end;
+function WorkflowsValidationView__initFields(this: Integer): Integer;
+begin
+  Result := 0;
+  WorkflowsValidationView__uset_logUtil(this, LogUtil__s_getInstance_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function WorkflowsValidationView__init_1(this: Integer; p_transformInfoInterface: Integer): Integer;
+var
+  l_transformInfoInterface: Integer;
+begin
+  Result := 0;
+  l_transformInfoInterface := p_transformInfoInterface;
+  WorkFlowsView__init_1(this, l_transformInfoInterface);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  WorkflowsValidationView__initFields(this);
+  Result := 0;
+end;
+function WorkflowsValidationView__new_1(p_transformInfoInterface: Integer): Integer;
+var
+  this: Integer;
+begin
+  Result := 0;
+  WorkflowsValidationView__clinit();
+  this := jnew(jcid_WorkflowsValidationView, jsize_WorkflowsValidationView);
+  WorkflowsValidationView__init_1(this, p_transformInfoInterface);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := this;
+end;
+function WorkflowsValidationView__m_isValid_0(this: Integer): Integer;
+var
+  l_e: Integer;
+begin
+  Result := 0;
+  while True do
+  begin
+    Result := 1;
+    Exit;
+  end;
+  if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
+  begin
+    l_e := jexc;
+    jexc := 0;
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
+    begin
+      jm_put_4__hSOSU(WorkflowsValidationView__uget_logUtil(this), jr_str(jls_fa7c2c1185ef4b84), this, jgetf_IS_VALID(WorkflowsValidationView__uget_commonStrings(this)), l_e);
+      if (jexc <> 0) then
+      begin
+        Result := 0;
+        Exit;
+      end;
+    end;
+    Result := 0;
+    Exit;
+  end;
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function WorkflowsValidationView__m_validationInfo_0(this: Integer): Integer;
+var
+  l_stringBuffer: Integer;
+  l_e: Integer;
+begin
+  Result := 0;
+  while True do
+  begin
+    l_stringBuffer := StringMaker__new_0();
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    jm_append_1__hS(l_stringBuffer, jr_str(jls_14871be507a3b6f5));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jm_toString_0(l_stringBuffer);
+    Exit;
+  end;
+  if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
+  begin
+    l_e := jexc;
+    jexc := 0;
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
+    begin
+      jm_put_4__hSOSU(WorkflowsValidationView__uget_logUtil(this), jr_str(jls_9ecf65e27f9ebd5e), this, jr_str(jls_214e90bdefb51a26), l_e);
+      if (jexc <> 0) then
+      begin
+        Result := 0;
+        Exit;
+      end;
+    end;
+    Result := jr_str(jls_159b8b9cf207cd12);
+    Exit;
+  end;
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function WorkflowsValidationView__m_toValidationInfoDoc_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := 0;
+  Exit;
+end;
+function WorkflowsValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+var
+  l_document: Integer;
+begin
+  Result := 0;
+  l_document := p_document;
+  Result := 0;
+  Exit;
+end;
+function WorkflowsValidationView__m_getTransformInfoInterface_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := WorkFlowsView__m_getTransformInfoInterface_0(this);
+  Exit;
+end;
+// jstr jls_14871be507a3b6f5 "Please Contact Administrator"
+// jstr jls_159b8b9cf207cd12 "Error Getting Validation Info"
+// jstr jls_214e90bdefb51a26 "validationInfo()"
+// jstr jls_9ecf65e27f9ebd5e "Failed to generate validation error info"
+// jstr jls_fa7c2c1185ef4b84 "Failed to validate"
+

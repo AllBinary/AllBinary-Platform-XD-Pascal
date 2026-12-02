@@ -1,0 +1,117 @@
+// jpackage org.allbinary.data.tables.user.commerce.money.payment
+// jclass PaymentEntityFactory extends Object
+// jfield PaymentEntityFactory logUtil
+var PaymentEntityFactory__sinit: Integer = 0;
+var PaymentEntityFactory__sv_instance: Integer = 0;
+function PaymentEntityFactory__sget_instance: Integer;
+begin
+  Result := 0;
+  PaymentEntityFactory__clinit();
+  Result := PaymentEntityFactory__sv_instance;
+end;
+function PaymentEntityFactory__sset_instance(v: Integer): Integer;
+begin
+  Result := 0;
+  PaymentEntityFactory__clinit();
+  PaymentEntityFactory__sv_instance := v;
+  Result := v;
+end;
+function PaymentEntityFactory__clinit: Integer;
+begin
+  Result := 0;
+  if (PaymentEntityFactory__sinit <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  PaymentEntityFactory__sinit := 1;
+  Object__clinit();
+  PaymentEntityFactory__sv_instance := PaymentEntityFactory__new_0();
+  Result := 0;
+end;
+function PaymentEntityFactory__initFields(this: Integer): Integer;
+begin
+  Result := 0;
+  PaymentEntityFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function PaymentEntityFactory__s_getInstance_0: Integer;
+begin
+  Result := 0;
+  PaymentEntityFactory__clinit();
+  Result := PaymentEntityFactory__sget_instance();
+  Exit;
+end;
+function PaymentEntityFactory__init_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Object__init_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  PaymentEntityFactory__initFields(this);
+  Result := 0;
+end;
+function PaymentEntityFactory__new_0: Integer;
+var
+  this: Integer;
+begin
+  Result := 0;
+  PaymentEntityFactory__clinit();
+  this := jnew(jcid_PaymentEntityFactory, jsize_PaymentEntityFactory);
+  PaymentEntityFactory__init_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := this;
+end;
+function PaymentEntityFactory__m_getPaymentEntityInstance_0(this: Integer): Integer;
+var
+  l_e: Integer;
+  l_commonStrings: Integer;
+begin
+  Result := 0;
+  while True do
+  begin
+    Result := PaymentEntity__new_0();
+    Exit;
+  end;
+  if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
+  begin
+    l_e := jexc;
+    jexc := 0;
+    l_commonStrings := CommonStrings__s_getInstance_0();
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
+    begin
+      jm_put_4__hSOSU(PaymentEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+      if (jexc <> 0) then
+      begin
+        Result := 0;
+        Exit;
+      end;
+    end;
+    Result := 0;
+    Exit;
+  end;
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+

@@ -1,0 +1,108 @@
+// jpackage org.allbinary.animation
+// jclass VectorRotationAnimationInterfaceFactory extends Object implements AnimationInterfaceFactoryInterface
+// jfield VectorRotationAnimationInterfaceFactory currentPoints basicColor animationBehaviorFactory
+var VectorRotationAnimationInterfaceFactory__sinit: Integer = 0;
+function VectorRotationAnimationInterfaceFactory__clinit: Integer;
+begin
+  Result := 0;
+  if (VectorRotationAnimationInterfaceFactory__sinit <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  VectorRotationAnimationInterfaceFactory__sinit := 1;
+  Object__clinit();
+  Result := 0;
+end;
+function VectorRotationAnimationInterfaceFactory__initFields(this: Integer): Integer;
+begin
+  Result := 0;
+  VectorRotationAnimationInterfaceFactory__uset_currentPoints(this, jgetf_NULL_INT_ARRAY_ARRAY_ARRAY(NullUtil__s_getInstance_0()));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  VectorRotationAnimationInterfaceFactory__uset_basicColor(this, jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function VectorRotationAnimationInterfaceFactory__init_3(this: Integer; p_currentPoints: Integer; p_basicColor: Integer; p_animationBehaviorFactory: Integer): Integer;
+var
+  l_currentPoints: Integer;
+  l_basicColor: Integer;
+  l_animationBehaviorFactory: Integer;
+begin
+  Result := 0;
+  l_currentPoints := p_currentPoints;
+  l_basicColor := p_basicColor;
+  l_animationBehaviorFactory := p_animationBehaviorFactory;
+  Object__init_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  VectorRotationAnimationInterfaceFactory__initFields(this);
+  VectorRotationAnimationInterfaceFactory__uset_currentPoints(this, l_currentPoints);
+  jm_setBasicColorP_1__hO(this, l_basicColor);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  VectorRotationAnimationInterfaceFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory);
+  Result := 0;
+end;
+function VectorRotationAnimationInterfaceFactory__new_3(p_currentPoints: Integer; p_basicColor: Integer; p_animationBehaviorFactory: Integer): Integer;
+var
+  this: Integer;
+begin
+  Result := 0;
+  VectorRotationAnimationInterfaceFactory__clinit();
+  this := jnew(jcid_VectorRotationAnimationInterfaceFactory, jsize_VectorRotationAnimationInterfaceFactory);
+  VectorRotationAnimationInterfaceFactory__init_3(this, p_currentPoints, p_basicColor, p_animationBehaviorFactory);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := this;
+end;
+function VectorRotationAnimationInterfaceFactory__m_getInstance_1__pI(this: Integer; p_instanceId: Integer): Integer;
+var
+  l_instanceId: Integer;
+begin
+  Result := 0;
+  l_instanceId := p_instanceId;
+  Result := VectorRotationAnimation__new_3(VectorRotationAnimationInterfaceFactory__uget_currentPoints(this), jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(VectorRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
+  Exit;
+end;
+function VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+var
+  l_basicColor: Integer;
+begin
+  Result := 0;
+  l_basicColor := p_basicColor;
+  VectorRotationAnimationInterfaceFactory__uset_basicColor(this, l_basicColor);
+  Result := 0;
+end;
+function VectorRotationAnimationInterfaceFactory__m_getBasicColorP_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := VectorRotationAnimationInterfaceFactory__uget_basicColor(this);
+  Exit;
+end;
+function VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+var
+  l_scaleProperties: Integer;
+begin
+  Result := 0;
+  l_scaleProperties := p_scaleProperties;
+  Result := 0;
+end;
+

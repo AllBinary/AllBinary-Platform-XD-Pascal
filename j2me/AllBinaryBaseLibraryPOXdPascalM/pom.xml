@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMXdPascal</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMXdPascal</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryXdPascalM</module>
+        <module>../TempBaseJavaLibraryXdPascalM</module>
+        
+        <module>../../allbinary_src/LogXdPascalM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcXdPascalM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryXdPascalM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryXdPascalM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryXdPascalM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryXdPascalM</module>
+
+        <module>../ExceptionHTMLJavaLibraryXdPascalM</module>
+        <module>../J2MEExceptionLibraryXdPascalM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryXdPascalM</module>
+        <module>../J2MEUtilJavaLibraryXdPascalM</module>
+        <module>../J2MEColorJavaLibraryXdPascalM</module>
+        <module>../EventJ2MELibraryXdPascalM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryXdPascalM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryXdPascalM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryXdPascalM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryXdPascalM</module>-->
+        <module>../logging/LoggingNoneXdPascalM</module>
+        <module>../logging/LoggingJ2MEAllXdPascalM</module>
+        <module>../logging/LoggingJ2MEExceptionXdPascalM</module>
+        <!--<module>../logging/LoggingAndroidAllXdPascalM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionXdPascalM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryXdPascalM</module>
+        
+        <module>../lib/BaseMathLibraryXdPascalM</module>
+        <module>../lib/BasicMathLibraryXdPascalM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryXdPascalM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryXdPascalM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryXdPascalM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryXdPascalM</module>
+        <module>../time/TimeJavaLibraryXdPascalM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryXdPascalM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryXdPascalM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryXdPascalM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryXdPascalM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryXdPascalM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOXdPascalM</module>
+
+        <module>../lib/TrigBaseLibraryXdPascalM</module>
+
+    </modules>
+
+</project>
+

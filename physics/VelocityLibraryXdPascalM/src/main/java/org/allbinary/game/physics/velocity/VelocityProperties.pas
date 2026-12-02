@@ -1,0 +1,383 @@
+// jpackage org.allbinary.game.physics.velocity
+// jclass VelocityProperties extends BasicVelocityProperties implements VelocityInterface
+// jfield VelocityProperties maxForwardVelocity maxReverseVelocity
+var VelocityProperties__sinit: Integer = 0;
+var VelocityProperties__sv_NULL_VELOCITY_PROPERTIES: Integer = 0;
+function VelocityProperties__sget_NULL_VELOCITY_PROPERTIES: Integer;
+begin
+  Result := 0;
+  VelocityProperties__clinit();
+  Result := VelocityProperties__sv_NULL_VELOCITY_PROPERTIES;
+end;
+function VelocityProperties__sset_NULL_VELOCITY_PROPERTIES(v: Integer): Integer;
+begin
+  Result := 0;
+  VelocityProperties__clinit();
+  VelocityProperties__sv_NULL_VELOCITY_PROPERTIES := v;
+  Result := v;
+end;
+function VelocityProperties__clinit: Integer;
+begin
+  Result := 0;
+  if (VelocityProperties__sinit <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  VelocityProperties__sinit := 1;
+  BasicVelocityProperties__clinit();
+  VelocityProperties__sv_NULL_VELOCITY_PROPERTIES := VelocityProperties__new_2(0, 0);
+  Result := 0;
+end;
+function VelocityProperties__initFields(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := 0;
+end;
+function VelocityProperties__init_2(this: Integer; p_maxForwardVelocity: Integer; p_maxReverseVelocity: Integer): Integer;
+var
+  l_maxForwardVelocity: Integer;
+  l_maxReverseVelocity: Integer;
+begin
+  Result := 0;
+  l_maxForwardVelocity := p_maxForwardVelocity;
+  l_maxReverseVelocity := p_maxReverseVelocity;
+  BasicVelocityProperties__init_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  VelocityProperties__initFields(this);
+  jm_setMaxForwardVelocity_1__hI(this, l_maxForwardVelocity);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jm_setMaxReverseVelocity_1__hI(this, l_maxReverseVelocity);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function VelocityProperties__new_2(p_maxForwardVelocity: Integer; p_maxReverseVelocity: Integer): Integer;
+var
+  this: Integer;
+begin
+  Result := 0;
+  VelocityProperties__clinit();
+  this := jnew(jcid_VelocityProperties, jsize_VelocityProperties);
+  VelocityProperties__init_2(this, p_maxForwardVelocity, p_maxReverseVelocity);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := this;
+end;
+function VelocityProperties__m_getMaxForwardVelocity_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := VelocityProperties__uget_maxForwardVelocity(this);
+  Exit;
+end;
+function VelocityProperties__m_setMaxForwardVelocity_1__pI(this: Integer; p_maxForwardVelocity: Integer): Integer;
+var
+  l_maxForwardVelocity: Integer;
+begin
+  Result := 0;
+  l_maxForwardVelocity := p_maxForwardVelocity;
+  VelocityProperties__uset_maxForwardVelocity(this, l_maxForwardVelocity);
+  Result := 0;
+end;
+function VelocityProperties__m_getMaxReverseVelocity_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := VelocityProperties__uget_maxReverseVelocity(this);
+  Exit;
+end;
+function VelocityProperties__m_setMaxReverseVelocity_1__pI(this: Integer; p_maxReverseVelocity: Integer): Integer;
+var
+  l_maxReverseVelocity: Integer;
+begin
+  Result := 0;
+  l_maxReverseVelocity := p_maxReverseVelocity;
+  VelocityProperties__uset_maxReverseVelocity(this, l_maxReverseVelocity);
+  Result := 0;
+end;
+function VelocityProperties__m_limitMaxXYForwardVelocity_0(this: Integer): Integer;
+begin
+  Result := 0;
+  jm_limitMaxXYVelocity_1__hI(this, jm_getMaxForwardVelocity_0(this));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function VelocityProperties__m_limitMaxXYReverseVelocity_0(this: Integer): Integer;
+begin
+  Result := 0;
+  jm_limitMaxXYVelocity_1__hI(this, jm_getMaxReverseVelocity_0(this));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function VelocityProperties__m_limitMaxYForwardVelocity_0(this: Integer): Integer;
+begin
+  Result := 0;
+  jm_limitMaxYVelocity_1__hI(this, jm_getMaxForwardVelocity_0(this));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function VelocityProperties__m_limitMaxYReverseVelocity_0(this: Integer): Integer;
+begin
+  Result := 0;
+  jm_limitMaxYVelocity_1__hI(this, jm_getMaxReverseVelocity_0(this));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function VelocityProperties__m_limitMaxXForwardVelocity_0(this: Integer): Integer;
+begin
+  Result := 0;
+  jm_limitMaxXVelocity_1__hI(this, jm_getMaxForwardVelocity_0(this));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function VelocityProperties__m_limitMaxXReverseVelocity_0(this: Integer): Integer;
+begin
+  Result := 0;
+  jm_limitMaxXVelocity_1__hI(this, jm_getMaxReverseVelocity_0(this));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function VelocityProperties__m_isOverXYMaxForwardVelocity_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := jm_isOverXYMaxVelocity_1__hI(this, jm_getMaxForwardVelocity_0(this));
+  Exit;
+end;
+function VelocityProperties__m_isOverXYMaxReverseVelocity_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := jm_isOverXYMaxVelocity_1__hI(this, jm_getMaxReverseVelocity_0(this));
+  Exit;
+end;
+function VelocityProperties__m_limitXYToForwardAndReverseMaxVelocity_0(this: Integer): Integer;
+begin
+  Result := 0;
+  jm_limitMaxXYForwardVelocity_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jm_limitMaxXYReverseVelocity_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function VelocityProperties__m_limitMaxXYVelocity_1__pI(this: Integer; p_maxVelocity: Integer): Integer;
+var
+  l_maxVelocity: Integer;
+begin
+  Result := 0;
+  l_maxVelocity := p_maxVelocity;
+  jm_limitMaxXVelocity_1__hI(this, l_maxVelocity);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jm_limitMaxYVelocity_1__hI(this, l_maxVelocity);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function VelocityProperties__m_limitMaxPositiveYVelocity_1__pI(this: Integer; p_maxVelocity: Integer): Integer;
+var
+  l_maxVelocity: Integer;
+begin
+  Result := 0;
+  l_maxVelocity := p_maxVelocity;
+  if (jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) > l_maxVelocity) then
+  begin
+    jm_setint_1__hI(VelocityProperties__uget_velocityYBasicDecimal(this), l_maxVelocity);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  Result := 0;
+end;
+function VelocityProperties__m_limitMaxNegativeYVelocity_1__pI(this: Integer; p_maxVelocity: Integer): Integer;
+var
+  l_maxVelocity: Integer;
+begin
+  Result := 0;
+  l_maxVelocity := p_maxVelocity;
+  if (jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) < (0 - l_maxVelocity)) then
+  begin
+    jm_setint_1__hI(VelocityProperties__uget_velocityYBasicDecimal(this), (0 - l_maxVelocity));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  Result := 0;
+end;
+function VelocityProperties__m_limitMaxYVelocity_1__pI(this: Integer; p_maxVelocity: Integer): Integer;
+var
+  l_maxVelocity: Integer;
+begin
+  Result := 0;
+  l_maxVelocity := p_maxVelocity;
+  jm_limitMaxPositiveYVelocity_1__hI(this, l_maxVelocity);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jm_limitMaxNegativeYVelocity_1__hI(this, l_maxVelocity);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function VelocityProperties__m_limitMaxXVelocity_1__pI(this: Integer; p_maxVelocity: Integer): Integer;
+var
+  l_maxVelocity: Integer;
+begin
+  Result := 0;
+  l_maxVelocity := p_maxVelocity;
+  if (jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) > l_maxVelocity) then
+  begin
+    jm_setint_1__hI(VelocityProperties__uget_velocityXBasicDecimal(this), l_maxVelocity);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  if (jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) < (0 - l_maxVelocity)) then
+  begin
+    jm_setint_1__hI(VelocityProperties__uget_velocityXBasicDecimal(this), (0 - l_maxVelocity));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  Result := 0;
+end;
+function VelocityProperties__m_isOverXYMaxVelocity_1__pI(this: Integer; p_maxVelocity: Integer): Integer;
+var
+  l_maxVelocity: Integer;
+begin
+  Result := 0;
+  l_maxVelocity := p_maxVelocity;
+  if (jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) > l_maxVelocity) then
+  begin
+    Result := 1;
+    Exit;
+  end;
+  if (jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) < (0 - l_maxVelocity)) then
+  begin
+    Result := 1;
+    Exit;
+  end;
+  if (jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) > l_maxVelocity) then
+  begin
+    Result := 1;
+    Exit;
+  end;
+  if (jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) < (0 - l_maxVelocity)) then
+  begin
+    Result := 1;
+    Exit;
+  end;
+  Result := 0;
+  Exit;
+end;
+function VelocityProperties__m_setVelocityi_3__pLII(this: Integer; p_magnitude: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
+var
+  l_magnitude: Integer;
+  l_angle: Integer;
+  l_otherAngle: Integer;
+begin
+  Result := 0;
+  l_magnitude := p_magnitude;
+  l_angle := p_angle;
+  l_otherAngle := p_otherAngle;
+  BasicVelocityProperties__m_setVelocityi_3__hLII(this, l_magnitude, l_angle, l_otherAngle);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jm_limitXYToForwardAndReverseMaxVelocity_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function VelocityProperties__m_addVelocityi_3__pLII(this: Integer; p_magnitude: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
+var
+  l_magnitude: Integer;
+  l_angle: Integer;
+  l_otherAngle: Integer;
+begin
+  Result := 0;
+  l_magnitude := p_magnitude;
+  l_angle := p_angle;
+  l_otherAngle := p_otherAngle;
+  BasicVelocityProperties__m_addVelocityi_3__hLII(this, l_magnitude, l_angle, l_otherAngle);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jm_limitXYToForwardAndReverseMaxVelocity_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+

@@ -1,0 +1,360 @@
+// jpackage org.allbinary.game.layer.waypoint
+// jclass NoCacheWaypoint extends WaypointBase implements BuildingEventListenerInterface
+// jfield NoCacheWaypoint ownerLayer
+var NoCacheWaypoint__sinit: Integer = 0;
+function NoCacheWaypoint__clinit: Integer;
+begin
+  Result := 0;
+  if (NoCacheWaypoint__sinit <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  NoCacheWaypoint__sinit := 1;
+  WaypointBase__clinit();
+  Result := 0;
+end;
+function NoCacheWaypoint__initFields(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := 0;
+end;
+function NoCacheWaypoint__init_2(this: Integer; p_ownerLayer: Integer; p_sound: Integer): Integer;
+var
+  l_ownerLayer: Integer;
+  l_sound: Integer;
+begin
+  Result := 0;
+  l_ownerLayer := p_ownerLayer;
+  l_sound := p_sound;
+  WaypointBase__init_1(this, l_sound);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  NoCacheWaypoint__initFields(this);
+  NoCacheWaypoint__uset_ownerLayer(this, l_ownerLayer);
+  Result := 0;
+end;
+function NoCacheWaypoint__new_2(p_ownerLayer: Integer; p_sound: Integer): Integer;
+var
+  this: Integer;
+begin
+  Result := 0;
+  NoCacheWaypoint__clinit();
+  this := jnew(jcid_NoCacheWaypoint, jsize_NoCacheWaypoint);
+  NoCacheWaypoint__init_2(this, p_ownerLayer, p_sound);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := this;
+end;
+function NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+var
+  l_allBinaryGameLayerManager: Integer;
+begin
+  Result := 0;
+  l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
+  WaypointBase__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function NoCacheWaypoint__m_releaseCachedPaths_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := 0;
+end;
+function NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+var
+  l_geographicMapCellPosition: Integer;
+begin
+  Result := 0;
+  l_geographicMapCellPosition := p_geographicMapCellPosition;
+  Result := jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
+  Exit;
+end;
+function NoCacheWaypoint__m_getPathsListRunnable_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+var
+  l_geographicMapCellPosition: Integer;
+begin
+  Result := 0;
+  l_geographicMapCellPosition := p_geographicMapCellPosition;
+  Result := jm_createPaths_1__hO(this, l_geographicMapCellPosition);
+  Exit;
+end;
+function NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this: Integer; p_startGeographicMapCellPosition: Integer): Integer;
+var
+  l_startGeographicMapCellPosition: Integer;
+  l_endList: Integer;
+  l_endGeographicMapCellPosition: Integer;
+  l_index: Integer;
+  jfirst_N79718: Boolean;
+begin
+  Result := 0;
+  l_startGeographicMapCellPosition := p_startGeographicMapCellPosition;
+  l_endList := jm_getEndGeographicMapCellPositionList_0(NoCacheWaypoint__uget_ownerLayer(this));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_endGeographicMapCellPosition := jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_endList);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  if (l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) then
+  begin
+    l_index := (jm_size_0(l_endList) - 1);
+    jfirst_N79718 := True;
+    while True do
+    begin
+      if (not jfirst_N79718) then
+      begin
+        l_index := (l_index - 1);
+      end;
+      jfirst_N79718 := False;
+      if (not (l_index >= 0)) then
+      begin
+        Break;
+      end;
+      l_endGeographicMapCellPosition := jm_get_1__hI(l_endList, l_index);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      if (l_startGeographicMapCellPosition <> l_endGeographicMapCellPosition) then
+      begin
+        Break;
+      end;
+    end;
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  Result := l_endGeographicMapCellPosition;
+  Exit;
+end;
+function NoCacheWaypoint__m_createPaths_1__pO(this: Integer; p_startGeographicMapCellPosition: Integer): Integer;
+var
+  l_startGeographicMapCellPosition: Integer;
+  l_endGeographicMapCellPosition: Integer;
+  l_geographicMapCompositeInterface: Integer;
+  l_geographicMapInterface: Integer;
+  l_raceTrackGeographicMap: Integer;
+  l_raceTrackGeographicMapCellTypeFactory: Integer;
+  l_customMapGenerator: Integer;
+  l_customMapArray: Integer;
+  l_pathFindingInfo: Integer;
+  l_list: Integer;
+begin
+  Result := 0;
+  l_startGeographicMapCellPosition := p_startGeographicMapCellPosition;
+  l_endGeographicMapCellPosition := jm_getEndGeographicMapCellPosition_1__hO(this, l_startGeographicMapCellPosition);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  if (l_endGeographicMapCellPosition = 0) then
+  begin
+    Result := jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
+    Exit;
+  end;
+  if (l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) then
+  begin
+    if (jm_shouldHandleStartSameAsEnd_0(NoCacheWaypoint__uget_ownerLayer(this)) <> 0) then
+    begin
+      Result := jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
+      Exit;
+    end
+    else
+    begin
+      jthrow(Exception__new_1(jr_concat(jr_str(jls_d7cff53032de042d), jr_strOf(l_endGeographicMapCellPosition))));
+      if (jexc <> 0) then
+      begin
+        Result := 0;
+        Exit;
+      end;
+    end;
+  end;
+  l_geographicMapCompositeInterface := NoCacheWaypoint__uget_allBinaryGameLayerManagerP(this);
+  l_geographicMapInterface := jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_raceTrackGeographicMap := l_geographicMapInterface;
+  l_raceTrackGeographicMapCellTypeFactory := jm_getGeographicMapCellTypeFactory_0(l_raceTrackGeographicMap);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_customMapGenerator := jm_getCustomMapGenerator_0(l_raceTrackGeographicMap);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jm_copyMapIntoCustomMap_0(l_customMapGenerator);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_customMapArray := jm_getCustomMapArray_0(l_customMapGenerator);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jr_aset(jr_aget(l_customMapArray, jm_getRow_0(l_startGeographicMapCellPosition)), jm_getColumn_0(l_startGeographicMapCellPosition), jm_getStartType_0(l_raceTrackGeographicMapCellTypeFactory));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jr_aset(jr_aget(l_customMapArray, jm_getRow_0(l_endGeographicMapCellPosition)), jm_getColumn_0(l_endGeographicMapCellPosition), jm_getEndType_0(l_raceTrackGeographicMapCellTypeFactory));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_pathFindingInfo := jm_getInstancePathFindingInfo_2__hOA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_list := jm_getInstanceNoCache_3__hOOI(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  if (jm_size_0(l_list) < 1) then
+  begin
+    jthrow(Exception__new_1(jr_str(jls_530350287d659947)));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  Result := l_list;
+  Exit;
+end;
+function NoCacheWaypoint__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+var
+  l_eventObject: Integer;
+begin
+  Result := 0;
+  l_eventObject := p_eventObject;
+  ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function NoCacheWaypoint__m_onBuildingEvent_1__pO(this: Integer; p_event: Integer): Integer;
+var
+  l_event: Integer;
+begin
+  Result := 0;
+  l_event := p_event;
+  Result := 0;
+end;
+function NoCacheWaypoint__m_reset_0(this: Integer): Integer;
+begin
+  Result := 0;
+  jm_clear_0(jm_getConnectedWaypointList_0(this));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function NoCacheWaypoint__m_visit_1__pO(this: Integer; p_unitLayer: Integer): Integer;
+var
+  l_unitLayer: Integer;
+  l_size: Integer;
+  l_unitWaypointBehavior: Integer;
+  l_rtsLayer: Integer;
+begin
+  Result := 0;
+  l_unitLayer := p_unitLayer;
+  if (jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) <> jr_aget(jm_getGroupInterface_0(NoCacheWaypoint__uget_ownerLayer(this)), 0)) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_size := jm_size_0(jm_getConnectedWaypointList_0(this));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  if (l_size > 0) then
+  begin
+    l_unitWaypointBehavior := jm_getWaypointBehavior_0(l_unitLayer);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    while (jm_size_0(jm_getConnectedWaypointList_0(this)) > 0) do
+    begin
+      l_rtsLayer := jm_get_1__hI(jm_getConnectedWaypointList_0(this), 0);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      if (jm_isDestroyed_0(l_rtsLayer) <> 0) then
+      begin
+        jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+      end
+      else
+      begin
+        jm_handleCost_1__hO(l_unitLayer, NoCacheWaypoint__uget_ownerLayer(this));
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Break;
+      end;
+    end;
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  Result := 0;
+end;
+// jstr jls_530350287d659947 "Path may have been cleared by clearing caching"
+// jstr jls_d7cff53032de042d "Start should not be End: "
+

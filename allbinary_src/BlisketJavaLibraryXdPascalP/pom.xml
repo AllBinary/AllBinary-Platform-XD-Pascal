@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPXdPascal</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPXdPascal</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryXdPascalP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryXdPascalM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryXdPascalM</module>        
+
+        <module>../data/DataTableInterfacesXdPascalM</module>
+        
+        <module>../QueueJavaLibraryXdPascalM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryXdPascalM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryXdPascalM</module>
+
+        <module>../JavaUtilLibraryXdPascalM</module>
+        <module>../NullInitInfoJavaLibraryXdPascalM</module>        
+        <module>../InitInfoJavaLibraryXdPascalM</module>
+        <module>../PreLoaderHttpJavaLibraryXdPascalM</module>
+        
+        <module>../TagsBaseJavaLibraryXdPascalM</module>
+        <module>../CustomLoaderJavaLibraryXdPascalM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryXdPascalM</module>
+        <module>../logic/data/file/FileJavaLibraryXdPascalM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryXdPascalM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryXdPascalM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryXdPascalM</module>
+
+        <module>../VisualStyleJavaLibraryXdPascalM</module>
+
+        <module>../ConfigurationJavaLibraryXdPascalM</module>
+
+        <module>../VisualTransformBaseJavaLibraryXdPascalM</module>
+
+        <module>../CategoryBaseJavaLibraryXdPascalM</module>
+        <module>../CategoryJavaLibraryXdPascalM</module>
+
+        <module>../UserJavaLibraryXdPascalM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryXdPascalM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryXdPascalM</module>
+        <module>../PaymentGatewayJavaLibraryXdPascalM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryXdPascalM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryXdPascalM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryXdPascalM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryXdPascalM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryXdPascalM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryXdPascalM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryXdPascalM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryXdPascalM</module>
+        <module>../data/EntityVisualTransformJavaLibraryXdPascalM</module>
+        <module>../data/EntityUserJavaLibraryXdPascalM</module>
+        <module>../data/EntityWorkflowJavaLibraryXdPascalM</module>
+
+        <module>../SMTPConfigurationJavaLibraryXdPascalM</module>
+        <module>../SMTPBaseJavaLibraryXdPascalM</module>
+
+        <module>../VisualTransformJavaLibraryXdPascalM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryXdPascalM</module>
+        <module>../GatewayJavaLibraryXdPascalM</module>
+        
+        <module>../WorkflowBaseJavaLibraryXdPascalM</module>
+        <module>../WorkflowJavaLibraryXdPascalM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryXdPascalM</module>
+        <module>../BlisketPreVOJavaLibraryXdPascalM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryXdPascalM</module>
+
+        <module>../UserCommerceJavaLibraryXdPascalM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryXdPascalM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryXdPascalM</module>
+        <module>../BlisketBaseJavaLibraryXdPascalM</module>
+
+        <module>../logging/LoggingGAEAllXdPascalM</module>
+        <module>../BlisketJavaLibraryXdPascalM</module>
+        
+    </modules>
+
+</project>
+

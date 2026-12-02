@@ -1,0 +1,113 @@
+// jpackage org.allbinary.data.tables.advertisement
+// jclass AdvertisementsEntityFactory extends Object
+var AdvertisementsEntityFactory__sinit: Integer = 0;
+var AdvertisementsEntityFactory__sv_CLASSNAME: Integer = 0;
+function AdvertisementsEntityFactory__sget_CLASSNAME: Integer;
+begin
+  Result := 0;
+  AdvertisementsEntityFactory__clinit();
+  Result := AdvertisementsEntityFactory__sv_CLASSNAME;
+end;
+function AdvertisementsEntityFactory__sset_CLASSNAME(v: Integer): Integer;
+begin
+  Result := 0;
+  AdvertisementsEntityFactory__clinit();
+  AdvertisementsEntityFactory__sv_CLASSNAME := v;
+  Result := v;
+end;
+function AdvertisementsEntityFactory__clinit: Integer;
+begin
+  Result := 0;
+  if (AdvertisementsEntityFactory__sinit <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  AdvertisementsEntityFactory__sinit := 1;
+  Object__clinit();
+  AdvertisementsEntityFactory__sv_CLASSNAME := jr_str(jls_adcef3792a83261e);
+  Result := 0;
+end;
+function AdvertisementsEntityFactory__initFields(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := 0;
+end;
+function AdvertisementsEntityFactory__init_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Object__init_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  AdvertisementsEntityFactory__initFields(this);
+  Result := 0;
+end;
+function AdvertisementsEntityFactory__new_0: Integer;
+var
+  this: Integer;
+begin
+  Result := 0;
+  AdvertisementsEntityFactory__clinit();
+  this := jnew(jcid_AdvertisementsEntityFactory, jsize_AdvertisementsEntityFactory);
+  AdvertisementsEntityFactory__init_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := this;
+end;
+function AdvertisementsEntityFactory__s_getInstance_0: Integer;
+var
+  l_logUtil: Integer;
+  l_e: Integer;
+  l_commonStrings: Integer;
+begin
+  Result := 0;
+  AdvertisementsEntityFactory__clinit();
+  l_logUtil := LogUtil__s_getInstance_0();
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  while True do
+  begin
+    Result := AdvertisementsEntity__new_0();
+    Exit;
+  end;
+  if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
+  begin
+    l_e := jexc;
+    jexc := 0;
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
+    begin
+      l_commonStrings := CommonStrings__s_getInstance_0();
+      if (jexc <> 0) then
+      begin
+        Result := 0;
+        Exit;
+      end;
+      jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jls_cf805b9687496b87), jgetf_GET_INSTANCE(l_commonStrings), l_e);
+      if (jexc <> 0) then
+      begin
+        Result := 0;
+        Exit;
+      end;
+    end;
+    Result := 0;
+    Exit;
+  end;
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+// jstr jls_adcef3792a83261e "org.allbinary.data.tables.AdvertisementEntity"
+// jstr jls_cf805b9687496b87 "AdvertisementEntityFactory"
+

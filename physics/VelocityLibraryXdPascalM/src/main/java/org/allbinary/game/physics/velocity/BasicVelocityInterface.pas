@@ -1,0 +1,27 @@
+// jpackage org.allbinary.game.physics.velocity
+// jinterface BasicVelocityInterface
+// jabstract BasicVelocityInterface getVelocityXBasicDecimalP_0
+// jabstract BasicVelocityInterface getVelocityYBasicDecimalP_0
+// jabstract BasicVelocityInterface zero_0
+// jabstract BasicVelocityInterface setVelocityWithBigDecimalAndDirection_3
+// jabstract BasicVelocityInterface addVelocityWithBigDecimalAndDirection_3
+// jabstract BasicVelocityInterface setVelocityWithDirection_3
+// jabstract BasicVelocityInterface addVelocityWithDirection_3
+// jabstract BasicVelocityInterface setVelocityWithBigDecimal_3
+// jabstract BasicVelocityInterface addVelocityWithBigDecimal_3
+// jabstract BasicVelocityInterface setVelocity_3
+// jabstract BasicVelocityInterface addVelocity_3
+// jabstract BasicVelocityInterface addVelocityi_3
+var BasicVelocityInterface__sinit: Integer = 0;
+function BasicVelocityInterface__clinit: Integer;
+begin
+  Result := 0;
+  if (BasicVelocityInterface__sinit <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  BasicVelocityInterface__sinit := 1;
+  Result := 0;
+end;
+

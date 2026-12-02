@@ -1,0 +1,153 @@
+// jpackage org.allbinary.game.ag.ai
+// jclass ScrollOverImmediateAI extends BasicAI
+var ScrollOverImmediateAI__sinit: Integer = 0;
+function ScrollOverImmediateAI__clinit: Integer;
+begin
+  Result := 0;
+  if (ScrollOverImmediateAI__sinit <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  ScrollOverImmediateAI__sinit := 1;
+  BasicAI__clinit();
+  Result := 0;
+end;
+function ScrollOverImmediateAI__initFields(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := 0;
+end;
+function ScrollOverImmediateAI__init_2(this: Integer; p_ownerLayerInterface: Integer; p_gameInput: Integer): Integer;
+var
+  l_ownerLayerInterface: Integer;
+  l_gameInput: Integer;
+begin
+  Result := 0;
+  l_ownerLayerInterface := p_ownerLayerInterface;
+  l_gameInput := p_gameInput;
+  BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  ScrollOverImmediateAI__initFields(this);
+  Result := 0;
+end;
+function ScrollOverImmediateAI__new_2(p_ownerLayerInterface: Integer; p_gameInput: Integer): Integer;
+var
+  this: Integer;
+begin
+  Result := 0;
+  ScrollOverImmediateAI__clinit();
+  this := jnew(jcid_ScrollOverImmediateAI, jsize_ScrollOverImmediateAI);
+  ScrollOverImmediateAI__init_2(this, p_ownerLayerInterface, p_gameInput);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := this;
+end;
+function ScrollOverImmediateAI__m_processAI_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+var
+  l_allBinaryLayerManager: Integer;
+  l_ownerLayerInterface: Integer;
+  l_x: Integer;
+  l_y: Integer;
+  l_x2: Integer;
+  l_y2: Integer;
+  l_width: Integer;
+  l_height: Integer;
+  l_displayInfo: Integer;
+begin
+  Result := 0;
+  l_allBinaryLayerManager := p_allBinaryLayerManager;
+  l_ownerLayerInterface := jm_getOwnerLayerInterface_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_x := jm_getXP_0(l_ownerLayerInterface);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_y := jm_getYP_0(l_ownerLayerInterface);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_x2 := jm_getX2_0(l_ownerLayerInterface);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_y2 := jm_getY2_0(l_ownerLayerInterface);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_width := jm_getWidth_0(l_ownerLayerInterface);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_height := jm_getHeight_0(l_ownerLayerInterface);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_displayInfo := DisplayInfoSingleton__s_getInstance_0();
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  if (l_x2 > jm_getLastWidth_0(l_displayInfo)) then
+  begin
+    jm_setPosition_3__hIII(l_ownerLayerInterface, 0, l_y, jm_getZP_0(l_ownerLayerInterface));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  if (l_y2 > jm_getLastHeight_0(l_displayInfo)) then
+  begin
+    jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, 0, jm_getZP_0(l_ownerLayerInterface));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  if (l_x < 0) then
+  begin
+    jm_setPosition_3__hIII(l_ownerLayerInterface, (jm_getLastWidth_0(l_displayInfo) - l_width), l_y, jm_getZP_0(l_ownerLayerInterface));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  if (l_y < 0) then
+  begin
+    jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, (jm_getLastHeight_0(l_displayInfo) - l_height), jm_getZP_0(l_ownerLayerInterface));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  Result := 0;
+end;
+

@@ -1,0 +1,88 @@
+// jpackage org.allbinary.media.image
+// jclass ImageRotationUtil extends Object
+// jfield ImageRotationUtil anchor
+var ImageRotationUtil__sinit: Integer = 0;
+var ImageRotationUtil__sv_instance: Integer = 0;
+function ImageRotationUtil__sget_instance: Integer;
+begin
+  Result := 0;
+  ImageRotationUtil__clinit();
+  Result := ImageRotationUtil__sv_instance;
+end;
+function ImageRotationUtil__sset_instance(v: Integer): Integer;
+begin
+  Result := 0;
+  ImageRotationUtil__clinit();
+  ImageRotationUtil__sv_instance := v;
+  Result := v;
+end;
+function ImageRotationUtil__clinit: Integer;
+begin
+  Result := 0;
+  if (ImageRotationUtil__sinit <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  ImageRotationUtil__sinit := 1;
+  Object__clinit();
+  ImageRotationUtil__sv_instance := ImageRotationUtil__new_0();
+  Result := 0;
+end;
+function ImageRotationUtil__initFields(this: Integer): Integer;
+begin
+  Result := 0;
+  ImageRotationUtil__uset_anchor(this, Anchor__sget_TOP_LEFT());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function ImageRotationUtil__s_getInstance_0: Integer;
+begin
+  Result := 0;
+  ImageRotationUtil__clinit();
+  Result := ImageRotationUtil__sget_instance();
+  Exit;
+end;
+function ImageRotationUtil__init_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Object__init_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  ImageRotationUtil__initFields(this);
+  Result := 0;
+end;
+function ImageRotationUtil__new_0: Integer;
+var
+  this: Integer;
+begin
+  Result := 0;
+  ImageRotationUtil__clinit();
+  this := jnew(jcid_ImageRotationUtil, jsize_ImageRotationUtil);
+  ImageRotationUtil__init_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := this;
+end;
+function ImageRotationUtil__m_createRotatedImage_2__pOI(this: Integer; p_originalImage: Integer; p_rotationInDegrees: Integer): Integer;
+var
+  l_originalImage: Integer;
+  l_rotationInDegrees: Integer;
+begin
+  Result := 0;
+  l_originalImage := p_originalImage;
+  l_rotationInDegrees := p_rotationInDegrees;
+  Result := l_originalImage;
+  Exit;
+end;
+
