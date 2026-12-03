@@ -9,6 +9,7 @@
 # XD Pascal allows 2000 identifiers in a compilation, fewer than a program has, so the generator also writes the program as
 # check programs allbinary_xd_<artifact>_<n>.pas (every function in one of them, with empty declarations of the functions
 # of other check programs it calls) and each is compiled. xdpw always writes a 32 bit exe: it is not run and is removed.
+# Then the whole program is compiled by xdpw_ab and run: it runs every static initializer (Tier 3, see below).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -105,7 +106,7 @@ trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
 prefix="allbinary_xd_$(echo "$artifact" | sed 's/[^A-Za-z0-9_]/_/g')"
-generated="$(java "$generator" . jprogram.pas "-chunks=$prefix")" || { echo "$generated"; exit 1; }
+generated="$(java "$generator" . jprogram.pas "-chunks=$prefix" -clinits)" || { echo "$generated"; exit 1; }
 echo "$generated"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^// j(class|interface) [A-Za-z0-9_]+" -r --include='*.pas' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
@@ -143,6 +144,38 @@ fi
 # could not read: the module fails, so the dependency is added or the converter is fixed
 stubbed="$(echo "$generated" | grep -c -E '^XdPascal (missing class|unresolved|duplicate|translation failed):')"
 errors=$((errors + stubbed))
+
+# Tier 3: the static initializers run. jprogram.pas (the whole program; its main block runs every static initializer,
+# reports one that leaves an exception and resets it, then prints "XD Pascal static initializers run: N (K left an
+# exception)") is more than the 2000 identifiers of the stock compiler, so it is compiled by xdpw_ab beside it (the XD Pascal
+# 0.12 source with larger tables and a hashed identifier search; it writes the same exe for a program both compile) and run.
+# A compile error, a run that fails or does not finish, or a missing count line fails the module.
+run_compiler="${XDPASCAL_RUN_COMPILER:-$(dirname "$compiler")/xdpw_ab.exe}"
+if [ "$errors" = "0" ]; then
+    output="$("$run_compiler" jprogram.pas 2>&1)"
+    status=$?
+    if [ "$status" != "0" ] || echo "$output" | grep -q -E ' Error: ' || [ ! -f jprogram.exe ]; then
+        echo "$output" | grep -E 'Error' | head -5
+        echo "XD Pascal run program compile failed (xdpw_ab exit $status)"
+        cp jprogram.pas "$object_dir/"
+        errors=$((errors + 1))
+    else
+        # WriteLn writes CR LF; pipefail keeps the exit code of the run
+        run_output="$(timeout "${XDPASCAL_RUN_TIMEOUT:-120}" ./jprogram.exe 2>&1 | tr -d '\r')"
+        status=$?
+        rm -f jprogram.exe
+        echo "$run_output" | grep -E '^XD Pascal static initializer .* left exception '
+        echo "$run_output" | grep -v -E '^XD Pascal static initializer' | head -20
+        count="$(echo "$run_output" | grep -E '^XD Pascal static initializers run: [0-9]+ \([0-9]+ left an exception\)$')"
+        if [ "$status" != "0" ] || [ -z "$count" ]; then
+            echo "XD Pascal run exit $status$([ -z "$count" ] && echo ', no static initializer count line')"
+            errors=$((errors + 1))
+        else
+            echo "$count"
+        fi
+    fi
+fi
+rm -f jprogram.exe
 if [ "$errors" = "0" ]; then
     echo "XD Pascal compiled: $artifact"
     exit 0
