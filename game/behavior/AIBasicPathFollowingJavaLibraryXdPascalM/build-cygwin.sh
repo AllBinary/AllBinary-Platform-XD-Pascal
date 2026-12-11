@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
-# Compiles the XD Pascal files the XD Pascal converter generated with xdpw (XD Pascal 0.12). The XD Pascal files are the
+# Own converter and runtime (2026-12): the XD Pascal files now come from the XD Pascal converter's own XSL (converter/xdpascal),
+# not from the Goose output translated as said below, and the runtime class files in workxdpascal J2SEForXdPascalLibraryXdPascalM are
+# XD Pascal source (the Goose route that first made them is retired: planned_language_build/xdpascal/retired_goose_route).
+# Compiles the XD Pascal files the XD Pascal converter generated with xdpw (XD Pascal 0.12). The XD Pascal files were once the
 # Goose converter's output translated to XD Pascal, so a project is one program like Goose: the hand written runtime, the
 # XD Pascal sources of the dependencies (META-INF/xdpascal/src of their jars) and this project are copied to one tree and
 # XdPascalProgramGenerator writes jprogram.pas (class ids, globals, forward declarations, the runtime, every file, method
@@ -105,11 +108,20 @@ short_tree="$(mktemp -d /tmp/xdpXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-prefix="allbinary_xd_$(echo "$artifact" | sed 's/[^A-Za-z0-9_]/_/g')"
-generated="$(java "$generator" . jprogram.pas "-chunks=$prefix" -clinits)" || { echo "$generated"; exit 1; }
+prefix="allbinary_xd_${artifact//[^A-Za-z0-9_]/_}"
+# XD Pascal integration s1: java's CR LF (the poms' cygwin bash keeps the CR in $(...)) is removed before any compare
+generated="$(java "$generator" . jprogram.pas "-chunks=$prefix" -clinits | tr -d '\r')" || { echo "$generated"; exit 1; }
 echo "$generated"
+# The generator's number of static initializers the run calls and its random key for this program
+to_run="$(echo "$generated" | grep -E '^XD Pascal static initializers to run: [0-9]+ key [0-9a-fx]+$' | tail -1)"
+expected_n=""
+expected_key=""
+if [[ "$to_run" =~ ^XD\ Pascal\ static\ initializers\ to\ run:\ ([0-9]+)\ key\ ([0-9a-fx]+)$ ]]; then
+    expected_n="${BASH_REMATCH[1]}"
+    expected_key="${BASH_REMATCH[2]}"
+fi
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^// j(class|interface) [A-Za-z0-9_]+" -r --include='*.pas' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E "^// j(class|interface) [A-Za-z0-9_]+" -r --include='*.pas' . | grep -o -E '[A-Za-z0-9_]+$' | sort -u > "$object_dir/defined.txt"
 cp jprogram.pas "$object_dir/"
 
 # xdpw <file>.pas: parse, check and generate the whole check program. It stops at the first error and prints
@@ -127,7 +139,8 @@ for program in "$prefix"_*.pas; do
         line="$(echo "$output" | grep -o -E '\(([0-9]+)\) Error' | head -1 | grep -o -E '[0-9]+')"
         if [ -n "$line" ]; then
             echo "XD Pascal error in $program line $line:"
-            sed -n "$((line > 3 ? line - 3 : 1)),$((line + 1))p" "$program"
+            first=$((line > 3 ? line - 3 : 1))
+            head -n $((line + 1)) "$program" | tail -n +"$first"
             cp "$program" "$object_dir/"
         fi
     else
@@ -150,6 +163,10 @@ errors=$((errors + stubbed))
 # exception)") is more than the 2000 identifiers of the stock compiler, so it is compiled by xdpw_ab beside it (the XD Pascal
 # 0.12 source with larger tables and a hashed identifier search; it writes the same exe for a program both compile) and run.
 # A compile error, a run that fails or does not finish, or a missing count line fails the module.
+# XD Pascal integration s1 (2026-12-11, newt1): the check standard of C3/Teal/PocketLang: the generator prints "XD Pascal
+# static initializers to run: N key K" (K random per program), the program ends with "XD Pascal run key: K" and "XD Pascal
+# static initializers run: N (L left an exception)"; only Java throwables are report-and-continue (L == the reports), a
+# crash, Halt/System.exit (any status) inside an initializer, a timeout or other last lines fail. No sed.
 run_compiler="${XDPASCAL_RUN_COMPILER:-$(dirname "$compiler")/xdpw_ab.exe}"
 if [ "$errors" = "0" ]; then
     output="$("$run_compiler" jprogram.pas 2>&1)"
@@ -164,11 +181,26 @@ if [ "$errors" = "0" ]; then
         run_output="$(timeout "${XDPASCAL_RUN_TIMEOUT:-120}" ./jprogram.exe 2>&1 | tr -d '\r')"
         status=$?
         rm -f jprogram.exe
+        # Every Java throwable an initializer left is reported (and the run goes on); other output: the first 20 lines
         echo "$run_output" | grep -E '^XD Pascal static initializer .* left exception '
-        echo "$run_output" | grep -v -E '^XD Pascal static initializer' | head -20
-        count="$(echo "$run_output" | grep -E '^XD Pascal static initializers run: [0-9]+ \([0-9]+ left an exception\)$')"
-        if [ "$status" != "0" ] || [ -z "$count" ]; then
-            echo "XD Pascal run exit $status$([ -z "$count" ] && echo ', no static initializer count line')"
+        echo "$run_output" | grep -v -E '^XD Pascal static initializer|^XD Pascal run key: ' | head -20
+        reports="$(echo "$run_output" | grep -c -E '^XD Pascal static initializer .* left exception ')"
+        # XD Pascal integration s1 (PocketLang/V/Lobster precedent): the LAST TWO non-empty lines must be exactly the key
+        # line and the count line with the generator's key and N, and the count of left exceptions must equal the reports.
+        # A count line printed by the program itself (then exit 0, System.exit in an initializer) does not pass.
+        last_two="$(echo "$run_output" | grep -v -E '^[[:space:]]*$' | tail -2)"
+        key_line="$(echo "$last_two" | head -1)"
+        count="$(echo "$last_two" | tail -1)"
+        if [ -z "$expected_n" ]; then
+            echo "XD Pascal check: the generator printed no 'XD Pascal static initializers to run: N key K' line"
+            errors=$((errors + 1))
+        elif [ "$status" != "0" ]; then
+            echo "XD Pascal run exit $status (last line: $count)"
+            errors=$((errors + 1))
+        elif [ "$key_line" != "XD Pascal run key: $expected_key" ] || [ "$count" != "XD Pascal static initializers run: $expected_n ($reports left an exception)" ]; then
+            echo "XD Pascal check: the last two lines are not 'XD Pascal run key: $expected_key' and 'XD Pascal static initializers run: $expected_n ($reports left an exception)'"
+            echo "  got: $key_line"
+            echo "  got: $count"
             errors=$((errors + 1))
         else
             echo "$count"

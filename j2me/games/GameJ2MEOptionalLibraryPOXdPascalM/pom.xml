@@ -63,7 +63,7 @@
         <module>../../../../workxdpascal/j2me/media/graphics/FormJSEJavaLibraryXdPascalM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryXdPascalM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryXdPascalM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryXdPascalM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryXdPascalM</module>-->
 
