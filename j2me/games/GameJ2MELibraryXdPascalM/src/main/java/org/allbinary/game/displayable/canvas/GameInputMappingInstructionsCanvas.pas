@@ -170,7 +170,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCommandListener_1__hO(this, l_cmdListener);
+  jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -186,13 +186,13 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_process_1__hO(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this), l_graphics);
+  jm_paint_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -228,7 +228,7 @@ begin
     Result := 0;
     Exit;
   end;
-  GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+  GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

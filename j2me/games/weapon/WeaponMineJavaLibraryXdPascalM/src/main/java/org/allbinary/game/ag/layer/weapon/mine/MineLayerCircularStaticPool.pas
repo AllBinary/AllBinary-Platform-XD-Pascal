@@ -72,7 +72,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_initAllBinaryLayerCircularPool_2__hOI(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(l_viewPositionFactoryInterface), 20);
+  jm_initAllBinaryLayerCircularPool_2__hOI__xMineLayerFactory_int(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(l_viewPositionFactoryInterface), 20);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -83,7 +83,7 @@ var
 begin
   Result := 0;
   l_playerListener := p_playerListener;
-  jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+  jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -97,7 +97,7 @@ var
 begin
   Result := 0;
   l_playerListener := p_playerListener;
-  jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+  jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
   if (jexc <> 0) then
   begin
     Result := 0;

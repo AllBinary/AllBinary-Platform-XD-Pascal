@@ -50,7 +50,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hO(this, l_basicColor);
+  jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -275,7 +275,7 @@ var
 begin
   Result := 0;
   l_basicColor := p_basicColor;
-  RotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+  RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;

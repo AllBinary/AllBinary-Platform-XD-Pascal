@@ -158,7 +158,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_fireEvent_1__hO(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent);
+  jm_fireEvent_1__hO__xGameNotificationEvent(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent);
   if (jexc <> 0) then
   begin
     Result := 0;

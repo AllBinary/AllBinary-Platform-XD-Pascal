@@ -68,7 +68,7 @@ begin
     begin
       Break;
     end;
-    jm_paint_1__hO(jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index), l_graphics);
+    jm_paint_1__hO__xGraphics(jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index), l_graphics);
     if (jexc <> 0) then
     begin
       Break;
@@ -106,7 +106,7 @@ begin
     begin
       Break;
     end;
-    jm_paintThreed_1__hO(l_paintableInterface, l_graphics);
+    jm_paintThreed_1__hO__xGraphics(l_paintableInterface, l_graphics);
     if (jexc <> 0) then
     begin
       Break;

@@ -95,7 +95,7 @@ var
 begin
   Result := 0;
   l_touchButtonInput := p_touchButtonInput;
-  Result := jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+  Result := jm_remove_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
   Exit;
 end;
 function CurrentlyPressedTouchButtonSingleton__m_get_1__pI(this: Integer; p_index: Integer): Integer;
@@ -113,7 +113,7 @@ var
 begin
   Result := 0;
   l_touchButtonInput := p_touchButtonInput;
-  Result := jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+  Result := jm_contains_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
   Exit;
 end;
 function CurrentlyPressedTouchButtonSingleton__m_add_1__pO(this: Integer; p_touchButtonInput: Integer): Integer;
@@ -122,7 +122,7 @@ var
 begin
   Result := 0;
   l_touchButtonInput := p_touchButtonInput;
-  jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+  jm_add_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
   if (jexc <> 0) then
   begin
     Result := 0;

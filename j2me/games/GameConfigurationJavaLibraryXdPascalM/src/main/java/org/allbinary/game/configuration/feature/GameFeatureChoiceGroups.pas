@@ -110,7 +110,7 @@ begin
   Result := 0;
   l_name := p_name;
   l_list := p_list;
-  jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list);
+  jm_put_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list);
   if (jexc <> 0) then
   begin
     Result := 0;

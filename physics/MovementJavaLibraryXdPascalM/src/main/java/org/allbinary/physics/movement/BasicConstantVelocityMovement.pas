@@ -46,7 +46,7 @@ begin
     Exit;
   end;
   BasicConstantVelocityMovement__initFields(this);
-  jm_setSpeedBasicDecimal_1__hO(this, l_basicDecimal);
+  jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(this, l_basicDecimal);
   if (jexc <> 0) then
   begin
     Result := 0;

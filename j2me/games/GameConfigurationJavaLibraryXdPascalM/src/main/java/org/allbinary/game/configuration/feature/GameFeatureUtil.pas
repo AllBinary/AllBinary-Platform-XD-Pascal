@@ -218,9 +218,9 @@ begin
     begin
       Break;
     end;
-    if (jm_isDefault_1__hO(l_features, l_gameFeature) <> 0) then
+    if (jm_isDefault_1__hO__xFeature(l_features, l_gameFeature) <> 0) then
     begin
-      jm_add_1__hO(l_features, l_gameFeature);
+      jm_add_1__hO__xFeature(l_features, l_gameFeature);
       if (jexc <> 0) then
       begin
         Break;
@@ -233,7 +233,7 @@ begin
     end
     else
     begin
-      jm_remove_1__hO(l_features, l_gameFeature);
+      jm_remove_1__hO__xFeature(l_features, l_gameFeature);
       if (jexc <> 0) then
       begin
         Break;
@@ -373,17 +373,17 @@ begin
     begin
       Break;
     end;
-    if ((l_isSelected = 0) and (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0)) then
+    if ((l_isSelected = 0) and (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0)) then
     begin
-      jm_remove_1__hO(l_features, l_gameFeature);
+      jm_remove_1__hO__xFeature(l_features, l_gameFeature);
       if (jexc <> 0) then
       begin
         Break;
       end;
     end
-    else if ((l_isSelected <> 0) and (jm_isFeature_1__hO(l_features, l_gameFeature) = 0)) then
+    else if ((l_isSelected <> 0) and (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) = 0)) then
     begin
-      jm_add_1__hO(l_features, l_gameFeature);
+      jm_add_1__hO__xFeature(l_features, l_gameFeature);
       if (jexc <> 0) then
       begin
         Break;
@@ -536,9 +536,9 @@ begin
     Exit;
   end;
   l_name := 0;
-  while (jm_hasMoreElements_1__hO(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration) <> 0) do
+  while (jm_hasMoreElements_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration) <> 0) do
   begin
-    l_name := jm_nextElement_1__hO(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration);
+    l_name := jm_nextElement_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration);
     if (jexc <> 0) then
     begin
       Break;
@@ -589,7 +589,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_objectArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+  l_objectArray := jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -616,12 +616,12 @@ begin
     begin
       Break;
     end;
-    l_basicArrayList := jm_get_1__hO(l_hashtable, l_anyType);
+    l_basicArrayList := jm_get_1__hO__xAny(l_hashtable, l_anyType);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_updateExclusiveList_2__hOO(this, l_gameFeature, l_basicArrayList);
+    jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList(this, l_gameFeature, l_basicArrayList);
     if (jexc <> 0) then
     begin
       Break;
@@ -647,7 +647,7 @@ begin
   Result := 0;
   l_gameFeature := p_gameFeature;
   l_list := p_list;
-  if (jm_contains_1__hO(l_list, l_gameFeature) <> 0) then
+  if (jm_contains_1__hO__xFeature(l_list, l_gameFeature) <> 0) then
   begin
     l_features := Features__s_getInstance_0();
     if (jexc <> 0) then
@@ -655,7 +655,7 @@ begin
       Result := 0;
       Exit;
     end;
-    l_addIndex := jm_indexOf_1__hO(l_list, l_gameFeature);
+    l_addIndex := jm_indexOf_1__hO__xFeature(l_list, l_gameFeature);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -682,7 +682,7 @@ begin
       end;
       if (l_addIndex <> l_index) then
       begin
-        jm_remove_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
+        jm_remove_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
         if (jexc <> 0) then
         begin
           Break;
@@ -690,7 +690,7 @@ begin
       end
       else
       begin
-        jm_add_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
+        jm_add_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
         if (jexc <> 0) then
         begin
           Break;

@@ -127,7 +127,7 @@ begin
       end;
       if (l_list <> jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this))) then
       begin
-        Result := jm_duplicate_2__hOO(this, l_list, l_layer);
+        Result := jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer(this, l_list, l_layer);
         Exit;
       end;
     end;
@@ -195,7 +195,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
+    jm_add_1__hO__xRelativeLayerRelationship(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
     if (jexc <> 0) then
     begin
       Break;

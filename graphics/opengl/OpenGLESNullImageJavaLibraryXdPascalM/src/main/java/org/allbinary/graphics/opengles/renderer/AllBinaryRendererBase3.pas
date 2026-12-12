@@ -67,7 +67,7 @@ begin
     end;
     if (l_openGLESImage <> 0) then
     begin
-      jm_set_1__hO(l_openGLESImage, l_gl);
+      jm_set_1__hO__xGL10(l_openGLESImage, l_gl);
       if (jexc <> 0) then
       begin
         Break;
@@ -87,7 +87,7 @@ var
 begin
   Result := 0;
   l_image := p_image;
-  jm_add_1__hO(AllBinaryRendererBase3__uget_list(this), l_image);
+  jm_add_1__hO__xImage(AllBinaryRendererBase3__uget_list(this), l_image);
   if (jexc <> 0) then
   begin
     Result := 0;

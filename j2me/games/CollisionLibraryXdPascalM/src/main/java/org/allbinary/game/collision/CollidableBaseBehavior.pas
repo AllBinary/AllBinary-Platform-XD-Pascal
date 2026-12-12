@@ -127,7 +127,7 @@ begin
   Result := 0;
   l_ownerLayer := p_ownerLayer;
   l_collisionLayer := p_collisionLayer;
-  Result := jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer);
+  Result := jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer);
   Exit;
 end;
 function CollidableBaseBehavior__m_isCollisionInterface_2__pOO(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
@@ -138,7 +138,7 @@ begin
   Result := 0;
   l_ownerLayer := p_ownerLayer;
   l_collidableInterfaceCompositeInterface := p_collidableInterfaceCompositeInterface;
-  Result := jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
+  Result := jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
   Exit;
 end;
 function CollidableBaseBehavior__m_collideInterface_2__pOO(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;

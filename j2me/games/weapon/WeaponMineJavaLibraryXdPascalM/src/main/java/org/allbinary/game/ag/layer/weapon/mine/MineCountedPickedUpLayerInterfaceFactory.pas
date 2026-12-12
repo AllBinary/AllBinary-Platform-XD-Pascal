@@ -119,13 +119,13 @@ begin
   l_x := p_x;
   l_y := p_y;
   l_z := p_z;
-  l_sourceLayerInterface := jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 0));
+  l_sourceLayerInterface := jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 0));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_angle := jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 1));
+  l_angle := jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 1));
   if (jexc <> 0) then
   begin
     Result := 0;

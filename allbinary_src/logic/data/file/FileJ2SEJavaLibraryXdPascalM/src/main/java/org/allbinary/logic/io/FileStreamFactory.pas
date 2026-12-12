@@ -92,13 +92,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+  l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Result := AbFileInputStream__s_createFromAbFile_1__hO(l_file);
+  Result := AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
   Exit;
 end;
 function FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this: Integer; p_path: Integer; p_fileName: Integer): Integer;
@@ -117,7 +117,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+  l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -138,7 +138,7 @@ begin
       Exit;
     end;
   end;
-  Result := AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+  Result := AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
   Exit;
 end;
 function FileStreamFactory__m_delete_2__pSS(this: Integer; p_path: Integer; p_fileName: Integer): Integer;
@@ -157,7 +157,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+  l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
   if (jexc <> 0) then
   begin
     Result := 0;

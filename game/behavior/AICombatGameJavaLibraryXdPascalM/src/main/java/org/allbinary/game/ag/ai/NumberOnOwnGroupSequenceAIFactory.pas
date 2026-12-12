@@ -97,7 +97,7 @@ begin
     begin
       Break;
     end;
-    l_integerCanBeNull := jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index));
+    l_integerCanBeNull := jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index));
     if (jexc <> 0) then
     begin
       Break;
@@ -106,7 +106,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(l_list, l_integerCanBeNull);
+    jm_add_1__hO__xAny(l_list, l_integerCanBeNull);
     if (jexc <> 0) then
     begin
       Break;

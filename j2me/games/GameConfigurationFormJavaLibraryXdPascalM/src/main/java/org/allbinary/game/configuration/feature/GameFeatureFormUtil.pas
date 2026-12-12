@@ -92,7 +92,7 @@ var
   l_GET_CHOICE_GROUP: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N80676: Boolean;
+  jfirst_N81046: Boolean;
   l_gameFeature: Integer;
 begin
   Result := 0;
@@ -111,7 +111,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_list := jm_get_1__hO(l_hashtable, l_name);
+  l_list := jm_get_1__hO__xAny(l_hashtable, l_name);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -132,14 +132,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N80676 := True;
+  jfirst_N81046 := True;
   while True do
   begin
-    if (not jfirst_N80676) then
+    if (not jfirst_N81046) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80676 := False;
+    jfirst_N81046 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -164,7 +164,7 @@ begin
     begin
       Break;
     end;
-    if (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0) then
+    if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0) then
     begin
       jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_index, 1);
       if (jexc <> 0) then
@@ -193,7 +193,7 @@ var
   l_objectArray: Integer;
   l_name: Integer;
   l_index: Integer;
-  jfirst_N81493: Boolean;
+  jfirst_N81863: Boolean;
 begin
   Result := 0;
   l_form := p_form;
@@ -213,7 +213,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_objectArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+  l_objectArray := jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -221,14 +221,14 @@ begin
   end;
   l_name := 0;
   l_index := 0;
-  jfirst_N81493 := True;
+  jfirst_N81863 := True;
   while True do
   begin
-    if (not jfirst_N81493) then
+    if (not jfirst_N81863) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81493 := False;
+    jfirst_N81863 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -248,7 +248,7 @@ begin
     begin
       Break;
     end;
-    jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI(this, l_hashtable, l_name, l_option));
+    jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(this, l_hashtable, l_name, l_option));
     if (jexc <> 0) then
     begin
       Break;
@@ -266,7 +266,7 @@ var
   l_form: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N81983: Boolean;
+  jfirst_N82353: Boolean;
   l_item: Integer;
 begin
   Result := 0;
@@ -278,14 +278,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N81983 := True;
+  jfirst_N82353 := True;
   while True do
   begin
-    if (not jfirst_N81983) then
+    if (not jfirst_N82353) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81983 := False;
+    jfirst_N82353 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -297,7 +297,7 @@ begin
     end;
     if jisa(jclass(l_item), jcid_GameConfigurationGauge) then
     begin
-      jm_setDefault_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item);
+      jm_setDefault_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), l_item);
       if (jexc <> 0) then
       begin
         Break;
@@ -305,7 +305,7 @@ begin
     end
     else if jisa(jclass(l_item), jcid_ChoiceGroup) then
     begin
-      jm_setDefault_1__hO(GameFeatureUtil__s_getInstance_0(), l_item);
+      jm_setDefault_1__hO__xChoiceGroup(GameFeatureUtil__s_getInstance_0(), l_item);
       if (jexc <> 0) then
       begin
         Break;

@@ -115,7 +115,7 @@ begin
     begin
       Break;
     end;
-    l_framePoints := jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList);
+    l_framePoints := jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList);
     if (jexc <> 0) then
     begin
       Break;
@@ -203,7 +203,7 @@ begin
     begin
       Break;
     end;
-    l_framePoints := jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList);
+    l_framePoints := jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList);
     if (jexc <> 0) then
     begin
       Break;

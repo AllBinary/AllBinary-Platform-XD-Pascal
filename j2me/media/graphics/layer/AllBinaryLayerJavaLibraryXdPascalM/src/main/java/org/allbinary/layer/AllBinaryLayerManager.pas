@@ -126,15 +126,15 @@ var
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
-  if (jm_contains_1__hO(this, l_layerInterface) = 0) then
+  if (jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface) = 0) then
   begin
-    jm_appendProcessors_1__hO(this, l_layerInterface);
+    jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    LayerManager__m_append_1__hO(this, l_layerInterface);
+    LayerManager__m_append_1__hO__xAllBinaryLayer(this, l_layerInterface);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -151,15 +151,15 @@ begin
   Result := 0;
   l_layerInterface := p_layerInterface;
   l_index := p_index;
-  if (jm_contains_1__hO(this, l_layerInterface) = 0) then
+  if (jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface) = 0) then
   begin
-    jm_appendProcessors_1__hO(this, l_layerInterface);
+    jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    LayerManager__m_appendAt_2__hOI(this, l_layerInterface, l_index);
+    LayerManager__m_appendAt_2__hOI__xAllBinaryLayer_int(this, l_layerInterface, l_index);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -177,7 +177,7 @@ var
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
-  jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface);
+  jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -205,9 +205,9 @@ begin
     begin
       Break;
     end;
-    if (jm_isProcessorLayer_1__hO(l_layerProcessorInterface, l_layerInterface) <> 0) then
+    if (jm_isProcessorLayer_1__hO__xAllBinaryLayer(l_layerProcessorInterface, l_layerInterface) <> 0) then
     begin
-      jm_append_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
+      jm_append_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
       if (jexc <> 0) then
       begin
         Break;
@@ -230,7 +230,7 @@ var
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
-  jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface);
+  jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -258,7 +258,7 @@ begin
     begin
       Break;
     end;
-    jm_remove_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
+    jm_remove_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -269,7 +269,7 @@ begin
     Result := 0;
     Exit;
   end;
-  LayerManager__m_remove_1__hO(this, l_layerInterface);
+  LayerManager__m_remove_1__hO__xAllBinaryLayer(this, l_layerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;

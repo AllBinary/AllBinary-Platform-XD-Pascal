@@ -179,7 +179,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setSpeed_1__hO(this, BasicDecimal__new_1(l_speed));
+  jm_setSpeed_1__hO__xBasicDecimal(this, BasicDecimal__new_1(l_speed));
   if (jexc <> 0) then
   begin
     Result := 0;

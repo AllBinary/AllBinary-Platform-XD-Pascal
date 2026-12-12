@@ -113,7 +113,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_getTokensFromString_2__hSO(l_tokenizer, l_string, l_list);
+  jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer, l_string, l_list);
   if (jexc <> 0) then
   begin
     Result := 0;

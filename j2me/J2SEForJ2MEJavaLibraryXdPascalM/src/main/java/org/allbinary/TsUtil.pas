@@ -177,7 +177,7 @@ begin
   Result := 0;
   l_anyType := p_anyType;
   l_object2 := p_object2;
-  Result := jm_equals_1__hO(l_anyType, l_object2);
+  Result := jm_equals_1__hO__xAny(l_anyType, l_object2);
   Exit;
 end;
 function TsUtil__m_getClassClassLoader_1__pO(this: Integer; p_anyType: Integer): Integer;

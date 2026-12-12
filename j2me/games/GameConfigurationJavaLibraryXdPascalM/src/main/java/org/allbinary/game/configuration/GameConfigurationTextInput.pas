@@ -141,7 +141,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_gameConfigurationTextInput := jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), l_anyType);
+  l_gameConfigurationTextInput := jm_get_1__hO__xAny(GameConfigurationTextInput__sget_hashtable(), l_anyType);
   if (jexc <> 0) then
   begin
     Result := 0;

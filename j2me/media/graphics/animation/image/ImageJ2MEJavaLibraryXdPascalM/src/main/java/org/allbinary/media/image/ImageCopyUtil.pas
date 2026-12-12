@@ -116,7 +116,7 @@ var
 begin
   Result := 0;
   l_originalImage := p_originalImage;
-  Result := jm_createImage_1__hO(this, l_originalImage);
+  Result := jm_createImage_1__hO__xImage(this, l_originalImage);
   Exit;
 end;
 function ImageCopyUtil__m_createImage_1__pO(this: Integer; p_originalImage: Integer): Integer;
@@ -145,7 +145,7 @@ begin
   end;
   if (jm_isMutable_0(l_image) <> 0) then
   begin
-    jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this));
+    jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -241,7 +241,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this));
+    jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this));
     if (jexc <> 0) then
     begin
       Result := 0;

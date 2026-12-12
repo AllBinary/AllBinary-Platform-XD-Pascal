@@ -103,7 +103,7 @@ var
 begin
   Result := 0;
   l_thread := p_thread;
-  if (jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), l_thread) <> 0) then
+  if (jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), l_thread) <> 0) then
   begin
     jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this), jr_str(jls_039b53b99e655714), this, ThreadUtil__uget_JOIN(this));
     if (jexc <> 0) then

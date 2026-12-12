@@ -80,9 +80,9 @@ var
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
-  if (jm_contains_1__hO(ViewPositionEventHandler__uget_list(this), l_layerInterface) = 0) then
+  if (jm_contains_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface) = 0) then
   begin
-    jm_add_1__hO(ViewPositionEventHandler__uget_list(this), l_layerInterface);
+    jm_add_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -114,13 +114,13 @@ var
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
-  jm_remove_1__hO(ViewPositionEventHandler__uget_list(this), l_eventListenerInterface);
+  jm_remove_1__hO__xEventListenerInterface(ViewPositionEventHandler__uget_list(this), l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+  BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -155,7 +155,7 @@ begin
       begin
         Break;
       end;
-      jm_onChangeEvent_1__hO(l_layerInterface, l_eventObject);
+      jm_onChangeEvent_1__hO__xViewPositionEvent(l_layerInterface, l_eventObject);
       if (jexc <> 0) then
       begin
         Break;
@@ -182,7 +182,7 @@ begin
     Result := 0;
     Exit;
   end;
-  BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+  BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -200,7 +200,7 @@ begin
   l_eventObject := p_eventObject;
   l_eventListenerInterface := p_eventListenerInterface;
   l_viewPositionEventListenerInterface := (l_eventListenerInterface);
-  jm_onChangeEvent_1__hO(l_viewPositionEventListenerInterface, l_eventObject);
+  jm_onChangeEvent_1__hO__xViewPositionEvent(l_viewPositionEventListenerInterface, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;

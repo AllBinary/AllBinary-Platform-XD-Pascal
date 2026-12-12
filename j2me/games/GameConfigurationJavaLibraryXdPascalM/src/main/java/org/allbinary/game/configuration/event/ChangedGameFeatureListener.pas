@@ -72,7 +72,7 @@ var
 begin
   Result := 0;
   l_gameConfiguration := p_gameConfiguration;
-  Result := jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration);
+  Result := jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration);
   Exit;
 end;
 

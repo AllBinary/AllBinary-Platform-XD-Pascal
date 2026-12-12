@@ -92,14 +92,14 @@ begin
   end;
   l_keyCanBeNull := 0;
   l_valueCanBeNull := 0;
-  while (jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration) <> 0) do
+  while (jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration) <> 0) do
   begin
-    l_keyCanBeNull := jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration);
+    l_keyCanBeNull := jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_valueCanBeNull := jm_get_1__hO(l_hashtable, l_keyCanBeNull);
+    l_valueCanBeNull := jm_get_1__hO__xAny(l_hashtable, l_keyCanBeNull);
     if (jexc <> 0) then
     begin
       Break;
@@ -109,7 +109,7 @@ begin
     end
     else
     begin
-      jm_put_2__hOO(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
+      jm_put_2__hOO__xAny_Any(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
       if (jexc <> 0) then
       begin
         Break;
@@ -147,12 +147,12 @@ begin
     Result := 0;
     Exit;
   end;
-  while (jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration) <> 0) do
+  while (jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration) <> 0) do
   begin
     jt_1 := l_objectArray;
     jt_0 := l_index;
     l_index := l_index + 1;
-    jr_aset(jt_1, jt_0, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+    jr_aset(jt_1, jt_0, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
     if (jexc <> 0) then
     begin
       Break;
@@ -186,9 +186,9 @@ begin
     Result := 0;
     Exit;
   end;
-  while (jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration) <> 0) do
+  while (jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration) <> 0) do
   begin
-    jm_add_1__hU(l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+    jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
     if (jexc <> 0) then
     begin
       Break;

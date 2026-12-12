@@ -92,7 +92,7 @@ begin
   l_weaponProperties := p_weaponProperties;
   l_scoreableInterface := p_scoreableInterface;
   l_relativeRelationship := p_relativeRelationship;
-  jm_init_4__hOOOO(BasicWeaponPartCircularPool__uget_basicWeaponPart(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship);
+  jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(BasicWeaponPartCircularPool__uget_basicWeaponPart(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship);
   if (jexc <> 0) then
   begin
     Result := 0;

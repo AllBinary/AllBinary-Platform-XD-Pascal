@@ -78,7 +78,7 @@ begin
   l_openGLESImage := p_openGLESImage;
   l_x := p_x;
   l_y := p_y;
-  jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y);
+  jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y);
   if (jexc <> 0) then
   begin
     Result := 0;

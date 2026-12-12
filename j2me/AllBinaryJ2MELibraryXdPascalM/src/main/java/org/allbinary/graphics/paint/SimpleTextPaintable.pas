@@ -129,7 +129,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_process_1__hO(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

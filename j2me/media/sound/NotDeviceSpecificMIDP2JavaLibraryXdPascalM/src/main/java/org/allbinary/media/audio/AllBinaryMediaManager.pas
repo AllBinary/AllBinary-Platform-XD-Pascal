@@ -174,7 +174,7 @@ begin
         Result := 0;
         Exit;
       end;
-      Result := jm_createPlayerFromInputStream_2__hOS(MIDPUtil__s_getInstance_0(), l_inputStream, jm_getName_0(jgetf_MIME_AUDIO_WAV(AudioContentTypeDataFactory__s_getInstance_0())));
+      Result := jm_createPlayerFromInputStream_2__hOS__xInputStream_String(MIDPUtil__s_getInstance_0(), l_inputStream, jm_getName_0(jgetf_MIME_AUDIO_WAV(AudioContentTypeDataFactory__s_getInstance_0())));
       Exit;
     end;
   end

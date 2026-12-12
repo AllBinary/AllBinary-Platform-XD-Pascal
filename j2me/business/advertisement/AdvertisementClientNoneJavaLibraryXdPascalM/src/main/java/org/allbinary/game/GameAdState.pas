@@ -68,7 +68,7 @@ var
 begin
   Result := 0;
   l_eventObject := p_eventObject;
-  GameAdStateBase__m_onEvent_1__hO(this, l_eventObject);
+  GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -56,7 +56,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_updateMeasurement_1__hO(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics);
+  jm_updateMeasurement_1__hO__xGraphics(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

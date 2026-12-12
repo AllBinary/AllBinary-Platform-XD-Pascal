@@ -169,7 +169,7 @@ var
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
-  UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface);
+  UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -188,7 +188,7 @@ begin
     begin
       Break;
     end;
-    jm_removeListenerSingleThreaded_1__hO(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+    jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -209,7 +209,7 @@ var
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
-  UpKeyEventHandlerBase__m_removeListener_1__hO(this, l_eventListenerInterface);
+  UpKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -228,7 +228,7 @@ begin
     begin
       Break;
     end;
-    jm_removeListener_1__hO(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+    jm_removeListener_1__hO__xEventListenerInterface(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
     if (jexc <> 0) then
     begin
       Break;

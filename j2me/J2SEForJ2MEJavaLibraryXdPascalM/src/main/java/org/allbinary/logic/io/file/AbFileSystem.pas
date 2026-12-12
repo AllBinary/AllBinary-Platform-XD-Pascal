@@ -153,7 +153,7 @@ var
   l_idFile: Integer;
   l_size: Integer;
   l_e: Integer;
-  jsave_N70595: Integer;
+  jsave_N70581: Integer;
 begin
   Result := 0;
   l_fileName := p_fileName;
@@ -195,9 +195,9 @@ begin
       Exit;
     end;
   end;
-  jsave_N70595 := jexc;
+  jsave_N70581 := jexc;
   jexc := 0;
-  jm_close_1__hO(this, l_closeable);
+  jm_close_1__hO__xAny(this, l_closeable);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -205,7 +205,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N70595;
+    jexc := jsave_N70581;
   end;
   if (jexc <> 0) then
   begin

@@ -98,7 +98,7 @@ var
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
-  Result := jm_contains_1__hO(LayerManager__uget_list(this), l_layerInterface);
+  Result := jm_contains_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface);
   Exit;
 end;
 function LayerManager__m_update_1__pO(this: Integer; p_layerInterface: Integer): Integer;
@@ -112,7 +112,7 @@ var
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
-  l_had := jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface);
+  l_had := jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -147,7 +147,7 @@ begin
       end;
       if (jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)) then
       begin
-        jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface);
+        jm_addAt_2__hIO__xint_AllBinaryLayer(LayerManager__uget_list(this), l_index, l_layerInterface);
         if (jexc <> 0) then
         begin
           Break;
@@ -161,7 +161,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface);
+    jm_add_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -207,7 +207,7 @@ begin
     end;
     if (jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)) then
     begin
-      jm_appendAt_2__hOI(this, l_layerInterface, l_index);
+      jm_appendAt_2__hOI__xAllBinaryLayer_int(this, l_layerInterface, l_index);
       if (jexc <> 0) then
       begin
         Break;
@@ -221,7 +221,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hO(this, l_layerInterface);
+  jm_append_1__hO__xAllBinaryLayer(this, l_layerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -235,13 +235,13 @@ var
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
-  jm_append_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface);
+  jm_append_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface);
+  jm_add_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -257,13 +257,13 @@ begin
   Result := 0;
   l_layerInterface := p_layerInterface;
   l_index := p_index;
-  jm_appendAt_2__hOI(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index);
+  jm_appendAt_2__hOI__xAllBinaryLayer_int(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface);
+  jm_addAt_2__hIO__xint_AllBinaryLayer(LayerManager__uget_list(this), l_index, l_layerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -278,13 +278,13 @@ var
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
-  jm_remove_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface);
+  jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_result := jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface);
+  l_result := jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -373,7 +373,7 @@ begin
     end;
     if ((l_comp <> 0) and (jm_isVisible_0(l_comp) <> 0)) then
     begin
-      jm_paint_1__hO(l_comp, l_g);
+      jm_paint_1__hO__xGraphics(l_comp, l_g);
       if (jexc <> 0) then
       begin
         Break;

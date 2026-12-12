@@ -100,7 +100,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0);
+  jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -139,7 +139,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0);
+  jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0);
   if (jexc <> 0) then
   begin
     Result := 0;

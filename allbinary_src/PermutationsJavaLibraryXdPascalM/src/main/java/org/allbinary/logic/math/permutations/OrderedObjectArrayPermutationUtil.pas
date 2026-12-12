@@ -178,7 +178,7 @@ var
   l_dataLength: Integer;
   l_temp: Integer;
   l_i: Integer;
-  jfirst_N68042: Boolean;
+  jfirst_N68028: Boolean;
 begin
   Result := 0;
   l_dataLength := p_dataLength;
@@ -186,14 +186,14 @@ begin
   if (l_dataLength > 1) then
   begin
     l_i := 1;
-    jfirst_N68042 := True;
+    jfirst_N68028 := True;
     while True do
     begin
-      if (not jfirst_N68042) then
+      if (not jfirst_N68028) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N68042 := False;
+      jfirst_N68028 := False;
       if (not (l_i <= l_dataLength)) then
       begin
         Break;
@@ -210,7 +210,7 @@ var
   l_visitor: Integer;
   l_iterations: Integer;
   l_count: Integer;
-  jfirst_N68332: Boolean;
+  jfirst_N68318: Boolean;
 begin
   Result := 0;
   l_data := p_data;
@@ -234,14 +234,14 @@ begin
     Exit;
   end;
   l_count := 0;
-  jfirst_N68332 := True;
+  jfirst_N68318 := True;
   while True do
   begin
-    if (not jfirst_N68332) then
+    if (not jfirst_N68318) then
     begin
       l_count := (l_count + 1);
     end;
-    jfirst_N68332 := False;
+    jfirst_N68318 := False;
     if (not (l_count < (l_iterations - 1))) then
     begin
       Break;
@@ -276,7 +276,7 @@ var
   l_TOTAL: Integer;
   l_data: Integer;
   l_i: Integer;
-  jfirst_N68684: Boolean;
+  jfirst_N68670: Boolean;
   l_permutationVisitor: Integer;
   l_ORIGINAL_DATA_LABEL: Integer;
 begin
@@ -291,14 +291,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N68684 := True;
+  jfirst_N68670 := True;
   while True do
   begin
-    if (not jfirst_N68684) then
+    if (not jfirst_N68670) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N68684 := False;
+    jfirst_N68670 := False;
     if (not (l_i < l_TOTAL)) then
     begin
       Break;

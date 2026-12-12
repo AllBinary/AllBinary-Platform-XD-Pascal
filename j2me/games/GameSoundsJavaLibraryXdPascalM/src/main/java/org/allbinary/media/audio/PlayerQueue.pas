@@ -86,9 +86,9 @@ begin
   l_sound := p_sound;
   while True do
   begin
-    if (jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound) = 0) then
+    if (jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound) = 0) then
     begin
-      jm_add_1__hO(PlayerQueue__uget_list(this), l_sound);
+      jm_add_1__hO__xSound(PlayerQueue__uget_list(this), l_sound);
       if (jexc <> 0) then
       begin
         Break;

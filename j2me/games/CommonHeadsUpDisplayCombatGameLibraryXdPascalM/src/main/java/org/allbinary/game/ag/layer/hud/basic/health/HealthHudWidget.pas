@@ -215,7 +215,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_process_1__hO(HealthHudWidget__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -236,7 +236,7 @@ begin
     end;
     if (jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this))) <> 0) then
     begin
-      jm_paintXY_3__hOII(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
+      jm_paintXY_3__hOII__xGraphics_int_int(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
       if (jexc <> 0) then
       begin
         Break;

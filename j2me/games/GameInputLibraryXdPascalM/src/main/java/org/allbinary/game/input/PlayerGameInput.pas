@@ -66,13 +66,13 @@ var
 begin
   Result := 0;
   l_gameKeyEvent := p_gameKeyEvent;
-  jm_add_1__hO(this, l_gameKeyEvent);
+  jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+  jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -86,7 +86,7 @@ var
 begin
   Result := 0;
   l_gameKeyEvent := p_gameKeyEvent;
-  jm_add_1__hO(this, l_gameKeyEvent);
+  jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -100,13 +100,13 @@ var
 begin
   Result := 0;
   l_gameKeyEvent := p_gameKeyEvent;
-  jm_add_1__hO(this, l_gameKeyEvent);
+  jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+  jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -134,7 +134,7 @@ var
 begin
   Result := 0;
   l_gameKeyEvent := p_gameKeyEvent;
-  jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+  jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
   if (jexc <> 0) then
   begin
     Result := 0;

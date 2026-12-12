@@ -168,7 +168,7 @@ begin
     begin
       Break;
     end;
-    l_key := GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+    l_key := GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -216,7 +216,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

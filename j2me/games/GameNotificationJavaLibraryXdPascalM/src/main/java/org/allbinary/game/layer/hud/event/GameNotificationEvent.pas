@@ -59,7 +59,7 @@ begin
     Exit;
   end;
   GameNotificationEvent__uset_seconds(this, l_seconds);
-  jm_setBasicColorP_1__hO(this, l_basicColor);
+  jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -75,13 +75,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_initCommands_1__hO(this, l_commandListener);
+  jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setItemStateListener_1__hO(this, GameFeatureItemStateListener__new_1(this));
+  jm_setItemStateListener_1__hO__xGameFeatureItemStateListener(this, GameFeatureItemStateListener__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -122,7 +122,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_save_1__hO(this, l_abeClientInformation);
+  jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -182,7 +182,7 @@ var
   l_gameConfigurationTextInput: Integer;
   l_textField: Integer;
   l_index: Integer;
-  jfirst_N82421: Boolean;
+  jfirst_N82791: Boolean;
 begin
   Result := 0;
   l_hashtable := GameConfigurationTextInput__s_getHashtable_0();
@@ -197,7 +197,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_objectArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+  l_objectArray := jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -206,19 +206,19 @@ begin
   l_gameConfigurationTextInput := 0;
   l_textField := 0;
   l_index := 0;
-  jfirst_N82421 := True;
+  jfirst_N82791 := True;
   while True do
   begin
-    if (not jfirst_N82421) then
+    if (not jfirst_N82791) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N82421 := False;
+    jfirst_N82791 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
-    l_gameConfigurationTextInput := jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index));
+    l_gameConfigurationTextInput := jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index));
     if (jexc <> 0) then
     begin
       Break;
@@ -252,7 +252,7 @@ var
   l_gameConfiguration: Integer;
   l_gauge: Integer;
   l_index: Integer;
-  jfirst_N83059: Boolean;
+  jfirst_N83429: Boolean;
 begin
   Result := 0;
   l_METHOD_NAME := jr_str(jls_edb8be92cd5cbd4c);
@@ -284,14 +284,14 @@ begin
   l_gameConfiguration := 0;
   l_gauge := 0;
   l_index := 0;
-  jfirst_N83059 := True;
+  jfirst_N83429 := True;
   while True do
   begin
-    if (not jfirst_N83059) then
+    if (not jfirst_N83429) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83059 := False;
+    jfirst_N83429 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -316,12 +316,12 @@ begin
     begin
       Break;
     end;
-    jm_setDefaultCommand_1__hO(l_gauge, l_GAUGE_CHANGE);
+    jm_setDefaultCommand_1__hO__xCommand(l_gauge, l_GAUGE_CHANGE);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_setItemCommandListener_1__hO(l_gauge, GameFeatureItemCommandListener__new_1(this));
+    jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener(l_gauge, GameFeatureItemCommandListener__new_1(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -370,7 +370,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCommandListener_1__hO(this, l_cmdListener);
+  jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -384,14 +384,14 @@ var
   l_size: Integer;
   l_item: Integer;
   l_index: Integer;
-  jfirst_N83800: Boolean;
+  jfirst_N84170: Boolean;
   l_hashtable: Integer;
   l_SCALE: Integer;
   l_keyValuePersistance: Integer;
   l_list: Integer;
   l_size2: Integer;
   l_integer: Integer;
-  jfirst_N84577: Boolean;
+  jfirst_N84947: Boolean;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -403,14 +403,14 @@ begin
   end;
   l_item := 0;
   l_index := 0;
-  jfirst_N83800 := True;
+  jfirst_N84170 := True;
   while True do
   begin
-    if (not jfirst_N83800) then
+    if (not jfirst_N84170) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83800 := False;
+    jfirst_N84170 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -422,7 +422,7 @@ begin
     end;
     if jisa(jclass(l_item), jcid_GameConfigurationGauge) then
     begin
-      jm_update_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item);
+      jm_update_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), l_item);
       if (jexc <> 0) then
       begin
         Break;
@@ -430,7 +430,7 @@ begin
     end
     else if jisa(jclass(l_item), jcid_TextField) then
     begin
-      GameConfigurationTextInput__s_update_1__hO(l_item);
+      GameConfigurationTextInput__s_update_1__hO__xTextField(l_item);
       if (jexc <> 0) then
       begin
         Break;
@@ -478,7 +478,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation);
+  jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -490,7 +490,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_save_2__hOO(l_keyValuePersistance, l_abeClientInformation, l_hashtable);
+  jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable(l_keyValuePersistance, l_abeClientInformation, l_hashtable);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -504,14 +504,14 @@ begin
   end;
   l_integer := 0;
   l_index := 0;
-  jfirst_N84577 := True;
+  jfirst_N84947 := True;
   while True do
   begin
-    if (not jfirst_N84577) then
+    if (not jfirst_N84947) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N84577 := False;
+    jfirst_N84947 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;
@@ -521,7 +521,7 @@ begin
     begin
       Break;
     end;
-    jm_delete_2__hOI(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer));
+    jm_delete_2__hOI__xAbeClientInformationInterface_int(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer));
     if (jexc <> 0) then
     begin
       Break;

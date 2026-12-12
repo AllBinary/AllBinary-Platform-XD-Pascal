@@ -60,7 +60,7 @@ begin
   Result := 0;
   TerrainEventHandler__clinit();
   l_anyType := p_anyType;
-  l_eventHandlerCanBeNull := jm_get_1__hO(TerrainEventHandler__sget_hashtable(), l_anyType);
+  l_eventHandlerCanBeNull := jm_get_1__hO__xAny(TerrainEventHandler__sget_hashtable(), l_anyType);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -74,7 +74,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_put_2__hOO(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull);
+    jm_put_2__hOO__xAny_Any(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -117,9 +117,9 @@ var
 begin
   Result := 0;
   l_terrainEventListener := p_terrainEventListener;
-  if (jm_contains_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener) = 0) then
+  if (jm_contains_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener) = 0) then
   begin
-    jm_add_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener);
+    jm_add_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -151,13 +151,13 @@ var
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
-  jm_remove_1__hO(TerrainEventHandler__uget_list(this), l_eventListenerInterface);
+  jm_remove_1__hO__xEventListenerInterface(TerrainEventHandler__uget_list(this), l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+  BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -192,7 +192,7 @@ begin
       begin
         Break;
       end;
-      jm_onTerrainEvent_1__hO(l_terrainEventListener, l_eventObject);
+      jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListener, l_eventObject);
       if (jexc <> 0) then
       begin
         Break;
@@ -219,7 +219,7 @@ begin
     Result := 0;
     Exit;
   end;
-  BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+  BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -237,7 +237,7 @@ begin
   l_eventObject := p_eventObject;
   l_eventListenerInterface := p_eventListenerInterface;
   l_terrainEventListenerInterface := l_eventListenerInterface;
-  jm_onTerrainEvent_1__hO(l_terrainEventListenerInterface, l_eventObject);
+  jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListenerInterface, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;

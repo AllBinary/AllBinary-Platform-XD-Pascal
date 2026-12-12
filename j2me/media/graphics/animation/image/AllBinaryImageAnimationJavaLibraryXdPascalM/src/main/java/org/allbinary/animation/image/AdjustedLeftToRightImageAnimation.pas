@@ -85,7 +85,7 @@ begin
   l_graphics := p_graphics;
   l_x := p_x;
   l_y := p_y;
-  LeftToRightImageAnimation__m_paintXY_3__hOII(this, l_graphics, (l_x + AdjustedLeftToRightImageAnimation__uget_dx(this)), (l_y + AdjustedLeftToRightImageAnimation__uget_dy(this)));
+  LeftToRightImageAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, (l_x + AdjustedLeftToRightImageAnimation__uget_dx(this)), (l_y + AdjustedLeftToRightImageAnimation__uget_dy(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

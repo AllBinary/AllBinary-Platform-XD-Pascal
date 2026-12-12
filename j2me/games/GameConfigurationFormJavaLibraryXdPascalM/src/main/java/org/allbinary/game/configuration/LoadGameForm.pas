@@ -56,7 +56,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_initCommands_1__hO(this, l_commandListener);
+  jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -116,7 +116,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCommandListener_1__hO(this, l_cmdListener);
+  jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -143,7 +143,7 @@ begin
   end;
   if (jm_size_0(l_list) > 0) then
   begin
-    jm_add_3__hOSI(this, l_list, jr_str(jls_27ba9018f6d7d1a5), Choice__sget_EXCLUSIVE());
+    jm_add_3__hOSI__xBasicArrayList_String_int(this, l_list, jr_str(jls_27ba9018f6d7d1a5), Choice__sget_EXCLUSIVE());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -180,7 +180,7 @@ begin
   l_list := p_list;
   l_name := p_name;
   l_option := p_option;
-  l_choiceGroup := jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option);
+  l_choiceGroup := jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -213,7 +213,7 @@ var
   l_choiceGroup: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N80747: Boolean;
+  jfirst_N81117: Boolean;
   l_anyType: Integer;
 begin
   Result := 0;
@@ -235,14 +235,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N80747 := True;
+  jfirst_N81117 := True;
   while True do
   begin
-    if (not jfirst_N80747) then
+    if (not jfirst_N81117) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80747 := False;
+    jfirst_N81117 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

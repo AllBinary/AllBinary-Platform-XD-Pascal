@@ -106,7 +106,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hO(this, l_basicColor);
+  jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -180,7 +180,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_process_1__hO(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -249,7 +249,7 @@ begin
     Exit;
   end;
   StartIntermissionPaintable__uset_hasChanged(this, 0);
-  jm_setFont_2__hOO(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics);
+  jm_setFont_2__hOO__xFont_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

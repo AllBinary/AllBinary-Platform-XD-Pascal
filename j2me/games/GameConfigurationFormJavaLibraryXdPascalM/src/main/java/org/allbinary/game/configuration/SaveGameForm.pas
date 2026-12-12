@@ -107,7 +107,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_initCommands_1__hO(this, l_commandListener);
+  jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -161,7 +161,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCommandListener_1__hO(this, l_cmdListener);
+  jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
   if (jexc <> 0) then
   begin
     Result := 0;

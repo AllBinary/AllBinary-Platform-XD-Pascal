@@ -64,7 +64,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_exclusiveOrientationSensorVector := jm_get_1__hO(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData));
+  l_exclusiveOrientationSensorVector := jm_get_1__hO__xAny(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -78,7 +78,7 @@ begin
   end;
   if (l_exclusiveOrientationSensorVector <> 0) then
   begin
-    l_inGameExclusiveOrientationSensorVectorCanBeNull := jm_get_1__hO(jm_get_0(l_inGameFeatureChoiceGroups), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData));
+    l_inGameExclusiveOrientationSensorVectorCanBeNull := jm_get_1__hO__xAny(jm_get_0(l_inGameFeatureChoiceGroups), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -145,7 +145,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_2__hSO(l_inGameFeatureChoiceGroups, l_LABEL, l_exclusiveScreenButtonsVector);
+    jm_add_2__hSO__xString_BasicArrayList(l_inGameFeatureChoiceGroups, l_LABEL, l_exclusiveScreenButtonsVector);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -184,7 +184,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_2__hSO(InGameFeatureChoiceGroups__s_getExclusiveInstance_0(), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData), l_inGameExclusiveOrientationSensorVector);
+  jm_add_2__hSO__xString_BasicArrayList(InGameFeatureChoiceGroups__s_getExclusiveInstance_0(), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData), l_inGameExclusiveOrientationSensorVector);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -216,7 +216,7 @@ begin
     Result := 1;
     Exit;
   end;
-  l_exclusiveOrientationSensorVector := jm_get_1__hO(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(OrientationData__s_getInstance_0()));
+  l_exclusiveOrientationSensorVector := jm_get_1__hO__xAny(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(OrientationData__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;

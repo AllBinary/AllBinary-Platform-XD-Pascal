@@ -73,7 +73,7 @@ begin
   end
   else
   begin
-    Result := jm_getInstance_1__hO(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key);
+    Result := jm_getInstance_1__hO__xAny(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key);
     Exit;
   end;
   Result := 0;

@@ -73,7 +73,7 @@ begin
   l_graphics := p_graphics;
   l_x := p_x;
   l_y := p_y;
-  jm_process_1__hO(SelectableTextItem__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(SelectableTextItem__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

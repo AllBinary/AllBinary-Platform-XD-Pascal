@@ -99,7 +99,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_1__hO(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput);
+    jm_add_1__hO__xAnalogLocationInput(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput);
     if (jexc <> 0) then
     begin
       Result := 0;

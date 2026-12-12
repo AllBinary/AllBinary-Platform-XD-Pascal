@@ -138,7 +138,7 @@ begin
   l_heading := p_heading;
   l_columnTwoHeading := p_columnTwoHeading;
   l_recordComparatorInterface := p_recordComparatorInterface;
-  l_highScoresCanBeNull := jm_get_1__hO(RecordStoreHighScores__sget_hashTable(), l_highScoreName);
+  l_highScoresCanBeNull := jm_get_1__hO__xAny(RecordStoreHighScores__sget_hashTable(), l_highScoreName);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -152,7 +152,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_put_2__hSO(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores);
+    jm_put_2__hSO__xString_HighScores(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -170,7 +170,7 @@ var
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
-  Result := jm_getRecordId_2__hOS(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))));
+  Result := jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))));
   Exit;
 end;
 function RecordStoreHighScores__m_addHighScore_1__pO(this: Integer; p_newHighScore: Integer): Integer;
@@ -352,7 +352,7 @@ begin
       begin
         Break;
       end;
-      l_recordAsBytes := jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
+      l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
       if (jexc <> 0) then
       begin
         Break;
@@ -506,7 +506,7 @@ begin
     begin
       Break;
     end;
-    jm_setList_1__hO(this, BasicArrayListD__new_0());
+    jm_setList_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0());
     if (jexc <> 0) then
     begin
       Break;
@@ -526,7 +526,7 @@ begin
       begin
         Break;
       end;
-      l_recordAsBytes := jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
+      l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
       if (jexc <> 0) then
       begin
         Break;
@@ -599,7 +599,7 @@ begin
           begin
             Break;
           end;
-          jm_addAt_2__hIO(l_list, l_lastIndex, l_newHighScore);
+          jm_addAt_2__hIO__xint_HighScore(l_list, l_lastIndex, l_newHighScore);
           if (jexc <> 0) then
           begin
             Break;

@@ -80,13 +80,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jls_5924f03a95ee6f72));
+  jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jls_5924f03a95ee6f72));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface);
+  AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface(l_soundsFactoryInterface);
   if (jexc <> 0) then
   begin
     Result := 0;

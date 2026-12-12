@@ -83,7 +83,7 @@ begin
     begin
       Break;
     end;
-    jm_fireEvent_1__hO(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+    jm_fireEvent_1__hO__xGameKeyEvent(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
     if (jexc <> 0) then
     begin
       Break;

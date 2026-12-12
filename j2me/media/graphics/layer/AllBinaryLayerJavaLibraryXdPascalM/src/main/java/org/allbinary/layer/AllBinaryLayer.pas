@@ -228,7 +228,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  Layer__m_paint_1__hO(this, l_graphics);
+  Layer__m_paint_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -529,7 +529,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_toStringAppend_1__hO(this, l_stringBuffer);
+  jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
   if (jexc <> 0) then
   begin
     Result := 0;

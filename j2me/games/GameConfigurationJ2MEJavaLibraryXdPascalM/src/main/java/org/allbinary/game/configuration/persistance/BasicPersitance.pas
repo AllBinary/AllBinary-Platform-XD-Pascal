@@ -92,7 +92,7 @@ var
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
-  RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO(this, l_abeClientInformation));
+  RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -134,7 +134,7 @@ begin
     begin
       Break;
     end;
-    jm_delete_2__hOI(this, l_abeClientInformation, jm_intValue_0(l_integer));
+    jm_delete_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, jm_intValue_0(l_integer));
     if (jexc <> 0) then
     begin
       Break;
@@ -172,7 +172,7 @@ begin
     begin
       Break;
     end;
-    l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+    l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
     if (jexc <> 0) then
     begin
       Break;
@@ -229,7 +229,7 @@ var
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
-  Result := jm_getRecordId_2__hOS(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this));
+  Result := jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this));
   Exit;
 end;
 function BasicPersitance__m_getList_0(this: Integer): Integer;

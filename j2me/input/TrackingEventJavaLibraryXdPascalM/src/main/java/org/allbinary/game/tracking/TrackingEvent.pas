@@ -40,7 +40,7 @@ begin
   TrackingEvent__initFields(this);
   if (l_allBinaryLayerInterface <> TrackingEventHandler__s_getInstance_0()) then
   begin
-    jm_setLayerInterface_1__hO(this, l_allBinaryLayerInterface);
+    jm_setLayerInterface_1__hO__xAllBinaryLayer(this, l_allBinaryLayerInterface);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -70,7 +70,7 @@ var
 begin
   Result := 0;
   l_anyType := p_anyType;
-  jm_setSource_1__hO(this, l_anyType);
+  jm_setSource_1__hO__xAny(this, l_anyType);
   if (jexc <> 0) then
   begin
     Result := 0;

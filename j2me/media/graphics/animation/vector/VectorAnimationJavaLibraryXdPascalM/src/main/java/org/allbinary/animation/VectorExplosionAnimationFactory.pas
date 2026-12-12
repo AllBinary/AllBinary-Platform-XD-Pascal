@@ -47,7 +47,7 @@ begin
   end;
   VectorExplosionAnimationFactory__initFields(this);
   VectorExplosionAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory);
-  jm_setBasicColorP_1__hO(this, l_basicColor);
+  jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;

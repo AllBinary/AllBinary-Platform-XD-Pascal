@@ -124,7 +124,7 @@ begin
     end;
     if (jm_getType_0(l_allBinaryLayer) <> WeaponLayer__s_getStaticType_0()) then
     begin
-      l_distance := jm_getXYDistance_1__hO(this, l_allBinaryLayer);
+      l_distance := jm_getXYDistance_1__hO__xAllBinaryLayer(this, l_allBinaryLayer);
       if (jexc <> 0) then
       begin
         Break;

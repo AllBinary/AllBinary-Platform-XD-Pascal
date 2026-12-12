@@ -200,7 +200,7 @@ begin
     end;
     if (l_input <> jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this))) then
     begin
-      jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO(l_inputToGameKeyMapping, l_input));
+      jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO__xInput(l_inputToGameKeyMapping, l_input));
       if (jexc <> 0) then
       begin
         Break;
@@ -243,7 +243,7 @@ begin
     begin
       Break;
     end;
-    jm_add_2__hOO(this, l_input, l_mappedToInput);
+    jm_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
     if (jexc <> 0) then
     begin
       Break;
@@ -264,13 +264,13 @@ begin
   Result := 0;
   l_input := p_input;
   l_mappedToInput := p_mappedToInput;
-  InputMapping__m_add_2__hOO(this, l_input, l_mappedToInput);
+  InputMapping__m_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_set_2__hOO(this, l_input, l_mappedToInput);
+  jm_set_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -286,13 +286,13 @@ begin
   Result := 0;
   l_input := p_input;
   l_mappedToInput := p_mappedToInput;
-  jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_input)), jr_str(jls_00a00d4ea91014b6)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str(jls_4afe12947cc89cdc));
+  jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_input)), jr_str(jls_00a00d4ea91014b6)), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str(jls_4afe12947cc89cdc));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  InputMapping__m_remove_2__hOO(this, l_input, l_mappedToInput);
+  InputMapping__m_remove_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -383,7 +383,7 @@ begin
       end;
       if (l_input <> 0) then
       begin
-        jm_add_1__hO(l_list, l_input);
+        jm_add_1__hO__xInput(l_list, l_input);
         if (jexc <> 0) then
         begin
           Break;
@@ -505,7 +505,7 @@ begin
     begin
       Break;
     end;
-    l_smallestKey := jm_getSmallestCanvasGameKeyCode_1__hO(this, l_canvas);
+    l_smallestKey := jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas(this, l_canvas);
     if (jexc <> 0) then
     begin
       Break;

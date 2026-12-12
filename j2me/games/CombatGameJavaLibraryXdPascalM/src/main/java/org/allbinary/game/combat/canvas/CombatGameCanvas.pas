@@ -100,7 +100,7 @@ begin
     Result := 0;
     Exit;
   end;
-  AllBinaryGameCanvas__m_initApp_1__hO(this, l_abeClientInformation);
+  AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
   if (jexc <> 0) then
   begin
     Result := 0;

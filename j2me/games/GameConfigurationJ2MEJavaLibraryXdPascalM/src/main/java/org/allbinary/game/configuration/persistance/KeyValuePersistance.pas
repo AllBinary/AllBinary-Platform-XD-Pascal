@@ -61,7 +61,7 @@ var
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
-  jm_loadAllSize_2__hOI(this, l_abeClientInformation, 1);
+  jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, 1);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -95,7 +95,7 @@ begin
   l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
   while True do
   begin
-    l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+    l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
     if (jexc <> 0) then
     begin
       Break;
@@ -138,7 +138,7 @@ begin
       begin
         Break;
       end;
-      l_recordAsBytes := jm_getRecord_2__hOI(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id);
+      l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id);
       if (jexc <> 0) then
       begin
         Break;
@@ -198,7 +198,7 @@ begin
         begin
           Break;
         end;
-        jm_add_1__hO(KeyValuePersistance__uget_valueList(this), l_hashtable);
+        jm_add_1__hO__xABHashtable(KeyValuePersistance__uget_valueList(this), l_hashtable);
         if (jexc <> 0) then
         begin
           Break;
@@ -280,12 +280,12 @@ begin
   l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
   while True do
   begin
-    jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)));
+    jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+    l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
     if (jexc <> 0) then
     begin
       Break;
@@ -306,7 +306,7 @@ begin
     begin
       Break;
     end;
-    l_objectArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+    l_objectArray := jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
     if (jexc <> 0) then
     begin
       Break;
@@ -326,7 +326,7 @@ begin
       begin
         Break;
       end;
-      jm_writeUTF_1__hO(l_outputStream, jr_aget(l_objectArray, l_index));
+      jm_writeUTF_1__hO__xString(l_outputStream, jr_aget(l_objectArray, l_index));
       if (jexc <> 0) then
       begin
         Break;
@@ -341,7 +341,7 @@ begin
       begin
         Break;
       end;
-      l_value := jm_get_1__hO(l_hashtable, l_anyType);
+      l_value := jm_get_1__hO__xAny(l_hashtable, l_anyType);
       if (jexc <> 0) then
       begin
         Break;

@@ -170,7 +170,7 @@ begin
   l_graphics := p_graphics;
   while True do
   begin
-    GameNotificationHud__m_updateMeasurement_1__hO(this, l_graphics);
+    GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if (jexc <> 0) then
     begin
       Break;
@@ -280,7 +280,7 @@ begin
         Exit;
       end;
     end;
-    jm_add_3__hSOO(PlayerGameNotificationHud__uget_permanentGameNotification(this), l_string, l_seconds, l_basicColor);
+    jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_permanentGameNotification(this), l_string, l_seconds, l_basicColor);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -295,7 +295,7 @@ begin
   end
   else
   begin
-    jm_add_3__hSOO(PlayerGameNotificationHud__uget_gameNotification(this), l_string, l_seconds, l_basicColor);
+    jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_gameNotification(this), l_string, l_seconds, l_basicColor);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -403,7 +403,7 @@ begin
     l_iTime := 500;
   end;
   jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(this), l_iTime);
-  jm_setBasicColorP_1__hO(this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this)), 0));
+  jm_setBasicColorP_1__hO__xBasicColor(this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this)), 0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -473,7 +473,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hO(this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index));
+  jm_setBasicColorP_1__hO__xBasicColor(this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -510,13 +510,13 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_process_1__hO(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  GameNotificationHud__m_paintString_2__hOS(this, l_graphics, PlayerGameNotificationHud__uget_string(this));
+  GameNotificationHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PlayerGameNotificationHud__uget_string(this));
   if (jexc <> 0) then
   begin
     Result := 0;

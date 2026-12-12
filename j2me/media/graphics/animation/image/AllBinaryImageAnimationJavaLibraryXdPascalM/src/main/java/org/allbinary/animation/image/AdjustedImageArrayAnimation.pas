@@ -93,7 +93,7 @@ begin
   l_graphics := p_graphics;
   l_x := p_x;
   l_y := p_y;
-  ImageArrayAnimation__m_paintXY_3__hOII(this, l_graphics, (l_x + AdjustedImageArrayAnimation__uget_dx(this)), (l_y + AdjustedImageArrayAnimation__uget_dy(this)));
+  ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, (l_x + AdjustedImageArrayAnimation__uget_dx(this)), (l_y + AdjustedImageArrayAnimation__uget_dy(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

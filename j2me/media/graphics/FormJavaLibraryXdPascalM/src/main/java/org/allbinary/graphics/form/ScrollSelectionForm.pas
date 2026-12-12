@@ -157,7 +157,7 @@ begin
       begin
         Break;
       end;
-      jm_putF_3__hSOS(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings));
+      jm_putF_3__hSOS__xString_LogUtil_String(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings));
       if (jexc <> 0) then
       begin
         Break;
@@ -292,7 +292,7 @@ begin
   Result := 0;
   l_rectangle := p_rectangle;
   l_formType := p_formType;
-  PaintableForm__m_init_2__hOO(this, l_rectangle, l_formType);
+  PaintableForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -455,7 +455,7 @@ begin
   l_item := p_item;
   l_dx := p_dx;
   l_dy := p_dy;
-  Result := (l_dx + jm_getDiffX_1__hO(this, l_item));
+  Result := (l_dx + jm_getDiffX_1__hO__xABCustomItem(this, l_item));
   Exit;
 end;
 function ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
@@ -470,7 +470,7 @@ begin
   l_item := p_item;
   l_dx := p_dx;
   l_dy := p_dy;
-  Result := (l_dx + jm_getDiffX_1__hO(this, l_item));
+  Result := (l_dx + jm_getDiffX_1__hO__xABCustomItem(this, l_item));
   Exit;
 end;
 function ScrollSelectionForm__m_append_1__pO(this: Integer; p_item: Integer): Integer;
@@ -479,7 +479,7 @@ var
 begin
   Result := 0;
   l_item := p_item;
-  Result := PaintableForm__m_append_1__hO(this, l_item);
+  Result := PaintableForm__m_append_1__hO__xABCustomItem(this, l_item);
   Exit;
 end;
 function ScrollSelectionForm__m_getSelectedItem_1__pO(this: Integer; p_point: Integer): Integer;
@@ -489,7 +489,7 @@ var
 begin
   Result := 0;
   l_point := p_point;
-  l_index := jm_getSelectedIndexForPoint_1__hO(this, l_point);
+  l_index := jm_getSelectedIndexForPoint_1__hO__xGPoint(this, l_point);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -691,7 +691,7 @@ begin
     begin
       Break;
     end;
-    l_diffX := jm_getDx_4__hIOII(ScrollSelectionForm__uget_formTypeItemIndexDx(this), l_index, l_item, l_dx, l_dy);
+    l_diffX := jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollSelectionForm__uget_formTypeItemIndexDx(this), l_index, l_item, l_dx, l_dy);
     if (jexc <> 0) then
     begin
       Break;
@@ -876,7 +876,7 @@ begin
   l_point := p_point;
   if (jm_isInside_6__hUUIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(this), ScrollSelectionForm__uget_x(this), (ScrollSelectionForm__uget_y(this) - ScrollSelectionForm__uget_halfBorder(this)), (jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this)), (jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this)), jm_getX_0(l_point), jm_getY_0(l_point)) <> 0) then
   begin
-    jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this, ScrollSelectionForm__sget_IS_IN_FORM());
+    jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this, ScrollSelectionForm__sget_IS_IN_FORM());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -905,7 +905,7 @@ begin
   l_item := p_item;
   l_x := p_x;
   l_y := p_y;
-  jm_paintXY_3__hOII(l_item, l_graphics, l_x, l_y);
+  jm_paintXY_3__hOII__xGraphics_int_int(l_item, l_graphics, l_x, l_y);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -936,7 +936,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_paint_5__hOIOII(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y);
+  Result := jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y);
   Exit;
 end;
 function ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
@@ -959,13 +959,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_paintUnselected_3__hOII(l_item, l_graphics, l_x, l_y);
+  jm_paintUnselected_3__hOII__xGraphics_int_int(l_item, l_graphics, l_x, l_y);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Result := jm_paint_5__hOIOII(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y);
+  Result := jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y);
   Exit;
 end;
 function ScrollSelectionForm__m_getDiffX_1__pO(this: Integer; p_item: Integer): Integer;

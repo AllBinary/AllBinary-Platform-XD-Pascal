@@ -97,9 +97,9 @@ begin
     Result := 0;
     Exit;
   end;
-  while (jm_hasMoreElements_1__hO(this, l_enumeration) <> 0) do
+  while (jm_hasMoreElements_1__hO__xEnumeration(this, l_enumeration) <> 0) do
   begin
-    jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this, l_enumeration));
+    jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO__xEnumeration(this, l_enumeration));
     if (jexc <> 0) then
     begin
       Break;

@@ -268,7 +268,7 @@ var
 begin
   Result := 0;
   l_filter := p_filter;
-  Result := jm_list_1__hO(AbFile__uget_file(this), l_filter);
+  Result := jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter);
   Exit;
 end;
 function AbFile__m_listFiles_0(this: Integer): Integer;
@@ -283,7 +283,7 @@ var
 begin
   Result := 0;
   l_filter := p_filter;
-  Result := jm_listFiles_1__hO(AbFile__uget_file(this), l_filter);
+  Result := jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter);
   Exit;
 end;
 function AbFile__m_listFilesFileFilter_1__pO(this: Integer; p_filter: Integer): Integer;
@@ -292,7 +292,7 @@ var
 begin
   Result := 0;
   l_filter := p_filter;
-  Result := jm_listFiles_1__hO(AbFile__uget_file(this), l_filter);
+  Result := jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this), l_filter);
   Exit;
 end;
 function AbFile__m_mkdir_0(this: Integer): Integer;
@@ -421,7 +421,7 @@ var
 begin
   Result := 0;
   l_pathname := p_pathname;
-  Result := jm_compareTo_1__hO(AbFile__uget_file(this), l_pathname);
+  Result := jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname);
   Exit;
 end;
 function AbFile__m_equals_1__pO(this: Integer; p_obj: Integer): Integer;

@@ -92,7 +92,7 @@ var
 begin
   Result := 0;
   l_currentGameState := p_currentGameState;
-  jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(jls_546d49effc3a47ee)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_currentGameState))), this, jr_str(jls_5a58c799fb7f78b4));
+  jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(jls_546d49effc3a47ee)), jm_toString_1__hO__xGameState(StringUtil__s_getInstance_0(), l_currentGameState))), this, jr_str(jls_5a58c799fb7f78b4));
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -149,7 +149,7 @@ begin
     begin
       Break;
     end;
-    l_vector := jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0());
+    l_vector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_value, BasicArrayListD__new_0());
     if (jexc <> 0) then
     begin
       Break;

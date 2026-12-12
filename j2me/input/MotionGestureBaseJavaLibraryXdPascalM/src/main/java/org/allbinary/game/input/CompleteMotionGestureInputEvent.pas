@@ -62,7 +62,7 @@ begin
   end;
   while True do
   begin
-    jm_setMotionGestureInput_1__hO(this, l_motionGestureInput);
+    jm_setMotionGestureInput_1__hO__xMotionGestureInput(this, l_motionGestureInput);
     if (jexc <> 0) then
     begin
       Break;

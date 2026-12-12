@@ -90,7 +90,7 @@ begin
     Result := 0;
     Exit;
   end;
-  NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics);
+  NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

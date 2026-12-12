@@ -165,7 +165,7 @@ var
 begin
   Result := 0;
   l_resourceId := p_resourceId;
-  l_imageCanBeNull := jm_get_1__hO(ImageCacheBase__uget_hashtable(this), l_resourceId);
+  l_imageCanBeNull := jm_get_1__hO__xAny(ImageCacheBase__uget_hashtable(this), l_resourceId);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -345,7 +345,7 @@ begin
   Result := 0;
   l_key := p_key;
   l_inputStream := p_inputStream;
-  Result := jm_createImageFromInputStream_2__hOO(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream);
+  Result := jm_createImageFromInputStream_2__hOO__xAny_InputStream(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream);
   Exit;
 end;
 function ImageCacheBase__m_toString_0(this: Integer): Integer;

@@ -85,7 +85,7 @@ begin
     Result := 0;
     Exit;
   end;
-  SpriteIndexedAnimation__m_paint_1__hO(this, l_graphics);
+  SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -109,7 +109,7 @@ begin
     Result := 0;
     Exit;
   end;
-  SpriteIndexedAnimation__m_paint_1__hO(this, l_g);
+  SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -129,7 +129,7 @@ begin
     Result := 0;
     Exit;
   end;
-  SpriteIndexedAnimation__m_paint_1__hO(this, l_g);
+  SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g);
   if (jexc <> 0) then
   begin
     Result := 0;

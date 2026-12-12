@@ -69,11 +69,11 @@ var
   l_isLargeEnoughDisplayForBigMenu: Integer;
   l_command: Integer;
   l_index: Integer;
-  jfirst_N73682: Boolean;
+  jfirst_N73813: Boolean;
   l_aBoolean: Integer;
   l_textItemArray: Integer;
   l_size2: Integer;
-  jfirst_N74217: Boolean;
+  jfirst_N74348: Boolean;
 begin
   Result := 0;
   l_vector := p_vector;
@@ -85,7 +85,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_size := jm_getSize_1__hO(l_vectorUtil, l_vector);
+  l_size := jm_getSize_1__hO__xAny(l_vectorUtil, l_vector);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -117,26 +117,26 @@ begin
   end;
   l_command := 0;
   l_index := 0;
-  jfirst_N73682 := True;
+  jfirst_N73813 := True;
   while True do
   begin
-    if (not jfirst_N73682) then
+    if (not jfirst_N73813) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73682 := False;
+    jfirst_N73813 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
-    l_command := jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index);
+    l_command := jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index);
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (jm_getPriority_0(l_command) < l_priorityLimit) then
     begin
-      l_aBoolean := jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command);
+      l_aBoolean := jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command);
       if (jexc <> 0) then
       begin
         Break;
@@ -148,7 +148,7 @@ begin
         begin
           Break;
         end;
-        jm_add_1__hO(CommandTextItemArrayFactory__uget_list(this), l_textItem);
+        jm_add_1__hO__xCommandTextItem(CommandTextItemArrayFactory__uget_list(this), l_textItem);
         if (jexc <> 0) then
         begin
           Break;
@@ -169,14 +169,14 @@ begin
   end;
   l_size2 := jr_alen(l_textItemArray);
   l_index := 0;
-  jfirst_N74217 := True;
+  jfirst_N74348 := True;
   while True do
   begin
-    if (not jfirst_N74217) then
+    if (not jfirst_N74348) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74217 := False;
+    jfirst_N74348 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;

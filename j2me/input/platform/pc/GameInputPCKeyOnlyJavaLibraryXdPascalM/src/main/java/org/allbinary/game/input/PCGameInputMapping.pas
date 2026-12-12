@@ -63,7 +63,7 @@ begin
     Result := 0;
     Exit;
   end;
-  PersistentInputMapping__m_init_1__hO(this, l_abeClientInformation);
+  PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -77,7 +77,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_save_1__hO(this, l_abeClientInformation);
+    jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
     if (jexc <> 0) then
     begin
       Result := 0;

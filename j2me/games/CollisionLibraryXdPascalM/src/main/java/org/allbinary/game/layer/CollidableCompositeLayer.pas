@@ -147,7 +147,7 @@ begin
     Result := 0;
     Exit;
   end;
-  AllBinaryGameLayer__m_toStringAppend_1__hO(this, l_stringBuffer);
+  AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -178,7 +178,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_toStringAppend_1__hO(this, l_stringBuffer);
+  jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -227,7 +227,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(this), l_graphics);
+  jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

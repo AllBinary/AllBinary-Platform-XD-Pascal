@@ -245,7 +245,7 @@ begin
     end;
     if (jm_isFeature_0(l_featureInterface) <> 0) then
     begin
-      jm_add_1__hO(l_resourceTypeAvailableList, l_featureInterface);
+      jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(l_resourceTypeAvailableList, l_featureInterface);
       if (jexc <> 0) then
       begin
         Break;
@@ -382,7 +382,7 @@ begin
       end;
       if (jm_isFeature_0(l_featureInterface) <> 0) then
       begin
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_featureInterface));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(StringUtil__s_getInstance_0(), l_featureInterface));
         if (jexc <> 0) then
         begin
           Break;

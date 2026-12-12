@@ -97,7 +97,7 @@ begin
   begin
     if (SystemHardwareFactory__uget_hardwareInterface(this) = NoHardware__s_getInstance_0()) then
     begin
-      SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface));
+      SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface));
       if (jexc <> 0) then
       begin
         Break;

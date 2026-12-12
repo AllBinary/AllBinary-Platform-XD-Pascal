@@ -79,7 +79,7 @@ begin
   end
   else
   begin
-    Result := jm_getInstance_1__hO(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this), l_key);
+    Result := jm_getInstance_1__hO__xAny(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this), l_key);
     Exit;
   end;
   Result := 0;
@@ -108,7 +108,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(this, l_anyType);
+    jm_add_1__hO__xCacheableInterface(this, l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -158,7 +158,7 @@ begin
       begin
         Break;
       end;
-      jm_add_1__hO(this, l_list);
+      jm_add_1__hO__xBasicArrayListCacheable(this, l_list);
       if (jexc <> 0) then
       begin
         Break;

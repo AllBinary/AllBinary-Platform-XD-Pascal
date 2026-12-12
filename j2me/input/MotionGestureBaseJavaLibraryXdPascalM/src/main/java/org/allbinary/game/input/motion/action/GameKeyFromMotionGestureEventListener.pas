@@ -102,7 +102,7 @@ begin
       GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent(this, l_gameKeyEvent);
       if ((l_gameKeyEvent <> 0) and (l_gameKeyEvent <> GameKeyEvent__sget_NONE())) then
       begin
-        jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+        jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
         if (jexc <> 0) then
         begin
           Break;

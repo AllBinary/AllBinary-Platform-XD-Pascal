@@ -180,7 +180,7 @@ begin
   l_deviceId := p_deviceId;
   while True do
   begin
-    jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hU(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)));
+    jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)));
     if (jexc <> 0) then
     begin
       Break;
@@ -195,7 +195,7 @@ begin
     begin
       Break;
     end;
-    if (jm_isSubmission_1__hO(l_platformKeyFactory, l_input) <> 0) then
+    if (jm_isSubmission_1__hO__xInput(l_platformKeyFactory, l_input) <> 0) then
     begin
       jm_submit_0(this);
       if (jexc <> 0) then
@@ -274,13 +274,13 @@ begin
       Exit;
     end;
   end;
-  jm_paintXY_3__hOII(this, l_graphics, 8, (jm_getHeight_0(jm_getFont_0(l_graphics)) + 2));
+  jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, 8, (jm_getHeight_0(jm_getFont_0(l_graphics)) + 2));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+  GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -298,7 +298,7 @@ begin
   l_graphics := p_graphics;
   l_x := p_x;
   l_y := p_y;
-  jm_paintXY_3__hOII(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y);
+  jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y);
   if (jexc <> 0) then
   begin
     Result := 0;

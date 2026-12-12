@@ -155,7 +155,7 @@ var
   l_randomIndex2: Integer;
   l_value: Integer;
   l_index: Integer;
-  jfirst_N68052: Boolean;
+  jfirst_N68038: Boolean;
 begin
   Result := 0;
   l_intArray := p_intArray;
@@ -165,14 +165,14 @@ begin
   l_randomIndex2 := 0;
   l_value := 0;
   l_index := 0;
-  jfirst_N68052 := True;
+  jfirst_N68038 := True;
   while True do
   begin
-    if (not jfirst_N68052) then
+    if (not jfirst_N68038) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68052 := False;
+    jfirst_N68038 := False;
     if (not (l_index < l_shuffleTotal)) then
     begin
       Break;
@@ -237,7 +237,7 @@ var
   l_value: Integer;
   l_value2: Integer;
   l_index: Integer;
-  jfirst_N68697: Boolean;
+  jfirst_N68683: Boolean;
 begin
   Result := 0;
   l_intArray := p_intArray;
@@ -249,14 +249,14 @@ begin
   l_value := 0;
   l_value2 := 0;
   l_index := 0;
-  jfirst_N68697 := True;
+  jfirst_N68683 := True;
   while True do
   begin
-    if (not jfirst_N68697) then
+    if (not jfirst_N68683) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68697 := False;
+    jfirst_N68683 := False;
     if (not (l_index < l_shuffleTotal)) then
     begin
       Break;
@@ -317,17 +317,17 @@ var
   l_commonSeps: Integer;
   l_size2: Integer;
   l_index: Integer;
-  jfirst_N69384: Boolean;
+  jfirst_N69370: Boolean;
   l_intArray: Integer;
   l_intArray2: Integer;
   l_size: Integer;
-  jfirst_N69775: Boolean;
-  jfirst_N69962: Boolean;
-  jfirst_N70196: Boolean;
+  jfirst_N69761: Boolean;
+  jfirst_N69948: Boolean;
+  jfirst_N70182: Boolean;
   l_found: Integer;
-  jfirst_N70414: Boolean;
+  jfirst_N70400: Boolean;
   l_index2: Integer;
-  jfirst_N70443: Boolean;
+  jfirst_N70429: Boolean;
 begin
   Result := 0;
   MyRandomFactory__clinit();
@@ -352,14 +352,14 @@ begin
   end;
   l_size2 := 100;
   l_index := 0;
-  jfirst_N69384 := True;
+  jfirst_N69370 := True;
   while True do
   begin
-    if (not jfirst_N69384) then
+    if (not jfirst_N69370) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69384 := False;
+    jfirst_N69370 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;
@@ -401,14 +401,14 @@ begin
   end;
   l_size := jr_alen(l_intArray);
   l_index := 0;
-  jfirst_N69775 := True;
+  jfirst_N69761 := True;
   while True do
   begin
-    if (not jfirst_N69775) then
+    if (not jfirst_N69761) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69775 := False;
+    jfirst_N69761 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -436,14 +436,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69962 := True;
+  jfirst_N69948 := True;
   while True do
   begin
-    if (not jfirst_N69962) then
+    if (not jfirst_N69948) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69962 := False;
+    jfirst_N69948 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -472,14 +472,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70196 := True;
+  jfirst_N70182 := True;
   while True do
   begin
-    if (not jfirst_N70196) then
+    if (not jfirst_N70182) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70196 := False;
+    jfirst_N70182 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -503,28 +503,28 @@ begin
   end;
   l_found := 0;
   l_index := 0;
-  jfirst_N70414 := True;
+  jfirst_N70400 := True;
   while True do
   begin
-    if (not jfirst_N70414) then
+    if (not jfirst_N70400) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70414 := False;
+    jfirst_N70400 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
     l_found := 0;
     l_index2 := 0;
-    jfirst_N70443 := True;
+    jfirst_N70429 := True;
     while True do
     begin
-      if (not jfirst_N70443) then
+      if (not jfirst_N70429) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N70443 := False;
+      jfirst_N70429 := False;
       if (not (l_index2 < l_size)) then
       begin
         Break;

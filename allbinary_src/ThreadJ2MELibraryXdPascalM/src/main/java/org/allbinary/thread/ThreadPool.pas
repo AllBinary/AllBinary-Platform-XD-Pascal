@@ -254,7 +254,7 @@ begin
     end;
     if (l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))) then
     begin
-      jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task);
+      jm_add_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_task);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -263,13 +263,13 @@ begin
     end
     else
     begin
-      l_index := jm_indexOf_1__hO(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable);
+      l_index := jm_indexOf_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable);
       if (jexc <> 0) then
       begin
         Result := 0;
         Exit;
       end;
-      jm_addAt_2__hIO(ThreadPool__uget_taskQueue(this), l_index, l_task);
+      jm_addAt_2__hIO__xint_PriorityRunnable(ThreadPool__uget_taskQueue(this), l_index, l_task);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -302,7 +302,7 @@ begin
   end;
   if (l_task <> 0) then
   begin
-    jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task);
+    jm_add_1__hO__xRunnable(ThreadPool__uget_taskQueue(this), l_task);
     if (jexc <> 0) then
     begin
       Result := 0;

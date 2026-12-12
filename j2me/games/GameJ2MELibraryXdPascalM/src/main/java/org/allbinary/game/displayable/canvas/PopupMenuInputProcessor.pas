@@ -233,7 +233,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_processMotionInput_1__hO(this, l_motionGestureEvent);
+    jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
     if (jexc <> 0) then
     begin
       Result := 0;

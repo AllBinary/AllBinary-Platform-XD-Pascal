@@ -628,7 +628,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this));
+  jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO__xStringMaker(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -994,7 +994,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_toStringAppend_1__hO(this, l_stringBuffer);
+  Result := jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
   Exit;
 end;
 function DisplayInfoSingleton__m_toStringAppend_1__pO(this: Integer; p_stringBuffer: Integer): Integer;

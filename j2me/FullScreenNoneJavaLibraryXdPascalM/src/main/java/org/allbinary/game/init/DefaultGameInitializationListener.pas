@@ -61,7 +61,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addListenerInterface_1__hO(l_gameInitializedEventHandler, this);
+  jm_addListenerInterface_1__hO__xGameInitializedListenerInterface(l_gameInitializedEventHandler, this);
   if (jexc <> 0) then
   begin
     Result := 0;

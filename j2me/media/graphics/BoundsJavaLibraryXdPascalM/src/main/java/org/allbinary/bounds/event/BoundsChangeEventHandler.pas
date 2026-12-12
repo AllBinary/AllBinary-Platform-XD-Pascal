@@ -77,7 +77,7 @@ begin
   l_eventObject := p_eventObject;
   l_eventListenerInterface := p_eventListenerInterface;
   l_boundsChangeEventListener := l_eventListenerInterface;
-  jm_onBoundsChangeEvent_1__hO(l_boundsChangeEventListener, l_eventObject);
+  jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent(l_boundsChangeEventListener, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -182,7 +182,7 @@ begin
     begin
       Break;
     end;
-    jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
+    jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
     if (jexc <> 0) then
     begin
       Break;
@@ -193,7 +193,7 @@ begin
   begin
     l_e := jexc;
     jexc := 0;
-    jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
+    jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
     if (jexc <> 0) then
     begin
       Result := 0;

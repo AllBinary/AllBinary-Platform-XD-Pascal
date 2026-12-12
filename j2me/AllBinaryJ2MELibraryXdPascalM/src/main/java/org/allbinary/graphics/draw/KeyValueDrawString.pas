@@ -95,7 +95,7 @@ begin
   Result := 0;
   l_graphics := p_graphics;
   l_y := p_y;
-  jm_process_1__hO(KeyValueDrawString__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(KeyValueDrawString__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

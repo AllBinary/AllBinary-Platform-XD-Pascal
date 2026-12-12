@@ -142,7 +142,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setSelectedHighScores_1__hO(this, l_highScores);
+  jm_setSelectedHighScores_1__hO__xHighScores(this, l_highScores);
   if (jexc <> 0) then
   begin
     Result := 0;

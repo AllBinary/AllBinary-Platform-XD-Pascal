@@ -90,7 +90,7 @@ var
 begin
   Result := 0;
   l_input := p_input;
-  Result := jm_isSubmission_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+  Result := jm_isSubmission_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
   Exit;
 end;
 function PlatformKeyFactory__m_isDelete_1__pO(this: Integer; p_input: Integer): Integer;
@@ -99,7 +99,7 @@ var
 begin
   Result := 0;
   l_input := p_input;
-  Result := jm_isDelete_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+  Result := jm_isDelete_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
   Exit;
 end;
 function PlatformKeyFactory__m_isBackSpace_1__pO(this: Integer; p_input: Integer): Integer;
@@ -108,7 +108,7 @@ var
 begin
   Result := 0;
   l_input := p_input;
-  Result := jm_isBackSpace_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+  Result := jm_isBackSpace_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
   Exit;
 end;
 function PlatformKeyFactory__m_isUp_1__pO(this: Integer; p_input: Integer): Integer;
@@ -117,7 +117,7 @@ var
 begin
   Result := 0;
   l_input := p_input;
-  Result := jm_isUp_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+  Result := jm_isUp_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
   Exit;
 end;
 function PlatformKeyFactory__m_isDown_1__pO(this: Integer; p_input: Integer): Integer;
@@ -126,7 +126,7 @@ var
 begin
   Result := 0;
   l_input := p_input;
-  Result := jm_isDown_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+  Result := jm_isDown_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
   Exit;
 end;
 function PlatformKeyFactory__m_isEnter_1__pO(this: Integer; p_input: Integer): Integer;
@@ -135,7 +135,7 @@ var
 begin
   Result := 0;
   l_input := p_input;
-  Result := jm_isEnter_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+  Result := jm_isEnter_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
   Exit;
 end;
 function PlatformKeyFactory__m_isLeft_1__pO(this: Integer; p_input: Integer): Integer;
@@ -144,7 +144,7 @@ var
 begin
   Result := 0;
   l_input := p_input;
-  Result := jm_isLeft_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+  Result := jm_isLeft_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
   Exit;
 end;
 function PlatformKeyFactory__m_isRight_1__pO(this: Integer; p_input: Integer): Integer;
@@ -153,7 +153,7 @@ var
 begin
   Result := 0;
   l_input := p_input;
-  Result := jm_isRight_1__hO(PCKeyFactory__s_getInstance_0(), l_input);
+  Result := jm_isRight_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
   Exit;
 end;
 

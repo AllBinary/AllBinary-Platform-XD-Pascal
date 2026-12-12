@@ -110,7 +110,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setOwnerLayerInterface_1__hO(CollidableWeaponBehavior__uget_collisionHelper(this), l_sourceLayerInterface);
+  jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(CollidableWeaponBehavior__uget_collisionHelper(this), l_sourceLayerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -126,11 +126,11 @@ begin
   Result := 0;
   l_ownerLayer := p_ownerLayer;
   l_collisionLayer := p_collisionLayer;
-  if (jm_isCollidable_1__hO(CollidableWeaponBehavior__uget_collisionHelper(this), l_collisionLayer) <> 0) then
+  if (jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableWeaponBehavior__uget_collisionHelper(this), l_collisionLayer) <> 0) then
   begin
     if (jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) <> jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)) then
     begin
-      Result := CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collisionLayer);
+      Result := CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer);
       Exit;
     end;
   end;
@@ -145,7 +145,7 @@ begin
   Result := 0;
   l_ownerLayer := p_ownerLayer;
   l_collisionLayer := p_collisionLayer;
-  CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collisionLayer);
+  CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -163,12 +163,12 @@ begin
   Result := 0;
   l_ownerLayer := p_ownerLayer;
   l_collidableInterfaceCompositeInterface := p_collidableInterfaceCompositeInterface;
-  if (jm_isCollidable_1__hO(CollidableWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface) <> 0) then
+  if (jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface) <> 0) then
   begin
     l_layerInterface := l_collidableInterfaceCompositeInterface;
     if (jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) <> jr_aget(jm_getGroupInterface_0(l_layerInterface), 0)) then
     begin
-      if (jm_isCollision_2__hOO(CollidableWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface) <> 0) then
+      if (jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface) <> 0) then
       begin
         Result := 1;
         Exit;
@@ -190,7 +190,7 @@ begin
   l_collidableInterfaceCompositeInterface := p_collidableInterfaceCompositeInterface;
   l_ownerDamageableInterface := l_ownerLayer;
   l_damageableInterface := l_collidableInterfaceCompositeInterface;
-  jm_process_2__hOO(CollidableWeaponBehavior__uget_damageUtil(this), l_ownerDamageableInterface, l_damageableInterface);
+  jm_process_2__hOO__xDamageableInterface_DamageableInterface(CollidableWeaponBehavior__uget_damageUtil(this), l_ownerDamageableInterface, l_damageableInterface);
   if (jexc <> 0) then
   begin
     Result := 0;

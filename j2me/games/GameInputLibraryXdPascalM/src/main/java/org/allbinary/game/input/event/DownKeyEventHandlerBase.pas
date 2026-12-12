@@ -88,9 +88,9 @@ var
 begin
   Result := 0;
   l_playerGameInput := p_playerGameInput;
-  if (jm_contains_1__hO(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput) = 0) then
+  if (jm_contains_1__hO__xPlayerGameInput(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput) = 0) then
   begin
-    jm_add_1__hO(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput);
+    jm_add_1__hO__xPlayerGameInput(DownKeyEventHandlerBase__uget_list(this), l_playerGameInput);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -122,13 +122,13 @@ var
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
-  jm_remove_1__hO(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
+  jm_remove_1__hO__xEventListenerInterface(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface);
+  BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -142,13 +142,13 @@ var
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
-  jm_remove_1__hO(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
+  jm_remove_1__hO__xEventListenerInterface(DownKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+  BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -184,7 +184,7 @@ begin
       begin
         Break;
       end;
-      jm_onDownKey_1__hO(l_playerGameInput, l_eventObject);
+      jm_onDownKey_1__hO__xInteger(l_playerGameInput, l_eventObject);
       if (jexc <> 0) then
       begin
         Break;
@@ -222,7 +222,7 @@ begin
       begin
         Break;
       end;
-      jm_processI_2__hOO(this, l_eventObject, l_eventListenerInterface);
+      jm_processI_2__hOO__xInteger_EventListenerInterface(this, l_eventObject, l_eventListenerInterface);
       if (jexc <> 0) then
       begin
         Break;
@@ -287,7 +287,7 @@ begin
       begin
         Break;
       end;
-      jm_onDownKeyEvent_1__hO(l_playerGameInput, l_eventObject);
+      jm_onDownKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject);
       if (jexc <> 0) then
       begin
         Break;
@@ -325,7 +325,7 @@ begin
       begin
         Break;
       end;
-      jm_processEvent_2__hOO(this, l_eventObject, l_eventListenerInterface);
+      jm_processEvent_2__hOO__xGameKeyEvent_EventListenerInterface(this, l_eventObject, l_eventListenerInterface);
       if (jexc <> 0) then
       begin
         Break;
@@ -365,7 +365,7 @@ begin
   l_eventObject := p_eventObject;
   l_eventListenerInterface := p_eventListenerInterface;
   l_downKeyEventListenerInterface := l_eventListenerInterface;
-  jm_onDownKey_1__hO(l_downKeyEventListenerInterface, l_eventObject);
+  jm_onDownKey_1__hO__xInteger(l_downKeyEventListenerInterface, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -383,7 +383,7 @@ begin
   l_eventObject := p_eventObject;
   l_eventListenerInterface := p_eventListenerInterface;
   l_downKeyEventListenerInterface := l_eventListenerInterface;
-  jm_onDownKeyEvent_1__hO(l_downKeyEventListenerInterface, l_eventObject);
+  jm_onDownKeyEvent_1__hO__xGameKeyEvent(l_downKeyEventListenerInterface, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;

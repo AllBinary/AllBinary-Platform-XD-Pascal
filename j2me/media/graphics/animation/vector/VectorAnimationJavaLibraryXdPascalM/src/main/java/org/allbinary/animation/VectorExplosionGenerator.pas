@@ -182,7 +182,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_newPoints := jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList));
+  l_newPoints := jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -235,7 +235,7 @@ begin
       begin
         Break;
       end;
-      jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList);
+      jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList);
       if (jexc <> 0) then
       begin
         Break;
@@ -325,14 +325,14 @@ begin
     begin
       Break;
     end;
-    l_sectionBasicArrayList := RandomTranslation__s_getInstance_2__hOI(l_sectionBasicArrayList, l_howMuch);
+    l_sectionBasicArrayList := RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int(l_sectionBasicArrayList, l_howMuch);
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (l_type = VectorExplosionGenerator__uget_ROTATION(this)) then
     begin
-      l_sectionBasicArrayList := jm_getInstanceList_2__hOI(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch);
+      l_sectionBasicArrayList := jm_getInstanceList_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch);
       if (jexc <> 0) then
       begin
         Break;

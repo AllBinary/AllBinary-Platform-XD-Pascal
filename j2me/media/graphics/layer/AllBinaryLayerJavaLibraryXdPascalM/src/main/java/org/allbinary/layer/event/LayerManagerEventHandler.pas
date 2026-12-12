@@ -92,9 +92,9 @@ var
 begin
   Result := 0;
   l_layerManagerEventListener := p_layerManagerEventListener;
-  if (jm_contains_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener) = 0) then
+  if (jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener) = 0) then
   begin
-    jm_add_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener);
+    jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -126,13 +126,13 @@ var
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
-  jm_remove_1__hO(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface);
+  jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+  BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -167,7 +167,7 @@ begin
       begin
         Break;
       end;
-      jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject);
+      jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject);
       if (jexc <> 0) then
       begin
         Break;
@@ -194,7 +194,7 @@ begin
     Result := 0;
     Exit;
   end;
-  BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+  BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -233,7 +233,7 @@ begin
       begin
         Break;
       end;
-      jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject);
+      jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject);
       if (jexc <> 0) then
       begin
         Break;
@@ -274,7 +274,7 @@ begin
         Break;
       end;
       l_layerManagerEventListenerInterface := (l_eventListenerInterface);
-      jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject);
+      jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject);
       if (jexc <> 0) then
       begin
         Break;
@@ -314,7 +314,7 @@ begin
   l_eventObject := p_eventObject;
   l_eventListenerInterface := p_eventListenerInterface;
   l_layerManagerEventListenerInterface := (l_eventListenerInterface);
-  jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject);
+  jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;

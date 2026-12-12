@@ -38,7 +38,7 @@ begin
     Exit;
   end;
   ColorFillBasePaintable__initFields(this);
-  jm_setBasicColorP_1__hO(this, l_basicColor);
+  jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -105,7 +105,7 @@ begin
     begin
       l_scaledWidth := jr_d2i((jd((jf(l_scaleX) * jf(jl2d(l_width))))));
       l_scaledHeight := jr_d2i((jd((jf(l_scaleY) * jf(jl2d(l_height))))));
-      l_scaledImage := jm_scale_3__hOII(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight);
+      l_scaledImage := jm_scale_3__hOII__xImage_int_int(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight);
       if (jexc <> 0) then
       begin
         Result := 0;

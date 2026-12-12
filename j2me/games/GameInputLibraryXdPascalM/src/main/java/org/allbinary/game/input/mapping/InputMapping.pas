@@ -134,7 +134,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
+  jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -146,7 +146,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
+  jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -158,21 +158,21 @@ begin
     Result := 0;
     Exit;
   end;
-  l_list := jm_getMappedInput_1__hO(this, l_input);
+  l_list := jm_getMappedInput_1__hO__xInput(this, l_input);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  if (jm_contains_1__hO(l_list, l_mappedToInput) <> 0) then
+  if (jm_contains_1__hO__xInput(l_list, l_mappedToInput) <> 0) then
   begin
-    jm_remove_1__hO(l_list, l_mappedToInput);
+    jm_remove_1__hO__xInput(l_list, l_mappedToInput);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_remove_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput);
+    jm_remove_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -190,7 +190,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -202,7 +202,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -229,7 +229,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -241,7 +241,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -279,21 +279,21 @@ begin
   Result := 0;
   l_input := p_input;
   l_mappedToInput := p_mappedToInput;
-  l_list := jm_getMappedInput_1__hO(this, l_input);
+  l_list := jm_getMappedInput_1__hO__xInput(this, l_input);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  if (jm_contains_1__hO(l_list, l_mappedToInput) = 0) then
+  if (jm_contains_1__hO__xInput(l_list, l_mappedToInput) = 0) then
   begin
-    jm_add_1__hO(l_list, l_mappedToInput);
+    jm_add_1__hO__xInput(l_list, l_mappedToInput);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_add_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput);
+    jm_add_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -308,7 +308,7 @@ var
 begin
   Result := 0;
   l_input := p_input;
-  Result := jm_contains_1__hO(InputMapping__uget_mappedList(this), l_input);
+  Result := jm_contains_1__hO__xInput(InputMapping__uget_mappedList(this), l_input);
   Exit;
 end;
 function InputMapping__m_getMappedInput_1__pO(this: Integer; p_id: Integer): Integer;
@@ -319,7 +319,7 @@ var
 begin
   Result := 0;
   l_id := p_id;
-  l_mappingInputCanBeNullList := jm_get_1__hO(InputMapping__uget_hashtable(this), l_id);
+  l_mappingInputCanBeNullList := jm_get_1__hO__xInput(InputMapping__uget_hashtable(this), l_id);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -333,7 +333,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_put_2__hOO(InputMapping__uget_hashtable(this), l_id, l_list);
+    jm_put_2__hOO__xInput_BasicArrayList(InputMapping__uget_hashtable(this), l_id, l_list);
     if (jexc <> 0) then
     begin
       Result := 0;

@@ -80,7 +80,7 @@ var
 begin
   Result := 0;
   l_task := p_task;
-  ThreadPool__m_runTaskWithPriority_1__hO(this, l_task);
+  ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -94,7 +94,7 @@ var
 begin
   Result := 0;
   l_task := p_task;
-  ThreadPool__m_runTask_1__hO(this, l_task);
+  ThreadPool__m_runTask_1__hO__xRunnable(this, l_task);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -58,7 +58,7 @@ begin
     Result := 0;
     Exit;
   end;
-  if (AppletUtil__s_isAppletLoader_1__hO(l_canvas) <> 0) then
+  if (AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas) <> 0) then
   begin
   end
   else if (J2MEUtil__s_isHTML_0() <> 0) then

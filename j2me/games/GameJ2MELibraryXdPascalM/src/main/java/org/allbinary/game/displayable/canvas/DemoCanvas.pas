@@ -315,7 +315,7 @@ begin
   end;
   DemoCanvas__uset_overlayPaintable(this, l_overlayPaintable);
   DemoCanvas__uset_highScoresFactoryInterface(this, l_highScoresFactoryInterface);
-  jm_setDefaultPaintableInterface_1__hO(this, l_paintable);
+  jm_setDefaultPaintableInterface_1__hO__xPaintable(this, l_paintable);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -422,7 +422,7 @@ begin
       begin
         Break;
       end;
-      jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType);
+      jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType);
       if (jexc <> 0) then
       begin
         Break;
@@ -515,7 +515,7 @@ begin
         Result := 0;
         Exit;
       end;
-      if ((jm_size_0(l_list) > 0) and (jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0)) = 0)) then
+      if ((jm_size_0(l_list) > 0) and (jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0)) = 0)) then
       begin
         jm_add_1__hU(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory));
         if (jexc <> 0) then
@@ -599,7 +599,7 @@ var
   l_commandArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N106225: Boolean;
+  jfirst_N106595: Boolean;
 begin
   Result := 0;
   l_cmdListener := p_cmdListener;
@@ -617,19 +617,19 @@ begin
   end;
   l_size := jr_alen(l_commandArray);
   l_index := 0;
-  jfirst_N106225 := True;
+  jfirst_N106595 := True;
   while True do
   begin
-    if (not jfirst_N106225) then
+    if (not jfirst_N106595) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N106225 := False;
+    jfirst_N106595 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
-    jm_addCommand_1__hO(this, jr_aget(l_commandArray, l_index));
+    jm_addCommand_1__hO__xCommand(this, jr_aget(l_commandArray, l_index));
     if (jexc <> 0) then
     begin
       Break;
@@ -646,7 +646,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCommandListener_1__hO(this, l_cmdListener);
+  jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -737,7 +737,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setMenuForm_1__hO(this, l_scrollSelectionForm);
+  jm_setMenuForm_1__hO__xScrollSelectionForm(this, l_scrollSelectionForm);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -755,7 +755,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_init_2__hOO(l_scrollSelectionForm, l_rectangle2, l_formType2);
+  jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle2, l_formType2);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -763,7 +763,7 @@ begin
   end;
   if (jm_getMenuForm_0(this) <> ScrollSelectionFormNoneFactory__s_getInstance_0()) then
   begin
-    jm_setMenuInputProcessor_1__hO(this, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), ($FFFFFFFF), this, jm_getMenuForm_0(this)));
+    jm_setMenuInputProcessor_1__hO__xCommandFormInputProcessor(this, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), ($FFFFFFFF), this, jm_getMenuForm_0(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -936,7 +936,7 @@ begin
       begin
         Break;
       end;
-      jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+      jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
       if (jexc <> 0) then
       begin
         Break;
@@ -999,7 +999,7 @@ begin
       begin
         Break;
       end;
-      jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+      jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
       if (jexc <> 0) then
       begin
         Break;
@@ -1165,43 +1165,43 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_paint_1__hO(DemoCanvas__uget_paintableInterface(this), l_graphics);
+  jm_paint_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paintXY_3__hOII(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0);
+  jm_paintXY_3__hOII__xGraphics_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(DemoCanvas__uget_highScoresPaintable(this), l_graphics);
+  jm_paint_1__hO__xGraphics(DemoCanvas__uget_highScoresPaintable(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(this), l_graphics);
+  jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(DemoCanvas__uget_overlayPaintable(this), l_graphics);
+  jm_paint_1__hO__xGraphics(DemoCanvas__uget_overlayPaintable(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(DemoCanvas__uget_fullscreenPaintable(this), l_graphics);
+  jm_paint_1__hO__xGraphics(DemoCanvas__uget_fullscreenPaintable(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(DemoCanvas__uget_progressPaintable(this), l_graphics);
+  jm_paint_1__hO__xGraphics(DemoCanvas__uget_progressPaintable(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1215,13 +1215,13 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_paintThreed_1__hO(DemoCanvas__uget_paintableInterface(this), l_graphics);
+  jm_paintThreed_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paintThreedXYZ_4__hOIII(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0, 0);
+  jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1271,7 +1271,7 @@ begin
       end
       else
       begin
-        jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(this), l_highScores);
+        jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(this), l_highScores);
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -1474,13 +1474,13 @@ var
 begin
   Result := 0;
   l_gameCanvas := DemoCanvas__uget_gameCanvas(this);
-  PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_ae94ee94d528a460)), jm_toString_1__hO(DemoCanvas__uget_stringUtil(this), l_gameCanvas))), this, jgetf_START(DemoCanvas__uget_commonStrings(this)));
+  PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_ae94ee94d528a460)), jm_toString_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_stringUtil(this), l_gameCanvas))), this, jgetf_START(DemoCanvas__uget_commonStrings(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  DemoCanvas__uset_canvasThread(this, jm_getInstanceGameCanvasRunnable_1__hO(DemoCanvas__uget_threadFactoryUtil(this), l_gameCanvas));
+  DemoCanvas__uset_canvasThread(this, jm_getInstanceGameCanvasRunnable_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_threadFactoryUtil(this), l_gameCanvas));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1646,13 +1646,13 @@ begin
           Result := 0;
           Exit;
         end;
-        jm_setThread_1__hO(DemoCanvas__uget_demoGameRunnable(this), l_thread);
+        jm_setThread_1__hO__xThread(DemoCanvas__uget_demoGameRunnable(this), l_thread);
         if (jexc <> 0) then
         begin
           Result := 0;
           Exit;
         end;
-        jm_start_1__hO(DemoCanvas__uget_threadFactoryUtil(this), l_thread);
+        jm_start_1__hO__xThread(DemoCanvas__uget_threadFactoryUtil(this), l_thread);
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -1920,7 +1920,7 @@ begin
       begin
         Break;
       end;
-      jm_setRunnable_1__hO(l_currentDisplayableFactory, l_demoGameRunnable);
+      jm_setRunnable_1__hO__xDemoGameRunnable(l_currentDisplayableFactory, l_demoGameRunnable);
       if (jexc <> 0) then
       begin
         Break;
@@ -1948,7 +1948,7 @@ begin
       begin
         Break;
       end;
-      jm_setRunnable_1__hO(l_currentDisplayableFactory, l_demoGameRunnable);
+      jm_setRunnable_1__hO__xDemoGameRunnable(l_currentDisplayableFactory, l_demoGameRunnable);
       if (jexc <> 0) then
       begin
         Break;

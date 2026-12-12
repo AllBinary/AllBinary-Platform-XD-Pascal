@@ -63,7 +63,7 @@ begin
   AllBinarySpriteRotationAnimationFactory__clinit();
   l_image := p_image;
   l_animationBehaviorFactory := p_animationBehaviorFactory;
-  Result := AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(l_image, 0, 0, l_animationBehaviorFactory);
+  Result := AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(l_image, 0, 0, l_animationBehaviorFactory);
   Exit;
 end;
 function AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO(p_image: Integer; p_dx: Integer; p_dy: Integer; p_animationBehaviorFactory: Integer): Integer;

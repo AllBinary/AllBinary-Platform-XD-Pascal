@@ -150,7 +150,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+  jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -174,7 +174,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+  jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -188,7 +188,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+  jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

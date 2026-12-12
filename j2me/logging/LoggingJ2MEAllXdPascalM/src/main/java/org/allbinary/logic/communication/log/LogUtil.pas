@@ -114,7 +114,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception);
+  jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -142,7 +142,7 @@ begin
   end;
   if (jr_classNameOf(l_anyType) <> 0) then
   begin
-    l_className := jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))));
+    l_className := jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -224,7 +224,7 @@ begin
   end;
   if (jr_classNameOf(l_anyType) <> 0) then
   begin
-    l_hashCodeValue := jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType);
+    l_hashCodeValue := jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -243,7 +243,7 @@ begin
       Exit;
     end;
   end;
-  l_message := jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
+  l_message := jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
   if (jexc <> 0) then
   begin
     Result := 0;

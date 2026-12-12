@@ -142,17 +142,17 @@ begin
     if (l_layerInterfaceCanBeNull <> 0) then
     begin
       l_layerInterface := l_layerInterfaceCanBeNull;
-      jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface);
+      jm_remove_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_destroyedEvent := jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface);
+      l_destroyedEvent := jm_getInstanceForLayer_1__hO__xAllBinaryLayer(l_destroyEventCircularStaticPool, l_layerInterface);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent);
+      jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent);
       if (jexc <> 0) then
       begin
         Break;

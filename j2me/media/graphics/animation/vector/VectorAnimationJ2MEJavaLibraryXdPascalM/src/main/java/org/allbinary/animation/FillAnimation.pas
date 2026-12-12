@@ -70,7 +70,7 @@ begin
   begin
     l_changed := 1;
   end;
-  IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+  IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -99,7 +99,7 @@ begin
   begin
     l_changed := 1;
   end;
-  IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor);
+  IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;

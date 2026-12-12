@@ -79,7 +79,7 @@ var
 begin
   Result := 0;
   l_key := p_key;
-  l_cacheableInterface := BasicArrayListResetablePool__m_remove_1__hO(this, l_key);
+  l_cacheableInterface := BasicArrayListResetablePool__m_remove_1__hO__xAny(this, l_key);
   if (jexc <> 0) then
   begin
     Result := 0;

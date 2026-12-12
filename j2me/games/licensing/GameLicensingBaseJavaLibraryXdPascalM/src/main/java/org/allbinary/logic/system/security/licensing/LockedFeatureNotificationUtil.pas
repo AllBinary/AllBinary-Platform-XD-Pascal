@@ -102,7 +102,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hO(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor);
+  jm_setBasicColorP_1__hO__xBasicColor(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;

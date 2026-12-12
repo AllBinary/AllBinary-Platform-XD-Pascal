@@ -130,12 +130,12 @@ begin
       begin
         Break;
       end;
-      jm_fireEvent_1__hO(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_gameKeyEvent);
+      jm_fireEvent_1__hO__xGameKeyEvent(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_gameKeyEvent);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
+      jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
       if (jexc <> 0) then
       begin
         Break;
@@ -154,12 +154,12 @@ begin
     begin
       Break;
     end;
-    jm_fireEventI_1__hO(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_keyCodeAsInteger);
+    jm_fireEventI_1__hO__xInteger(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_keyCodeAsInteger);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_fireEventI_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_deviceId), l_keyCodeAsInteger);
+    jm_fireEventI_1__hO__xInteger(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_deviceId), l_keyCodeAsInteger);
     if (jexc <> 0) then
     begin
       Break;
@@ -194,7 +194,7 @@ begin
   l_canvas := p_canvas;
   l_keyCode := p_keyCode;
   l_deviceId := p_deviceId;
-  jm_removeGameKeyEvent_4__hOIIZ(this, l_canvas, l_keyCode, l_deviceId, 0);
+  jm_removeGameKeyEvent_4__hOIIZ__xCanvas_int_int_boolean(this, l_canvas, l_keyCode, l_deviceId, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -220,7 +220,7 @@ begin
   l_repeated := p_repeated;
   while True do
   begin
-    l_gameKey := jm_getInstanceForCanvas_2__hOI(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this), l_canvas, l_keyCode);
+    l_gameKey := jm_getInstanceForCanvas_2__hOI__xCanvas_int(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this), l_canvas, l_keyCode);
     if (jexc <> 0) then
     begin
       Break;
@@ -228,17 +228,17 @@ begin
     if (l_gameKey <> GameCanvasInputProcessor__uget_NONE(this)) then
     begin
       l_gameKeyEventSourceInterface := l_canvas;
-      l_gameKeyEvent := jm_getInstanceForInput_2__hOO(GameCanvasInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey);
+      l_gameKeyEvent := jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey(GameCanvasInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_fireEvent_1__hO(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent);
+      jm_fireEvent_1__hO__xGameKeyEvent(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
+      jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
       if (jexc <> 0) then
       begin
         Break;

@@ -124,7 +124,7 @@ begin
       begin
         Break;
       end;
-      l_key := GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+      l_key := GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType);
       if (jexc <> 0) then
       begin
         Break;

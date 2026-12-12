@@ -69,7 +69,7 @@ begin
   l_graphics := p_graphics;
   l_x := p_x;
   l_y := p_y;
-  VectorAnimation__m_paintXY_3__hOII(this, l_graphics, (l_x + AdjustedVectorAnimation__uget_dx(this)), (l_y + AdjustedVectorAnimation__uget_dy(this)));
+  VectorAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, (l_x + AdjustedVectorAnimation__uget_dx(this)), (l_y + AdjustedVectorAnimation__uget_dy(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

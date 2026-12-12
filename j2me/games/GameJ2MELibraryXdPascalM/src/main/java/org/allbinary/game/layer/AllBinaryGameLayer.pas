@@ -205,7 +205,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_paint_1__hO(AllBinaryGameLayer__uget_paintable(this), l_graphics);
+  jm_paint_1__hO__xGraphics(AllBinaryGameLayer__uget_paintable(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

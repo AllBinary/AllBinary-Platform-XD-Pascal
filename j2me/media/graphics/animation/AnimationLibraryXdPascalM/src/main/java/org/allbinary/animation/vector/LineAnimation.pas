@@ -50,7 +50,7 @@ begin
     Exit;
   end;
   LineAnimation__initFields(this);
-  jm_setBasicColorP_1__hO(this, l_basicColor);
+  jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -192,7 +192,7 @@ var
 begin
   Result := 0;
   l_basicColor := p_basicColor;
-  Animation__m_setBasicColorP_1__hO(this, l_basicColor);
+  Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;

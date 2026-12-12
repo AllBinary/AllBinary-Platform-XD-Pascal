@@ -231,7 +231,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_hardwareInterface := jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
+  l_hardwareInterface := jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
   if (jexc <> 0) then
   begin
     Result := 0;

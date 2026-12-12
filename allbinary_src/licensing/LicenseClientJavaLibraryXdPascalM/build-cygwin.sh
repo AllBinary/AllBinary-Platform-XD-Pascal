@@ -95,7 +95,67 @@ if [ -d "$dependency_dir/modules" ]; then
                 }
             }
             print "XdPascal duplicate file $relative: using $best (of @list)\n";
-            system("cp", "$modules/$best/$relative", "$target/$relative");
+            # XD Pascal integration s1 (newt3, PocketLang newt3/newt4 precedent): the chosen file plus the functions it lacks
+            # from the other files of the same class layout (the same // jfield line), with their globals and literals (a
+            # program holds every function of its dependencies: XmlRpc needs NoneOnly TsUtil.getByteArray next to TempBase TsUtil)
+            my %chosen = parse("$modules/$best/$relative");
+            my $extra = "";
+            my %have = map { lc($_) => 1 } @{$chosen{names}};
+            my %haveVar = map { lc($_) => 1 } @{$chosen{vars}};
+            for my $module (@list) {
+                next if $module eq $best;
+                my %other = parse("$modules/$module/$relative");
+                next if $other{jfield} ne $chosen{jfield};
+                my $added = 0;
+                for my $name (@{$other{names}}) {
+                    next if $have{lc($name)};
+                    $have{lc($name)} = 1;
+                    $extra .= $other{functions}{$name};
+                    $added++;
+                }
+                for my $var (@{$other{vars}}) {
+                    next if $haveVar{lc($var)};
+                    $haveVar{lc($var)} = 1;
+                    $extra .= $other{varLines}{$var};
+                }
+                if ($added > 0) {
+                    $extra .= join("", @{$other{jstr}});
+                    print "XdPascal duplicate file $relative: $added functions of $module added\n";
+                }
+            }
+            open(my $out, ">", "$target/$relative") or die "write $relative";
+            print $out $chosen{text};
+            print $out "\n" unless $chosen{text} =~ /\n$/;
+            print $out $extra;
+            close($out);
+        }
+        sub parse {
+            my ($file) = @_;
+            my %result = (text => "", jfield => "", names => [], vars => [], jstr => [], functions => {}, varLines => {});
+            open(my $in, "<", $file) or return %result;
+            my $current = undef;
+            while (my $line = <$in>) {
+                $result{text} .= $line;
+                if (defined $current) {
+                    $result{functions}{$current} .= $line;
+                    $current = undef if $line =~ /^end;/;
+                    next;
+                }
+                if ($line =~ /^function\s+([A-Za-z_][A-Za-z0-9_]*)/) {
+                    $current = $1;
+                    push @{$result{names}}, $current;
+                    $result{functions}{$current} = $line;
+                } elsif ($line =~ /^var\s+([A-Za-z_][A-Za-z0-9_]*)\s*:/) {
+                    push @{$result{vars}}, $1;
+                    $result{varLines}{$1} = $line;
+                } elsif ($line =~ /^\/\/\s*jfield\s/) {
+                    ($result{jfield} = $line) =~ s/\s+$//;
+                } elsif ($line =~ /^\/\/\s*jstr\s/) {
+                    push @{$result{jstr}}, $line;
+                }
+            }
+            close($in);
+            return %result;
         }
     ' "$dependency_dir/modules" "$tree"
 fi
@@ -128,11 +188,21 @@ cp jprogram.pas "$object_dir/"
 # "<file> (<line>) Error: <message>"; any exit code other than 0 fails. The exe it writes is removed (never run).
 errors=0
 compiled=0
+# XD Pascal integration s1 (newt2): a check program that the stock compiler refuses only for its identifier limit (one
+# function uses more than 2000 names: SWT OS__clinit sets every OS constant) is compiled again by xdpw_ab (the same XD
+# Pascal 0.12 source with larger tables); any other error, or an error of xdpw_ab, still fails
+limit_compiler="${XDPASCAL_RUN_COMPILER:-$(dirname "$compiler")/xdpw_ab.exe}"
 for program in "$prefix"_*.pas; do
     [ -f "$program" ] || continue
     output="$("$compiler" "$program" 2>&1)"
     status=$?
     rm -f "${program%.pas}.exe"
+    if [ "$status" != "0" ] && echo "$output" | grep -q -E ' Error: Maximum number of identifiers exceeded'; then
+        output="$("$limit_compiler" "$program" 2>&1)"
+        status=$?
+        rm -f "${program%.pas}.exe"
+        echo "XD Pascal check program $program over the 2000 identifiers of xdpw: compiled by xdpw_ab (exit $status)"
+    fi
     if [ "$status" != "0" ] || echo "$output" | grep -q -E ' Error: '; then
         errors=$((errors + 1))
         echo "$output" | grep -E 'Error' | head -5

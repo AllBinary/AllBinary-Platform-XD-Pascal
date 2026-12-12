@@ -173,13 +173,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCurrentPoint_1__hO(l_event, l_current);
+  jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event);
+  jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -211,13 +211,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCurrentPoint_1__hO(l_event, l_current);
+  jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event);
+  jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -258,7 +258,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setP2_1__hO(MotionGestureRecognizer__uget_line(this), l_current);
+  jm_setP2_1__hO__xGPoint(MotionGestureRecognizer__uget_line(this), l_current);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -370,7 +370,7 @@ begin
   end;
   MotionGestureRecognizer__uset_previous(this, l_current);
   MotionGestureRecognizer__uset_intermediate(this, l_current);
-  l_event := jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture);
+  l_event := jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -382,13 +382,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCurrentPoint_1__hO(l_event, l_current);
+  jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event);
+  jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -420,13 +420,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCurrentPoint_1__hO(l_event, l_current);
+  jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_fireEvent_1__hO(MotionGestureRecognizer__uget_movedMotionGesturesHandler(this), l_event);
+  jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_movedMotionGesturesHandler(this), l_event);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -463,7 +463,7 @@ begin
   begin
     l_newMotionGesture := jgetf_SCROLL_DOWN(l_touchMotionGestureFactory);
   end;
-  l_event := jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture);
+  l_event := jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -475,13 +475,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCurrentPoint_1__hO(l_event, l_current);
+  jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_fireEvent_1__hO(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this), l_event);
+  jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this), l_event);
   if (jexc <> 0) then
   begin
     Result := 0;

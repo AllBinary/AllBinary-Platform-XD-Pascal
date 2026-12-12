@@ -400,7 +400,7 @@ begin
     begin
       Break;
     end;
-    if (jm_isIdInList_2__hIO(this, l_index, l_excludeGroupList) = 0) then
+    if (jm_isIdInList_2__hIO__xint_BasicArrayList(this, l_index, l_excludeGroupList) = 0) then
     begin
       l_groupSize := jm_getGroupSizeById_1__hI(this, l_index);
       if (jexc <> 0) then
@@ -430,7 +430,7 @@ begin
   l_total := p_total;
   while (jm_size_0(GroupLayerManagerListener__uget_list(this)) <= (l_total + 1)) do
   begin
-    jm_add_1__hO(GroupLayerManagerListener__uget_list(this), BasicArrayListD__new_0());
+    jm_add_1__hO__xBasicArrayListD(GroupLayerManagerListener__uget_list(this), BasicArrayListD__new_0());
     if (jexc <> 0) then
     begin
       Break;
@@ -516,9 +516,9 @@ begin
         Break;
       end;
     end;
-    if (jm_contains_1__hO(l_groupList, l_layerInterface) = 0) then
+    if (jm_contains_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface) = 0) then
     begin
-      jm_add_1__hO(l_groupList, l_layerInterface);
+      jm_add_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface);
       if (jexc <> 0) then
       begin
         Break;
@@ -586,7 +586,7 @@ begin
     begin
       Break;
     end;
-    jm_remove_1__hO(l_groupList, l_layerInterface);
+    jm_remove_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface);
     if (jexc <> 0) then
     begin
       Break;

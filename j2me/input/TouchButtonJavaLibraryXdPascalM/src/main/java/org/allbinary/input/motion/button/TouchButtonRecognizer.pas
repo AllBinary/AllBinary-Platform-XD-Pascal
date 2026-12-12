@@ -109,7 +109,7 @@ begin
   Result := 0;
   l_touchButtonInput := p_touchButtonInput;
   l_deviceId := p_deviceId;
-  jm_release_2__hOI(TouchButtonRecognizer__uget_releaseHelper(this), l_touchButtonInput, l_deviceId);
+  jm_release_2__hOI__xTouchButtonInput_int(TouchButtonRecognizer__uget_releaseHelper(this), l_touchButtonInput, l_deviceId);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -121,19 +121,19 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_fireEvent_1__hO(TouchButtonRecognizer__uget_upGameKeyEventHandler(this), l_gameKeyEvent);
+  jm_fireEvent_1__hO__xGameKeyEvent(TouchButtonRecognizer__uget_upGameKeyEventHandler(this), l_gameKeyEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
+  jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_remove_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput);
+  jm_remove_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -159,7 +159,7 @@ begin
   l_y := p_y;
   l_deviceId := p_deviceId;
   l_touchButtonInput := TouchButtonRecognizer__uget_lastPressedTouchButtonInput(this);
-  if (jm_contains_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput) <> 0) then
+  if (jm_contains_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput) <> 0) then
   begin
     TouchButtonRecognizer__uset_lastPressedTouchButtonInput(this, jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()));
     if (jexc <> 0) then
@@ -167,7 +167,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_processRelease_2__hOI(this, l_touchButtonInput, l_deviceId);
+    jm_processRelease_2__hOI__xTouchButtonInput_int(this, l_touchButtonInput, l_deviceId);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -222,7 +222,7 @@ begin
         begin
           Break;
         end;
-        jm_processRelease_2__hOI(this, l_touchButtonInput, l_deviceId);
+        jm_processRelease_2__hOI__xTouchButtonInput_int(this, l_touchButtonInput, l_deviceId);
         if (jexc <> 0) then
         begin
           Break;
@@ -304,15 +304,15 @@ begin
       begin
         Break;
       end;
-      if (jm_contains_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput) = 0) then
+      if (jm_contains_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput) = 0) then
       begin
-        jm_release_2__hOI(TouchButtonRecognizer__uget_releaseHelper(this), l_touchButtonInput, l_deviceId);
+        jm_release_2__hOI__xTouchButtonInput_int(TouchButtonRecognizer__uget_releaseHelper(this), l_touchButtonInput, l_deviceId);
         if (jexc <> 0) then
         begin
           Break;
         end;
         TouchButtonRecognizer__uset_lastPressedTouchButtonInput(this, l_touchButtonInput);
-        jm_add_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput);
+        jm_add_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput);
         if (jexc <> 0) then
         begin
           Break;
@@ -322,12 +322,12 @@ begin
         begin
           Break;
         end;
-        jm_fireEvent_1__hO(TouchButtonRecognizer__uget_downGameKeyEventHandler(this), l_gameKeyEvent);
+        jm_fireEvent_1__hO__xGameKeyEvent(TouchButtonRecognizer__uget_downGameKeyEventHandler(this), l_gameKeyEvent);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
+        jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
         if (jexc <> 0) then
         begin
           Break;

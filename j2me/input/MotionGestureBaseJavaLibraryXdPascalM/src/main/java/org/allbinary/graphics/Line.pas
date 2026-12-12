@@ -41,13 +41,13 @@ begin
     Exit;
   end;
   Line__uset_p2(this, Line__uget_p1(this));
-  jm_setP1_1__hO(this, l_p1);
+  jm_setP1_1__hO__xGPoint(this, l_p1);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setP2_1__hO(this, l_p2);
+  jm_setP2_1__hO__xGPoint(this, l_p2);
   if (jexc <> 0) then
   begin
     Result := 0;

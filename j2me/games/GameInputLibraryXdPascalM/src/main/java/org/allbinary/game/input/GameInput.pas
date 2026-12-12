@@ -77,14 +77,14 @@ var
 begin
   Result := 0;
   l_gameKeyEvent := p_gameKeyEvent;
-  if ((GameInput__uget_isRemoveDuplicateKeyPresses(this) <> 0) and (jm_contains_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent) <> 0)) then
+  if ((GameInput__uget_isRemoveDuplicateKeyPresses(this) <> 0) and (jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent) <> 0)) then
   begin
     Result := 0;
     Exit;
   end;
   if (l_gameKeyEvent <> 0) then
   begin
-    jm_add_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -108,7 +108,7 @@ var
 begin
   Result := 0;
   l_gameKeyEvent := p_gameKeyEvent;
-  jm_add_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
+  jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -122,7 +122,7 @@ var
 begin
   Result := 0;
   l_gameKeyEvent := p_gameKeyEvent;
-  Result := jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
+  Result := jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
   Exit;
 end;
 function GameInput__m_clear_0(this: Integer): Integer;

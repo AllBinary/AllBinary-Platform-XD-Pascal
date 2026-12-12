@@ -71,7 +71,7 @@ var
 begin
   Result := 0;
   l_motionGestureEvent := p_motionGestureEvent;
-  CommandFormInputProcessor__m_processMotionInput_1__hO(this, l_motionGestureEvent);
+  CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
   if (jexc <> 0) then
   begin
     Result := 0;

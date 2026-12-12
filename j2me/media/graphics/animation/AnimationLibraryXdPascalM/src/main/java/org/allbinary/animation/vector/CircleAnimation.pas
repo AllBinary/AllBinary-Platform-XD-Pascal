@@ -44,7 +44,7 @@ begin
   CircleAnimation__initFields(this);
   CircleAnimation__uset_width(this, l_width);
   CircleAnimation__uset_height(this, l_height);
-  jm_setBasicColorP_1__hO(this, l_basicColor);
+  jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -108,7 +108,7 @@ var
 begin
   Result := 0;
   l_basicColor := p_basicColor;
-  Animation__m_setBasicColorP_1__hO(this, l_basicColor);
+  Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;

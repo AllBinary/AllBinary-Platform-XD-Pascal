@@ -69,9 +69,9 @@ var
 begin
   Result := 0;
   l_advertisementProcessorInterface := p_advertisementProcessorInterface;
-  if (jm_contains_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface) = 0) then
+  if (jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface) = 0) then
   begin
-    jm_add_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface);
+    jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -196,9 +196,9 @@ var
 begin
   Result := 0;
   l_advertisementProcessorInterface := p_advertisementProcessorInterface;
-  if (jm_contains_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface) = 0) then
+  if (jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface) = 0) then
   begin
-    jm_add_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface);
+    jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface);
     if (jexc <> 0) then
     begin
       Result := 0;

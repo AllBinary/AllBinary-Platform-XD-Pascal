@@ -62,7 +62,7 @@ begin
   l_item := p_item;
   l_dx := p_dx;
   l_dy := p_dy;
-  Result := jm_getSelectedIndexForPointVerticalDx_4__hIOII(ScrollSelectionFormVericalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy);
+  Result := jm_getSelectedIndexForPointVerticalDx_4__hIOII__xint_ABCustomItem_int_int(ScrollSelectionFormVericalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy);
   Exit;
 end;
 

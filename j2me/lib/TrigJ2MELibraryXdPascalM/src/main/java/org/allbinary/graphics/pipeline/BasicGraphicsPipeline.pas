@@ -131,7 +131,7 @@ begin
     end
     else
     begin
-      jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+      jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint);
       if (jexc <> 0) then
       begin
         Break;
@@ -253,7 +253,7 @@ begin
       begin
         Break;
       end;
-      jm_add_1__hO(l_newBasicArrayList, l_point);
+      jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point);
       if (jexc <> 0) then
       begin
         Break;
@@ -261,7 +261,7 @@ begin
     end
     else
     begin
-      jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+      jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint);
       if (jexc <> 0) then
       begin
         Break;
@@ -355,7 +355,7 @@ begin
       begin
         Break;
       end;
-      jm_add_1__hO(l_newBasicArrayList, l_point);
+      jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point);
       if (jexc <> 0) then
       begin
         Break;
@@ -363,7 +363,7 @@ begin
     end
     else
     begin
-      jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+      jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint);
       if (jexc <> 0) then
       begin
         Break;

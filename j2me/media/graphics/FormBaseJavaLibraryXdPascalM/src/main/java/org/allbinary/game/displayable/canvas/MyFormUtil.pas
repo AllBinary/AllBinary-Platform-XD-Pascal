@@ -137,7 +137,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_width := MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_TOTAL_CHAR_WIDTH);
+  l_width := MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_TOTAL_CHAR_WIDTH);
   if (jexc <> 0) then
   begin
     Result := 0;

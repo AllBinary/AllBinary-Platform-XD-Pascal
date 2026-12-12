@@ -83,7 +83,7 @@ begin
   Result := 0;
   l_file := p_file;
   l_childFilePath := p_childFilePath;
-  Result := AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath);
+  Result := AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath);
   Exit;
 end;
 function FileFactory__m_isFile_1__pS(this: Integer; p_path: Integer): Integer;

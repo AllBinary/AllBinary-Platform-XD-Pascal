@@ -303,7 +303,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(PacePatrolAI__uget_trackingList(this), l_trackingEvent);
+  jm_add_1__hO__xTrackingEvent(PacePatrolAI__uget_trackingList(this), l_trackingEvent);
   if (jexc <> 0) then
   begin
     Result := 0;

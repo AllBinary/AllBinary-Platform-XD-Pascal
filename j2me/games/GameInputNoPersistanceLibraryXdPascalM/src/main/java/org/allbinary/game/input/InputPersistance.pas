@@ -67,7 +67,7 @@ var
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
-  l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+  l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -115,7 +115,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(InputPersistance__uget_valueList(this), l_hashtable);
+    jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(this), l_hashtable);
     if (jexc <> 0) then
     begin
       Break;
@@ -157,13 +157,13 @@ begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
   l_hashtable := p_hashtable;
-  PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)));
+  PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+  l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -172,7 +172,7 @@ begin
   l_gameActionInput := 0;
   l_list := 0;
   l_input := 0;
-  l_inputObjectArray := jm_getKeysAsArray_1__hO(InputPersistance__uget_hashtableUtil(this), l_hashtable);
+  l_inputObjectArray := jm_getKeysAsArray_1__hO__xABHashtable(InputPersistance__uget_hashtableUtil(this), l_hashtable);
   if (jexc <> 0) then
   begin
     Result := 0;

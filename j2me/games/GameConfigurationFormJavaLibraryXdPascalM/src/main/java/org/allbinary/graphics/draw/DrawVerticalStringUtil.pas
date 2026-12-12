@@ -396,7 +396,7 @@ begin
         jt_1 := l_index;
         jt_0 := l_extraLines;
         l_extraLines := l_extraLines + 1;
-        jm_drawCenterString_6__hOSIIII(jt_3, jt_4, jt_5, jt_6, jt_7, jt_8, (jt_2 + ((((jt_1 + jt_0)) * DrawVerticalStringUtil__uget_charHeight(this)))));
+        jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(jt_3, jt_4, jt_5, jt_6, jt_7, jt_8, (jt_2 + ((((jt_1 + jt_0)) * DrawVerticalStringUtil__uget_charHeight(this)))));
         if (jexc <> 0) then
         begin
           Break;

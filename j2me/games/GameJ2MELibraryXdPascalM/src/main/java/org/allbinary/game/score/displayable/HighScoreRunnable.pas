@@ -109,7 +109,7 @@ begin
     begin
       Break;
     end;
-    jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas);
+    jm_onChangeRepaint_1__hO__xHighScoresCanvas(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas);
     if (jexc <> 0) then
     begin
       Break;

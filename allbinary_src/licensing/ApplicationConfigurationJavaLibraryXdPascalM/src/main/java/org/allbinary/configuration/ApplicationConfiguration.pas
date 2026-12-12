@@ -389,7 +389,7 @@ begin
   end;
   jsave_N73076 := jexc;
   jexc := 0;
-  jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable);
+  jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -421,7 +421,7 @@ begin
       Result := 0;
       Exit;
     end;
-    if (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0) then
+    if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0) then
     begin
       if (jm_isFullscreen_0(this) = 0) then
       begin

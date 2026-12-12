@@ -92,7 +92,7 @@ var
 begin
   Result := 0;
   l_list := p_list;
-  l_i_random := jm_getRandomIndex_1__hO(this, l_list);
+  l_i_random := jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -118,7 +118,7 @@ var
   l_size: Integer;
   l_secondSwapIndex: Integer;
   l_index: Integer;
-  jfirst_N68128: Boolean;
+  jfirst_N68114: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -132,14 +132,14 @@ begin
   l_size := jidiv(l_lastMinusOneIndex, 2);
   l_secondSwapIndex := 0;
   l_index := 0;
-  jfirst_N68128 := True;
+  jfirst_N68114 := True;
   while True do
   begin
-    if (not jfirst_N68128) then
+    if (not jfirst_N68114) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68128 := False;
+    jfirst_N68114 := False;
     if (not (l_index <= l_size)) then
     begin
       Break;
@@ -155,7 +155,7 @@ begin
     begin
       Break;
     end;
-    jm_addAt_2__hIO(l_list, (l_secondSwapIndex + 1), l_temp);
+    jm_addAt_2__hIO__xint_Any(l_list, (l_secondSwapIndex + 1), l_temp);
     if (jexc <> 0) then
     begin
       Break;
@@ -175,7 +175,7 @@ var
   l_size: Integer;
   l_stringBuffer: Integer;
   l_index: Integer;
-  jfirst_N68654: Boolean;
+  jfirst_N68640: Boolean;
   l_usedList: Integer;
 begin
   Result := 0;
@@ -206,14 +206,14 @@ begin
     Exit;
   end;
   l_index := (l_size - 1);
-  jfirst_N68654 := True;
+  jfirst_N68640 := True;
   while True do
   begin
-    if (not jfirst_N68654) then
+    if (not jfirst_N68640) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N68654 := False;
+    jfirst_N68640 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -323,7 +323,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), l_list);
+  jm_reverse_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_list);
   if (jexc <> 0) then
   begin
     Result := 0;

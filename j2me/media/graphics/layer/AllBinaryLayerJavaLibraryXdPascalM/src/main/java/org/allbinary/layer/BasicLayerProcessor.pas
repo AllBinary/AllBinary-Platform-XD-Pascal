@@ -79,9 +79,9 @@ var
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
-  if (jm_contains_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface) = 0) then
+  if (jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface) = 0) then
   begin
-    jm_add_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface);
+    jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface);
     if (jexc <> 0) then
     begin
       Result := 0;

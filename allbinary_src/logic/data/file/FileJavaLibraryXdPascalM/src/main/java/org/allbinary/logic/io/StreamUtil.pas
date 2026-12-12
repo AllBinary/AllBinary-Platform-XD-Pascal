@@ -151,7 +151,7 @@ begin
   end;
   jsave_N69233 := jexc;
   jexc := 0;
-  jm_close_1__hO(this, l_outputStream);
+  jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -158,7 +158,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_save_1__hO(this, l_abeClientInformation);
+  jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -172,13 +172,13 @@ var
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
-  jm_deleteAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
+  jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_save_1__hO(this, l_abeClientInformation);
+  jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -240,7 +240,7 @@ begin
   end;
   while True do
   begin
-    jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
+    jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
     if (jexc <> 0) then
     begin
       Break;
@@ -257,19 +257,19 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_deleteRecoreStore_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
+    jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_setDefault_1__hO(this, l_abeClientInformation);
+    jm_setDefault_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
+    jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -321,20 +321,20 @@ begin
     begin
       Break;
     end;
-    while (jm_hasMoreElements_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration) <> 0) do
+    while (jm_hasMoreElements_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration) <> 0) do
     begin
-      l_mappedToInput := jm_nextElement_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration);
+      l_mappedToInput := jm_nextElement_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_gameActionInput := jm_get_1__hO(l_hashtable, l_mappedToInput);
+      l_gameActionInput := jm_get_1__hO__xInput(l_hashtable, l_mappedToInput);
       if (jexc <> 0) then
       begin
         Break;
       end;
       l_totalMappedTo := (l_totalMappedTo + 1);
-      jm_add_2__hOO(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput);
+      jm_add_2__hOO__xInput_Input(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput);
       if (jexc <> 0) then
       begin
         Break;

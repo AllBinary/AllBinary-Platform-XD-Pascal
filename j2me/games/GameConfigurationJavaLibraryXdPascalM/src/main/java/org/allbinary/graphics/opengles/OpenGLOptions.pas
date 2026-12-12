@@ -72,7 +72,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_2__hSO(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str(jls_8647ec2c84c4d849), l_openGLMultipleList);
+    jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str(jls_8647ec2c84c4d849), l_openGLMultipleList);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -96,7 +96,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jls_09e35397486c2728), l_openGLVersionSelectorMultipleList);
+    jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jls_09e35397486c2728), l_openGLVersionSelectorMultipleList);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -120,7 +120,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jls_b84ec3a87120d56c), l_openGLImageColorMultipleList);
+    jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str(jls_b84ec3a87120d56c), l_openGLImageColorMultipleList);
     if (jexc <> 0) then
     begin
       Result := 0;

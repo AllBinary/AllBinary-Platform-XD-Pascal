@@ -148,7 +148,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_process_1__hO(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -204,7 +204,7 @@ begin
       begin
         Break;
       end;
-      jm_paint_1__hO(l_layerInterface, l_graphics);
+      jm_paint_1__hO__xGraphics(l_layerInterface, l_graphics);
       if (jexc <> 0) then
       begin
         Break;
@@ -214,7 +214,7 @@ begin
       begin
         Break;
       end;
-      jm_paint_1__hO(l_countedLayerInterfaceFactory, l_graphics);
+      jm_paint_1__hO__xGraphics(l_countedLayerInterfaceFactory, l_graphics);
       if (jexc <> 0) then
       begin
         Break;

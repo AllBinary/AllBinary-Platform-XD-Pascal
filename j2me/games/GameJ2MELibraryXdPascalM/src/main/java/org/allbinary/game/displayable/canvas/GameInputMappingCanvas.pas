@@ -214,7 +214,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCommandListener_1__hO(this, l_cmdListener);
+  jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -314,7 +314,7 @@ begin
     begin
       Break;
     end;
-    jm_processInputMapping_2__hOO(this, l_gameKey, l_input);
+    jm_processInputMapping_2__hOO__xGameKey_Input(this, l_gameKey, l_input);
     if (jexc <> 0) then
     begin
       Break;
@@ -360,7 +360,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey));
+  jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -372,7 +372,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), l_input));
+  jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(GameInputMappingCanvas__uget_stringUtil(this), l_input));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -386,7 +386,7 @@ begin
   end;
   if (GameInputMappingCanvas__uget_selectedGameKey(this) <> GameInputMappingCanvas__uget_NONE(this)) then
   begin
-    jm_gameActionCrud_2__hOO(this, l_gameKey, l_input);
+    jm_gameActionCrud_2__hOO__xGameKey_Input(this, l_gameKey, l_input);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -395,7 +395,7 @@ begin
   end
   else
   begin
-    jm_setSelectedAction_1__hO(this, l_gameKey);
+    jm_setSelectedAction_1__hO__xGameKey(this, l_gameKey);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -410,7 +410,7 @@ var
 begin
   Result := 0;
   l_gameKey := p_gameKey;
-  jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_4616ce0de0707fe6)), jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))), this, jr_str(jls_f63befd1537b6275));
+  jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_4616ce0de0707fe6)), jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))), this, jr_str(jls_f63befd1537b6275));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -487,7 +487,7 @@ begin
       Result := 0;
       Exit;
     end;
-    l_isInputAlreadyMappedToSelectedAction := jm_contains_1__hO(l_list, l_input);
+    l_isInputAlreadyMappedToSelectedAction := jm_contains_1__hO__xInput(l_list, l_input);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -495,7 +495,7 @@ begin
     end;
     if (l_isInputAlreadyMappedToSelectedAction <> 0) then
     begin
-      jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_b9dc8fe1f55f84d7)), jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), l_input))), this, jr_str(jls_ba3dad1f72d8d9ca));
+      jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_b9dc8fe1f55f84d7)), jm_toString_1__hO__xInput(GameInputMappingCanvas__uget_stringUtil(this), l_input))), this, jr_str(jls_ba3dad1f72d8d9ca));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -517,7 +517,7 @@ begin
     end
     else
     begin
-      jm_addNewMapping_2__hOO(this, l_gameKey, l_input);
+      jm_addNewMapping_2__hOO__xGameKey_Input(this, l_gameKey, l_input);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -525,7 +525,7 @@ begin
       end;
     end;
   end
-  else if (jm_isDelete_1__hO(GameInputMappingCanvas__uget_inputMapping(this), l_input) <> 0) then
+  else if (jm_isDelete_1__hO__xInput(GameInputMappingCanvas__uget_inputMapping(this), l_input) <> 0) then
   begin
     jm_deleteCurrentMapping_0(this);
     if (jexc <> 0) then
@@ -536,7 +536,7 @@ begin
   end
   else
   begin
-    jm_setSelectedAction_1__hO(this, l_gameKey);
+    jm_setSelectedAction_1__hO__xGameKey(this, l_gameKey);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -563,13 +563,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_isInputAlreadyMapped := jm_isMapped_1__hO(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), l_input);
+  l_isInputAlreadyMapped := jm_isMapped_1__hO__xInput(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), l_input);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  if ((l_isInputAlreadyMapped = 0) and (jm_isSystemInput_1__hO(GameInputMappingCanvas__uget_inputMapping(this), l_input) = 0)) then
+  if ((l_isInputAlreadyMapped = 0) and (jm_isSystemInput_1__hO__xInput(GameInputMappingCanvas__uget_inputMapping(this), l_input) = 0)) then
   begin
     l_stringBuffer := StringMaker__new_0();
     if (jexc <> 0) then
@@ -629,7 +629,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setSelectedAction_1__hO(this, l_gameKey);
+    jm_setSelectedAction_1__hO__xGameKey(this, l_gameKey);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -773,25 +773,25 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_paint_1__hO(GameInputMappingCanvas__uget_colorFillPaintable(this), l_graphics);
+  jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_colorFillPaintable(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(GameInputMappingCanvas__uget_helpPaintable(this), l_graphics);
+  jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_helpPaintable(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(GameInputMappingCanvas__uget_paintable(this), l_graphics);
+  jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_paintable(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+  GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

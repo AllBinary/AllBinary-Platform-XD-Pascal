@@ -87,7 +87,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_paintXY_3__hOII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0);
+  jm_paintXY_3__hOII__xGraphics_int_int(HealthBar__uget_animationInterface(this), l_graphics, 0, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -101,7 +101,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_paintThreedXYZ_4__hOIII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0, 0);
+  jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(HealthBar__uget_animationInterface(this), l_graphics, 0, 0, 0);
   if (jexc <> 0) then
   begin
     Result := 0;

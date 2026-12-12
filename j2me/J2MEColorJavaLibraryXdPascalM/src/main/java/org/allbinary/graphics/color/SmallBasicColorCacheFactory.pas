@@ -155,7 +155,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(this, l_basicColor);
+  jm_add_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;

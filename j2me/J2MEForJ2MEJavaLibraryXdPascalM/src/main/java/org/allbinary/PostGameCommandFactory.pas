@@ -72,7 +72,7 @@ var
 begin
   Result := 0;
   l_canvas := p_canvas;
-  jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
+  jm_addCommands_1__hO__xMyCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -95,7 +95,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setDefaultValue_1__hO(this, l_defaultValue);
+  jm_setDefaultValue_1__hO__xInteger(this, l_defaultValue);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -107,13 +107,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setMinValue_1__hO(this, l_minValue);
+  jm_setMinValue_1__hO__xInteger(this, l_minValue);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setMaxValue_1__hO(this, l_maxValue);
+  jm_setMaxValue_1__hO__xInteger(this, l_maxValue);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -153,7 +153,7 @@ begin
   begin
     l_oldValue := GameConfiguration__uget_value(this);
     GameConfiguration__uset_value(this, l_value);
-    jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(this)), jr_str(jls_2f1c2c7ffcbfc80a)), jm_intValue_0(l_oldValue)), jr_str(jls_3501c7e67e015090)), jm_intValue_0(GameConfiguration__uget_value(this))))));
+    jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(this)), jr_str(jls_2f1c2c7ffcbfc80a)), jm_intValue_0(l_oldValue)), jr_str(jls_3501c7e67e015090)), jm_intValue_0(GameConfiguration__uget_value(this))))));
     if (jexc <> 0) then
     begin
       Result := 0;

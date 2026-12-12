@@ -116,7 +116,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hO(this, l_basicColor);
+  jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -428,7 +428,7 @@ begin
   l_string := p_string;
   l_string2 := p_string2;
   l_offset := p_offset;
-  jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -468,7 +468,7 @@ begin
   l_string2 := p_string2;
   l_offset := p_offset;
   l_offset2 := p_offset2;
-  jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -517,7 +517,7 @@ begin
   l_len2 := p_len2;
   l_xOffset := p_xOffset;
   l_xOffset2 := p_xOffset2;
-  jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -570,7 +570,7 @@ begin
   l_offset2 := p_offset2;
   l_len2 := p_len2;
   l_xOffset := p_xOffset;
-  jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -615,7 +615,7 @@ begin
   l_charArray := p_charArray;
   l_offset := p_offset;
   l_len := p_len;
-  jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -650,7 +650,7 @@ begin
   Result := 0;
   l_graphics := p_graphics;
   l_string := p_string;
-  jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

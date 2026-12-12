@@ -191,7 +191,7 @@ begin
   end
   else
   begin
-    jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command));
+    jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -333,7 +333,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_processMotionInput_1__hO(this, l_motionGestureEvent);
+    jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -379,9 +379,9 @@ begin
       Result := 0;
       Exit;
     end;
-    if (jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(this), l_point) <> 0) then
+    if (jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point) <> 0) then
     begin
-      l_index := jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(this), l_point);
+      l_index := jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point);
       if (jexc <> 0) then
       begin
         Result := 0;

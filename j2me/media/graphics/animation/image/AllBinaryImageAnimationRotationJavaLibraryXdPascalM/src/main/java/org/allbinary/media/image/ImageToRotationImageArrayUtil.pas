@@ -114,7 +114,7 @@ begin
     begin
       Break;
     end;
-    jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, (l_index * l_angleIncrement)));
+    jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI__xImage_int(l_imageRotationUtil, l_image, (l_index * l_angleIncrement)));
     if (jexc <> 0) then
     begin
       Break;

@@ -55,7 +55,7 @@ begin
   Result := 0;
   AbFileInputStream__clinit();
   l_file := p_file;
-  Result := AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
+  Result := AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)));
   Exit;
 end;
 function AbFileInputStream__s_createFromFile_1__pO(p_file: Integer): Integer;

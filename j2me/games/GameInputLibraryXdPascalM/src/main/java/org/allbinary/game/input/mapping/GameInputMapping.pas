@@ -52,7 +52,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setGameKey_1__hO(this, l_gameKey);
+  jm_setGameKey_1__hO__xGameKey(this, l_gameKey);
   if (jexc <> 0) then
   begin
     Result := 0;

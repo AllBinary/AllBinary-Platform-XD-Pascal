@@ -173,7 +173,7 @@ var
 begin
   Result := 0;
   l_command := p_command;
-  Result := jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command);
+  Result := jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command);
   Exit;
 end;
 function MyCanvas__m_addCommand_1__pO(this: Integer; p_command: Integer): Integer;
@@ -182,15 +182,15 @@ var
 begin
   Result := 0;
   l_command := p_command;
-  if (jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command) = 0) then
+  if (jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command) = 0) then
   begin
-    jm_push_1__hO(MyCanvas__uget_commandStack(this), l_command);
+    jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    Canvas__m_addCommand_1__hO(this, l_command);
+    Canvas__m_addCommand_1__hO__xCommand(this, l_command);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -205,13 +205,13 @@ var
 begin
   Result := 0;
   l_command := p_command;
-  jm_removeElement_1__hO(MyCanvas__uget_commandStack(this), l_command);
+  jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Canvas__m_removeCommand_1__hO(this, l_command);
+  Canvas__m_removeCommand_1__hO__xCommand(this, l_command);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -245,7 +245,7 @@ begin
     begin
       Break;
     end;
-    Canvas__m_removeCommand_1__hO(this, jm_pop_0(MyCanvas__uget_commandStack(this)));
+    Canvas__m_removeCommand_1__hO__xCommand(this, jm_pop_0(MyCanvas__uget_commandStack(this)));
     if (jexc <> 0) then
     begin
       Break;
@@ -264,7 +264,7 @@ var
 begin
   Result := 0;
   l_l := p_l;
-  Canvas__m_setCommandListener_1__hO(this, l_l);
+  Canvas__m_setCommandListener_1__hO__xCommandListener(this, l_l);
   if (jexc <> 0) then
   begin
     Result := 0;

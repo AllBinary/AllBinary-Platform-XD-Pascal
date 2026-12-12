@@ -77,7 +77,7 @@ begin
   l_eventObject := p_eventObject;
   l_eventListenerInterface := p_eventListenerInterface;
   l_gameFeatureListenerInterface := (l_eventListenerInterface);
-  jm_onGameFeatureChange_1__hO(l_gameFeatureListenerInterface, l_eventObject);
+  jm_onGameFeatureChange_1__hO__xGameFeatureEvent(l_gameFeatureListenerInterface, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;

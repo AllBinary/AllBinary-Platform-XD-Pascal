@@ -58,7 +58,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0);
+  jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -74,7 +74,7 @@ begin
       end;
     end;
   end;
-  SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager);
+  SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
   if (jexc <> 0) then
   begin
     Result := 0;

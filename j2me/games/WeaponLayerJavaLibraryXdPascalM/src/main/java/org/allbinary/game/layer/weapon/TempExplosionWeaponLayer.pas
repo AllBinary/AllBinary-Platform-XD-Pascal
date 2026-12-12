@@ -93,7 +93,7 @@ begin
       Exit;
     end;
   end;
-  SimpleWeaponLayer__m_processTick_1__hO(this, l_allBinaryLayerManager);
+  SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
   if (jexc <> 0) then
   begin
     Result := 0;

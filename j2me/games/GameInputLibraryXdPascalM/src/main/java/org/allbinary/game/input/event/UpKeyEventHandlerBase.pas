@@ -88,9 +88,9 @@ var
 begin
   Result := 0;
   l_playerGameInput := p_playerGameInput;
-  if (jm_contains_1__hO(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput) = 0) then
+  if (jm_contains_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput) = 0) then
   begin
-    jm_add_1__hO(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput);
+    jm_add_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -122,13 +122,13 @@ var
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
-  jm_remove_1__hO(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
+  jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface);
+  BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -142,13 +142,13 @@ var
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
-  jm_remove_1__hO(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
+  jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+  BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -184,7 +184,7 @@ begin
       begin
         Break;
       end;
-      jm_onUpKeyEvent_1__hO(l_playerGameInput, l_eventObject);
+      jm_onUpKeyEvent_1__hO__xInteger(l_playerGameInput, l_eventObject);
       if (jexc <> 0) then
       begin
         Break;
@@ -222,7 +222,7 @@ begin
       begin
         Break;
       end;
-      jm_processForInteger_2__hOO(this, l_eventObject, l_eventListenerInterface);
+      jm_processForInteger_2__hOO__xInteger_EventListenerInterface(this, l_eventObject, l_eventListenerInterface);
       if (jexc <> 0) then
       begin
         Break;
@@ -262,7 +262,7 @@ begin
   l_eventObject := p_eventObject;
   l_eventListenerInterface := p_eventListenerInterface;
   l_upKeyEventListenerInterface := l_eventListenerInterface;
-  jm_onUpKeyEvent_1__hO(l_upKeyEventListenerInterface, l_eventObject);
+  jm_onUpKeyEvent_1__hO__xInteger(l_upKeyEventListenerInterface, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;

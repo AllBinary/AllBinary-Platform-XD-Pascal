@@ -101,7 +101,7 @@ var
 begin
   Result := 0;
   l_gameConfiguration := p_gameConfiguration;
-  jm_add_1__hO(GameConfigurationSingleton__uget_list(this), l_gameConfiguration);
+  jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(this), l_gameConfiguration);
   if (jexc <> 0) then
   begin
     Result := 0;

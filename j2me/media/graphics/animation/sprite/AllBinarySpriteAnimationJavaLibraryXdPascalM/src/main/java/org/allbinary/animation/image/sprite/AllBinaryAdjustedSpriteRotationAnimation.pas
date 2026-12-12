@@ -75,7 +75,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(this, l_g);
+  jm_paint_1__hO__xGraphics(this, l_g);
   if (jexc <> 0) then
   begin
     Result := 0;

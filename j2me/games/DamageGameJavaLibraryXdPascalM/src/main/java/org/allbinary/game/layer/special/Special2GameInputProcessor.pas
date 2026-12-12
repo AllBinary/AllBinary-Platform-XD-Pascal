@@ -56,7 +56,7 @@ begin
   Result := 0;
   l_allbinaryLayerManager := p_allbinaryLayerManager;
   l_gameKeyEvent := p_gameKeyEvent;
-  jm_special2_2__hOO(Special2GameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent);
+  jm_special2_2__hOO__xAllBinaryLayerManager_GameKeyEvent(Special2GameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent);
   if (jexc <> 0) then
   begin
     Result := 0;

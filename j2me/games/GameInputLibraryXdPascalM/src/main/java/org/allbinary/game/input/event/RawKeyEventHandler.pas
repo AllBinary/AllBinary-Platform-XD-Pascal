@@ -156,7 +156,7 @@ begin
     begin
       Break;
     end;
-    jm_addListener_1__hO(this, l_eventListenerInterface);
+    jm_addListener_1__hO__xRawKeyEventListener(this, l_eventListenerInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -175,9 +175,9 @@ var
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
-  if (jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) = 0) then
+  if (jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) = 0) then
   begin
-    jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+    jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -192,9 +192,9 @@ var
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
-  if (jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) = 0) then
+  if (jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) = 0) then
   begin
-    jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+    jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -209,7 +209,7 @@ var
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
-  jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+  jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -223,7 +223,7 @@ var
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
-  jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+  jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -256,7 +256,7 @@ begin
       begin
         Break;
       end;
-      jm_process_4__hIIZO(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface);
+      jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface);
       if (jexc <> 0) then
       begin
         Break;

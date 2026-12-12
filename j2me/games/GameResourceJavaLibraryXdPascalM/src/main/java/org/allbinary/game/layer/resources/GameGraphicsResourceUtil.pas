@@ -171,7 +171,7 @@ begin
   begin
     l_graphicsFeature := jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory);
   end;
-  Result := jm_getStringForFeature_1__hO(this, l_graphicsFeature);
+  Result := jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature);
   Exit;
 end;
 function GameGraphicsResourceUtil__m_getStringForFeature_1__pO(this: Integer; p_graphicsFeature: Integer): Integer;

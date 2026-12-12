@@ -70,7 +70,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics);
+  jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -95,7 +95,7 @@ begin
     begin
       Break;
     end;
-    jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics);
+    jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics);
     if (jexc <> 0) then
     begin
       Break;
@@ -106,7 +106,7 @@ begin
     Result := 0;
     Exit;
   end;
-  GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+  GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

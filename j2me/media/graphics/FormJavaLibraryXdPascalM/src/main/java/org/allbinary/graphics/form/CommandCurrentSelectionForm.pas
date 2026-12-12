@@ -95,7 +95,7 @@ begin
     Result := 0;
     Exit;
   end;
-  ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(this, l_graphics);
+  ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -292,7 +292,7 @@ begin
     begin
       Break;
     end;
-    jm_preMeasurement_1__hO(jr_aget(l_items, l_index), l_graphics);
+    jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics);
     if (jexc <> 0) then
     begin
       Break;
@@ -384,7 +384,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor);
+    jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -423,7 +423,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor);
+    jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -463,7 +463,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor);
+    jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -502,7 +502,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor);
+    jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -539,13 +539,13 @@ var
 begin
   Result := 0;
   l_item := p_item;
-  l_result := ScrollCurrentSelectionForm__m_append_1__hO(this, l_item);
+  l_result := ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this, l_item);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_addAt_2__hIO(this, l_result, l_item);
+  jm_addAt_2__hIO__xint_ABCustomItem(this, l_result, l_item);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -593,7 +593,7 @@ begin
   Result := 0;
   l_itemNum := p_itemNum;
   l_item := p_item;
-  ScrollCurrentSelectionForm__m_insert_2__hIO(this, l_itemNum, l_item);
+  ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -609,7 +609,7 @@ begin
   Result := 0;
   l_itemNum := p_itemNum;
   l_item := p_item;
-  ScrollCurrentSelectionForm__m_set_2__hIO(this, l_itemNum, l_item);
+  ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -623,13 +623,13 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_process_1__hO(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  ScrollCurrentSelectionForm__m_paint_1__hO(this, l_graphics);
+  ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -651,13 +651,13 @@ begin
   l_item := p_item;
   l_x := p_x;
   l_y := p_y;
-  jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
+  jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Result := ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y);
+  Result := ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y);
   Exit;
 end;
 function CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
@@ -674,13 +674,13 @@ begin
   l_item := p_item;
   l_x := p_x;
   l_y := p_y;
-  jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
+  jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Result := ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y);
+  Result := ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y);
   Exit;
 end;
 

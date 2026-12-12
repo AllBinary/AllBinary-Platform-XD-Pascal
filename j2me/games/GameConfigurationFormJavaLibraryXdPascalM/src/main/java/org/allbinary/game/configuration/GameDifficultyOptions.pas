@@ -60,7 +60,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_initCommands_1__hO(this, l_commandListener);
+  jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -167,7 +167,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCommandListener_1__hO(this, l_cmdListener);
+  jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -209,7 +209,7 @@ begin
   l_list := p_list;
   l_name := p_name;
   l_option := p_option;
-  l_choiceGroup := jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option);
+  l_choiceGroup := jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option);
   if (jexc <> 0) then
   begin
     Result := 0;

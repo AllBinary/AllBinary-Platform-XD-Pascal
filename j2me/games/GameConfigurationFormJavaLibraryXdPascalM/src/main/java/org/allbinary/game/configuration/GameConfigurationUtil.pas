@@ -113,7 +113,7 @@ begin
   Result := 0;
   l_gameOptionsForm := p_gameOptionsForm;
   l_gauge := p_gauge;
-  jm_update_1__hO(this, l_gauge);
+  jm_update_1__hO__xGameConfigurationGauge(this, l_gauge);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -131,7 +131,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_updateChallange_2__hOO(this, l_gameOptionsForm, l_gameConfiguration);
+  jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(this, l_gameOptionsForm, l_gameConfiguration);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -222,7 +222,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setValue_1__hO(l_gameConfiguration, l_value);
+  jm_setValue_1__hO__xInteger(l_gameConfiguration, l_value);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -309,7 +309,7 @@ var
   l_gameConfigurationCentral: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79827: Boolean;
+  jfirst_N80197: Boolean;
   l_item: Integer;
   l_gauge: Integer;
   l_name: Integer;
@@ -369,14 +369,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N79827 := True;
+    jfirst_N80197 := True;
     while True do
     begin
-      if (not jfirst_N79827) then
+      if (not jfirst_N80197) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N79827 := False;
+      jfirst_N80197 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

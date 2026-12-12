@@ -70,7 +70,7 @@ begin
   l_y := p_y;
   if ((jm_isLocked_0(LockedUtil__s_getInstance_0()) <> 0) and (l_currentIndex >= jm_getLockedIndex_0(this))) then
   begin
-    jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, l_x, l_y);
     if (jexc <> 0) then
     begin
       Result := 0;

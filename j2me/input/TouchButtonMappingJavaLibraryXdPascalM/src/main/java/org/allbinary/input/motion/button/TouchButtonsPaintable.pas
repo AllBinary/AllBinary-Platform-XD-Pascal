@@ -107,7 +107,7 @@ begin
     begin
       Break;
     end;
-    jm_paint_1__hO(l_touchButton, l_graphics);
+    jm_paint_1__hO__xGraphics(l_touchButton, l_graphics);
     if (jexc <> 0) then
     begin
       Break;
@@ -133,7 +133,7 @@ begin
     begin
       Break;
     end;
-    jm_paintHint_1__hO(l_touchButton, l_graphics);
+    jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics);
     if (jexc <> 0) then
     begin
       Break;

@@ -77,7 +77,7 @@ begin
   l_eventObject := p_eventObject;
   l_eventListenerInterface := p_eventListenerInterface;
   l_displayChangeEventListener := (l_eventListenerInterface);
-  jm_onDisplayChangeEvent_1__hO(l_displayChangeEventListener, l_eventObject);
+  jm_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(l_displayChangeEventListener, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;

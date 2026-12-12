@@ -61,7 +61,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_draw_1__hO(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics);
+  jm_draw_1__hO__xGraphics(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

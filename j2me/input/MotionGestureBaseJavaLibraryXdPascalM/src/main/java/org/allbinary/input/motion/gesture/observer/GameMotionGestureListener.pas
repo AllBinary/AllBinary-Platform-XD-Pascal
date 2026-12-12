@@ -100,7 +100,7 @@ var
 begin
   Result := 0;
   l_ev := p_ev;
-  jm_onMotionGestureEvent_1__hO(this, l_ev);
+  jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -114,7 +114,7 @@ var
 begin
   Result := 0;
   l_ev := p_ev;
-  jm_onMotionGestureEvent_1__hO(this, l_ev);
+  jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -128,7 +128,7 @@ var
 begin
   Result := 0;
   l_ev := p_ev;
-  jm_onMotionGestureEvent_1__hO(this, l_ev);
+  jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -142,7 +142,7 @@ var
 begin
   Result := 0;
   l_ev := p_ev;
-  jm_onMotionGestureEvent_1__hO(this, l_ev);
+  jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -156,7 +156,7 @@ var
 begin
   Result := 0;
   l_ev := p_ev;
-  jm_onMotionGestureEvent_1__hO(this, l_ev);
+  jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -170,7 +170,7 @@ var
 begin
   Result := 0;
   l_ev := p_ev;
-  jm_onMotionGestureEvent_1__hO(this, l_ev);
+  jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -184,7 +184,7 @@ var
 begin
   Result := 0;
   l_ev := p_ev;
-  jm_onMotionGestureEvent_1__hO(this, l_ev);
+  jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -198,7 +198,7 @@ var
 begin
   Result := 0;
   l_ev := p_ev;
-  jm_onMotionGestureEvent_1__hO(this, l_ev);
+  jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -309,7 +309,7 @@ begin
     end;
     if (l_motionGestureInput = jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())) then
     begin
-      jm_onPressedMotionGestureEvent_1__hO(this, l_ev);
+      jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
       if (jexc <> 0) then
       begin
         Break;
@@ -317,7 +317,7 @@ begin
     end
     else if (l_motionGestureInput = jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())) then
     begin
-      jm_released_1__hO(this, l_ev);
+      jm_released_1__hO__xMotionGestureEvent(this, l_ev);
       if (jexc <> 0) then
       begin
         Break;
@@ -325,7 +325,7 @@ begin
     end
     else
     begin
-      jm_add_1__hO(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput);
+      jm_add_1__hO__xMotionGestureInput(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput);
       if (jexc <> 0) then
       begin
         Break;

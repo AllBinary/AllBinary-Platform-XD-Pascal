@@ -97,7 +97,7 @@ begin
   Result := 0;
   l_key := p_key;
   l_inputStream := p_inputStream;
-  l_image := jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream);
+  l_image := jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -112,7 +112,7 @@ var
 begin
   Result := 0;
   l_inputStream := p_inputStream;
-  Result := jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream);
+  Result := jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream);
   Exit;
 end;
 

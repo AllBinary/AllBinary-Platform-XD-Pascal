@@ -70,7 +70,7 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jm_isCollidable_1__hO(l_collidableBase, l_collidableInterfaceCompositeInterface) <> 0) then
+  if (jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface) <> 0) then
   begin
     l_layerManager := jm_getLayerManager_0(this);
     if (jexc <> 0) then
@@ -109,14 +109,14 @@ begin
       begin
         Break;
       end;
-      if ((jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface) <> 0) and (jm_isCollision_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) <> 0)) then
+      if ((jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface) <> 0) and (jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) <> 0)) then
       begin
-        jm_collide_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2);
+        jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_collide_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface);
+        jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface);
         if (jexc <> 0) then
         begin
           Break;

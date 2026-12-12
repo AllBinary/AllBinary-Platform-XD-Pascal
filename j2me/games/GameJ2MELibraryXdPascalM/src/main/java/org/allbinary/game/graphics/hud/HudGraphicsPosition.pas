@@ -61,7 +61,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setPoint_1__hO(this, l_point);
+  jm_setPoint_1__hO__xGPoint(this, l_point);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -53,7 +53,7 @@ begin
   Result := 0;
   l_velocityProperties := p_velocityProperties;
   l_nominator := p_nominator;
-  jm_reduce_3__hOII(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0());
+  jm_reduce_3__hOII__xVelocityProperties_int_int(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0());
   if (jexc <> 0) then
   begin
     Result := 0;

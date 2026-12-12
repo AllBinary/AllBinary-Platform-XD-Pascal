@@ -77,7 +77,7 @@ begin
   l_eventObject := p_eventObject;
   l_eventListenerInterface := p_eventListenerInterface;
   l_demoGameMidletEventListener := l_eventListenerInterface;
-  jm_onDemoGameMidletEvent_1__hO(l_demoGameMidletEventListener, l_eventObject);
+  jm_onDemoGameMidletEvent_1__hO__xDemoGameMidletEvent(l_demoGameMidletEventListener, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;

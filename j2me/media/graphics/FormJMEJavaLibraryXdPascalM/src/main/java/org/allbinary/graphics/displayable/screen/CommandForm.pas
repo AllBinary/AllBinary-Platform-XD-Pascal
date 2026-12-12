@@ -189,13 +189,13 @@ var
 begin
   Result := 0;
   l_command := p_command;
-  jm_push_1__hO(CommandForm__uget_commandStack(this), l_command);
+  jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Form__m_addCommand_1__hO(this, l_command);
+  Form__m_addCommand_1__hO__xCommand(this, l_command);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -229,7 +229,7 @@ begin
     begin
       Break;
     end;
-    Form__m_removeCommand_1__hO(this, jm_pop_0(CommandForm__uget_commandStack(this)));
+    Form__m_removeCommand_1__hO__xCommand(this, jm_pop_0(CommandForm__uget_commandStack(this)));
     if (jexc <> 0) then
     begin
       Break;

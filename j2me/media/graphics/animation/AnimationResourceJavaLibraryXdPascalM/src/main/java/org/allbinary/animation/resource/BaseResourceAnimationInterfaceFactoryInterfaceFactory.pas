@@ -122,7 +122,7 @@ begin
   Result := 0;
   l_resource := p_resource;
   l_animationInterfaceFactoryInterface := p_animationInterfaceFactoryInterface;
-  if (jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource) <> 0) then
+  if (jm_containsKey_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource) <> 0) then
   begin
     jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_0f509f828d26db73)), l_resource))));
     if (jexc <> 0) then
@@ -131,7 +131,7 @@ begin
       Exit;
     end;
   end;
-  jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface);
+  jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -189,7 +189,7 @@ begin
   Result := 0;
   l_resource := p_resource;
   l_rectangle := p_rectangle;
-  jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle);
+  jm_put_2__hSO__xString_Rectangle(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle);
   if (jexc <> 0) then
   begin
     Result := 0;

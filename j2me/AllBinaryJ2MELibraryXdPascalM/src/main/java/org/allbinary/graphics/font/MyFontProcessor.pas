@@ -78,7 +78,7 @@ begin
   MyFontProcessor__clinit();
   l_font := p_font;
   l_size := p_size;
-  Result := (MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * l_size);
+  Result := (MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * l_size);
   Exit;
 end;
 function MyFontProcessor__s_getInstance_0: Integer;

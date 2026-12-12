@@ -182,7 +182,7 @@ begin
         begin
           Break;
         end;
-        jm_paintXY_3__hOII(l_animationInterface, l_graphics, (l_x + AnimationDamageFloaters__uget_dx(this)), ((l_y - l_delta) + AnimationDamageFloaters__uget_dy(this)));
+        jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, (l_x + AnimationDamageFloaters__uget_dx(this)), ((l_y - l_delta) + AnimationDamageFloaters__uget_dy(this)));
         if (jexc <> 0) then
         begin
           Break;

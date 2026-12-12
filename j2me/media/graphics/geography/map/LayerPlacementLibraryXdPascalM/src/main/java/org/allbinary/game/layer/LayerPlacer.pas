@@ -94,7 +94,7 @@ begin
     begin
       Break;
     end;
-    jm_process_1__hO(this, l_layerPlacementInterface);
+    jm_process_1__hO__xLayerPlacementInterface(this, l_layerPlacementInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -123,7 +123,7 @@ var
 begin
   Result := 0;
   l_layerPlacementInterface := p_layerPlacementInterface;
-  l_relativePoint := jm_getPoint_1__hO(this, l_layerPlacementInterface);
+  l_relativePoint := jm_getPoint_1__hO__xLayerPlacementInterface(this, l_layerPlacementInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -153,14 +153,14 @@ begin
   l_y := 0;
   l_z := 0;
   l_layerInterface := 0;
-  while (jm_hasMoreElements_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration) <> 0) do
+  while (jm_hasMoreElements_1__hO__xEnumeration(LayerPlacer__uget_enumerationUtil(this), l_enumeration) <> 0) do
   begin
-    l_point := jm_nextElement_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration);
+    l_point := jm_nextElement_1__hO__xEnumeration(LayerPlacer__uget_enumerationUtil(this), l_enumeration);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_layerHashtable := jm_get_1__hO(l_hashtable, l_point);
+    l_layerHashtable := jm_get_1__hO__xGPoint(l_hashtable, l_point);
     if (jexc <> 0) then
     begin
       Break;
@@ -180,12 +180,12 @@ begin
     begin
       Break;
     end;
-    l_layerInterface := jm_getNexInstance_4__hOIII(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z);
+    l_layerInterface := jm_getNexInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_visit_1__hO(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface);
+    jm_visit_1__hO__xAllBinaryLayer(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface);
     if (jexc <> 0) then
     begin
       Break;

@@ -84,7 +84,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(l_paintableInterface, l_graphics);
+  jm_paint_1__hO__xGraphics(l_paintableInterface, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

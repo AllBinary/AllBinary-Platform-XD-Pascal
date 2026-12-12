@@ -61,7 +61,7 @@ begin
   Result := 0;
   l_touchButtonInput := p_touchButtonInput;
   l_deviceId := p_deviceId;
-  l_cancelTouchButtonInput := jm_getCancel_1__hO(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput);
+  l_cancelTouchButtonInput := jm_getCancel_1__hO__xTouchButtonInput(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -94,12 +94,12 @@ begin
       begin
         Break;
       end;
-      jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent);
+      jm_fireEvent_1__hO__xGameKeyEvent(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent);
+      jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent);
       if (jexc <> 0) then
       begin
         Break;

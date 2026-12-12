@@ -170,7 +170,7 @@ begin
   end;
   if (l_commandListener <> 0) then
   begin
-    jm_initCommands_1__hO(this, l_commandListener);
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
     if (jexc <> 0) then
     begin
       Result := 0;

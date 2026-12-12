@@ -101,7 +101,7 @@ var
 begin
   Result := 0;
   l_newHighScore := p_newHighScore;
-  jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
+  jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
   if (jexc <> 0) then
   begin
     Result := 0;

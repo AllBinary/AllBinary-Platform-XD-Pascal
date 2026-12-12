@@ -130,7 +130,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(CompositeGroup__uget_list(this), l_groupInterface);
+  jm_add_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -144,7 +144,7 @@ var
 begin
   Result := 0;
   l_groupInterface := p_groupInterface;
-  if (jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface) <> 0) then
+  if (jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface) <> 0) then
   begin
     Result := 1;
     Exit;

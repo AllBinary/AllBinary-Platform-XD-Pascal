@@ -71,7 +71,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   while True do
   begin
-    CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent);
+    CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if (jexc <> 0) then
     begin
       Break;
@@ -118,7 +118,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   while True do
   begin
-    CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent);
+    CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if (jexc <> 0) then
     begin
       Break;
@@ -165,7 +165,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   while True do
   begin
-    CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent);
+    CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if (jexc <> 0) then
     begin
       Break;
@@ -212,7 +212,7 @@ begin
   l_motionGestureEvent := p_motionGestureEvent;
   while True do
   begin
-    CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent);
+    CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
     if (jexc <> 0) then
     begin
       Break;

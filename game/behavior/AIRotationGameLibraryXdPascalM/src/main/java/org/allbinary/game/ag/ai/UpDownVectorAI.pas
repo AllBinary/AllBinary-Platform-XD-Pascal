@@ -137,7 +137,7 @@ begin
   else
   begin
     UpDownVectorAI__uset_index(this, 0);
-    jm_processAI_1__hO(this, l_allBinaryLayerManager);
+    jm_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
     if (jexc <> 0) then
     begin
       Result := 0;

@@ -98,7 +98,7 @@ var
 begin
   Result := 0;
   l_sourceLayerInterface := p_sourceLayerInterface;
-  jm_visit_1__hO(Points20kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
+  jm_visit_1__hO__xAllBinaryLayer(Points20kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;

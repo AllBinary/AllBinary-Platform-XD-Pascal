@@ -110,7 +110,7 @@ begin
   l_graphics := p_graphics;
   l_x := p_x;
   l_y := p_y;
-  CustomCustomItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y);
+  CustomCustomItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -77,7 +77,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(TerrainEventListener__uget_list(this), l_terrainEvent);
+  jm_add_1__hO__xTerrainEvent(TerrainEventListener__uget_list(this), l_terrainEvent);
   if (jexc <> 0) then
   begin
     Result := 0;

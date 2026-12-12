@@ -56,7 +56,7 @@ begin
   Result := 0;
   l_allbinaryLayerManager := p_allbinaryLayerManager;
   l_gameKeyEvent := p_gameKeyEvent;
-  jm_fire_2__hOO(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent);
+  jm_fire_2__hOO__xAllBinaryLayerManager_GameKeyEvent(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent);
   if (jexc <> 0) then
   begin
     Result := 0;

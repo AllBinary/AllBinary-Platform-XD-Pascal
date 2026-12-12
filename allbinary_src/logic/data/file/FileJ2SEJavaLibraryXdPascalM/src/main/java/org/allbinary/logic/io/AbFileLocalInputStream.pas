@@ -24,7 +24,7 @@ var
 begin
   Result := 0;
   l_file := p_file;
-  AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
+  AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)));
   if (jexc <> 0) then
   begin
     Result := 0;

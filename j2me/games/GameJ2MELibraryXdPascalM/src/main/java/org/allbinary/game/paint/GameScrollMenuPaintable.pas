@@ -37,7 +37,7 @@ begin
     Exit;
   end;
   GameScrollMenuPaintable__initFields(this);
-  jm_setColor_1__hO(this, l_basicColor);
+  jm_setColor_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -119,13 +119,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hO(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
+  jm_setBasicColorP_1__hO__xBasicColor(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setButtonBasicColor_1__hO(l_scrollSelectionForm, l_basicColor);
+  jm_setButtonBasicColor_1__hO__xBasicColor(l_scrollSelectionForm, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -158,7 +158,7 @@ begin
     end;
     if (l_stringComponent <> 0) then
     begin
-      jm_setForegroundBasicColor_1__hO(l_stringComponent, l_basicColor);
+      jm_setForegroundBasicColor_1__hO__xBasicColor(l_stringComponent, l_basicColor);
       if (jexc <> 0) then
       begin
         Break;

@@ -81,7 +81,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_paintXY_3__hOII(this, l_g, l_x, l_y);
+  jm_paintXY_3__hOII__xGraphics_int_int(this, l_g, l_x, l_y);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -105,7 +105,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(this, l_g);
+  jm_paint_1__hO__xGraphics(this, l_g);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -119,7 +119,7 @@ var
 begin
   Result := 0;
   l_g := p_g;
-  jm_paint_1__hO(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g);
+  jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g);
   if (jexc <> 0) then
   begin
     Result := 0;

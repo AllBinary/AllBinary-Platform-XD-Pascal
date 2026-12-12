@@ -113,15 +113,15 @@ var
 begin
   Result := 0;
   l_gameFeature := p_gameFeature;
-  jm_add_1__hO(this, l_gameFeature);
+  jm_add_1__hO__xFeature(this, l_gameFeature);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  if (jm_contains_1__hO(Features__uget_defaultList(this), l_gameFeature) = 0) then
+  if (jm_contains_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature) = 0) then
   begin
-    jm_add_1__hO(Features__uget_defaultList(this), l_gameFeature);
+    jm_add_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -136,7 +136,7 @@ var
 begin
   Result := 0;
   l_gameFeature := p_gameFeature;
-  if (jm_contains_1__hO(Features__uget_list(this), l_gameFeature) = 0) then
+  if (jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature) = 0) then
   begin
     jm_putF_3__hSOS(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jgetf_ADD(Features__uget_commonStrings(this)));
     if (jexc <> 0) then
@@ -144,13 +144,13 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_1__hO(Features__uget_list(this), l_gameFeature);
+    jm_add_1__hO__xFeature(Features__uget_list(this), l_gameFeature);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)));
+    jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -171,13 +171,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_remove_1__hO(this, l_gameFeature);
+  jm_remove_1__hO__xFeature(this, l_gameFeature);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_remove_1__hO(Features__uget_defaultList(this), l_gameFeature);
+  jm_remove_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -191,7 +191,7 @@ var
 begin
   Result := 0;
   l_gameFeature := p_gameFeature;
-  if (jm_contains_1__hO(Features__uget_list(this), l_gameFeature) <> 0) then
+  if (jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature) <> 0) then
   begin
     jm_putF_3__hSOS(Features__uget_logUtil(this), jgetf_START(Features__uget_commonStrings(this)), this, jgetf_REMOVE(Features__uget_commonStrings(this)));
     if (jexc <> 0) then
@@ -199,13 +199,13 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_remove_1__hO(Features__uget_list(this), l_gameFeature);
+    jm_remove_1__hO__xFeature(Features__uget_list(this), l_gameFeature);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)));
+    jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -358,7 +358,7 @@ var
 begin
   Result := 0;
   l_gameFeature := p_gameFeature;
-  Result := jm_contains_1__hO(Features__uget_defaultList(this), l_gameFeature);
+  Result := jm_contains_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature);
   Exit;
 end;
 function Features__m_isFeature_1__pO(this: Integer; p_gameFeature: Integer): Integer;
@@ -367,7 +367,7 @@ var
 begin
   Result := 0;
   l_gameFeature := p_gameFeature;
-  Result := jm_contains_1__hO(Features__uget_list(this), l_gameFeature);
+  Result := jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature);
   Exit;
 end;
 function Features__m_toggle_1__pO(this: Integer; p_gameFeature: Integer): Integer;
@@ -376,9 +376,9 @@ var
 begin
   Result := 0;
   l_gameFeature := p_gameFeature;
-  if (jm_isFeature_1__hO(this, l_gameFeature) <> 0) then
+  if (jm_isFeature_1__hO__xFeature(this, l_gameFeature) <> 0) then
   begin
-    jm_remove_1__hO(this, l_gameFeature);
+    jm_remove_1__hO__xFeature(this, l_gameFeature);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -387,7 +387,7 @@ begin
   end
   else
   begin
-    jm_add_1__hO(this, l_gameFeature);
+    jm_add_1__hO__xFeature(this, l_gameFeature);
     if (jexc <> 0) then
     begin
       Result := 0;

@@ -85,7 +85,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_init_2__hIO(this, l_total, l_countedPickedUpLayerInterfaceFactory);
+  jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory(this, l_total, l_countedPickedUpLayerInterfaceFactory);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -143,7 +143,7 @@ begin
   Result := 0;
   l_total := p_total;
   l_countedPickedUpLayerInterfaceFactory := p_countedPickedUpLayerInterfaceFactory;
-  jm_setCountedPickedUpLayerInterfaceFactory_1__hO(this, l_countedPickedUpLayerInterfaceFactory);
+  jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -172,7 +172,7 @@ begin
       Result := 0;
       Exit;
     end;
-    Result := jm_getNextInstance_4__hOIII(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z);
+    Result := jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z);
     Exit;
   end
   else
@@ -214,7 +214,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_process_1__hO(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
