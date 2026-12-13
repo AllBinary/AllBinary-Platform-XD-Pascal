@@ -222,7 +222,7 @@ begin
   Result := Layer__m_isVisible_0(this);
   Exit;
 end;
-function AllBinaryLayer__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function AllBinaryLayer__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -236,7 +236,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryLayer__m_onChangeEvent_1__pO(this: Integer; p_layerManagerEvent: Integer): Integer;
+function AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent(this: Integer; p_layerManagerEvent: Integer): Integer;
 var
   l_layerManagerEvent: Integer;
 begin
@@ -244,7 +244,7 @@ begin
   l_layerManagerEvent := p_layerManagerEvent;
   Result := 0;
 end;
-function AllBinaryLayer__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function AllBinaryLayer__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -318,7 +318,7 @@ begin
   Result := AllBinaryLayer__uget_viewPosition(this);
   Exit;
 end;
-function AllBinaryLayer__m_setViewPosition_1__pO(this: Integer; p_viewPosition: Integer): Integer;
+function AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase(this: Integer; p_viewPosition: Integer): Integer;
 var
   l_viewPosition: Integer;
 begin
@@ -375,7 +375,7 @@ begin
   Result := ($FFFFFFFF);
   Exit;
 end;
-function AllBinaryLayer__m_toStringAppend_1__pO(this: Integer; p_stringBuffer: Integer): Integer;
+function AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker(this: Integer; p_stringBuffer: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_commonSeps: Integer;
@@ -414,7 +414,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE()));
+  jm_append_1__hO(l_stringBuffer, AllBinaryLayer__sget_TYPE());
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -77,12 +77,12 @@ begin
   end;
   Result := this;
 end;
-function LivesHudWidget__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function LivesHudWidget__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_maxLives: Integer;
   l_index: Integer;
-  jfirst_N69809: Boolean;
+  jfirst_N69309: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -99,14 +99,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69809 := True;
+  jfirst_N69309 := True;
   while True do
   begin
-    if (not jfirst_N69809) then
+    if (not jfirst_N69309) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69809 := False;
+    jfirst_N69309 := False;
     if (not (l_index < l_maxLives)) then
     begin
       Break;
@@ -124,7 +124,7 @@ begin
   end;
   Result := 0;
 end;
-function LivesHudWidget__m_onDisplayChangeEvent_1__pO(this: Integer; p_displayChangeEvent: Integer): Integer;
+function LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: Integer; p_displayChangeEvent: Integer): Integer;
 var
   l_displayChangeEvent: Integer;
 begin
@@ -154,11 +154,11 @@ begin
   LivesHudWidget__uset_myFontProcessor(this, LivesHudWidget__uget_updateMyFontProcessor(this));
   Result := 0;
 end;
-function LivesHudWidget__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function LivesHudWidget__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_index: Integer;
-  jfirst_N70275: Boolean;
+  jfirst_N69775: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -169,10 +169,10 @@ begin
     Exit;
   end;
   l_index := jm_get_0(jm_getLifeInterface_0(this));
-  jfirst_N70275 := True;
+  jfirst_N69775 := True;
   while True do
   begin
-    jfirst_N70275 := False;
+    jfirst_N69775 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -191,7 +191,7 @@ begin
   end;
   Result := 0;
 end;
-function LivesHudWidget__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function LivesHudWidget__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

@@ -55,7 +55,7 @@ begin
   end;
   Result := this;
 end;
-function InputMappingEvent__m_setInputToGameKeyMapping_1__pO(this: Integer; p_inputToGameKeyMapping: Integer): Integer;
+function InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping(this: Integer; p_inputToGameKeyMapping: Integer): Integer;
 var
   l_inputToGameKeyMapping: Integer;
 begin

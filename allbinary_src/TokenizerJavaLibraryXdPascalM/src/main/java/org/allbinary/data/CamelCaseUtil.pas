@@ -73,7 +73,7 @@ begin
   Result := CamelCaseUtil__sget_instance();
   Exit;
 end;
-function CamelCaseUtil__m_getAsCamelCase_2__pSO(this: Integer; p_string: Integer; p_stringBuilder: Integer): Integer;
+function CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker(this: Integer; p_string: Integer; p_stringBuilder: Integer): Integer;
 var
   l_string: Integer;
   l_stringBuilder: Integer;
@@ -83,7 +83,7 @@ var
   l_size: Integer;
   l_word: Integer;
   l_i: Integer;
-  jfirst_N68086: Boolean;
+  jfirst_N69692: Boolean;
   jt_0: Integer;
 begin
   Result := 0;
@@ -127,14 +127,14 @@ begin
   end;
   l_word := 0;
   l_i := 0;
-  jfirst_N68086 := True;
+  jfirst_N69692 := True;
   while True do
   begin
-    if (not jfirst_N68086) then
+    if (not jfirst_N69692) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N68086 := False;
+    jfirst_N69692 := False;
     if (not (l_i < l_size)) then
     begin
       Break;

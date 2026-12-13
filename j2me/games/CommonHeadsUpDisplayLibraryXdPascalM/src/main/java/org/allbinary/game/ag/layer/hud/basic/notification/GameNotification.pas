@@ -78,7 +78,7 @@ begin
   end;
   Result := this;
 end;
-function GameNotification__m_add_3__pSOO(this: Integer; p_string: Integer; p_seconds: Integer; p_basicColor: Integer): Integer;
+function GameNotification__m_add_3__pSOO__xString_Integer_BasicColor(this: Integer; p_string: Integer; p_seconds: Integer; p_basicColor: Integer): Integer;
 var
   l_string: Integer;
   l_seconds: Integer;

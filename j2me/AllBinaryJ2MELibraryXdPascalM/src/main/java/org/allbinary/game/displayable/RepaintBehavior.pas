@@ -79,7 +79,7 @@ begin
   Result := RepaintBehavior__sget_instance();
   Exit;
 end;
-function RepaintBehavior__m_repaint_1__pO(this: Integer; p_canvas: Integer): Integer;
+function RepaintBehavior__m_repaint_1__pO__xCanvas(this: Integer; p_canvas: Integer): Integer;
 var
   l_canvas: Integer;
 begin
@@ -87,7 +87,7 @@ begin
   l_canvas := p_canvas;
   Result := 0;
 end;
-function RepaintBehavior__m_onChangeRepaint_1__pO(this: Integer; p_canvas: Integer): Integer;
+function RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas(this: Integer; p_canvas: Integer): Integer;
 var
   l_canvas: Integer;
   l_features: Integer;

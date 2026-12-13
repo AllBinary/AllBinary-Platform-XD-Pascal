@@ -404,7 +404,7 @@ var
   l_fileOutputStream: Integer;
   l_dataOutputStream: Integer;
   l_e: Integer;
-  jsave_N75077: Integer;
+  jsave_N74402: Integer;
 begin
   Result := 0;
   l_closeable := NullCloseable__sget_NULL_CLOSEABLE();
@@ -485,9 +485,9 @@ begin
       Exit;
     end;
   end;
-  jsave_N75077 := jexc;
+  jsave_N74402 := jexc;
   jexc := 0;
-  jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable);
+  jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -495,7 +495,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N75077;
+    jexc := jsave_N74402;
   end;
   if (jexc <> 0) then
   begin
@@ -632,7 +632,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLConfiguration__m_update_2__pOZ(this: Integer; p_gameFeature: Integer; p_colorLocked: Integer): Integer;
+function OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean(this: Integer; p_gameFeature: Integer; p_colorLocked: Integer): Integer;
 var
   l_gameFeature: Integer;
   l_colorLocked: Integer;
@@ -658,7 +658,7 @@ begin
   l_modified := 0;
   if (l_gameFeature = jgetf_OPENGL(l_openGLFeatureFactory)) then
   begin
-    if (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0) then
+    if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0) then
     begin
       if (jm_isOpenGL_0(this) = 0) then
       begin
@@ -687,11 +687,11 @@ begin
   end;
   if ((l_gameFeature = jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(l_openGLFeatureFactory)) or (l_gameFeature = jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))) then
   begin
-    if (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0) then
+    if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0) then
     begin
       if (l_gameFeature <> jm_getType_0(this)) then
       begin
-        jm_setType_1__hO(this, l_gameFeature);
+        jm_setType_1__hO__xOpenGLFeature(this, l_gameFeature);
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -703,11 +703,11 @@ begin
   end;
   if (((l_gameFeature = jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)) or (l_gameFeature = jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory))) or (l_gameFeature = jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory))) then
   begin
-    if (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0) then
+    if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0) then
     begin
       if (jm_getImageColor_0(this) <> l_gameFeature) then
       begin
-        jm_setImageColor_1__hO(this, l_gameFeature);
+        jm_setImageColor_1__hO__xOpenGLFeature(this, l_gameFeature);
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -749,11 +749,11 @@ begin
   end;
   if (((l_gameFeature = jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory)) or (l_gameFeature = jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))) or (l_gameFeature = jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))) then
   begin
-    if (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0) then
+    if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0) then
     begin
       if (jm_getColor_0(this) <> l_gameFeature) then
       begin
-        jm_setColor_1__hO(this, l_gameFeature);
+        jm_setColor_1__hO__xOpenGLFeature(this, l_gameFeature);
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -765,9 +765,9 @@ begin
   end;
   if ((l_gameFeature = jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)) or (l_gameFeature = jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))) then
   begin
-    if (jm_isFeature_1__hO(l_features, l_gameFeature) <> 0) then
+    if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) <> 0) then
     begin
-      jm_setVersionSelector_1__hO(this, l_gameFeature);
+      jm_setVersionSelector_1__hO__xOpenGLFeature(this, l_gameFeature);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -802,7 +802,7 @@ begin
   Result := OpenGLConfiguration__uget_opengl(this);
   Exit;
 end;
-function OpenGLConfiguration__m_setImageColor_1__pO(this: Integer; p_imageColor: Integer): Integer;
+function OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature(this: Integer; p_imageColor: Integer): Integer;
 var
   l_imageColor: Integer;
 begin
@@ -817,7 +817,7 @@ begin
   Result := OpenGLConfiguration__uget_imageColor(this);
   Exit;
 end;
-function OpenGLConfiguration__m_setColor_1__pO(this: Integer; p_color: Integer): Integer;
+function OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature(this: Integer; p_color: Integer): Integer;
 var
   l_color: Integer;
 begin
@@ -832,7 +832,7 @@ begin
   Result := OpenGLConfiguration__uget_color(this);
   Exit;
 end;
-function OpenGLConfiguration__m_setVersionSelector_1__pO(this: Integer; p_versionSelector: Integer): Integer;
+function OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature(this: Integer; p_versionSelector: Integer): Integer;
 var
   l_versionSelector: Integer;
 begin
@@ -847,7 +847,7 @@ begin
   Result := OpenGLConfiguration__uget_versionSelector(this);
   Exit;
 end;
-function OpenGLConfiguration__m_setType_1__pO(this: Integer; p_type: Integer): Integer;
+function OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature(this: Integer; p_type: Integer): Integer;
 var
   l_type: Integer;
 begin

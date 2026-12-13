@@ -76,7 +76,7 @@ var
 begin
   Result := 0;
   l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-  RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+  RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -117,7 +117,7 @@ begin
   l_layerManager := p_layerManager;
   l_item := p_item;
   l_itemIndex := p_itemIndex;
-  RTSFormInput__m_process_1__hO(this, l_layerManager);
+  RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this, l_layerManager);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -103,7 +103,7 @@ begin
   Result := jm_getRandom_1__hO(PlacedLayerFactory__uget_basicArrayListUtil(this), PlacedLayerFactory__uget_list(this));
   Exit;
 end;
-function PlacedLayerFactory__m_add_1__pO(this: Integer; p_layerInterfaceFactoryInterface: Integer): Integer;
+function PlacedLayerFactory__m_add_1__pO__xAllBinaryLayerFactoryInterface(this: Integer; p_layerInterfaceFactoryInterface: Integer): Integer;
 var
   l_layerInterfaceFactoryInterface: Integer;
 begin

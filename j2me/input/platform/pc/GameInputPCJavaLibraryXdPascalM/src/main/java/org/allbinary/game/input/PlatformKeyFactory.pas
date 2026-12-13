@@ -84,7 +84,7 @@ begin
   Result := PCGameKey__s_getString_1__hI(l_keyCode);
   Exit;
 end;
-function PlatformKeyFactory__m_isSubmission_1__pO(this: Integer; p_input: Integer): Integer;
+function PlatformKeyFactory__m_isSubmission_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -93,7 +93,7 @@ begin
   Result := jm_isSubmission_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
   Exit;
 end;
-function PlatformKeyFactory__m_isDelete_1__pO(this: Integer; p_input: Integer): Integer;
+function PlatformKeyFactory__m_isDelete_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -102,7 +102,7 @@ begin
   Result := jm_isDelete_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
   Exit;
 end;
-function PlatformKeyFactory__m_isBackSpace_1__pO(this: Integer; p_input: Integer): Integer;
+function PlatformKeyFactory__m_isBackSpace_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -111,7 +111,7 @@ begin
   Result := jm_isBackSpace_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
   Exit;
 end;
-function PlatformKeyFactory__m_isUp_1__pO(this: Integer; p_input: Integer): Integer;
+function PlatformKeyFactory__m_isUp_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -120,7 +120,7 @@ begin
   Result := jm_isUp_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
   Exit;
 end;
-function PlatformKeyFactory__m_isDown_1__pO(this: Integer; p_input: Integer): Integer;
+function PlatformKeyFactory__m_isDown_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -129,7 +129,7 @@ begin
   Result := jm_isDown_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
   Exit;
 end;
-function PlatformKeyFactory__m_isEnter_1__pO(this: Integer; p_input: Integer): Integer;
+function PlatformKeyFactory__m_isEnter_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -138,7 +138,7 @@ begin
   Result := jm_isEnter_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
   Exit;
 end;
-function PlatformKeyFactory__m_isLeft_1__pO(this: Integer; p_input: Integer): Integer;
+function PlatformKeyFactory__m_isLeft_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -147,7 +147,7 @@ begin
   Result := jm_isLeft_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input);
   Exit;
 end;
-function PlatformKeyFactory__m_isRight_1__pO(this: Integer; p_input: Integer): Integer;
+function PlatformKeyFactory__m_isRight_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin

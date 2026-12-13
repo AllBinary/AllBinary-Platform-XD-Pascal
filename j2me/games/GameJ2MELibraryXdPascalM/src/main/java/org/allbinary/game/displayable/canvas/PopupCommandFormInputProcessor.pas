@@ -65,7 +65,7 @@ begin
   Result := CommandFormInputProcessor__m_processInput_1__hI(this, l_key);
   Exit;
 end;
-function PopupCommandFormInputProcessor__m_processMotionInput_1__pO(this: Integer; p_motionGestureEvent: Integer): Integer;
+function PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this: Integer; p_motionGestureEvent: Integer): Integer;
 var
   l_motionGestureEvent: Integer;
 begin

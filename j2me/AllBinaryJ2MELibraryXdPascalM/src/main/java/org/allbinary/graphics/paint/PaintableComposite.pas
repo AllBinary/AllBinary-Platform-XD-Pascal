@@ -50,23 +50,23 @@ begin
   end;
   Result := this;
 end;
-function PaintableComposite__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function PaintableComposite__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_index: Integer;
-  jfirst_N66519: Boolean;
+  jfirst_N66464: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
   l_index := (jr_alen(PaintableComposite__uget_paintableArray(this)) - 1);
-  jfirst_N66519 := True;
+  jfirst_N66464 := True;
   while True do
   begin
-    if (not jfirst_N66519) then
+    if (not jfirst_N66464) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N66519 := False;
+    jfirst_N66464 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -84,23 +84,23 @@ begin
   end;
   Result := 0;
 end;
-function PaintableComposite__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function PaintableComposite__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_index: Integer;
-  jfirst_N66722: Boolean;
+  jfirst_N66667: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
   l_index := (jr_alen(PaintableComposite__uget_paintableArray(this)) - 1);
-  jfirst_N66722 := True;
+  jfirst_N66667 := True;
   while True do
   begin
-    if (not jfirst_N66722) then
+    if (not jfirst_N66667) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N66722 := False;
+    jfirst_N66667 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

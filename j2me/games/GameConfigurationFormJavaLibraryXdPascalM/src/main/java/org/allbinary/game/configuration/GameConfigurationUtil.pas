@@ -103,7 +103,7 @@ begin
   Result := GameConfigurationUtil__sget_instance();
   Exit;
 end;
-function GameConfigurationUtil__m_change_2__pOO(this: Integer; p_gameOptionsForm: Integer; p_gauge: Integer): Integer;
+function GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge(this: Integer; p_gameOptionsForm: Integer; p_gauge: Integer): Integer;
 var
   l_gameOptionsForm: Integer;
   l_gauge: Integer;
@@ -139,7 +139,7 @@ begin
   end;
   Result := 0;
 end;
-function GameConfigurationUtil__m_update_1__pO(this: Integer; p_gauge: Integer): Integer;
+function GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge(this: Integer; p_gauge: Integer): Integer;
 var
   l_gauge: Integer;
   l_gameConfigurationSingleton: Integer;
@@ -230,7 +230,7 @@ begin
   end;
   Result := 0;
 end;
-function GameConfigurationUtil__m_setDefault_1__pO(this: Integer; p_gauge: Integer): Integer;
+function GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge(this: Integer; p_gauge: Integer): Integer;
 var
   l_gauge: Integer;
   l_gameConfigurationSingleton: Integer;
@@ -293,7 +293,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setValue_1__hU(l_gameConfiguration, jm_getDefaultValue_0(l_gameConfiguration));
+  jm_setValue_1__hU__xInteger(l_gameConfiguration, jm_getDefaultValue_0(l_gameConfiguration));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -301,7 +301,7 @@ begin
   end;
   Result := 0;
 end;
-function GameConfigurationUtil__m_updateChallange_2__pOO(this: Integer; p_gameOptionsForm: Integer; p_gameConfiguration: Integer): Integer;
+function GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration(this: Integer; p_gameOptionsForm: Integer; p_gameConfiguration: Integer): Integer;
 var
   l_gameOptionsForm: Integer;
   l_gameConfiguration: Integer;
@@ -309,7 +309,7 @@ var
   l_gameConfigurationCentral: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N80197: Boolean;
+  jfirst_N80561: Boolean;
   l_item: Integer;
   l_gauge: Integer;
   l_name: Integer;
@@ -338,25 +338,25 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setValue_1__hU(jgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
+    jm_setValue_1__hU__xInteger(jgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_setValue_1__hU(jgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
+    jm_setValue_1__hU__xInteger(jgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_setValue_1__hU(jgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
+    jm_setValue_1__hU__xInteger(jgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_setValue_1__hU(jgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
+    jm_setValue_1__hU__xInteger(jgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -369,14 +369,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N80197 := True;
+    jfirst_N80561 := True;
     while True do
     begin
-      if (not jfirst_N80197) then
+      if (not jfirst_N80561) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N80197 := False;
+      jfirst_N80561 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

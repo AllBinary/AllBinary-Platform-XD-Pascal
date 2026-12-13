@@ -77,12 +77,12 @@ begin
   Result := l_anyType;
   Exit;
 end;
-function BaseCircularPool__m_init_1__pO(this: Integer; p_allBinaryObjectFactoryInterface: Integer): Integer;
+function BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface(this: Integer; p_allBinaryObjectFactoryInterface: Integer): Integer;
 var
   l_allBinaryObjectFactoryInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N66710: Boolean;
+  jfirst_N66415: Boolean;
 begin
   Result := 0;
   l_allBinaryObjectFactoryInterface := p_allBinaryObjectFactoryInterface;
@@ -99,14 +99,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N66710 := True;
+  jfirst_N66415 := True;
   while True do
   begin
-    if (not jfirst_N66710) then
+    if (not jfirst_N66415) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66710 := False;
+    jfirst_N66415 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

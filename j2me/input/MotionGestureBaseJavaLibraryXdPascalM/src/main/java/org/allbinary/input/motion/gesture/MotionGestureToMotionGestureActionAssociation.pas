@@ -59,7 +59,7 @@ begin
   Result := MotionGestureToMotionGestureActionAssociation__uget_list(this);
   Exit;
 end;
-function MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(this: Integer; p_list: Integer): Integer;
+function MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
 begin
@@ -74,7 +74,7 @@ begin
   Result := MotionGestureToMotionGestureActionAssociation__uget_motionGestureAction(this);
   Exit;
 end;
-function MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO(this: Integer; p_commandAction: Integer): Integer;
+function MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent(this: Integer; p_commandAction: Integer): Integer;
 var
   l_commandAction: Integer;
 begin
@@ -83,12 +83,12 @@ begin
   MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(this, l_commandAction);
   Result := 0;
 end;
-function MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO(this: Integer; p_aList: Integer): Integer;
+function MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList(this: Integer; p_aList: Integer): Integer;
 var
   l_aList: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N67100: Boolean;
+  jfirst_N66750: Boolean;
 begin
   Result := 0;
   l_aList := p_aList;
@@ -104,14 +104,14 @@ begin
     Exit;
   end;
   l_i := (l_size - 1);
-  jfirst_N67100 := True;
+  jfirst_N66750 := True;
   while True do
   begin
-    if (not jfirst_N67100) then
+    if (not jfirst_N66750) then
     begin
       l_i := (l_i - 1);
     end;
-    jfirst_N67100 := False;
+    jfirst_N66750 := False;
     if (not (l_i >= 0)) then
     begin
       Break;

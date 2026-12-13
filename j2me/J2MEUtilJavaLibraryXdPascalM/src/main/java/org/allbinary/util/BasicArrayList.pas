@@ -77,7 +77,7 @@ begin
   end;
   Result := this;
 end;
-function BasicArrayList__m_addAt_2__pIO(this: Integer; p_index: Integer; p_element: Integer): Integer;
+function BasicArrayList__m_addAt_2__pIO__xint_Any(this: Integer; p_index: Integer; p_element: Integer): Integer;
 var
   l_index: Integer;
   l_element: Integer;
@@ -106,7 +106,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE());
+    jm_append_1__hO(l_stringBuffer, BasicArrayList__sget_SIZE());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -146,7 +146,7 @@ begin
   BasicArrayList__uset_currentIndex(this, (BasicArrayList__uget_currentIndex(this) + 1));
   Result := 0;
 end;
-function BasicArrayList__m_add_1__pO(this: Integer; p_anyType: Integer): Integer;
+function BasicArrayList__m_add_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -196,7 +196,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE());
+    jm_append_1__hO(l_stringBuffer, BasicArrayList__sget_SIZE());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -240,27 +240,27 @@ begin
   Result := l_oldValue;
   Exit;
 end;
-function BasicArrayList__m_remove_1__pO(this: Integer; p_anyType: Integer): Integer;
+function BasicArrayList__m_remove_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
   l_index: Integer;
-  jfirst_N69308: Boolean;
+  jfirst_N69625: Boolean;
   l_numMoved: Integer;
-  jfirst_N68906: Boolean;
+  jfirst_N69223: Boolean;
 begin
   Result := 0;
   l_anyType := p_anyType;
   if (l_anyType = 0) then
   begin
     l_index := 0;
-    jfirst_N69308 := True;
+    jfirst_N69625 := True;
     while True do
     begin
-      if (not jfirst_N69308) then
+      if (not jfirst_N69625) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N69308 := False;
+      jfirst_N69625 := False;
       if (not (l_index < BasicArrayList__uget_currentIndex(this))) then
       begin
         Break;
@@ -294,14 +294,14 @@ begin
   else
   begin
     l_index := 0;
-    jfirst_N68906 := True;
+    jfirst_N69223 := True;
     while True do
     begin
-      if (not jfirst_N68906) then
+      if (not jfirst_N69223) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N68906 := False;
+      jfirst_N69223 := False;
       if (not (l_index < BasicArrayList__uget_currentIndex(this))) then
       begin
         Break;
@@ -335,13 +335,13 @@ begin
   Result := 0;
   Exit;
 end;
-function BasicArrayList__m_removeAll2_1__pO(this: Integer; p_list: Integer): Integer;
+function BasicArrayList__m_removeAll2_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_result: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69795: Boolean;
+  jfirst_N70112: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -353,19 +353,19 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69795 := True;
+  jfirst_N70112 := True;
   while True do
   begin
-    if (not jfirst_N69795) then
+    if (not jfirst_N70112) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69795 := False;
+    jfirst_N70112 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
-    if (jm_remove_1__hO(this, jm_get_1__hI(l_list, l_index)) <> 0) then
+    if (jm_remove_1__hO__xAny(this, jm_get_1__hI(l_list, l_index)) <> 0) then
     begin
     end
     else
@@ -381,12 +381,12 @@ begin
   Result := l_result;
   Exit;
 end;
-function BasicArrayList__m_addAll2_1__pO(this: Integer; p_list: Integer): Integer;
+function BasicArrayList__m_addAll2_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_listSize: Integer;
   l_index: Integer;
-  jfirst_N70110: Boolean;
+  jfirst_N70427: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -398,14 +398,14 @@ begin
   end;
   l_listSize := jgetf_currentIndex(l_list);
   l_index := 0;
-  jfirst_N70110 := True;
+  jfirst_N70427 := True;
   while True do
   begin
-    if (not jfirst_N70110) then
+    if (not jfirst_N70427) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70110 := False;
+    jfirst_N70427 := False;
     if (not (l_index < l_listSize)) then
     begin
       Break;
@@ -424,7 +424,7 @@ begin
   Result := 1;
   Exit;
 end;
-function BasicArrayList__m_addAllList_1__pO(this: Integer; p_list: Integer): Integer;
+function BasicArrayList__m_addAllList_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_newObjectArray: Integer;
@@ -437,10 +437,10 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_addAll_1__hA(this, l_newObjectArray);
+  Result := jm_addAll_1__hA__xAnyA(this, l_newObjectArray);
   Exit;
 end;
-function BasicArrayList__m_addAll_1__pA(this: Integer; p_newObjectArray: Integer): Integer;
+function BasicArrayList__m_addAll_1__pA__xAnyA(this: Integer; p_newObjectArray: Integer): Integer;
 var
   l_newObjectArray: Integer;
   l_numSize: Integer;
@@ -506,26 +506,26 @@ begin
   end;
   Result := 0;
 end;
-function BasicArrayList__m_indexOf_1__pO(this: Integer; p_anyType: Integer): Integer;
+function BasicArrayList__m_indexOf_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
   l_i: Integer;
-  jfirst_N71421: Boolean;
-  jfirst_N71272: Boolean;
+  jfirst_N71738: Boolean;
+  jfirst_N71589: Boolean;
 begin
   Result := 0;
   l_anyType := p_anyType;
   if (l_anyType = 0) then
   begin
     l_i := 0;
-    jfirst_N71421 := True;
+    jfirst_N71738 := True;
     while True do
     begin
-      if (not jfirst_N71421) then
+      if (not jfirst_N71738) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N71421 := False;
+      jfirst_N71738 := False;
       if (not (l_i < BasicArrayList__uget_currentIndex(this))) then
       begin
         Break;
@@ -545,14 +545,14 @@ begin
   else
   begin
     l_i := 0;
-    jfirst_N71272 := True;
+    jfirst_N71589 := True;
     while True do
     begin
-      if (not jfirst_N71272) then
+      if (not jfirst_N71589) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N71272 := False;
+      jfirst_N71589 := False;
       if (not (l_i < BasicArrayList__uget_currentIndex(this))) then
       begin
         Break;
@@ -572,26 +572,26 @@ begin
   Result := ($FFFFFFFF);
   Exit;
 end;
-function BasicArrayList__m_lastIndexOf_1__pO(this: Integer; p_anyType: Integer): Integer;
+function BasicArrayList__m_lastIndexOf_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
   l_i: Integer;
-  jfirst_N71814: Boolean;
-  jfirst_N71656: Boolean;
+  jfirst_N72131: Boolean;
+  jfirst_N71973: Boolean;
 begin
   Result := 0;
   l_anyType := p_anyType;
   if (l_anyType = 0) then
   begin
     l_i := (BasicArrayList__uget_currentIndex(this) - 1);
-    jfirst_N71814 := True;
+    jfirst_N72131 := True;
     while True do
     begin
-      if (not jfirst_N71814) then
+      if (not jfirst_N72131) then
       begin
         l_i := (l_i - 1);
       end;
-      jfirst_N71814 := False;
+      jfirst_N72131 := False;
       if (not (l_i >= 0)) then
       begin
         Break;
@@ -611,14 +611,14 @@ begin
   else
   begin
     l_i := (BasicArrayList__uget_currentIndex(this) - 1);
-    jfirst_N71656 := True;
+    jfirst_N71973 := True;
     while True do
     begin
-      if (not jfirst_N71656) then
+      if (not jfirst_N71973) then
       begin
         l_i := (l_i - 1);
       end;
-      jfirst_N71656 := False;
+      jfirst_N71973 := False;
       if (not (l_i >= 0)) then
       begin
         Break;
@@ -665,7 +665,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE());
+    jm_append_1__hO(l_stringBuffer, BasicArrayList__sget_SIZE());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -687,7 +687,7 @@ begin
   Result := jr_aget(BasicArrayList__uget_objectArray(this), l_index);
   Exit;
 end;
-function BasicArrayList__m_set_2__pIO(this: Integer; p_index: Integer; p_element: Integer): Integer;
+function BasicArrayList__m_set_2__pIO__xint_Any(this: Integer; p_index: Integer; p_element: Integer): Integer;
 var
   l_index: Integer;
   l_element: Integer;
@@ -717,7 +717,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE());
+    jm_append_1__hO(l_stringBuffer, BasicArrayList__sget_SIZE());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -754,18 +754,18 @@ end;
 function BasicArrayList__m_clear_0(this: Integer): Integer;
 var
   l_i: Integer;
-  jfirst_N72856: Boolean;
+  jfirst_N73173: Boolean;
 begin
   Result := 0;
   l_i := 0;
-  jfirst_N72856 := True;
+  jfirst_N73173 := True;
   while True do
   begin
-    if (not jfirst_N72856) then
+    if (not jfirst_N73173) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N72856 := False;
+    jfirst_N73173 := False;
     if (not (l_i < BasicArrayList__uget_currentIndex(this))) then
     begin
       Break;
@@ -796,7 +796,7 @@ begin
   Result := Ord((BasicArrayList__uget_currentIndex(this) = 0));
   Exit;
 end;
-function BasicArrayList__m_contains_1__pO(this: Integer; p_anyType: Integer): Integer;
+function BasicArrayList__m_contains_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -811,7 +811,7 @@ begin
   Result := jm_copyOf_2__hAI(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this));
   Exit;
 end;
-function BasicArrayList__m_toArrayType_1__pA(this: Integer; p_objectArray: Integer): Integer;
+function BasicArrayList__m_toArrayType_1__pA__xAnyA(this: Integer; p_objectArray: Integer): Integer;
 var
   l_objectArray: Integer;
 begin
@@ -819,7 +819,7 @@ begin
   l_objectArray := p_objectArray;
   if (jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this)) then
   begin
-    Result := jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classNameOf(l_objectArray));
+    Result := jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), Object__m_getClass_0(l_objectArray));
     Exit;
   end;
   jr_arraycopy(BasicArrayList__uget_objectArray(this), 0, l_objectArray, 0, BasicArrayList__uget_currentIndex(this));
@@ -846,7 +846,7 @@ var
   l_list: Integer;
   l_anyType: Integer;
   l_index: Integer;
-  jfirst_N73795: Boolean;
+  jfirst_N74112: Boolean;
 begin
   Result := 0;
   l_size := jm_size_0(this);
@@ -863,14 +863,14 @@ begin
   end;
   l_anyType := 0;
   l_index := 0;
-  jfirst_N73795 := True;
+  jfirst_N74112 := True;
   while True do
   begin
-    if (not jfirst_N73795) then
+    if (not jfirst_N74112) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73795 := False;
+    jfirst_N74112 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -899,7 +899,7 @@ var
   l_COMMA_SEP: Integer;
   l_stringBuffer: Integer;
   l_index: Integer;
-  jfirst_N74097: Boolean;
+  jfirst_N74414: Boolean;
 begin
   Result := 0;
   l_COMMA_SEP := jgetf_COMMA_SEP(CommonSeps__s_getInstance_0());
@@ -915,14 +915,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N74097 := True;
+  jfirst_N74414 := True;
   while True do
   begin
-    if (not jfirst_N74097) then
+    if (not jfirst_N74414) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74097 := False;
+    jfirst_N74414 := False;
     if (not (l_index < BasicArrayList__uget_currentIndex(this))) then
     begin
       Break;

@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function LoadTextures__m_load_1__pO(this: Integer; p_gl: Integer): Integer;
+function LoadTextures__m_load_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin

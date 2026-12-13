@@ -118,7 +118,7 @@ begin
   end;
   Result := this;
 end;
-function HighScoreTextBox__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function HighScoreTextBox__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
 begin
@@ -258,7 +258,7 @@ begin
   end;
   Result := 0;
 end;
-function HighScoreTextBox__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function HighScoreTextBox__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

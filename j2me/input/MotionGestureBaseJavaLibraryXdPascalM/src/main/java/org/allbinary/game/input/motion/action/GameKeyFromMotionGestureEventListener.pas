@@ -57,7 +57,7 @@ begin
   end;
   Result := this;
 end;
-function GameKeyFromMotionGestureEventListener__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function GameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -71,7 +71,7 @@ begin
   end;
   Result := 0;
 end;
-function GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this: Integer; p_completeMotionGestureInputEvent: Integer): Integer;
+function GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this: Integer; p_completeMotionGestureInputEvent: Integer): Integer;
 var
   l_completeMotionGestureInputEvent: Integer;
   l_gameKeyCompleteMotionGestureInputEvent: Integer;

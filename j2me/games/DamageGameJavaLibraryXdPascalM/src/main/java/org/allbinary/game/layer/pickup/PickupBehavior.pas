@@ -90,7 +90,7 @@ begin
   end;
   Result := this;
 end;
-function PickupBehavior__m_doPickup_1__pO(this: Integer; p_pickupProcessorInterface: Integer): Integer;
+function PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface(this: Integer; p_pickupProcessorInterface: Integer): Integer;
 var
   l_pickupProcessorInterface: Integer;
   l_healthInterfaceCompositeInterface: Integer;
@@ -136,7 +136,7 @@ begin
   end;
   Result := 0;
 end;
-function PickupBehavior__m_doPickupLayer_1__pO(this: Integer; p_pickupLayerInterface: Integer): Integer;
+function PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface(this: Integer; p_pickupLayerInterface: Integer): Integer;
 var
   l_pickupLayerInterface: Integer;
   l_pickedUpLayerInterfaceFactoryInterface: Integer;
@@ -226,7 +226,7 @@ begin
   end;
   Result := 0;
 end;
-function PickupBehavior__m_add_1__pO(this: Integer; p_countedPickedUpLayerInterfaceFactoryInterface: Integer): Integer;
+function PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface(this: Integer; p_countedPickedUpLayerInterfaceFactoryInterface: Integer): Integer;
 var
   l_countedPickedUpLayerInterfaceFactoryInterface: Integer;
   l_partIndex: Integer;
@@ -247,7 +247,7 @@ begin
   end;
   Result := 0;
 end;
-function PickupBehavior__m_addAt_2__pOI(this: Integer; p_countedPickedUpLayerInterfaceFactoryInterface: Integer; p_partIndex: Integer): Integer;
+function PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this: Integer; p_countedPickedUpLayerInterfaceFactoryInterface: Integer; p_partIndex: Integer): Integer;
 var
   l_countedPickedUpLayerInterfaceFactoryInterface: Integer;
   l_partIndex: Integer;
@@ -272,7 +272,7 @@ begin
   end;
   Result := 0;
 end;
-function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this: Integer; p_pickedUpLayerTypeArray: Integer): Integer;
+function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA(this: Integer; p_pickedUpLayerTypeArray: Integer): Integer;
 var
   l_pickedUpLayerTypeArray: Integer;
   l_collidableDestroyableDamageableLayer: Integer;
@@ -281,9 +281,9 @@ var
   l_nextCountedLayerInterfaceFactory: Integer;
   l_countedPickedUpLayerInterfaceFactory: Integer;
   l_index: Integer;
-  jfirst_N74677: Boolean;
+  jfirst_N76023: Boolean;
   l_index2: Integer;
-  jfirst_N74775: Boolean;
+  jfirst_N76121: Boolean;
 begin
   Result := 0;
   l_pickedUpLayerTypeArray := p_pickedUpLayerTypeArray;
@@ -298,14 +298,14 @@ begin
   l_nextCountedLayerInterfaceFactory := 0;
   l_countedPickedUpLayerInterfaceFactory := 0;
   l_index := PickupBehavior__uget_countedIndex(this);
-  jfirst_N74677 := True;
+  jfirst_N76023 := True;
   while True do
   begin
-    if (not jfirst_N74677) then
+    if (not jfirst_N76023) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74677 := False;
+    jfirst_N76023 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -321,10 +321,10 @@ begin
       Break;
     end;
     l_index2 := jr_alen(l_pickedUpLayerTypeArray);
-    jfirst_N74775 := True;
+    jfirst_N76121 := True;
     while True do
     begin
-      jfirst_N74775 := False;
+      jfirst_N76121 := False;
       l_index2 := l_index2 - 1;
       if (not (l_index2 >= 0)) then
       begin
@@ -361,7 +361,7 @@ var
   l_size: Integer;
   l_nextCountedLayerInterfaceFactory: Integer;
   l_index: Integer;
-  jfirst_N75310: Boolean;
+  jfirst_N76656: Boolean;
 begin
   Result := 0;
   l_slotIndex := p_slotIndex;
@@ -376,14 +376,14 @@ begin
   l_size := jr_alen(l_partInterfaceArray);
   l_nextCountedLayerInterfaceFactory := 0;
   l_index := PickupBehavior__uget_countedIndex(this);
-  jfirst_N75310 := True;
+  jfirst_N76656 := True;
   while True do
   begin
-    if (not jfirst_N75310) then
+    if (not jfirst_N76656) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75310 := False;
+    jfirst_N76656 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

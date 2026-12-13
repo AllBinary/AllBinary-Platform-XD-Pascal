@@ -184,7 +184,7 @@ begin
   end;
   Result := 0;
 end;
-function BufferedWriterUtil__m_overwrite_2__pOS(this: Integer; p_abFile: Integer; p_data: Integer): Integer;
+function BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String(this: Integer; p_abFile: Integer; p_data: Integer): Integer;
 var
   l_abFile: Integer;
   l_data: Integer;
@@ -270,7 +270,7 @@ begin
   end;
   Result := 0;
 end;
-function BufferedWriterUtil__m_write_2__pOS(this: Integer; p_abFile: Integer; p_data: Integer): Integer;
+function BufferedWriterUtil__m_write_2__pOS__xAbFile_String(this: Integer; p_abFile: Integer; p_data: Integer): Integer;
 var
   l_abFile: Integer;
   l_data: Integer;

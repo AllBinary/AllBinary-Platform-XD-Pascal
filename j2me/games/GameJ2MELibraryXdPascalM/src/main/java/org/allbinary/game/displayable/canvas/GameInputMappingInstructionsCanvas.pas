@@ -129,7 +129,7 @@ begin
     Result := 0;
     Exit;
   end;
-  GameInputMappingInstructionsCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
+  GameInputMappingInstructionsCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -152,7 +152,7 @@ begin
   end;
   Result := this;
 end;
-function GameInputMappingInstructionsCanvas__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
 begin
@@ -178,7 +178,7 @@ begin
   end;
   Result := 0;
 end;
-function GameInputMappingInstructionsCanvas__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_halfWidth: Integer;

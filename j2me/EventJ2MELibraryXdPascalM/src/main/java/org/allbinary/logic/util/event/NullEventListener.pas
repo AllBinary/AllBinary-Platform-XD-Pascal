@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function NullEventListener__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin

@@ -66,7 +66,7 @@ begin
   Result := ResizableListenerHandler__sget_instance();
   Exit;
 end;
-function ResizableListenerHandler__m_setListener_1__pO(this: Integer; p_resizableListenerInterface: Integer): Integer;
+function ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface(this: Integer; p_resizableListenerInterface: Integer): Integer;
 var
   l_resizableListenerInterface: Integer;
 begin

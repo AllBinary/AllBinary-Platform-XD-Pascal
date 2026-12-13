@@ -82,7 +82,7 @@ begin
   Result := VectorRotationAnimation__new_3(VectorRotationAnimationInterfaceFactory__uget_currentPoints(this), jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(VectorRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
   Exit;
 end;
-function VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -97,7 +97,7 @@ begin
   Result := VectorRotationAnimationInterfaceFactory__uget_basicColor(this);
   Exit;
 end;
-function VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+function VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this: Integer; p_scaleProperties: Integer): Integer;
 var
   l_scaleProperties: Integer;
 begin

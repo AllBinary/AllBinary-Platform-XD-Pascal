@@ -82,7 +82,7 @@ var
   l_layerInterface: Integer;
   l_CHAR_ARRAY: Integer;
   l_index: Integer;
-  jfirst_N70656: Boolean;
+  jfirst_N72743: Boolean;
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
@@ -107,14 +107,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(PtsDamageFloaters__uget_lastDamageString(this)) - 1);
-  jfirst_N70656 := True;
+  jfirst_N72743 := True;
   while True do
   begin
-    if (not jfirst_N70656) then
+    if (not jfirst_N72743) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N70656 := False;
+    jfirst_N72743 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -186,14 +186,14 @@ begin
   end;
   Result := 0;
 end;
-function PtsDamageFloaters__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function PtsDamageFloaters__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_viewPosition: Integer;
   l_x: Integer;
   l_y: Integer;
   l_index: Integer;
-  jfirst_N71316: Boolean;
+  jfirst_N73403: Boolean;
   l_delta: Integer;
 begin
   Result := 0;
@@ -217,14 +217,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(PtsDamageFloaters__uget_lastDamage(this)) - 1);
-  jfirst_N71316 := True;
+  jfirst_N73403 := True;
   while True do
   begin
-    if (not jfirst_N71316) then
+    if (not jfirst_N73403) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N71316 := False;
+    jfirst_N73403 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

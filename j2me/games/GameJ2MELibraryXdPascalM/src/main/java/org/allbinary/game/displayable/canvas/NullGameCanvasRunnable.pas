@@ -119,7 +119,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGameCanvasRunnable__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
 begin
@@ -139,7 +139,7 @@ begin
   Result := jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
   Exit;
 end;
-function NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO(this: Integer; p_hashtable: Integer): Integer;
+function NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable(this: Integer; p_hashtable: Integer): Integer;
 var
   l_hashtable: Integer;
 begin
@@ -153,7 +153,7 @@ begin
   Result := ($FFFFFFFF);
   Exit;
 end;
-function NullGameCanvasRunnable__m_setGameState_1__pO(this: Integer; p_gameState: Integer): Integer;
+function NullGameCanvasRunnable__m_setGameState_1__pO__xGameState(this: Integer; p_gameState: Integer): Integer;
 var
   l_gameState: Integer;
 begin
@@ -167,7 +167,7 @@ begin
   Result := jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(this));
   Exit;
 end;
-function NullGameCanvasRunnable__m_itemStateChanged_1__pO(this: Integer; p_item: Integer): Integer;
+function NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem(this: Integer; p_item: Integer): Integer;
 var
   l_item: Integer;
 begin
@@ -175,7 +175,7 @@ begin
   l_item := p_item;
   Result := 0;
 end;
-function NullGameCanvasRunnable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function NullGameCanvasRunnable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -183,7 +183,7 @@ begin
   l_graphics := p_graphics;
   Result := 0;
 end;
-function NullGameCanvasRunnable__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -205,7 +205,7 @@ begin
   l_isRunning := p_isRunning;
   Result := 0;
 end;
-function NullGameCanvasRunnable__m_setThread_1__pO(this: Integer; p_thread: Integer): Integer;
+function NullGameCanvasRunnable__m_setThread_1__pO__xThread(this: Integer; p_thread: Integer): Integer;
 var
   l_thread: Integer;
 begin

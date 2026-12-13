@@ -68,7 +68,7 @@ begin
   Result := jr_newArray(l_size);
   Exit;
 end;
-function SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(this: Integer; p_animationInterfaceArray: Integer): Integer;
+function SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this: Integer; p_animationInterfaceArray: Integer): Integer;
 var
   l_animationInterfaceArray: Integer;
 begin

@@ -155,7 +155,7 @@ begin
   end;
   Result := this;
 end;
-function ShaderComposite__m_init_1__pO(this: Integer; p_gl: Integer): Integer;
+function ShaderComposite__m_init_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin

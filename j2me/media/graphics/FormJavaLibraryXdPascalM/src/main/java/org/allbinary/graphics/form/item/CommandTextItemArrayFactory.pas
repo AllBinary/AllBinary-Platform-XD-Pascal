@@ -56,7 +56,7 @@ begin
   end;
   Result := this;
 end;
-function CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: Integer; p_vector: Integer; p_backgroundBasicColor: Integer; p_foregroundBasicColor: Integer): Integer;
+function CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor(this: Integer; p_vector: Integer; p_backgroundBasicColor: Integer; p_foregroundBasicColor: Integer): Integer;
 var
   l_vector: Integer;
   l_backgroundBasicColor: Integer;
@@ -69,11 +69,11 @@ var
   l_isLargeEnoughDisplayForBigMenu: Integer;
   l_command: Integer;
   l_index: Integer;
-  jfirst_N73813: Boolean;
+  jfirst_N76139: Boolean;
   l_aBoolean: Integer;
   l_textItemArray: Integer;
   l_size2: Integer;
-  jfirst_N74348: Boolean;
+  jfirst_N76674: Boolean;
 begin
   Result := 0;
   l_vector := p_vector;
@@ -117,14 +117,14 @@ begin
   end;
   l_command := 0;
   l_index := 0;
-  jfirst_N73813 := True;
+  jfirst_N76139 := True;
   while True do
   begin
-    if (not jfirst_N73813) then
+    if (not jfirst_N76139) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73813 := False;
+    jfirst_N76139 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -169,14 +169,14 @@ begin
   end;
   l_size2 := jr_alen(l_textItemArray);
   l_index := 0;
-  jfirst_N74348 := True;
+  jfirst_N76674 := True;
   while True do
   begin
-    if (not jfirst_N74348) then
+    if (not jfirst_N76674) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74348 := False;
+    jfirst_N76674 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;

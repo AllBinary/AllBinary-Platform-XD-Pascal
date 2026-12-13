@@ -86,7 +86,7 @@ begin
   end;
   Result := this;
 end;
-function ReleaseControlledMotionGestureListener__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -100,7 +100,7 @@ begin
   end;
   Result := 0;
 end;
-function ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -114,7 +114,7 @@ begin
   end;
   Result := 0;
 end;
-function ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -128,7 +128,7 @@ begin
   end;
   Result := 0;
 end;
-function ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -142,7 +142,7 @@ begin
   end;
   Result := 0;
 end;
-function ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -156,7 +156,7 @@ begin
   end;
   Result := 0;
 end;
-function ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -170,7 +170,7 @@ begin
   end;
   Result := 0;
 end;
-function ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -184,7 +184,7 @@ begin
   end;
   Result := 0;
 end;
-function ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -198,7 +198,7 @@ begin
   end;
   Result := 0;
 end;
-function ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -212,7 +212,7 @@ begin
   end;
   Result := 0;
 end;
-function ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -233,7 +233,7 @@ begin
   end;
   Result := 0;
 end;
-function ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO(this: Integer; p_motionGestureEvent: Integer): Integer;
+function ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_motionGestureEvent: Integer): Integer;
 var
   l_motionGestureEvent: Integer;
 begin
@@ -241,7 +241,7 @@ begin
   l_motionGestureEvent := p_motionGestureEvent;
   Result := 0;
 end;
-function ReleaseControlledMotionGestureListener__m_released_1__pO(this: Integer; p_ev: Integer): Integer;
+function ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
   l_e: Integer;
@@ -272,7 +272,7 @@ begin
   begin
     l_e := jexc;
     jexc := 0;
-    jm_put_4__hSOSU(ReleaseControlledMotionGestureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(this))), jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))), this, jr_str(jls_123fead502463879), l_e);
+    jm_put_4__hSOSU(ReleaseControlledMotionGestureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(this))), jm_toString_1__hU__xMotionGestureInput(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))), this, jr_str(jls_123fead502463879), l_e);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -286,7 +286,7 @@ begin
   end;
   Result := 0;
 end;
-function ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
   l_motionGestureInput: Integer;
@@ -327,7 +327,7 @@ begin
     if (ReleaseControlledMotionGestureListener__uget_currentMotionGesture(this) <> l_motionGestureInput) then
     begin
       ReleaseControlledMotionGestureListener__uset_currentMotionGesture(this, l_motionGestureInput);
-      jm_add_1__hU(ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this), jm_getMotionGesture_0(l_ev));
+      jm_add_1__hU__xMotionGestureInput(ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this), jm_getMotionGesture_0(l_ev));
       if (jexc <> 0) then
       begin
         Result := 0;

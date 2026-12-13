@@ -203,7 +203,7 @@ begin
   end;
   Result := this;
 end;
-function RunnableCanvas__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function RunnableCanvas__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
 begin
@@ -232,7 +232,7 @@ begin
   end;
   Result := 0;
 end;
-function RunnableCanvas__m_setThread_1__pO(this: Integer; p_thread: Integer): Integer;
+function RunnableCanvas__m_setThread_1__pO__xThread(this: Integer; p_thread: Integer): Integer;
 var
   l_thread: Integer;
 begin

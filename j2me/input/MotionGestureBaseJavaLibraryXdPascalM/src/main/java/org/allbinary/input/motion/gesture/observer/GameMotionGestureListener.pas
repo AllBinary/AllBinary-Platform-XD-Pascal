@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function GameMotionGestureListener__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function GameMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -94,7 +94,7 @@ begin
   end;
   Result := 0;
 end;
-function GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -108,7 +108,7 @@ begin
   end;
   Result := 0;
 end;
-function GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -122,7 +122,7 @@ begin
   end;
   Result := 0;
 end;
-function GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -136,7 +136,7 @@ begin
   end;
   Result := 0;
 end;
-function GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -150,7 +150,7 @@ begin
   end;
   Result := 0;
 end;
-function GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -164,7 +164,7 @@ begin
   end;
   Result := 0;
 end;
-function GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -178,7 +178,7 @@ begin
   end;
   Result := 0;
 end;
-function GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -192,7 +192,7 @@ begin
   end;
   Result := 0;
 end;
-function GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
@@ -206,13 +206,13 @@ begin
   end;
   Result := 0;
 end;
-function GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
 begin
   Result := 0;
   l_ev := p_ev;
-  jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev));
+  jm_add_1__hU__xMotionGestureInput(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -220,7 +220,7 @@ begin
   end;
   Result := 0;
 end;
-function GameMotionGestureListener__m_released_1__pO(this: Integer; p_ev: Integer): Integer;
+function GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
   l_e: Integer;
@@ -230,7 +230,7 @@ begin
   l_ev := p_ev;
   while True do
   begin
-    jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev));
+    jm_add_1__hU__xMotionGestureInput(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev));
     if (jexc <> 0) then
     begin
       Break;
@@ -263,7 +263,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hU__xMotionGestureInput(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -283,7 +283,7 @@ begin
   end;
   Result := 0;
 end;
-function GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO(this: Integer; p_motionGestureEvent: Integer): Integer;
+function GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_motionGestureEvent: Integer): Integer;
 var
   l_motionGestureEvent: Integer;
 begin
@@ -291,7 +291,7 @@ begin
   l_motionGestureEvent := p_motionGestureEvent;
   Result := 0;
 end;
-function GameMotionGestureListener__m_onMotionGestureEvent_1__pO(this: Integer; p_ev: Integer): Integer;
+function GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_ev: Integer): Integer;
 var
   l_ev: Integer;
   l_motionGestureInput: Integer;
@@ -364,7 +364,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hU__xMotionGestureInput(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)));
     if (jexc <> 0) then
     begin
       Result := 0;

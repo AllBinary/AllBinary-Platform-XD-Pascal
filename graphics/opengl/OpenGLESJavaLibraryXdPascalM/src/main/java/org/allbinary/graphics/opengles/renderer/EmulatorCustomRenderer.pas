@@ -63,7 +63,7 @@ begin
   end;
   Result := this;
 end;
-function EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO(this: Integer; p_gl: Integer; p_eglConfig: Integer): Integer;
+function EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(this: Integer; p_gl: Integer; p_eglConfig: Integer): Integer;
 var
   l_gl: Integer;
   l_eglConfig: Integer;

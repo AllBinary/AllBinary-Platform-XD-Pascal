@@ -45,12 +45,12 @@ begin
   end;
   Result := this;
 end;
-function AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI(this: Integer; p_allbinaryLayerFactoryInterface: Integer; p_total: Integer): Integer;
+function AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int(this: Integer; p_allbinaryLayerFactoryInterface: Integer; p_total: Integer): Integer;
 var
   l_allbinaryLayerFactoryInterface: Integer;
   l_total: Integer;
   l_localIndex: Integer;
-  jfirst_N66933: Boolean;
+  jfirst_N66638: Boolean;
 begin
   Result := 0;
   l_allbinaryLayerFactoryInterface := p_allbinaryLayerFactoryInterface;
@@ -68,14 +68,14 @@ begin
     Exit;
   end;
   l_localIndex := 0;
-  jfirst_N66933 := True;
+  jfirst_N66638 := True;
   while True do
   begin
-    if (not jfirst_N66933) then
+    if (not jfirst_N66638) then
     begin
       l_localIndex := (l_localIndex + 1);
     end;
-    jfirst_N66933 := False;
+    jfirst_N66638 := False;
     if (not (l_localIndex < l_total)) then
     begin
       Break;

@@ -97,7 +97,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_order_1__hU(l_b, ByteOrder__s_nativeOrder_0());
+  jm_order_1__hU__xByteOrder(l_b, ByteOrder__s_nativeOrder_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -127,7 +127,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_position_2__hOI(this, l_buffer, 0);
+  jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -156,7 +156,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_order_1__hU(l_b, ByteOrder__s_nativeOrder_0());
+  jm_order_1__hU__xByteOrder(l_b, ByteOrder__s_nativeOrder_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -192,7 +192,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_position_2__hOI(this, l_buffer, 0);
+  jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -201,7 +201,7 @@ begin
   Result := l_buffer;
   Exit;
 end;
-function GLUtil__m_makeFloatBuffer_1__pO(this: Integer; p_byteBuffer: Integer): Integer;
+function GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer(this: Integer; p_byteBuffer: Integer): Integer;
 var
   l_byteBuffer: Integer;
   l_b: Integer;
@@ -211,13 +211,13 @@ var
 begin
   Result := 0;
   l_byteBuffer := p_byteBuffer;
-  l_b := ByteBuffer__s_allocateDirect_1__hU((jm_limit_0(l_byteBuffer) * GLUtil__uget_BYTES_PER_FLOAT(this)));
+  l_b := ByteBuffer__s_allocateDirect_1__hI((jm_limit_0(l_byteBuffer) * GLUtil__uget_BYTES_PER_FLOAT(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_order_1__hU(l_b, ByteOrder__s_nativeOrder_0());
+  jm_order_1__hU__xByteOrder(l_b, ByteOrder__s_nativeOrder_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -250,7 +250,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_position_2__hOI(this, l_buffer, 0);
+  jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -259,7 +259,7 @@ begin
   Result := l_buffer;
   Exit;
 end;
-function GLUtil__m_position_2__pOI(this: Integer; p_buffer: Integer; p_newPosition: Integer): Integer;
+function GLUtil__m_position_2__pOI__xBuffer_int(this: Integer; p_buffer: Integer; p_newPosition: Integer): Integer;
 var
   l_buffer: Integer;
   l_newPosition: Integer;
@@ -270,7 +270,7 @@ begin
   Result := jm_position_1__hI(l_buffer, l_newPosition);
   Exit;
 end;
-function GLUtil__m_rotateUVs_4__pADDD(this: Integer; p_uvs: Integer; p_angleDegrees: Integer; p_pivotU: Integer; p_pivotV: Integer): Integer;
+function GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float(this: Integer; p_uvs: Integer; p_angleDegrees: Integer; p_pivotU: Integer; p_pivotV: Integer): Integer;
 var
   l_uvs: Integer;
   l_angleDegrees: Integer;
@@ -280,7 +280,7 @@ var
   l_cosA: Integer;
   l_sinA: Integer;
   l_i: Integer;
-  jfirst_N67646: Boolean;
+  jfirst_N69412: Boolean;
   l_u: Integer;
   l_v: Integer;
   l_du: Integer;
@@ -312,14 +312,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N67646 := True;
+  jfirst_N69412 := True;
   while True do
   begin
-    if (not jfirst_N67646) then
+    if (not jfirst_N69412) then
     begin
       l_i := (l_i + 2);
     end;
-    jfirst_N67646 := False;
+    jfirst_N69412 := False;
     if (not (l_i < jr_alen(l_uvs))) then
     begin
       Break;

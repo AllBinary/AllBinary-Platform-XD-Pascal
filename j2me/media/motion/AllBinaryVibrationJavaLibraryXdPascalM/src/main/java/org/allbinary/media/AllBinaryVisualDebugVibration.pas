@@ -75,7 +75,7 @@ begin
   end;
   Result := this;
 end;
-function AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -115,7 +115,7 @@ begin
   jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), l_duration);
   Result := 0;
 end;
-function AllBinaryVisualDebugVibration__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

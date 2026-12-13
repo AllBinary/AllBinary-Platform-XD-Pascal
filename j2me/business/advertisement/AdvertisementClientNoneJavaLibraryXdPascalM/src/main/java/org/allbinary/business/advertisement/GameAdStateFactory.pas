@@ -91,7 +91,7 @@ begin
   Result := GameAdStateFactory__uget_gameAdState(this);
   Exit;
 end;
-function GameAdStateFactory__m_getInstanceForApp_1__pO(this: Integer; p_softwareInformation: Integer): Integer;
+function GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation(this: Integer; p_softwareInformation: Integer): Integer;
 var
   l_softwareInformation: Integer;
 begin

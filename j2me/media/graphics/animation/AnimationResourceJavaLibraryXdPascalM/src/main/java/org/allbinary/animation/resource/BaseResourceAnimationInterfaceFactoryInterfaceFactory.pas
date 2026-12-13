@@ -104,7 +104,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this: Integer; p_imageCache: Integer; p_level: Integer): Integer;
+function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(this: Integer; p_imageCache: Integer; p_level: Integer): Integer;
 var
   l_imageCache: Integer;
   l_level: Integer;
@@ -114,7 +114,7 @@ begin
   l_level := p_level;
   Result := 0;
 end;
-function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(this: Integer; p_resource: Integer; p_animationInterfaceFactoryInterface: Integer): Integer;
+function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface(this: Integer; p_resource: Integer; p_animationInterfaceFactoryInterface: Integer): Integer;
 var
   l_resource: Integer;
   l_animationInterfaceFactoryInterface: Integer;
@@ -181,7 +181,7 @@ begin
   Result := l_rectangleCanBeNull;
   Exit;
 end;
-function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(this: Integer; p_resource: Integer; p_rectangle: Integer): Integer;
+function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle(this: Integer; p_resource: Integer; p_rectangle: Integer): Integer;
 var
   l_resource: Integer;
   l_rectangle: Integer;
@@ -224,7 +224,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(this: Integer; p_resource: Integer; p_rectangleArrayOfArrays: Integer): Integer;
+function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA(this: Integer; p_resource: Integer; p_rectangleArrayOfArrays: Integer): Integer;
 var
   l_resource: Integer;
   l_rectangleArrayOfArrays: Integer;
@@ -232,7 +232,7 @@ begin
   Result := 0;
   l_resource := p_resource;
   l_rectangleArrayOfArrays := p_rectangleArrayOfArrays;
-  jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays);
+  jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -274,7 +274,7 @@ end;
 function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)));
+  Result := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(Object__m_getClass_0(this))), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)));
   Exit;
 end;
 function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getHashtable_0(this: Integer): Integer;

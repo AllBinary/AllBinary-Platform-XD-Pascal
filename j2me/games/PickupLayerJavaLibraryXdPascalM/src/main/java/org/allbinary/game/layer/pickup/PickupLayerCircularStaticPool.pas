@@ -67,7 +67,7 @@ begin
   Result := PickupLayerCircularStaticPool__sget_SINGLETON();
   Exit;
 end;
-function PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII(this: Integer; p_pickedUpLayerInterfaceFactoryInterface: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(this: Integer; p_pickedUpLayerInterfaceFactoryInterface: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_pickedUpLayerInterfaceFactoryInterface: Integer;
   l_x: Integer;
@@ -92,7 +92,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_init_2__hOU(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface));
+  jm_init_2__hOU__xPickedUpLayerInterfaceFactoryInterface_Animation(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface));
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -143,7 +143,7 @@ begin
   end;
   Result := this;
 end;
-function DirectionUtil__m_getAngle_1__pO(this: Integer; p_direction: Integer): Integer;
+function DirectionUtil__m_getAngle_1__pO__xDirection(this: Integer; p_direction: Integer): Integer;
 var
   l_direction: Integer;
 begin
@@ -152,7 +152,7 @@ begin
   Result := jr_aget(DirectionUtil__uget_directionArray2(this), jm_getValue_0(l_direction));
   Exit;
 end;
-function DirectionUtil__m_getFrameAngle_1__pO(this: Integer; p_direction: Integer): Integer;
+function DirectionUtil__m_getFrameAngle_1__pO__xDirection(this: Integer; p_direction: Integer): Integer;
 var
   l_direction: Integer;
 begin

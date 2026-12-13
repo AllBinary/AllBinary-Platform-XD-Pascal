@@ -101,7 +101,7 @@ begin
   end;
   Result := this;
 end;
-function LayerCollisionUtil__m_isCollision_2__pOO(this: Integer; p_myLayer: Integer; p_myLayer2: Integer): Integer;
+function LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(this: Integer; p_myLayer: Integer; p_myLayer2: Integer): Integer;
 var
   l_myLayer: Integer;
   l_myLayer2: Integer;

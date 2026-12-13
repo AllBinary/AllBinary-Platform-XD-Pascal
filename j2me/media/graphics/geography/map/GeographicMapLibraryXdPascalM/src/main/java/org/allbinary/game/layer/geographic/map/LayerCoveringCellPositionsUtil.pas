@@ -94,7 +94,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_getAll_4__hOOOO(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList);
+  Result := jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList);
   Exit;
 end;
 function LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(this: Integer; p_geographicMapInterface: Integer; p_topLeftGeographicMapCellPosition: Integer; p_layerInterface: Integer; p_reusableList: Integer): Integer;
@@ -137,7 +137,7 @@ begin
   begin
     l_rows := 1;
   end;
-  Result := jm_getAll_5__hOOIIO(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList);
+  Result := jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList);
   Exit;
 end;
 

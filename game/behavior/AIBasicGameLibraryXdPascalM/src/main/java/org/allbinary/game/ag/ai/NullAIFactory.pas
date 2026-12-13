@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function NullAIFactory__m_getInstance_3__pOOO(this: Integer; p_hashtable: Integer; p_ownerLayerInterface: Integer; p_gameInput: Integer): Integer;
+function NullAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(this: Integer; p_hashtable: Integer; p_ownerLayerInterface: Integer; p_gameInput: Integer): Integer;
 var
   l_hashtable: Integer;
   l_ownerLayerInterface: Integer;

@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function NullXmlRpcHandler__m_execute_2__pSO(this: Integer; p_method: Integer; p_params: Integer): Integer;
+function NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList(this: Integer; p_method: Integer; p_params: Integer): Integer;
 var
   l_method: Integer;
   l_params: Integer;

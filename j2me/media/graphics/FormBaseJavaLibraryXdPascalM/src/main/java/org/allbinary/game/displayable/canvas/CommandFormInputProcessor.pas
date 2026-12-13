@@ -118,7 +118,7 @@ begin
   l_key := p_key;
   if ((((l_key = Canvas__sget_LEFT()) or (l_key = Canvas__sget_RIGHT())) or (l_key = Canvas__sget_UP())) or (l_key = Canvas__sget_DOWN())) then
   begin
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -135,7 +135,7 @@ begin
   end
   else if (l_key = Canvas__sget_FIRE()) then
   begin
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -218,7 +218,7 @@ var
   l_key: Integer;
   l_gameKeyEvent: Integer;
   l_index: Integer;
-  jfirst_N83522: Boolean;
+  jfirst_N91295: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -242,14 +242,14 @@ begin
     l_key := 0;
     l_gameKeyEvent := 0;
     l_index := 0;
-    jfirst_N83522 := True;
+    jfirst_N91295 := True;
     while True do
     begin
-      if (not jfirst_N83522) then
+      if (not jfirst_N91295) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N83522 := False;
+      jfirst_N91295 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -349,7 +349,7 @@ begin
   Result := l_lastIndex;
   Exit;
 end;
-function CommandFormInputProcessor__m_processMotionInput_1__pO(this: Integer; p_motionGestureEvent: Integer): Integer;
+function CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this: Integer; p_motionGestureEvent: Integer): Integer;
 var
   l_motionGestureEvent: Integer;
   l_touchMotionGestureFactory: Integer;
@@ -389,7 +389,7 @@ begin
       end;
       if (l_index <> ($FFFFFFFF)) then
       begin
-        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+        jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
         if (jexc <> 0) then
         begin
           Result := 0;

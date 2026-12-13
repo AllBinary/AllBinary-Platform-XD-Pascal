@@ -48,7 +48,7 @@ begin
   end;
   Result := this;
 end;
-function Special2GameInputProcessor__m_processEvent_2__pOO(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function Special2GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_gameKeyEvent: Integer;

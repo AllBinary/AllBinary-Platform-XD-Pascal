@@ -56,7 +56,7 @@ begin
   end;
   Result := this;
 end;
-function HealLayerCircularStaticPool__m_visit_1__pO(this: Integer; p_sourceLayerInterface: Integer): Integer;
+function HealLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer(this: Integer; p_sourceLayerInterface: Integer): Integer;
 var
   l_sourceLayerInterface: Integer;
   l_healLayer: Integer;

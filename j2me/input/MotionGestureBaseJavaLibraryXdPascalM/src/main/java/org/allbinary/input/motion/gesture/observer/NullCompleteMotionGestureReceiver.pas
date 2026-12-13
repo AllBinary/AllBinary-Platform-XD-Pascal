@@ -66,7 +66,7 @@ begin
   end;
   Result := this;
 end;
-function NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO(this: Integer; p_list: Integer): Integer;
+function NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
 begin

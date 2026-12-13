@@ -79,20 +79,20 @@ begin
   Result := MakeCountedPartsSingletonArrayFactory__sget_instance();
   Exit;
 end;
-function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this: Integer; p_partInterfaceArray: Integer): Integer;
+function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA(this: Integer; p_partInterfaceArray: Integer): Integer;
 var
   l_partInterfaceArray: Integer;
   l_index: Integer;
-  jfirst_N69594: Boolean;
+  jfirst_N68623: Boolean;
   l_countedBasicArrayList: Integer;
   l_layerInterfaceFactoryInterface: Integer;
   l_size: Integer;
-  jfirst_N69846: Boolean;
+  jfirst_N68875: Boolean;
   l_stringBuffer: Integer;
   l_commonStrings: Integer;
   l_newPartInterfaceArray: Integer;
   l_newSize: Integer;
-  jfirst_N70449: Boolean;
+  jfirst_N69478: Boolean;
 begin
   Result := 0;
   l_partInterfaceArray := p_partInterfaceArray;
@@ -103,14 +103,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69594 := True;
+  jfirst_N68623 := True;
   while True do
   begin
-    if (not jfirst_N69594) then
+    if (not jfirst_N68623) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69594 := False;
+    jfirst_N68623 := False;
     if (not (l_index < jr_alen(l_partInterfaceArray))) then
     begin
       Break;
@@ -140,14 +140,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69846 := True;
+  jfirst_N68875 := True;
   while True do
   begin
-    if (not jfirst_N69846) then
+    if (not jfirst_N68875) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69846 := False;
+    jfirst_N68875 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -218,14 +218,14 @@ begin
   end;
   l_newSize := jr_alen(l_newPartInterfaceArray);
   l_index := 0;
-  jfirst_N70449 := True;
+  jfirst_N69478 := True;
   while True do
   begin
-    if (not jfirst_N70449) then
+    if (not jfirst_N69478) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70449 := False;
+    jfirst_N69478 := False;
     if (not (l_index < l_newSize)) then
     begin
       Break;

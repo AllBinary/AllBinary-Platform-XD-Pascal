@@ -66,7 +66,7 @@ begin
   Result := OpenGLGLUUtils__sget_instance();
   Exit;
 end;
-function OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(this: Integer; p_bmp: Integer; p_flip: Integer): Integer;
+function OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean(this: Integer; p_bmp: Integer; p_flip: Integer): Integer;
 var
   l_bmp: Integer;
   l_flip: Integer;
@@ -82,7 +82,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this: Integer; p_gl: Integer; p_glVersion: Integer; p_target: Integer; p_level: Integer; p_generateMipMap: Integer; p_openGLESImage: Integer; p_border: Integer; p_flip: Integer): Integer;
+function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean(this: Integer; p_gl: Integer; p_glVersion: Integer; p_target: Integer; p_level: Integer; p_generateMipMap: Integer; p_openGLESImage: Integer; p_border: Integer; p_flip: Integer): Integer;
 var
   l_gl: Integer;
   l_glVersion: Integer;
@@ -110,7 +110,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this: Integer; p_gl: Integer; p_glVersion: Integer; p_target: Integer; p_level: Integer; p_generateMipMap: Integer; p_bitmap: Integer; p_border: Integer; p_flip: Integer): Integer;
+function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean(this: Integer; p_gl: Integer; p_glVersion: Integer; p_target: Integer; p_level: Integer; p_generateMipMap: Integer; p_bitmap: Integer; p_border: Integer; p_flip: Integer): Integer;
 var
   l_gl: Integer;
   l_glVersion: Integer;

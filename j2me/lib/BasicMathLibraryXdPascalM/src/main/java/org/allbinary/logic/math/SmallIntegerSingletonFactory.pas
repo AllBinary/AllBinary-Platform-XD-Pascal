@@ -189,21 +189,21 @@ var
   l_value: Integer;
   l_negativeValue: Integer;
   l_index: Integer;
-  jfirst_N68466: Boolean;
-  jfirst_N68627: Boolean;
+  jfirst_N68631: Boolean;
+  jfirst_N68792: Boolean;
 begin
   Result := 0;
   l_value := p_value;
   l_negativeValue := p_negativeValue;
   l_index := (l_value - 1);
-  jfirst_N68466 := True;
+  jfirst_N68631 := True;
   while True do
   begin
-    if (not jfirst_N68466) then
+    if (not jfirst_N68631) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N68466 := False;
+    jfirst_N68631 := False;
     if (not (l_index >= SmallIntegerSingletonFactory__uget_lastMin(this))) then
     begin
       Break;
@@ -220,14 +220,14 @@ begin
     Exit;
   end;
   l_index := (l_negativeValue - 1);
-  jfirst_N68627 := True;
+  jfirst_N68792 := True;
   while True do
   begin
-    if (not jfirst_N68627) then
+    if (not jfirst_N68792) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N68627 := False;
+    jfirst_N68792 := False;
     if (not (l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))) then
     begin
       Break;
@@ -257,21 +257,21 @@ end;
 function SmallIntegerSingletonFactory__m_init_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N69052: Boolean;
-  jfirst_N69216: Boolean;
+  jfirst_N69217: Boolean;
+  jfirst_N69381: Boolean;
 begin
   Result := 0;
   if ((SmallIntegerSingletonFactory__uget_lastMin(this) < SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this)) or (SmallIntegerSingletonFactory__uget_lastNegativeMin(this) < SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))) then
   begin
     l_index := (SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this) - 1);
-    jfirst_N69052 := True;
+    jfirst_N69217 := True;
     while True do
     begin
-      if (not jfirst_N69052) then
+      if (not jfirst_N69217) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N69052 := False;
+      jfirst_N69217 := False;
       if (not (l_index >= SmallIntegerSingletonFactory__uget_lastMin(this))) then
       begin
         Break;
@@ -288,14 +288,14 @@ begin
       Exit;
     end;
     l_index := (SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this) - 1);
-    jfirst_N69216 := True;
+    jfirst_N69381 := True;
     while True do
     begin
-      if (not jfirst_N69216) then
+      if (not jfirst_N69381) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N69216 := False;
+      jfirst_N69381 := False;
       if (not (l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))) then
       begin
         Break;

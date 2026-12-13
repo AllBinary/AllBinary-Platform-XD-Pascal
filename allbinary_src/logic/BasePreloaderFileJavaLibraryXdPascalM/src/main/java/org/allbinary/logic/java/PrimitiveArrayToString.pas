@@ -49,7 +49,7 @@ var
   l_floats: Integer;
   l_stringBuffer: Integer;
   l_index: Integer;
-  jfirst_N66068: Boolean;
+  jfirst_N66538: Boolean;
 begin
   Result := 0;
   PrimitiveArrayToString__clinit();
@@ -61,14 +61,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N66068 := True;
+  jfirst_N66538 := True;
   while True do
   begin
-    if (not jfirst_N66068) then
+    if (not jfirst_N66538) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66068 := False;
+    jfirst_N66538 := False;
     if (not (l_index < jr_alen(l_floats))) then
     begin
       Break;

@@ -88,10 +88,10 @@ var
   l_commonPhoneStrings: Integer;
   l_total: Integer;
   l_index: Integer;
-  jfirst_N68529: Boolean;
-  jfirst_N68764: Boolean;
-  jfirst_N68999: Boolean;
-  jfirst_N69234: Boolean;
+  jfirst_N68522: Boolean;
+  jfirst_N68757: Boolean;
+  jfirst_N68992: Boolean;
+  jfirst_N69227: Boolean;
 begin
   Result := 0;
   Object__init_0(this);
@@ -121,14 +121,14 @@ begin
     Exit;
   end;
   l_index := 1;
-  jfirst_N68529 := True;
+  jfirst_N68522 := True;
   while True do
   begin
-    if (not jfirst_N68529) then
+    if (not jfirst_N68522) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68529 := False;
+    jfirst_N68522 := False;
     if (not (l_index < 90)) then
     begin
       Break;
@@ -157,14 +157,14 @@ begin
     Exit;
   end;
   l_index := 91;
-  jfirst_N68764 := True;
+  jfirst_N68757 := True;
   while True do
   begin
-    if (not jfirst_N68764) then
+    if (not jfirst_N68757) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68764 := False;
+    jfirst_N68757 := False;
     if (not (l_index < 180)) then
     begin
       Break;
@@ -193,14 +193,14 @@ begin
     Exit;
   end;
   l_index := 181;
-  jfirst_N68999 := True;
+  jfirst_N68992 := True;
   while True do
   begin
-    if (not jfirst_N68999) then
+    if (not jfirst_N68992) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68999 := False;
+    jfirst_N68992 := False;
     if (not (l_index < 270)) then
     begin
       Break;
@@ -229,14 +229,14 @@ begin
     Exit;
   end;
   l_index := 271;
-  jfirst_N69234 := True;
+  jfirst_N69227 := True;
   while True do
   begin
-    if (not jfirst_N69234) then
+    if (not jfirst_N69227) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69234 := False;
+    jfirst_N69227 := False;
     if (not (l_index < l_total)) then
     begin
       Break;
@@ -331,7 +331,7 @@ var
   l_stringMaker: Integer;
   l_angleFactory: Integer;
   l_index: Integer;
-  jfirst_N70150: Boolean;
+  jfirst_N70143: Boolean;
 begin
   Result := 0;
   AngleFactory__clinit();
@@ -349,14 +349,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70150 := True;
+  jfirst_N70143 := True;
   while True do
   begin
-    if (not jfirst_N70150) then
+    if (not jfirst_N70143) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70150 := False;
+    jfirst_N70143 := False;
     if (not (l_index < 360)) then
     begin
       Break;

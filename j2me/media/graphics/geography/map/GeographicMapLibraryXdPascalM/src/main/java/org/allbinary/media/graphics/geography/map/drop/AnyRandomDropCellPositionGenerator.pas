@@ -127,9 +127,9 @@ begin
     begin
       Break;
     end;
-    if (jm_isDropAllowedAt_1__hO(this, l_geographicMapCellPosition) <> 0) then
+    if (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition) <> 0) then
     begin
-      jm_add_1__hO(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
+      jm_add_1__hO__xGeographicMapCellPosition(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
       if (jexc <> 0) then
       begin
         Break;

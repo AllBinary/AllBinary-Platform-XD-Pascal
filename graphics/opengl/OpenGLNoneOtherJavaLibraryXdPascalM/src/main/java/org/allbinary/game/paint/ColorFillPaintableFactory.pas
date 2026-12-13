@@ -66,7 +66,7 @@ begin
   Result := ColorFillPaintableFactory__sget_instance();
   Exit;
 end;
-function ColorFillPaintableFactory__m_getInstance_2__pOZ(this: Integer; p_basicColor: Integer; p_forThreedCanvas: Integer): Integer;
+function ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean(this: Integer; p_basicColor: Integer; p_forThreedCanvas: Integer): Integer;
 var
   l_basicColor: Integer;
   l_forThreedCanvas: Integer;

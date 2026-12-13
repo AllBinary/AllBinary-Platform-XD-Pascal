@@ -50,7 +50,7 @@ var
   l_string: Integer;
   l_len: Integer;
   l_i: Integer;
-  jfirst_N66168: Boolean;
+  jfirst_N67437: Boolean;
   l_c: Integer;
 begin
   Result := 0;
@@ -63,14 +63,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N66168 := True;
+  jfirst_N67437 := True;
   while True do
   begin
-    if (not jfirst_N66168) then
+    if (not jfirst_N67437) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N66168 := False;
+    jfirst_N67437 := False;
     if (not (l_i < l_len)) then
     begin
       Break;

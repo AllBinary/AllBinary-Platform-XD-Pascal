@@ -89,7 +89,7 @@ begin
   Result := NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE();
   Exit;
 end;
-function DemoGameMidlet__m_createGameCanvasRunnable_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
 begin

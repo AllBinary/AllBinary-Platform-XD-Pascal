@@ -77,7 +77,7 @@ begin
   end;
   Result := this;
 end;
-function MotionEventCircularPool__m_getInstance_1__pO(this: Integer; p_motionGestureInput: Integer): Integer;
+function MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput(this: Integer; p_motionGestureInput: Integer): Integer;
 var
   l_motionGestureInput: Integer;
 begin

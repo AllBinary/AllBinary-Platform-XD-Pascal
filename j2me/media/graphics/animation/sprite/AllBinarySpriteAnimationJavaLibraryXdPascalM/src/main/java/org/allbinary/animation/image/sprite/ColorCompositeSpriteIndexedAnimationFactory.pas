@@ -80,7 +80,7 @@ begin
   Result := SpriteIndexedAnimation__new_4(l_sprite, jm_getImage_0(this), ColorCompositeSpriteIndexedAnimationFactory__uget_basicColorArray(this), jm_getOrCreateInstance_0(ColorCompositeSpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this)));
   Exit;
 end;
-function ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this: Integer; p_animationInterface: Integer): Integer;
+function ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this: Integer; p_animationInterface: Integer): Integer;
 var
   l_animationInterface: Integer;
 begin

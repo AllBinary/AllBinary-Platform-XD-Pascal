@@ -86,7 +86,7 @@ begin
   end;
   Result := this;
 end;
-function BasicPersitance__m_deleteRecoreStore_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
 begin
@@ -100,12 +100,12 @@ begin
   end;
   Result := 0;
 end;
-function BasicPersitance__m_deleteAll_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69509: Boolean;
+  jfirst_N69950: Boolean;
   l_integer: Integer;
 begin
   Result := 0;
@@ -117,14 +117,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69509 := True;
+  jfirst_N69950 := True;
   while True do
   begin
-    if (not jfirst_N69509) then
+    if (not jfirst_N69950) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69509 := False;
+    jfirst_N69950 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -153,13 +153,13 @@ begin
   end;
   Result := 0;
 end;
-function BasicPersitance__m_delete_2__pOI(this: Integer; p_abeClientInformation: Integer; p_deleteId: Integer): Integer;
+function BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(this: Integer; p_abeClientInformation: Integer; p_deleteId: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_deleteId: Integer;
   l_recordStore: Integer;
   l_e: Integer;
-  jsave_N69820: Integer;
+  jsave_N70261: Integer;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -195,7 +195,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N69820 := jexc;
+  jsave_N70261 := jexc;
   jexc := 0;
   if (l_recordStore <> 0) then
   begin
@@ -214,7 +214,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N69820;
+    jexc := jsave_N70261;
   end;
   if (jexc <> 0) then
   begin
@@ -223,7 +223,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicPersitance__m_getRecordId_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
 begin

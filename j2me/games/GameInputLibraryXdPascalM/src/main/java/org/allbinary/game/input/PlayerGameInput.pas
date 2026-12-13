@@ -60,7 +60,7 @@ begin
   end;
   Result := this;
 end;
-function PlayerGameInput__m_onPressGameKeyEvent_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin
@@ -80,7 +80,7 @@ begin
   end;
   Result := 0;
 end;
-function PlayerGameInput__m_onDownGameKeyEvent_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin
@@ -94,7 +94,7 @@ begin
   end;
   Result := 0;
 end;
-function PlayerGameInput__m_onDownKeyEvent_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin
@@ -114,7 +114,7 @@ begin
   end;
   Result := 0;
 end;
-function PlayerGameInput__m_onDownKey_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function PlayerGameInput__m_onDownKey_1__pO__xInteger(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin
@@ -128,7 +128,7 @@ begin
   end;
   Result := 0;
 end;
-function PlayerGameInput__m_onUpGameKeyEvent_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin
@@ -142,7 +142,7 @@ begin
   end;
   Result := 0;
 end;
-function PlayerGameInput__m_onUpKeyEvent_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin
@@ -150,7 +150,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   Result := 0;
 end;
-function PlayerGameInput__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin

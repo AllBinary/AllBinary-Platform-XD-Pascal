@@ -86,7 +86,7 @@ begin
   end;
   Result := this;
 end;
-function KeySpecFactory__m_getInstance_2__pSA(this: Integer; p_algorithm: Integer; p_keyData: Integer): Integer;
+function KeySpecFactory__m_getInstance_2__pSA__xString_byteA(this: Integer; p_algorithm: Integer; p_keyData: Integer): Integer;
 var
   l_algorithm: Integer;
   l_keyData: Integer;

@@ -92,7 +92,7 @@ begin
   Result := l_listCanBeNull;
   Exit;
 end;
-function ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO(this: Integer; p_resource: Integer; p_hardPoint: Integer): Integer;
+function ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship(this: Integer; p_resource: Integer; p_hardPoint: Integer): Integer;
 var
   l_resource: Integer;
   l_hardPoint: Integer;

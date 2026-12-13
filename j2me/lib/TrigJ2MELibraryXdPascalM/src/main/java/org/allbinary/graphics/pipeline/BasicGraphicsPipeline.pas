@@ -56,7 +56,7 @@ begin
   end;
   Result := this;
 end;
-function BasicGraphicsPipeline__m_setInitMatrix_1__pO(this: Integer; p_points: Integer): Integer;
+function BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList(this: Integer; p_points: Integer): Integer;
 var
   l_points: Integer;
 begin
@@ -79,7 +79,7 @@ var
   l_pointFactory: Integer;
   l_secondPoint: Integer;
   l_index: Integer;
-  jfirst_N67185: Boolean;
+  jfirst_N66901: Boolean;
 begin
   Result := 0;
   l_x := p_x;
@@ -104,14 +104,14 @@ begin
   end;
   l_secondPoint := 0;
   l_index := 0;
-  jfirst_N67185 := True;
+  jfirst_N66901 := True;
   while True do
   begin
-    if (not jfirst_N67185) then
+    if (not jfirst_N66901) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67185 := False;
+    jfirst_N66901 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -123,7 +123,7 @@ begin
     end;
     if (jm_getX_0(l_secondPoint) <> 1000) then
     begin
-      jm_add_1__hU(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, (jm_getX_0(l_secondPoint) + l_x), (jm_getY_0(l_secondPoint) + l_y)));
+      jm_add_1__hU__xGPoint(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, (jm_getX_0(l_secondPoint) + l_x), (jm_getY_0(l_secondPoint) + l_y)));
       if (jexc <> 0) then
       begin
         Break;
@@ -146,7 +146,7 @@ begin
   BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_newBasicArrayList);
   Result := 0;
 end;
-function BasicGraphicsPipeline__m_rotateToAngle_1__pO(this: Integer; p_angle: Integer): Integer;
+function BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle(this: Integer; p_angle: Integer): Integer;
 var
   l_angle: Integer;
 begin
@@ -174,7 +174,7 @@ var
   l_sin: Integer;
   l_cos: Integer;
   l_index: Integer;
-  jfirst_N68031: Boolean;
+  jfirst_N67747: Boolean;
 begin
   Result := 0;
   l_angle := p_angle;
@@ -204,14 +204,14 @@ begin
   l_sin := 0;
   l_cos := 0;
   l_index := 0;
-  jfirst_N68031 := True;
+  jfirst_N67747 := True;
   while True do
   begin
-    if (not jfirst_N68031) then
+    if (not jfirst_N67747) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68031 := False;
+    jfirst_N67747 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -287,7 +287,7 @@ var
   l_point: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69012: Boolean;
+  jfirst_N68728: Boolean;
 begin
   Result := 0;
   l_width := p_width;
@@ -314,14 +314,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69012 := True;
+  jfirst_N68728 := True;
   while True do
   begin
-    if (not jfirst_N69012) then
+    if (not jfirst_N68728) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69012 := False;
+    jfirst_N68728 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

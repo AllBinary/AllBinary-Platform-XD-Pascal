@@ -146,7 +146,7 @@ begin
   Result := 1;
   Exit;
 end;
-function OpenGLCapabilities__m_initCapabilities_1__pO(this: Integer; p_gl: Integer): Integer;
+function OpenGLCapabilities__m_initCapabilities_1__pO__xAny(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin

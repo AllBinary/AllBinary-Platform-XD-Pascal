@@ -56,7 +56,7 @@ begin
   end;
   Result := this;
 end;
-function OnDemandLoader__m_init_3__pOIS(this: Integer; p_imageCache: Integer; p_level: Integer; p_loadingString: Integer): Integer;
+function OnDemandLoader__m_init_3__pOIS__xImageCache_int_String(this: Integer; p_imageCache: Integer; p_level: Integer; p_loadingString: Integer): Integer;
 var
   l_imageCache: Integer;
   l_level: Integer;
@@ -105,7 +105,7 @@ begin
   end;
   Result := 0;
 end;
-function OnDemandLoader__m_initAll_2__pOS(this: Integer; p_imageCache: Integer; p_loadingString: Integer): Integer;
+function OnDemandLoader__m_initAll_2__pOS__xImageCache_String(this: Integer; p_imageCache: Integer; p_loadingString: Integer): Integer;
 var
   l_imageCache: Integer;
   l_loadingString: Integer;
@@ -113,7 +113,7 @@ var
   l_portion: Integer;
   l_onDemandResources: Integer;
   l_onDemandIndex: Integer;
-  jfirst_N70714: Boolean;
+  jfirst_N70597: Boolean;
 begin
   Result := 0;
   l_imageCache := p_imageCache;
@@ -122,16 +122,16 @@ begin
   l_portion := 120;
   l_onDemandResources := 0;
   l_onDemandIndex := jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this));
-  jfirst_N70714 := True;
+  jfirst_N70597 := True;
   while True do
   begin
-    jfirst_N70714 := False;
+    jfirst_N70597 := False;
     l_onDemandIndex := l_onDemandIndex - 1;
     if (not (l_onDemandIndex >= 0)) then
     begin
       Break;
     end;
-    l_onDemandResources := jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex);
+    l_onDemandResources := jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex);
     if (jexc <> 0) then
     begin
       Break;
@@ -152,7 +152,7 @@ begin
   end;
   Result := 0;
 end;
-function OnDemandLoader__m_initLevel_4__pOOIS(this: Integer; p_layerPlacementInterfaceBasicArrayListFactoryInterface: Integer; p_imageCache: Integer; p_level: Integer; p_loadingString: Integer): Integer;
+function OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this: Integer; p_layerPlacementInterfaceBasicArrayListFactoryInterface: Integer; p_imageCache: Integer; p_level: Integer; p_loadingString: Integer): Integer;
 var
   l_layerPlacementInterfaceBasicArrayListFactoryInterface: Integer;
   l_imageCache: Integer;
@@ -164,7 +164,7 @@ var
   l_onDemandArray: Integer;
   l_onDemandResources: Integer;
   l_onDemandIndex: Integer;
-  jfirst_N71338: Boolean;
+  jfirst_N71221: Boolean;
 begin
   Result := 0;
   l_layerPlacementInterfaceBasicArrayListFactoryInterface := p_layerPlacementInterfaceBasicArrayListFactoryInterface;
@@ -193,16 +193,16 @@ begin
   end;
   l_onDemandResources := 0;
   l_onDemandIndex := jr_alen(l_onDemandArray);
-  jfirst_N71338 := True;
+  jfirst_N71221 := True;
   while True do
   begin
-    jfirst_N71338 := False;
+    jfirst_N71221 := False;
     l_onDemandIndex := l_onDemandIndex - 1;
     if (not (l_onDemandIndex >= 0)) then
     begin
       Break;
     end;
-    l_onDemandResources := jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex));
+    l_onDemandResources := jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex));
     if (jexc <> 0) then
     begin
       Break;

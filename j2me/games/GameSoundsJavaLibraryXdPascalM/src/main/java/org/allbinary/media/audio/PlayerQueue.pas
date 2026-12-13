@@ -77,7 +77,7 @@ begin
   end;
   Result := this;
 end;
-function PlayerQueue__m_add_1__pO(this: Integer; p_sound: Integer): Integer;
+function PlayerQueue__m_add_1__pO__xSound(this: Integer; p_sound: Integer): Integer;
 var
   l_sound: Integer;
   l_e: Integer;

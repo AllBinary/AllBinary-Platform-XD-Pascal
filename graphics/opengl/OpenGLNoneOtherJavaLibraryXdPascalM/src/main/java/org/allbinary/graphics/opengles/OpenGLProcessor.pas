@@ -57,7 +57,7 @@ begin
   end;
   Result := this;
 end;
-function OpenGLProcessor__m_process_1__pO(this: Integer; p_gl: Integer): Integer;
+function OpenGLProcessor__m_process_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin

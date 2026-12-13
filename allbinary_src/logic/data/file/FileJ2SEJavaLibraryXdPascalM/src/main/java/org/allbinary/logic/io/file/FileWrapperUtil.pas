@@ -49,7 +49,7 @@ var
   l_files: Integer;
   l_abFileArray: Integer;
   l_index: Integer;
-  jfirst_N67319: Boolean;
+  jfirst_N66825: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -63,14 +63,14 @@ begin
       Break;
     end;
     l_index := (jr_alen(l_files) - 1);
-    jfirst_N67319 := True;
+    jfirst_N66825 := True;
     while True do
     begin
-      if (not jfirst_N67319) then
+      if (not jfirst_N66825) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N67319 := False;
+      jfirst_N66825 := False;
       if (not (l_index >= 0)) then
       begin
         Break;

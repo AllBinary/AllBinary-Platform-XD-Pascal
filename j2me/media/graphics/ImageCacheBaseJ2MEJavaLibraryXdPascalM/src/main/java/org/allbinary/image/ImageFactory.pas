@@ -88,7 +88,7 @@ begin
   Result := jm_createImageWH_2__hII(MIDPUtil__s_getInstance_0(), l_width, l_height);
   Exit;
 end;
-function ImageFactory__m_createImageFromInputStream_2__pOO(this: Integer; p_key: Integer; p_inputStream: Integer): Integer;
+function ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream(this: Integer; p_key: Integer; p_inputStream: Integer): Integer;
 var
   l_key: Integer;
   l_inputStream: Integer;
@@ -106,7 +106,7 @@ begin
   Result := l_image;
   Exit;
 end;
-function ImageFactory__m_createImageFromInputStream_1__pO(this: Integer; p_inputStream: Integer): Integer;
+function ImageFactory__m_createImageFromInputStream_1__pO__xInputStream(this: Integer; p_inputStream: Integer): Integer;
 var
   l_inputStream: Integer;
 begin

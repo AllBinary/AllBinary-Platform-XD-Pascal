@@ -76,7 +76,7 @@ begin
   Result := VectorAnimation__new_3(VectorAnimationInterfaceFactory__uget_currentPoints(this), jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(VectorAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
   Exit;
 end;
-function VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -91,7 +91,7 @@ begin
   Result := VectorAnimationInterfaceFactory__uget_basicColor(this);
   Exit;
 end;
-function VectorAnimationInterfaceFactory__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+function VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this: Integer; p_scaleProperties: Integer): Integer;
 var
   l_scaleProperties: Integer;
 begin

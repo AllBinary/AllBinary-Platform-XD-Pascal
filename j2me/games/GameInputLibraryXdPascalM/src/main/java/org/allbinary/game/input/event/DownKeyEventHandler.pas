@@ -126,7 +126,7 @@ end;
 function DownKeyEventHandler__m_removeAllListeners_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N67451: Boolean;
+  jfirst_N67125: Boolean;
 begin
   Result := 0;
   DownKeyEventHandlerBase__m_removeAllListeners_0(this);
@@ -136,14 +136,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1);
-  jfirst_N67451 := True;
+  jfirst_N67125 := True;
   while True do
   begin
-    if (not jfirst_N67451) then
+    if (not jfirst_N67125) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67451 := False;
+    jfirst_N67125 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -161,11 +161,11 @@ begin
   end;
   Result := 0;
 end;
-function DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
   l_index: Integer;
-  jfirst_N67652: Boolean;
+  jfirst_N67326: Boolean;
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
@@ -176,14 +176,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1);
-  jfirst_N67652 := True;
+  jfirst_N67326 := True;
   while True do
   begin
-    if (not jfirst_N67652) then
+    if (not jfirst_N67326) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67652 := False;
+    jfirst_N67326 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -201,11 +201,11 @@ begin
   end;
   Result := 0;
 end;
-function DownKeyEventHandler__m_removeListener_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
   l_index: Integer;
-  jfirst_N67884: Boolean;
+  jfirst_N67558: Boolean;
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
@@ -216,14 +216,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1);
-  jfirst_N67884 := True;
+  jfirst_N67558 := True;
   while True do
   begin
-    if (not jfirst_N67884) then
+    if (not jfirst_N67558) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67884 := False;
+    jfirst_N67558 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

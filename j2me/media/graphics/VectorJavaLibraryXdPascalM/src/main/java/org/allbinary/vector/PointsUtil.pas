@@ -66,7 +66,7 @@ begin
   Result := PointsUtil__sget_instance();
   Exit;
 end;
-function PointsUtil__m_adjustXY_3__pAII(this: Integer; p_points: Integer; p_x: Integer; p_y: Integer): Integer;
+function PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int(this: Integer; p_points: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_points: Integer;
   l_x: Integer;
@@ -74,10 +74,10 @@ var
   l_size: Integer;
   l_newPoints: Integer;
   l_index: Integer;
-  jfirst_N66026: Boolean;
+  jfirst_N65863: Boolean;
   l_size2: Integer;
   l_index2: Integer;
-  jfirst_N66152: Boolean;
+  jfirst_N65989: Boolean;
 begin
   Result := 0;
   l_points := p_points;
@@ -91,14 +91,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N66026 := True;
+  jfirst_N65863 := True;
   while True do
   begin
-    if (not jfirst_N66026) then
+    if (not jfirst_N65863) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66026 := False;
+    jfirst_N65863 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -114,14 +114,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N66152 := True;
+    jfirst_N65989 := True;
     while True do
     begin
-      if (not jfirst_N66152) then
+      if (not jfirst_N65989) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N66152 := False;
+      jfirst_N65989 := False;
       if (not (l_index2 < l_size2)) then
       begin
         Break;
@@ -166,7 +166,7 @@ begin
   Result := l_newPoints;
   Exit;
 end;
-function PointsUtil__m_adjust_2__pAI(this: Integer; p_points: Integer; p_both: Integer): Integer;
+function PointsUtil__m_adjust_2__pAI__xintAA_int(this: Integer; p_points: Integer; p_both: Integer): Integer;
 var
   l_points: Integer;
   l_both: Integer;
@@ -174,17 +174,17 @@ begin
   Result := 0;
   l_points := p_points;
   l_both := p_both;
-  Result := jm_adjust_3__hAII(this, l_points, l_both, l_both);
+  Result := jm_adjust_3__hAII__xintAA_int_int(this, l_points, l_both, l_both);
   Exit;
 end;
-function PointsUtil__m_adjust_3__pAII(this: Integer; p_points: Integer; p_x: Integer; p_y: Integer): Integer;
+function PointsUtil__m_adjust_3__pAII__xintAA_int_int(this: Integer; p_points: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_points: Integer;
   l_x: Integer;
   l_y: Integer;
   l_newPoints: Integer;
   l_index2: Integer;
-  jfirst_N67001: Boolean;
+  jfirst_N66838: Boolean;
 begin
   Result := 0;
   l_points := p_points;
@@ -197,14 +197,14 @@ begin
     Exit;
   end;
   l_index2 := 0;
-  jfirst_N67001 := True;
+  jfirst_N66838 := True;
   while True do
   begin
-    if (not jfirst_N67001) then
+    if (not jfirst_N66838) then
     begin
       l_index2 := (l_index2 + 1);
     end;
-    jfirst_N67001 := False;
+    jfirst_N66838 := False;
     if (not (l_index2 < jr_alen(l_points))) then
     begin
       Break;

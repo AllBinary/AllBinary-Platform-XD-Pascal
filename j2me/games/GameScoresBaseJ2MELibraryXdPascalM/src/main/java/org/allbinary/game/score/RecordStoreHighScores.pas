@@ -164,7 +164,7 @@ begin
   Result := l_highScoresCanBeNull;
   Exit;
 end;
-function RecordStoreHighScores__m_getRecordId_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
 begin
@@ -173,14 +173,14 @@ begin
   Result := jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))));
   Exit;
 end;
-function RecordStoreHighScores__m_addHighScore_1__pO(this: Integer; p_newHighScore: Integer): Integer;
+function RecordStoreHighScores__m_addHighScore_1__pO__xHighScore(this: Integer; p_newHighScore: Integer): Integer;
 var
   l_newHighScore: Integer;
   l_recordStore: Integer;
   l_highScoreBytes: Integer;
   l_recordId: Integer;
   l_e: Integer;
-  jsave_N74206: Integer;
+  jsave_N73973: Integer;
 begin
   Result := 0;
   l_newHighScore := p_newHighScore;
@@ -215,7 +215,7 @@ begin
     begin
       Break;
     end;
-    l_recordId := jm_addRecord_3__hAII(l_recordStore, l_highScoreBytes, 0, jr_alen(l_highScoreBytes));
+    l_recordId := jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_highScoreBytes, 0, jr_alen(l_highScoreBytes));
     if (jexc <> 0) then
     begin
       Break;
@@ -260,7 +260,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N74206 := jexc;
+  jsave_N73973 := jexc;
   jexc := 0;
   while True do
   begin
@@ -297,7 +297,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N74206;
+    jexc := jsave_N73973;
   end;
   if (jexc <> 0) then
   begin
@@ -320,7 +320,7 @@ var
   l_nextScore: Integer;
   l_nextCurrentHighScore: Integer;
   l_e: Integer;
-  jsave_N75288: Integer;
+  jsave_N75055: Integer;
 begin
   Result := 0;
   l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
@@ -384,7 +384,7 @@ begin
         begin
           Break;
         end;
-        if (jm_compare_2__hUU(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_nextCurrentHighScore), jm_getAsBytes_0(l_bestHighScore)) = RecordComparator__sget_FOLLOWS()) then
+        if (jm_compare_2__hUU__xbyteA_byteA(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_nextCurrentHighScore), jm_getAsBytes_0(l_bestHighScore)) = RecordComparator__sget_FOLLOWS()) then
         begin
           l_bestHighScore := l_nextCurrentHighScore;
         end;
@@ -431,7 +431,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N75288 := jexc;
+  jsave_N75055 := jexc;
   jexc := 0;
   while True do
   begin
@@ -468,7 +468,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N75288;
+    jexc := jsave_N75055;
   end;
   if (jexc <> 0) then
   begin
@@ -492,10 +492,10 @@ var
   l_size: Integer;
   l_lastIndex: Integer;
   l_index: Integer;
-  jfirst_N77882: Boolean;
+  jfirst_N77649: Boolean;
   l_highScore: Integer;
   l_e: Integer;
-  jsave_N76851: Integer;
+  jsave_N76618: Integer;
 begin
   Result := 0;
   l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
@@ -572,14 +572,14 @@ begin
           end;
           l_lastIndex := l_size;
           l_index := 0;
-          jfirst_N77882 := True;
+          jfirst_N77649 := True;
           while True do
           begin
-            if (not jfirst_N77882) then
+            if (not jfirst_N77649) then
             begin
               l_index := (l_index + 1);
             end;
-            jfirst_N77882 := False;
+            jfirst_N77649 := False;
             if (not (l_index < l_size)) then
             begin
               Break;
@@ -589,7 +589,7 @@ begin
             begin
               Break;
             end;
-            if (jm_compare_2__hUU(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_newHighScore), jm_getAsBytes_0(l_highScore)) = RecordComparator__sget_PRECEDES()) then
+            if (jm_compare_2__hUU__xbyteA_byteA(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_newHighScore), jm_getAsBytes_0(l_highScore)) = RecordComparator__sget_PRECEDES()) then
             begin
               l_lastIndex := l_index;
               Break;
@@ -677,7 +677,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N76851 := jexc;
+  jsave_N76618 := jexc;
   jexc := 0;
   while True do
   begin
@@ -714,7 +714,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N76851;
+    jexc := jsave_N76618;
   end;
   if (jexc <> 0) then
   begin
@@ -744,13 +744,13 @@ begin
   end;
   Result := 0;
 end;
-function RecordStoreHighScores__m_isBestScore_1__pO(this: Integer; p_newHighScore: Integer): Integer;
+function RecordStoreHighScores__m_isBestScore_1__pO__xHighScore(this: Integer; p_newHighScore: Integer): Integer;
 var
   l_newHighScore: Integer;
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79105: Boolean;
+  jfirst_N78872: Boolean;
   l_highScore: Integer;
   l_e: Integer;
 begin
@@ -781,14 +781,14 @@ begin
         Break;
       end;
       l_index := 0;
-      jfirst_N79105 := True;
+      jfirst_N78872 := True;
       while True do
       begin
-        if (not jfirst_N79105) then
+        if (not jfirst_N78872) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N79105 := False;
+        jfirst_N78872 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
@@ -798,7 +798,7 @@ begin
         begin
           Break;
         end;
-        if (jm_compare_2__hUU(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_newHighScore), jm_getAsBytes_0(l_highScore)) = RecordComparator__sget_FOLLOWS()) then
+        if (jm_compare_2__hUU__xbyteA_byteA(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_newHighScore), jm_getAsBytes_0(l_highScore)) = RecordComparator__sget_FOLLOWS()) then
         begin
           jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jr_str(jls_2ba7b1feb4118652), this, jr_str(jls_e9c0371dd92d8bf6));
           if (jexc <> 0) then
@@ -852,7 +852,7 @@ var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79856: Boolean;
+  jfirst_N79623: Boolean;
   l_highScore: Integer;
 begin
   Result := 0;
@@ -881,14 +881,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N79856 := True;
+  jfirst_N79623 := True;
   while True do
   begin
-    if (not jfirst_N79856) then
+    if (not jfirst_N79623) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79856 := False;
+    jfirst_N79623 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

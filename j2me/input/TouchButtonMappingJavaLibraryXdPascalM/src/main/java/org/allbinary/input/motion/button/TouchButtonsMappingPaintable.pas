@@ -126,9 +126,9 @@ var
   l_cellPositionFactory: Integer;
   l_commonButtons: Integer;
   l_index: Integer;
-  jfirst_N70377: Boolean;
+  jfirst_N69267: Boolean;
   l_rowIndex: Integer;
-  jfirst_N70385: Boolean;
+  jfirst_N69275: Boolean;
 begin
   Result := 0;
   l_totalColumns := jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this));
@@ -162,27 +162,27 @@ begin
     Exit;
   end;
   l_index := (l_totalColumns - 1);
-  jfirst_N70377 := True;
+  jfirst_N69267 := True;
   while True do
   begin
-    if (not jfirst_N70377) then
+    if (not jfirst_N69267) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N70377 := False;
+    jfirst_N69267 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
     end;
     l_rowIndex := (l_totalRows - 1);
-    jfirst_N70385 := True;
+    jfirst_N69275 := True;
     while True do
     begin
-      if (not jfirst_N70385) then
+      if (not jfirst_N69275) then
       begin
         l_rowIndex := (l_rowIndex - 1);
       end;
-      jfirst_N70385 := False;
+      jfirst_N69275 := False;
       if (not (l_rowIndex >= 0)) then
       begin
         Break;
@@ -206,15 +206,15 @@ begin
   Result := l_paintableTable;
   Exit;
 end;
-function TouchButtonsMappingPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_totalColumns: Integer;
   l_totalRows: Integer;
   l_index: Integer;
-  jfirst_N70882: Boolean;
+  jfirst_N69772: Boolean;
   l_rowIndex: Integer;
-  jfirst_N70890: Boolean;
+  jfirst_N69780: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -231,27 +231,27 @@ begin
     Exit;
   end;
   l_index := (l_totalColumns - 1);
-  jfirst_N70882 := True;
+  jfirst_N69772 := True;
   while True do
   begin
-    if (not jfirst_N70882) then
+    if (not jfirst_N69772) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N70882 := False;
+    jfirst_N69772 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
     end;
     l_rowIndex := (l_totalRows - 1);
-    jfirst_N70890 := True;
+    jfirst_N69780 := True;
     while True do
     begin
-      if (not jfirst_N70890) then
+      if (not jfirst_N69780) then
       begin
         l_rowIndex := (l_rowIndex - 1);
       end;
-      jfirst_N70890 := False;
+      jfirst_N69780 := False;
       if (not (l_rowIndex >= 0)) then
       begin
         Break;

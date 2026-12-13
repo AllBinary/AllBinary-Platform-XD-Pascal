@@ -57,7 +57,7 @@ begin
   end;
   Result := this;
 end;
-function HighScoresHelperBase__m_setHighScoresArray_1__pA(this: Integer; p_highScoresArrayP: Integer): Integer;
+function HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA(this: Integer; p_highScoresArrayP: Integer): Integer;
 var
   l_highScoresArrayP: Integer;
   l_commonStrings: Integer;
@@ -114,7 +114,7 @@ begin
   end;
   Result := 0;
 end;
-function HighScoresHelperBase__m_setSelectedHighScores_1__pO(this: Integer; p_selectedHighScores: Integer): Integer;
+function HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores(this: Integer; p_selectedHighScores: Integer): Integer;
 var
   l_selectedHighScores: Integer;
 begin

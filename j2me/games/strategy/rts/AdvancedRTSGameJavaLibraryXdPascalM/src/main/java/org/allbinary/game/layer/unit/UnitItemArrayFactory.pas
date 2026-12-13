@@ -103,7 +103,7 @@ begin
       Exit;
     end;
   end;
-  Result := jm_createNamedFlagItem_3__hOSO(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface);
+  Result := jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface);
   Exit;
 end;
 function UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(this: Integer; p_flagResources: Integer; p_name: Integer; p_layerInterfaceFactoryInterface: Integer): Integer;
@@ -169,19 +169,19 @@ function UnitItemArrayFactory__m_indexOf_1__pO(this: Integer; p_basicGameResourc
 var
   l_basicGameResources: Integer;
   l_index: Integer;
-  jfirst_N78789: Boolean;
+  jfirst_N78920: Boolean;
 begin
   Result := 0;
   l_basicGameResources := p_basicGameResources;
   l_index := (jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1);
-  jfirst_N78789 := True;
+  jfirst_N78920 := True;
   while True do
   begin
-    if (not jfirst_N78789) then
+    if (not jfirst_N78920) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N78789 := False;
+    jfirst_N78920 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

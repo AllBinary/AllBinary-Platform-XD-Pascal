@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function CollisionHelper__m_isCollidable_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin
@@ -65,7 +65,7 @@ begin
   Result := CollisionHelper__uget_sourceLayerInterface(this);
   Exit;
 end;
-function CollisionHelper__m_setOwnerLayerInterface_1__pO(this: Integer; p_sourceLayerInterface: Integer): Integer;
+function CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this: Integer; p_sourceLayerInterface: Integer): Integer;
 var
   l_sourceLayerInterface: Integer;
 begin

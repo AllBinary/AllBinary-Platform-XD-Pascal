@@ -61,7 +61,7 @@ begin
   end;
   Result := this;
 end;
-function InputPersistance__m_loadAll_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_recordStore: Integer;
@@ -83,7 +83,7 @@ var
   l_value: Integer;
   l_gameActionInputIdAsString: Integer;
   l_e: Integer;
-  jsave_N72849: Integer;
+  jsave_N73291: Integer;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -294,7 +294,7 @@ begin
         begin
           Break;
         end;
-        jm_add_1__hU(InputPersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
+        jm_add_1__hU__xInteger(InputPersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
         if (jexc <> 0) then
         begin
           Break;
@@ -321,7 +321,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N72849 := jexc;
+  jsave_N73291 := jexc;
   jexc := 0;
   if (l_recordStore <> 0) then
   begin
@@ -340,7 +340,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N72849;
+    jexc := jsave_N73291;
   end;
   if (jexc <> 0) then
   begin
@@ -349,7 +349,7 @@ begin
   end;
   Result := 0;
 end;
-function InputPersistance__m_save_2__pOO(this: Integer; p_abeClientInformation: Integer; p_hashtable: Integer): Integer;
+function InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(this: Integer; p_abeClientInformation: Integer; p_hashtable: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_hashtable: Integer;
@@ -366,13 +366,13 @@ var
   l_inputObjectArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N76155: Boolean;
+  jfirst_N76597: Boolean;
   l_index2: Integer;
-  jfirst_N76292: Boolean;
+  jfirst_N76734: Boolean;
   l_gameActionInputIdAsString: Integer;
   l_inputIdAsString: Integer;
   l_e: Integer;
-  jsave_N75367: Integer;
+  jsave_N75809: Integer;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -426,14 +426,14 @@ begin
     end;
     l_size := jr_alen(l_inputObjectArray);
     l_index := 0;
-    jfirst_N76155 := True;
+    jfirst_N76597 := True;
     while True do
     begin
-      if (not jfirst_N76155) then
+      if (not jfirst_N76597) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N76155 := False;
+      jfirst_N76597 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -449,14 +449,14 @@ begin
         Break;
       end;
       l_index2 := 0;
-      jfirst_N76292 := True;
+      jfirst_N76734 := True;
       while True do
       begin
-        if (not jfirst_N76292) then
+        if (not jfirst_N76734) then
         begin
           l_index2 := (l_index2 + 1);
         end;
-        jfirst_N76292 := False;
+        jfirst_N76734 := False;
         if (not (l_index2 < jm_size_0(l_list))) then
         begin
           Break;
@@ -506,7 +506,7 @@ begin
     begin
       Break;
     end;
-    jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
+    jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
     if (jexc <> 0) then
     begin
       Break;
@@ -524,7 +524,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N75367 := jexc;
+  jsave_N75809 := jexc;
   jexc := 0;
   if (l_recordStore <> 0) then
   begin
@@ -543,7 +543,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N75367;
+    jexc := jsave_N75809;
   end;
   if (jexc <> 0) then
   begin

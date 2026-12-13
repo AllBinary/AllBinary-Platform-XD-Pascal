@@ -59,7 +59,7 @@ begin
   Result := jr_newArray(l_size);
   Exit;
 end;
-function SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA(this: Integer; p_animationArray: Integer): Integer;
+function SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this: Integer; p_animationArray: Integer): Integer;
 var
   l_animationArray: Integer;
 begin

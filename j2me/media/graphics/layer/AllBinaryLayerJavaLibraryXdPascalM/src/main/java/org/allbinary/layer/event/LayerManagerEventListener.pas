@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function LayerManagerEventListener__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -52,7 +52,7 @@ begin
   l_eventObject := p_eventObject;
   Result := 0;
 end;
-function LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO(this: Integer; p_layerManagerEvent: Integer): Integer;
+function LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent(this: Integer; p_layerManagerEvent: Integer): Integer;
 var
   l_layerManagerEvent: Integer;
 begin
@@ -60,7 +60,7 @@ begin
   l_layerManagerEvent := p_layerManagerEvent;
   Result := 0;
 end;
-function LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO(this: Integer; p_layerManagerEvent: Integer): Integer;
+function LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent(this: Integer; p_layerManagerEvent: Integer): Integer;
 var
   l_layerManagerEvent: Integer;
 begin

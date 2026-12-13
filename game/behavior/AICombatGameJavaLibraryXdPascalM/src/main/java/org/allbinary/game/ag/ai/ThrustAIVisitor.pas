@@ -58,7 +58,7 @@ begin
   end;
   Result := this;
 end;
-function ThrustAIVisitor__m_visit_1__pO(this: Integer; p_anyType: Integer): Integer;
+function ThrustAIVisitor__m_visit_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
   l_basicAI: Integer;

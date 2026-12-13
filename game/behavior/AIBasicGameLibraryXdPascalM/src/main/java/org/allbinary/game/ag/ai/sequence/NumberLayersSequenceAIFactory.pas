@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO(this: Integer; p_numberOfEnemiesLeft: Integer; p_artificialIntelligenceInterface: Integer; p_ownerLayerInterface: Integer; p_gameInput: Integer): Integer;
+function NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(this: Integer; p_numberOfEnemiesLeft: Integer; p_artificialIntelligenceInterface: Integer; p_ownerLayerInterface: Integer; p_gameInput: Integer): Integer;
 var
   l_numberOfEnemiesLeft: Integer;
   l_artificialIntelligenceInterface: Integer;

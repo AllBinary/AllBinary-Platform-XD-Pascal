@@ -260,7 +260,7 @@ begin
   Result := WeaponProperties__uget_speed(this);
   Exit;
 end;
-function WeaponProperties__m_setSpeed_1__pO(this: Integer; p_speed: Integer): Integer;
+function WeaponProperties__m_setSpeed_1__pO__xBasicDecimal(this: Integer; p_speed: Integer): Integer;
 var
   l_speed: Integer;
 begin

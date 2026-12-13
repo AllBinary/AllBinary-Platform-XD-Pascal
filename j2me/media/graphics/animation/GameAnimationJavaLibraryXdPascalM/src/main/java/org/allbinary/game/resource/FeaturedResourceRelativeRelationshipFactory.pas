@@ -74,14 +74,14 @@ begin
   Result := FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE();
   Exit;
 end;
-function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO(this: Integer; p_resource: Integer; p_layer: Integer): Integer;
+function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer(this: Integer; p_resource: Integer; p_layer: Integer): Integer;
 var
   l_resource: Integer;
   l_layer: Integer;
   l_featureReleaseList: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69844: Boolean;
+  jfirst_N72705: Boolean;
   l_featureInterface: Integer;
   l_list: Integer;
 begin
@@ -101,14 +101,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69844 := True;
+  jfirst_N72705 := True;
   while True do
   begin
-    if (not jfirst_N69844) then
+    if (not jfirst_N72705) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69844 := False;
+    jfirst_N72705 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -145,7 +145,7 @@ begin
   end;
   Result := 0;
 end;
-function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this: Integer; p_list: Integer; p_layer: Integer): Integer;
+function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer(this: Integer; p_list: Integer; p_layer: Integer): Integer;
 var
   l_list: Integer;
   l_layer: Integer;
@@ -153,7 +153,7 @@ var
   l_newList: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70436: Boolean;
+  jfirst_N73297: Boolean;
   l_relativeRelationship: Integer;
 begin
   Result := 0;
@@ -178,14 +178,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70436 := True;
+  jfirst_N73297 := True;
   while True do
   begin
-    if (not jfirst_N70436) then
+    if (not jfirst_N73297) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70436 := False;
+    jfirst_N73297 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -105,7 +105,7 @@ begin
   end;
   Result := 0;
 end;
-function InputMapping__m_remove_2__pOO(this: Integer; p_input: Integer; p_mappedToInput: Integer): Integer;
+function InputMapping__m_remove_2__pOO__xInput_Input(this: Integer; p_input: Integer; p_mappedToInput: Integer): Integer;
 var
   l_input: Integer;
   l_mappedToInput: Integer;
@@ -256,7 +256,7 @@ begin
   end;
   Result := 0;
 end;
-function InputMapping__m_addMapping_1__pO(this: Integer; p_inputToGameKeyMapping: Integer): Integer;
+function InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping(this: Integer; p_inputToGameKeyMapping: Integer): Integer;
 var
   l_inputToGameKeyMapping: Integer;
 begin
@@ -270,7 +270,7 @@ begin
   end;
   Result := 0;
 end;
-function InputMapping__m_add_2__pOO(this: Integer; p_input: Integer; p_mappedToInput: Integer): Integer;
+function InputMapping__m_add_2__pOO__xInput_Input(this: Integer; p_input: Integer; p_mappedToInput: Integer): Integer;
 var
   l_input: Integer;
   l_mappedToInput: Integer;
@@ -302,7 +302,7 @@ begin
   end;
   Result := 0;
 end;
-function InputMapping__m_isMapped_1__pO(this: Integer; p_input: Integer): Integer;
+function InputMapping__m_isMapped_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -311,7 +311,7 @@ begin
   Result := jm_contains_1__hO__xInput(InputMapping__uget_mappedList(this), l_input);
   Exit;
 end;
-function InputMapping__m_getMappedInput_1__pO(this: Integer; p_id: Integer): Integer;
+function InputMapping__m_getMappedInput_1__pO__xInput(this: Integer; p_id: Integer): Integer;
 var
   l_id: Integer;
   l_mappingInputCanBeNullList: Integer;

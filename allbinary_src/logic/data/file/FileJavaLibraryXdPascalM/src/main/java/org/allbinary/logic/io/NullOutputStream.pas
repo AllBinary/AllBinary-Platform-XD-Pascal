@@ -67,7 +67,7 @@ begin
   l_b := p_b;
   Result := 0;
 end;
-function NullOutputStream__m_write_3__pAII(this: Integer; p_b: Integer; p_off: Integer; p_len: Integer): Integer;
+function NullOutputStream__m_write_3__pAII__xbyteA_int_int(this: Integer; p_b: Integer; p_off: Integer; p_len: Integer): Integer;
 var
   l_b: Integer;
   l_off: Integer;

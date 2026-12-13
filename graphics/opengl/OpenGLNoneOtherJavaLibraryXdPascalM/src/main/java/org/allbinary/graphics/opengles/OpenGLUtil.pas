@@ -66,7 +66,7 @@ begin
   Result := OpenGLUtil__sget_instance();
   Exit;
 end;
-function OpenGLUtil__m_addImage_1__pO(this: Integer; p_image: Integer): Integer;
+function OpenGLUtil__m_addImage_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
 begin
@@ -80,7 +80,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function OpenGLUtil__m_addRunnable_1__pO(this: Integer; p_runnable: Integer): Integer;
+function OpenGLUtil__m_addRunnable_1__pO__xRunnable(this: Integer; p_runnable: Integer): Integer;
 var
   l_runnable: Integer;
 begin

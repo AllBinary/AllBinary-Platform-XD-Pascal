@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function SimpleWeaponProperties__m_set_1__pO(this: Integer; p_simpleWeaponProperties: Integer): Integer;
+function SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties(this: Integer; p_simpleWeaponProperties: Integer): Integer;
 var
   l_simpleWeaponProperties: Integer;
 begin

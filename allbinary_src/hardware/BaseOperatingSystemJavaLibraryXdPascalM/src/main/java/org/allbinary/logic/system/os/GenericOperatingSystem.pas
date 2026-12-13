@@ -76,7 +76,7 @@ begin
       Exit;
     end;
   end;
-  if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getArch_0(l_systemProperties)) <> 0) then
+  if (jm_isEmpty_1__hU__xString(l_stringValidationUtil, jm_getArch_0(l_systemProperties)) <> 0) then
   begin
     GenericOperatingSystem__uset_osArch(this, l_EMPTY_STRING);
   end
@@ -89,7 +89,7 @@ begin
       Exit;
     end;
   end;
-  if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getVersion_0(l_systemProperties)) <> 0) then
+  if (jm_isEmpty_1__hU__xString(l_stringValidationUtil, jm_getVersion_0(l_systemProperties)) <> 0) then
   begin
     GenericOperatingSystem__uset_osVersion(this, l_EMPTY_STRING);
   end
@@ -209,7 +209,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this)));
+  jm_append_1__hO(l_osBuffer, jm_getArch_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -221,7 +221,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this)));
+  jm_append_1__hO(l_osBuffer, jm_getVersion_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;

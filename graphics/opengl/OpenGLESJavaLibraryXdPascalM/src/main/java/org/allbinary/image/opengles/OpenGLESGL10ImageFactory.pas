@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function OpenGLESGL10ImageFactory__m_getInstance_3__pOOO(this: Integer; p_image: Integer; p_bitmapFactory: Integer; p_textureFactory: Integer): Integer;
+function OpenGLESGL10ImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory(this: Integer; p_image: Integer; p_bitmapFactory: Integer; p_textureFactory: Integer): Integer;
 var
   l_image: Integer;
   l_bitmapFactory: Integer;

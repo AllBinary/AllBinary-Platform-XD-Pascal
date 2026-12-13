@@ -121,13 +121,13 @@ begin
   end;
   Result := 0;
 end;
-function RawKeyEventHandler__m_addListeners_1__pO(this: Integer; p_vector: Integer): Integer;
+function RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList(this: Integer; p_vector: Integer): Integer;
 var
   l_vector: Integer;
   l_eventListenerInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68223: Boolean;
+  jfirst_N68049: Boolean;
 begin
   Result := 0;
   l_vector := p_vector;
@@ -139,14 +139,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68223 := True;
+  jfirst_N68049 := True;
   while True do
   begin
-    if (not jfirst_N68223) then
+    if (not jfirst_N68049) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68223 := False;
+    jfirst_N68049 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -169,7 +169,7 @@ begin
   end;
   Result := 0;
 end;
-function RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -186,7 +186,7 @@ begin
   end;
   Result := 0;
 end;
-function RawKeyEventHandler__m_addListener_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -203,7 +203,7 @@ begin
   end;
   Result := 0;
 end;
-function RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -217,7 +217,7 @@ begin
   end;
   Result := 0;
 end;
-function RawKeyEventHandler__m_removeListener_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -291,7 +291,7 @@ begin
   end;
   Result := 0;
 end;
-function RawKeyEventHandler__m_process_4__pIIZO(this: Integer; p_keyCode: Integer; p_deviceId: Integer; p_repeated: Integer; p_eventListenerInterface: Integer): Integer;
+function RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener(this: Integer; p_keyCode: Integer; p_deviceId: Integer; p_repeated: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_keyCode: Integer;
   l_deviceId: Integer;

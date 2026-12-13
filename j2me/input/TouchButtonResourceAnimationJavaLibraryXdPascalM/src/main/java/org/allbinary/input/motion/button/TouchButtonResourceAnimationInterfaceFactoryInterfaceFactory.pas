@@ -61,7 +61,7 @@ var
 begin
   Result := 0;
   l_level := p_level;
-  jm_initImageCache_2__hUI(this, ImageCacheFactory__s_getInstance_0(), l_level);
+  jm_initImageCache_2__hUI__xImageCache_int(this, ImageCacheFactory__s_getInstance_0(), l_level);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -69,7 +69,7 @@ begin
   end;
   Result := 0;
 end;
-function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this: Integer; p_imageCache: Integer; p_level: Integer): Integer;
+function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(this: Integer; p_imageCache: Integer; p_level: Integer): Integer;
 var
   l_imageCache: Integer;
   l_level: Integer;
@@ -333,7 +333,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonBlankResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonBlankResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+  jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory(this, jgetf_RESOURCE(l_touchButtonBlankResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory(l_touchButtonBlankResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -362,7 +362,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonGenericActionResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonGenericActionResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+  jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory(this, jgetf_RESOURCE(l_touchButtonGenericActionResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory(l_touchButtonGenericActionResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -391,7 +391,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonStartResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonStartResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+  jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory(this, jgetf_RESOURCE(l_touchButtonStartResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory(l_touchButtonStartResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -414,7 +414,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonUpResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonUpResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+  jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory(this, jgetf_RESOURCE(l_touchButtonUpResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory(l_touchButtonUpResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -443,7 +443,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonDownResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonDownResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+  jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory(this, jgetf_RESOURCE(l_touchButtonDownResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory(l_touchButtonDownResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -472,7 +472,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonTurnLeftResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonTurnLeftResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+  jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory(this, jgetf_RESOURCE(l_touchButtonTurnLeftResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory(l_touchButtonTurnLeftResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -501,7 +501,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonTurnRightResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonTurnRightResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+  jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory(this, jgetf_RESOURCE(l_touchButtonTurnRightResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory(l_touchButtonTurnRightResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -530,7 +530,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonStrafeLeftResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonStrafeLeftResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+  jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory(this, jgetf_RESOURCE(l_touchButtonStrafeLeftResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory(l_touchButtonStrafeLeftResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -559,7 +559,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_2__hSU(this, jgetf_RESOURCE(l_touchButtonStrafeRightResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonStrafeRightResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
+  jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory(this, jgetf_RESOURCE(l_touchButtonStrafeRightResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory(l_touchButtonStrafeRightResourceImage, AnimationBehaviorFactory__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -579,7 +579,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_2__hSU(this, jgetf_HINT(l_touchButtonStartResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU(l_touchButtonStartHintResource, AnimationBehaviorFactory__s_getInstance_0()));
+    jm_add_2__hSU__xString_OneRowSpriteIndexedAnimationFactory(this, jgetf_HINT(l_touchButtonStartResource), OneRowSpriteIndexedAnimationFactory__s_createFactory_2__hOU__xImage_AnimationBehaviorFactory(l_touchButtonStartHintResource, AnimationBehaviorFactory__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Result := 0;

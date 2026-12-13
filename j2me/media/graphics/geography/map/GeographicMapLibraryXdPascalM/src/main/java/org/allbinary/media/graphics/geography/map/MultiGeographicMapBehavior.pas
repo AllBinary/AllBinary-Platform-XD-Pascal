@@ -70,7 +70,7 @@ begin
     begin
       Break;
     end;
-    l_cellType := jm_getCellTypeAt_1__hO(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition);
+    l_cellType := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition);
     if (jexc <> 0) then
     begin
       Break;

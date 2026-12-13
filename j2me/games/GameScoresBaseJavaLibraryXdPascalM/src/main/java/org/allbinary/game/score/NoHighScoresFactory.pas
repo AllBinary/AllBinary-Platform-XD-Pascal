@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function NoHighScoresFactory__m_fetchHighScores_2__pOO(this: Integer; p_gameInfo: Integer; p_highScoresResultsListener: Integer): Integer;
+function NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this: Integer; p_gameInfo: Integer; p_highScoresResultsListener: Integer): Integer;
 var
   l_gameInfo: Integer;
   l_highScoresResultsListener: Integer;

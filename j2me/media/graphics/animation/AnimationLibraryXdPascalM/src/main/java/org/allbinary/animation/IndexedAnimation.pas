@@ -136,7 +136,7 @@ begin
   end;
   Result := 0;
 end;
-function IndexedAnimation__m_setSequence_1__pA(this: Integer; p_sequence: Integer): Integer;
+function IndexedAnimation__m_setSequence_1__pA__xintA(this: Integer; p_sequence: Integer): Integer;
 var
   l_sequence: Integer;
 begin
@@ -150,7 +150,7 @@ begin
   Result := PrimitiveIntUtil__s_getArrayInstance_0();
   Exit;
 end;
-function IndexedAnimation__m_setState_1__pO(this: Integer; p_indexedAnimation: Integer): Integer;
+function IndexedAnimation__m_setState_1__pO__xIndexedAnimation(this: Integer; p_indexedAnimation: Integer): Integer;
 var
   l_indexedAnimation: Integer;
 begin

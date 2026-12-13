@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function VelocityBehaviorBase__m_reduce_3__pOII(this: Integer; p_velocityProperties: Integer; p_nominator: Integer; p_denominator: Integer): Integer;
+function VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int(this: Integer; p_velocityProperties: Integer; p_nominator: Integer; p_denominator: Integer): Integer;
 var
   l_velocityProperties: Integer;
   l_nominator: Integer;
@@ -56,7 +56,7 @@ begin
   l_denominator := p_denominator;
   Result := 0;
 end;
-function VelocityBehaviorBase__m_reduceX_3__pOII(this: Integer; p_velocityProperties: Integer; p_nominator: Integer; p_denominator: Integer): Integer;
+function VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int(this: Integer; p_velocityProperties: Integer; p_nominator: Integer; p_denominator: Integer): Integer;
 var
   l_velocityProperties: Integer;
   l_nominator: Integer;
@@ -68,7 +68,7 @@ begin
   l_denominator := p_denominator;
   Result := 0;
 end;
-function VelocityBehaviorBase__m_reduceY_3__pOII(this: Integer; p_velocityProperties: Integer; p_nominator: Integer; p_denominator: Integer): Integer;
+function VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int(this: Integer; p_velocityProperties: Integer; p_nominator: Integer; p_denominator: Integer): Integer;
 var
   l_velocityProperties: Integer;
   l_nominator: Integer;

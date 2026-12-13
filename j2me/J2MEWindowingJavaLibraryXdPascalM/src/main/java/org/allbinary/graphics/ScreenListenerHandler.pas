@@ -73,7 +73,7 @@ begin
   Result := ScreenListenerHandler__sget_instance();
   Exit;
 end;
-function ScreenListenerHandler__m_setListener_1__pO(this: Integer; p_screenListenerInterface: Integer): Integer;
+function ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface(this: Integer; p_screenListenerInterface: Integer): Integer;
 var
   l_screenListenerInterface: Integer;
 begin

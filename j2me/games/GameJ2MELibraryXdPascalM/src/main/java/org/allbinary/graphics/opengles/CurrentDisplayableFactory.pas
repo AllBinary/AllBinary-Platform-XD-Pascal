@@ -182,7 +182,7 @@ begin
   end;
   Result := this;
 end;
-function CurrentDisplayableFactory__m_setMyCanvas_1__pO(this: Integer; p_displayable: Integer): Integer;
+function CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas(this: Integer; p_displayable: Integer): Integer;
 var
   l_displayable: Integer;
 begin
@@ -210,7 +210,7 @@ begin
   end;
   Result := 0;
 end;
-function CurrentDisplayableFactory__m_setDisplayable_1__pO(this: Integer; p_displayable: Integer): Integer;
+function CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable(this: Integer; p_displayable: Integer): Integer;
 var
   l_displayable: Integer;
 begin
@@ -225,7 +225,7 @@ begin
   end;
   Result := 0;
 end;
-function CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO(this: Integer; p_openGlReadydisplayable: Integer): Integer;
+function CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable(this: Integer; p_openGlReadydisplayable: Integer): Integer;
 var
   l_openGlReadydisplayable: Integer;
 begin
@@ -246,7 +246,7 @@ begin
   Result := CurrentDisplayableFactory__uget_openGlReadydisplayable(this);
   Exit;
 end;
-function CurrentDisplayableFactory__m_setRunnable_1__pO(this: Integer; p_runnable: Integer): Integer;
+function CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable(this: Integer; p_runnable: Integer): Integer;
 var
   l_runnable: Integer;
 begin
@@ -282,13 +282,13 @@ end;
 function CurrentDisplayableFactory__m_clearRunnable_0(this: Integer): Integer;
 begin
   Result := 0;
-  PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, CurrentDisplayableFactory__uget_CLEAR_RUNNABLE(this));
+  PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU__xNullRunnable(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, CurrentDisplayableFactory__uget_CLEAR_RUNNABLE(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setUsedRunnable_1__hU(this, NullWaitGameRunnable__s_getInstance_0());
+  jm_setUsedRunnable_1__hU__xGameRunnable(this, NullWaitGameRunnable__s_getInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -329,13 +329,13 @@ begin
   end;
   if ((SWTUtil__sget_isSWT() <> 0) and (jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) = 0)) then
   begin
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(l_stringMaker, jgetf_SPACE(l_commonSeps)), SWTUtil__sget_SWT()), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)));
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(l_stringMaker, jgetf_SPACE(l_commonSeps)), SWTUtil__sget_SWT()), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU__xNullRunnable(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_setUsedRunnable_1__hU(this, NullWaitGameRunnable__s_getInstance_0());
+    jm_setUsedRunnable_1__hU__xGameRunnable(this, NullWaitGameRunnable__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -374,13 +374,13 @@ begin
   end
   else
   begin
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)));
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU__xNullRunnable(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_setUsedRunnable_1__hU(this, NullWaitGameRunnable__s_getInstance_0());
+    jm_setUsedRunnable_1__hU__xGameRunnable(this, NullWaitGameRunnable__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -401,7 +401,7 @@ begin
   Result := CurrentDisplayableFactory__uget_usedRunnable(this);
   Exit;
 end;
-function CurrentDisplayableFactory__m_setUsedRunnable_1__pO(this: Integer; p_usedRunnable: Integer): Integer;
+function CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable(this: Integer; p_usedRunnable: Integer): Integer;
 var
   l_usedRunnable: Integer;
 begin

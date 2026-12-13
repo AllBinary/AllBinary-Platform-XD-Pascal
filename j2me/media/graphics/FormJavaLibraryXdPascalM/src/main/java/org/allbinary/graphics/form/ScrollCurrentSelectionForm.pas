@@ -94,7 +94,7 @@ begin
   end;
   Result := this;
 end;
-function ScrollCurrentSelectionForm__m_init_2__pOO(this: Integer; p_rectangle: Integer; p_formType: Integer): Integer;
+function ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType(this: Integer; p_rectangle: Integer; p_formType: Integer): Integer;
 var
   l_rectangle: Integer;
   l_formType: Integer;
@@ -175,7 +175,7 @@ begin
   ScrollCurrentSelectionForm__uset_myFontProcessor(this, ScrollCurrentSelectionForm__uget_updateMyFontProcessor(this));
   Result := 0;
 end;
-function ScrollCurrentSelectionForm__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -207,7 +207,7 @@ var
   l_totalWidth: Integer;
   l_item: Integer;
   l_index: Integer;
-  jfirst_N75084: Boolean;
+  jfirst_N78773: Boolean;
   l_maxTitleHeight: Integer;
 begin
   Result := 0;
@@ -220,14 +220,14 @@ begin
   l_totalWidth := 0;
   l_item := 0;
   l_index := 0;
-  jfirst_N75084 := True;
+  jfirst_N78773 := True;
   while True do
   begin
-    if (not jfirst_N75084) then
+    if (not jfirst_N78773) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75084 := False;
+    jfirst_N78773 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -276,7 +276,7 @@ var
   l_size: Integer;
   l_item2: Integer;
   l_index: Integer;
-  jfirst_N75641: Boolean;
+  jfirst_N79330: Boolean;
   l_maxTitleHeight: Integer;
 begin
   Result := 0;
@@ -289,14 +289,14 @@ begin
   end;
   l_item2 := 0;
   l_index := 0;
-  jfirst_N75641 := True;
+  jfirst_N79330 := True;
   while True do
   begin
-    if (not jfirst_N75641) then
+    if (not jfirst_N79330) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75641 := False;
+    jfirst_N79330 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -354,7 +354,7 @@ begin
   end;
   Result := 0;
 end;
-function ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
+function ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
 var
   l_index: Integer;
   l_item: Integer;
@@ -369,7 +369,7 @@ begin
   Result := jm_getDiffX_1__hO__xABCustomItem(this, l_item);
   Exit;
 end;
-function ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
+function ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
 var
   l_index: Integer;
   l_item: Integer;
@@ -384,7 +384,7 @@ begin
   Result := 0;
   Exit;
 end;
-function ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
+function ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
 var
   l_index: Integer;
   l_item: Integer;
@@ -399,7 +399,7 @@ begin
   Result := (jm_getDiffX_1__hO__xABCustomItem(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this));
   Exit;
 end;
-function ScrollCurrentSelectionForm__m_getDiffX_1__pO(this: Integer; p_item: Integer): Integer;
+function ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem(this: Integer; p_item: Integer): Integer;
 var
   l_item: Integer;
 begin
@@ -420,7 +420,7 @@ begin
   Result := ScrollCurrentSelectionForm__uget_dy(this);
   Exit;
 end;
-function ScrollCurrentSelectionForm__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_delta: Integer;
@@ -430,7 +430,7 @@ var
   l_formTypeFactory: Integer;
   l_item: Integer;
   l_index: Integer;
-  jfirst_N77097: Boolean;
+  jfirst_N80786: Boolean;
   l_diffX: Integer;
   l_e: Integer;
 begin
@@ -466,14 +466,14 @@ begin
     end;
     l_item := 0;
     l_index := 0;
-    jfirst_N77097 := True;
+    jfirst_N80786 := True;
     while True do
     begin
-      if (not jfirst_N77097) then
+      if (not jfirst_N80786) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N77097 := False;
+      jfirst_N80786 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

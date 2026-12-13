@@ -97,7 +97,7 @@ begin
   Result := AnimationFactorySpriteScaleUtil__sget_instance();
   Exit;
 end;
-function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(this: Integer; p_image: Integer; p_width: Integer; p_height: Integer; p_scaleWidth: Integer; p_scaleHeight: Integer): Integer;
+function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(this: Integer; p_image: Integer; p_width: Integer; p_height: Integer; p_scaleWidth: Integer; p_scaleHeight: Integer): Integer;
 var
   l_image: Integer;
   l_width: Integer;

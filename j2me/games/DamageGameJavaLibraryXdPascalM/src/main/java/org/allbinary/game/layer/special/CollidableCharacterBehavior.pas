@@ -48,7 +48,7 @@ begin
   end;
   Result := this;
 end;
-function CollidableCharacterBehavior__m_collide_2__pOO(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
+function CollidableCharacterBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collidableInterfaceCompositeInterface: Integer;
@@ -92,7 +92,7 @@ begin
   end;
   Result := 0;
 end;
-function CollidableCharacterBehavior__m_collideInterface_2__pOO(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
+function CollidableCharacterBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collidableInterfaceCompositeInterface: Integer;

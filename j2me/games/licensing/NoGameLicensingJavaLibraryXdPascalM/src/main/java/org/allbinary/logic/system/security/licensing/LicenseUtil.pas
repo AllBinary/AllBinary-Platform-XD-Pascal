@@ -85,7 +85,7 @@ begin
   l_running := p_running;
   Result := 0;
 end;
-function LicenseUtil__m_shouldWait_1__pO(this: Integer; p_commandListener: Integer): Integer;
+function LicenseUtil__m_shouldWait_1__pO__xCommandListener(this: Integer; p_commandListener: Integer): Integer;
 var
   l_commandListener: Integer;
 begin

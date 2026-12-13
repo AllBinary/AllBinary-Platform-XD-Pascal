@@ -79,7 +79,7 @@ begin
   Result := DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR();
   Exit;
 end;
-function DestroyedLayerProcessor__m_process_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_list: Integer;
@@ -89,7 +89,7 @@ var
   l_destroyedEvent: Integer;
   l_layerInterface: Integer;
   l_index: Integer;
-  jfirst_N74046: Boolean;
+  jfirst_N75570: Boolean;
   l_layerInterfaceCanBeNull: Integer;
   l_commonStrings: Integer;
 begin
@@ -122,14 +122,14 @@ begin
   l_destroyedEvent := 0;
   l_layerInterface := 0;
   l_index := 0;
-  jfirst_N74046 := True;
+  jfirst_N75570 := True;
   while True do
   begin
-    if (not jfirst_N74046) then
+    if (not jfirst_N75570) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74046 := False;
+    jfirst_N75570 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

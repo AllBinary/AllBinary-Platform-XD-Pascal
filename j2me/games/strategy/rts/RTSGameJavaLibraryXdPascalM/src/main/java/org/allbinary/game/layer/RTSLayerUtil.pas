@@ -315,7 +315,7 @@ begin
     begin
       Break;
     end;
-    l_total := (l_total + jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties));
+    l_total := (l_total + jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties));
     if (jexc <> 0) then
     begin
       Break;
@@ -379,12 +379,12 @@ begin
     begin
       Break;
     end;
-    l_downgradeWeaponCost := jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII(this, l_weaponProperties, (jm_getLevel_0(l_rtsLayer) - 1), jm_getLevel_0(l_rtsLayer)));
+    l_downgradeWeaponCost := jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this, l_weaponProperties, (jm_getLevel_0(l_rtsLayer) - 1), jm_getLevel_0(l_rtsLayer)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_currentWeaponCost := jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties);
+    l_currentWeaponCost := jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties);
     if (jexc <> 0) then
     begin
       Break;
@@ -456,12 +456,12 @@ begin
     begin
       Break;
     end;
-    l_upgradedWeaponCost := jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII(this, l_weaponProperties, (jm_getLevel_0(l_rtsLayer) + 1), jm_getLevel_0(l_rtsLayer)));
+    l_upgradedWeaponCost := jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this, l_weaponProperties, (jm_getLevel_0(l_rtsLayer) + 1), jm_getLevel_0(l_rtsLayer)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_currentWeaponCost := jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties);
+    l_currentWeaponCost := jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties);
     if (jexc <> 0) then
     begin
       Break;

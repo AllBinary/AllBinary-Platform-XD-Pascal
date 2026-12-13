@@ -66,7 +66,7 @@ begin
   Result := OpenGLESImageDraw__sget_instance();
   Exit;
 end;
-function OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII(this: Integer; p_gl: Integer; p_viewHeight: Integer; p_x_src: Integer; p_y_src: Integer; p_width: Integer; p_height: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this: Integer; p_gl: Integer; p_viewHeight: Integer; p_x_src: Integer; p_y_src: Integer; p_width: Integer; p_height: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_gl: Integer;
   l_viewHeight: Integer;
@@ -90,7 +90,7 @@ begin
   l_z := p_z;
   Result := 0;
 end;
-function OpenGLESImageDraw__m_draw_4__pOIII(this: Integer; p_gl: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int(this: Integer; p_gl: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_gl: Integer;
   l_x: Integer;

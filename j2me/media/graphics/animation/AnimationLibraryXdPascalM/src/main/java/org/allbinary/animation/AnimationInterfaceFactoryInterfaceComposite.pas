@@ -65,7 +65,7 @@ begin
   Result := AnimationInterfaceFactoryInterfaceComposite__uget_animationInterfaceFactoryInterfaceArray(this);
   Exit;
 end;
-function AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+function AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties(this: Integer; p_scaleProperties: Integer): Integer;
 var
   l_scaleProperties: Integer;
 begin

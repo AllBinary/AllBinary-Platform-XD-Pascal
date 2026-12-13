@@ -17,7 +17,7 @@ end;
 function OpenGLESGL10Image__initFields(this: Integer): Integer;
 begin
   Result := 0;
-  OpenGLESGL10Image__uset_textureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 2)), ByteOrder__s_nativeOrder_0())));
+  OpenGLESGL10Image__uset_textureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 2)), ByteOrder__s_nativeOrder_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -136,7 +136,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESGL10Image__m_set_1__pO(this: Integer; p_gl: Integer): Integer;
+function OpenGLESGL10Image__m_set_1__pO__xGL(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
   l_gl10: Integer;
@@ -144,7 +144,7 @@ begin
   Result := 0;
   l_gl := p_gl;
   l_gl10 := l_gl;
-  if (OpenGLESImage__m_initTexture_1__hO(this, l_gl10) <> 0) then
+  if (OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10) <> 0) then
   begin
     jm_load_6__hOIIOIZ(OpenGLESGL10Image__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1);
     if (jexc <> 0) then
@@ -168,7 +168,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(this: Integer; p_gl: Integer; p_viewHeight: Integer; p_x_src: Integer; p_y_src: Integer; p_width: Integer; p_height: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this: Integer; p_gl: Integer; p_viewHeight: Integer; p_x_src: Integer; p_y_src: Integer; p_width: Integer; p_height: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_gl: Integer;
   l_viewHeight: Integer;
@@ -190,7 +190,7 @@ begin
   l_x := p_x;
   l_y := p_y;
   l_z := p_z;
-  jm_drawRegion_9__hOIDDDDIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z);
+  jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -198,7 +198,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESGL10Image__m_draw_4__pOIII(this: Integer; p_gl: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int(this: Integer; p_gl: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_gl: Integer;
   l_x: Integer;
@@ -210,7 +210,7 @@ begin
   l_x := p_x;
   l_y := p_y;
   l_z := p_z;
-  jm_draw_4__hOIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z);
+  jm_draw_4__hOIII__xGL10_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -256,7 +256,7 @@ begin
     Result := 0;
     Exit;
   end;
-  OpenGLESGL10Image_1__uset_regionTextureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 2)), ByteOrder__s_nativeOrder_0())));
+  OpenGLESGL10Image_1__uset_regionTextureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 2)), ByteOrder__s_nativeOrder_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -282,7 +282,7 @@ begin
     Result := 0;
     Exit;
   end;
-  OpenGLESGL10Image_1__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 3)), ByteOrder__s_nativeOrder_0())));
+  OpenGLESGL10Image_1__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 3)), ByteOrder__s_nativeOrder_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -317,7 +317,7 @@ begin
   end;
   Result := this;
 end;
-function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(this: Integer; p_gl: Integer; p_viewHeight: Integer; p_x_src: Integer; p_y_src: Integer; p_width: Integer; p_height: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this: Integer; p_gl: Integer; p_viewHeight: Integer; p_x_src: Integer; p_y_src: Integer; p_width: Integer; p_height: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_gl: Integer;
   l_viewHeight: Integer;
@@ -471,13 +471,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
+  jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
+  jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -581,7 +581,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESGL10Image_1__m_draw_4__pOIII(this: Integer; p_gl: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int(this: Integer; p_gl: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_gl: Integer;
   l_x: Integer;
@@ -705,13 +705,13 @@ begin
     Exit;
   end;
   l_imageProcessor := OpenGLESGL10Image_1__uget_imageProcessor(this);
-  jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
+  jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
+  jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

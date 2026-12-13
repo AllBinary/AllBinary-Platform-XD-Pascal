@@ -79,7 +79,7 @@ begin
   Result := DrawStringUtil__sget_instance();
   Exit;
 end;
-function DrawStringUtil__m_drawCenterString_6__pOSIIII(this: Integer; p_graphics: Integer; p_string: Integer; p_offset: Integer; p_length: Integer; p_x: Integer; p_y: Integer): Integer;
+function DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(this: Integer; p_graphics: Integer; p_string: Integer; p_offset: Integer; p_length: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_string: Integer;
@@ -130,7 +130,7 @@ begin
   end;
   Result := 0;
 end;
-function DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this: Integer; p_graphics: Integer; p_stringArray: Integer; p_maxWidth: Integer; p_charHeight: Integer; p_x: Integer; p_y: Integer): Integer;
+function DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int(this: Integer; p_graphics: Integer; p_stringArray: Integer; p_maxWidth: Integer; p_charHeight: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_stringArray: Integer;
@@ -140,7 +140,7 @@ var
   l_y: Integer;
   l_extraLines: Integer;
   l_index: Integer;
-  jfirst_N69122: Boolean;
+  jfirst_N69076: Boolean;
   l_string: Integer;
   l_width: Integer;
   l_minTotalLines: Integer;
@@ -167,14 +167,14 @@ begin
   l_y := p_y;
   l_extraLines := 0;
   l_index := 0;
-  jfirst_N69122 := True;
+  jfirst_N69076 := True;
   while True do
   begin
-    if (not jfirst_N69122) then
+    if (not jfirst_N69076) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69122 := False;
+    jfirst_N69076 := False;
     if (not (l_index < jr_alen(l_stringArray))) then
     begin
       Break;

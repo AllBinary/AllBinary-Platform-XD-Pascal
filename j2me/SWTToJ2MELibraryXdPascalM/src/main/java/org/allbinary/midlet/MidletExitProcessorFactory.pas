@@ -72,7 +72,7 @@ var
 begin
   Result := 0;
   l_midlet := p_midlet;
-  if ((AppletUtil__s_isAppletLoader_1__hO(l_midlet) <> 0) or (J2MEUtil__s_isJ2ME_0() <> 0)) then
+  if ((AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet) <> 0) or (J2MEUtil__s_isJ2ME_0() <> 0)) then
   begin
     Result := Processor__s_getInstance_0();
     Exit;

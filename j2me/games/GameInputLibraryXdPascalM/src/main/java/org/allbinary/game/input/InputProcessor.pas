@@ -61,7 +61,7 @@ begin
   l_deviceId := p_deviceId;
   Result := 0;
 end;
-function InputProcessor__m_keyReleasedByDevice_3__pOII(this: Integer; p_canvas: Integer; p_keyCode: Integer; p_deviceId: Integer): Integer;
+function InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(this: Integer; p_canvas: Integer; p_keyCode: Integer; p_deviceId: Integer): Integer;
 var
   l_canvas: Integer;
   l_keyCode: Integer;

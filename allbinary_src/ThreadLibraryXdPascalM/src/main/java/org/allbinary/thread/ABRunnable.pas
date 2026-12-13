@@ -51,7 +51,7 @@ begin
   end;
   Result := this;
 end;
-function ABRunnable__m_setThread_1__pO(this: Integer; p_thread: Integer): Integer;
+function ABRunnable__m_setThread_1__pO__xThread(this: Integer; p_thread: Integer): Integer;
 var
   l_thread: Integer;
 begin

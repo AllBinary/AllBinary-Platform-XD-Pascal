@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function ViewPositionEventHandler__m_addListener_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function ViewPositionEventHandler__m_addListener_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin
@@ -108,7 +108,7 @@ begin
   end;
   Result := 0;
 end;
-function ViewPositionEventHandler__m_removeListener_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function ViewPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -128,21 +128,21 @@ begin
   end;
   Result := 0;
 end;
-function ViewPositionEventHandler__m_fireEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function ViewPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
   l_index: Integer;
-  jfirst_N69686: Boolean;
+  jfirst_N71869: Boolean;
   l_layerInterface: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_index := jm_size_0(ViewPositionEventHandler__uget_list(this));
-  jfirst_N69686 := True;
+  jfirst_N71869 := True;
   while True do
   begin
-    jfirst_N69686 := False;
+    jfirst_N71869 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -190,7 +190,7 @@ begin
   end;
   Result := 0;
 end;
-function ViewPositionEventHandler__m_process_2__pOO(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
+function ViewPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventObject: Integer;
   l_eventListenerInterface: Integer;

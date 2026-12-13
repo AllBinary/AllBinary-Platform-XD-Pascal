@@ -82,7 +82,7 @@ end;
 function CollidableBaseBehavior__m_getName_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := jr_classNameOf(this);
+  Result := jm_getName_0(Object__m_getClass_0(this));
   Exit;
 end;
 function CollidableBaseBehavior__m_setCollidable_1__pZ(this: Integer; p_collidable: Integer): Integer;
@@ -94,7 +94,7 @@ begin
   CollidableBaseBehavior__uset_collidable(this, l_collidable);
   Result := 0;
 end;
-function CollidableBaseBehavior__m_isCollidable_1__pO(this: Integer; p_ownerLayer: Integer): Integer;
+function CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer(this: Integer; p_ownerLayer: Integer): Integer;
 var
   l_ownerLayer: Integer;
 begin
@@ -103,7 +103,7 @@ begin
   Result := CollidableBaseBehavior__uget_collidable(this);
   Exit;
 end;
-function CollidableBaseBehavior__m_collide_2__pOO(this: Integer; p_ownerLayer: Integer; p_allbinaryCollidableLayer: Integer): Integer;
+function CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: Integer; p_ownerLayer: Integer; p_allbinaryCollidableLayer: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_allbinaryCollidableLayer: Integer;
@@ -111,7 +111,7 @@ begin
   Result := 0;
   l_ownerLayer := p_ownerLayer;
   l_allbinaryCollidableLayer := p_allbinaryCollidableLayer;
-  jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this)))));
+  jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jm_getName_0(Object__m_getClass_0(this))))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -119,7 +119,7 @@ begin
   end;
   Result := 0;
 end;
-function CollidableBaseBehavior__m_isCollision_2__pOO(this: Integer; p_ownerLayer: Integer; p_collisionLayer: Integer): Integer;
+function CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: Integer; p_ownerLayer: Integer; p_collisionLayer: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collisionLayer: Integer;
@@ -130,7 +130,7 @@ begin
   Result := jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer);
   Exit;
 end;
-function CollidableBaseBehavior__m_isCollisionInterface_2__pOO(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
+function CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collidableInterfaceCompositeInterface: Integer;
@@ -141,7 +141,7 @@ begin
   Result := jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
   Exit;
 end;
-function CollidableBaseBehavior__m_collideInterface_2__pOO(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
+function CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collidableInterfaceCompositeInterface: Integer;
@@ -157,7 +157,7 @@ begin
   end;
   Result := 0;
 end;
-function CollidableBaseBehavior__m_paint_2__pOO(this: Integer; p_ownerLayer: Integer; p_graphics: Integer): Integer;
+function CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics(this: Integer; p_ownerLayer: Integer; p_graphics: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_graphics: Integer;
@@ -167,7 +167,7 @@ begin
   l_graphics := p_graphics;
   Result := 0;
 end;
-function CollidableBaseBehavior__m_getCollisionTypeWith_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin

@@ -138,7 +138,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_index := jm_indexOf_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface);
+  l_index := jm_indexOf_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(this), l_colorCompositeInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -239,7 +239,7 @@ begin
   end;
   if (l_layerIndex = ($FFFFFFFF)) then
   begin
-    jm_add_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface);
+    jm_add_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(this), l_colorCompositeInterface);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -251,13 +251,13 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_1__hO(MiniMapLayer__uget_basicColorList(this), l_basicColor);
+    jm_add_1__hO__xBasicColor(MiniMapLayer__uget_basicColorList(this), l_basicColor);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_add_1__hO(MiniMapLayer__uget_positionList(this), l_point);
+    jm_add_1__hO__xGPoint(MiniMapLayer__uget_positionList(this), l_point);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -272,7 +272,7 @@ begin
   end
   else
   begin
-    jm_set_2__hIO(MiniMapLayer__uget_positionList(this), l_layerIndex, l_point);
+    jm_set_2__hIO__xint_GPoint(MiniMapLayer__uget_positionList(this), l_layerIndex, l_point);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -329,7 +329,7 @@ begin
     begin
       Break;
     end;
-    jm_setBasicColorP_1__hO(MiniMapLayer__uget_animationInterface(this), l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(MiniMapLayer__uget_animationInterface(this), l_basicColor);
     if (jexc <> 0) then
     begin
       Break;
@@ -353,13 +353,13 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_paint_1__hO(MiniMapLayer__uget_allBinaryTiledLayer(this), l_graphics);
+  jm_paint_1__hO__xGraphics(MiniMapLayer__uget_allBinaryTiledLayer(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paintDots_1__hO(this, l_graphics);
+  jm_paintDots_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function UniformLightColorOpenGLProcessor__m_process_2__pOO(this: Integer; p_gl: Integer; p_unused: Integer): Integer;
+function UniformLightColorOpenGLProcessor__m_process_2__pOO__xGL10_Any(this: Integer; p_gl: Integer; p_unused: Integer): Integer;
 var
   l_gl: Integer;
   l_unused: Integer;

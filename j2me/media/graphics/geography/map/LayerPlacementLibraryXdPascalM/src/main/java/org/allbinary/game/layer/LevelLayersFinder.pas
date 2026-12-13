@@ -73,7 +73,7 @@ begin
   Result := LevelLayersFinder__sget_instance();
   Exit;
 end;
-function LevelLayersFinder__m_get_1__pO(this: Integer; p_hashtable: Integer): Integer;
+function LevelLayersFinder__m_get_1__pO__xABHashtable(this: Integer; p_hashtable: Integer): Integer;
 var
   l_hashtable: Integer;
   l_smallIntegerSingletonFactory: Integer;

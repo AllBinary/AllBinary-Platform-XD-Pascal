@@ -52,7 +52,7 @@ begin
   end;
   Result := this;
 end;
-function ImmutableBasicArrayList__m_add_1__pO(this: Integer; p_e: Integer): Integer;
+function ImmutableBasicArrayList__m_add_1__pO__xAny(this: Integer; p_e: Integer): Integer;
 var
   l_e: Integer;
 begin
@@ -67,7 +67,7 @@ begin
   Result := 1;
   Exit;
 end;
-function ImmutableBasicArrayList__m_addAt_2__pIO(this: Integer; p_index: Integer; p_element: Integer): Integer;
+function ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any(this: Integer; p_index: Integer; p_element: Integer): Integer;
 var
   l_index: Integer;
   l_element: Integer;

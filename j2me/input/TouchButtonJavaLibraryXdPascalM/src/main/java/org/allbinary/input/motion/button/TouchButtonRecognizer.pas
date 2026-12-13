@@ -100,7 +100,7 @@ begin
   end;
   Result := this;
 end;
-function TouchButtonRecognizer__m_processRelease_2__pOI(this: Integer; p_touchButtonInput: Integer; p_deviceId: Integer): Integer;
+function TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int(this: Integer; p_touchButtonInput: Integer; p_deviceId: Integer): Integer;
 var
   l_touchButtonInput: Integer;
   l_deviceId: Integer;
@@ -152,7 +152,7 @@ var
   l_point: Integer;
   l_touchButton: Integer;
   l_index: Integer;
-  jfirst_N70813: Boolean;
+  jfirst_N69783: Boolean;
 begin
   Result := 0;
   l_x := p_x;
@@ -188,14 +188,14 @@ begin
     l_point := 0;
     l_touchButton := 0;
     l_index := (jm_size_0(l_list) - 1);
-    jfirst_N70813 := True;
+    jfirst_N69783 := True;
     while True do
     begin
-      if (not jfirst_N70813) then
+      if (not jfirst_N69783) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N70813 := False;
+      jfirst_N69783 := False;
       if (not (l_index >= 0)) then
       begin
         Break;
@@ -252,7 +252,7 @@ var
   l_touchButtonInput: Integer;
   l_gameKeyEvent: Integer;
   l_index: Integer;
-  jfirst_N71611: Boolean;
+  jfirst_N70581: Boolean;
 begin
   Result := 0;
   l_x := p_x;
@@ -270,14 +270,14 @@ begin
   l_touchButtonInput := 0;
   l_gameKeyEvent := 0;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N71611 := True;
+  jfirst_N70581 := True;
   while True do
   begin
-    if (not jfirst_N71611) then
+    if (not jfirst_N70581) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N71611 := False;
+    jfirst_N70581 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

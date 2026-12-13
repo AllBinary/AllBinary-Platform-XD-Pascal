@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function ShaderOpenGLProcessor__m_process0_1__pO(this: Integer; p_gl: Integer): Integer;
+function ShaderOpenGLProcessor__m_process0_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin
@@ -53,7 +53,7 @@ begin
   l_gl := p_gl;
   Result := 0;
 end;
-function ShaderOpenGLProcessor__m_process1_1__pO(this: Integer; p_gl: Integer): Integer;
+function ShaderOpenGLProcessor__m_process1_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin
@@ -61,7 +61,7 @@ begin
   l_gl := p_gl;
   Result := 0;
 end;
-function ShaderOpenGLProcessor__m_process_1__pO(this: Integer; p_gl: Integer): Integer;
+function ShaderOpenGLProcessor__m_process_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin
@@ -69,7 +69,7 @@ begin
   l_gl := p_gl;
   Result := 0;
 end;
-function ShaderOpenGLProcessor__m_process2_1__pO(this: Integer; p_gl: Integer): Integer;
+function ShaderOpenGLProcessor__m_process2_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin
@@ -77,7 +77,7 @@ begin
   l_gl := p_gl;
   Result := 0;
 end;
-function ShaderOpenGLProcessor__m_process3_1__pO(this: Integer; p_gl: Integer): Integer;
+function ShaderOpenGLProcessor__m_process3_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin

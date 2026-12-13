@@ -226,7 +226,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_list));
+  jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(WaypointSelectedLogHelper__uget_stringUtil(this), l_list));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -360,7 +360,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_list));
+  jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(WaypointSelectedLogHelper__uget_stringUtil(this), l_list));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -426,7 +426,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_pathsList));
+  jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(WaypointSelectedLogHelper__uget_stringUtil(this), l_pathsList));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -496,7 +496,7 @@ begin
   l_currentPathGeographicMapCellPosition := p_currentPathGeographicMapCellPosition;
   if (l_existingCurrentPathGeographicMapCellPosition = 0) then
   begin
-    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jls_cc1b7f5a49946e12)), jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_currentPathGeographicMapCellPosition))), this, jr_str(jls_b4e7919be24af69e));
+    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jls_cc1b7f5a49946e12)), jm_toString_1__hO__xGeographicMapCellPosition(WaypointSelectedLogHelper__uget_stringUtil(this), l_currentPathGeographicMapCellPosition))), this, jr_str(jls_b4e7919be24af69e));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -517,7 +517,7 @@ begin
   l_nextUnvisitedPathGeographicMapCellPosition := p_nextUnvisitedPathGeographicMapCellPosition;
   if (l_existingNextUnvisitedPathGeographicMapCellPosition <> l_nextUnvisitedPathGeographicMapCellPosition) then
   begin
-    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jls_1e66c7260d0925c0)), jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_nextUnvisitedPathGeographicMapCellPosition))), this, jr_str(jls_f2940a85fd4416e1));
+    jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(jls_1e66c7260d0925c0)), jm_toString_1__hO__xGeographicMapCellPosition(WaypointSelectedLogHelper__uget_stringUtil(this), l_nextUnvisitedPathGeographicMapCellPosition))), this, jr_str(jls_f2940a85fd4416e1));
     if (jexc <> 0) then
     begin
       Result := 0;

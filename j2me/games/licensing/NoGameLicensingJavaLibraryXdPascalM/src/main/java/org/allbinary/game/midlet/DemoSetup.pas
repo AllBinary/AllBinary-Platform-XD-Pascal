@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function DemoSetup__m_init_1__pO(this: Integer; p_gameMidlet: Integer): Integer;
+function DemoSetup__m_init_1__pO__xGameMidlet(this: Integer; p_gameMidlet: Integer): Integer;
 var
   l_gameMidlet: Integer;
 begin

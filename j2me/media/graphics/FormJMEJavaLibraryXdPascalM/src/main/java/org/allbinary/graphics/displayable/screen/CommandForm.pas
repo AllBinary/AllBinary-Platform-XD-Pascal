@@ -136,7 +136,7 @@ begin
   end;
   Result := this;
 end;
-function CommandForm__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function CommandForm__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
 begin
@@ -183,7 +183,7 @@ begin
   Result := 0;
   Exit;
 end;
-function CommandForm__m_addCommand_1__pO(this: Integer; p_command: Integer): Integer;
+function CommandForm__m_addCommand_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
   l_command: Integer;
 begin
@@ -207,7 +207,7 @@ function CommandForm__m_removeAllCommands_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77903: Boolean;
+  jfirst_N76852: Boolean;
 begin
   Result := 0;
   l_size := jm_size_0(CommandForm__uget_commandStack(this));
@@ -217,14 +217,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N77903 := True;
+  jfirst_N76852 := True;
   while True do
   begin
-    if (not jfirst_N77903) then
+    if (not jfirst_N76852) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77903 := False;
+    jfirst_N76852 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

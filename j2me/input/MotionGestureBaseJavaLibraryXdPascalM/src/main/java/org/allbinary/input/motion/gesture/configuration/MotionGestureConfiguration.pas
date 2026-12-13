@@ -94,7 +94,7 @@ begin
   end;
   Result := this;
 end;
-function MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(this: Integer; p_list: Integer; p_commandAction: Integer): Integer;
+function MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent(this: Integer; p_list: Integer; p_commandAction: Integer): Integer;
 var
   l_list: Integer;
   l_commandAction: Integer;
@@ -208,7 +208,7 @@ begin
   Result := MotionGestureConfiguration__uget_color(this);
   Exit;
 end;
-function MotionGestureConfiguration__m_setColor_1__pO(this: Integer; p_color: Integer): Integer;
+function MotionGestureConfiguration__m_setColor_1__pO__xBasicColor(this: Integer; p_color: Integer): Integer;
 var
   l_color: Integer;
 begin

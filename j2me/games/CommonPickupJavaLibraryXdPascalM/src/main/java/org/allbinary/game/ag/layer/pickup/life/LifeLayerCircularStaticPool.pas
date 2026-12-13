@@ -56,7 +56,7 @@ begin
   end;
   Result := this;
 end;
-function LifeLayerCircularStaticPool__m_visit_1__pO(this: Integer; p_sourceLayerInterface: Integer): Integer;
+function LifeLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer(this: Integer; p_sourceLayerInterface: Integer): Integer;
 var
   l_sourceLayerInterface: Integer;
   l_lifeLayer: Integer;

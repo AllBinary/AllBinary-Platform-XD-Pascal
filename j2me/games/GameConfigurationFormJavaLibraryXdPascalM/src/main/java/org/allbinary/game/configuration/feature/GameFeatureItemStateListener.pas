@@ -144,7 +144,7 @@ begin
   end;
   Result := 0;
 end;
-function GameFeatureItemStateListener__m_itemStateChanged_1__pO(this: Integer; p_item: Integer): Integer;
+function GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem(this: Integer; p_item: Integer): Integer;
 var
   l_item: Integer;
   l_itemLabel: Integer;

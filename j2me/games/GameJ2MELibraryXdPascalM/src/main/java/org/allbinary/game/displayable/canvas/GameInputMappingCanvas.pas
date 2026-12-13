@@ -136,7 +136,7 @@ begin
     Result := 0;
     Exit;
   end;
-  GameInputMappingCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
+  GameInputMappingCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -184,7 +184,7 @@ begin
   end;
   Result := 0;
 end;
-function GameInputMappingCanvas__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
 begin
@@ -339,7 +339,7 @@ begin
   end;
   Result := 0;
 end;
-function GameInputMappingCanvas__m_processInputMapping_2__pOO(this: Integer; p_gameKey: Integer; p_input: Integer): Integer;
+function GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input(this: Integer; p_gameKey: Integer; p_input: Integer): Integer;
 var
   l_gameKey: Integer;
   l_input: Integer;
@@ -404,7 +404,7 @@ begin
   end;
   Result := 0;
 end;
-function GameInputMappingCanvas__m_setSelectedAction_1__pO(this: Integer; p_gameKey: Integer): Integer;
+function GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey(this: Integer; p_gameKey: Integer): Integer;
 var
   l_gameKey: Integer;
 begin
@@ -432,7 +432,7 @@ begin
   end;
   Result := 0;
 end;
-function GameInputMappingCanvas__m_gameActionCrud_2__pOO(this: Integer; p_gameKey: Integer; p_input: Integer): Integer;
+function GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input(this: Integer; p_gameKey: Integer; p_input: Integer): Integer;
 var
   l_gameKey: Integer;
   l_input: Integer;
@@ -545,7 +545,7 @@ begin
   end;
   Result := 0;
 end;
-function GameInputMappingCanvas__m_addNewMapping_2__pOO(this: Integer; p_gameKey: Integer; p_input: Integer): Integer;
+function GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input(this: Integer; p_gameKey: Integer; p_input: Integer): Integer;
 var
   l_gameKey: Integer;
   l_input: Integer;
@@ -767,7 +767,7 @@ begin
   end;
   Result := 0;
 end;
-function GameInputMappingCanvas__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function GameInputMappingCanvas__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

@@ -64,7 +64,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_collisionType := jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+  l_collisionType := jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -75,7 +75,7 @@ begin
   end
   else if (l_collisionType = jgetf_COLLISION(l_collisionTypeFactory)) then
   begin
-    Result := CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+    Result := CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
     Exit;
   end
   else
@@ -110,7 +110,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_collisionType := jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+  l_collisionType := jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -121,7 +121,7 @@ begin
   end
   else if (l_collisionType = jgetf_COLLISION(l_collisionTypeFactory)) then
   begin
-    CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+    CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -130,7 +130,7 @@ begin
   end
   else
   begin
-    jm_collideNone_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+    jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
     if (jexc <> 0) then
     begin
       Result := 0;

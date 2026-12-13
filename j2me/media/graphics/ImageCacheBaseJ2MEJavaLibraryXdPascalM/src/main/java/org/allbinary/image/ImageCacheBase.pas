@@ -82,8 +82,8 @@ end;
 function ImageCacheBase__init_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N74824: Boolean;
-  jfirst_N74966: Boolean;
+  jfirst_N74507: Boolean;
+  jfirst_N74649: Boolean;
 begin
   Result := 0;
   Object__init_0(this);
@@ -94,14 +94,14 @@ begin
   end;
   ImageCacheBase__initFields(this);
   l_index := (jr_alen(ImageCacheBase__uget_listOfList(this)) - 1);
-  jfirst_N74824 := True;
+  jfirst_N74507 := True;
   while True do
   begin
-    if (not jfirst_N74824) then
+    if (not jfirst_N74507) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N74824 := False;
+    jfirst_N74507 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -118,14 +118,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1);
-  jfirst_N74966 := True;
+  jfirst_N74649 := True;
   while True do
   begin
-    if (not jfirst_N74966) then
+    if (not jfirst_N74649) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N74966 := False;
+    jfirst_N74649 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -158,7 +158,7 @@ begin
   end;
   Result := this;
 end;
-function ImageCacheBase__m_getImage_1__pO(this: Integer; p_resourceId: Integer): Integer;
+function ImageCacheBase__m_getImage_1__pO__xAny(this: Integer; p_resourceId: Integer): Integer;
 var
   l_resourceId: Integer;
   l_imageCanBeNull: Integer;
@@ -182,18 +182,18 @@ end;
 function ImageCacheBase__m_releaseAll_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N75322: Boolean;
+  jfirst_N75005: Boolean;
 begin
   Result := 0;
   l_index := (jr_alen(ImageCacheBase__uget_listOfList(this)) - 1);
-  jfirst_N75322 := True;
+  jfirst_N75005 := True;
   while True do
   begin
-    if (not jfirst_N75322) then
+    if (not jfirst_N75005) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N75322 := False;
+    jfirst_N75005 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -229,7 +229,7 @@ var
   l_foundIndex: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N75701: Boolean;
+  jfirst_N75384: Boolean;
 begin
   Result := 0;
   l_width := p_width;
@@ -237,14 +237,14 @@ begin
   l_foundIndex := ($FFFFFFFF);
   l_size := jr_alen(ImageCacheBase__uget_widths(this));
   l_index := 0;
-  jfirst_N75701 := True;
+  jfirst_N75384 := True;
   while True do
   begin
-    if (not jfirst_N75701) then
+    if (not jfirst_N75384) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75701 := False;
+    jfirst_N75384 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -310,7 +310,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageCacheBase__m_getWithKey_1__pO(this: Integer; p_key: Integer): Integer;
+function ImageCacheBase__m_getWithKey_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
 begin
@@ -337,7 +337,7 @@ begin
   Result := jm_createImage_3__hSII(ImageCacheBase__uget_imageFactory(this), l_caller, l_width, l_height);
   Exit;
 end;
-function ImageCacheBase__m_createImageFromInputStream_2__pOO(this: Integer; p_key: Integer; p_inputStream: Integer): Integer;
+function ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream(this: Integer; p_key: Integer; p_inputStream: Integer): Integer;
 var
   l_key: Integer;
   l_inputStream: Integer;
@@ -352,7 +352,7 @@ function ImageCacheBase__m_toString_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_index: Integer;
-  jfirst_N76842: Boolean;
+  jfirst_N76525: Boolean;
   l_width: Integer;
   l_height: Integer;
   l_total: Integer;
@@ -366,14 +366,14 @@ begin
     Exit;
   end;
   l_index := (ImageCacheBase__uget_nextIndex(this) - 1);
-  jfirst_N76842 := True;
+  jfirst_N76525 := True;
   while True do
   begin
-    if (not jfirst_N76842) then
+    if (not jfirst_N76525) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N76842 := False;
+    jfirst_N76525 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -458,7 +458,7 @@ begin
   Result := ImageCacheBase__uget_hashtable(this);
   Exit;
 end;
-function ImageCacheBase__m_init_1__pO(this: Integer; p_image: Integer): Integer;
+function ImageCacheBase__m_init_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
 begin

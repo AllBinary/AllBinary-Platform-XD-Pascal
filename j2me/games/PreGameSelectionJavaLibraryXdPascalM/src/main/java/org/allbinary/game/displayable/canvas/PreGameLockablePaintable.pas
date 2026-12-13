@@ -72,7 +72,7 @@ begin
   l_y := p_y;
   if ((jm_isLocked_0(LockedUtil__s_getInstance_0()) <> 0) and (jm_getSelectedIndex_0(jm_getPaintableForm_0(this)) >= jm_getLockedIndex_0(this))) then
   begin
-    jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, (jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this)), (jm_getDy_0(jm_getPaintableForm_0(this)) + 34));
+    jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, (jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this)), (jm_getDy_0(jm_getPaintableForm_0(this)) + 34));
     if (jexc <> 0) then
     begin
       Result := 0;

@@ -97,7 +97,7 @@ begin
   Result := GameFeatureUtil__sget_instance();
   Exit;
 end;
-function GameFeatureUtil__m_setDefault_1__pO(this: Integer; p_choiceGroup: Integer): Integer;
+function GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup(this: Integer; p_choiceGroup: Integer): Integer;
 var
   l_choiceGroup: Integer;
   l_stringBuffer: Integer;
@@ -108,7 +108,7 @@ var
   l_total: Integer;
   l_features: Integer;
   l_index: Integer;
-  jfirst_N75207: Boolean;
+  jfirst_N79692: Boolean;
   l_isSelected: Integer;
   l_selectedChoiceLabel: Integer;
   l_gameFeature: Integer;
@@ -130,7 +130,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_total := jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return);
+  l_total := jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -161,14 +161,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N75207 := True;
+  jfirst_N79692 := True;
   while True do
   begin
-    if (not jfirst_N75207) then
+    if (not jfirst_N79692) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75207 := False;
+    jfirst_N79692 := False;
     if (not (l_index < jr_alen(l_selectedArray_return))) then
     begin
       Break;
@@ -252,7 +252,7 @@ begin
   end;
   Result := 0;
 end;
-function GameFeatureUtil__m_updateMultiple_1__pO(this: Integer; p_choiceGroup: Integer): Integer;
+function GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup(this: Integer; p_choiceGroup: Integer): Integer;
 var
   l_choiceGroup: Integer;
   l_stringBuffer: Integer;
@@ -263,7 +263,7 @@ var
   l_total: Integer;
   l_features: Integer;
   l_index: Integer;
-  jfirst_N76309: Boolean;
+  jfirst_N80794: Boolean;
   l_isSelected: Integer;
   l_selectedChoiceLabel: Integer;
   l_gameFeature: Integer;
@@ -285,7 +285,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_total := jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return);
+  l_total := jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -316,14 +316,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N76309 := True;
+  jfirst_N80794 := True;
   while True do
   begin
-    if (not jfirst_N76309) then
+    if (not jfirst_N80794) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76309 := False;
+    jfirst_N80794 := False;
     if (not (l_index < jr_alen(l_selectedArray_return))) then
     begin
       Break;
@@ -397,7 +397,7 @@ begin
   end;
   Result := 0;
 end;
-function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this: Integer; p_choiceGroup: Integer): Integer;
+function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup(this: Integer; p_choiceGroup: Integer): Integer;
 var
   l_choiceGroup: Integer;
   l_stringBuffer: Integer;
@@ -407,7 +407,7 @@ var
   l_selectedArray_return: Integer;
   l_total: Integer;
   l_index: Integer;
-  jfirst_N77365: Boolean;
+  jfirst_N81850: Boolean;
   l_isSelected: Integer;
   l_selectedChoiceLabel: Integer;
 begin
@@ -428,7 +428,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_total := jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return);
+  l_total := jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -453,14 +453,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N77365 := True;
+  jfirst_N81850 := True;
   while True do
   begin
-    if (not jfirst_N77365) then
+    if (not jfirst_N81850) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77365 := False;
+    jfirst_N81850 := False;
     if (not (l_index < jr_alen(l_selectedArray_return))) then
     begin
       Break;
@@ -567,7 +567,7 @@ var
   l_anyType: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N78590: Boolean;
+  jfirst_N83075: Boolean;
 begin
   Result := 0;
   l_selectedChoiceLabel := p_selectedChoiceLabel;
@@ -599,14 +599,14 @@ begin
   l_anyType := 0;
   l_size := jr_alen(l_objectArray);
   l_index := 0;
-  jfirst_N78590 := True;
+  jfirst_N83075 := True;
   while True do
   begin
-    if (not jfirst_N78590) then
+    if (not jfirst_N83075) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N78590 := False;
+    jfirst_N83075 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -634,7 +634,7 @@ begin
   end;
   Result := 0;
 end;
-function GameFeatureUtil__m_updateExclusiveList_2__pOO(this: Integer; p_gameFeature: Integer; p_list: Integer): Integer;
+function GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList(this: Integer; p_gameFeature: Integer; p_list: Integer): Integer;
 var
   l_gameFeature: Integer;
   l_list: Integer;
@@ -642,7 +642,7 @@ var
   l_addIndex: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79033: Boolean;
+  jfirst_N83518: Boolean;
 begin
   Result := 0;
   l_gameFeature := p_gameFeature;
@@ -668,14 +668,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N79033 := True;
+    jfirst_N83518 := True;
     while True do
     begin
-      if (not jfirst_N79033) then
+      if (not jfirst_N83518) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N79033 := False;
+      jfirst_N83518 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

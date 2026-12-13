@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function TouchButtonVisitor__m_process_2__pOS(this: Integer; p_touchButtonInput: Integer; p_string: Integer): Integer;
+function TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String(this: Integer; p_touchButtonInput: Integer; p_string: Integer): Integer;
 var
   l_touchButtonInput: Integer;
   l_string: Integer;

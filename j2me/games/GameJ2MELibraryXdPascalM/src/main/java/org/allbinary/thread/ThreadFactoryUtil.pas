@@ -73,7 +73,7 @@ begin
   Result := ThreadFactoryUtil__sget_instance();
   Exit;
 end;
-function ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO(this: Integer; p_runnable: Integer): Integer;
+function ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface(this: Integer; p_runnable: Integer): Integer;
 var
   l_runnable: Integer;
 begin
@@ -82,7 +82,7 @@ begin
   Result := jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int(this, l_runnable, jm_getType_0(l_runnable));
   Exit;
 end;
-function ThreadFactoryUtil__m_getInstanceForRunnable_1__pO(this: Integer; p_runnable: Integer): Integer;
+function ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable(this: Integer; p_runnable: Integer): Integer;
 var
   l_runnable: Integer;
 begin
@@ -91,7 +91,7 @@ begin
   Result := jm_getInstanceType_2__hOI__xABRunnable_int(this, l_runnable, jm_getType_0(l_runnable));
   Exit;
 end;
-function ThreadFactoryUtil__m_getInstanceType_2__pOI(this: Integer; p_runnable: Integer; p_type: Integer): Integer;
+function ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int(this: Integer; p_runnable: Integer; p_type: Integer): Integer;
 var
   l_runnable: Integer;
   l_type: Integer;
@@ -175,7 +175,7 @@ begin
   Result := l_thread;
   Exit;
 end;
-function ThreadFactoryUtil__m_start_1__pO(this: Integer; p_thread: Integer): Integer;
+function ThreadFactoryUtil__m_start_1__pO__xThread(this: Integer; p_thread: Integer): Integer;
 var
   l_thread: Integer;
 begin

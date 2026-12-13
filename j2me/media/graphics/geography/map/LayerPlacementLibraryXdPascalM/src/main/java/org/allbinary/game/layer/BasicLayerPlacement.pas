@@ -74,7 +74,7 @@ begin
   Result := BasicLayerPlacement__uget_layerType(this);
   Exit;
 end;
-function BasicLayerPlacement__m_setLayerType_1__pO(this: Integer; p_layerType: Integer): Integer;
+function BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType(this: Integer; p_layerType: Integer): Integer;
 var
   l_layerType: Integer;
 begin

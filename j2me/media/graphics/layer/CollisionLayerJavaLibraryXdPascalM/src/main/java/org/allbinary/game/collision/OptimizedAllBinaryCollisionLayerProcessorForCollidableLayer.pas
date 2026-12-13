@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI(this: Integer; p_allBinaryLayerManager: Integer; p_layerInterface: Integer; p_startIndex: Integer): Integer;
+function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this: Integer; p_allBinaryLayerManager: Integer; p_layerInterface: Integer; p_startIndex: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_layerInterface: Integer;
@@ -57,7 +57,7 @@ var
   l_collidableInterfaceCompositeInterface2: Integer;
   l_collidableBase2: Integer;
   l_index: Integer;
-  jfirst_N70569: Boolean;
+  jfirst_N72582: Boolean;
 begin
   Result := 0;
   l_allBinaryLayerManager := p_allBinaryLayerManager;
@@ -87,14 +87,14 @@ begin
     l_collidableInterfaceCompositeInterface2 := 0;
     l_collidableBase2 := 0;
     l_index := (l_startIndex + 1);
-    jfirst_N70569 := True;
+    jfirst_N72582 := True;
     while True do
     begin
-      if (not jfirst_N70569) then
+      if (not jfirst_N72582) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70569 := False;
+      jfirst_N72582 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -131,7 +131,7 @@ begin
   end;
   Result := 0;
 end;
-function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin

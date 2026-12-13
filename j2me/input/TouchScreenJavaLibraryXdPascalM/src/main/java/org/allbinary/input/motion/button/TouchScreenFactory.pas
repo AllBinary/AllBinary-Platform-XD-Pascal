@@ -164,7 +164,7 @@ begin
   Result := TouchScreenFactory__uget_multiTouchDistinct(this);
   Exit;
 end;
-function TouchScreenFactory__m_setTouchScreenType_1__pO(this: Integer; p_touchScreenType: Integer): Integer;
+function TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType(this: Integer; p_touchScreenType: Integer): Integer;
 var
   l_touchScreenType: Integer;
 begin

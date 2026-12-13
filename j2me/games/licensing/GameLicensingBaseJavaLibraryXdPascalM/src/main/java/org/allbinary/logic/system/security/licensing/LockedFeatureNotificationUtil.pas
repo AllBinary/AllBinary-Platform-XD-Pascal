@@ -76,7 +76,7 @@ end;
 function LockedFeatureNotificationUtil__m_fire_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
+  jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -90,13 +90,13 @@ begin
   end;
   Result := 0;
 end;
-function LockedFeatureNotificationUtil__m_fireWithColor_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
   Result := 0;
   l_basicColor := p_basicColor;
-  jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
+  jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;

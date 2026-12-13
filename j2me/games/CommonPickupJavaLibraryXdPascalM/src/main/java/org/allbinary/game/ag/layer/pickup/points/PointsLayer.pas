@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function PointsLayer__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function PointsLayer__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -58,7 +58,7 @@ begin
   l_graphics := p_graphics;
   Result := 0;
 end;
-function PointsLayer__m_visit_1__pO(this: Integer; p_scoreableInterface: Integer): Integer;
+function PointsLayer__m_visit_1__pO__xScoreableInterface(this: Integer; p_scoreableInterface: Integer): Integer;
 var
   l_scoreableInterface: Integer;
 begin

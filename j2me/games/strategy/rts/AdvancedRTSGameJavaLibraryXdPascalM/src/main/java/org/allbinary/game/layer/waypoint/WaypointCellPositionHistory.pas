@@ -87,13 +87,13 @@ begin
   Result := 0;
   l_cellPosition := p_cellPosition;
   l_layerInterface := p_layerInterface;
-  jm_add_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
+  jm_add_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface);
+  jm_add_1__hO__xAllBinaryLayer(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -124,7 +124,7 @@ begin
     begin
       Break;
     end;
-    jm_add_2__hOO(this, jm_get_1__hI(l_list, l_index), l_layerInterface);
+    jm_add_2__hOO__xCellPosition_AllBinaryLayer(this, jm_get_1__hI(l_list, l_index), l_layerInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -144,7 +144,7 @@ var
 begin
   Result := 0;
   l_cellPosition := p_cellPosition;
-  l_index := jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
+  l_index := jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -177,7 +177,7 @@ begin
   l_index := 0;
   while (l_index <> ($FFFFFFFF)) do
   begin
-    l_index := jm_indexOf_1__hO(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface);
+    l_index := jm_indexOf_1__hO__xAllBinaryLayer(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -226,7 +226,7 @@ var
 begin
   Result := 0;
   l_cellPosition := p_cellPosition;
-  Result := jm_contains_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
+  Result := jm_contains_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
   Exit;
 end;
 function WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this: Integer; p_list: Integer): Integer;
@@ -250,7 +250,7 @@ begin
     begin
       Break;
     end;
-    if (jm_isCellPositionWithDrop_1__hO(this, jm_get_1__hI(l_list, l_index)) <> 0) then
+    if (jm_isCellPositionWithDrop_1__hO__xCellPosition(this, jm_get_1__hI(l_list, l_index)) <> 0) then
     begin
       Result := 1;
       Exit;
@@ -271,7 +271,7 @@ var
 begin
   Result := 0;
   l_cellPosition := p_cellPosition;
-  l_index := jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
+  l_index := jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
   if (jexc <> 0) then
   begin
     Result := 0;

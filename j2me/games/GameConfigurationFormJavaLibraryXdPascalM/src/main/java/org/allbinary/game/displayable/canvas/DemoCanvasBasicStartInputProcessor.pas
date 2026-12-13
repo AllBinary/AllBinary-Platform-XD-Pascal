@@ -56,7 +56,7 @@ var
   l_size: Integer;
   l_gameKeyEvent: Integer;
   l_index: Integer;
-  jfirst_N76742: Boolean;
+  jfirst_N84372: Boolean;
 begin
   Result := 0;
   l_list := jm_getGameKeyEventList_0(this);
@@ -73,14 +73,14 @@ begin
   end;
   l_gameKeyEvent := 0;
   l_index := 0;
-  jfirst_N76742 := True;
+  jfirst_N84372 := True;
   while True do
   begin
-    if (not jfirst_N76742) then
+    if (not jfirst_N84372) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76742 := False;
+    jfirst_N84372 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -102,13 +102,13 @@ begin
   Result := this;
   Exit;
 end;
-function StringMaker__m_appendCharArray_3__pAII(this: Integer; p_charArray: Integer; p_start: Integer; p_end: Integer): Integer;
+function StringMaker__m_appendCharArray_3__pAII__xcharA_int_int(this: Integer; p_charArray: Integer; p_start: Integer; p_end: Integer): Integer;
 var
   l_charArray: Integer;
   l_start: Integer;
   l_end: Integer;
   l_index: Integer;
-  jfirst_N67312: Boolean;
+  jfirst_N68467: Boolean;
 begin
   Result := 0;
   l_charArray := p_charArray;
@@ -121,14 +121,14 @@ begin
     Exit;
   end;
   l_index := l_start;
-  jfirst_N67312 := True;
+  jfirst_N68467 := True;
   while True do
   begin
-    if (not jfirst_N67312) then
+    if (not jfirst_N68467) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67312 := False;
+    jfirst_N68467 := False;
     if (not (l_index < l_end)) then
     begin
       Break;

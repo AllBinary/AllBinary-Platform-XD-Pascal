@@ -110,7 +110,7 @@ begin
   end;
   Result := this;
 end;
-function GameOptionsForm__m_closeClientInformation_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
 begin
@@ -182,7 +182,7 @@ var
   l_gameConfigurationTextInput: Integer;
   l_textField: Integer;
   l_index: Integer;
-  jfirst_N82791: Boolean;
+  jfirst_N83255: Boolean;
 begin
   Result := 0;
   l_hashtable := GameConfigurationTextInput__s_getHashtable_0();
@@ -206,14 +206,14 @@ begin
   l_gameConfigurationTextInput := 0;
   l_textField := 0;
   l_index := 0;
-  jfirst_N82791 := True;
+  jfirst_N83255 := True;
   while True do
   begin
-    if (not jfirst_N82791) then
+    if (not jfirst_N83255) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N82791 := False;
+    jfirst_N83255 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -252,7 +252,7 @@ var
   l_gameConfiguration: Integer;
   l_gauge: Integer;
   l_index: Integer;
-  jfirst_N83429: Boolean;
+  jfirst_N83893: Boolean;
 begin
   Result := 0;
   l_METHOD_NAME := jr_str(jls_edb8be92cd5cbd4c);
@@ -284,14 +284,14 @@ begin
   l_gameConfiguration := 0;
   l_gauge := 0;
   l_index := 0;
-  jfirst_N83429 := True;
+  jfirst_N83893 := True;
   while True do
   begin
-    if (not jfirst_N83429) then
+    if (not jfirst_N83893) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83429 := False;
+    jfirst_N83893 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -339,7 +339,7 @@ begin
   end;
   Result := 0;
 end;
-function GameOptionsForm__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function GameOptionsForm__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
   l_gameCommandsFactory: Integer;
@@ -378,20 +378,20 @@ begin
   end;
   Result := 0;
 end;
-function GameOptionsForm__m_save_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_size: Integer;
   l_item: Integer;
   l_index: Integer;
-  jfirst_N84170: Boolean;
+  jfirst_N84634: Boolean;
   l_hashtable: Integer;
   l_SCALE: Integer;
   l_keyValuePersistance: Integer;
   l_list: Integer;
   l_size2: Integer;
   l_integer: Integer;
-  jfirst_N84947: Boolean;
+  jfirst_N85411: Boolean;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -403,14 +403,14 @@ begin
   end;
   l_item := 0;
   l_index := 0;
-  jfirst_N84170 := True;
+  jfirst_N84634 := True;
   while True do
   begin
-    if (not jfirst_N84170) then
+    if (not jfirst_N84634) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N84170 := False;
+    jfirst_N84634 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -504,14 +504,14 @@ begin
   end;
   l_integer := 0;
   l_index := 0;
-  jfirst_N84947 := True;
+  jfirst_N85411 := True;
   while True do
   begin
-    if (not jfirst_N84947) then
+    if (not jfirst_N85411) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N84947 := False;
+    jfirst_N85411 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;

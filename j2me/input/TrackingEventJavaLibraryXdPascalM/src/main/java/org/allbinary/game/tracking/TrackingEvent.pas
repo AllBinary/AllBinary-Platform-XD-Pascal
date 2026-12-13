@@ -64,7 +64,7 @@ begin
   end;
   Result := this;
 end;
-function TrackingEvent__m_init_1__pO(this: Integer; p_anyType: Integer): Integer;
+function TrackingEvent__m_init_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -84,7 +84,7 @@ begin
   Result := TrackingEvent__uget_layerInterface(this);
   Exit;
 end;
-function TrackingEvent__m_setLayerInterface_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin
@@ -93,7 +93,7 @@ begin
   TrackingEvent__uset_layerInterface(this, l_layerInterface);
   Result := 0;
 end;
-function TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin

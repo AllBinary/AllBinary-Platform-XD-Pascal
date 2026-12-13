@@ -96,7 +96,7 @@ begin
   end;
   Result := 0;
 end;
-function LayerInterfaceFactory__m_getNexInstance_4__pOIII(this: Integer; p_hashtable: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int(this: Integer; p_hashtable: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_hashtable: Integer;
   l_x: Integer;
@@ -138,7 +138,7 @@ begin
   Result := jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z);
   Exit;
 end;
-function LayerInterfaceFactory__m_add_1__pO(this: Integer; p_layerInterfaceFactoryInterface: Integer): Integer;
+function LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface(this: Integer; p_layerInterfaceFactoryInterface: Integer): Integer;
 var
   l_layerInterfaceFactoryInterface: Integer;
 begin

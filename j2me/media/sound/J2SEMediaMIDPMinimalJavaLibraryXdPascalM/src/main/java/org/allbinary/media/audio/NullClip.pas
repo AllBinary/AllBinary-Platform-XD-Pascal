@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function NullClip__m_open_4__pOAII(this: Integer; p_format: Integer; p_data: Integer; p_offset: Integer; p_bufferSize: Integer): Integer;
+function NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(this: Integer; p_format: Integer; p_data: Integer; p_offset: Integer; p_bufferSize: Integer): Integer;
 var
   l_format: Integer;
   l_data: Integer;
@@ -73,7 +73,7 @@ begin
   l_bufferSize := p_bufferSize;
   Result := 0;
 end;
-function NullClip__m_open_1__pO(this: Integer; p_stream: Integer): Integer;
+function NullClip__m_open_1__pO__xAudioInputStream(this: Integer; p_stream: Integer): Integer;
 var
   l_stream: Integer;
 begin
@@ -204,7 +204,7 @@ end;
 function NullClip__m_getLineInfo_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT());
+  Result := Info__new_2(Object__m_getClass_0(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT());
   Exit;
 end;
 function NullClip__m_open_0(this: Integer): Integer;
@@ -229,7 +229,7 @@ begin
   Result := jr_newArray(0);
   Exit;
 end;
-function NullClip__m_isControlSupported_1__pO(this: Integer; p_control: Integer): Integer;
+function NullClip__m_isControlSupported_1__pO__xType(this: Integer; p_control: Integer): Integer;
 var
   l_control: Integer;
 begin
@@ -238,7 +238,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullClip__m_getControl_1__pO(this: Integer; p_control: Integer): Integer;
+function NullClip__m_getControl_1__pO__xType(this: Integer; p_control: Integer): Integer;
 var
   l_control: Integer;
 begin
@@ -247,7 +247,7 @@ begin
   Result := NullClip__sget_NULL_CONTROL();
   Exit;
 end;
-function NullClip__m_addLineListener_1__pO(this: Integer; p_listener: Integer): Integer;
+function NullClip__m_addLineListener_1__pO__xLineListener(this: Integer; p_listener: Integer): Integer;
 var
   l_listener: Integer;
 begin
@@ -255,7 +255,7 @@ begin
   l_listener := p_listener;
   Result := 0;
 end;
-function NullClip__m_removeLineListener_1__pO(this: Integer; p_listener: Integer): Integer;
+function NullClip__m_removeLineListener_1__pO__xLineListener(this: Integer; p_listener: Integer): Integer;
 var
   l_listener: Integer;
 begin

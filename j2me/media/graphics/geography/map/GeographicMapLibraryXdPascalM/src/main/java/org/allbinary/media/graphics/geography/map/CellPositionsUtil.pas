@@ -206,7 +206,7 @@ begin
       begin
         Break;
       end;
-      jm_add_1__hO(l_reusableList, l_geographicMapCellPosition);
+      jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition);
       if (jexc <> 0) then
       begin
         Break;
@@ -289,9 +289,9 @@ begin
       begin
         Break;
       end;
-      if ((jm_contains_1__hO(l_reusableList, l_geographicMapCellPosition) = 0) and (jm_contains_1__hO(l_occupyList, l_geographicMapCellPosition) = 0)) then
+      if ((jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition) = 0) and (jm_contains_1__hO__xGeographicMapCellPosition(l_occupyList, l_geographicMapCellPosition) = 0)) then
       begin
-        jm_add_1__hO(l_reusableList, l_geographicMapCellPosition);
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition);
         if (jexc <> 0) then
         begin
           Break;
@@ -378,7 +378,7 @@ begin
       begin
         Break;
       end;
-      jm_add_1__hO(l_reusableSurroundingList, l_geographicMapCellPosition);
+      jm_add_1__hO__xGeographicMapCellPosition(l_reusableSurroundingList, l_geographicMapCellPosition);
       if (jexc <> 0) then
       begin
         Break;

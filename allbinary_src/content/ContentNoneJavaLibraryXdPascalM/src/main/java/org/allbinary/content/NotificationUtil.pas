@@ -66,7 +66,7 @@ begin
   Result := NotificationUtil__sget_SINGLETON();
   Exit;
 end;
-function NotificationUtil__m_notify_3__pOSS(this: Integer; p_command: Integer; p_resource: Integer; p_message: Integer): Integer;
+function NotificationUtil__m_notify_3__pOSS__xCommand_String_String(this: Integer; p_command: Integer; p_resource: Integer; p_message: Integer): Integer;
 var
   l_command: Integer;
   l_resource: Integer;

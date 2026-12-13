@@ -66,7 +66,7 @@ begin
   Result := AnimationFrameToImageUtil__sget_instance();
   Exit;
 end;
-function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this: Integer; p_width: Integer; p_height: Integer; p_animationInterface: Integer): Integer;
+function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(this: Integer; p_width: Integer; p_height: Integer; p_animationInterface: Integer): Integer;
 var
   l_width: Integer;
   l_height: Integer;
@@ -80,7 +80,7 @@ begin
   l_width := p_width;
   l_height := p_height;
   l_animationInterface := p_animationInterface;
-  l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), (jishr(((l_width * 3)), 1)), (jishr(((l_height * 3)), 1)));
+  l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(Object__m_getClass_0(AnimationFrameToImageUtil__sget_instance())), (jishr(((l_width * 3)), 1)), (jishr(((l_height * 3)), 1)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -115,7 +115,7 @@ begin
   Result := l_image;
   Exit;
 end;
-function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this: Integer; p_width: Integer; p_height: Integer; p_animationInterface: Integer): Integer;
+function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(this: Integer; p_width: Integer; p_height: Integer; p_animationInterface: Integer): Integer;
 var
   l_width: Integer;
   l_height: Integer;
@@ -127,7 +127,7 @@ begin
   l_width := p_width;
   l_height := p_height;
   l_animationInterface := p_animationInterface;
-  l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), l_width, l_height);
+  l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(Object__m_getClass_0(AnimationFrameToImageUtil__sget_instance())), l_width, l_height);
   if (jexc <> 0) then
   begin
     Result := 0;

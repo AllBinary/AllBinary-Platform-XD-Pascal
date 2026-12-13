@@ -132,7 +132,7 @@ var
   l_count: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N66891: Boolean;
+  jfirst_N67266: Boolean;
 begin
   Result := 0;
   l_string := p_string;
@@ -145,14 +145,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N66891 := True;
+  jfirst_N67266 := True;
   while True do
   begin
-    if (not jfirst_N66891) then
+    if (not jfirst_N67266) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66891 := False;
+    jfirst_N67266 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -170,7 +170,7 @@ begin
   Result := l_count;
   Exit;
 end;
-function StringUtil__m_toString_1__pO(this: Integer; p_anyType: Integer): Integer;
+function StringUtil__m_toString_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin

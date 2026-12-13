@@ -437,7 +437,7 @@ begin
     begin
       if (OpenGLCapabilities__uget_vertexBufferObjectSupport(this) <> 0) then
       begin
-        jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0());
+        jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0());
         if (jexc <> 0) then
         begin
           Break;
@@ -465,7 +465,7 @@ begin
         begin
           Break;
         end;
-        jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
+        jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
         if (jexc <> 0) then
         begin
           Break;
@@ -489,7 +489,7 @@ begin
       begin
         Break;
       end;
-      jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
+      jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
       if (jexc <> 0) then
       begin
         Break;
@@ -830,7 +830,7 @@ begin
     begin
       Break;
     end;
-    l_list := jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0());
+    l_list := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0());
     if (jexc <> 0) then
     begin
       Break;

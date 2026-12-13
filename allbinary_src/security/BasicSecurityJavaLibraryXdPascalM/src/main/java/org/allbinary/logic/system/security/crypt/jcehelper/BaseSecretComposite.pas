@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function BaseSecretComposite__m_encrypt_1__pA(this: Integer; p_array: Integer): Integer;
+function BaseSecretComposite__m_encrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
 begin
@@ -68,7 +68,7 @@ begin
   Result := jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
   Exit;
 end;
-function BaseSecretComposite__m_decrypt_1__pA(this: Integer; p_array: Integer): Integer;
+function BaseSecretComposite__m_decrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
 begin

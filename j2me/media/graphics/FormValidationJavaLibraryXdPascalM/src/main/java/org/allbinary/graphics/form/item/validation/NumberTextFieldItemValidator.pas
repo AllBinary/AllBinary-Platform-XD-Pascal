@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function NumberTextFieldItemValidator__m_isNumberValid_1__pO(this: Integer; p_value: Integer): Integer;
+function NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin
@@ -68,7 +68,7 @@ begin
   Result := jgetf_TRUE(BooleanFactory__s_getInstance_0());
   Exit;
 end;
-function NumberTextFieldItemValidator__m_toNumberVector_1__pO(this: Integer; p_value: Integer): Integer;
+function NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin

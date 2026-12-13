@@ -88,21 +88,21 @@ var
   l_value: Integer;
   l_negativeValue: Integer;
   l_index: Integer;
-  jfirst_N66454: Boolean;
-  jfirst_N66615: Boolean;
+  jfirst_N67308: Boolean;
+  jfirst_N67469: Boolean;
 begin
   Result := 0;
   l_value := p_value;
   l_negativeValue := p_negativeValue;
   l_index := (l_value - 1);
-  jfirst_N66454 := True;
+  jfirst_N67308 := True;
   while True do
   begin
-    if (not jfirst_N66454) then
+    if (not jfirst_N67308) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N66454 := False;
+    jfirst_N67308 := False;
     if (not (l_index >= SmallLongFactory__uget_lastMin(this))) then
     begin
       Break;
@@ -119,14 +119,14 @@ begin
     Exit;
   end;
   l_index := (l_negativeValue - 1);
-  jfirst_N66615 := True;
+  jfirst_N67469 := True;
   while True do
   begin
-    if (not jfirst_N66615) then
+    if (not jfirst_N67469) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N66615 := False;
+    jfirst_N67469 := False;
     if (not (l_index >= SmallLongFactory__uget_lastNegativeMin(this))) then
     begin
       Break;
@@ -156,8 +156,8 @@ end;
 function SmallLongFactory__m_init_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N67075: Boolean;
-  jfirst_N67239: Boolean;
+  jfirst_N67929: Boolean;
+  jfirst_N68093: Boolean;
 begin
   Result := 0;
   if (jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), 0) = 0) then
@@ -165,14 +165,14 @@ begin
     if ((SmallLongFactory__uget_lastMin(this) < SmallLongFactory__uget_POSITIVE_MAX(this)) or (SmallLongFactory__uget_lastNegativeMin(this) < SmallLongFactory__uget_NEGATIVE_MAX(this))) then
     begin
       l_index := (SmallLongFactory__uget_POSITIVE_MAX(this) - 1);
-      jfirst_N67075 := True;
+      jfirst_N67929 := True;
       while True do
       begin
-        if (not jfirst_N67075) then
+        if (not jfirst_N67929) then
         begin
           l_index := (l_index - 1);
         end;
-        jfirst_N67075 := False;
+        jfirst_N67929 := False;
         if (not (l_index >= SmallLongFactory__uget_lastMin(this))) then
         begin
           Break;
@@ -189,14 +189,14 @@ begin
         Exit;
       end;
       l_index := (SmallLongFactory__uget_NEGATIVE_MAX(this) - 1);
-      jfirst_N67239 := True;
+      jfirst_N68093 := True;
       while True do
       begin
-        if (not jfirst_N67239) then
+        if (not jfirst_N68093) then
         begin
           l_index := (l_index - 1);
         end;
-        jfirst_N67239 := False;
+        jfirst_N68093 := False;
         if (not (l_index >= SmallLongFactory__uget_lastNegativeMin(this))) then
         begin
           Break;

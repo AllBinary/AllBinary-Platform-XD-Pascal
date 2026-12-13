@@ -76,7 +76,7 @@ begin
   end;
   Result := this;
 end;
-function UpDownVectorAI__m_processAI_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_y: Integer;

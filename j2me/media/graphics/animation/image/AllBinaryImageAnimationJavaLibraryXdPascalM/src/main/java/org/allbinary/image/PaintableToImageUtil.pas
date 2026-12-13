@@ -72,7 +72,7 @@ begin
   l_paintableInterface := p_paintableInterface;
   l_width := p_width;
   l_height := p_height;
-  l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(PaintableToImageUtil__sget_instance()), l_width, l_height);
+  l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(Object__m_getClass_0(PaintableToImageUtil__sget_instance())), l_width, l_height);
   if (jexc <> 0) then
   begin
     Result := 0;

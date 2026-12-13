@@ -39,7 +39,7 @@ begin
   end;
   BasicPaintablesCanvas__initFields(this);
   BasicPaintablesCanvas__uset_paintableArray(this, l_paintableArray);
-  BasicPaintablesCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
+  BasicPaintablesCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -62,11 +62,11 @@ begin
   end;
   Result := this;
 end;
-function BasicPaintablesCanvas__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function BasicPaintablesCanvas__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_index: Integer;
-  jfirst_N78999: Boolean;
+  jfirst_N87287: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -83,14 +83,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1);
-  jfirst_N78999 := True;
+  jfirst_N87287 := True;
   while True do
   begin
-    if (not jfirst_N78999) then
+    if (not jfirst_N87287) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N78999 := False;
+    jfirst_N87287 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

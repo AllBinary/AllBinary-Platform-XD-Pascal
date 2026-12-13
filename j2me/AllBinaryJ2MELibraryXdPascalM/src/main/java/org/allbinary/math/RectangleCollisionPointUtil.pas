@@ -55,7 +55,7 @@ var
   l_rectangleCollisionUtil: Integer;
   l_point: Integer;
   l_index: Integer;
-  jfirst_N66480: Boolean;
+  jfirst_N66193: Boolean;
 begin
   Result := 0;
   RectangleCollisionPointUtil__clinit();
@@ -72,10 +72,10 @@ begin
   end;
   l_point := 0;
   l_index := jm_size_0(l_list);
-  jfirst_N66480 := True;
+  jfirst_N66193 := True;
   while True do
   begin
-    jfirst_N66480 := False;
+    jfirst_N66193 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -112,7 +112,7 @@ var
   l_rectangleCollisionUtil: Integer;
   l_point: Integer;
   l_index: Integer;
-  jfirst_N66902: Boolean;
+  jfirst_N66615: Boolean;
 begin
   Result := 0;
   RectangleCollisionPointUtil__clinit();
@@ -131,10 +131,10 @@ begin
   end;
   l_point := 0;
   l_index := jm_size_0(l_list);
-  jfirst_N66902 := True;
+  jfirst_N66615 := True;
   while True do
   begin
-    jfirst_N66902 := False;
+    jfirst_N66615 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

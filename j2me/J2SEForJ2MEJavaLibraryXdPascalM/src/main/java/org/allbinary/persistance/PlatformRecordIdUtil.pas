@@ -73,7 +73,7 @@ begin
   Result := PlatformRecordIdUtil__sget_instance();
   Exit;
 end;
-function PlatformRecordIdUtil__m_getRecordId_2__pOS(this: Integer; p_abeClientInformation: Integer; p_baseRecordId: Integer): Integer;
+function PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String(this: Integer; p_abeClientInformation: Integer; p_baseRecordId: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_baseRecordId: Integer;

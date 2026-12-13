@@ -130,19 +130,19 @@ begin
     Result := 0;
     Exit;
   end;
-  BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+  BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  VelocityWidget__uset_offset(this, (MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this))) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2)));
+  VelocityWidget__uset_offset(this, (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this))) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  VelocityWidget__uset_offset2(this, ((VelocityWidget__uget_offset(this) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, VelocityWidget__uget_totalDigits(this))) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2)));
+  VelocityWidget__uset_offset2(this, ((VelocityWidget__uget_offset(this) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, VelocityWidget__uget_totalDigits(this))) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2)));
   if (jexc <> 0) then
   begin
     Result := 0;

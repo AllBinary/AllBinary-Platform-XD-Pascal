@@ -85,7 +85,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseGameBehavior__m_pause_1__pO(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
+function BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
 var
   l_allBinaryGameCanvas: Integer;
   l_features: Integer;
@@ -116,7 +116,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseGameBehavior__m_unPause_1__pO(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
+function BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
 var
   l_allBinaryGameCanvas: Integer;
   l_currentDisplayableFactory: Integer;
@@ -146,7 +146,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseGameBehavior__m_updateTouch_1__pO(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
+function BaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
 var
   l_allBinaryGameCanvas: Integer;
 begin
@@ -160,7 +160,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseGameBehavior__m_updateScreenButtonPaintable_1__pO(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
+function BaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
 var
   l_allBinaryGameCanvas: Integer;
 begin
@@ -174,7 +174,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseGameBehavior__m_setGameState_1__pO(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
+function BaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
 var
   l_allBinaryGameCanvas: Integer;
 begin
@@ -188,7 +188,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
+function BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
 var
   l_allBinaryGameCanvas: Integer;
 begin
@@ -202,7 +202,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseGameBehavior__m_updateEndGameProcessor_1__pO(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
+function BaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
 var
   l_allBinaryGameCanvas: Integer;
 begin
@@ -216,7 +216,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseGameBehavior__m_buildGame_1__pO(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
+function BaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
 var
   l_allBinaryGameCanvas: Integer;
 begin
@@ -230,7 +230,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseGameBehavior__m_run_1__pO(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
+function BaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
 var
   l_allBinaryGameCanvas: Integer;
 begin
@@ -244,7 +244,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseGameBehavior__m_setHighScore_6__pOOSLZZ(this: Integer; p_abeClientInformation: Integer; p_allBinaryGameCanvas: Integer; p_name: Integer; p_score: Integer; p_autoSubmit: Integer; p_isLast: Integer): Integer;
+function BaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean(this: Integer; p_abeClientInformation: Integer; p_allBinaryGameCanvas: Integer; p_name: Integer; p_score: Integer; p_autoSubmit: Integer; p_isLast: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_allBinaryGameCanvas: Integer;

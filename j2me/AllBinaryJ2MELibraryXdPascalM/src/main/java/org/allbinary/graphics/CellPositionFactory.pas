@@ -93,9 +93,9 @@ var
   l_commonStrings: Integer;
   l_stringBuffer: Integer;
   l_column: Integer;
-  jfirst_N68153: Boolean;
+  jfirst_N67260: Boolean;
   l_row: Integer;
-  jfirst_N68161: Boolean;
+  jfirst_N67268: Boolean;
 begin
   Result := 0;
   l_columns := p_columns;
@@ -151,27 +151,27 @@ begin
   CellPositionFactory__uset_columns(this, l_columns);
   CellPositionFactory__uset_rows(this, l_rows);
   l_column := 0;
-  jfirst_N68153 := True;
+  jfirst_N67260 := True;
   while True do
   begin
-    if (not jfirst_N68153) then
+    if (not jfirst_N67260) then
     begin
       l_column := (l_column + 1);
     end;
-    jfirst_N68153 := False;
+    jfirst_N67260 := False;
     if (not (l_column < l_columns)) then
     begin
       Break;
     end;
     l_row := 0;
-    jfirst_N68161 := True;
+    jfirst_N67268 := True;
     while True do
     begin
-      if (not jfirst_N68161) then
+      if (not jfirst_N67268) then
       begin
         l_row := (l_row + 1);
       end;
-      jfirst_N68161 := False;
+      jfirst_N67268 := False;
       if (not (l_row < l_rows)) then
       begin
         Break;

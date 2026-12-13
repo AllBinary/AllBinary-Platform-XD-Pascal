@@ -60,7 +60,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addAll_1__hA(this, l_items);
+  jm_addAll_1__hA__xABCustomItemA(this, l_items);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -83,7 +83,7 @@ begin
   end;
   Result := this;
 end;
-function CommandCurrentSelectionForm__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -107,8 +107,8 @@ function CommandCurrentSelectionForm__m_initAnimations_0(this: Integer): Integer
 var
   l_nullAnimation: Integer;
   l_index: Integer;
-  jfirst_N75324: Boolean;
-  jfirst_N75438: Boolean;
+  jfirst_N79020: Boolean;
+  jfirst_N79134: Boolean;
 begin
   Result := 0;
   l_nullAnimation := jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
@@ -118,10 +118,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this));
-  jfirst_N75324 := True;
+  jfirst_N79020 := True;
   while True do
   begin
-    jfirst_N75324 := False;
+    jfirst_N79020 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -139,10 +139,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this));
-  jfirst_N75438 := True;
+  jfirst_N79134 := True;
   while True do
   begin
-    jfirst_N75438 := False;
+    jfirst_N79134 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -161,19 +161,19 @@ begin
   end;
   Result := 0;
 end;
-function CommandCurrentSelectionForm__m_addAll_1__pA(this: Integer; p_items: Integer): Integer;
+function CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(this: Integer; p_items: Integer): Integer;
 var
   l_items: Integer;
   l_index: Integer;
-  jfirst_N75577: Boolean;
+  jfirst_N79273: Boolean;
 begin
   Result := 0;
   l_items := p_items;
   l_index := jr_alen(l_items);
-  jfirst_N75577 := True;
+  jfirst_N79273 := True;
   while True do
   begin
-    jfirst_N75577 := False;
+    jfirst_N79273 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -192,7 +192,7 @@ begin
   end;
   Result := 0;
 end;
-function CommandCurrentSelectionForm__m_addAt_2__pIO(this: Integer; p_index: Integer; p_item: Integer): Integer;
+function CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem(this: Integer; p_index: Integer; p_item: Integer): Integer;
 var
   l_index: Integer;
   l_item: Integer;
@@ -272,21 +272,21 @@ begin
   end;
   Result := 0;
 end;
-function CommandCurrentSelectionForm__m_updateAll_2__pOA(this: Integer; p_graphics: Integer; p_items: Integer): Integer;
+function CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA(this: Integer; p_graphics: Integer; p_items: Integer): Integer;
 var
   l_graphics: Integer;
   l_items: Integer;
   l_index: Integer;
-  jfirst_N76762: Boolean;
+  jfirst_N80458: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
   l_items := p_items;
   l_index := jr_alen(l_items);
-  jfirst_N76762 := True;
+  jfirst_N80458 := True;
   while True do
   begin
-    jfirst_N76762 := False;
+    jfirst_N80458 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -310,7 +310,7 @@ begin
   end;
   Result := 0;
 end;
-function CommandCurrentSelectionForm__m_updateAt_2__pIO(this: Integer; p_index: Integer; p_item: Integer): Integer;
+function CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem(this: Integer; p_index: Integer; p_item: Integer): Integer;
 var
   l_index: Integer;
   l_item: Integer;
@@ -532,7 +532,7 @@ begin
   Result := jm_getCommand_0(l_commandTextItem);
   Exit;
 end;
-function CommandCurrentSelectionForm__m_append_1__pO(this: Integer; p_item: Integer): Integer;
+function CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem(this: Integer; p_item: Integer): Integer;
 var
   l_item: Integer;
   l_result: Integer;
@@ -585,7 +585,7 @@ begin
   end;
   Result := 0;
 end;
-function CommandCurrentSelectionForm__m_insert_2__pIO(this: Integer; p_itemNum: Integer; p_item: Integer): Integer;
+function CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem(this: Integer; p_itemNum: Integer; p_item: Integer): Integer;
 var
   l_itemNum: Integer;
   l_item: Integer;
@@ -601,7 +601,7 @@ begin
   end;
   Result := 0;
 end;
-function CommandCurrentSelectionForm__m_set_2__pIO(this: Integer; p_itemNum: Integer; p_item: Integer): Integer;
+function CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem(this: Integer; p_itemNum: Integer; p_item: Integer): Integer;
 var
   l_itemNum: Integer;
   l_item: Integer;
@@ -617,7 +617,7 @@ begin
   end;
   Result := 0;
 end;
-function CommandCurrentSelectionForm__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function CommandCurrentSelectionForm__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -637,7 +637,7 @@ begin
   end;
   Result := 0;
 end;
-function CommandCurrentSelectionForm__m_paintItem_5__pOIOII(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
+function CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_index: Integer;
@@ -660,7 +660,7 @@ begin
   Result := ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y);
   Exit;
 end;
-function CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
+function CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_index: Integer;

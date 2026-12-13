@@ -167,7 +167,7 @@ begin
   Result := MyCanvas__uget_commandStack(this);
   Exit;
 end;
-function MyCanvas__m_isCommand_1__pO(this: Integer; p_command: Integer): Integer;
+function MyCanvas__m_isCommand_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
   l_command: Integer;
 begin
@@ -176,7 +176,7 @@ begin
   Result := jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command);
   Exit;
 end;
-function MyCanvas__m_addCommand_1__pO(this: Integer; p_command: Integer): Integer;
+function MyCanvas__m_addCommand_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
   l_command: Integer;
 begin
@@ -199,7 +199,7 @@ begin
   end;
   Result := 0;
 end;
-function MyCanvas__m_removeCommand_1__pO(this: Integer; p_command: Integer): Integer;
+function MyCanvas__m_removeCommand_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
   l_command: Integer;
 begin
@@ -223,7 +223,7 @@ function MyCanvas__m_removeAllCommands_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N80596: Boolean;
+  jfirst_N87247: Boolean;
 begin
   Result := 0;
   l_size := jm_size_0(MyCanvas__uget_commandStack(this));
@@ -233,14 +233,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N80596 := True;
+  jfirst_N87247 := True;
   while True do
   begin
-    if (not jfirst_N80596) then
+    if (not jfirst_N87247) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80596 := False;
+    jfirst_N87247 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -258,7 +258,7 @@ begin
   end;
   Result := 0;
 end;
-function MyCanvas__m_setCommandListener_1__pO(this: Integer; p_l: Integer): Integer;
+function MyCanvas__m_setCommandListener_1__pO__xCommandListener(this: Integer; p_l: Integer): Integer;
 var
   l_l: Integer;
 begin
@@ -365,7 +365,7 @@ begin
   end;
   Result := 0;
 end;
-function MyCanvas__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function MyCanvas__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -373,7 +373,7 @@ begin
   l_graphics := p_graphics;
   Result := 0;
 end;
-function MyCanvas__m_draw_1__pO(this: Integer; p_graphics: Integer): Integer;
+function MyCanvas__m_draw_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -381,7 +381,7 @@ begin
   l_graphics := p_graphics;
   Result := 0;
 end;
-function MyCanvas__m_hasChild_1__pO(this: Integer; p_displayable: Integer): Integer;
+function MyCanvas__m_hasChild_1__pO__xMyCanvas(this: Integer; p_displayable: Integer): Integer;
 var
   l_displayable: Integer;
 begin
@@ -488,7 +488,7 @@ begin
   end;
   Result := 0;
 end;
-function MyCanvas__m_nextSong_3__pOII(this: Integer; p_nextSongSound: Integer; p_leftVolume: Integer; p_rightVolume: Integer): Integer;
+function MyCanvas__m_nextSong_3__pOII__xSound_int_int(this: Integer; p_nextSongSound: Integer; p_leftVolume: Integer; p_rightVolume: Integer): Integer;
 var
   l_nextSongSound: Integer;
   l_leftVolume: Integer;

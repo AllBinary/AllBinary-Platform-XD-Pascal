@@ -73,7 +73,7 @@ begin
   Result := SpriteFactory__sget_instance();
   Exit;
 end;
-function SpriteFactory__m_createSprite_3__pOII(this: Integer; p_image: Integer; p_frameWidth: Integer; p_frameHeight: Integer): Integer;
+function SpriteFactory__m_createSprite_3__pOII__xImage_int_int(this: Integer; p_image: Integer; p_frameWidth: Integer; p_frameHeight: Integer): Integer;
 var
   l_image: Integer;
   l_frameWidth: Integer;

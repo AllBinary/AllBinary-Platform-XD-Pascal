@@ -107,7 +107,7 @@ begin
   end;
   Result := this;
 end;
-function BasicAI__m_processAI_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function BasicAI__m_processAI_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
 begin
@@ -129,7 +129,7 @@ begin
   l_key := p_key;
   if (l_key <> ($FFFFFFFF)) then
   begin
-    jm_add_1__hU(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(this), this, l_key));
+    jm_add_1__hU__xGameKeyEvent(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(this), this, l_key));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -168,7 +168,7 @@ end;
 function BasicAI__m_getName_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := jr_classNameOf(this);
+  Result := jm_getName_0(Object__m_getClass_0(this));
   Exit;
 end;
 function BasicAI__m_toString_0(this: Integer): Integer;

@@ -123,7 +123,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicDecimal__m_set_1__pO(this: Integer; p_bigDecimal: Integer): Integer;
+function BasicDecimal__m_set_1__pO__xBasicDecimal(this: Integer; p_bigDecimal: Integer): Integer;
 var
   l_bigDecimal: Integer;
 begin
@@ -173,7 +173,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicDecimal__m_add_1__pO(this: Integer; p_bigDecimal: Integer): Integer;
+function BasicDecimal__m_add_1__pO__xBasicDecimal(this: Integer; p_bigDecimal: Integer): Integer;
 var
   l_bigDecimal: Integer;
 begin
@@ -223,7 +223,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicDecimal__m_subtract_1__pO(this: Integer; p_bigDecimal: Integer): Integer;
+function BasicDecimal__m_subtract_1__pO__xBasicDecimal(this: Integer; p_bigDecimal: Integer): Integer;
 var
   l_bigDecimal: Integer;
 begin
@@ -273,7 +273,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicDecimal__m_multiply_1__pO(this: Integer; p_bigDecimal: Integer): Integer;
+function BasicDecimal__m_multiply_1__pO__xBasicDecimal(this: Integer; p_bigDecimal: Integer): Integer;
 var
   l_bigDecimal: Integer;
 begin
@@ -323,7 +323,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicDecimal__m_divide_1__pO(this: Integer; p_bigDecimal: Integer): Integer;
+function BasicDecimal__m_divide_1__pO__xBasicDecimal(this: Integer; p_bigDecimal: Integer): Integer;
 var
   l_bigDecimal: Integer;
 begin

@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function AnalogControllerConfigurationEventHandler__m_addListener_1__pO(this: Integer; p_analogControllerConfigurationEventListenerInterface: Integer): Integer;
+function AnalogControllerConfigurationEventHandler__m_addListener_1__pO__xAnalogControllerConfigurationEventListenerInterface(this: Integer; p_analogControllerConfigurationEventListenerInterface: Integer): Integer;
 var
   l_analogControllerConfigurationEventListenerInterface: Integer;
 begin
@@ -108,7 +108,7 @@ begin
   end;
   Result := 0;
 end;
-function AnalogControllerConfigurationEventHandler__m_removeListener_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function AnalogControllerConfigurationEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -128,21 +128,21 @@ begin
   end;
   Result := 0;
 end;
-function AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
   l_index: Integer;
-  jfirst_N67668: Boolean;
+  jfirst_N67381: Boolean;
   l_playerGameInput: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_index := jm_size_0(AnalogControllerConfigurationEventHandler__uget_list(this));
-  jfirst_N67668 := True;
+  jfirst_N67381 := True;
   while True do
   begin
-    jfirst_N67668 := False;
+    jfirst_N67381 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -190,7 +190,7 @@ begin
   end;
   Result := 0;
 end;
-function AnalogControllerConfigurationEventHandler__m_process_2__pOO(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
+function AnalogControllerConfigurationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventObject: Integer;
   l_eventListenerInterface: Integer;

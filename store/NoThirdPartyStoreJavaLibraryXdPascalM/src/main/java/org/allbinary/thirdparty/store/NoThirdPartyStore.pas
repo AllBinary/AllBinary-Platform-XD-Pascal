@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function NoThirdPartyStore__m_authorize_1__pO(this: Integer; p_clientInformationInterface: Integer): Integer;
+function NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(this: Integer; p_clientInformationInterface: Integer): Integer;
 var
   l_clientInformationInterface: Integer;
 begin

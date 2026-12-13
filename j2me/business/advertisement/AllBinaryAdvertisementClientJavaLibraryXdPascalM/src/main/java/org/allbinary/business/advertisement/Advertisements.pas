@@ -63,7 +63,7 @@ begin
   end;
   Result := this;
 end;
-function Advertisements__m_addPage_1__pO(this: Integer; p_advertisementProcessorInterface: Integer): Integer;
+function Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface(this: Integer; p_advertisementProcessorInterface: Integer): Integer;
 var
   l_advertisementProcessorInterface: Integer;
 begin
@@ -158,15 +158,15 @@ end;
 function Advertisements__m_stopAllPage_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N67521: Boolean;
+  jfirst_N67133: Boolean;
   l_advertisementProcessorInterface: Integer;
 begin
   Result := 0;
   l_index := jm_size_0(Advertisements__uget_pageList(this));
-  jfirst_N67521 := True;
+  jfirst_N67133 := True;
   while True do
   begin
-    jfirst_N67521 := False;
+    jfirst_N67133 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -190,7 +190,7 @@ begin
   end;
   Result := 0;
 end;
-function Advertisements__m_addBanner_1__pO(this: Integer; p_advertisementProcessorInterface: Integer): Integer;
+function Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface(this: Integer; p_advertisementProcessorInterface: Integer): Integer;
 var
   l_advertisementProcessorInterface: Integer;
 begin
@@ -210,15 +210,15 @@ end;
 function Advertisements__m_startAll_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N67835: Boolean;
+  jfirst_N67447: Boolean;
   l_advertisementProcessorInterface: Integer;
 begin
   Result := 0;
   l_index := jm_size_0(Advertisements__uget_bannerList(this));
-  jfirst_N67835 := True;
+  jfirst_N67447 := True;
   while True do
   begin
-    jfirst_N67835 := False;
+    jfirst_N67447 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -245,15 +245,15 @@ end;
 function Advertisements__m_stopAllBanner_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N68024: Boolean;
+  jfirst_N67636: Boolean;
   l_advertisementProcessorInterface: Integer;
 begin
   Result := 0;
   l_index := jm_size_0(Advertisements__uget_bannerList(this));
-  jfirst_N68024 := True;
+  jfirst_N67636 := True;
   while True do
   begin
-    jfirst_N68024 := False;
+    jfirst_N67636 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

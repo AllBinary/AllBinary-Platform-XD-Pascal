@@ -58,7 +58,7 @@ begin
   end;
   Result := this;
 end;
-function Intermission__m_setListener_1__pO(this: Integer; p_enableListener: Integer): Integer;
+function Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface(this: Integer; p_enableListener: Integer): Integer;
 var
   l_enableListener: Integer;
 begin

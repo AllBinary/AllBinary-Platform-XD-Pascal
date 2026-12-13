@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function NullRecordComparator__m_compare_2__pAA(this: Integer; p_rec1: Integer; p_rec2: Integer): Integer;
+function NullRecordComparator__m_compare_2__pAA__xbyteA_byteA(this: Integer; p_rec1: Integer; p_rec2: Integer): Integer;
 var
   l_rec1: Integer;
   l_rec2: Integer;

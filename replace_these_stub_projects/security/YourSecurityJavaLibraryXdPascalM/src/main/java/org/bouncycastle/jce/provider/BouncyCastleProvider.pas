@@ -75,7 +75,7 @@ begin
   end;
   Result := this;
 end;
-function BouncyCastleProvider__m_setParameter_2__pSO(this: Integer; p_parameterName: Integer; p_parameter: Integer): Integer;
+function BouncyCastleProvider__m_setParameter_2__pSO__xString_Any(this: Integer; p_parameterName: Integer; p_parameter: Integer): Integer;
 var
   l_parameterName: Integer;
   l_parameter: Integer;

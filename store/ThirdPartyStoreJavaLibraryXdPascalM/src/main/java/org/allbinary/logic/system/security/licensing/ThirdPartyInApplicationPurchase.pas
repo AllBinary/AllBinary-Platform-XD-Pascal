@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function ThirdPartyInApplicationPurchase__m_isPurchased_1__pO(this: Integer; p_lockableFeature: Integer): Integer;
+function ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature(this: Integer; p_lockableFeature: Integer): Integer;
 var
   l_lockableFeature: Integer;
 begin
@@ -53,7 +53,7 @@ begin
   Result := 0;
   Exit;
 end;
-function ThirdPartyInApplicationPurchase__m_onCreate_2__pOO(this: Integer; p_anyType: Integer; p_stateObject: Integer): Integer;
+function ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any(this: Integer; p_anyType: Integer; p_stateObject: Integer): Integer;
 var
   l_anyType: Integer;
   l_stateObject: Integer;
@@ -73,7 +73,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO(this: Integer; p_requestCode: Integer; p_resultCode: Integer; p_dataObject: Integer): Integer;
+function ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any(this: Integer; p_requestCode: Integer; p_resultCode: Integer; p_dataObject: Integer): Integer;
 var
   l_requestCode: Integer;
   l_resultCode: Integer;
@@ -85,7 +85,7 @@ begin
   l_dataObject := p_dataObject;
   Result := 0;
 end;
-function ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO(this: Integer; p_anyType: Integer): Integer;
+function ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -98,7 +98,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO(this: Integer; p_lockableFeature: Integer): Integer;
+function ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature(this: Integer; p_lockableFeature: Integer): Integer;
 var
   l_lockableFeature: Integer;
 begin
@@ -111,7 +111,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function ThirdPartyInApplicationPurchase__m_add_1__pO(this: Integer; p_lockableFeature: Integer): Integer;
+function ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature(this: Integer; p_lockableFeature: Integer): Integer;
 var
   l_lockableFeature: Integer;
 begin

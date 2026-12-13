@@ -64,7 +64,7 @@ begin
   end;
   Result := this;
 end;
-function BasicInputMappingHelpPaintable__m_update_2__pOO(this: Integer; p_selectedGameKey: Integer; p_selectedInput: Integer): Integer;
+function BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this: Integer; p_selectedGameKey: Integer; p_selectedInput: Integer): Integer;
 var
   l_selectedGameKey: Integer;
   l_selectedInput: Integer;
@@ -77,7 +77,7 @@ var
   l_gameKey: Integer;
   l_list: Integer;
   l_index: Integer;
-  jfirst_N69665: Boolean;
+  jfirst_N70015: Boolean;
 begin
   Result := 0;
   l_selectedGameKey := p_selectedGameKey;
@@ -106,14 +106,14 @@ begin
   l_gameKey := 0;
   l_list := 0;
   l_index := 0;
-  jfirst_N69665 := True;
+  jfirst_N70015 := True;
   while True do
   begin
-    if (not jfirst_N69665) then
+    if (not jfirst_N70015) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69665 := False;
+    jfirst_N70015 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -138,7 +138,7 @@ begin
     begin
       Break;
     end;
-    jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list)))));
+    jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jm_get_1__hO__xBasicArrayList(this, l_list))));
     if (jexc <> 0) then
     begin
       Break;
@@ -149,7 +149,7 @@ begin
     Result := 0;
     Exit;
   end;
-  HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo);
+  HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -157,7 +157,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicInputMappingHelpPaintable__m_get_1__pO(this: Integer; p_keyList: Integer): Integer;
+function BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this: Integer; p_keyList: Integer): Integer;
 var
   l_keyList: Integer;
   l_commonSeps: Integer;
@@ -166,7 +166,7 @@ var
   l_key: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70340: Boolean;
+  jfirst_N70690: Boolean;
 begin
   Result := 0;
   l_keyList := p_keyList;
@@ -191,14 +191,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70340 := True;
+  jfirst_N70690 := True;
   while True do
   begin
-    if (not jfirst_N70340) then
+    if (not jfirst_N70690) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70340 := False;
+    jfirst_N70690 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

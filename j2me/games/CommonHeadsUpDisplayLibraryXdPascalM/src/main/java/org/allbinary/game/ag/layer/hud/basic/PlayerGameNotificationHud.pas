@@ -158,7 +158,7 @@ begin
   end;
   Result := this;
 end;
-function PlayerGameNotificationHud__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -256,7 +256,7 @@ begin
   Result := PlayerGameNotificationHud__uget_point(this);
   Exit;
 end;
-function PlayerGameNotificationHud__m_add_4__pSOOO(this: Integer; p_string: Integer; p_seconds: Integer; p_basicColor: Integer; p_permanent: Integer): Integer;
+function PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(this: Integer; p_string: Integer; p_seconds: Integer; p_basicColor: Integer; p_permanent: Integer): Integer;
 var
   l_string: Integer;
   l_seconds: Integer;
@@ -504,7 +504,7 @@ begin
   end;
   Result := 0;
 end;
-function PlayerGameNotificationHud__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function PlayerGameNotificationHud__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

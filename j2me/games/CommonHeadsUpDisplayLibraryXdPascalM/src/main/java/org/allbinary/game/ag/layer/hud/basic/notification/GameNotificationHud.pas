@@ -82,7 +82,7 @@ begin
   end;
   Result := this;
 end;
-function GameNotificationHud__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -96,7 +96,7 @@ begin
   end;
   Result := 0;
 end;
-function GameNotificationHud__m_onGameNotificationEvent_1__pO(this: Integer; p_gameNotificationEvent: Integer): Integer;
+function GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent(this: Integer; p_gameNotificationEvent: Integer): Integer;
 var
   l_gameNotificationEvent: Integer;
 begin
@@ -112,7 +112,7 @@ begin
       Exit;
     end;
   end;
-  jm_add_4__hSUUU(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent));
+  jm_add_4__hSUUU__xString_Integer_BasicColor_Boolean(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -120,7 +120,7 @@ begin
   end;
   Result := 0;
 end;
-function GameNotificationHud__m_add_4__pSOOO(this: Integer; p_string: Integer; p_seconds: Integer; p_basicColor: Integer; p_permanent: Integer): Integer;
+function GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(this: Integer; p_string: Integer; p_seconds: Integer; p_basicColor: Integer; p_permanent: Integer): Integer;
 var
   l_string: Integer;
   l_seconds: Integer;
@@ -139,7 +139,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function GameNotificationHud__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function GameNotificationHud__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

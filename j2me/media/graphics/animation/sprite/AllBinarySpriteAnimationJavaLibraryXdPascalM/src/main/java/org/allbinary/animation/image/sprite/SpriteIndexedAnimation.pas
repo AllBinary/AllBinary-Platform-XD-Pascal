@@ -73,23 +73,23 @@ begin
   Result := jm_getSize_0(this);
   Exit;
 end;
-function SpriteIndexedAnimation__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
   l_index: Integer;
-  jfirst_N73762: Boolean;
+  jfirst_N71597: Boolean;
 begin
   Result := 0;
   l_basicColor := p_basicColor;
   l_index := 0;
-  jfirst_N73762 := True;
+  jfirst_N71597 := True;
   while True do
   begin
-    if (not jfirst_N73762) then
+    if (not jfirst_N71597) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73762 := False;
+    jfirst_N71597 := False;
     if (not (l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))) then
     begin
       Break;
@@ -126,7 +126,7 @@ begin
   end;
   Result := 0;
 end;
-function SpriteIndexedAnimation__m_paintFrame_4__pOIII(this: Integer; p_graphics: Integer; p_frame: Integer; p_x: Integer; p_y: Integer): Integer;
+function SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(this: Integer; p_graphics: Integer; p_frame: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_frame: Integer;
@@ -158,7 +158,7 @@ begin
   end;
   Result := 0;
 end;
-function SpriteIndexedAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -182,7 +182,7 @@ begin
   end;
   Result := 0;
 end;
-function SpriteIndexedAnimation__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function SpriteIndexedAnimation__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -265,7 +265,7 @@ begin
   Result := jm_getSize_0(this);
   Exit;
 end;
-function SpriteIndexedAnimation__m_setSequence_1__pA(this: Integer; p_sequence: Integer): Integer;
+function SpriteIndexedAnimation__m_setSequence_1__pA__xintA(this: Integer; p_sequence: Integer): Integer;
 var
   l_sequence: Integer;
 begin

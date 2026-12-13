@@ -22,7 +22,7 @@ function GPointCircularPool__init_1(this: Integer; p_size: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N66444: Boolean;
+  jfirst_N66086: Boolean;
 begin
   Result := 0;
   l_size := p_size;
@@ -46,14 +46,14 @@ begin
     Exit;
   end;
   l_index := (l_size - 1);
-  jfirst_N66444 := True;
+  jfirst_N66086 := True;
   while True do
   begin
-    if (not jfirst_N66444) then
+    if (not jfirst_N66086) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N66444 := False;
+    jfirst_N66086 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

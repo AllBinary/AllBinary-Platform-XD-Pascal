@@ -109,7 +109,7 @@ begin
   Result := RelativeRelationship__uget_typesAllowedList(this);
   Exit;
 end;
-function RelativeRelationship__m_setTypesAllowedList_1__pO(this: Integer; p_typesAllowedList: Integer): Integer;
+function RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList(this: Integer; p_typesAllowedList: Integer): Integer;
 var
   l_typesAllowedList: Integer;
 begin

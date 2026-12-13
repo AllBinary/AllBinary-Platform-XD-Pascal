@@ -87,7 +87,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+  SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -151,7 +151,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  SelectionHudPaintable__m_paint_1__hO(this, l_graphics);
+  SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

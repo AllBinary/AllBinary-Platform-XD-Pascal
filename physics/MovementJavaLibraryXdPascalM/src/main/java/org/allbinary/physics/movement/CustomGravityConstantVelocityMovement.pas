@@ -58,7 +58,7 @@ begin
   end;
   Result := this;
 end;
-function CustomGravityConstantVelocityMovement__m_process_1__pO(this: Integer; p_layer: Integer): Integer;
+function CustomGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this: Integer; p_layer: Integer): Integer;
 var
   l_layer: Integer;
   l_velocityProperties: Integer;

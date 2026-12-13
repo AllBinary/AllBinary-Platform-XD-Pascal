@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function HealLayer__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function HealLayer__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -53,7 +53,7 @@ begin
   l_graphics := p_graphics;
   Result := 0;
 end;
-function HealLayer__m_visit_1__pO(this: Integer; p_healthInterface: Integer): Integer;
+function HealLayer__m_visit_1__pO__xHealthInterface(this: Integer; p_healthInterface: Integer): Integer;
 var
   l_healthInterface: Integer;
 begin

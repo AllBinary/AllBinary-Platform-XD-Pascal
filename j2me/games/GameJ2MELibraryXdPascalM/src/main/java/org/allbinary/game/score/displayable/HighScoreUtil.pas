@@ -105,7 +105,7 @@ begin
   end;
   Result := this;
 end;
-function HighScoreUtil__m_setHighScoresArray_1__pA(this: Integer; p_highScoresArray: Integer): Integer;
+function HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA(this: Integer; p_highScoresArray: Integer): Integer;
 var
   l_highScoresArray: Integer;
 begin
@@ -147,7 +147,7 @@ var
   l_highScores: Integer;
   l_highScoresAsString: Integer;
   l_index: Integer;
-  jfirst_N80081: Boolean;
+  jfirst_N87094: Boolean;
 begin
   Result := 0;
   jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(this)))), this, jr_str(jls_8190d211cf39cdd4));
@@ -177,14 +177,14 @@ begin
   l_highScores := 0;
   l_highScoresAsString := 0;
   l_index := 0;
-  jfirst_N80081 := True;
+  jfirst_N87094 := True;
   while True do
   begin
-    if (not jfirst_N80081) then
+    if (not jfirst_N87094) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80081 := False;
+    jfirst_N87094 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -223,7 +223,7 @@ begin
   end;
   Result := 0;
 end;
-function HighScoreUtil__m_submit_1__pO(this: Integer; p_myCanvas: Integer): Integer;
+function HighScoreUtil__m_submit_1__pO__xMyCanvas(this: Integer; p_myCanvas: Integer): Integer;
 var
   l_myCanvas: Integer;
   l_commandListener: Integer;

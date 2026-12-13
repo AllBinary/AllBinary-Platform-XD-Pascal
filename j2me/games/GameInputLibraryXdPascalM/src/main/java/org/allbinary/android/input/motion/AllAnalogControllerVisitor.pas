@@ -44,14 +44,14 @@ begin
   end;
   Result := this;
 end;
-function AllAnalogControllerVisitor__m_process_2__pOO(this: Integer; p_allbinaryLayerManager: Integer; p_analogLocationInputProcessor: Integer): Integer;
+function AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(this: Integer; p_allbinaryLayerManager: Integer; p_analogLocationInputProcessor: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_analogLocationInputProcessor: Integer;
   l_analogLocationInputList: Integer;
   l_analogLocationInput: Integer;
   l_index: Integer;
-  jfirst_N68345: Boolean;
+  jfirst_N67777: Boolean;
 begin
   Result := 0;
   l_allbinaryLayerManager := p_allbinaryLayerManager;
@@ -64,14 +64,14 @@ begin
   end;
   l_analogLocationInput := 0;
   l_index := (jm_size_0(l_analogLocationInputList) - 1);
-  jfirst_N68345 := True;
+  jfirst_N67777 := True;
   while True do
   begin
-    if (not jfirst_N68345) then
+    if (not jfirst_N67777) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N68345 := False;
+    jfirst_N67777 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

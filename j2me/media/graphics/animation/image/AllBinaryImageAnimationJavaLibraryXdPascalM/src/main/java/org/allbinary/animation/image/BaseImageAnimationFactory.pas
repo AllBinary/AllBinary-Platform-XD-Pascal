@@ -125,7 +125,7 @@ begin
   Result := BaseImageAnimationFactory__uget_sequenceArray(this);
   Exit;
 end;
-function BaseImageAnimationFactory__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+function BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: Integer; p_scaleProperties: Integer): Integer;
 var
   l_scaleProperties: Integer;
 begin

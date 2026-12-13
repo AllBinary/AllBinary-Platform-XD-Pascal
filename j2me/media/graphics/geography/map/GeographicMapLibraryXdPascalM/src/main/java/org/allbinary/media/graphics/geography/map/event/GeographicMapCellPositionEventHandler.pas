@@ -80,9 +80,9 @@ var
 begin
   Result := 0;
   l_miniMapLayer := p_miniMapLayer;
-  if (jm_contains_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer) = 0) then
+  if (jm_contains_1__hO__xMiniMapLayer(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer) = 0) then
   begin
-    jm_add_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer);
+    jm_add_1__hO__xMiniMapLayer(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -114,13 +114,13 @@ var
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
-  jm_remove_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_eventListenerInterface);
+  jm_remove_1__hO__xEventListenerInterface(GeographicMapCellPositionEventHandler__uget_list(this), l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+  BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -155,7 +155,7 @@ begin
       begin
         Break;
       end;
-      jm_onGeographicMapCellPositionEvent_1__hO(l_miniMapLayer, l_eventObject);
+      jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_miniMapLayer, l_eventObject);
       if (jexc <> 0) then
       begin
         Break;
@@ -182,7 +182,7 @@ begin
     Result := 0;
     Exit;
   end;
-  BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+  BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -223,7 +223,7 @@ begin
       begin
         Break;
       end;
-      jm_onRemoveGeographicMapCellPositionEvent_1__hO(l_miniMapLayer, l_eventObject);
+      jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_miniMapLayer, l_eventObject);
       if (jexc <> 0) then
       begin
         Break;
@@ -279,7 +279,7 @@ begin
         Break;
       end;
       l_geographicMapCellPositionEventListenerInterface := (l_eventListenerInterface);
-      jm_onRemoveGeographicMapCellPositionEvent_1__hO(l_geographicMapCellPositionEventListenerInterface, l_eventObject);
+      jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_geographicMapCellPositionEventListenerInterface, l_eventObject);
       if (jexc <> 0) then
       begin
         Break;
@@ -318,7 +318,7 @@ begin
   l_eventObject := p_eventObject;
   l_eventListenerInterface := p_eventListenerInterface;
   l_geographicMapCellPositionEventListenerInterface := (l_eventListenerInterface);
-  jm_onGeographicMapCellPositionEvent_1__hO(l_geographicMapCellPositionEventListenerInterface, l_eventObject);
+  jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_geographicMapCellPositionEventListenerInterface, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;

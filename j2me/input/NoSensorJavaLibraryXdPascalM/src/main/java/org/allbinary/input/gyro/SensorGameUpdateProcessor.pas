@@ -51,7 +51,7 @@ begin
   end;
   Result := this;
 end;
-function SensorGameUpdateProcessor__m_setInputSensor_1__pO(this: Integer; p_inputSensor: Integer): Integer;
+function SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor(this: Integer; p_inputSensor: Integer): Integer;
 var
   l_inputSensor: Integer;
 begin
@@ -66,7 +66,7 @@ begin
   Result := SensorGameUpdateProcessor__uget_inputSensor(this);
   Exit;
 end;
-function SensorGameUpdateProcessor__m_process_1__pO(this: Integer; p_anyType: Integer): Integer;
+function SensorGameUpdateProcessor__m_process_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -74,7 +74,7 @@ begin
   l_anyType := p_anyType;
   Result := 0;
 end;
-function SensorGameUpdateProcessor__m_sendNotifications_1__pO(this: Integer; p_anyType: Integer): Integer;
+function SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -100,7 +100,7 @@ end;
 function SensorGameUpdateProcessor__m_setNoSensors_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_setInputSensor_1__hU(this, NoAllBinarySensor__s_getInstance_0());
+  jm_setInputSensor_1__hU__xNoAllBinarySensor(this, NoAllBinarySensor__s_getInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;

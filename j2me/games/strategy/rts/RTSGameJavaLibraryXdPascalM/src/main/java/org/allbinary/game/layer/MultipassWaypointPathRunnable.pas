@@ -262,7 +262,7 @@ begin
         Break;
       end;
     end;
-    MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jm_getPathFindingInfo_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition));
+    MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition));
     if (jexc <> 0) then
     begin
       Break;
@@ -452,7 +452,7 @@ begin
   end;
   Result := 0;
 end;
-// jclass FirstRunnable extends WaypointPathRunnableBase
+// jclass FirstRunnable extends ARunnable
 // jfield FirstRunnable jouter multipassWaypointPathRunnable
 // jouter FirstRunnable MultipassWaypointPathRunnable
 var FirstRunnable__sinit: Integer = 0;
@@ -465,7 +465,7 @@ begin
     Exit;
   end;
   FirstRunnable__sinit := 1;
-  WaypointPathRunnableBase__clinit();
+  ARunnable__clinit();
   Result := 0;
 end;
 function FirstRunnable__initFields(this: Integer): Integer;
@@ -473,30 +473,31 @@ begin
   Result := 0;
   Result := 0;
 end;
-function MultipassWaypointPathRunnable__init_1(this: Integer; p_multipassWaypointPathRunnable: Integer): Integer;
+function FirstRunnable__init_2(this: Integer; p_jouter: Integer; p_multipassWaypointPathRunnable: Integer): Integer;
 var
   l_multipassWaypointPathRunnable: Integer;
 begin
   Result := 0;
+  FirstRunnable__uset_jouter(this, p_jouter);
   l_multipassWaypointPathRunnable := p_multipassWaypointPathRunnable;
-  WaypointPathRunnableBase__init_0(this);
+  ARunnable__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  MultipassWaypointPathRunnable__initFields(this);
-  MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
+  FirstRunnable__initFields(this);
+  FirstRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
   Result := 0;
 end;
-function MultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable: Integer): Integer;
+function FirstRunnable__new_2(p_jouter: Integer; p_multipassWaypointPathRunnable: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  MultipassWaypointPathRunnable__clinit();
-  this := jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
-  MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable);
+  FirstRunnable__clinit();
+  this := jnew(jcid_FirstRunnable, jsize_FirstRunnable);
+  FirstRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -504,10 +505,10 @@ begin
   end;
   Result := this;
 end;
-function MultipassWaypointPathRunnable__m_run_0(this: Integer): Integer;
+function FirstRunnable__m_run_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_processFirstRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this));
+  jm_processFirstRunnable_0(FirstRunnable__uget_multipassWaypointPathRunnable(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -515,7 +516,7 @@ begin
   end;
   Result := 0;
 end;
-// jclass SecondRunnable extends WaypointPathRunnableBase
+// jclass SecondRunnable extends ARunnable
 // jfield SecondRunnable jouter multipassWaypointPathRunnable
 // jouter SecondRunnable MultipassWaypointPathRunnable
 var SecondRunnable__sinit: Integer = 0;
@@ -528,7 +529,7 @@ begin
     Exit;
   end;
   SecondRunnable__sinit := 1;
-  WaypointPathRunnableBase__clinit();
+  ARunnable__clinit();
   Result := 0;
 end;
 function SecondRunnable__initFields(this: Integer): Integer;
@@ -536,30 +537,31 @@ begin
   Result := 0;
   Result := 0;
 end;
-function MultipassWaypointPathRunnable__init_1(this: Integer; p_multipassWaypointPathRunnable: Integer): Integer;
+function SecondRunnable__init_2(this: Integer; p_jouter: Integer; p_multipassWaypointPathRunnable: Integer): Integer;
 var
   l_multipassWaypointPathRunnable: Integer;
 begin
   Result := 0;
+  SecondRunnable__uset_jouter(this, p_jouter);
   l_multipassWaypointPathRunnable := p_multipassWaypointPathRunnable;
-  WaypointPathRunnableBase__init_0(this);
+  ARunnable__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  MultipassWaypointPathRunnable__initFields(this);
-  MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
+  SecondRunnable__initFields(this);
+  SecondRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
   Result := 0;
 end;
-function MultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable: Integer): Integer;
+function SecondRunnable__new_2(p_jouter: Integer; p_multipassWaypointPathRunnable: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  MultipassWaypointPathRunnable__clinit();
-  this := jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
-  MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable);
+  SecondRunnable__clinit();
+  this := jnew(jcid_SecondRunnable, jsize_SecondRunnable);
+  SecondRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -567,10 +569,10 @@ begin
   end;
   Result := this;
 end;
-function MultipassWaypointPathRunnable__m_run_0(this: Integer): Integer;
+function SecondRunnable__m_run_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_processSecondRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this));
+  jm_processSecondRunnable_0(SecondRunnable__uget_multipassWaypointPathRunnable(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -578,7 +580,7 @@ begin
   end;
   Result := 0;
 end;
-// jclass EndRunnable extends WaypointPathRunnableBase
+// jclass EndRunnable extends ARunnable
 // jfield EndRunnable jouter multipassWaypointPathRunnable
 // jouter EndRunnable MultipassWaypointPathRunnable
 var EndRunnable__sinit: Integer = 0;
@@ -591,7 +593,7 @@ begin
     Exit;
   end;
   EndRunnable__sinit := 1;
-  WaypointPathRunnableBase__clinit();
+  ARunnable__clinit();
   Result := 0;
 end;
 function EndRunnable__initFields(this: Integer): Integer;
@@ -599,30 +601,31 @@ begin
   Result := 0;
   Result := 0;
 end;
-function MultipassWaypointPathRunnable__init_1(this: Integer; p_multipassWaypointPathRunnable: Integer): Integer;
+function EndRunnable__init_2(this: Integer; p_jouter: Integer; p_multipassWaypointPathRunnable: Integer): Integer;
 var
   l_multipassWaypointPathRunnable: Integer;
 begin
   Result := 0;
+  EndRunnable__uset_jouter(this, p_jouter);
   l_multipassWaypointPathRunnable := p_multipassWaypointPathRunnable;
-  WaypointPathRunnableBase__init_0(this);
+  ARunnable__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  MultipassWaypointPathRunnable__initFields(this);
-  MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
+  EndRunnable__initFields(this);
+  EndRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
   Result := 0;
 end;
-function MultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable: Integer): Integer;
+function EndRunnable__new_2(p_jouter: Integer; p_multipassWaypointPathRunnable: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  MultipassWaypointPathRunnable__clinit();
-  this := jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
-  MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable);
+  EndRunnable__clinit();
+  this := jnew(jcid_EndRunnable, jsize_EndRunnable);
+  EndRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -630,10 +633,10 @@ begin
   end;
   Result := this;
 end;
-function MultipassWaypointPathRunnable__m_run_0(this: Integer): Integer;
+function EndRunnable__m_run_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_processEndRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this));
+  jm_processEndRunnable_0(EndRunnable__uget_multipassWaypointPathRunnable(this));
   if (jexc <> 0) then
   begin
     Result := 0;

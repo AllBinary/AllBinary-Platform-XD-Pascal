@@ -73,7 +73,7 @@ begin
   Result := CommandUriAction__sget_instance();
   Exit;
 end;
-function CommandUriAction__m_add_2__pOS(this: Integer; p_command: Integer; p_url: Integer): Integer;
+function CommandUriAction__m_add_2__pOS__xCommand_String(this: Integer; p_command: Integer; p_url: Integer): Integer;
 var
   l_command: Integer;
   l_url: Integer;
@@ -83,7 +83,7 @@ begin
   l_url := p_url;
   Result := 0;
 end;
-function CommandUriAction__m_process_1__pO(this: Integer; p_command: Integer): Integer;
+function CommandUriAction__m_process_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
   l_command: Integer;
 begin

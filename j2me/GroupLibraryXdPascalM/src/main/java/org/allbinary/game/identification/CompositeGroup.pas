@@ -73,7 +73,7 @@ begin
   end;
   Result := 0;
 end;
-function CompositeGroup__m_add_1__pO(this: Integer; p_groupInterface: Integer): Integer;
+function CompositeGroup__m_add_1__pO__xGroup(this: Integer; p_groupInterface: Integer): Integer;
 var
   l_groupInterface: Integer;
   l_commonStrings: Integer;
@@ -138,7 +138,7 @@ begin
   end;
   Result := 0;
 end;
-function CompositeGroup__m_isInGroup_1__pO(this: Integer; p_groupInterface: Integer): Integer;
+function CompositeGroup__m_isInGroup_1__pO__xGroup(this: Integer; p_groupInterface: Integer): Integer;
 var
   l_groupInterface: Integer;
 begin

@@ -84,7 +84,7 @@ begin
   end;
   Result := 0;
 end;
-function TrackingEventCircularStaticPool__m_getNextInstance_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_trackingEvent: Integer;

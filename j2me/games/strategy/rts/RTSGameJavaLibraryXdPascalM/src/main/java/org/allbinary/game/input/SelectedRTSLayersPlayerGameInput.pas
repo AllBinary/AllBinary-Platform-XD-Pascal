@@ -174,7 +174,7 @@ var
 begin
   Result := 0;
   l_rtsLayer := p_rtsLayer;
-  if (jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer) <> 0) then
+  if (jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer) <> 0) then
   begin
     Result := 1;
     Exit;
@@ -546,9 +546,9 @@ begin
   end
   else
   begin
-    if (jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer) = 0) then
+    if (jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer) = 0) then
     begin
-      jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
+      jm_add_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -600,7 +600,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_visit_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer);
+  jm_visit_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -637,7 +637,7 @@ begin
   end;
   if (l_selectedLayer <> CollidableDestroyableDamageableLayer__s_getNullInstance_0()) then
   begin
-    jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
+    jm_add_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
     if (jexc <> 0) then
     begin
       Result := 0;

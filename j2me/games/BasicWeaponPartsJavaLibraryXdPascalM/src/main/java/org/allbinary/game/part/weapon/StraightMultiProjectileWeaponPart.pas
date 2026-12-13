@@ -81,7 +81,7 @@ begin
   end;
   Result := this;
 end;
-function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this: Integer; p_allbinaryLayerManager: Integer; p_angle: Integer; p_otherAngle: Integer; p_weaponProperties: Integer; p_scoreableInterface: Integer): Integer;
+function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this: Integer; p_allbinaryLayerManager: Integer; p_angle: Integer; p_otherAngle: Integer; p_weaponProperties: Integer; p_scoreableInterface: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_angle: Integer;
@@ -101,7 +101,7 @@ var
   l_increment: Integer;
   l_next: Integer;
   l_index: Integer;
-  jfirst_N74354: Boolean;
+  jfirst_N75883: Boolean;
 begin
   Result := 0;
   l_allbinaryLayerManager := p_allbinaryLayerManager;
@@ -142,14 +142,14 @@ begin
   l_increment := jidiv(l_reducedWidth, ((StraightMultiProjectileWeaponPart__uget_total(this) - 1)));
   l_next := (0 - l_halfWidth);
   l_index := 0;
-  jfirst_N74354 := True;
+  jfirst_N75883 := True;
   while True do
   begin
-    if (not jfirst_N74354) then
+    if (not jfirst_N75883) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74354 := False;
+    jfirst_N75883 := False;
     if (not (l_index < StraightMultiProjectileWeaponPart__uget_total(this))) then
     begin
       Break;
@@ -171,7 +171,7 @@ begin
     begin
       Break;
     end;
-    jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+    jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer);
     if (jexc <> 0) then
     begin
       Break;

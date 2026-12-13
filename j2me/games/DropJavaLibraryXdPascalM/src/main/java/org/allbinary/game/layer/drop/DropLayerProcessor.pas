@@ -67,7 +67,7 @@ begin
   Result := DropLayerProcessor__sget_LAYER_PROCESSOR();
   Exit;
 end;
-function DropLayerProcessor__m_process_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_list: Integer;
@@ -75,7 +75,7 @@ var
   l_layerInterface: Integer;
   l_dropLayerInterface: Integer;
   l_index: Integer;
-  jfirst_N70131: Boolean;
+  jfirst_N72134: Boolean;
 begin
   Result := 0;
   l_allBinaryLayerManager := p_allBinaryLayerManager;
@@ -94,14 +94,14 @@ begin
   l_layerInterface := 0;
   l_dropLayerInterface := 0;
   l_index := 0;
-  jfirst_N70131 := True;
+  jfirst_N72134 := True;
   while True do
   begin
-    if (not jfirst_N70131) then
+    if (not jfirst_N72134) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70131 := False;
+    jfirst_N72134 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -117,7 +117,7 @@ begin
     begin
       Break;
     end;
-    jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface));
+    jm_append_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface);
     if (jexc <> 0) then
     begin
       Break;

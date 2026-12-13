@@ -123,7 +123,7 @@ var
   l_level: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68986: Boolean;
+  jfirst_N68961: Boolean;
   l_featureInterface: Integer;
   l_isLoadingLevel: Integer;
   l_isFeature: Integer;
@@ -140,14 +140,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68986 := True;
+  jfirst_N68961 := True;
   while True do
   begin
-    if (not jfirst_N68986) then
+    if (not jfirst_N68961) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68986 := False;
+    jfirst_N68961 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -310,7 +310,7 @@ begin
   end;
   Result := 0;
 end;
-function FeaturedResourceFactory__m_add_1__pO(this: Integer; p_featureInterface: Integer): Integer;
+function FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface(this: Integer; p_featureInterface: Integer): Integer;
 var
   l_featureInterface: Integer;
 begin

@@ -70,7 +70,7 @@ begin
   end;
   Result := 0;
 end;
-function NullAllBinaryGameCanvas__m_addCommand_1__pO(this: Integer; p_cmd: Integer): Integer;
+function NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand(this: Integer; p_cmd: Integer): Integer;
 var
   l_cmd: Integer;
 begin
@@ -106,7 +106,7 @@ begin
   end;
   Result := 0;
 end;
-function NullAllBinaryGameCanvas__m_removeCommand_1__pO(this: Integer; p_cmd: Integer): Integer;
+function NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand(this: Integer; p_cmd: Integer): Integer;
 var
   l_cmd: Integer;
 begin
@@ -120,7 +120,7 @@ begin
   end;
   Result := 0;
 end;
-function NullAllBinaryGameCanvas__m_setCommandListener_1__pO(this: Integer; p_l: Integer): Integer;
+function NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener(this: Integer; p_l: Integer): Integer;
 var
   l_l: Integer;
 begin

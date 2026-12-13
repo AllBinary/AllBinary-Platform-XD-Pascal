@@ -71,7 +71,7 @@ begin
   end;
   Result := this;
 end;
-function GameInput__m_add_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function GameInput__m_add_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin
@@ -102,7 +102,7 @@ begin
   end;
   Result := 0;
 end;
-function GameInput__m_addForRemoval_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function GameInput__m_addForRemoval_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin
@@ -116,7 +116,7 @@ begin
   end;
   Result := 0;
 end;
-function GameInput__m_isForRemoval_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function GameInput__m_isForRemoval_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin
@@ -141,16 +141,16 @@ var
   l_list: Integer;
   l_gameKeyEvent: Integer;
   l_index: Integer;
-  jfirst_N69046: Boolean;
+  jfirst_N67890: Boolean;
 begin
   Result := 0;
   l_list := GameInput__uget_gameKeyEventList(this);
   l_gameKeyEvent := 0;
   l_index := jm_size_0(l_list);
-  jfirst_N69046 := True;
+  jfirst_N67890 := True;
   while True do
   begin
-    jfirst_N69046 := False;
+    jfirst_N67890 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -183,10 +183,10 @@ var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69389: Boolean;
+  jfirst_N68233: Boolean;
   l_anyType: Integer;
   l_index2: Integer;
-  jfirst_N69452: Boolean;
+  jfirst_N68296: Boolean;
 begin
   Result := 0;
   l_removeList := GameInput__uget_removalGameKeyEventList(this);
@@ -198,14 +198,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69389 := True;
+  jfirst_N68233 := True;
   while True do
   begin
-    if (not jfirst_N69389) then
+    if (not jfirst_N68233) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69389 := False;
+    jfirst_N68233 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -216,10 +216,10 @@ begin
       Break;
     end;
     l_index2 := jm_size_0(l_list);
-    jfirst_N69452 := True;
+    jfirst_N68296 := True;
     while True do
     begin
-      jfirst_N69452 := False;
+      jfirst_N68296 := False;
       l_index2 := l_index2 - 1;
       if (not (l_index2 >= 0)) then
       begin

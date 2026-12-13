@@ -219,7 +219,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem));
+  jm_put_2__hSU__xString_String(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -270,16 +270,16 @@ begin
   end;
   Result := 0;
 end;
-function ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: Integer; p_list: Integer): Integer;
+function ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_size: Integer;
   l_currentSize: Integer;
   l_index: Integer;
-  jfirst_N89900: Boolean;
+  jfirst_N91239: Boolean;
   l_newServerName: Integer;
   l_index2: Integer;
-  jfirst_N89982: Boolean;
+  jfirst_N91321: Boolean;
   l_nextOldServerName: Integer;
 begin
   Result := 0;
@@ -302,14 +302,14 @@ begin
     Exit;
   end;
   l_index := l_size;
-  jfirst_N89900 := True;
+  jfirst_N91239 := True;
   while True do
   begin
-    if (not jfirst_N89900) then
+    if (not jfirst_N91239) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N89900 := False;
+    jfirst_N91239 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -320,14 +320,14 @@ begin
       Break;
     end;
     l_index2 := l_currentSize;
-    jfirst_N89982 := True;
+    jfirst_N91321 := True;
     while True do
     begin
-      if (not jfirst_N89982) then
+      if (not jfirst_N91321) then
       begin
         l_index2 := (l_index2 - 1);
       end;
-      jfirst_N89982 := False;
+      jfirst_N91321 := False;
       if (not (l_index2 >= 0)) then
       begin
         Break;
@@ -371,7 +371,7 @@ begin
   Result := ClientInformation__uget_hardSale(this);
   Exit;
 end;
-function ClientInformation__m_setOperatingSystemInterface_1__pO(this: Integer; p_operatingSystemInterface: Integer): Integer;
+function ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem(this: Integer; p_operatingSystemInterface: Integer): Integer;
 var
   l_operatingSystemInterface: Integer;
 begin
@@ -389,7 +389,7 @@ begin
   ClientInformation__uset_licenseId(this, l_licenseId);
   Result := 0;
 end;
-function ClientInformation__m_setLicenseServers_1__pO(this: Integer; p_licenseServers: Integer): Integer;
+function ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList(this: Integer; p_licenseServers: Integer): Integer;
 var
   l_licenseServers: Integer;
 begin

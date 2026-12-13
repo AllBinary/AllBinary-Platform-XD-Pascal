@@ -80,7 +80,7 @@ begin
   end;
   Result := 0;
 end;
-function GameScrollMenuPaintable__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -88,7 +88,7 @@ begin
   l_eventObject := p_eventObject;
   Result := 0;
 end;
-function GameScrollMenuPaintable__m_setColor_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
   l_mainGameDemoStatePaintable: Integer;
@@ -97,7 +97,7 @@ var
   l_item: Integer;
   l_stringComponent: Integer;
   l_index: Integer;
-  jfirst_N74560: Boolean;
+  jfirst_N77439: Boolean;
 begin
   Result := 0;
   l_basicColor := p_basicColor;
@@ -134,14 +134,14 @@ begin
   l_item := 0;
   l_stringComponent := 0;
   l_index := (jm_size_0(l_scrollSelectionForm) - 1);
-  jfirst_N74560 := True;
+  jfirst_N77439 := True;
   while True do
   begin
-    if (not jfirst_N74560) then
+    if (not jfirst_N77439) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N74560 := False;
+    jfirst_N77439 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

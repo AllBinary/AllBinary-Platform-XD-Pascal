@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function PCGameInputMapping__m_init_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
 begin
@@ -104,7 +104,7 @@ begin
   end;
   Result := 0;
 end;
-function PCGameInputMapping__m_isDelete_1__pO(this: Integer; p_input: Integer): Integer;
+function PCGameInputMapping__m_isDelete_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -122,7 +122,7 @@ begin
   end;
   Result := 0;
 end;
-function PCGameInputMapping__m_isSystemInput_1__pO(this: Integer; p_input: Integer): Integer;
+function PCGameInputMapping__m_isSystemInput_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin

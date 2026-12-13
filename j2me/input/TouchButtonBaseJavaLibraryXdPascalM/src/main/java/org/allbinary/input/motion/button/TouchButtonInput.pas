@@ -88,7 +88,7 @@ begin
   end;
   Result := this;
 end;
-function TouchButtonInput__m_update_1__pO(this: Integer; p_inputToGameKeyMapping: Integer): Integer;
+function TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping(this: Integer; p_inputToGameKeyMapping: Integer): Integer;
 var
   l_inputToGameKeyMapping: Integer;
   l_gameKey: Integer;

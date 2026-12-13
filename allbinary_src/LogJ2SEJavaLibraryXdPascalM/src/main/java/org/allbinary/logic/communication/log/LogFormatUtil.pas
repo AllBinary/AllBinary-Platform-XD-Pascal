@@ -146,7 +146,7 @@ begin
   end;
   Result := this;
 end;
-function LogFormatUtil__m_get_4__pSSSO(this: Integer; p_className: Integer; p_functionName: Integer; p_specialMessage: Integer; p_exception: Integer): Integer;
+function LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(this: Integer; p_className: Integer; p_functionName: Integer; p_specialMessage: Integer; p_exception: Integer): Integer;
 var
   l_className: Integer;
   l_functionName: Integer;
@@ -165,7 +165,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)));
+  jm_append_1__hO(l_stringBuffer, jm_getO_1__hO__xAny(this, l_exception));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -284,7 +284,7 @@ begin
   Result := l_stringBuffer;
   Exit;
 end;
-function LogFormatUtil__m_getO_1__pO(this: Integer; p_exception: Integer): Integer;
+function LogFormatUtil__m_getO_1__pO__xAny(this: Integer; p_exception: Integer): Integer;
 var
   l_exception: Integer;
   l_stringBuffer: Integer;

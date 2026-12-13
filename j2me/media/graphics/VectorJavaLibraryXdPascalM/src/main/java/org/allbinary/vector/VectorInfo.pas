@@ -95,7 +95,7 @@ begin
   Result := VectorInfo__uget_points(this);
   Exit;
 end;
-function VectorInfo__m_setPoints_1__pA(this: Integer; p_points: Integer): Integer;
+function VectorInfo__m_setPoints_1__pA__xintAA(this: Integer; p_points: Integer): Integer;
 var
   l_points: Integer;
 begin

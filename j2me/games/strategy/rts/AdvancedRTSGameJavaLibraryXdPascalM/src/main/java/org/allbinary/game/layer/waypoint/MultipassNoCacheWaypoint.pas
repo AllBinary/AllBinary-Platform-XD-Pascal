@@ -64,7 +64,7 @@ var
 begin
   Result := 0;
   l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-  WaypointBase__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+  WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -93,7 +93,7 @@ begin
   Result := 0;
   l_geographicMapCellPosition := p_geographicMapCellPosition;
   l_startGeographicMapCellPosition := l_geographicMapCellPosition;
-  l_endGeographicMapCellPosition := jm_getEndGeographicMapCellPosition_1__hO(this, l_startGeographicMapCellPosition);
+  l_endGeographicMapCellPosition := jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(this, l_startGeographicMapCellPosition);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -207,7 +207,7 @@ begin
     begin
       Break;
     end;
-    l_list := jm_createN_4__hOOIO(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2, l_multipassState);
+    l_list := jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2, l_multipassState);
     if (jexc <> 0) then
     begin
       Break;
@@ -270,7 +270,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_endGeographicMapCellPosition := jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_endList);
+  l_endGeographicMapCellPosition := jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_endList);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -380,7 +380,7 @@ begin
       end;
       if (jm_isDestroyed_0(l_rtsLayer) <> 0) then
       begin
-        jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer);
+        jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer);
         if (jexc <> 0) then
         begin
           Break;
@@ -393,7 +393,7 @@ begin
         begin
           Break;
         end;
-        jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer);
+        jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(l_unitWaypointBehavior, 0, l_rtsLayer);
         if (jexc <> 0) then
         begin
           Break;

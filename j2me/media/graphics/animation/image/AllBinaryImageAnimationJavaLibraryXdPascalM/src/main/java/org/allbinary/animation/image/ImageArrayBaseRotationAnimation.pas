@@ -55,7 +55,7 @@ begin
   end;
   ImageArrayBaseRotationAnimation__initFields(this);
   ImageArrayBaseRotationAnimation__uset_originalImageArray(this, l_originalImageArray);
-  jm_setImageArray_1__hU(this, jm_getImageArray_1__hA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray));
+  jm_setImageArray_1__hU__xImageA(this, jm_getImageArray_1__hA__xImageA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -221,7 +221,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageArrayBaseRotationAnimation__m_setSequence_1__pA(this: Integer; p_sequence: Integer): Integer;
+function ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA(this: Integer; p_sequence: Integer): Integer;
 var
   l_sequence: Integer;
 begin
@@ -235,7 +235,7 @@ begin
   Result := PrimitiveIntUtil__s_getArrayInstance_0();
   Exit;
 end;
-function ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(this: Integer; p_imageArray: Integer): Integer;
+function ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA(this: Integer; p_imageArray: Integer): Integer;
 var
   l_imageArray: Integer;
 begin
@@ -251,7 +251,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageArrayBaseRotationAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -274,9 +274,9 @@ var
   l_disposalUtil: Integer;
   l_size2: Integer;
   l_index: Integer;
-  jfirst_N75155: Boolean;
+  jfirst_N73138: Boolean;
   l_size: Integer;
-  jfirst_N75324: Boolean;
+  jfirst_N73307: Boolean;
 begin
   Result := 0;
   l_disposalUtil := DisposalUtil__s_getInstance_0();
@@ -287,14 +287,14 @@ begin
   end;
   l_size2 := jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this));
   l_index := 0;
-  jfirst_N75155 := True;
+  jfirst_N73138 := True;
   while True do
   begin
-    if (not jfirst_N75155) then
+    if (not jfirst_N73138) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75155 := False;
+    jfirst_N73138 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;
@@ -312,14 +312,14 @@ begin
   end;
   l_size := jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this));
   l_index := 0;
-  jfirst_N75324 := True;
+  jfirst_N73307 := True;
   while True do
   begin
-    if (not jfirst_N75324) then
+    if (not jfirst_N73307) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75324 := False;
+    jfirst_N73307 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -348,9 +348,9 @@ var
   l_disposalUtil: Integer;
   l_size2: Integer;
   l_index: Integer;
-  jfirst_N75613: Boolean;
+  jfirst_N73596: Boolean;
   l_size: Integer;
-  jfirst_N75782: Boolean;
+  jfirst_N73765: Boolean;
 begin
   Result := 0;
   l_disposalUtil := DisposalUtil__s_getInstance_0();
@@ -361,14 +361,14 @@ begin
   end;
   l_size2 := jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this));
   l_index := 0;
-  jfirst_N75613 := True;
+  jfirst_N73596 := True;
   while True do
   begin
-    if (not jfirst_N75613) then
+    if (not jfirst_N73596) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75613 := False;
+    jfirst_N73596 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;
@@ -386,14 +386,14 @@ begin
   end;
   l_size := jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this));
   l_index := 0;
-  jfirst_N75782 := True;
+  jfirst_N73765 := True;
   while True do
   begin
-    if (not jfirst_N75782) then
+    if (not jfirst_N73765) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75782 := False;
+    jfirst_N73765 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

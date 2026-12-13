@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function Collision2DProcessor__m_isCollision_2__pOO(this: Integer; p_myLayer: Integer; p_myLayer2: Integer): Integer;
+function Collision2DProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(this: Integer; p_myLayer: Integer; p_myLayer2: Integer): Integer;
 var
   l_myLayer: Integer;
   l_myLayer2: Integer;

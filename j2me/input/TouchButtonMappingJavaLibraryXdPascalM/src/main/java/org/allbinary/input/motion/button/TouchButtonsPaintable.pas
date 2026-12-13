@@ -68,14 +68,14 @@ begin
   end;
   Result := this;
 end;
-function TouchButtonsPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function TouchButtonsPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_list: Integer;
   l_touchButton: Integer;
   l_index: Integer;
-  jfirst_N68955: Boolean;
-  jfirst_N69114: Boolean;
+  jfirst_N68530: Boolean;
+  jfirst_N68689: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -93,10 +93,10 @@ begin
   end;
   l_touchButton := 0;
   l_index := jm_size_0(l_list);
-  jfirst_N68955 := True;
+  jfirst_N68530 := True;
   while True do
   begin
-    jfirst_N68955 := False;
+    jfirst_N68530 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -119,10 +119,10 @@ begin
     Exit;
   end;
   l_index := jm_size_0(l_list);
-  jfirst_N69114 := True;
+  jfirst_N68689 := True;
   while True do
   begin
-    jfirst_N69114 := False;
+    jfirst_N68689 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

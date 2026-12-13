@@ -70,7 +70,7 @@ begin
   end;
   Result := this;
 end;
-function VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this: Integer; p_animationInterface: Integer): Integer;
+function VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this: Integer; p_animationInterface: Integer): Integer;
 var
   l_animationInterface: Integer;
   l_vectorRotationAnimationInterface: Integer;
@@ -102,7 +102,7 @@ begin
   Result := VectorRotationAnimation__new_3(l_points, jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(VectorExplosionAnimationFactory__uget_animationBehaviorFactory(this)));
   Exit;
 end;
-function VectorExplosionAnimationFactory__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin

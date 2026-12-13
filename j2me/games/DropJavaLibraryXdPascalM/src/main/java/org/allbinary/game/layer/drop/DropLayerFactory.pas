@@ -103,7 +103,7 @@ begin
   Result := jm_getRandom_1__hO(DropLayerFactory__uget_basicArrayListUtil(this), DropLayerFactory__uget_list(this));
   Exit;
 end;
-function DropLayerFactory__m_add_1__pO(this: Integer; p_layerInterfaceFactoryInterface: Integer): Integer;
+function DropLayerFactory__m_add_1__pO__xPickedUpLayerInterfaceFactoryInterface(this: Integer; p_layerInterfaceFactoryInterface: Integer): Integer;
 var
   l_layerInterfaceFactoryInterface: Integer;
 begin

@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function DestroyEventCircularStaticPool__m_init_1__pO(this: Integer; p_combatGameCanvas: Integer): Integer;
+function DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas(this: Integer; p_combatGameCanvas: Integer): Integer;
 var
   l_combatGameCanvas: Integer;
 begin
@@ -88,7 +88,7 @@ begin
   end;
   Result := 0;
 end;
-function DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_destroyedEvent: Integer;

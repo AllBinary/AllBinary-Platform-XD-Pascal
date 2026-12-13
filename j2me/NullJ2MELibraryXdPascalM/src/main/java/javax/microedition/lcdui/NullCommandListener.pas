@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function NullCommandListener__m_commandAction_2__pOO(this: Integer; p_c: Integer; p_d: Integer): Integer;
+function NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable(this: Integer; p_c: Integer; p_d: Integer): Integer;
 var
   l_c: Integer;
   l_d: Integer;

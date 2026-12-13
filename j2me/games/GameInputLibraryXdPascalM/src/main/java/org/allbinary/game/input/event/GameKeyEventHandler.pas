@@ -120,7 +120,7 @@ begin
   end;
   Result := 0;
 end;
-function GameKeyEventHandler__m_addListenerForPlayer_2__pOI(this: Integer; p_eventListenerInterface: Integer; p_playerInputId: Integer): Integer;
+function GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int(this: Integer; p_eventListenerInterface: Integer; p_playerInputId: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
   l_playerInputId: Integer;
@@ -154,7 +154,7 @@ begin
   end;
   Result := 0;
 end;
-function GameKeyEventHandler__m_addListener_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -186,7 +186,7 @@ begin
   end;
   Result := 0;
 end;
-function GameKeyEventHandler__m_removeListener_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin

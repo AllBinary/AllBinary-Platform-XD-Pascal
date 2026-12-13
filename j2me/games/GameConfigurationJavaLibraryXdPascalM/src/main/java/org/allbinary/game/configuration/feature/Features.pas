@@ -107,7 +107,7 @@ begin
   end;
   Result := this;
 end;
-function Features__m_addDefault_1__pO(this: Integer; p_gameFeature: Integer): Integer;
+function Features__m_addDefault_1__pO__xFeature(this: Integer; p_gameFeature: Integer): Integer;
 var
   l_gameFeature: Integer;
 begin
@@ -130,7 +130,7 @@ begin
   end;
   Result := 0;
 end;
-function Features__m_add_1__pO(this: Integer; p_gameFeature: Integer): Integer;
+function Features__m_add_1__pO__xFeature(this: Integer; p_gameFeature: Integer): Integer;
 var
   l_gameFeature: Integer;
 begin
@@ -159,7 +159,7 @@ begin
   end;
   Result := 0;
 end;
-function Features__m_removeDefault_1__pO(this: Integer; p_gameFeature: Integer): Integer;
+function Features__m_removeDefault_1__pO__xFeature(this: Integer; p_gameFeature: Integer): Integer;
 var
   l_gameFeature: Integer;
 begin
@@ -185,7 +185,7 @@ begin
   end;
   Result := 0;
 end;
-function Features__m_remove_1__pO(this: Integer; p_gameFeature: Integer): Integer;
+function Features__m_remove_1__pO__xFeature(this: Integer; p_gameFeature: Integer): Integer;
 var
   l_gameFeature: Integer;
 begin
@@ -352,7 +352,7 @@ begin
   end;
   Result := 0;
 end;
-function Features__m_isDefault_1__pO(this: Integer; p_gameFeature: Integer): Integer;
+function Features__m_isDefault_1__pO__xFeature(this: Integer; p_gameFeature: Integer): Integer;
 var
   l_gameFeature: Integer;
 begin
@@ -361,7 +361,7 @@ begin
   Result := jm_contains_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature);
   Exit;
 end;
-function Features__m_isFeature_1__pO(this: Integer; p_gameFeature: Integer): Integer;
+function Features__m_isFeature_1__pO__xFeature(this: Integer; p_gameFeature: Integer): Integer;
 var
   l_gameFeature: Integer;
 begin
@@ -370,7 +370,7 @@ begin
   Result := jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature);
   Exit;
 end;
-function Features__m_toggle_1__pO(this: Integer; p_gameFeature: Integer): Integer;
+function Features__m_toggle_1__pO__xFeature(this: Integer; p_gameFeature: Integer): Integer;
 var
   l_gameFeature: Integer;
 begin

@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function Paintable__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function Paintable__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -52,7 +52,7 @@ begin
   l_basicColor := p_basicColor;
   Result := 0;
 end;
-function Paintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function Paintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -60,7 +60,7 @@ begin
   l_graphics := p_graphics;
   Result := 0;
 end;
-function Paintable__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function Paintable__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

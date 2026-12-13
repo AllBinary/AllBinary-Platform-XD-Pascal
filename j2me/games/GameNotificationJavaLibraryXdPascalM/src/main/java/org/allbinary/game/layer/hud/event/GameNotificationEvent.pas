@@ -116,7 +116,7 @@ begin
   GameNotificationEvent__uset_string(this, l_string);
   Result := 0;
 end;
-function GameNotificationEvent__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin

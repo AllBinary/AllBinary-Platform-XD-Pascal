@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function PathUtil__m_getExtensionWithAbFilePath_1__pO(this: Integer; p_abFilePath: Integer): Integer;
+function PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath(this: Integer; p_abFilePath: Integer): Integer;
 var
   l_abFilePath: Integer;
 begin
@@ -89,7 +89,7 @@ begin
   Result := jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abFilePath));
   Exit;
 end;
-function PathUtil__m_getExtensionWithAbPath_1__pO(this: Integer; p_abPath: Integer): Integer;
+function PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath(this: Integer; p_abPath: Integer): Integer;
 var
   l_abPath: Integer;
 begin
@@ -98,7 +98,7 @@ begin
   Result := jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abPath));
   Exit;
 end;
-function PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO(this: Integer; p_abFilePath: Integer): Integer;
+function PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath(this: Integer; p_abFilePath: Integer): Integer;
 var
   l_abFilePath: Integer;
 begin
@@ -107,7 +107,7 @@ begin
   Result := jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abFilePath));
   Exit;
 end;
-function PathUtil__m_getWithoutExtensionWithAbPath_1__pO(this: Integer; p_abPath: Integer): Integer;
+function PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath(this: Integer; p_abPath: Integer): Integer;
 var
   l_abPath: Integer;
 begin

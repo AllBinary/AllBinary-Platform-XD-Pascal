@@ -70,7 +70,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function RectangleFilledAdjustedAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function RectangleFilledAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -118,7 +118,7 @@ begin
   Result := RectangleFilledAnimation__m_getBasicColorP_0(this);
   Exit;
 end;
-function RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin

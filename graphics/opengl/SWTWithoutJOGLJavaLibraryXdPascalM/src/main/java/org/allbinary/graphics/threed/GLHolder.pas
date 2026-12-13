@@ -52,7 +52,7 @@ begin
   end;
   Result := this;
 end;
-function GLHolder__m_runOnSurfaceCreated_1__pO(this: Integer; p_renderer: Integer): Integer;
+function GLHolder__m_runOnSurfaceCreated_1__pO__xAny(this: Integer; p_renderer: Integer): Integer;
 var
   l_renderer: Integer;
 begin
@@ -60,7 +60,7 @@ begin
   l_renderer := p_renderer;
   Result := 0;
 end;
-function GLHolder__m_runOnSurfaceChanged_3__pOII(this: Integer; p_renderer: Integer; p_width: Integer; p_height: Integer): Integer;
+function GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int(this: Integer; p_renderer: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_renderer: Integer;
   l_width: Integer;
@@ -72,7 +72,7 @@ begin
   l_height := p_height;
   Result := 0;
 end;
-function GLHolder__m_run_1__pO(this: Integer; p_renderer: Integer): Integer;
+function GLHolder__m_run_1__pO__xAny(this: Integer; p_renderer: Integer): Integer;
 var
   l_renderer: Integer;
 begin

@@ -56,23 +56,23 @@ begin
   end;
   Result := this;
 end;
-function HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(this: Integer; p_command: Integer): Integer;
+function HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
   l_command: Integer;
   l_index: Integer;
-  jfirst_N69092: Boolean;
+  jfirst_N67636: Boolean;
 begin
   Result := 0;
   l_command := p_command;
   l_index := (jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1);
-  jfirst_N69092 := True;
+  jfirst_N67636 := True;
   while True do
   begin
-    if (not jfirst_N69092) then
+    if (not jfirst_N67636) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N69092 := False;
+    jfirst_N67636 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -91,23 +91,23 @@ begin
   Result := 0;
   Exit;
 end;
-function HighScoreCommandsBaseFactory__m_getIndex_1__pO(this: Integer; p_command: Integer): Integer;
+function HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
   l_command: Integer;
   l_index: Integer;
-  jfirst_N69295: Boolean;
+  jfirst_N67839: Boolean;
 begin
   Result := 0;
   l_command := p_command;
   l_index := (jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1);
-  jfirst_N69295 := True;
+  jfirst_N67839 := True;
   while True do
   begin
-    if (not jfirst_N69295) then
+    if (not jfirst_N67839) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N69295 := False;
+    jfirst_N67839 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

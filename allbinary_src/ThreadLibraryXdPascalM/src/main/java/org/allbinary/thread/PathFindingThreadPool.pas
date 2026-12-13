@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function PathFindingThreadPool__m_runTaskWithPriority_1__pO(this: Integer; p_task: Integer): Integer;
+function PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this: Integer; p_task: Integer): Integer;
 var
   l_task: Integer;
 begin
@@ -88,7 +88,7 @@ begin
   end;
   Result := 0;
 end;
-function PathFindingThreadPool__m_runTask_1__pO(this: Integer; p_task: Integer): Integer;
+function PathFindingThreadPool__m_runTask_1__pO__xRunnable(this: Integer; p_task: Integer): Integer;
 var
   l_task: Integer;
 begin
@@ -102,7 +102,7 @@ begin
   end;
   Result := 0;
 end;
-function PathFindingThreadPool__m_startTask_1__pO(this: Integer; p_task: Integer): Integer;
+function PathFindingThreadPool__m_startTask_1__pO__xRunnable(this: Integer; p_task: Integer): Integer;
 var
   l_task: Integer;
 begin
@@ -110,7 +110,7 @@ begin
   l_task := p_task;
   Result := 0;
 end;
-function PathFindingThreadPool__m_completedTask_1__pO(this: Integer; p_task: Integer): Integer;
+function PathFindingThreadPool__m_completedTask_1__pO__xRunnable(this: Integer; p_task: Integer): Integer;
 var
   l_task: Integer;
 begin

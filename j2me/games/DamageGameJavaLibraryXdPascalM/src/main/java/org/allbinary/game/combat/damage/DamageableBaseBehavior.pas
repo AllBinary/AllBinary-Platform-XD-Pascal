@@ -69,7 +69,7 @@ end;
 function DamageableBaseBehavior__m_getName_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := jr_classNameOf(this);
+  Result := jm_getName_0(Object__m_getClass_0(this));
   Exit;
 end;
 function DamageableBaseBehavior__m_damage_2__pII(this: Integer; p_damage: Integer; p_damageType: Integer): Integer;

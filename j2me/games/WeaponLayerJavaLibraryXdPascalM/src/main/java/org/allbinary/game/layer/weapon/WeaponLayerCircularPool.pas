@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(this: Integer; p_sourceLayerInterface: Integer; p_x: Integer; p_y: Integer; p_z: Integer; p_angle: Integer; p_otherAngle: Integer; p_weaponProperties: Integer; p_scoreable: Integer): Integer;
+function WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(this: Integer; p_sourceLayerInterface: Integer; p_x: Integer; p_y: Integer; p_z: Integer; p_angle: Integer; p_otherAngle: Integer; p_weaponProperties: Integer; p_scoreable: Integer): Integer;
 var
   l_sourceLayerInterface: Integer;
   l_x: Integer;

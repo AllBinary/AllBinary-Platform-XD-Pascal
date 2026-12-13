@@ -73,7 +73,7 @@ begin
   Result := OpenGLESGraphicsCompositeFactory__sget_instance();
   Exit;
 end;
-function OpenGLESGraphicsCompositeFactory__m_set_1__pO(this: Integer; p_openGLESGraphicsFactory: Integer): Integer;
+function OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory(this: Integer; p_openGLESGraphicsFactory: Integer): Integer;
 var
   l_openGLESGraphicsFactory: Integer;
 begin

@@ -348,7 +348,7 @@ var
 begin
   Result := 0;
   l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-  MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+  MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -373,13 +373,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setTiledLayer_1__hO(l_viewPosition2, l_tiledLayer);
+  jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition2, l_tiledLayer);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_updateWaypointBehavior_1__hO(this, l_geographicMapInterface);
+  jm_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -393,7 +393,7 @@ var
 begin
   Result := 0;
   l_geographicMapInterface := p_geographicMapInterface;
-  jm_update_1__hO(RTSLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface);
+  jm_update_1__hO__xBasicGeographicMap(RTSLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -407,7 +407,7 @@ var
 begin
   Result := 0;
   l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
-  jm_addListener_1__hO(ViewPositionEventHandler__s_getInstance_0(), this);
+  jm_addListener_1__hO__xAllBinaryLayer(ViewPositionEventHandler__s_getInstance_0(), this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -509,7 +509,7 @@ begin
   begin
     if (jm_isCompleted_0(this) <> 0) then
     begin
-      jm_processBuiltTick_1__hO(this, l_allBinaryLayerManager);
+      jm_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
       if (jexc <> 0) then
       begin
         Break;
@@ -581,7 +581,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  MultiPlayerGameLayer__m_paintFirst_1__hO(this, l_graphics);
+  MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -605,7 +605,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_paintXY_3__hOII(jm_getAnimationInterface_0(this), l_graphics, l_viewX, l_viewY);
+  jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimationInterface_0(this), l_graphics, l_viewX, l_viewY);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -787,7 +787,7 @@ var
 begin
   Result := 0;
   l_targetGameLayer := p_targetGameLayer;
-  l_anotherTargetDistance := jm_getDistance_2__hOO(RTSLayer__uget_layerDistanceUtil(this), this, l_targetGameLayer);
+  l_anotherTargetDistance := jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(RTSLayer__uget_layerDistanceUtil(this), this, l_targetGameLayer);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -799,7 +799,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setTargetWithDistance_2__hOI(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance);
+  jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance);
   if (jexc <> 0) then
   begin
     Result := 0;

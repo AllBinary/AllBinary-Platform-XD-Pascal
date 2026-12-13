@@ -88,7 +88,7 @@ begin
   end;
   Result := 0;
 end;
-function CombatGameCanvas__m_initApp_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
 begin
@@ -181,7 +181,7 @@ end;
 function CombatGameCanvas__m_processPlayingGame_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N84425: Boolean;
+  jfirst_N92419: Boolean;
 begin
   Result := 0;
   AllBinaryGameCanvas__m_processPlayingGame_0(this);
@@ -191,10 +191,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
-  jfirst_N84425 := True;
+  jfirst_N92419 := True;
   while True do
   begin
-    jfirst_N84425 := False;
+    jfirst_N92419 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -216,7 +216,7 @@ end;
 function CombatGameCanvas__m_cleanupGame_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N84620: Boolean;
+  jfirst_N92614: Boolean;
 begin
   Result := 0;
   AllBinaryGameCanvas__m_cleanupGame_0(this);
@@ -226,10 +226,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
-  jfirst_N84620 := True;
+  jfirst_N92614 := True;
   while True do
   begin
-    jfirst_N84620 := False;
+    jfirst_N92614 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

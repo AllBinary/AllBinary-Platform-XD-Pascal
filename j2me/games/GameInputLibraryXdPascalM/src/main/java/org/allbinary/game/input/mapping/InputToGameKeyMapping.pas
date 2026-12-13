@@ -125,18 +125,18 @@ end;
 function InputToGameKeyMapping__m_clear_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N75509: Boolean;
+  jfirst_N82291: Boolean;
 begin
   Result := 0;
   l_index := (jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)) - 1);
-  jfirst_N75509 := True;
+  jfirst_N82291 := True;
   while True do
   begin
-    if (not jfirst_N75509) then
+    if (not jfirst_N82291) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N75509 := False;
+    jfirst_N82291 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -171,24 +171,24 @@ begin
   end;
   Result := 0;
 end;
-function InputToGameKeyMapping__m_addMapping_1__pO(this: Integer; p_inputToGameKeyMapping: Integer): Integer;
+function InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping(this: Integer; p_inputToGameKeyMapping: Integer): Integer;
 var
   l_inputToGameKeyMapping: Integer;
   l_index: Integer;
-  jfirst_N75745: Boolean;
+  jfirst_N82527: Boolean;
   l_input: Integer;
 begin
   Result := 0;
   l_inputToGameKeyMapping := p_inputToGameKeyMapping;
   l_index := (jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1);
-  jfirst_N75745 := True;
+  jfirst_N82527 := True;
   while True do
   begin
-    if (not jfirst_N75745) then
+    if (not jfirst_N82527) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N75745 := False;
+    jfirst_N82527 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -214,26 +214,26 @@ begin
   end;
   Result := 0;
 end;
-function InputToGameKeyMapping__m_addAll_2__pOO(this: Integer; p_input: Integer; p_list: Integer): Integer;
+function InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList(this: Integer; p_input: Integer; p_list: Integer): Integer;
 var
   l_input: Integer;
   l_list: Integer;
   l_index: Integer;
-  jfirst_N76064: Boolean;
+  jfirst_N82846: Boolean;
   l_mappedToInput: Integer;
 begin
   Result := 0;
   l_input := p_input;
   l_list := p_list;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N76064 := True;
+  jfirst_N82846 := True;
   while True do
   begin
-    if (not jfirst_N76064) then
+    if (not jfirst_N82846) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N76064 := False;
+    jfirst_N82846 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -256,7 +256,7 @@ begin
   end;
   Result := 0;
 end;
-function InputToGameKeyMapping__m_add_2__pOO(this: Integer; p_input: Integer; p_mappedToInput: Integer): Integer;
+function InputToGameKeyMapping__m_add_2__pOO__xInput_Input(this: Integer; p_input: Integer; p_mappedToInput: Integer): Integer;
 var
   l_input: Integer;
   l_mappedToInput: Integer;
@@ -278,7 +278,7 @@ begin
   end;
   Result := 0;
 end;
-function InputToGameKeyMapping__m_remove_2__pOO(this: Integer; p_input: Integer; p_mappedToInput: Integer): Integer;
+function InputToGameKeyMapping__m_remove_2__pOO__xInput_Input(this: Integer; p_input: Integer; p_mappedToInput: Integer): Integer;
 var
   l_input: Integer;
   l_mappedToInput: Integer;
@@ -306,7 +306,7 @@ begin
   end;
   Result := 0;
 end;
-function InputToGameKeyMapping__m_set_2__pOO(this: Integer; p_input: Integer; p_mappedToInput: Integer): Integer;
+function InputToGameKeyMapping__m_set_2__pOO__xInput_Input(this: Integer; p_input: Integer; p_mappedToInput: Integer): Integer;
 var
   l_input: Integer;
   l_mappedToInput: Integer;
@@ -344,7 +344,7 @@ var
   l_list: Integer;
   l_inputFactory: Integer;
   l_index: Integer;
-  jfirst_N77178: Boolean;
+  jfirst_N83960: Boolean;
   l_input: Integer;
 begin
   Result := 0;
@@ -362,14 +362,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N77178 := True;
+  jfirst_N83960 := True;
   while True do
   begin
-    if (not jfirst_N77178) then
+    if (not jfirst_N83960) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77178 := False;
+    jfirst_N83960 := False;
     if (not (l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)))) then
     begin
       Break;
@@ -399,7 +399,7 @@ begin
   Result := l_list;
   Exit;
 end;
-function InputToGameKeyMapping__m_initGameKey_2__pOO(this: Integer; p_canvas: Integer; p_gameKey: Integer): Integer;
+function InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey(this: Integer; p_canvas: Integer; p_gameKey: Integer): Integer;
 var
   l_canvas: Integer;
   l_gameKey: Integer;
@@ -446,23 +446,23 @@ begin
   end;
   Result := 0;
 end;
-function InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO(this: Integer; p_canvas: Integer): Integer;
+function InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas(this: Integer; p_canvas: Integer): Integer;
 var
   l_canvas: Integer;
   l_nextKey: Integer;
   l_smallestKey: Integer;
   l_index: Integer;
-  jfirst_N78087: Boolean;
+  jfirst_N84869: Boolean;
 begin
   Result := 0;
   l_canvas := p_canvas;
   l_nextKey := 0;
   l_smallestKey := 0;
   l_index := jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this));
-  jfirst_N78087 := True;
+  jfirst_N84869 := True;
   while True do
   begin
-    jfirst_N78087 := False;
+    jfirst_N84869 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -486,14 +486,14 @@ begin
   Result := l_smallestKey;
   Exit;
 end;
-function InputToGameKeyMapping__m_init_1__pO(this: Integer; p_canvas: Integer): Integer;
+function InputToGameKeyMapping__m_init_1__pO__xCanvas(this: Integer; p_canvas: Integer): Integer;
 var
   l_canvas: Integer;
   l_negativePlatformToGameKeyMapping: Integer;
   l_smallestKey: Integer;
   l_index: Integer;
-  jfirst_N78612: Boolean;
-  jfirst_N78762: Boolean;
+  jfirst_N85394: Boolean;
+  jfirst_N85544: Boolean;
   l_t: Integer;
 begin
   Result := 0;
@@ -523,10 +523,10 @@ begin
         Break;
       end;
       l_index := jr_alen(l_negativePlatformToGameKeyMapping);
-      jfirst_N78612 := True;
+      jfirst_N85394 := True;
       while True do
       begin
-        jfirst_N78612 := False;
+        jfirst_N85394 := False;
         l_index := l_index - 1;
         if (not (l_index >= 0)) then
         begin
@@ -545,10 +545,10 @@ begin
       InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(this, l_negativePlatformToGameKeyMapping);
     end;
     l_index := jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this));
-    jfirst_N78762 := True;
+    jfirst_N85544 := True;
     while True do
     begin
-      jfirst_N78762 := False;
+      jfirst_N85544 := False;
       l_index := l_index - 1;
       if (not (l_index >= 0)) then
       begin
@@ -584,7 +584,7 @@ begin
   end;
   Result := 0;
 end;
-function InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI(this: Integer; p_canvas: Integer; p_id: Integer): Integer;
+function InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI__xCanvas_int(this: Integer; p_canvas: Integer; p_id: Integer): Integer;
 var
   l_canvas: Integer;
   l_id: Integer;

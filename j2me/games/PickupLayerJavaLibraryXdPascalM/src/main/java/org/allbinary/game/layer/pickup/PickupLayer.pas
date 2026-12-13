@@ -56,7 +56,7 @@ begin
     Exit;
   end;
   PickupLayer__initFields(this);
-  jm_setCollidableInferface_1__hU(this, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()));
+  jm_setCollidableInferface_1__hU__xCollidableBaseBehavior(this, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -97,7 +97,7 @@ begin
   end;
   Result := this;
 end;
-function PickupLayer__m_init_2__pOO(this: Integer; p_pickedUpLayerInterfaceFactoryInterface: Integer; p_animationInterface: Integer): Integer;
+function PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this: Integer; p_pickedUpLayerInterfaceFactoryInterface: Integer; p_animationInterface: Integer): Integer;
 var
   l_pickedUpLayerInterfaceFactoryInterface: Integer;
   l_animationInterface: Integer;
@@ -133,7 +133,7 @@ begin
   end;
   Result := 0;
 end;
-function PickupLayer__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function PickupLayer__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_viewPosition: Integer;
@@ -168,7 +168,7 @@ begin
   end;
   Result := 0;
 end;
-function PickupLayer__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function PickupLayer__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_viewPosition: Integer;
@@ -263,7 +263,7 @@ begin
   Result := 0;
   Exit;
 end;
-function PickupLayer__m_set_1__pO(this: Integer; p_gl: Integer): Integer;
+function PickupLayer__m_set_1__pO__xGL(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
   l_openGLSurfaceChangedInterface: Integer;

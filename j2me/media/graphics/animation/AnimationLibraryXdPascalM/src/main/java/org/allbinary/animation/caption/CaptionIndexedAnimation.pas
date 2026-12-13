@@ -173,7 +173,7 @@ begin
   Result := jm_getSize_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this));
   Exit;
 end;
-function CaptionIndexedAnimation__m_setSequence_1__pA(this: Integer; p_sequence: Integer): Integer;
+function CaptionIndexedAnimation__m_setSequence_1__pA__xintA(this: Integer; p_sequence: Integer): Integer;
 var
   l_sequence: Integer;
 begin
@@ -187,7 +187,7 @@ begin
   Result := PrimitiveIntUtil__s_getArrayInstance_0();
   Exit;
 end;
-function CaptionIndexedAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function CaptionIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -211,7 +211,7 @@ begin
   end;
   Result := 0;
 end;
-function CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;

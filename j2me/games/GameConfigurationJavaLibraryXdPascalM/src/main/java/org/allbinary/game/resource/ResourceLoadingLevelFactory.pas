@@ -124,19 +124,19 @@ function ResourceLoadingLevelFactory__m_getLevelString_1__pI(this: Integer; p_le
 var
   l_level: Integer;
   l_index: Integer;
-  jfirst_N66737: Boolean;
+  jfirst_N67550: Boolean;
 begin
   Result := 0;
   l_level := p_level;
   l_index := 0;
-  jfirst_N66737 := True;
+  jfirst_N67550 := True;
   while True do
   begin
-    if (not jfirst_N66737) then
+    if (not jfirst_N67550) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66737 := False;
+    jfirst_N67550 := False;
     if (not (l_index < jr_alen(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this)))) then
     begin
       Break;

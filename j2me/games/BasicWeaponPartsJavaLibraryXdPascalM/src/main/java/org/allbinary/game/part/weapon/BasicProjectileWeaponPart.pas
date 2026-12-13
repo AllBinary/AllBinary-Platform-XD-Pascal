@@ -72,7 +72,7 @@ begin
   end;
   Result := this;
 end;
-function BasicProjectileWeaponPart__m_processScore_5__pOIIOO(this: Integer; p_allbinaryLayerManager: Integer; p_angle: Integer; p_otherAngle: Integer; p_weaponProperties: Integer; p_scoreableInterface: Integer): Integer;
+function BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this: Integer; p_allbinaryLayerManager: Integer; p_angle: Integer; p_otherAngle: Integer; p_weaponProperties: Integer; p_scoreableInterface: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_angle: Integer;
@@ -93,7 +93,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+  jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer);
   if (jexc <> 0) then
   begin
     Result := 0;

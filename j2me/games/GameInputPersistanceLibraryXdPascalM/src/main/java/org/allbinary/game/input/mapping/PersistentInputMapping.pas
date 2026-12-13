@@ -140,7 +140,7 @@ begin
   Result := InputToGameKeyMapping__s_getNullInstance_0();
   Exit;
 end;
-function PersistentInputMapping__m_setDefault_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
 begin
@@ -166,7 +166,7 @@ begin
   end;
   Result := 0;
 end;
-function PersistentInputMapping__m_update_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
 begin
@@ -186,7 +186,7 @@ begin
   end;
   Result := 0;
 end;
-function PersistentInputMapping__m_save_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
 begin
@@ -215,7 +215,7 @@ begin
   end;
   Result := 0;
 end;
-function PersistentInputMapping__m_init_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_e: Integer;
@@ -227,7 +227,7 @@ var
   l_mappedToInput: Integer;
   l_gameActionInput: Integer;
   l_index: Integer;
-  jfirst_N72051: Boolean;
+  jfirst_N71835: Boolean;
   l_stringBuffer: Integer;
 begin
   Result := 0;
@@ -299,14 +299,14 @@ begin
   l_mappedToInput := 0;
   l_gameActionInput := 0;
   l_index := 0;
-  jfirst_N72051 := True;
+  jfirst_N71835 := True;
   while True do
   begin
-    if (not jfirst_N72051) then
+    if (not jfirst_N71835) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72051 := False;
+    jfirst_N71835 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -388,7 +388,7 @@ begin
   end;
   Result := 0;
 end;
-function PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO(this: Integer; p_inputMappingEventListenerInterface: Integer): Integer;
+function PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface(this: Integer; p_inputMappingEventListenerInterface: Integer): Integer;
 var
   l_inputMappingEventListenerInterface: Integer;
 begin
@@ -409,7 +409,7 @@ begin
   Result := PersistentInputMapping__uget_inputMapping(this);
   Exit;
 end;
-function PersistentInputMapping__m_isDelete_1__pO(this: Integer; p_input: Integer): Integer;
+function PersistentInputMapping__m_isDelete_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -423,7 +423,7 @@ begin
   end;
   Result := 0;
 end;
-function PersistentInputMapping__m_isSystemInput_1__pO(this: Integer; p_input: Integer): Integer;
+function PersistentInputMapping__m_isSystemInput_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin

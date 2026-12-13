@@ -115,7 +115,7 @@ begin
   end;
   Result := this;
 end;
-function TimeHudWidget__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function TimeHudWidget__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -188,7 +188,7 @@ begin
   Result := TimeHudWidget__uget_timer(this);
   Exit;
 end;
-function TimeHudWidget__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function TimeHudWidget__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

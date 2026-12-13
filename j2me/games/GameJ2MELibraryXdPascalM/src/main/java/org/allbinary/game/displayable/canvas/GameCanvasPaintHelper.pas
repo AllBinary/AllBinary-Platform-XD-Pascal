@@ -55,7 +55,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function GameCanvasPaintHelper__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function GameCanvasPaintHelper__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

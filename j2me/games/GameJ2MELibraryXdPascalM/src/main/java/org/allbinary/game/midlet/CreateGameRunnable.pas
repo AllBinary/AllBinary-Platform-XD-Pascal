@@ -99,7 +99,7 @@ begin
     begin
       Break;
     end;
-    jm_setGameCanvasRunnableInterface_1__hU(CreateGameRunnable__uget_demoGameMidlet(this), jm_createGameCanvasRunnableInterface_0(CreateGameRunnable__uget_demoGameMidlet(this)));
+    jm_setGameCanvasRunnableInterface_1__hU__xGameCanvasRunnableInterface(CreateGameRunnable__uget_demoGameMidlet(this), jm_createGameCanvasRunnableInterface_0(CreateGameRunnable__uget_demoGameMidlet(this)));
     if (jexc <> 0) then
     begin
       Break;

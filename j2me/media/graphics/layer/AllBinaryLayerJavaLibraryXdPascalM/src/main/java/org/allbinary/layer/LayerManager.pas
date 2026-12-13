@@ -92,7 +92,7 @@ begin
   end;
   Result := this;
 end;
-function LayerManager__m_contains_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function LayerManager__m_contains_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin
@@ -101,14 +101,14 @@ begin
   Result := jm_contains_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface);
   Exit;
 end;
-function LayerManager__m_update_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function LayerManager__m_update_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_had: Integer;
   l_nextLayerInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71513: Boolean;
+  jfirst_N72815: Boolean;
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
@@ -128,14 +128,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N71513 := True;
+    jfirst_N72815 := True;
     while True do
     begin
-      if (not jfirst_N71513) then
+      if (not jfirst_N72815) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71513 := False;
+      jfirst_N72815 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -170,13 +170,13 @@ begin
   end;
   Result := 0;
 end;
-function LayerManager__m_insert_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function LayerManager__m_insert_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_nextLayerInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71915: Boolean;
+  jfirst_N73217: Boolean;
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
@@ -188,14 +188,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71915 := True;
+  jfirst_N73217 := True;
   while True do
   begin
-    if (not jfirst_N71915) then
+    if (not jfirst_N73217) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71915 := False;
+    jfirst_N73217 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -229,7 +229,7 @@ begin
   end;
   Result := 0;
 end;
-function LayerManager__m_append_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function LayerManager__m_append_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin
@@ -249,7 +249,7 @@ begin
   end;
   Result := 0;
 end;
-function LayerManager__m_appendAt_2__pOI(this: Integer; p_layerInterface: Integer; p_index: Integer): Integer;
+function LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int(this: Integer; p_layerInterface: Integer; p_index: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_index: Integer;
@@ -271,7 +271,7 @@ begin
   end;
   Result := 0;
 end;
-function LayerManager__m_remove_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function LayerManager__m_remove_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_result: Integer;
@@ -342,14 +342,14 @@ begin
   end;
   Result := 0;
 end;
-function LayerManager__m_paint_3__pOII(this: Integer; p_g: Integer; p_x: Integer; p_y: Integer): Integer;
+function LayerManager__m_paint_3__pOII__xGraphics_int_int(this: Integer; p_g: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_g: Integer;
   l_x: Integer;
   l_y: Integer;
   l_comp: Integer;
   l_index: Integer;
-  jfirst_N73086: Boolean;
+  jfirst_N74388: Boolean;
 begin
   Result := 0;
   l_g := p_g;
@@ -357,10 +357,10 @@ begin
   l_y := p_y;
   l_comp := 0;
   l_index := jm_size_0(LayerManager__uget_list(this));
-  jfirst_N73086 := True;
+  jfirst_N74388 := True;
   while True do
   begin
-    jfirst_N73086 := False;
+    jfirst_N74388 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

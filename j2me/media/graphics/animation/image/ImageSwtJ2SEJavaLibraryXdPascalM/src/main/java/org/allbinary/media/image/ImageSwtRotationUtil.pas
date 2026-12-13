@@ -104,7 +104,7 @@ begin
   end;
   Result := this;
 end;
-function ImageSwtRotationUtil__m_getRotatedImage_2__pOI(this: Integer; p_bufferedImage: Integer; p_totalAngle: Integer): Integer;
+function ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int(this: Integer; p_bufferedImage: Integer; p_totalAngle: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_totalAngle: Integer;
@@ -126,7 +126,7 @@ begin
   Result := l_bufferedImage;
   Exit;
 end;
-function ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD(this: Integer; p_bufferedImage: Integer; p_newBufferedImage: Integer; p_gc: Integer; p_angle: Integer): Integer;
+function ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float(this: Integer; p_bufferedImage: Integer; p_newBufferedImage: Integer; p_gc: Integer; p_angle: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_newBufferedImage: Integer;
@@ -152,7 +152,7 @@ begin
   Result := l_bufferedImage;
   Exit;
 end;
-function ImageSwtRotationUtil__m_rotateImage_4__pOOOI(this: Integer; p_originalSwtImage: Integer; p_newSwtImage: Integer; p_gc: Integer; p_totalAngle: Integer): Integer;
+function ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this: Integer; p_originalSwtImage: Integer; p_newSwtImage: Integer; p_gc: Integer; p_totalAngle: Integer): Integer;
 var
   l_originalSwtImage: Integer;
   l_newSwtImage: Integer;
@@ -164,10 +164,10 @@ begin
   l_newSwtImage := p_newSwtImage;
   l_gc := p_gc;
   l_totalAngle := p_totalAngle;
-  Result := jm_getRotatedImage2_4__hOOOI(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
+  Result := jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
   Exit;
 end;
-function ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(this: Integer; p_bufferedImage: Integer; p_newSwtImage: Integer; p_gc: Integer; p_totalAngle: Integer): Integer;
+function ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this: Integer; p_bufferedImage: Integer; p_newSwtImage: Integer; p_gc: Integer; p_totalAngle: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_newSwtImage: Integer;
@@ -179,10 +179,10 @@ begin
   l_newSwtImage := p_newSwtImage;
   l_gc := p_gc;
   l_totalAngle := p_totalAngle;
-  Result := jm_getRotatedImage2_4__hOOOI(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
+  Result := jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
   Exit;
 end;
-function ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this: Integer; p_bufferedImage: Integer; p_numberOfFrames: Integer; p_totalAngle: Integer): Integer;
+function ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int(this: Integer; p_bufferedImage: Integer; p_numberOfFrames: Integer; p_totalAngle: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_numberOfFrames: Integer;
@@ -191,7 +191,7 @@ var
   l_angle: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N76485: Boolean;
+  jfirst_N79098: Boolean;
 begin
   Result := 0;
   l_bufferedImage := p_bufferedImage;
@@ -206,20 +206,20 @@ begin
   l_angle := 0;
   l_size := jr_alen(l_bufferedImageArray);
   l_index := 0;
-  jfirst_N76485 := True;
+  jfirst_N79098 := True;
   while True do
   begin
-    if (not jfirst_N76485) then
+    if (not jfirst_N79098) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76485 := False;
+    jfirst_N79098 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
     l_angle := ((jidiv(l_totalAngle, l_size)) * l_index);
-    jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI(this, l_bufferedImage, l_angle));
+    jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this, l_bufferedImage, l_angle));
     if (jexc <> 0) then
     begin
       Break;
@@ -233,7 +233,7 @@ begin
   Result := l_bufferedImageArray;
   Exit;
 end;
-function ImageSwtRotationUtil__m_createSpriteImage_1__pA(this: Integer; p_bufferedImageArray: Integer): Integer;
+function ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA(this: Integer; p_bufferedImageArray: Integer): Integer;
 var
   l_bufferedImageArray: Integer;
   l_columns: Integer;
@@ -247,7 +247,7 @@ var
   l_rowIndex: Integer;
   l_nextBufferedImage: Integer;
   l_index: Integer;
-  jfirst_N77475: Boolean;
+  jfirst_N80088: Boolean;
 begin
   Result := 0;
   l_bufferedImageArray := p_bufferedImageArray;
@@ -303,14 +303,14 @@ begin
   l_rowIndex := 0;
   l_nextBufferedImage := 0;
   l_index := 0;
-  jfirst_N77475 := True;
+  jfirst_N80088 := True;
   while True do
   begin
-    if (not jfirst_N77475) then
+    if (not jfirst_N80088) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77475 := False;
+    jfirst_N80088 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

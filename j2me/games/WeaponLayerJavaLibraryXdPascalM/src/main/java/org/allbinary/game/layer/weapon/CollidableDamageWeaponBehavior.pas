@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function CollidableDamageWeaponBehavior__m_init_1__pO(this: Integer; p_sourceLayerInterface: Integer): Integer;
+function CollidableDamageWeaponBehavior__m_init_1__pO__xAllBinaryLayer(this: Integer; p_sourceLayerInterface: Integer): Integer;
 var
   l_sourceLayerInterface: Integer;
 begin
@@ -87,7 +87,7 @@ begin
   end;
   Result := 0;
 end;
-function CollidableDamageWeaponBehavior__m_isCollision_2__pOO(this: Integer; p_ownerLayer: Integer; p_collisionLayer: Integer): Integer;
+function CollidableDamageWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: Integer; p_ownerLayer: Integer; p_collisionLayer: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collisionLayer: Integer;
@@ -106,7 +106,7 @@ begin
   Result := 0;
   Exit;
 end;
-function CollidableDamageWeaponBehavior__m_collide_2__pOO(this: Integer; p_ownerLayer: Integer; p_collisionLayer: Integer): Integer;
+function CollidableDamageWeaponBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: Integer; p_ownerLayer: Integer; p_collisionLayer: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collisionLayer: Integer;
@@ -123,7 +123,7 @@ begin
   CollidableDamageWeaponBehavior__uset_collided(this, 1);
   Result := 0;
 end;
-function CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
+function CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collidableInterfaceCompositeInterface: Integer;
@@ -147,7 +147,7 @@ begin
   Result := 0;
   Exit;
 end;
-function CollidableDamageWeaponBehavior__m_collideInterface_2__pOO(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
+function CollidableDamageWeaponBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collidableInterfaceCompositeInterface: Integer;
@@ -164,7 +164,7 @@ begin
   CollidableDamageWeaponBehavior__uset_collided(this, 1);
   Result := 0;
 end;
-function CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin

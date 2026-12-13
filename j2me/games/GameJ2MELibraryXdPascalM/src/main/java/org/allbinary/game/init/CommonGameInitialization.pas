@@ -57,7 +57,7 @@ begin
   end;
   Result := this;
 end;
-function CommonGameInitialization__m_init_3__pOOI(this: Integer; p_abeClientInformation: Integer; p_commandListener: Integer; p_level: Integer): Integer;
+function CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(this: Integer; p_abeClientInformation: Integer; p_commandListener: Integer; p_level: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_commandListener: Integer;

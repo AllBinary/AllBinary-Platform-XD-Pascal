@@ -59,7 +59,7 @@ begin
   Result := LineAnimation__new_1(LineAnimationFactory__uget_basicColor(this));
   Exit;
 end;
-function LineAnimationFactory__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+function LineAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: Integer; p_scaleProperties: Integer): Integer;
 var
   l_scaleProperties: Integer;
 begin

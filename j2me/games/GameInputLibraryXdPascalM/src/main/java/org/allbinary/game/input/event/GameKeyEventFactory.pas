@@ -112,9 +112,9 @@ var
   l_nullUtil: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68434: Boolean;
+  jfirst_N67359: Boolean;
   l_index2: Integer;
-  jfirst_N68442: Boolean;
+  jfirst_N67367: Boolean;
 begin
   Result := 0;
   l_nullUtil := NullUtil__s_getInstance_0();
@@ -130,20 +130,20 @@ begin
     Exit;
   end;
   l_index := GameKeyEventFactory__uget_MAX_SOURCES(this);
-  jfirst_N68434 := True;
+  jfirst_N67359 := True;
   while True do
   begin
-    jfirst_N68434 := False;
+    jfirst_N67359 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
       Break;
     end;
     l_index2 := l_size;
-    jfirst_N68442 := True;
+    jfirst_N67367 := True;
     while True do
     begin
-      jfirst_N68442 := False;
+      jfirst_N67367 := False;
       l_index2 := l_index2 - 1;
       if (not (l_index2 >= 0)) then
       begin
@@ -167,7 +167,7 @@ begin
   end;
   Result := 0;
 end;
-function GameKeyEventFactory__m_getInstanceForKey_2__pOI(this: Integer; p_anyType: Integer; p_key: Integer): Integer;
+function GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int(this: Integer; p_anyType: Integer; p_key: Integer): Integer;
 var
   l_anyType: Integer;
   l_key: Integer;
@@ -185,7 +185,7 @@ begin
   Result := l_gameKeyEvent;
   Exit;
 end;
-function GameKeyEventFactory__m_getInstanceForInput_2__pOO(this: Integer; p_anyType: Integer; p_input: Integer): Integer;
+function GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input(this: Integer; p_anyType: Integer; p_input: Integer): Integer;
 var
   l_anyType: Integer;
   l_input: Integer;

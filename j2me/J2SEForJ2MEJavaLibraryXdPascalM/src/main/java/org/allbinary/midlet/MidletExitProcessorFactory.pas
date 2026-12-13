@@ -66,7 +66,7 @@ begin
   Result := MidletExitProcessorFactory__sget_instance();
   Exit;
 end;
-function MidletExitProcessorFactory__m_getExitInstance_1__pO(this: Integer; p_midlet: Integer): Integer;
+function MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet(this: Integer; p_midlet: Integer): Integer;
 var
   l_midlet: Integer;
 begin

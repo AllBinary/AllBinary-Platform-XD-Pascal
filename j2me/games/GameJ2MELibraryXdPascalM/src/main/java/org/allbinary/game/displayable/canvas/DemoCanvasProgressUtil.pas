@@ -106,7 +106,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setPaintableInterface_1__hU(l_demoCanvas, jm_getDefaultPaintableInterface_0(l_demoCanvas));
+  jm_setPaintableInterface_1__hU__xPaintable(l_demoCanvas, jm_getDefaultPaintableInterface_0(l_demoCanvas));
   if (jexc <> 0) then
   begin
     Result := 0;

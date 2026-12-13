@@ -142,7 +142,7 @@ begin
   end;
   Result := this;
 end;
-function StartIntermissionPaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -169,14 +169,14 @@ begin
   end;
   Result := 0;
 end;
-function StartIntermissionPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function StartIntermissionPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_existingFont: Integer;
   l_displayInfo: Integer;
   l_beginWidth: Integer;
   l_index: Integer;
-  jfirst_N83722: Boolean;
+  jfirst_N92265: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -212,14 +212,14 @@ begin
   end;
   l_beginWidth := 0;
   l_index := (jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1);
-  jfirst_N83722 := True;
+  jfirst_N92265 := True;
   while True do
   begin
-    if (not jfirst_N83722) then
+    if (not jfirst_N92265) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N83722 := False;
+    jfirst_N92265 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -261,7 +261,7 @@ function StartIntermissionPaintable__m_update_0(this: Integer): Integer;
 var
   l_level: Integer;
   l_index: Integer;
-  jfirst_N84468: Boolean;
+  jfirst_N93011: Boolean;
 begin
   Result := 0;
   l_level := jm_getCurrentLevel_0(jm_getGameInfo_0(jm_getLayerManager_0(StartIntermissionPaintable__uget_gameCanvas(this))));
@@ -277,14 +277,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1);
-  jfirst_N84468 := True;
+  jfirst_N93011 := True;
   while True do
   begin
-    if (not jfirst_N84468) then
+    if (not jfirst_N93011) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N84468 := False;
+    jfirst_N93011 := False;
     if (not (l_index >= 1)) then
     begin
       Break;
@@ -302,7 +302,7 @@ begin
   end;
   Result := 0;
 end;
-function StartIntermissionPaintable__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin

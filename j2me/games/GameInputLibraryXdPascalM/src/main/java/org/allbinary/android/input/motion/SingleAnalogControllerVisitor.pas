@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function SingleAnalogControllerVisitor__m_process_2__pOO(this: Integer; p_allbinaryLayerManager: Integer; p_analogLocationInputProcessor: Integer): Integer;
+function SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(this: Integer; p_allbinaryLayerManager: Integer; p_analogLocationInputProcessor: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_analogLocationInputProcessor: Integer;

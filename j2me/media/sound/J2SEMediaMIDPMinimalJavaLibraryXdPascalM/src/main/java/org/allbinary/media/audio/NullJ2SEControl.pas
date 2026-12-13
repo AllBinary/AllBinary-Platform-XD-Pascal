@@ -1,5 +1,5 @@
 // jpackage org.allbinary.media.audio
-// jclass NullJ2SEControl extends Control
+// jclass NullJ2SEControl extends SoundControl
 var NullJ2SEControl__sinit: Integer = 0;
 function NullJ2SEControl__clinit: Integer;
 begin
@@ -10,7 +10,7 @@ begin
     Exit;
   end;
   NullJ2SEControl__sinit := 1;
-  Control__clinit();
+  SoundControl__clinit();
   Result := 0;
 end;
 function NullJ2SEControl__initFields(this: Integer): Integer;
@@ -24,7 +24,7 @@ var
 begin
   Result := 0;
   l_type := p_type;
-  Control__init_1(this, l_type);
+  SoundControl__init_1(this, l_type);
   if (jexc <> 0) then
   begin
     Result := 0;

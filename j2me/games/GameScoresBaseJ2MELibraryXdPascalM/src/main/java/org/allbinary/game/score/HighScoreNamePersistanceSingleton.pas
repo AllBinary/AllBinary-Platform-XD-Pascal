@@ -120,13 +120,13 @@ begin
   end;
   Result := 0;
 end;
-function HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(this: Integer; p_abeClientInformation: Integer; p_gameInfo: Integer): Integer;
+function HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo(this: Integer; p_abeClientInformation: Integer; p_gameInfo: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_gameInfo: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72793: Boolean;
+  jfirst_N71998: Boolean;
   l_integer: Integer;
 begin
   Result := 0;
@@ -139,14 +139,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72793 := True;
+  jfirst_N71998 := True;
   while True do
   begin
-    if (not jfirst_N72793) then
+    if (not jfirst_N71998) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72793 := False;
+    jfirst_N71998 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -175,7 +175,7 @@ begin
   end;
   Result := 0;
 end;
-function HighScoreNamePersistanceSingleton__m_getRecordId_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
 begin
@@ -184,14 +184,14 @@ begin
   Result := jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this));
   Exit;
 end;
-function HighScoreNamePersistanceSingleton__m_delete_3__pOOI(this: Integer; p_abeClientInformation: Integer; p_gameInfo: Integer; p_deleteId: Integer): Integer;
+function HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int(this: Integer; p_abeClientInformation: Integer; p_gameInfo: Integer; p_deleteId: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_gameInfo: Integer;
   l_deleteId: Integer;
   l_recordStore: Integer;
   l_e: Integer;
-  jsave_N73241: Integer;
+  jsave_N72446: Integer;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -228,7 +228,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N73241 := jexc;
+  jsave_N72446 := jexc;
   jexc := 0;
   if (l_recordStore <> 0) then
   begin
@@ -247,7 +247,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N73241;
+    jexc := jsave_N72446;
   end;
   if (jexc <> 0) then
   begin
@@ -262,7 +262,7 @@ begin
   Result := HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this);
   Exit;
 end;
-function HighScoreNamePersistanceSingleton__m_load_2__pOO(this: Integer; p_abeClientInformation: Integer; p_gameInfo: Integer): Integer;
+function HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo(this: Integer; p_abeClientInformation: Integer; p_gameInfo: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_gameInfo: Integer;
@@ -275,7 +275,7 @@ var
   l_inputStream: Integer;
   l_id: Integer;
   l_e: Integer;
-  jsave_N73788: Integer;
+  jsave_N72993: Integer;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -343,7 +343,7 @@ begin
         begin
           Break;
         end;
-        jm_add_1__hU(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
+        jm_add_1__hU__xInteger(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
         if (jexc <> 0) then
         begin
           Break;
@@ -373,7 +373,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N73788 := jexc;
+  jsave_N72993 := jexc;
   jexc := 0;
   while True do
   begin
@@ -410,7 +410,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N73788;
+    jexc := jsave_N72993;
   end;
   if (jexc <> 0) then
   begin
@@ -420,7 +420,7 @@ begin
   Result := HighScoreNamePersistanceSingleton__uget_name(this);
   Exit;
 end;
-function HighScoreNamePersistanceSingleton__m_save_3__pOOS(this: Integer; p_abeClientInformation: Integer; p_gameInfo: Integer; p_name: Integer): Integer;
+function HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String(this: Integer; p_abeClientInformation: Integer; p_gameInfo: Integer; p_name: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_gameInfo: Integer;
@@ -430,7 +430,7 @@ var
   l_outputStream: Integer;
   l_savedGameBytes: Integer;
   l_e: Integer;
-  jsave_N75197: Integer;
+  jsave_N74402: Integer;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -469,7 +469,7 @@ begin
     begin
       Break;
     end;
-    jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
+    jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
     if (jexc <> 0) then
     begin
       Break;
@@ -488,7 +488,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N75197 := jexc;
+  jsave_N74402 := jexc;
   jexc := 0;
   while True do
   begin
@@ -525,7 +525,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N75197;
+    jexc := jsave_N74402;
   end;
   if (jexc <> 0) then
   begin

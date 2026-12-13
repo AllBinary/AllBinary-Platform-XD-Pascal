@@ -188,12 +188,12 @@ begin
   l_loadTextures := p_loadTextures;
   while True do
   begin
-    jm_load_1__hO(l_loadTextures, l_gl);
+    jm_load_1__hO__xGL10(l_loadTextures, l_gl);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_logError_1__hO(OpenGLLogUtil__s_getInstance_0(), l_gl);
+    jm_logError_1__hO__xGL10(OpenGLLogUtil__s_getInstance_0(), l_gl);
     if (jexc <> 0) then
     begin
       Break;
@@ -249,13 +249,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_update_1__hO(l_progressCanvas, l_graphics);
+  jm_update_1__hO__xOpenGLESGraphics(l_progressCanvas, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_update_1__hO((OpenGLImageCacheFactory__s_getInstance_0()), l_gl);
+  jm_update_1__hO__xGL10((OpenGLImageCacheFactory__s_getInstance_0()), l_gl);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -267,7 +267,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_set_1__hO(this, l_gl);
+  jm_set_1__hO__xGL10(this, l_gl);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -282,7 +282,7 @@ var
 begin
   Result := 0;
   l_image := p_image;
-  l_encapsulateImage := jm_encapsulate_1__hO(OpenGLUtil__uget_preResourceImageUtil(this), l_image);
+  l_encapsulateImage := jm_encapsulate_1__hO__xImage(OpenGLUtil__uget_preResourceImageUtil(this), l_image);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -290,7 +290,7 @@ begin
   end;
   if (l_encapsulateImage <> l_image) then
   begin
-    jm_add_1__hO(OpenGLUtil__uget_list(this), l_encapsulateImage);
+    jm_add_1__hO__xImage(OpenGLUtil__uget_list(this), l_encapsulateImage);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -319,9 +319,9 @@ var
 begin
   Result := 0;
   l_runnable := p_runnable;
-  if (jm_contains_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable) = 0) then
+  if (jm_contains_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable) = 0) then
   begin
-    jm_add_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable);
+    jm_add_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -423,7 +423,7 @@ begin
     begin
       Break;
     end;
-    jm_set_1__hO(l_image, l_gl);
+    jm_set_1__hO__xGL10(l_image, l_gl);
     if (jexc <> 0) then
     begin
       Break;

@@ -93,7 +93,7 @@ begin
       begin
         Break;
       end;
-      jm_add_1__hO(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths));
+      jm_add_1__hO__xBasicArrayListS(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths));
       if (jexc <> 0) then
       begin
         Break;
@@ -136,7 +136,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), l_list);
+  jm_add_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), l_list);
   if (jexc <> 0) then
   begin
     Result := 0;

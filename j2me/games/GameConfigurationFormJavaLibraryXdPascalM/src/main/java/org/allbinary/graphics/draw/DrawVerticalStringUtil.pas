@@ -85,7 +85,7 @@ begin
   Result := DrawVerticalStringUtil__sget_instance();
   Exit;
 end;
-function DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this: Integer; p_graphics: Integer; p_string: Integer): Integer;
+function DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String(this: Integer; p_graphics: Integer; p_string: Integer): Integer;
 var
   l_graphics: Integer;
   l_string: Integer;
@@ -95,7 +95,7 @@ var
   l_aChar: Integer;
   l_offsetXArray: Integer;
   l_index: Integer;
-  jfirst_N69181: Boolean;
+  jfirst_N69135: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -148,14 +148,14 @@ begin
     Exit;
   end;
   l_index := (l_size - 1);
-  jfirst_N69181 := True;
+  jfirst_N69135 := True;
   while True do
   begin
-    if (not jfirst_N69181) then
+    if (not jfirst_N69135) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N69181 := False;
+    jfirst_N69135 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -182,7 +182,7 @@ begin
   DrawVerticalStringUtil__uset_offsetXArray(this, l_offsetXArray);
   Result := 0;
 end;
-function DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: Integer; p_graphics: Integer; p_string: Integer; p_x: Integer; p_y: Integer; p_anchor: Integer): Integer;
+function DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int(this: Integer; p_graphics: Integer; p_string: Integer; p_x: Integer; p_y: Integer; p_anchor: Integer): Integer;
 var
   l_graphics: Integer;
   l_string: Integer;
@@ -192,7 +192,7 @@ var
   l_size: Integer;
   l_aChar: Integer;
   l_index: Integer;
-  jfirst_N69573: Boolean;
+  jfirst_N69527: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -208,14 +208,14 @@ begin
   end;
   l_aChar := 0;
   l_index := (l_size - 1);
-  jfirst_N69573 := True;
+  jfirst_N69527 := True;
   while True do
   begin
-    if (not jfirst_N69573) then
+    if (not jfirst_N69527) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N69573 := False;
+    jfirst_N69527 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -238,7 +238,7 @@ begin
   end;
   Result := 0;
 end;
-function DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this: Integer; p_graphics: Integer; p_string: Integer; p_offset: Integer; p_length: Integer; p_x: Integer; p_y: Integer): Integer;
+function DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(this: Integer; p_graphics: Integer; p_string: Integer; p_offset: Integer; p_length: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_string: Integer;
@@ -289,7 +289,7 @@ begin
   end;
   Result := 0;
 end;
-function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this: Integer; p_graphics: Integer; p_stringArray: Integer; p_maxWidth: Integer; p_x: Integer; p_y: Integer): Integer;
+function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int(this: Integer; p_graphics: Integer; p_stringArray: Integer; p_maxWidth: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_stringArray: Integer;
@@ -298,7 +298,7 @@ var
   l_y: Integer;
   l_extraLines: Integer;
   l_index: Integer;
-  jfirst_N70517: Boolean;
+  jfirst_N70471: Boolean;
   l_string: Integer;
   l_width: Integer;
   l_minTotalLines: Integer;
@@ -324,14 +324,14 @@ begin
   l_y := p_y;
   l_extraLines := 0;
   l_index := 0;
-  jfirst_N70517 := True;
+  jfirst_N70471 := True;
   while True do
   begin
-    if (not jfirst_N70517) then
+    if (not jfirst_N70471) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70517 := False;
+    jfirst_N70471 := False;
     if (not (l_index < jr_alen(l_stringArray))) then
     begin
       Break;

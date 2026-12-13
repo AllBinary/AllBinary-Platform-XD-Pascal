@@ -88,7 +88,7 @@ begin
   Result := InGameOptionsFormFactory__sget_instance();
   Exit;
 end;
-function InGameOptionsFormFactory__m_init_5__pOOSOO(this: Integer; p_commandListener: Integer; p_initInterface: Integer; p_title: Integer; p_backgrounBasicColor: Integer; p_foregroundBasicColor: Integer): Integer;
+function InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor(this: Integer; p_commandListener: Integer; p_initInterface: Integer; p_title: Integer; p_backgrounBasicColor: Integer; p_foregroundBasicColor: Integer): Integer;
 var
   l_commandListener: Integer;
   l_initInterface: Integer;

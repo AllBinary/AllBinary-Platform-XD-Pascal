@@ -110,7 +110,7 @@ begin
   end;
   Result := 0;
 end;
-function CaptionAnimationHelper__m_update_2__pSO(this: Integer; p_message: Integer; p_basicColor: Integer): Integer;
+function CaptionAnimationHelper__m_update_2__pSO__xString_BasicColor(this: Integer; p_message: Integer; p_basicColor: Integer): Integer;
 var
   l_message: Integer;
   l_basicColor: Integer;
@@ -139,7 +139,7 @@ begin
   end;
   Result := 0;
 end;
-function CaptionAnimationHelper__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function CaptionAnimationHelper__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;

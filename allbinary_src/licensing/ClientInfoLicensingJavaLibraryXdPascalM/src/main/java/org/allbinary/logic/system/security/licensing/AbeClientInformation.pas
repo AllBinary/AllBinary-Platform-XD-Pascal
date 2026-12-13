@@ -73,7 +73,7 @@ begin
   Result := 0;
   while True do
   begin
-    jm_setOperatingSystemInterface_1__hU(this, jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()));
+    jm_setOperatingSystemInterface_1__hU__xGenericOperatingSystem(this, jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -88,7 +88,7 @@ begin
     begin
       Break;
     end;
-    jm_setLicenseServers_1__hU(this, jm_getServerList_0(l_licenseInitInfo));
+    jm_setLicenseServers_1__hU__xBasicArrayList(this, jm_getServerList_0(l_licenseInitInfo));
     if (jexc <> 0) then
     begin
       Break;

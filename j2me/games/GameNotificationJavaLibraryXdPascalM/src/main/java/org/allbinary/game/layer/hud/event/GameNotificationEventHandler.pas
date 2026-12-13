@@ -108,7 +108,7 @@ begin
   Result := GameNotificationEventHandler__sget_instance();
   Exit;
 end;
-function GameNotificationEventHandler__m_process_2__pOO(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
+function GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventObject: Integer;
   l_eventListenerInterface: Integer;

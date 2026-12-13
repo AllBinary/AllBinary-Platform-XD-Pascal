@@ -79,7 +79,7 @@ begin
   Result := GameFeatureFormUtil__sget_instance();
   Exit;
 end;
-function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this: Integer; p_hashtable: Integer; p_name: Integer; p_option: Integer): Integer;
+function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int(this: Integer; p_hashtable: Integer; p_name: Integer; p_option: Integer): Integer;
 var
   l_hashtable: Integer;
   l_name: Integer;
@@ -92,7 +92,7 @@ var
   l_GET_CHOICE_GROUP: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N81046: Boolean;
+  jfirst_N82693: Boolean;
   l_gameFeature: Integer;
 begin
   Result := 0;
@@ -132,14 +132,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N81046 := True;
+  jfirst_N82693 := True;
   while True do
   begin
-    if (not jfirst_N81046) then
+    if (not jfirst_N82693) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81046 := False;
+    jfirst_N82693 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -181,7 +181,7 @@ begin
   Result := l_choiceGroup;
   Exit;
 end;
-function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this: Integer; p_form: Integer; p_hashtable: Integer; p_option: Integer): Integer;
+function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int(this: Integer; p_form: Integer; p_hashtable: Integer; p_option: Integer): Integer;
 var
   l_form: Integer;
   l_hashtable: Integer;
@@ -193,7 +193,7 @@ var
   l_objectArray: Integer;
   l_name: Integer;
   l_index: Integer;
-  jfirst_N81863: Boolean;
+  jfirst_N83510: Boolean;
 begin
   Result := 0;
   l_form := p_form;
@@ -221,14 +221,14 @@ begin
   end;
   l_name := 0;
   l_index := 0;
-  jfirst_N81863 := True;
+  jfirst_N83510 := True;
   while True do
   begin
-    if (not jfirst_N81863) then
+    if (not jfirst_N83510) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81863 := False;
+    jfirst_N83510 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -261,12 +261,12 @@ begin
   end;
   Result := 0;
 end;
-function GameFeatureFormUtil__m_setDefault_1__pO(this: Integer; p_form: Integer): Integer;
+function GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm(this: Integer; p_form: Integer): Integer;
 var
   l_form: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N82353: Boolean;
+  jfirst_N84000: Boolean;
   l_item: Integer;
 begin
   Result := 0;
@@ -278,14 +278,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N82353 := True;
+  jfirst_N84000 := True;
   while True do
   begin
-    if (not jfirst_N82353) then
+    if (not jfirst_N84000) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N82353 := False;
+    jfirst_N84000 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function SingleSensorGameUpdateProcessor__m_process_1__pO(this: Integer; p_anyType: Integer): Integer;
+function SingleSensorGameUpdateProcessor__m_process_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -52,7 +52,7 @@ begin
   l_anyType := p_anyType;
   Result := 0;
 end;
-function SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO(this: Integer; p_anyType: Integer): Integer;
+function SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin

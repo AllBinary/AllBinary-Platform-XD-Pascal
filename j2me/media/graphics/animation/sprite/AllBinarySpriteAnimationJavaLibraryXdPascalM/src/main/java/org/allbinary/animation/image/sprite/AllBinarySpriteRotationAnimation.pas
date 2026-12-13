@@ -35,7 +35,7 @@ begin
     Exit;
   end;
   AllBinarySpriteRotationAnimation__initFields(this);
-  jm_adjustAngle_1__hU(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
+  jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -67,7 +67,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_adjustAngle_1__hU(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
+  jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -84,7 +84,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_adjustAngle_1__hU(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
+  jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -92,7 +92,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(this: Integer; p_direction: Integer): Integer;
+function AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this: Integer; p_direction: Integer): Integer;
 var
   l_direction: Integer;
   l_angle: Integer;
@@ -113,7 +113,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO(this: Integer; p_angle: Integer): Integer;
+function AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this: Integer; p_angle: Integer): Integer;
 var
   l_angle: Integer;
 begin
@@ -147,7 +147,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO(this: Integer; p_angle: Integer): Integer;
+function AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this: Integer; p_angle: Integer): Integer;
 var
   l_angle: Integer;
 begin

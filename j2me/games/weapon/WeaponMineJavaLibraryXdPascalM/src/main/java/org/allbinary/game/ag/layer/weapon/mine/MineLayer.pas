@@ -92,7 +92,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), DropWeaponSound__s_getInstance_0());
+  jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), DropWeaponSound__s_getInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;

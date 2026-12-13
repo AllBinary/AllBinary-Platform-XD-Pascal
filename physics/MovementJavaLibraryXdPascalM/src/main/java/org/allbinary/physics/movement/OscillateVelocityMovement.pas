@@ -55,7 +55,7 @@ begin
   end;
   Result := this;
 end;
-function OscillateVelocityMovement__m_process_1__pO(this: Integer; p_layer: Integer): Integer;
+function OscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this: Integer; p_layer: Integer): Integer;
 var
   l_layer: Integer;
 begin

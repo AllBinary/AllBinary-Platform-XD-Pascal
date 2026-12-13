@@ -140,10 +140,10 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := Image__new_3(l_display, l_width, l_height);
+  Result := SwtGraphicsImage__new_3(l_display, l_width, l_height);
   Exit;
 end;
-function ImageUtil__m_createBufferedImage_3__pAIZ(this: Integer; p_bufferedImageArray: Integer; p_percent: Integer; p_scale: Integer): Integer;
+function ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean(this: Integer; p_bufferedImageArray: Integer; p_percent: Integer; p_scale: Integer): Integer;
 var
   l_bufferedImageArray: Integer;
   l_percent: Integer;
@@ -153,7 +153,7 @@ var
   l_bufferedImage: Integer;
   l_imageData: Integer;
   l_index: Integer;
-  jfirst_N91094: Boolean;
+  jfirst_N93154: Boolean;
   l_newWidth: Integer;
   l_newHeight: Integer;
 begin
@@ -171,14 +171,14 @@ begin
   l_bufferedImage := 0;
   l_imageData := 0;
   l_index := 0;
-  jfirst_N91094 := True;
+  jfirst_N93154 := True;
   while True do
   begin
-    if (not jfirst_N91094) then
+    if (not jfirst_N93154) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N91094 := False;
+    jfirst_N93154 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -195,7 +195,7 @@ begin
     end;
     l_newWidth := (jidiv((jgetf_width(l_imageData) * l_percent), 100));
     l_newHeight := (jidiv((jgetf_height(l_imageData) * l_percent), 100));
-    jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
+    jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
     if (jexc <> 0) then
     begin
       Break;
@@ -209,7 +209,7 @@ begin
   Result := l_scaledBufferedImageArray;
   Exit;
 end;
-function ImageUtil__m_createBufferedImage2_3__pADZ(this: Integer; p_bufferedImageArray: Integer; p_percent: Integer; p_scale: Integer): Integer;
+function ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean(this: Integer; p_bufferedImageArray: Integer; p_percent: Integer; p_scale: Integer): Integer;
 var
   l_bufferedImageArray: Integer;
   l_percent: Integer;
@@ -219,7 +219,7 @@ var
   l_bufferedImage: Integer;
   l_imageData: Integer;
   l_index: Integer;
-  jfirst_N91769: Boolean;
+  jfirst_N93829: Boolean;
   l_newWidth: Integer;
   l_newHeight: Integer;
 begin
@@ -237,14 +237,14 @@ begin
   l_bufferedImage := 0;
   l_imageData := 0;
   l_index := 0;
-  jfirst_N91769 := True;
+  jfirst_N93829 := True;
   while True do
   begin
-    if (not jfirst_N91769) then
+    if (not jfirst_N93829) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N91769 := False;
+    jfirst_N93829 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -261,7 +261,7 @@ begin
     end;
     l_newWidth := jr_d2i((jd((jf(jl2d(jgetf_width(l_imageData))) * jf(l_percent)))));
     l_newHeight := jr_d2i((jd((jf(jl2d(jgetf_height(l_imageData))) * jf(l_percent)))));
-    jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
+    jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
     if (jexc <> 0) then
     begin
       Break;
@@ -275,7 +275,7 @@ begin
   Result := l_scaledBufferedImageArray;
   Exit;
 end;
-function ImageUtil__m_createBufferedImage3_4__pAIIZ(this: Integer; p_bufferedImageArray: Integer; p_width: Integer; p_height: Integer; p_scale: Integer): Integer;
+function ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean(this: Integer; p_bufferedImageArray: Integer; p_width: Integer; p_height: Integer; p_scale: Integer): Integer;
 var
   l_bufferedImageArray: Integer;
   l_width: Integer;
@@ -284,7 +284,7 @@ var
   l_size: Integer;
   l_scaledBufferedImageArray: Integer;
   l_index: Integer;
-  jfirst_N92372: Boolean;
+  jfirst_N94432: Boolean;
 begin
   Result := 0;
   l_bufferedImageArray := p_bufferedImageArray;
@@ -299,14 +299,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N92372 := True;
+  jfirst_N94432 := True;
   while True do
   begin
-    if (not jfirst_N92372) then
+    if (not jfirst_N94432) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N92372 := False;
+    jfirst_N94432 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -325,7 +325,7 @@ begin
   Result := l_scaledBufferedImageArray;
   Exit;
 end;
-function ImageUtil__m_createBufferedImage4_3__pOII(this: Integer; p_bufferedImage: Integer; p_newWidth: Integer; p_newHeight: Integer): Integer;
+function ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int(this: Integer; p_bufferedImage: Integer; p_newWidth: Integer; p_newHeight: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_newWidth: Integer;
@@ -335,10 +335,10 @@ begin
   l_bufferedImage := p_bufferedImage;
   l_newWidth := p_newWidth;
   l_newHeight := p_newHeight;
-  Result := jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, 1);
+  Result := jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, 1);
   Exit;
 end;
-function ImageUtil__m_createBufferedImage5_4__pOIIZ(this: Integer; p_bufferedImage: Integer; p_newWidth: Integer; p_newHeight: Integer; p_scale: Integer): Integer;
+function ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean(this: Integer; p_bufferedImage: Integer; p_newWidth: Integer; p_newHeight: Integer; p_scale: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_newWidth: Integer;
@@ -350,10 +350,10 @@ begin
   l_newWidth := p_newWidth;
   l_newHeight := p_newHeight;
   l_scale := p_scale;
-  Result := jm_createBufferedImage6_5__hOIIZZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0);
+  Result := jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0);
   Exit;
 end;
-function ImageUtil__m_createBufferedImage6_5__pOIIZZ(this: Integer; p_bufferedImage: Integer; p_newWidth: Integer; p_newHeight: Integer; p_scale: Integer; p_allowTranslate: Integer): Integer;
+function ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(this: Integer; p_bufferedImage: Integer; p_newWidth: Integer; p_newHeight: Integer; p_scale: Integer; p_allowTranslate: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_newWidth: Integer;
@@ -419,7 +419,7 @@ begin
       Exit;
     end;
   end;
-  l_newBufferedImage := Image__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight);
+  l_newBufferedImage := SwtGraphicsImage__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -449,7 +449,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setTransform_1__hO(l_gc, l_affineTransform);
+  jm_setTransform_1__hO__xTransform(l_gc, l_affineTransform);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -467,7 +467,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_drawImage_9__hOIIUIIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight);
+  jm_drawImage_9__hOIIUUIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -482,7 +482,7 @@ begin
   Result := l_newBufferedImage;
   Exit;
 end;
-function ImageUtil__m_drawTransformedImage_6__pOOIIII(this: Integer; p_image: Integer; p_parent: Integer; p_dx: Integer; p_dy: Integer; p_width: Integer; p_height: Integer): Integer;
+function ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int(this: Integer; p_image: Integer; p_parent: Integer; p_dx: Integer; p_dy: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_image: Integer;
   l_parent: Integer;
@@ -499,13 +499,13 @@ begin
   l_dy := p_dy;
   l_width := p_width;
   l_height := p_height;
-  l_imageCanvas := Canvas__new_2(l_parent, SWT__sget_NONE());
+  l_imageCanvas := SwtWidgetsCanvas__new_2(l_parent, SWT__sget_NONE());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_addPaintListener_1__hO(l_imageCanvas, ImageUtil_1__new_6(this, l_dx, l_dy, l_image, l_width, l_height));
+  jm_addPaintListener_1__hO__xPaintListener(l_imageCanvas, ImageUtil_1__new_6(this, l_dx, l_dy, l_image, l_width, l_height));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -514,7 +514,7 @@ begin
   Result := l_imageCanvas;
   Exit;
 end;
-function ImageUtil__m_toString_1__pO(this: Integer; p_bufferedImage: Integer): Integer;
+function ImageUtil__m_toString_1__pO__xSwtGraphicsImage(this: Integer; p_bufferedImage: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_commonLabels: Integer;
@@ -625,7 +625,7 @@ begin
   end;
   Result := this;
 end;
-function ImageUtil_1__m_paintControl_1__pO(this: Integer; p_event: Integer): Integer;
+function ImageUtil_1__m_paintControl_1__pO__xPaintEvent(this: Integer; p_event: Integer): Integer;
 var
   l_event: Integer;
   l_gc: Integer;
@@ -658,7 +658,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_drawImage_9__hOIIUIIIII(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this));
+  jm_drawImage_9__hOIIUUIIII(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this));
   if (jexc <> 0) then
   begin
     Result := 0;

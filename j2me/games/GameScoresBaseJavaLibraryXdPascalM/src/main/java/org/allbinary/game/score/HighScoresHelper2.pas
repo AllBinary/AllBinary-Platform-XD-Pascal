@@ -57,7 +57,7 @@ begin
   end;
   Result := this;
 end;
-function HighScoresHelper2__m_setSelectedHighScores_1__pO(this: Integer; p_selectedHighScores: Integer): Integer;
+function HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores(this: Integer; p_selectedHighScores: Integer): Integer;
 var
   l_selectedHighScores: Integer;
 begin
@@ -72,13 +72,13 @@ begin
   Result := HighScoresHelper2__uget_selectedHighScores(this);
   Exit;
 end;
-function HighScoresHelper2__m_setHighScoresArray_1__pA(this: Integer; p_highScoresArrayP: Integer): Integer;
+function HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA(this: Integer; p_highScoresArrayP: Integer): Integer;
 var
   l_highScoresArrayP: Integer;
 begin
   Result := 0;
   l_highScoresArrayP := p_highScoresArrayP;
-  HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP);
+  HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this, l_highScoresArrayP);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -106,7 +106,7 @@ begin
   Result := 0;
   if (jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)) = 0) then
   begin
-    jm_setSelectedHighScores_1__hU(this, NullHighScoresSingletonFactory__s_getInstance_0());
+    jm_setSelectedHighScores_1__hU__xHighScores(this, NullHighScoresSingletonFactory__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;

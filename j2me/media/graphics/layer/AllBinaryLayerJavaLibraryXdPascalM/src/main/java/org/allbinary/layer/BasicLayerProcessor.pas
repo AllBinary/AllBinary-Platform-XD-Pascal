@@ -73,7 +73,7 @@ begin
   end;
   Result := this;
 end;
-function BasicLayerProcessor__m_add_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin
@@ -90,7 +90,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicLayerProcessor__m_process_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
 begin

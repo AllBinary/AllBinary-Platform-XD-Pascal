@@ -196,7 +196,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(this), (BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_totalLength)));
+  jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(this), (BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_totalLength)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -216,31 +216,31 @@ var
 begin
   Result := 0;
   l_basicColor := p_basicColor;
-  SelectionHudPaintable__m_setBasicColorP_1__hO(this, l_basicColor);
+  SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_productivityHud(this), l_basicColor);
+  jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_productivityHud(this), l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_basicColor);
+  jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_healthHud(this), l_basicColor);
+  jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_healthHud(this), l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_basicColor);
+  jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -254,37 +254,37 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  SelectionHudPaintable__m_paint_1__hO(this, l_graphics);
+  SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_process_1__hO(BuildingInfoHudPaintable__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(BuildingInfoHudPaintable__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(BuildingInfoHudPaintable__uget_productivityHud(this), l_graphics);
+  jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_productivityHud(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_graphics);
+  jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(BuildingInfoHudPaintable__uget_healthHud(this), l_graphics);
+  jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_healthHud(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_graphics);
+  jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -358,7 +358,7 @@ begin
   BuildingInfoHudPaintable__uset_rtsLayer(this, l_rtsLayer);
   Result := 0;
 end;
-// jclass BuildingNumberHud extends SelectionHudPaintable
+// jclass BuildingNumberHud extends NumberStringHud
 // jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 // jouter BuildingNumberHud BuildingInfoHudPaintable
 var BuildingNumberHud__sinit: Integer = 0;
@@ -371,7 +371,7 @@ begin
     Exit;
   end;
   BuildingNumberHud__sinit := 1;
-  SelectionHudPaintable__clinit();
+  NumberStringHud__clinit();
   Result := 0;
 end;
 function BuildingNumberHud__initFields(this: Integer): Integer;
@@ -379,7 +379,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function BuildingInfoHudPaintable__init_9(this: Integer; p_label: Integer; p_maximum: Integer; p_basicHudFactory: Integer; p_basicColor: Integer; p_baseTextX: Integer; p_baseY: Integer; p_row: Integer; p_prefixLength: Integer; p_positionBeforeMeasurement: Integer): Integer;
+function BuildingNumberHud__init_9(this: Integer; p_label: Integer; p_maximum: Integer; p_basicHudFactory: Integer; p_basicColor: Integer; p_baseTextX: Integer; p_baseY: Integer; p_row: Integer; p_prefixLength: Integer; p_positionBeforeMeasurement: Integer): Integer;
 var
   l_label: Integer;
   l_maximum: Integer;
@@ -401,28 +401,28 @@ begin
   l_row := p_row;
   l_prefixLength := p_prefixLength;
   l_positionBeforeMeasurement := p_positionBeforeMeasurement;
-  SelectionHudPaintable__init_6(this, l_label, l_maximum, jgetf_ABSOLUTE(l_basicHudFactory), jgetf_HORIZONTAL(l_basicHudFactory), 0, l_basicColor);
+  NumberStringHud__init_6(this, l_label, l_maximum, jgetf_ABSOLUTE(l_basicHudFactory), jgetf_HORIZONTAL(l_basicHudFactory), 0, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  BuildingInfoHudPaintable__initFields(this);
-  BuildingInfoHudPaintable__uset_baseTextX(this, l_baseTextX);
-  BuildingInfoHudPaintable__uset_baseY(this, l_baseY);
-  BuildingInfoHudPaintable__uset_row(this, l_row);
-  BuildingInfoHudPaintable__uset_prefixLength(this, l_prefixLength);
-  BuildingInfoHudPaintable__uset_positionBeforeMeasurement(this, l_positionBeforeMeasurement);
+  BuildingNumberHud__initFields(this);
+  BuildingNumberHud__uset_baseTextX(this, l_baseTextX);
+  BuildingNumberHud__uset_baseY(this, l_baseY);
+  BuildingNumberHud__uset_row(this, l_row);
+  BuildingNumberHud__uset_prefixLength(this, l_prefixLength);
+  BuildingNumberHud__uset_positionBeforeMeasurement(this, l_positionBeforeMeasurement);
   Result := 0;
 end;
-function BuildingInfoHudPaintable__new_9(p_label: Integer; p_maximum: Integer; p_basicHudFactory: Integer; p_basicColor: Integer; p_baseTextX: Integer; p_baseY: Integer; p_row: Integer; p_prefixLength: Integer; p_positionBeforeMeasurement: Integer): Integer;
+function BuildingNumberHud__new_9(p_label: Integer; p_maximum: Integer; p_basicHudFactory: Integer; p_basicColor: Integer; p_baseTextX: Integer; p_baseY: Integer; p_row: Integer; p_prefixLength: Integer; p_positionBeforeMeasurement: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  BuildingInfoHudPaintable__clinit();
-  this := jnew(jcid_BuildingInfoHudPaintable, jsize_BuildingInfoHudPaintable);
-  BuildingInfoHudPaintable__init_9(this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement);
+  BuildingNumberHud__clinit();
+  this := jnew(jcid_BuildingNumberHud, jsize_BuildingNumberHud);
+  BuildingNumberHud__init_9(this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -430,16 +430,16 @@ begin
   end;
   Result := this;
 end;
-function BuildingInfoHudPaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function BuildingNumberHud__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
 begin
   Result := 0;
   l_graphics := p_graphics;
-  if (BuildingInfoHudPaintable__uget_positionBeforeMeasurement(this) = 0) then
+  if (BuildingNumberHud__uget_positionBeforeMeasurement(this) = 0) then
   begin
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -452,21 +452,21 @@ begin
     Result := 0;
     Exit;
   end;
-  BuildingInfoHudPaintable__uset_updateMaxWidth(this, (BuildingInfoHudPaintable__uget_baseTextX(this) + (BuildingInfoHudPaintable__uget_prefixLength(this) * jm_getHeight_0(l_font))));
+  BuildingNumberHud__uset_updateMaxWidth(this, (BuildingNumberHud__uget_baseTextX(this) + (BuildingNumberHud__uget_prefixLength(this) * jm_getHeight_0(l_font))));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  BuildingInfoHudPaintable__uset_updateMaxHeight(this, (BuildingInfoHudPaintable__uget_baseY(this) + (BuildingInfoHudPaintable__uget_row(this) * jm_getHeight_0(l_font))));
+  BuildingNumberHud__uset_updateMaxHeight(this, (BuildingNumberHud__uget_baseY(this) + (BuildingNumberHud__uget_row(this) * jm_getHeight_0(l_font))));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  if (BuildingInfoHudPaintable__uget_positionBeforeMeasurement(this) <> 0) then
+  if (BuildingNumberHud__uget_positionBeforeMeasurement(this) <> 0) then
   begin
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if (jexc <> 0) then
     begin
       Result := 0;

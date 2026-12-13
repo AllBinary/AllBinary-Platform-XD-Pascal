@@ -86,7 +86,7 @@ begin
   end;
   Result := this;
 end;
-function CanvasDrawLineString__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -113,7 +113,7 @@ begin
   end;
   Result := 0;
 end;
-function CanvasDrawLineString__m_paint_3__pOSI(this: Integer; p_graphics: Integer; p_string: Integer; p_line: Integer): Integer;
+function CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int(this: Integer; p_graphics: Integer; p_string: Integer; p_line: Integer): Integer;
 var
   l_graphics: Integer;
   l_string: Integer;

@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function ScrollOverImmediateAI__m_processAI_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function ScrollOverImmediateAI__m_processAI_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_ownerLayerInterface: Integer;

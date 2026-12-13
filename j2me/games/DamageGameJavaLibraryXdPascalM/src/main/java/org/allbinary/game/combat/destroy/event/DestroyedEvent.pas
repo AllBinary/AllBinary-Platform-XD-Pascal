@@ -79,7 +79,7 @@ begin
   Result := DestroyedEvent__uget_allBinaryLayerInterface(this);
   Exit;
 end;
-function DestroyedEvent__m_setAllBinaryGameCanvas_1__pO(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
+function DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas(this: Integer; p_allBinaryGameCanvas: Integer): Integer;
 var
   l_allBinaryGameCanvas: Integer;
 begin
@@ -88,7 +88,7 @@ begin
   DestroyedEvent__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas);
   Result := 0;
 end;
-function DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this: Integer; p_allBinaryLayerInterface: Integer): Integer;
+function DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(this: Integer; p_allBinaryLayerInterface: Integer): Integer;
 var
   l_allBinaryLayerInterface: Integer;
 begin

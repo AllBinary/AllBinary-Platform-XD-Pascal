@@ -118,7 +118,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getVersion_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getVersion_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;

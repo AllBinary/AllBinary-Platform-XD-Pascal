@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function TimedVectorAnimationFactory__m_getInstance_2__pAO(this: Integer; p_points: Integer; p_basicColor: Integer): Integer;
+function TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor(this: Integer; p_points: Integer; p_basicColor: Integer): Integer;
 var
   l_points: Integer;
   l_basicColor: Integer;

@@ -100,7 +100,7 @@ begin
   jr_aput(jt_0, 3, l_SIZE_FIVE);
   jr_aput(jt_0, 4, l_SIZE_SIX);
   l_SIZE := jt_0;
-  BasicGameResources__m_init_2__hSA(this, l_ROOT, l_SIZE);
+  BasicGameResources__m_init_2__hSA__xString_StringA(this, l_ROOT, l_SIZE);
   if (jexc <> 0) then
   begin
     Result := 0;

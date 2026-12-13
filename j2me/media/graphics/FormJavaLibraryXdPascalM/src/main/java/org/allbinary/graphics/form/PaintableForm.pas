@@ -110,7 +110,7 @@ begin
   end;
   Result := this;
 end;
-function PaintableForm__m_init_2__pOO(this: Integer; p_rectangle: Integer; p_formType: Integer): Integer;
+function PaintableForm__m_init_2__pOO__xRectangle_FormType(this: Integer; p_rectangle: Integer; p_formType: Integer): Integer;
 var
   l_rectangle: Integer;
   l_formType: Integer;

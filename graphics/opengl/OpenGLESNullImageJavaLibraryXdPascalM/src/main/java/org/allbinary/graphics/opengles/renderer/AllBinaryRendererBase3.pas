@@ -51,7 +51,7 @@ begin
   end;
   Result := this;
 end;
-function AllBinaryRendererBase3__m_update_1__pO(this: Integer; p_gl: Integer): Integer;
+function AllBinaryRendererBase3__m_update_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
   l_openGLESImage: Integer;
@@ -81,7 +81,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryRendererBase3__m_add_1__pO(this: Integer; p_image: Integer): Integer;
+function AllBinaryRendererBase3__m_add_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
 begin

@@ -142,7 +142,7 @@ begin
   end;
   Result := this;
 end;
-function GameConfiguration__m_setValue_1__pO(this: Integer; p_value: Integer): Integer;
+function GameConfiguration__m_setValue_1__pO__xInteger(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
   l_oldValue: Integer;
@@ -168,7 +168,7 @@ begin
   Result := GameConfiguration__uget_value(this);
   Exit;
 end;
-function GameConfiguration__m_setMaxValue_1__pO(this: Integer; p_maxValue: Integer): Integer;
+function GameConfiguration__m_setMaxValue_1__pO__xInteger(this: Integer; p_maxValue: Integer): Integer;
 var
   l_maxValue: Integer;
 begin
@@ -183,7 +183,7 @@ begin
   Result := GameConfiguration__uget_maxValue(this);
   Exit;
 end;
-function GameConfiguration__m_setMinValue_1__pO(this: Integer; p_minValue: Integer): Integer;
+function GameConfiguration__m_setMinValue_1__pO__xInteger(this: Integer; p_minValue: Integer): Integer;
 var
   l_minValue: Integer;
 begin
@@ -213,7 +213,7 @@ begin
   Result := GameConfiguration__uget_name(this);
   Exit;
 end;
-function GameConfiguration__m_setDefaultValue_1__pO(this: Integer; p_defaultValue: Integer): Integer;
+function GameConfiguration__m_setDefaultValue_1__pO__xInteger(this: Integer; p_defaultValue: Integer): Integer;
 var
   l_defaultValue: Integer;
 begin
@@ -325,7 +325,7 @@ begin
   Result := jm_toString_0(l_stringBuffer);
   Exit;
 end;
-function GameConfiguration__m_setModifiable_1__pO(this: Integer; p_modifiable: Integer): Integer;
+function GameConfiguration__m_setModifiable_1__pO__xBoolean(this: Integer; p_modifiable: Integer): Integer;
 var
   l_modifiable: Integer;
 begin

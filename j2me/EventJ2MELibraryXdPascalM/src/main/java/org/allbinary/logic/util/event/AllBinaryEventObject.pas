@@ -71,7 +71,7 @@ begin
   Result := AllBinaryEventObject__uget_source(this);
   Exit;
 end;
-function AllBinaryEventObject__m_setSource_1__pO(this: Integer; p_source: Integer): Integer;
+function AllBinaryEventObject__m_setSource_1__pO__xAny(this: Integer; p_source: Integer): Integer;
 var
   l_source: Integer;
 begin

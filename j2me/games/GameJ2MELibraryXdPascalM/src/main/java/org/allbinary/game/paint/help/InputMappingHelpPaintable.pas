@@ -179,7 +179,7 @@ begin
   end;
   Result := this;
 end;
-function InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -193,9 +193,9 @@ var
   l_input: Integer;
   l_size2: Integer;
   l_index: Integer;
-  jfirst_N73813: Boolean;
+  jfirst_N73163: Boolean;
   l_index2: Integer;
-  jfirst_N74608: Boolean;
+  jfirst_N73958: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -267,14 +267,14 @@ begin
   l_input := 0;
   l_size2 := 0;
   l_index := 0;
-  jfirst_N73813 := True;
+  jfirst_N73163 := True;
   while True do
   begin
-    if (not jfirst_N73813) then
+    if (not jfirst_N73163) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73813 := False;
+    jfirst_N73163 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -340,14 +340,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N74608 := True;
+    jfirst_N73958 := True;
     while True do
     begin
-      if (not jfirst_N74608) then
+      if (not jfirst_N73958) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N74608 := False;
+      jfirst_N73958 := False;
       if (not (l_index2 < l_size2)) then
       begin
         Break;
@@ -425,7 +425,7 @@ begin
   end;
   Result := 0;
 end;
-function InputMappingHelpPaintable__m_update_2__pOO(this: Integer; p_selectedGameKey: Integer; p_selectedInput: Integer): Integer;
+function InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this: Integer; p_selectedGameKey: Integer; p_selectedInput: Integer): Integer;
 var
   l_selectedGameKey: Integer;
   l_selectedInput: Integer;
@@ -440,10 +440,10 @@ var
   l_gameKey: Integer;
   l_list: Integer;
   l_index: Integer;
-  jfirst_N76295: Boolean;
+  jfirst_N75645: Boolean;
   l_size2: Integer;
   l_index2: Integer;
-  jfirst_N76523: Boolean;
+  jfirst_N75873: Boolean;
   l_indexOfSelectedInput: Integer;
 begin
   Result := 0;
@@ -496,14 +496,14 @@ begin
   l_gameKey := 0;
   l_list := 0;
   l_index := 0;
-  jfirst_N76295 := True;
+  jfirst_N75645 := True;
   while True do
   begin
-    if (not jfirst_N76295) then
+    if (not jfirst_N75645) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76295 := False;
+    jfirst_N75645 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -534,14 +534,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N76523 := True;
+    jfirst_N75873 := True;
     while True do
     begin
-      if (not jfirst_N76523) then
+      if (not jfirst_N75873) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N76523 := False;
+      jfirst_N75873 := False;
       if (not (l_index2 < l_size2)) then
       begin
         Break;
@@ -624,7 +624,7 @@ begin
   InputMappingHelpPaintable__uset_keyMappingArray(this, l_keyMappingArray);
   InputMappingHelpPaintable__uset_actionBasicColor(this, l_actionBasicColor);
   InputMappingHelpPaintable__uset_inputBasicColorArray(this, l_inputBasicColorArray);
-  HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo);
+  HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -633,14 +633,14 @@ begin
   InputMappingHelpPaintable__uset_myFontProcessor(this, InputMappingHelpPaintable__uget_updateMyFontProcessor(this));
   Result := 0;
 end;
-function InputMappingHelpPaintable__m_get_1__pO(this: Integer; p_keyList: Integer): Integer;
+function InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this: Integer; p_keyList: Integer): Integer;
 var
   l_keyList: Integer;
   l_stringBuffer: Integer;
   l_key: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77712: Boolean;
+  jfirst_N77062: Boolean;
 begin
   Result := 0;
   l_keyList := p_keyList;
@@ -658,14 +658,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N77712 := True;
+  jfirst_N77062 := True;
   while True do
   begin
-    if (not jfirst_N77712) then
+    if (not jfirst_N77062) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77712 := False;
+    jfirst_N77062 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -719,7 +719,7 @@ begin
   Result := jm_toString_0(l_stringBuffer);
   Exit;
 end;
-function InputMappingHelpPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function InputMappingHelpPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_halfWidth: Integer;
@@ -734,9 +734,9 @@ var
   l_sep: Integer;
   l_beginWidth: Integer;
   l_index: Integer;
-  jfirst_N78746: Boolean;
+  jfirst_N78096: Boolean;
   l_index2: Integer;
-  jfirst_N79208: Boolean;
+  jfirst_N78558: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -775,14 +775,14 @@ begin
   l_sep := 0;
   l_beginWidth := 0;
   l_index := 0;
-  jfirst_N78746 := True;
+  jfirst_N78096 := True;
   while True do
   begin
-    if (not jfirst_N78746) then
+    if (not jfirst_N78096) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N78746 := False;
+    jfirst_N78096 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -825,14 +825,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N79208 := True;
+    jfirst_N78558 := True;
     while True do
     begin
-      if (not jfirst_N79208) then
+      if (not jfirst_N78558) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N79208 := False;
+      jfirst_N78558 := False;
       if (not (l_index2 < l_size2)) then
       begin
         Break;

@@ -88,7 +88,7 @@ begin
   l_geographicMapInterface := p_geographicMapInterface;
   l_pathFindingInfo := p_pathFindingInfo;
   l_totalPaths := p_totalPaths;
-  l_geographicMapCellPositionBasicArrayList := jm_create_3__hOOI(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths);
+  l_geographicMapCellPositionBasicArrayList := jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -149,7 +149,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_geographicMapCellPositionBasicArrayList := jm_searchTotalPath_3__hOOI(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths);
+  l_geographicMapCellPositionBasicArrayList := jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -192,7 +192,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_geographicMapCellPositionBasicArrayList := jm_searchTotalPathN_4__hOOIO(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState);
+  l_geographicMapCellPositionBasicArrayList := jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState);
   if (jexc <> 0) then
   begin
     Result := 0;

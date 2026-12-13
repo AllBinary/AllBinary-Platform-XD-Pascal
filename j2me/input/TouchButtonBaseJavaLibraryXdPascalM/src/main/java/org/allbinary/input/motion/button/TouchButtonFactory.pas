@@ -104,7 +104,7 @@ begin
   end;
   Result := 0;
 end;
-function TouchButtonFactory__m_toggle_2__pZO(this: Integer; p_save: Integer; p_list: Integer): Integer;
+function TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList(this: Integer; p_save: Integer; p_list: Integer): Integer;
 var
   l_save: Integer;
   l_list: Integer;
@@ -142,7 +142,7 @@ begin
   end;
   Result := 0;
 end;
-function TouchButtonFactory__m_setList_1__pO(this: Integer; p_list: Integer): Integer;
+function TouchButtonFactory__m_setList_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
 begin

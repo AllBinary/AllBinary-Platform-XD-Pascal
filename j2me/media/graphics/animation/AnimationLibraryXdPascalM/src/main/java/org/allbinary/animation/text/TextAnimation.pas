@@ -99,7 +99,7 @@ begin
   end;
   Result := this;
 end;
-function TextAnimation__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function TextAnimation__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -162,7 +162,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function TextAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function TextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -186,14 +186,14 @@ begin
   end;
   Result := 0;
 end;
-function TextAnimation__m_paintXYNoUpdate_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
   l_y: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77363: Boolean;
+  jfirst_N70862: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -207,14 +207,14 @@ begin
   end;
   l_size := jr_alen(TextAnimation__uget_textArrayP(this));
   l_index := 0;
-  jfirst_N77363 := True;
+  jfirst_N70862 := True;
   while True do
   begin
-    if (not jfirst_N77363) then
+    if (not jfirst_N70862) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77363 := False;
+    jfirst_N70862 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -232,7 +232,7 @@ begin
   end;
   Result := 0;
 end;
-function TextAnimation__m_setTextWithOnMeasure_2__pSO(this: Integer; p_text: Integer; p_textChangeListener: Integer): Integer;
+function TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this: Integer; p_text: Integer; p_textChangeListener: Integer): Integer;
 var
   l_text: Integer;
   l_textChangeListener: Integer;
@@ -258,7 +258,7 @@ var
   l_endIndex: Integer;
   l_textArray: Integer;
   l_size: Integer;
-  jfirst_N78436: Boolean;
+  jfirst_N71935: Boolean;
 begin
   Result := 0;
   l_text := p_text;
@@ -322,14 +322,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N78436 := True;
+    jfirst_N71935 := True;
     while True do
     begin
-      if (not jfirst_N78436) then
+      if (not jfirst_N71935) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N78436 := False;
+      jfirst_N71935 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

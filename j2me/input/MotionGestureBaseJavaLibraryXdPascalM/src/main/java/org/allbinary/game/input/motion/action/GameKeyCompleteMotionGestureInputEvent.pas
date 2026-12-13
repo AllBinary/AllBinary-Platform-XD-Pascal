@@ -104,12 +104,12 @@ begin
   Result := 0;
   while True do
   begin
-    jm_setGameKey_1__hU(this, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(this), jm_getId_0(jm_getMotionGestureInput_0(this))));
+    jm_setGameKey_1__hU__xGameKey(this, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(this), jm_getId_0(jm_getMotionGestureInput_0(this))));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_setGameKeyEvent_1__hU(this, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(this), this, jm_getGameKey_0(this)));
+    jm_setGameKeyEvent_1__hU__xGameKeyEvent(this, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(this), this, jm_getGameKey_0(this)));
     if (jexc <> 0) then
     begin
       Break;
@@ -140,7 +140,7 @@ begin
   end;
   Result := 0;
 end;
-function GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin
@@ -155,7 +155,7 @@ begin
   Result := GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this);
   Exit;
 end;
-function GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO(this: Integer; p_gameKey: Integer): Integer;
+function GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey(this: Integer; p_gameKey: Integer): Integer;
 var
   l_gameKey: Integer;
 begin

@@ -59,13 +59,13 @@ begin
   end;
   Result := this;
 end;
-function LayerPlacer__m_processList_1__pO(this: Integer; p_list: Integer): Integer;
+function LayerPlacer__m_processList_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_size: Integer;
   l_layerPlacementInterface: Integer;
   l_index: Integer;
-  jfirst_N70008: Boolean;
+  jfirst_N72056: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -77,14 +77,14 @@ begin
   end;
   l_layerPlacementInterface := 0;
   l_index := 0;
-  jfirst_N70008 := True;
+  jfirst_N72056 := True;
   while True do
   begin
-    if (not jfirst_N70008) then
+    if (not jfirst_N72056) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70008 := False;
+    jfirst_N72056 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -107,7 +107,7 @@ begin
   end;
   Result := 0;
 end;
-function LayerPlacer__m_process_1__pO(this: Integer; p_layerPlacementInterface: Integer): Integer;
+function LayerPlacer__m_process_1__pO__xLayerPlacementInterface(this: Integer; p_layerPlacementInterface: Integer): Integer;
 var
   l_layerPlacementInterface: Integer;
   l_relativePoint: Integer;
@@ -198,7 +198,7 @@ begin
   end;
   Result := 0;
 end;
-function LayerPlacer__m_getPoint_1__pO(this: Integer; p_layerPlacementInterface: Integer): Integer;
+function LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface(this: Integer; p_layerPlacementInterface: Integer): Integer;
 var
   l_layerPlacementInterface: Integer;
   l_pointFactory: Integer;

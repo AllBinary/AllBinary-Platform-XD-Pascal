@@ -62,60 +62,60 @@ begin
   end;
   Result := this;
 end;
-function SecretComposite__m_encrypt_1__pA(this: Integer; p_array: Integer): Integer;
+function SecretComposite__m_encrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
 begin
   Result := 0;
   l_array := p_array;
-  l_array := jm_mutilate_1__hA(this, l_array);
+  l_array := jm_mutilate_1__hA__xbyteA(this, l_array);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_init_2__hUO(SecretComposite__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), SecretComposite__uget_secretKey(this));
+  jm_init_2__hIO(SecretComposite__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), SecretComposite__uget_secretKey(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Result := jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array);
+  Result := jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this), l_array);
   Exit;
 end;
-function SecretComposite__m_decrypt_1__pA(this: Integer; p_array: Integer): Integer;
+function SecretComposite__m_decrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
 begin
   Result := 0;
   l_array := p_array;
-  jm_init_2__hUO(SecretComposite__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this));
+  jm_init_2__hIO(SecretComposite__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Result := jm_mutilate_1__hU(this, jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array));
+  Result := jm_mutilate_1__hU__xbyteA(this, jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this), l_array));
   Exit;
 end;
-function SecretComposite__m_mutilate_1__pA(this: Integer; p_array: Integer): Integer;
+function SecretComposite__m_mutilate_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
   l_index: Integer;
-  jfirst_N66844: Boolean;
+  jfirst_N67022: Boolean;
   l_value: Integer;
 begin
   Result := 0;
   l_array := p_array;
   l_index := 0;
-  jfirst_N66844 := True;
+  jfirst_N67022 := True;
   while True do
   begin
-    if (not jfirst_N66844) then
+    if (not jfirst_N67022) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66844 := False;
+    jfirst_N67022 := False;
     if (not (l_index < jr_alen(SecretComposite__uget_key(this)))) then
     begin
       Break;
@@ -127,7 +127,7 @@ begin
     end;
     if ((l_value < 8) and (l_value > 0)) then
     begin
-      l_array := jm_xorByte_2__hAI(SecretComposite__uget_byteUtil(this), l_array, l_value);
+      l_array := jm_xorByte_2__hAI__xbyteA_int(SecretComposite__uget_byteUtil(this), l_array, l_value);
       if (jexc <> 0) then
       begin
         Break;

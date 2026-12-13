@@ -184,7 +184,7 @@ begin
   end;
   Result := 0;
 end;
-function GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(this: Integer; p_canvas: Integer; p_keyCode: Integer; p_deviceId: Integer): Integer;
+function GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(this: Integer; p_canvas: Integer; p_keyCode: Integer; p_deviceId: Integer): Integer;
 var
   l_canvas: Integer;
   l_keyCode: Integer;
@@ -202,7 +202,7 @@ begin
   end;
   Result := 0;
 end;
-function GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ(this: Integer; p_canvas: Integer; p_keyCode: Integer; p_deviceId: Integer; p_repeated: Integer): Integer;
+function GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean(this: Integer; p_canvas: Integer; p_keyCode: Integer; p_deviceId: Integer; p_repeated: Integer): Integer;
 var
   l_canvas: Integer;
   l_keyCode: Integer;

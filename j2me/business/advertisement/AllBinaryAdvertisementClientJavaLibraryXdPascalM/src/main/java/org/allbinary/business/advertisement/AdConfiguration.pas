@@ -73,7 +73,7 @@ begin
   Result := jr_newArray(0);
   Exit;
 end;
-function AdConfiguration__m_process_1__pO(this: Integer; p_gameState: Integer): Integer;
+function AdConfiguration__m_process_1__pO__xGameState(this: Integer; p_gameState: Integer): Integer;
 var
   l_gameState: Integer;
 begin

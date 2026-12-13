@@ -72,14 +72,14 @@ begin
   end;
   Result := this;
 end;
-function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(this: Integer; p_list: Integer): Integer;
+function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_configuration: Integer;
   l_commandActionsList: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69522: Boolean;
+  jfirst_N68490: Boolean;
   l_association: Integer;
   l_completeMotionGestureInputEvent: Integer;
 begin
@@ -104,14 +104,14 @@ begin
     Exit;
   end;
   l_index := (l_size - 1);
-  jfirst_N69522 := True;
+  jfirst_N68490 := True;
   while True do
   begin
-    if (not jfirst_N69522) then
+    if (not jfirst_N68490) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N69522 := False;
+    jfirst_N68490 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

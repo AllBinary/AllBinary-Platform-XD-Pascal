@@ -52,13 +52,13 @@ begin
   end;
   Result := this;
 end;
-function ComboSequenceAI__m_processAI_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_artificialIntelligenceInterfaceArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70244: Boolean;
+  jfirst_N72271: Boolean;
 begin
   Result := 0;
   l_allBinaryLayerManager := p_allBinaryLayerManager;
@@ -70,14 +70,14 @@ begin
   end;
   l_size := jr_alen(l_artificialIntelligenceInterfaceArray);
   l_index := 0;
-  jfirst_N70244 := True;
+  jfirst_N72271 := True;
   while True do
   begin
-    if (not jfirst_N70244) then
+    if (not jfirst_N72271) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70244 := False;
+    jfirst_N72271 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

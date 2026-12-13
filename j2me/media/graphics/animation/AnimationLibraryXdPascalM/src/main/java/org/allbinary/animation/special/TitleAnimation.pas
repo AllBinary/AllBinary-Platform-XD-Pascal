@@ -177,7 +177,7 @@ begin
   end;
   Result := 0;
 end;
-function TitleAnimation__m_setSequence_1__pA(this: Integer; p_sequence: Integer): Integer;
+function TitleAnimation__m_setSequence_1__pA__xintA(this: Integer; p_sequence: Integer): Integer;
 var
   l_sequence: Integer;
 begin
@@ -207,19 +207,19 @@ function TitleAnimation__m_setFrame_1__pI(this: Integer; p_frame: Integer): Inte
 var
   l_frame: Integer;
   l_index: Integer;
-  jfirst_N71363: Boolean;
+  jfirst_N71349: Boolean;
 begin
   Result := 0;
   l_frame := p_frame;
   l_index := 0;
-  jfirst_N71363 := True;
+  jfirst_N71349 := True;
   while True do
   begin
-    if (not jfirst_N71363) then
+    if (not jfirst_N71349) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71363 := False;
+    jfirst_N71349 := False;
     if (not (l_index < TitleAnimation__uget_sizeP(this))) then
     begin
       Break;
@@ -276,18 +276,18 @@ end;
 function TitleAnimation__m_previousFrame_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N71755: Boolean;
+  jfirst_N71741: Boolean;
 begin
   Result := 0;
   l_index := 0;
-  jfirst_N71755 := True;
+  jfirst_N71741 := True;
   while True do
   begin
-    if (not jfirst_N71755) then
+    if (not jfirst_N71741) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71755 := False;
+    jfirst_N71741 := False;
     if (not (l_index < TitleAnimation__uget_sizeP(this))) then
     begin
       Break;
@@ -305,7 +305,7 @@ begin
   end;
   Result := 0;
 end;
-function TitleAnimation__m_paintFrameXY_4__pOIII(this: Integer; p_graphics: Integer; p_frame: Integer; p_x: Integer; p_y: Integer): Integer;
+function TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int(this: Integer; p_graphics: Integer; p_frame: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_frame: Integer;
@@ -331,7 +331,7 @@ begin
   end;
   Result := 0;
 end;
-function TitleAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_ax: Integer; p_ay: Integer): Integer;
+function TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_ax: Integer; p_ay: Integer): Integer;
 var
   l_graphics: Integer;
   l_ax: Integer;
@@ -340,7 +340,7 @@ var
   l_deltaX: Integer;
   l_deltaY: Integer;
   l_index: Integer;
-  jfirst_N72338: Boolean;
+  jfirst_N72324: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -359,14 +359,14 @@ begin
   l_deltaX := 0;
   l_deltaY := 0;
   l_index := 0;
-  jfirst_N72338 := True;
+  jfirst_N72324 := True;
   while True do
   begin
-    if (not jfirst_N72338) then
+    if (not jfirst_N72324) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72338 := False;
+    jfirst_N72324 := False;
     if (not (l_index < TitleAnimation__uget_sizeP(this))) then
     begin
       Break;

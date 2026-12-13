@@ -85,7 +85,7 @@ begin
   Result := ImageModifierUtil__sget_instance();
   Exit;
 end;
-function ImageModifierUtil__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -93,7 +93,7 @@ begin
   l_basicColor := p_basicColor;
   Result := 0;
 end;
-function ImageModifierUtil__m_setColor_4__pOOIO(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
+function ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
 var
   l_unusedOriginalImage: Integer;
   l_image: Integer;
@@ -112,9 +112,9 @@ var
   l_bx: Integer;
   l_index3: Integer;
   l_index: Integer;
-  jfirst_N74799: Boolean;
+  jfirst_N72441: Boolean;
   l_index2: Integer;
-  jfirst_N74807: Boolean;
+  jfirst_N72449: Boolean;
 begin
   Result := 0;
   l_unusedOriginalImage := p_unusedOriginalImage;
@@ -170,27 +170,27 @@ begin
     l_bx := 0;
     l_index3 := 0;
     l_index := 0;
-    jfirst_N74799 := True;
+    jfirst_N72441 := True;
     while True do
     begin
-      if (not jfirst_N74799) then
+      if (not jfirst_N72441) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N74799 := False;
+      jfirst_N72441 := False;
       if (not (l_index < l_width)) then
       begin
         Break;
       end;
       l_index2 := 0;
-      jfirst_N74807 := True;
+      jfirst_N72449 := True;
       while True do
       begin
-        if (not jfirst_N74807) then
+        if (not jfirst_N72449) then
         begin
           l_index2 := (l_index2 + 1);
         end;
-        jfirst_N74807 := False;
+        jfirst_N72449 := False;
         if (not (l_index2 < l_height)) then
         begin
           Break;
@@ -243,7 +243,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_changeColor_4__pOOIO(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
+function ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
 var
   l_unusedOriginalImage: Integer;
   l_image: Integer;
@@ -262,7 +262,7 @@ var
   l_imageData: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N76794: Boolean;
+  jfirst_N74436: Boolean;
 begin
   Result := 0;
   l_unusedOriginalImage := p_unusedOriginalImage;
@@ -273,7 +273,7 @@ begin
   begin
     if (jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) then
     begin
-      l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+      l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -345,14 +345,14 @@ begin
   begin
     l_size := jr_alen(jgetf_data(l_imageData));
     l_index := 0;
-    jfirst_N76794 := True;
+    jfirst_N74436 := True;
     while True do
     begin
-      if (not jfirst_N76794) then
+      if (not jfirst_N74436) then
       begin
         l_index := (l_index + 4);
       end;
-      jfirst_N76794 := False;
+      jfirst_N74436 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -399,7 +399,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_setAlpha_4__pOOII(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alphaInt: Integer): Integer;
+function ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alphaInt: Integer): Integer;
 var
   l_unusedOriginalImage: Integer;
   l_image: Integer;
@@ -416,7 +416,7 @@ begin
   begin
     if (jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) then
     begin
-      l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+      l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -433,7 +433,7 @@ begin
       Exit;
     end;
   end;
-  jm_setAlphaSWT_2__hOI(this, l_image, l_alphaInt);
+  jm_setAlphaSWT_2__hOI__xImage_int(this, l_image, l_alphaInt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -441,7 +441,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_setAlphaSWT_2__pOI(this: Integer; p_image: Integer; p_alphaInt: Integer): Integer;
+function ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int(this: Integer; p_image: Integer; p_alphaInt: Integer): Integer;
 var
   l_image: Integer;
   l_alphaInt: Integer;
@@ -482,14 +482,14 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_getImageArray_1__pA(this: Integer; p_originalImageArray: Integer): Integer;
+function ImageModifierUtil__m_getImageArray_1__pA__xImageA(this: Integer; p_originalImageArray: Integer): Integer;
 var
   l_originalImageArray: Integer;
   l_newImageArray: Integer;
   l_size: Integer;
   l_originalImage: Integer;
   l_index: Integer;
-  jfirst_N78557: Boolean;
+  jfirst_N76199: Boolean;
   l_image: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
@@ -506,14 +506,14 @@ begin
     l_size := jr_alen(l_newImageArray);
     l_originalImage := 0;
     l_index := 0;
-    jfirst_N78557 := True;
+    jfirst_N76199 := True;
     while True do
     begin
-      if (not jfirst_N78557) then
+      if (not jfirst_N76199) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N78557 := False;
+      jfirst_N76199 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -523,7 +523,7 @@ begin
       begin
         Break;
       end;
-      l_image := jm_createImage_1__hO(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage);
+      l_image := jm_createImage_1__hO__xImage(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage);
       if (jexc <> 0) then
       begin
         Break;
@@ -567,7 +567,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_handleImage_3__pAIO(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer): Integer;
+function ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer): Integer;
 var
   l_imageArray: Integer;
   l_index: Integer;

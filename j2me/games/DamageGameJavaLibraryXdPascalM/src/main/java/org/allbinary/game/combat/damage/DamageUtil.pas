@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function DamageUtil__m_process_2__pOO(this: Integer; p_damageableInterface: Integer; p_damageableInterface2: Integer): Integer;
+function DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface(this: Integer; p_damageableInterface: Integer; p_damageableInterface2: Integer): Integer;
 var
   l_damageableInterface: Integer;
   l_damageableInterface2: Integer;
@@ -96,7 +96,7 @@ begin
   end;
   Result := 0;
 end;
-function DamageUtil__m_debugDamage_2__pOO(this: Integer; p_collidableInterfaceCompositeInterface1: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
+function DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: Integer; p_collidableInterfaceCompositeInterface1: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
 var
   l_collidableInterfaceCompositeInterface1: Integer;
   l_collidableInterfaceCompositeInterface: Integer;

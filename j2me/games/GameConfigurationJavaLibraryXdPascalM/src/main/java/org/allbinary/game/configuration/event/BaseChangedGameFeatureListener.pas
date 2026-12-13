@@ -69,7 +69,7 @@ begin
   end;
   Result := this;
 end;
-function BaseChangedGameFeatureListener__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -83,7 +83,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(this: Integer; p_gameFeatureEvent: Integer): Integer;
+function BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent(this: Integer; p_gameFeatureEvent: Integer): Integer;
 var
   l_gameFeatureEvent: Integer;
 begin
@@ -95,7 +95,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hU(BaseChangedGameFeatureListener__uget_list(this), jm_getGameOption_0(l_gameFeatureEvent));
+  jm_add_1__hU__xAny(BaseChangedGameFeatureListener__uget_list(this), jm_getGameOption_0(l_gameFeatureEvent));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -109,7 +109,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseChangedGameFeatureListener__m_add_1__pO(this: Integer; p_gameFeature: Integer): Integer;
+function BaseChangedGameFeatureListener__m_add_1__pO__xFeature(this: Integer; p_gameFeature: Integer): Integer;
 var
   l_gameFeature: Integer;
 begin
@@ -123,7 +123,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseChangedGameFeatureListener__m_remove_1__pO(this: Integer; p_gameFeature: Integer): Integer;
+function BaseChangedGameFeatureListener__m_remove_1__pO__xFeature(this: Integer; p_gameFeature: Integer): Integer;
 var
   l_gameFeature: Integer;
 begin
@@ -155,7 +155,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(this: Integer; p_gameFeature: Integer): Integer;
+function BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature(this: Integer; p_gameFeature: Integer): Integer;
 var
   l_gameFeature: Integer;
   l_isChanged: Integer;

@@ -82,7 +82,7 @@ begin
   end;
   Result := this;
 end;
-function ArtificialIntelligence__m_processAI_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
 begin

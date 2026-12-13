@@ -81,7 +81,7 @@ begin
   Result := TimeUtil__sget_instance();
   Exit;
 end;
-function TimeUtil__m_setCalendar_5__pOSSSS(this: Integer; p_calendar: Integer; p_yearString: Integer; p_monthString: Integer; p_dayString: Integer; p_hourString: Integer): Integer;
+function TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String(this: Integer; p_calendar: Integer; p_yearString: Integer; p_monthString: Integer; p_dayString: Integer; p_hourString: Integer): Integer;
 var
   l_calendar: Integer;
   l_yearString: Integer;
@@ -131,7 +131,7 @@ begin
   end;
   Result := 0;
 end;
-function TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this: Integer; p_calendar: Integer; p_yearString: Integer; p_monthString: Integer; p_dayString: Integer; p_hourString: Integer; p_minuteString: Integer; p_secondString: Integer): Integer;
+function TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(this: Integer; p_calendar: Integer; p_yearString: Integer; p_monthString: Integer; p_dayString: Integer; p_hourString: Integer; p_minuteString: Integer; p_secondString: Integer): Integer;
 var
   l_calendar: Integer;
   l_yearString: Integer;
@@ -199,7 +199,7 @@ begin
   end;
   Result := 0;
 end;
-function TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(this: Integer; p_calendar: Integer; p_yearsString: Integer; p_monthsString: Integer; p_daysString: Integer; p_hoursString: Integer; p_minutesString: Integer; p_secondsString: Integer): Integer;
+function TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(this: Integer; p_calendar: Integer; p_yearsString: Integer; p_monthsString: Integer; p_daysString: Integer; p_hoursString: Integer; p_minutesString: Integer; p_secondsString: Integer): Integer;
 var
   l_calendar: Integer;
   l_yearsString: Integer;

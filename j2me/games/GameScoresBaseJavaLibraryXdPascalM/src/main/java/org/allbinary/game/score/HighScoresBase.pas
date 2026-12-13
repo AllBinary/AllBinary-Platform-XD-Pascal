@@ -52,7 +52,7 @@ begin
   end;
   Result := this;
 end;
-function HighScoresBase__m_fetchHighScores_2__pOO(this: Integer; p_gameInfo: Integer; p_highScoresResultsListener: Integer): Integer;
+function HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this: Integer; p_gameInfo: Integer; p_highScoresResultsListener: Integer): Integer;
 var
   l_gameInfo: Integer;
   l_highScoresResultsListener: Integer;
@@ -68,7 +68,7 @@ begin
   end;
   Result := 0;
 end;
-function HighScoresBase__m_fetchHighScoresPreload_3__pOOZ(this: Integer; p_gameInfo: Integer; p_highScoresResultsListener: Integer; p_preload: Integer): Integer;
+function HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(this: Integer; p_gameInfo: Integer; p_highScoresResultsListener: Integer; p_preload: Integer): Integer;
 var
   l_gameInfo: Integer;
   l_highScoresResultsListener: Integer;

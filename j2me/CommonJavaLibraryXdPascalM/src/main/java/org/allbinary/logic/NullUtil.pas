@@ -38,7 +38,7 @@ begin
     Result := 0;
     Exit;
   end;
-  NullUtil__uset_NULL_CLASS(this, jr_classNameOf(NullUtil__uget_NULL_OBJECT(this)));
+  NullUtil__uset_NULL_CLASS(this, Object__m_getClass_0(NullUtil__uget_NULL_OBJECT(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

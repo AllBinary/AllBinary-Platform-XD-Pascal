@@ -117,7 +117,7 @@ begin
   Result := Line__uget_p2(this);
   Exit;
 end;
-function Line__m_setP1_1__pO(this: Integer; p_p1: Integer): Integer;
+function Line__m_setP1_1__pO__xGPoint(this: Integer; p_p1: Integer): Integer;
 var
   l_p1: Integer;
 begin
@@ -132,7 +132,7 @@ begin
   end;
   Result := 0;
 end;
-function Line__m_setP2_1__pO(this: Integer; p_p2: Integer): Integer;
+function Line__m_setP2_1__pO__xGPoint(this: Integer; p_p2: Integer): Integer;
 var
   l_p2: Integer;
 begin

@@ -109,7 +109,7 @@ begin
   l_STAIRS_UP_CELL_TYPE := l_BLOCK_CELL_TYPE;
   l_STAIRS_DOWN_CELL_TYPE := l_BLOCK_CELL_TYPE;
   l_OTHER_CELL_TYPE := l_BLOCK_CELL_TYPE;
-  l_keyArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap);
+  l_keyArray := jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -285,7 +285,7 @@ var
 begin
   Result := 0;
   l_cellType := p_cellType;
-  if (jm_isType_1__hO(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType) <> 0) then
+  if (jm_isType_1__hO__xGeographicMapCellType(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType) <> 0) then
   begin
     Result := 1;
     Exit;

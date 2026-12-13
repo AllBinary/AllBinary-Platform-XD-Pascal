@@ -71,7 +71,7 @@ begin
   l_password := p_password;
   Result := 0;
 end;
-function XmlRpcClient__m_execute_2__pSO(this: Integer; p_method: Integer; p_params: Integer): Integer;
+function XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList(this: Integer; p_method: Integer; p_params: Integer): Integer;
 var
   l_method: Integer;
   l_params: Integer;
@@ -82,7 +82,7 @@ begin
   Result := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
   Exit;
 end;
-function XmlRpcClient__m_executeWithCrypt_3__pSOO(this: Integer; p_method: Integer; p_params: Integer; p_cryptInterface: Integer): Integer;
+function XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface(this: Integer; p_method: Integer; p_params: Integer; p_cryptInterface: Integer): Integer;
 var
   l_method: Integer;
   l_params: Integer;

@@ -39,7 +39,7 @@ var
   l_currentPoints: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69151: Boolean;
+  jfirst_N68418: Boolean;
 begin
   Result := 0;
   VectorAnimation__clinit();
@@ -54,14 +54,14 @@ begin
   end;
   l_size := jr_alen(l_currentPoints2);
   l_index := 0;
-  jfirst_N69151 := True;
+  jfirst_N68418 := True;
   while True do
   begin
-    if (not jfirst_N69151) then
+    if (not jfirst_N68418) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69151 := False;
+    jfirst_N68418 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -102,7 +102,7 @@ begin
     Exit;
   end;
   VectorAnimation__initFields(this);
-  jm_setPoints_1__hA(this, l_currentPoints);
+  jm_setPoints_1__hA__xintAAA(this, l_currentPoints);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -131,7 +131,7 @@ begin
   end;
   Result := this;
 end;
-function VectorAnimation__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function VectorAnimation__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
   l_changed: Integer;
@@ -160,7 +160,7 @@ begin
   end;
   Result := 0;
 end;
-function VectorAnimation__m_changeBasicColor_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function VectorAnimation__m_changeBasicColor_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
   l_changed: Integer;
@@ -255,7 +255,7 @@ begin
   Result := jr_alen(VectorAnimation__uget_currentPoints(this));
   Exit;
 end;
-function VectorAnimation__m_setSequence_1__pA(this: Integer; p_sequence: Integer): Integer;
+function VectorAnimation__m_setSequence_1__pA__xintA(this: Integer; p_sequence: Integer): Integer;
 var
   l_sequence: Integer;
 begin
@@ -291,7 +291,7 @@ begin
   end;
   Result := 0;
 end;
-function VectorAnimation__m_paintVectors_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -383,7 +383,7 @@ begin
   end;
   Result := 0;
 end;
-function VectorAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -436,7 +436,7 @@ begin
   Result := jr_aget(VectorAnimation__uget_currentPoints(this), l_frame);
   Exit;
 end;
-function VectorAnimation__m_setPoints_1__pA(this: Integer; p_currentPoints: Integer): Integer;
+function VectorAnimation__m_setPoints_1__pA__xintAAA(this: Integer; p_currentPoints: Integer): Integer;
 var
   l_currentPoints: Integer;
 begin

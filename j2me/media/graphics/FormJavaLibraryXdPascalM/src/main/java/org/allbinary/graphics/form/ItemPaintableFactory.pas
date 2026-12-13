@@ -66,7 +66,7 @@ begin
   Result := ItemPaintableFactory__sget_instance();
   Exit;
 end;
-function ItemPaintableFactory__m_getInstanceItemPaintable_1__pO(this: Integer; p_paintableForm: Integer): Integer;
+function ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(this: Integer; p_paintableForm: Integer): Integer;
 var
   l_paintableForm: Integer;
 begin

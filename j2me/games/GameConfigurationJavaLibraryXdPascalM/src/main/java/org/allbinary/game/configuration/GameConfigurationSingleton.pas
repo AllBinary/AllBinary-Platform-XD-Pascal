@@ -95,7 +95,7 @@ begin
   Result := GameConfigurationSingleton__uget_list(this);
   Exit;
 end;
-function GameConfigurationSingleton__m_add_1__pO(this: Integer; p_gameConfiguration: Integer): Integer;
+function GameConfigurationSingleton__m_add_1__pO__xGameConfiguration(this: Integer; p_gameConfiguration: Integer): Integer;
 var
   l_gameConfiguration: Integer;
 begin

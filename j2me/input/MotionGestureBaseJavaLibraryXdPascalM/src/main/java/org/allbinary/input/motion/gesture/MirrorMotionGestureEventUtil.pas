@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this: Integer; p_motionGestureEvent: Integer; p_halfWidth: Integer): Integer;
+function MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int(this: Integer; p_motionGestureEvent: Integer; p_halfWidth: Integer): Integer;
 var
   l_motionGestureEvent: Integer;
   l_halfWidth: Integer;
@@ -81,7 +81,7 @@ begin
   Result := 0;
   l_motionGestureEvent := p_motionGestureEvent;
   l_halfWidth := p_halfWidth;
-  l_event := jm_getInstance_1__hU(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent));
+  l_event := jm_getInstance_1__hU__xMotionGestureInput(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent));
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -66,7 +66,7 @@ begin
   Result := ChangedGameFeatureListener__sget_gameFeatureListener();
   Exit;
 end;
-function ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(this: Integer; p_gameConfiguration: Integer): Integer;
+function ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration(this: Integer; p_gameConfiguration: Integer): Integer;
 var
   l_gameConfiguration: Integer;
 begin

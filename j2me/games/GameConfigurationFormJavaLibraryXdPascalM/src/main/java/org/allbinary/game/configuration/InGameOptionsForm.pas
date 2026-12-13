@@ -130,7 +130,7 @@ begin
   end;
   Result := this;
 end;
-function InGameOptionsForm__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function InGameOptionsForm__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
 begin

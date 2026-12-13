@@ -254,7 +254,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO(this: Integer; p_animationInterface: Integer): Integer;
+function AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this: Integer; p_animationInterface: Integer): Integer;
 var
   l_animationInterface: Integer;
 begin

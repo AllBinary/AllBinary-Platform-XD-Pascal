@@ -98,7 +98,7 @@ begin
   Result := NullIndexedAnimationFactory__uget_NULL_ANIMATION(this);
   Exit;
 end;
-function NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this: Integer; p_animationInterface: Integer): Integer;
+function NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this: Integer; p_animationInterface: Integer): Integer;
 var
   l_animationInterface: Integer;
 begin
@@ -107,7 +107,7 @@ begin
   Result := NullIndexedAnimationFactory__uget_NULL_ANIMATION(this);
   Exit;
 end;
-function NullIndexedAnimationFactory__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+function NullIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: Integer; p_scaleProperties: Integer): Integer;
 var
   l_scaleProperties: Integer;
 begin

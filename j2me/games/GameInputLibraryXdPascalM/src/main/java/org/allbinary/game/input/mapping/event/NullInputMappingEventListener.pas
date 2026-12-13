@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function NullInputMappingEventListener__m_onInputMappingEvent_1__pO(this: Integer; p_inputMappingEvent: Integer): Integer;
+function NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent(this: Integer; p_inputMappingEvent: Integer): Integer;
 var
   l_inputMappingEvent: Integer;
 begin
@@ -67,7 +67,7 @@ begin
   l_inputMappingEvent := p_inputMappingEvent;
   Result := 0;
 end;
-function NullInputMappingEventListener__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin

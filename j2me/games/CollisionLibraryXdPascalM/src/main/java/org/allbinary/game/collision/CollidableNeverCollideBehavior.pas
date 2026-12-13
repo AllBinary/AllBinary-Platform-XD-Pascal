@@ -48,7 +48,7 @@ begin
   end;
   Result := this;
 end;
-function CollidableNeverCollideBehavior__m_isCollision_2__pOO(this: Integer; p_ownerLayer: Integer; p_allbinaryCollidableLayer: Integer): Integer;
+function CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: Integer; p_ownerLayer: Integer; p_allbinaryCollidableLayer: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_allbinaryCollidableLayer: Integer;
@@ -59,7 +59,7 @@ begin
   Result := 0;
   Exit;
 end;
-function CollidableNeverCollideBehavior__m_collide_2__pOO(this: Integer; p_ownerLayer: Integer; p_allbinaryCollidableLayer: Integer): Integer;
+function CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: Integer; p_ownerLayer: Integer; p_allbinaryCollidableLayer: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_allbinaryCollidableLayer: Integer;
@@ -69,7 +69,7 @@ begin
   l_allbinaryCollidableLayer := p_allbinaryCollidableLayer;
   Result := 0;
 end;
-function CollidableNeverCollideBehavior__m_collideInterface_2__pOO(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
+function CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collidableInterfaceCompositeInterface: Integer;
@@ -79,7 +79,7 @@ begin
   l_collidableInterfaceCompositeInterface := p_collidableInterfaceCompositeInterface;
   Result := 0;
 end;
-function CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
+function CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collidableInterfaceCompositeInterface: Integer;

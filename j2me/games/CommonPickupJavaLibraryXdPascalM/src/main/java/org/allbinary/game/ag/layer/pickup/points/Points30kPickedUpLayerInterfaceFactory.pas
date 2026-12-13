@@ -92,7 +92,7 @@ begin
   Result := Points30kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface();
   Exit;
 end;
-function Points30kPickedUpLayerInterfaceFactory__m_process_1__pO(this: Integer; p_sourceLayerInterface: Integer): Integer;
+function Points30kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer(this: Integer; p_sourceLayerInterface: Integer): Integer;
 var
   l_sourceLayerInterface: Integer;
 begin

@@ -79,7 +79,7 @@ begin
   end;
   Result := this;
 end;
-function HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -133,7 +133,7 @@ var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79925: Boolean;
+  jfirst_N87935: Boolean;
   l_anyType: Integer;
   l_key: Integer;
 begin
@@ -151,14 +151,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N79925 := True;
+  jfirst_N87935 := True;
   while True do
   begin
-    if (not jfirst_N79925) then
+    if (not jfirst_N87935) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79925 := False;
+    jfirst_N87935 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -208,7 +208,7 @@ begin
   end;
   Result := 0;
 end;
-function HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_width: Integer;

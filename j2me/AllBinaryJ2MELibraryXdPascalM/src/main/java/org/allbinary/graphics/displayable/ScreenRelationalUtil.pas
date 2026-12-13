@@ -66,7 +66,7 @@ begin
   Result := ScreenRelationalUtil__sget_instance();
   Exit;
 end;
-function ScreenRelationalUtil__m_getScaleImage_1__pO(this: Integer; p_image: Integer): Integer;
+function ScreenRelationalUtil__m_getScaleImage_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
 begin

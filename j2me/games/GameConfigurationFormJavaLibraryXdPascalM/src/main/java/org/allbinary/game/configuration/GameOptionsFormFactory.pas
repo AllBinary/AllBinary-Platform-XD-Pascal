@@ -74,7 +74,7 @@ begin
   Result := GameOptionsFormFactory__sget_instance();
   Exit;
 end;
-function GameOptionsFormFactory__m_init_4__pOSOO(this: Integer; p_commandListener: Integer; p_title: Integer; p_backgrounBasicColor: Integer; p_foregroundBasicColor: Integer): Integer;
+function GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor(this: Integer; p_commandListener: Integer; p_title: Integer; p_backgrounBasicColor: Integer; p_foregroundBasicColor: Integer): Integer;
 var
   l_commandListener: Integer;
   l_title: Integer;

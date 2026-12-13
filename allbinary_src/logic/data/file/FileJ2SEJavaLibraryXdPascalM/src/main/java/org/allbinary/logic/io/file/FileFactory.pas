@@ -75,7 +75,7 @@ begin
   Result := AbFile__s_createAbFileFromRawPath_1__hS(l_filePath);
   Exit;
 end;
-function FileFactory__m_getInstance_2__pOS(this: Integer; p_file: Integer; p_childFilePath: Integer): Integer;
+function FileFactory__m_getInstance_2__pOS__xAbFile_String(this: Integer; p_file: Integer; p_childFilePath: Integer): Integer;
 var
   l_file: Integer;
   l_childFilePath: Integer;

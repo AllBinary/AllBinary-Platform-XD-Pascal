@@ -79,7 +79,7 @@ begin
   Result := RandomRotationFactory__sget_instance();
   Exit;
 end;
-function RandomRotationFactory__m_getInstanceList_2__pOI(this: Integer; p_vector: Integer; p_howMuch: Integer): Integer;
+function RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int(this: Integer; p_vector: Integer; p_howMuch: Integer): Integer;
 var
   l_vector: Integer;
   l_howMuch: Integer;
@@ -100,7 +100,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_rotateToAngle_1__hU(l_graphicsPipe, jm_getAt_1__hI(RandomRotationFactory__uget_angleFactory(this), jm_getNextRandomAngle_1__hI(this, l_howMuch)));
+  jm_rotateToAngle_1__hU__xAngle(l_graphicsPipe, jm_getAt_1__hI(RandomRotationFactory__uget_angleFactory(this), jm_getNextRandomAngle_1__hI(this, l_howMuch)));
   if (jexc <> 0) then
   begin
     Result := 0;

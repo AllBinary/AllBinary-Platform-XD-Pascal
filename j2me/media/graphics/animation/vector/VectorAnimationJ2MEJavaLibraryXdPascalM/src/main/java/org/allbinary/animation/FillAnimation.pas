@@ -58,7 +58,7 @@ begin
   end;
   Result := this;
 end;
-function FillAnimation__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function FillAnimation__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
   l_changed: Integer;
@@ -87,7 +87,7 @@ begin
   end;
   Result := 0;
 end;
-function FillAnimation__m_changeBasicColor_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function FillAnimation__m_changeBasicColor_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
   l_changed: Integer;
@@ -170,13 +170,13 @@ begin
   Result := 0;
   Result := 0;
 end;
-function FillAnimation__m_paint_1__pO(this: Integer; p_g: Integer): Integer;
+function FillAnimation__m_paint_1__pO__xGraphics(this: Integer; p_g: Integer): Integer;
 var
   l_g: Integer;
 begin
   Result := 0;
   l_g := p_g;
-  jm_drawRGB_8__hAIIIIIIZ(l_g, FillAnimation__uget_pixelBuffer(this), 0, FillAnimation__uget_width(this), 0, 0, FillAnimation__uget_width(this), FillAnimation__uget_height(this), 1);
+  jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean(l_g, FillAnimation__uget_pixelBuffer(this), 0, FillAnimation__uget_width(this), 0, 0, FillAnimation__uget_width(this), FillAnimation__uget_height(this), 1);
   if (jexc <> 0) then
   begin
     Result := 0;

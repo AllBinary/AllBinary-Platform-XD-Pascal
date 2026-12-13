@@ -122,7 +122,7 @@ begin
   Result := BasicUserRole__uget_sessionInactivityTimeout(this);
   Exit;
 end;
-function BasicUserRole__m_equals_1__pO(this: Integer; p_basicUserRole: Integer): Integer;
+function BasicUserRole__m_equals_1__pO__xBasicUserRole(this: Integer; p_basicUserRole: Integer): Integer;
 var
   l_basicUserRole: Integer;
 begin

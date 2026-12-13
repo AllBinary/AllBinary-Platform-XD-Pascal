@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function BasicColorSetUtil__m_setBasicColorP_2__pOO(this: Integer; p_graphics: Integer; p_basicColor: Integer): Integer;
+function BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor(this: Integer; p_graphics: Integer; p_basicColor: Integer): Integer;
 var
   l_graphics: Integer;
   l_basicColor: Integer;
@@ -83,7 +83,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicColorSetUtil__m_setBasicColorP3_3__pOOI(this: Integer; p_graphics: Integer; p_basicColor: Integer; p_value: Integer): Integer;
+function BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int(this: Integer; p_graphics: Integer; p_basicColor: Integer; p_value: Integer): Integer;
 var
   l_graphics: Integer;
   l_basicColor: Integer;

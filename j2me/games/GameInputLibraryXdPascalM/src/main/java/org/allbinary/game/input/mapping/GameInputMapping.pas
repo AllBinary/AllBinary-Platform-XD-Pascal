@@ -75,7 +75,7 @@ begin
   end;
   Result := this;
 end;
-function GameInputMapping__m_setGameKey_1__pO(this: Integer; p_gameKey: Integer): Integer;
+function GameInputMapping__m_setGameKey_1__pO__xGameKey(this: Integer; p_gameKey: Integer): Integer;
 var
   l_gameKey: Integer;
 begin

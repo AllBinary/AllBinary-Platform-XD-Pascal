@@ -174,7 +174,7 @@ begin
   Result := jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature);
   Exit;
 end;
-function GameGraphicsResourceUtil__m_getStringForFeature_1__pO(this: Integer; p_graphicsFeature: Integer): Integer;
+function GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature(this: Integer; p_graphicsFeature: Integer): Integer;
 var
   l_graphicsFeature: Integer;
   l_stringBuffer: Integer;

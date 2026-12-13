@@ -102,7 +102,7 @@ begin
   end;
   Result := 0;
 end;
-function TrueTypeFontUtil__m_getFontBitmap_4__pSIIO(this: Integer; p_filename: Integer; p_fontSize: Integer; p_cellSize: Integer; p_basicColor: Integer): Integer;
+function TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor(this: Integer; p_filename: Integer; p_fontSize: Integer; p_cellSize: Integer; p_basicColor: Integer): Integer;
 var
   l_filename: Integer;
   l_fontSize: Integer;
@@ -127,7 +127,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: Integer; p_gl: Integer; p_filename: Integer; p_cellSize: Integer; p_basicColor: Integer): Integer;
+function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(this: Integer; p_gl: Integer; p_filename: Integer; p_cellSize: Integer; p_basicColor: Integer): Integer;
 var
   l_gl: Integer;
   l_filename: Integer;

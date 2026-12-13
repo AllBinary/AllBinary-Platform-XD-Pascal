@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function AnalogControllerHelper__m_right_2__pOI(this: Integer; p_collidableDestroyableDamageableLayer: Integer; p_xAnalogValue: Integer): Integer;
+function AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int(this: Integer; p_collidableDestroyableDamageableLayer: Integer; p_xAnalogValue: Integer): Integer;
 var
   l_collidableDestroyableDamageableLayer: Integer;
   l_xAnalogValue: Integer;
@@ -100,7 +100,7 @@ begin
   end;
   Result := 0;
 end;
-function AnalogControllerHelper__m_left_2__pOI(this: Integer; p_collidableDestroyableDamageableLayer: Integer; p_xAnalogValue: Integer): Integer;
+function AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int(this: Integer; p_collidableDestroyableDamageableLayer: Integer; p_xAnalogValue: Integer): Integer;
 var
   l_collidableDestroyableDamageableLayer: Integer;
   l_xAnalogValue: Integer;
@@ -120,7 +120,7 @@ begin
   end;
   Result := 0;
 end;
-function AnalogControllerHelper__m_up_2__pOI(this: Integer; p_collidableDestroyableDamageableLayer: Integer; p_xAnalogValue: Integer): Integer;
+function AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int(this: Integer; p_collidableDestroyableDamageableLayer: Integer; p_xAnalogValue: Integer): Integer;
 var
   l_collidableDestroyableDamageableLayer: Integer;
   l_xAnalogValue: Integer;
@@ -140,7 +140,7 @@ begin
   end;
   Result := 0;
 end;
-function AnalogControllerHelper__m_down_2__pOI(this: Integer; p_collidableDestroyableDamageableLayer: Integer; p_xAnalogValue: Integer): Integer;
+function AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int(this: Integer; p_collidableDestroyableDamageableLayer: Integer; p_xAnalogValue: Integer): Integer;
 var
   l_collidableDestroyableDamageableLayer: Integer;
   l_xAnalogValue: Integer;

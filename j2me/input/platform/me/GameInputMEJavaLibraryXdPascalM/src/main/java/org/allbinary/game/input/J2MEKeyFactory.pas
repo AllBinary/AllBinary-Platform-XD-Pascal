@@ -80,7 +80,7 @@ var
   l_gameKeyArray: Integer;
   l_inputFactory: Integer;
   l_index: Integer;
-  jfirst_N67387: Boolean;
+  jfirst_N67042: Boolean;
 begin
   Result := 0;
   jt_0 := jr_newArray(24);
@@ -116,10 +116,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(l_gameKeyArray);
-  jfirst_N67387 := True;
+  jfirst_N67042 := True;
   while True do
   begin
-    jfirst_N67387 := False;
+    jfirst_N67042 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -138,7 +138,7 @@ begin
   end;
   Result := 0;
 end;
-function J2MEKeyFactory__m_isSubmission_1__pO(this: Integer; p_input: Integer): Integer;
+function J2MEKeyFactory__m_isSubmission_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -152,7 +152,7 @@ begin
   Result := 0;
   Exit;
 end;
-function J2MEKeyFactory__m_isDelete_1__pO(this: Integer; p_input: Integer): Integer;
+function J2MEKeyFactory__m_isDelete_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -166,7 +166,7 @@ begin
   Result := 0;
   Exit;
 end;
-function J2MEKeyFactory__m_isBackSpace_1__pO(this: Integer; p_input: Integer): Integer;
+function J2MEKeyFactory__m_isBackSpace_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -175,7 +175,7 @@ begin
   Result := 0;
   Exit;
 end;
-function J2MEKeyFactory__m_isUp_1__pO(this: Integer; p_input: Integer): Integer;
+function J2MEKeyFactory__m_isUp_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -189,7 +189,7 @@ begin
   Result := 0;
   Exit;
 end;
-function J2MEKeyFactory__m_isDown_1__pO(this: Integer; p_input: Integer): Integer;
+function J2MEKeyFactory__m_isDown_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -203,7 +203,7 @@ begin
   Result := 0;
   Exit;
 end;
-function J2MEKeyFactory__m_isLeft_1__pO(this: Integer; p_input: Integer): Integer;
+function J2MEKeyFactory__m_isLeft_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -217,7 +217,7 @@ begin
   Result := 0;
   Exit;
 end;
-function J2MEKeyFactory__m_isRight_1__pO(this: Integer; p_input: Integer): Integer;
+function J2MEKeyFactory__m_isRight_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin
@@ -231,7 +231,7 @@ begin
   Result := 0;
   Exit;
 end;
-function J2MEKeyFactory__m_isEnter_1__pO(this: Integer; p_input: Integer): Integer;
+function J2MEKeyFactory__m_isEnter_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var
   l_input: Integer;
 begin

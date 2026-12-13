@@ -55,12 +55,12 @@ begin
   end;
   while True do
   begin
-    l_audioInputStream := AudioSystem__s_getAudioInputStream_1__hO(l_inputStream);
+    l_audioInputStream := AudioSystem__s_getAudioInputStream_1__hO__xInputStream(l_inputStream);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_clip := jm_create_1__hO(this, l_audioInputStream);
+    l_clip := jm_create_1__hO__xAudioInputStream(this, l_audioInputStream);
     if (jexc <> 0) then
     begin
       Break;
@@ -118,7 +118,7 @@ end;
 function PCClipWavPlayer__m_close_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this));
+  jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -158,7 +158,7 @@ end;
 function PCClipWavPlayer__m_start_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this));
+  jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -195,7 +195,7 @@ begin
   end;
   Result := 0;
 end;
-function PCClipWavPlayer__m_create_1__pO(this: Integer; p_audioInputStream: Integer): Integer;
+function PCClipWavPlayer__m_create_1__pO__xAudioInputStream(this: Integer; p_audioInputStream: Integer): Integer;
 var
   l_audioInputStream: Integer;
   l_clip: Integer;
@@ -214,7 +214,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_open_1__hO(l_clip, l_audioInputStream);
+  jm_open_1__hO__xAudioInputStream(l_clip, l_audioInputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -226,7 +226,7 @@ end;
 function PCClipWavPlayer__m_stop_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this));
+  jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -293,7 +293,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := Math__s_pow_2(1092616192, jl2d(jd((jf(jm_getValue_0(l_masterGainFloatControl)) / jf(1101004800)))));
+  Result := Math__s_pow_2(1092616192, jd((jf(jm_getValue_0(l_masterGainFloatControl)) / jf(1101004800))));
   Exit;
 end;
 function PCClipWavPlayer__m_setVolumeF_1__pD(this: Integer; p_volume: Integer): Integer;
@@ -332,12 +332,12 @@ begin
   Result := jldiv(jm_getMicrosecondLength_0(PCClipWavPlayer__uget_clip(this)), 1000);
   Exit;
 end;
-function PCClipWavPlayer__m_update_1__pO(this: Integer; p_event: Integer): Integer;
+function PCClipWavPlayer__m_update_1__pO__xLineEvent(this: Integer; p_event: Integer): Integer;
 var
   l_event: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N85687: Boolean;
+  jfirst_N85264: Boolean;
   l_listener: Integer;
 begin
   Result := 0;
@@ -351,14 +351,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N85687 := True;
+    jfirst_N85264 := True;
     while True do
     begin
-      if (not jfirst_N85687) then
+      if (not jfirst_N85264) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N85687 := False;
+      jfirst_N85264 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

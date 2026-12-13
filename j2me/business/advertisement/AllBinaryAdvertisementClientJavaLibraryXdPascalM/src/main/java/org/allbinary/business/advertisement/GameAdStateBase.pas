@@ -56,7 +56,7 @@ begin
   end;
   Result := this;
 end;
-function GameAdStateBase__m_initViewArray_1__pA(this: Integer; p_viewArray: Integer): Integer;
+function GameAdStateBase__m_initViewArray_1__pA__xAnyA(this: Integer; p_viewArray: Integer): Integer;
 var
   l_viewArray: Integer;
 begin
@@ -64,7 +64,7 @@ begin
   l_viewArray := p_viewArray;
   Result := 0;
 end;
-function GameAdStateBase__m_onStart_1__pO(this: Integer; p_anyType: Integer): Integer;
+function GameAdStateBase__m_onStart_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -108,7 +108,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function GameAdStateBase__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -122,7 +122,7 @@ begin
   end;
   Result := 0;
 end;
-function GameAdStateBase__m_processAdState_2__pOO(this: Integer; p_gameState: Integer; p_gameType: Integer): Integer;
+function GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType(this: Integer; p_gameState: Integer; p_gameType: Integer): Integer;
 var
   l_gameState: Integer;
   l_gameType: Integer;

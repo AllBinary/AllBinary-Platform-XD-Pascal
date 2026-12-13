@@ -100,7 +100,7 @@ begin
   l_portion := p_portion;
   Result := 0;
 end;
-function BaseGameInitialization__m_initKeyMapping_2__pOI(this: Integer; p_abeClientInformation: Integer; p_portion: Integer): Integer;
+function BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int(this: Integer; p_abeClientInformation: Integer; p_portion: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_portion: Integer;
@@ -131,7 +131,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseGameInitialization__m_init_3__pOOI(this: Integer; p_abeClientInformation: Integer; p_commandListener: Integer; p_level: Integer): Integer;
+function BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(this: Integer; p_abeClientInformation: Integer; p_commandListener: Integer; p_level: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_commandListener: Integer;

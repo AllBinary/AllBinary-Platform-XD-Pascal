@@ -102,7 +102,7 @@ begin
   Result := GameFeatureChoiceGroups__uget_hashtable(this);
   Exit;
 end;
-function GameFeatureChoiceGroups__m_add_2__pSO(this: Integer; p_name: Integer; p_list: Integer): Integer;
+function GameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList(this: Integer; p_name: Integer; p_list: Integer): Integer;
 var
   l_name: Integer;
   l_list: Integer;

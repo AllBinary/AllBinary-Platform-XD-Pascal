@@ -61,7 +61,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addListenerInterface_1__hO(l_gameInitializedEventHandler, this);
+  jm_addListenerInterface_1__hO__xGameInitializedListenerInterface(l_gameInitializedEventHandler, this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -84,7 +84,7 @@ begin
   end;
   Result := this;
 end;
-function DefaultGameInitializationListener__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -98,7 +98,7 @@ begin
   end;
   Result := 0;
 end;
-function DefaultGameInitializationListener__m_onGameInitialized_1__pO(this: Integer; p_gameInitializedEvent: Integer): Integer;
+function DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent(this: Integer; p_gameInitializedEvent: Integer): Integer;
 var
   l_gameInitializedEvent: Integer;
   l_ON_GAME_INITIALIZED: Integer;

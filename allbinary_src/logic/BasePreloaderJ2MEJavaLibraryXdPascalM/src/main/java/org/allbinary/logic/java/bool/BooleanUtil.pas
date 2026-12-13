@@ -155,13 +155,13 @@ begin
   Result := 0;
   Exit;
 end;
-function BooleanUtil__m_toStringFromBooleanArray_1__pA(this: Integer; p_booleanArray: Integer): Integer;
+function BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(this: Integer; p_booleanArray: Integer): Integer;
 var
   l_booleanArray: Integer;
   l_stringMaker: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67537: Boolean;
+  jfirst_N68009: Boolean;
 begin
   Result := 0;
   l_booleanArray := p_booleanArray;
@@ -173,14 +173,14 @@ begin
   end;
   l_size := jr_alen(l_booleanArray);
   l_index := 0;
-  jfirst_N67537 := True;
+  jfirst_N68009 := True;
   while True do
   begin
-    if (not jfirst_N67537) then
+    if (not jfirst_N68009) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67537 := False;
+    jfirst_N68009 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -83,7 +83,7 @@ begin
   end;
   Result := this;
 end;
-function CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI(this: Integer; p_gl: Integer; p_eglConfig: Integer; p_programHandle: Integer): Integer;
+function CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int(this: Integer; p_gl: Integer; p_eglConfig: Integer; p_programHandle: Integer): Integer;
 var
   l_gl: Integer;
   l_eglConfig: Integer;
@@ -95,7 +95,7 @@ begin
   l_programHandle := p_programHandle;
   Result := 0;
 end;
-function CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO(this: Integer; p_gl: Integer): Integer;
+function CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin

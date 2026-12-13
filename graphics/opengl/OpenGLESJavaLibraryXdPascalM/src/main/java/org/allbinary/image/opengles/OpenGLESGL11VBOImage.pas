@@ -26,7 +26,7 @@ begin
     Result := 0;
     Exit;
   end;
-  OpenGLESGL11VBOImage__uset_textureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 2)), ByteOrder__s_nativeOrder_0())));
+  OpenGLESGL11VBOImage__uset_textureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 2)), ByteOrder__s_nativeOrder_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -52,7 +52,7 @@ begin
     Result := 0;
     Exit;
   end;
-  OpenGLESGL11VBOImage__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 3)), ByteOrder__s_nativeOrder_0())));
+  OpenGLESGL11VBOImage__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 3)), ByteOrder__s_nativeOrder_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -64,7 +64,7 @@ begin
     Result := 0;
     Exit;
   end;
-  OpenGLESGL11VBOImage__uset_regionTextureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 2)), ByteOrder__s_nativeOrder_0())));
+  OpenGLESGL11VBOImage__uset_regionTextureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(((4 * 4) * 2)), ByteOrder__s_nativeOrder_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -95,13 +95,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_1__hU(OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA(OpenGLESGL11VBOImage__uget_regionRectangleFloatArray(this)));
+  jm_put_1__hU__xFloatBuffer(OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA(OpenGLESGL11VBOImage__uget_regionRectangleFloatArray(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_1__hU(OpenGLESGL11VBOImage__uget_regionTextureVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA(OpenGLESGL11VBOImage__uget_regionTextureRectangleFloatArray(this)));
+  jm_put_1__hU__xFloatBuffer(OpenGLESGL11VBOImage__uget_regionTextureVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA(OpenGLESGL11VBOImage__uget_regionTextureRectangleFloatArray(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -183,7 +183,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESGL11VBOImage__m_set_1__pO(this: Integer; p_gl: Integer): Integer;
+function OpenGLESGL11VBOImage__m_set_1__pO__xGL(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
   l_gl10: Integer;
@@ -191,7 +191,7 @@ begin
   Result := 0;
   l_gl := p_gl;
   l_gl10 := l_gl;
-  if (OpenGLESImage__m_initTexture_1__hO(this, l_gl10) <> 0) then
+  if (OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10) <> 0) then
   begin
     jm_load_6__hOIIOIZ(OpenGLESGL11VBOImage__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1);
     if (jexc <> 0) then
@@ -214,7 +214,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII(this: Integer; p_gl: Integer; p_viewHeight: Integer; p_x_src: Integer; p_y_src: Integer; p_width: Integer; p_height: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this: Integer; p_gl: Integer; p_viewHeight: Integer; p_x_src: Integer; p_y_src: Integer; p_width: Integer; p_height: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_gl: Integer;
   l_viewHeight: Integer;
@@ -406,7 +406,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESGL11VBOImage__m_draw_4__pOIII(this: Integer; p_gl: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function OpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int(this: Integer; p_gl: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_gl: Integer;
   l_x: Integer;

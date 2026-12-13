@@ -109,7 +109,7 @@ var
 begin
   Result := 0;
   l_layerInterfaceFactoryInterface := p_layerInterfaceFactoryInterface;
-  jm_add_1__hO(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
+  jm_add_1__hO__xLayerInterfaceFactoryInterface(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
   if (jexc <> 0) then
   begin
     Result := 0;

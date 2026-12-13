@@ -71,7 +71,7 @@ begin
   end;
   Result := this;
 end;
-function MultiKeyPressesAI__m_processAI_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
 begin
@@ -85,9 +85,9 @@ var
   l_keys: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71785: Boolean;
+  jfirst_N74170: Boolean;
   l_key: Integer;
-  jfirst_N71564: Boolean;
+  jfirst_N73949: Boolean;
 begin
   Result := 0;
   l_gameInput := jm_getGameInput_0(this);
@@ -101,14 +101,14 @@ begin
   if (jm_isOn_0(this) <> 0) then
   begin
     l_index := 0;
-    jfirst_N71785 := True;
+    jfirst_N74170 := True;
     while True do
     begin
-      if (not jfirst_N71785) then
+      if (not jfirst_N74170) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71785 := False;
+      jfirst_N74170 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -136,14 +136,14 @@ begin
   else
   begin
     l_index := 0;
-    jfirst_N71564 := True;
+    jfirst_N73949 := True;
     while True do
     begin
-      if (not jfirst_N71564) then
+      if (not jfirst_N73949) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71564 := False;
+      jfirst_N73949 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

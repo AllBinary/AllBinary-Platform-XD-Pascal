@@ -68,7 +68,7 @@ begin
   Result := Sound__uget_player(this);
   Exit;
 end;
-function Sound__m_setPlayerP_1__pO(this: Integer; p_player: Integer): Integer;
+function Sound__m_setPlayerP_1__pO__xPlayer(this: Integer; p_player: Integer): Integer;
 var
   l_player: Integer;
 begin

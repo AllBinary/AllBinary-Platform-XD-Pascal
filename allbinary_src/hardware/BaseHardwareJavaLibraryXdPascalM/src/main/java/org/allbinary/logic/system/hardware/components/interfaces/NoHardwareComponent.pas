@@ -66,7 +66,7 @@ begin
   Result := NoHardwareComponent__sget_instance();
   Exit;
 end;
-function NoHardwareComponent__m_compareTo_1__pO(this: Integer; p_componentInterface: Integer): Integer;
+function NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface(this: Integer; p_componentInterface: Integer): Integer;
 var
   l_componentInterface: Integer;
 begin

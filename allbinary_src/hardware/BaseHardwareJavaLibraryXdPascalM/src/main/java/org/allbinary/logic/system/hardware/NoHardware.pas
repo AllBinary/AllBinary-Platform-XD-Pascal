@@ -81,7 +81,7 @@ begin
   Result := jr_str(jls_751b97ec88266669);
   Exit;
 end;
-function NoHardware__m_compareTo_1__pO(this: Integer; p_hardwareInterface: Integer): Integer;
+function NoHardware__m_compareTo_1__pO__xHardwareInterface(this: Integer; p_hardwareInterface: Integer): Integer;
 var
   l_hardwareInterface: Integer;
 begin
@@ -90,7 +90,7 @@ begin
   Result := 1;
   Exit;
 end;
-function NoHardware__m_difference_1__pO(this: Integer; p_hardwareInterface: Integer): Integer;
+function NoHardware__m_difference_1__pO__xHardwareInterface(this: Integer; p_hardwareInterface: Integer): Integer;
 var
   l_hardwareInterface: Integer;
 begin

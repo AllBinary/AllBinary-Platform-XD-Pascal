@@ -144,7 +144,7 @@ begin
   Result := AllBinaryGameLayerManager__uget_backgroundBasicColor(this);
   Exit;
 end;
-function AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO(this: Integer; p_backgroundBasicColor: Integer): Integer;
+function AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor(this: Integer; p_backgroundBasicColor: Integer): Integer;
 var
   l_backgroundBasicColor: Integer;
 begin
@@ -165,7 +165,7 @@ begin
   Result := AllBinaryGameLayerManager__uget_foregroundBasicColor(this);
   Exit;
 end;
-function AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO(this: Integer; p_foregroundBasicColor: Integer): Integer;
+function AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor(this: Integer; p_foregroundBasicColor: Integer): Integer;
 var
   l_foregroundBasicColor: Integer;
 begin
@@ -186,7 +186,7 @@ begin
   Result := AllBinaryGameLayerManager__uget_gameInfo(this);
   Exit;
 end;
-function AllBinaryGameLayerManager__m_setGameInfo_1__pO(this: Integer; p_gameInfo: Integer): Integer;
+function AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo(this: Integer; p_gameInfo: Integer): Integer;
 var
   l_gameInfo: Integer;
 begin
@@ -195,13 +195,13 @@ begin
   AllBinaryGameLayerManager__uset_gameInfo(this, l_gameInfo);
   Result := 0;
 end;
-function AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO(this: Integer; p_list: Integer): Integer;
+function AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_layerProcessorInterfaceArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71323: Boolean;
+  jfirst_N71306: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -213,14 +213,14 @@ begin
   end;
   l_size := jr_alen(l_layerProcessorInterfaceArray);
   l_index := 0;
-  jfirst_N71323 := True;
+  jfirst_N71306 := True;
   while True do
   begin
-    if (not jfirst_N71323) then
+    if (not jfirst_N71306) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71323 := False;
+    jfirst_N71306 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -236,7 +236,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayerProcessorArray_1__hA(this, l_layerProcessorInterfaceArray);
+  jm_setLayerProcessorArray_1__hA__xLayerProcessorA(this, l_layerProcessorInterfaceArray);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -244,7 +244,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO(this: Integer; p_playerGameInputCompositeInterface: Integer): Integer;
+function AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface(this: Integer; p_playerGameInputCompositeInterface: Integer): Integer;
 var
   l_playerGameInputCompositeInterface: Integer;
 begin

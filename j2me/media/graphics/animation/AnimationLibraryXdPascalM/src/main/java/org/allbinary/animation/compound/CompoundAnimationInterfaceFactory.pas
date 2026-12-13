@@ -59,7 +59,7 @@ var
   l_size: Integer;
   l_animationInterfaceArray: Integer;
   l_index: Integer;
-  jfirst_N67160: Boolean;
+  jfirst_N66797: Boolean;
 begin
   Result := 0;
   l_instanceId := p_instanceId;
@@ -71,14 +71,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67160 := True;
+  jfirst_N66797 := True;
   while True do
   begin
-    if (not jfirst_N67160) then
+    if (not jfirst_N66797) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67160 := False;
+    jfirst_N66797 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -94,7 +94,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_createAnimation_1__hA(this, l_animationInterfaceArray);
+  Result := jm_createAnimation_1__hA__xAnimationA(this, l_animationInterfaceArray);
   Exit;
 end;
 function CompoundAnimationInterfaceFactory__m_createArray_1__pI(this: Integer; p_size: Integer): Integer;
@@ -106,7 +106,7 @@ begin
   Result := jgetf_EMPTY_ARRAY(NullAnimationFactory__s_getFactoryInstance_0());
   Exit;
 end;
-function CompoundAnimationInterfaceFactory__m_createAnimation_1__pA(this: Integer; p_animationInterfaceArray: Integer): Integer;
+function CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this: Integer; p_animationInterfaceArray: Integer): Integer;
 var
   l_animationInterfaceArray: Integer;
 begin
@@ -121,25 +121,25 @@ begin
   Result := CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this);
   Exit;
 end;
-function CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+function CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this: Integer; p_scaleProperties: Integer): Integer;
 var
   l_scaleProperties: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67688: Boolean;
+  jfirst_N67325: Boolean;
 begin
   Result := 0;
   l_scaleProperties := p_scaleProperties;
   l_size := jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this));
   l_index := 0;
-  jfirst_N67688 := True;
+  jfirst_N67325 := True;
   while True do
   begin
-    if (not jfirst_N67688) then
+    if (not jfirst_N67325) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67688 := False;
+    jfirst_N67325 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

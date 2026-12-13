@@ -176,7 +176,7 @@ begin
   CollidableDestroyableDamageableLayer__uset_initZ(this, l_z);
   Result := 0;
 end;
-function CollidableDestroyableDamageableLayer__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -237,7 +237,7 @@ begin
   Result := CollidableDestroyableDamageableLayer__uget_groupInterface(this);
   Exit;
 end;
-function CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA(this: Integer; p_teamInterface: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA(this: Integer; p_teamInterface: Integer): Integer;
 var
   l_teamInterface: Integer;
 begin
@@ -246,7 +246,7 @@ begin
   CollidableDestroyableDamageableLayer__uset_groupInterface(this, l_teamInterface);
   Result := 0;
 end;
-function CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
 begin
@@ -333,7 +333,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function CollidableDestroyableDamageableLayer__m_fire_2__pOO(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_layerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -343,7 +343,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   Result := 0;
 end;
-function CollidableDestroyableDamageableLayer__m_special1_2__pOO(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_layerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -353,7 +353,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   Result := 0;
 end;
-function CollidableDestroyableDamageableLayer__m_special2_2__pOO(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_layerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -363,7 +363,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   Result := 0;
 end;
-function CollidableDestroyableDamageableLayer__m_special3_2__pOO(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_layerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -373,7 +373,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   Result := 0;
 end;
-function CollidableDestroyableDamageableLayer__m_special4_2__pOO(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_layerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -383,7 +383,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   Result := 0;
 end;
-function CollidableDestroyableDamageableLayer__m_special5_2__pOO(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_layerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -425,7 +425,7 @@ begin
   l_xAnalogValue := p_xAnalogValue;
   Result := 0;
 end;
-function CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer; p_xAnalogValue: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer; p_xAnalogValue: Integer): Integer;
 var
   l_layerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -437,7 +437,7 @@ begin
   l_xAnalogValue := p_xAnalogValue;
   Result := 0;
 end;
-function CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer; p_xAnalogValue: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer; p_xAnalogValue: Integer): Integer;
 var
   l_layerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -449,7 +449,7 @@ begin
   l_xAnalogValue := p_xAnalogValue;
   Result := 0;
 end;
-function CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO(this: Integer; p_destroyedEvent: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent(this: Integer; p_destroyedEvent: Integer): Integer;
 var
   l_destroyedEvent: Integer;
 begin
@@ -463,7 +463,7 @@ begin
   Result := CollidableDestroyableDamageableLayer__uget_pickupBehavior(this);
   Exit;
 end;
-function CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO(this: Integer; p_pickupBehavior: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior(this: Integer; p_pickupBehavior: Integer): Integer;
 var
   l_pickupBehavior: Integer;
 begin
@@ -472,7 +472,7 @@ begin
   CollidableDestroyableDamageableLayer__uset_pickupBehavior(this, l_pickupBehavior);
   Result := 0;
 end;
-function CollidableDestroyableDamageableLayer__m_addPart_1__pO(this: Integer; p_pickedUpLayerInterfaceFactoryInterface: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface(this: Integer; p_pickedUpLayerInterfaceFactoryInterface: Integer): Integer;
 var
   l_pickedUpLayerInterfaceFactoryInterface: Integer;
 begin
@@ -480,7 +480,7 @@ begin
   l_pickedUpLayerInterfaceFactoryInterface := p_pickedUpLayerInterfaceFactoryInterface;
   Result := 0;
 end;
-function CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA(this: Integer; p_partInterfaceArray: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA(this: Integer; p_partInterfaceArray: Integer): Integer;
 var
   l_partInterfaceArray: Integer;
 begin
@@ -495,7 +495,7 @@ begin
   Result := CollidableDestroyableDamageableLayer__uget_partInterfaceArrayP(this);
   Exit;
 end;
-function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this: Integer; p_stringBuffer: Integer): Integer;
+function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker(this: Integer; p_stringBuffer: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_commonSeps: Integer;
@@ -503,7 +503,7 @@ var
   l_groupInterfaceArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N81261: Boolean;
+  jfirst_N91656: Boolean;
   l_pickupBehavior: Integer;
 begin
   Result := 0;
@@ -540,14 +540,14 @@ begin
   end;
   l_size := jr_alen(l_groupInterfaceArray);
   l_index := 0;
-  jfirst_N81261 := True;
+  jfirst_N91656 := True;
   while True do
   begin
-    if (not jfirst_N81261) then
+    if (not jfirst_N91656) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81261 := False;
+    jfirst_N91656 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

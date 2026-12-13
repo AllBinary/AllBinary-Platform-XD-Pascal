@@ -79,7 +79,7 @@ begin
   end;
   Result := this;
 end;
-function OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this: Integer; p_displayChangeEvent: Integer): Integer;
+function OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: Integer; p_displayChangeEvent: Integer): Integer;
 var
   l_displayChangeEvent: Integer;
   l_e: Integer;
@@ -118,7 +118,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESGL11ExtImage__m_set_1__pO(this: Integer; p_gl: Integer): Integer;
+function OpenGLESGL11ExtImage__m_set_1__pO__xGL(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
   l_gl11: Integer;
@@ -132,7 +132,7 @@ begin
     Exit;
   end;
   l_gl11 := l_gl;
-  if (OpenGLESImage__m_initTexture_1__hO(this, l_gl11) <> 0) then
+  if (OpenGLESImage__m_initTexture_1__hO__xGL11(this, l_gl11) <> 0) then
   begin
     jm_load_6__hOIIOIZ(OpenGLESGL11ExtImage__uget_textureFactory(this), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1);
     if (jexc <> 0) then
@@ -161,7 +161,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESGL11ExtImage__m_draw_4__pOIII(this: Integer; p_gl: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int(this: Integer; p_gl: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_gl: Integer;
   l_x: Integer;

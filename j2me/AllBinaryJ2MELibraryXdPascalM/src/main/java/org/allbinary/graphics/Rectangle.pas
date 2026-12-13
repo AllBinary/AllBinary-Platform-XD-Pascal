@@ -62,7 +62,7 @@ begin
   Result := Rectangle__uget_point(this);
   Exit;
 end;
-function Rectangle__m_setPoint_1__pO(this: Integer; p_point: Integer): Integer;
+function Rectangle__m_setPoint_1__pO__xGPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
 begin

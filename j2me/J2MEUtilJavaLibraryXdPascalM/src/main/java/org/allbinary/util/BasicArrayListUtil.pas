@@ -85,7 +85,7 @@ begin
   Result := BasicArrayListUtil__sget_instance();
   Exit;
 end;
-function BasicArrayListUtil__m_getRandom_1__pO(this: Integer; p_list: Integer): Integer;
+function BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_i_random: Integer;
@@ -101,7 +101,7 @@ begin
   Result := jr_aget(jgetf_objectArray(l_list), l_i_random);
   Exit;
 end;
-function BasicArrayListUtil__m_getRandomIndex_1__pO(this: Integer; p_list: Integer): Integer;
+function BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
 begin
@@ -110,7 +110,7 @@ begin
   Result := jm_getAbsoluteNextInt_1__hI(BasicArrayListUtil__uget_myRandomFactory(this), jm_size_0(l_list));
   Exit;
 end;
-function BasicArrayListUtil__m_reverse_1__pO(this: Integer; p_list: Integer): Integer;
+function BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_lastMinusOneIndex: Integer;
@@ -118,7 +118,7 @@ var
   l_size: Integer;
   l_secondSwapIndex: Integer;
   l_index: Integer;
-  jfirst_N68114: Boolean;
+  jfirst_N68332: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -132,14 +132,14 @@ begin
   l_size := jidiv(l_lastMinusOneIndex, 2);
   l_secondSwapIndex := 0;
   l_index := 0;
-  jfirst_N68114 := True;
+  jfirst_N68332 := True;
   while True do
   begin
-    if (not jfirst_N68114) then
+    if (not jfirst_N68332) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68114 := False;
+    jfirst_N68332 := False;
     if (not (l_index <= l_size)) then
     begin
       Break;
@@ -150,7 +150,7 @@ begin
     begin
       Break;
     end;
-    jm_addAt_2__hIU(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex));
+    jm_addAt_2__hIU__xint_Any(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex));
     if (jexc <> 0) then
     begin
       Break;
@@ -168,14 +168,14 @@ begin
   end;
   Result := 0;
 end;
-function BasicArrayListUtil__m_log_1__pO(this: Integer; p_list: Integer): Integer;
+function BasicArrayListUtil__m_log_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_S_LABEL: Integer;
   l_size: Integer;
   l_stringBuffer: Integer;
   l_index: Integer;
-  jfirst_N68640: Boolean;
+  jfirst_N68858: Boolean;
   l_usedList: Integer;
 begin
   Result := 0;
@@ -206,14 +206,14 @@ begin
     Exit;
   end;
   l_index := (l_size - 1);
-  jfirst_N68640 := True;
+  jfirst_N68858 := True;
   while True do
   begin
-    if (not jfirst_N68640) then
+    if (not jfirst_N68858) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N68640 := False;
+    jfirst_N68858 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

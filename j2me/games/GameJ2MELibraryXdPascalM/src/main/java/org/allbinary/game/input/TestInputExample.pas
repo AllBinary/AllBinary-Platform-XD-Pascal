@@ -77,7 +77,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function TestInputExample__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function TestInputExample__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -85,7 +85,7 @@ begin
   l_graphics := p_graphics;
   Result := 0;
 end;
-function TestInputExample__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function TestInputExample__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

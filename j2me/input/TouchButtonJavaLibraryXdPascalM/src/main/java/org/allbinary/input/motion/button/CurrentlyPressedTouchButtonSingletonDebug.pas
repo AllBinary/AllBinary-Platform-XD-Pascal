@@ -121,7 +121,7 @@ begin
   Result := CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC();
   Exit;
 end;
-function CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO(this: Integer; p_append: Integer; p_touchButtonInput: Integer): Integer;
+function CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput(this: Integer; p_append: Integer; p_touchButtonInput: Integer): Integer;
 var
   l_append: Integer;
   l_touchButtonInput: Integer;
@@ -221,7 +221,7 @@ begin
   end;
   Result := 0;
 end;
-function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(this: Integer; p_touchButtonInput: Integer): Integer;
+function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput(this: Integer; p_touchButtonInput: Integer): Integer;
 var
   l_touchButtonInput: Integer;
 begin
@@ -235,7 +235,7 @@ begin
   end;
   Result := 0;
 end;
-function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(this: Integer; p_touchButtonInput: Integer): Integer;
+function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput(this: Integer; p_touchButtonInput: Integer): Integer;
 var
   l_touchButtonInput: Integer;
 begin
@@ -249,7 +249,7 @@ begin
   end;
   Result := 0;
 end;
-function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO(this: Integer; p_touchButtonInput: Integer): Integer;
+function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput(this: Integer; p_touchButtonInput: Integer): Integer;
 var
   l_touchButtonInput: Integer;
 begin
@@ -263,7 +263,7 @@ begin
   end;
   Result := 0;
 end;
-function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(this: Integer; p_touchButtonInput: Integer): Integer;
+function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput(this: Integer; p_touchButtonInput: Integer): Integer;
 var
   l_touchButtonInput: Integer;
 begin
@@ -277,7 +277,7 @@ begin
   end;
   Result := 0;
 end;
-function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO(this: Integer; p_touchButtonInput: Integer): Integer;
+function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput(this: Integer; p_touchButtonInput: Integer): Integer;
 var
   l_touchButtonInput: Integer;
 begin
@@ -319,7 +319,7 @@ begin
   Result := l_touchButtonInput;
   Exit;
 end;
-function CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(this: Integer; p_touchButtonInput: Integer): Integer;
+function CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput(this: Integer; p_touchButtonInput: Integer): Integer;
 var
   l_touchButtonInput: Integer;
   l_isRemoved: Integer;
@@ -347,7 +347,7 @@ begin
   Result := l_isRemoved;
   Exit;
 end;
-function CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO(this: Integer; p_touchButtonInput: Integer): Integer;
+function CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput(this: Integer; p_touchButtonInput: Integer): Integer;
 var
   l_touchButtonInput: Integer;
 begin

@@ -60,7 +60,7 @@ function CancelTouchButtonInputFactory__init_0(this: Integer): Integer;
 var
   l_basicTouchInputFactory: Integer;
   l_index: Integer;
-  jfirst_N67580: Boolean;
+  jfirst_N67159: Boolean;
 begin
   Result := 0;
   Object__init_0(this);
@@ -77,14 +77,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(CancelTouchButtonInputFactory__uget_cancelInputArray(this)) - 1);
-  jfirst_N67580 := True;
+  jfirst_N67159 := True;
   while True do
   begin
-    if (not jfirst_N67580) then
+    if (not jfirst_N67159) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67580 := False;
+    jfirst_N67159 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -141,7 +141,7 @@ begin
   end;
   Result := this;
 end;
-function CancelTouchButtonInputFactory__m_getCancel_1__pO(this: Integer; p_touchButtonInput: Integer): Integer;
+function CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput(this: Integer; p_touchButtonInput: Integer): Integer;
 var
   l_touchButtonInput: Integer;
 begin

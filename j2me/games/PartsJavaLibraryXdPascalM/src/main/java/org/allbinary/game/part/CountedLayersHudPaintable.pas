@@ -89,7 +89,7 @@ begin
   end;
   Result := this;
 end;
-function CountedLayersHudPaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -131,7 +131,7 @@ begin
   end;
   Result := 0;
 end;
-function CountedLayersHudPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function CountedLayersHudPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_lastWidth: Integer;
@@ -144,7 +144,7 @@ var
   l_layerInterface: Integer;
   l_charArray: Integer;
   l_index: Integer;
-  jfirst_N73070: Boolean;
+  jfirst_N75550: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -169,14 +169,14 @@ begin
   l_layerInterface := 0;
   l_charArray := 0;
   l_index := CountedLayersHudPaintable__uget_startIndex(this);
-  jfirst_N73070 := True;
+  jfirst_N75550 := True;
   while True do
   begin
-    if (not jfirst_N73070) then
+    if (not jfirst_N75550) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73070 := False;
+    jfirst_N75550 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -224,7 +224,7 @@ begin
       begin
         Break;
       end;
-      jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, jr_alen(l_charArray), (l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory)), l_y, 0);
+      jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, jr_alen(l_charArray), (l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory)), l_y, 0);
       if (jexc <> 0) then
       begin
         Break;
@@ -254,7 +254,7 @@ begin
   end;
   Result := 0;
 end;
-function CountedLayersHudPaintable__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

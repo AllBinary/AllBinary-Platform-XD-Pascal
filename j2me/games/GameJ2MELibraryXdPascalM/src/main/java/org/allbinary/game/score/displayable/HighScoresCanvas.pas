@@ -108,19 +108,19 @@ begin
     Exit;
   end;
   HighScoresCanvas__uset_gameInfo(this, l_gameInfo);
-  jm_setBasicColorP_1__hU(HighScoresCanvas__uget_waitPaintable(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager));
+  jm_setBasicColorP_1__hU__xBasicColor(HighScoresCanvas__uget_waitPaintable(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(jm_getHighScoresPaintable_0(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager));
+  jm_setBasicColorP_1__hU__xBasicColor(jm_getHighScoresPaintable_0(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  HighScoresCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
+  HighScoresCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -179,7 +179,7 @@ begin
   end;
   Result := this;
 end;
-function HighScoresCanvas__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function HighScoresCanvas__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
 begin
@@ -239,7 +239,7 @@ begin
   end;
   Result := 0;
 end;
-function HighScoresCanvas__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function HighScoresCanvas__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -313,7 +313,7 @@ begin
   Result := HighScoresCanvas__uget_highScoresPaintable(this);
   Exit;
 end;
-function HighScoresCanvas__m_setHighScoresArray_1__pA(this: Integer; p_highScoresArray: Integer): Integer;
+function HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA(this: Integer; p_highScoresArray: Integer): Integer;
 var
   l_highScoresArray: Integer;
   l_e: Integer;
@@ -338,7 +338,7 @@ begin
         Break;
       end;
     end;
-    jm_setHighScoresArray_1__hA(HighScoresCanvas__uget_highScoresHelper(this), l_highScoresArray);
+    jm_setHighScoresArray_1__hA__xHighScoresA(HighScoresCanvas__uget_highScoresHelper(this), l_highScoresArray);
     if (jexc <> 0) then
     begin
       Break;
@@ -373,7 +373,7 @@ begin
   end;
   Result := 0;
 end;
-function HighScoresCanvas__m_updateCommand_1__pO(this: Integer; p_command: Integer): Integer;
+function HighScoresCanvas__m_updateCommand_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
   l_command: Integer;
   l_gameCommandsFactory: Integer;
@@ -425,7 +425,7 @@ begin
     end
     else
     begin
-      jm_setHighScores_1__hU(jm_getHighScoresPaintable_0(this), NullHighScoresSingletonFactory__s_getInstance_0());
+      jm_setHighScores_1__hU__xHighScores(jm_getHighScoresPaintable_0(this), NullHighScoresSingletonFactory__s_getInstance_0());
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -487,7 +487,7 @@ begin
   Result := HighScoresCanvas__uget_gameInfo(this);
   Exit;
 end;
-function HighScoresCanvas__m_setPaintable_1__pO(this: Integer; p_paintable: Integer): Integer;
+function HighScoresCanvas__m_setPaintable_1__pO__xPaintable(this: Integer; p_paintable: Integer): Integer;
 var
   l_paintable: Integer;
 begin

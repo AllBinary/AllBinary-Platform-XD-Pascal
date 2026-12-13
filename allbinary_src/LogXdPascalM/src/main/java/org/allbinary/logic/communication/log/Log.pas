@@ -101,7 +101,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_clazz := jr_classNameOf(Log__uget_anyType(this));
+  l_clazz := Object__m_getClass_0(Log__uget_anyType(this));
   if (jexc <> 0) then
   begin
     Result := 0;

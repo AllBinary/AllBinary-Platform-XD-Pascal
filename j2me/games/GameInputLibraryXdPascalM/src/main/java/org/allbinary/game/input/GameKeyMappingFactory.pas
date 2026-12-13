@@ -244,7 +244,7 @@ begin
   Result := jr_aget(GameKeyMappingFactory__uget_intKeyToGameKey(this), l_key);
   Exit;
 end;
-function GameKeyMappingFactory__m_setGameKey_1__pO(this: Integer; p_gameKey: Integer): Integer;
+function GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey(this: Integer; p_gameKey: Integer): Integer;
 var
   l_gameKey: Integer;
 begin

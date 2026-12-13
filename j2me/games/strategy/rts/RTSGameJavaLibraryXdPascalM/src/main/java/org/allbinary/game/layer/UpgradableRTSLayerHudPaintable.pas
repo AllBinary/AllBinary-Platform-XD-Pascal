@@ -93,7 +93,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+  SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -111,7 +111,7 @@ begin
     Result := 0;
     Exit;
   end;
-  UpgradableRTSLayerHudPaintable__uset_charWidth(this, MyFontProcessor__s_defaultCharWidth_1__hO(l_font));
+  UpgradableRTSLayerHudPaintable__uset_charWidth(this, MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -177,7 +177,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_update_1__hO(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_rtsLayer);
+  jm_update_1__hO__xRTSLayer(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_rtsLayer);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -246,13 +246,13 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  SelectionHudPaintable__m_paint_1__hO(this, l_graphics);
+  SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_graphics);
+  jm_paint_1__hO__xGraphics(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

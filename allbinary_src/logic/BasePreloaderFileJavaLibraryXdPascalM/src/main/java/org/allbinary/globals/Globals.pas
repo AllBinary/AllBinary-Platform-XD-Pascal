@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function Globals__m_init_2__pOS(this: Integer; p_classLoader: Integer; p_pathString: Integer): Integer;
+function Globals__m_init_2__pOS__xClassLoader_String(this: Integer; p_classLoader: Integer; p_pathString: Integer): Integer;
 var
   l_classLoader: Integer;
   l_pathString: Integer;
@@ -140,7 +140,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader));
+  jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(l_classLoader)));
   if (jexc <> 0) then
   begin
     Result := 0;

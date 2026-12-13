@@ -105,13 +105,13 @@ begin
   end;
   Result := 0;
 end;
-function ResourceUtil__m_setClassLoader_1__pO(this: Integer; p_classLoader: Integer): Integer;
+function ResourceUtil__m_setClassLoader_1__pO__xClassLoader(this: Integer; p_classLoader: Integer): Integer;
 var
   l_classLoader: Integer;
 begin
   Result := 0;
   l_classLoader := p_classLoader;
-  jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_986e2fa346344272)), jr_classNameOf(l_classLoader))), this, jr_str(jls_10e41d24cb9bf59d));
+  jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_986e2fa346344272)), jm_getName_0(Object__m_getClass_0(l_classLoader)))), this, jr_str(jls_10e41d24cb9bf59d));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -185,7 +185,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_inputStream := jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
+  l_inputStream := jm_getResourceAsStream_1__hS(Object__m_getClass_0(l_resource), l_resourcePath);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -222,7 +222,7 @@ begin
   Result := l_inputStream;
   Exit;
 end;
-function ResourceUtil__m_addResource_2__pSO(this: Integer; p_resource: Integer; p_value: Integer): Integer;
+function ResourceUtil__m_addResource_2__pSO__xString_Integer(this: Integer; p_resource: Integer; p_value: Integer): Integer;
 var
   l_resource: Integer;
   l_value: Integer;

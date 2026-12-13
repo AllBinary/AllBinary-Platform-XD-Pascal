@@ -65,7 +65,7 @@ begin
   Result := BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray(this);
   Exit;
 end;
-function BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA(this: Integer; p_basicAnimationInterfaceFactoryInterfaceArray: Integer): Integer;
+function BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA(this: Integer; p_basicAnimationInterfaceFactoryInterfaceArray: Integer): Integer;
 var
   l_basicAnimationInterfaceFactoryInterfaceArray: Integer;
 begin
@@ -74,7 +74,7 @@ begin
   BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this, l_basicAnimationInterfaceFactoryInterfaceArray);
   Result := 0;
 end;
-function BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+function BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties(this: Integer; p_scaleProperties: Integer): Integer;
 var
   l_scaleProperties: Integer;
 begin

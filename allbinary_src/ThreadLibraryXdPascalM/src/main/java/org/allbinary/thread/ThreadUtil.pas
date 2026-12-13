@@ -79,7 +79,7 @@ begin
   Result := ThreadUtil__sget_instance();
   Exit;
 end;
-function ThreadUtil__m_isRunning_1__pO(this: Integer; p_thread: Integer): Integer;
+function ThreadUtil__m_isRunning_1__pO__xThread(this: Integer; p_thread: Integer): Integer;
 var
   l_thread: Integer;
 begin
@@ -97,7 +97,7 @@ begin
   end;
   Result := 0;
 end;
-function ThreadUtil__m_join_1__pO(this: Integer; p_thread: Integer): Integer;
+function ThreadUtil__m_join_1__pO__xThread(this: Integer; p_thread: Integer): Integer;
 var
   l_thread: Integer;
 begin

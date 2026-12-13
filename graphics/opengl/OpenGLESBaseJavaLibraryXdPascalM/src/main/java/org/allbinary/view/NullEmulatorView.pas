@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function NullEmulatorView__m_setMidlet_1__pO(this: Integer; p_midlet: Integer): Integer;
+function NullEmulatorView__m_setMidlet_1__pO__xMIDlet(this: Integer; p_midlet: Integer): Integer;
 var
   l_midlet: Integer;
 begin
@@ -67,7 +67,7 @@ begin
   l_midlet := p_midlet;
   Result := 0;
 end;
-function NullEmulatorView__m_onEmulatorInitComplete_1__pO(this: Integer; p_midletActivity: Integer): Integer;
+function NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny(this: Integer; p_midletActivity: Integer): Integer;
 var
   l_midletActivity: Integer;
 begin
@@ -75,7 +75,7 @@ begin
   l_midletActivity := p_midletActivity;
   Result := 0;
 end;
-function NullEmulatorView__m_onSetDisplayable_1__pO(this: Integer; p_displayable: Integer): Integer;
+function NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable(this: Integer; p_displayable: Integer): Integer;
 var
   l_displayable: Integer;
 begin

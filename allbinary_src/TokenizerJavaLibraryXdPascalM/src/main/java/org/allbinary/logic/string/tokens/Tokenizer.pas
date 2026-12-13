@@ -150,7 +150,7 @@ begin
   Result := l_tokenList;
   Exit;
 end;
-function Tokenizer__m_getTokensFromString_2__pSO(this: Integer; p_string: Integer; p_tokenVector: Integer): Integer;
+function Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList(this: Integer; p_string: Integer; p_tokenVector: Integer): Integer;
 var
   l_string: Integer;
   l_tokenVector: Integer;
@@ -200,7 +200,7 @@ begin
   Result := l_tokenVector;
   Exit;
 end;
-function Tokenizer__m_getTokens_1__pO(this: Integer; p_stringVector: Integer): Integer;
+function Tokenizer__m_getTokens_1__pO__xBasicArrayList(this: Integer; p_stringVector: Integer): Integer;
 var
   l_stringVector: Integer;
   l_tokenHashtable: Integer;
@@ -208,7 +208,7 @@ var
   l_end: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69647: Boolean;
+  jfirst_N71099: Boolean;
 begin
   Result := 0;
   l_stringVector := p_stringVector;
@@ -232,14 +232,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69647 := True;
+  jfirst_N71099 := True;
   while True do
   begin
-    if (not jfirst_N69647) then
+    if (not jfirst_N71099) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69647 := False;
+    jfirst_N71099 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

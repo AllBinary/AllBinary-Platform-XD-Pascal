@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function PopupMenuInputProcessor__m_init_1__pO(this: Integer; p_rectangle: Integer): Integer;
+function PopupMenuInputProcessor__m_init_1__pO__xRectangle(this: Integer; p_rectangle: Integer): Integer;
 var
   l_rectangle: Integer;
 begin
@@ -118,7 +118,7 @@ var
   l_key: Integer;
   l_gameKeyEvent: Integer;
   l_index: Integer;
-  jfirst_N82819: Boolean;
+  jfirst_N90725: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -142,14 +142,14 @@ begin
     l_key := 0;
     l_gameKeyEvent := 0;
     l_index := 0;
-    jfirst_N82819 := True;
+    jfirst_N90725 := True;
     while True do
     begin
-      if (not jfirst_N82819) then
+      if (not jfirst_N90725) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N82819 := False;
+      jfirst_N90725 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -249,7 +249,7 @@ begin
   Result := l_lastIndex;
   Exit;
 end;
-function PopupMenuInputProcessor__m_processMotionInput_1__pO(this: Integer; p_motionGestureEvent: Integer): Integer;
+function PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this: Integer; p_motionGestureEvent: Integer): Integer;
 var
   l_motionGestureEvent: Integer;
   l_touchMotionGestureFactory: Integer;

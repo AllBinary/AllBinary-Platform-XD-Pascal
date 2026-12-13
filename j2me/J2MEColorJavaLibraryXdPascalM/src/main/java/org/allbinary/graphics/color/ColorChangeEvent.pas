@@ -55,7 +55,7 @@ begin
   end;
   Result := this;
 end;
-function ColorChangeEvent__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin

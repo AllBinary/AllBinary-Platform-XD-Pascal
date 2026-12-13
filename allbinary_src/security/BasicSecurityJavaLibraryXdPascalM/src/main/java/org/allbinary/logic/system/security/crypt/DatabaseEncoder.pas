@@ -51,7 +51,7 @@ var
   l_array: Integer;
   l_stringBuffer: Integer;
   l_index: Integer;
-  jfirst_N67942: Boolean;
+  jfirst_N68798: Boolean;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -67,14 +67,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N67942 := True;
+    jfirst_N68798 := True;
     while True do
     begin
-      if (not jfirst_N67942) then
+      if (not jfirst_N68798) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N67942 := False;
+      jfirst_N68798 := False;
       if (not (l_index < jr_alen(l_array))) then
       begin
         Break;
@@ -135,7 +135,7 @@ var
   l_decode: Integer;
   l_byteOfData: Integer;
   l_index: Integer;
-  jfirst_N68725: Boolean;
+  jfirst_N69581: Boolean;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -166,14 +166,14 @@ begin
     end;
     l_byteOfData := 0;
     l_index := 0;
-    jfirst_N68725 := True;
+    jfirst_N69581 := True;
     while True do
     begin
-      if (not jfirst_N68725) then
+      if (not jfirst_N69581) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N68725 := False;
+      jfirst_N69581 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

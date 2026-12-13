@@ -66,7 +66,7 @@ begin
   end;
   Result := this;
 end;
-function BasicWeaponPartCircularPool__m_init_1__pO(this: Integer; p_basicWeaponPartFactoryInterface: Integer): Integer;
+function BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface(this: Integer; p_basicWeaponPartFactoryInterface: Integer): Integer;
 var
   l_basicWeaponPartFactoryInterface: Integer;
 begin
@@ -80,7 +80,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicWeaponPartCircularPool__m_getInstance_4__pOOOO(this: Integer; p_sourceLayerInterface: Integer; p_weaponProperties: Integer; p_scoreableInterface: Integer; p_relativeRelationship: Integer): Integer;
+function BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this: Integer; p_sourceLayerInterface: Integer; p_weaponProperties: Integer; p_scoreableInterface: Integer; p_relativeRelationship: Integer): Integer;
 var
   l_sourceLayerInterface: Integer;
   l_weaponProperties: Integer;

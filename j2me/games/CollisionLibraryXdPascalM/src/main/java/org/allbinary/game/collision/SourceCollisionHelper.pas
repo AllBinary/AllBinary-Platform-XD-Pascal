@@ -48,7 +48,7 @@ begin
   end;
   Result := this;
 end;
-function SourceCollisionHelper__m_isCollidable_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin

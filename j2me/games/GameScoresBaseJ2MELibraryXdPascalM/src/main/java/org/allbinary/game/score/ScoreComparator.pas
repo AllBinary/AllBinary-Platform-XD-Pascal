@@ -72,7 +72,7 @@ begin
   Result := jt_0;
   Exit;
 end;
-function ScoreComparator__m_compare_2__pAA(this: Integer; p_recordOne: Integer; p_recordTwo: Integer): Integer;
+function ScoreComparator__m_compare_2__pAA__xbyteA_byteA(this: Integer; p_recordOne: Integer; p_recordTwo: Integer): Integer;
 var
   l_recordOne: Integer;
   l_recordTwo: Integer;

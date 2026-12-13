@@ -48,7 +48,7 @@ begin
   end;
   Result := this;
 end;
-function SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer; p_yAnalogValue: Integer): Integer;
+function SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer; p_yAnalogValue: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_gameKeyEvent: Integer;

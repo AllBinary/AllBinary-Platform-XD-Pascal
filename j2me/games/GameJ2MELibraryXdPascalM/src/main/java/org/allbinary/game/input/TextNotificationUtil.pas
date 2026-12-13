@@ -91,7 +91,7 @@ var
 begin
   Result := 0;
   l_message := p_message;
-  jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
+  jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -111,7 +111,7 @@ var
 begin
   Result := 0;
   l_message := p_message;
-  jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+  jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -131,7 +131,7 @@ var
 begin
   Result := 0;
   l_message := p_message;
-  jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+  jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;

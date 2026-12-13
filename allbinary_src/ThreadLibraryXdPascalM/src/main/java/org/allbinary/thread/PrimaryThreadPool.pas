@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function PrimaryThreadPool__m_runTask_1__pO(this: Integer; p_task: Integer): Integer;
+function PrimaryThreadPool__m_runTask_1__pO__xRunnable(this: Integer; p_task: Integer): Integer;
 var
   l_task: Integer;
 begin
@@ -94,7 +94,7 @@ begin
   end;
   Result := 0;
 end;
-function PrimaryThreadPool__m_startTask_1__pO(this: Integer; p_task: Integer): Integer;
+function PrimaryThreadPool__m_startTask_1__pO__xRunnable(this: Integer; p_task: Integer): Integer;
 var
   l_task: Integer;
 begin
@@ -108,7 +108,7 @@ begin
   end;
   Result := 0;
 end;
-function PrimaryThreadPool__m_completedTask_1__pO(this: Integer; p_task: Integer): Integer;
+function PrimaryThreadPool__m_completedTask_1__pO__xRunnable(this: Integer; p_task: Integer): Integer;
 var
   l_task: Integer;
 begin

@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function ByteUtil__m_xor_2__pAI(this: Integer; p_array: Integer; p_mask: Integer): Integer;
+function ByteUtil__m_xor_2__pAI__xbyteA_byte(this: Integer; p_array: Integer; p_mask: Integer): Integer;
 var
   l_array: Integer;
   l_mask: Integer;
@@ -110,7 +110,7 @@ begin
   Result := l_bytes;
   Exit;
 end;
-function ByteUtil__m_not_1__pA(this: Integer; p_array: Integer): Integer;
+function ByteUtil__m_not_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
   l_bytes: Integer;
@@ -144,7 +144,7 @@ begin
   Result := l_bytes;
   Exit;
 end;
-function ByteUtil__m_xorByte_2__pAI(this: Integer; p_array: Integer; p_index: Integer): Integer;
+function ByteUtil__m_xorByte_2__pAI__xbyteA_int(this: Integer; p_array: Integer; p_index: Integer): Integer;
 var
   l_array: Integer;
   l_index: Integer;
@@ -186,10 +186,10 @@ begin
   begin
     l_mask := jr_i8(($FFFFFF81));
   end;
-  Result := jm_xor_2__hAI(this, l_array, l_mask);
+  Result := jm_xor_2__hAI__xbyteA_byte(this, l_array, l_mask);
   Exit;
 end;
-function ByteUtil__m_compare_2__pAA(this: Integer; p_newByteArray: Integer; p_oldByteArray: Integer): Integer;
+function ByteUtil__m_compare_2__pAA__xbyteA_byteA(this: Integer; p_newByteArray: Integer; p_oldByteArray: Integer): Integer;
 var
   l_newByteArray: Integer;
   l_oldByteArray: Integer;
@@ -236,7 +236,7 @@ begin
   Result := 1;
   Exit;
 end;
-function ByteUtil__m_compareWithStats_4__pAIAA(this: Integer; p_newByteArray: Integer; p_newSize: Integer; p_oldByteArray: Integer; p_stats: Integer): Integer;
+function ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA(this: Integer; p_newByteArray: Integer; p_newSize: Integer; p_oldByteArray: Integer; p_stats: Integer): Integer;
 var
   l_newByteArray: Integer;
   l_newSize: Integer;

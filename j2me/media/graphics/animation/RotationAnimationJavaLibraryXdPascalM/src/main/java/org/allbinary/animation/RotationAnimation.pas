@@ -136,7 +136,7 @@ begin
   end;
   Result := 0;
 end;
-function RotationAnimation__m_setFrameByDirection_1__pO(this: Integer; p_direction: Integer): Integer;
+function RotationAnimation__m_setFrameByDirection_1__pO__xDirection(this: Integer; p_direction: Integer): Integer;
 var
   l_direction: Integer;
   l_angle: Integer;
@@ -157,7 +157,7 @@ begin
   end;
   Result := 0;
 end;
-function RotationAnimation__m_setFrameToAngle_1__pO(this: Integer; p_angle: Integer): Integer;
+function RotationAnimation__m_setFrameToAngle_1__pO__xAngle(this: Integer; p_angle: Integer): Integer;
 var
   l_angle: Integer;
 begin
@@ -171,7 +171,7 @@ begin
   end;
   Result := 0;
 end;
-function RotationAnimation__m_adjustFrameToAngle_1__pO(this: Integer; p_angle: Integer): Integer;
+function RotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this: Integer; p_angle: Integer): Integer;
 var
   l_angle: Integer;
 begin

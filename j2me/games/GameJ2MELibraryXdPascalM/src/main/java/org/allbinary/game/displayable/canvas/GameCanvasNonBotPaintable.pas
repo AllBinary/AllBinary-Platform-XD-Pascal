@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function GameCanvasNonBotPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function GameCanvasNonBotPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

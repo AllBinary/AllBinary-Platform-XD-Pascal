@@ -156,7 +156,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setSimpleTiledLayer_1__hO(this, l_simpleTiledLayer);
+  jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(this, l_simpleTiledLayer);
   if (jexc <> 0) then
   begin
     Result := 0;

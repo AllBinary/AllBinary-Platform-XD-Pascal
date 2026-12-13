@@ -142,7 +142,7 @@ begin
   end;
   Result := 0;
 end;
-function GameDifficultyOptions__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function GameDifficultyOptions__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
   l_gameCommandsFactory: Integer;
@@ -198,7 +198,7 @@ begin
   end;
   Result := 0;
 end;
-function GameDifficultyOptions__m_add_3__pOSI(this: Integer; p_list: Integer; p_name: Integer; p_option: Integer): Integer;
+function GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int(this: Integer; p_list: Integer; p_name: Integer; p_option: Integer): Integer;
 var
   l_list: Integer;
   l_name: Integer;
@@ -232,7 +232,7 @@ begin
   end;
   Result := 0;
 end;
-function GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this: Integer; p_list: Integer; p_name: Integer; p_option: Integer): Integer;
+function GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this: Integer; p_list: Integer; p_name: Integer; p_option: Integer): Integer;
 var
   l_list: Integer;
   l_name: Integer;
@@ -243,7 +243,7 @@ var
   l_size: Integer;
   l_anyType: Integer;
   l_index: Integer;
-  jfirst_N80069: Boolean;
+  jfirst_N82669: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -265,14 +265,14 @@ begin
   end;
   l_anyType := 0;
   l_index := 0;
-  jfirst_N80069 := True;
+  jfirst_N82669 := True;
   while True do
   begin
-    if (not jfirst_N80069) then
+    if (not jfirst_N82669) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80069 := False;
+    jfirst_N82669 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

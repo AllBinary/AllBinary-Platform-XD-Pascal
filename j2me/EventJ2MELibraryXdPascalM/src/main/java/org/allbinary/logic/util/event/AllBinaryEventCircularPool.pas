@@ -60,12 +60,12 @@ begin
   end;
   Result := this;
 end;
-function AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO(this: Integer; p_allBinaryEventObjectFactoryInterface: Integer): Integer;
+function AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface(this: Integer; p_allBinaryEventObjectFactoryInterface: Integer): Integer;
 var
   l_allBinaryEventObjectFactoryInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N66453: Boolean;
+  jfirst_N66095: Boolean;
 begin
   Result := 0;
   l_allBinaryEventObjectFactoryInterface := p_allBinaryEventObjectFactoryInterface;
@@ -82,14 +82,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N66453 := True;
+  jfirst_N66095 := True;
   while True do
   begin
-    if (not jfirst_N66453) then
+    if (not jfirst_N66095) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66453 := False;
+    jfirst_N66095 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

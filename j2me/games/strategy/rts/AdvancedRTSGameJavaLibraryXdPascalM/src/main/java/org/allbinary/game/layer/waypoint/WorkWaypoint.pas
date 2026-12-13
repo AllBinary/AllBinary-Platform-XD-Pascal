@@ -180,7 +180,7 @@ begin
         end;
         if (jm_isDestroyed_0(l_rtsLayer) <> 0) then
         begin
-          jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer);
+          jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer);
           if (jexc <> 0) then
           begin
             Break;
@@ -188,7 +188,7 @@ begin
         end
         else
         begin
-          jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer);
+          jm_insertWaypoint_2__hIO__xint_RTSLayer(l_unitWaypointBehavior, 0, l_rtsLayer);
           if (jexc <> 0) then
           begin
             Break;

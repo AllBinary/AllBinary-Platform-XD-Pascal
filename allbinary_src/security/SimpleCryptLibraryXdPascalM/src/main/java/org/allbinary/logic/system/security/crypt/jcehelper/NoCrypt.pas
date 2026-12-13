@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function NoCrypt__m_encrypt_1__pA(this: Integer; p_array: Integer): Integer;
+function NoCrypt__m_encrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
 begin
@@ -53,7 +53,7 @@ begin
   Result := l_array;
   Exit;
 end;
-function NoCrypt__m_decrypt_1__pA(this: Integer; p_array: Integer): Integer;
+function NoCrypt__m_decrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
 begin

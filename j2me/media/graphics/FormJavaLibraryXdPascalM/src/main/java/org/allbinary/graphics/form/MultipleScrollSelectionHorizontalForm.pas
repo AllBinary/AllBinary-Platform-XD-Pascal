@@ -142,7 +142,7 @@ begin
   end;
   Result := this;
 end;
-function MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(this: Integer; p_graphics: Integer): Integer;
+function MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -162,7 +162,7 @@ begin
   end;
   Result := 0;
 end;
-function MultipleScrollSelectionHorizontalForm__m_init_2__pOO(this: Integer; p_rectangle: Integer; p_formType: Integer): Integer;
+function MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType(this: Integer; p_rectangle: Integer; p_formType: Integer): Integer;
 var
   l_rectangle: Integer;
   l_formType: Integer;
@@ -215,7 +215,7 @@ begin
   end;
   Result := 0;
 end;
-function MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -242,7 +242,7 @@ begin
   end;
   Result := 0;
 end;
-function MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
+function MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
 var
   l_graphics: Integer;
   l_index: Integer;
@@ -273,7 +273,7 @@ begin
   Result := l_dx;
   Exit;
 end;
-function MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
+function MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
 var
   l_graphics: Integer;
   l_index: Integer;
@@ -308,7 +308,7 @@ begin
   Result := jm_getSelectedIndex_0(this);
   Exit;
 end;
-function MultipleScrollSelectionHorizontalForm__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_start: Integer;
@@ -317,7 +317,7 @@ var
   l_dy: Integer;
   l_item: Integer;
   l_index: Integer;
-  jfirst_N77537: Boolean;
+  jfirst_N80415: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -353,14 +353,14 @@ begin
     end;
     l_item := 0;
     l_index := l_start;
-    jfirst_N77537 := True;
+    jfirst_N80415 := True;
     while True do
     begin
-      if (not jfirst_N77537) then
+      if (not jfirst_N80415) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N77537 := False;
+      jfirst_N80415 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

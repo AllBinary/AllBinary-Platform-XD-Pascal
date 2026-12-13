@@ -241,7 +241,7 @@ begin
   l_deviceId := p_deviceId;
   Result := 0;
 end;
-function CustomTextBox__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function CustomTextBox__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -288,7 +288,7 @@ begin
   end;
   Result := 0;
 end;
-function CustomTextBox__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;

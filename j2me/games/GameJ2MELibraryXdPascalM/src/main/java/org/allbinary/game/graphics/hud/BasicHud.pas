@@ -145,7 +145,7 @@ begin
   end;
   Result := this;
 end;
-function BasicHud__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function BasicHud__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_e: Integer;
@@ -284,7 +284,7 @@ begin
   Result := HudGraphicsPosition__new_2(jm_getPoint_2__hII(this, l_x, l_y), l_anchor);
   Exit;
 end;
-function BasicHud__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function BasicHud__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -298,7 +298,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicHud__m_onDisplayChangeEvent_1__pO(this: Integer; p_displayChangeEvent: Integer): Integer;
+function BasicHud__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: Integer; p_displayChangeEvent: Integer): Integer;
 var
   l_displayChangeEvent: Integer;
 begin
@@ -386,7 +386,7 @@ begin
   BasicHud__uset_x(this, l_x);
   Result := 0;
 end;
-function BasicHud__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function BasicHud__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -416,7 +416,7 @@ begin
   Result := BasicHud__uget_y(this);
   Exit;
 end;
-function BasicHud__m_paintSSO_4__pOSSI(this: Integer; p_graphics: Integer; p_string: Integer; p_string2: Integer; p_offset: Integer): Integer;
+function BasicHud__m_paintSSO_4__pOSSI__xGraphics_String_String_int(this: Integer; p_graphics: Integer; p_string: Integer; p_string2: Integer; p_offset: Integer): Integer;
 var
   l_graphics: Integer;
   l_string: Integer;
@@ -454,7 +454,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicHud__m_paintSSOO_5__pOSSII(this: Integer; p_graphics: Integer; p_string: Integer; p_string2: Integer; p_offset: Integer; p_offset2: Integer): Integer;
+function BasicHud__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int(this: Integer; p_graphics: Integer; p_string: Integer; p_string2: Integer; p_offset: Integer; p_offset2: Integer): Integer;
 var
   l_graphics: Integer;
   l_string: Integer;
@@ -494,7 +494,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicHud__m_paintDXY_9__pOAIIAIIII(this: Integer; p_graphics: Integer; p_charArray: Integer; p_offset: Integer; p_len: Integer; p_charArray2: Integer; p_offset2: Integer; p_len2: Integer; p_xOffset: Integer; p_xOffset2: Integer): Integer;
+function BasicHud__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int(this: Integer; p_graphics: Integer; p_charArray: Integer; p_offset: Integer; p_len: Integer; p_charArray2: Integer; p_offset2: Integer; p_len2: Integer; p_xOffset: Integer; p_xOffset2: Integer): Integer;
 var
   l_graphics: Integer;
   l_charArray: Integer;
@@ -535,13 +535,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, (BasicHud__uget_x(this) + l_xOffset), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+  jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, (BasicHud__uget_x(this) + l_xOffset), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, l_offset2, l_len2, (BasicHud__uget_x(this) + l_xOffset2), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+  jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, l_offset2, l_len2, (BasicHud__uget_x(this) + l_xOffset2), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -549,7 +549,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicHud__m_paintDX_8__pOAIIAIII(this: Integer; p_graphics: Integer; p_charArray: Integer; p_offset: Integer; p_len: Integer; p_charArray2: Integer; p_offset2: Integer; p_len2: Integer; p_xOffset: Integer): Integer;
+function BasicHud__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int(this: Integer; p_graphics: Integer; p_charArray: Integer; p_offset: Integer; p_len: Integer; p_charArray2: Integer; p_offset2: Integer; p_len2: Integer; p_xOffset: Integer): Integer;
 var
   l_graphics: Integer;
   l_charArray: Integer;
@@ -588,13 +588,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+  jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, l_offset2, l_len2, (BasicHud__uget_x(this) + l_xOffset), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+  jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, l_offset2, l_len2, (BasicHud__uget_x(this) + l_xOffset), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -602,7 +602,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicHud__m_paintOffsetAndLength_4__pOAII(this: Integer; p_graphics: Integer; p_charArray: Integer; p_offset: Integer; p_len: Integer): Integer;
+function BasicHud__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int(this: Integer; p_graphics: Integer; p_charArray: Integer; p_offset: Integer; p_len: Integer): Integer;
 var
   l_graphics: Integer;
   l_charArray: Integer;
@@ -633,7 +633,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+  jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -641,7 +641,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicHud__m_paintString_2__pOS(this: Integer; p_graphics: Integer; p_string: Integer): Integer;
+function BasicHud__m_paintString_2__pOS__xGraphics_String(this: Integer; p_graphics: Integer; p_string: Integer): Integer;
 var
   l_graphics: Integer;
   l_string: Integer;

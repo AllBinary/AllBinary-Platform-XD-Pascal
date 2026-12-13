@@ -97,13 +97,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_paint_3__hOSI(PreGameSelectorPaintable__uget_canvasDrawLineString(this), l_graphics, PreGameSelectorPaintable__uget_title(this), 0);
+  jm_paint_3__hOSI__xGraphics_String_int(PreGameSelectorPaintable__uget_canvasDrawLineString(this), l_graphics, PreGameSelectorPaintable__uget_title(this), 0);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(jm_getPreGameSelectionForm_0(this), l_graphics);
+  jm_paint_1__hO__xGraphics(jm_getPreGameSelectionForm_0(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

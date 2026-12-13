@@ -132,13 +132,13 @@ begin
   end;
   Result := 0;
 end;
-function MyRandomFactory__m_shuffle_1__pA(this: Integer; p_intArray: Integer): Integer;
+function MyRandomFactory__m_shuffle_1__pA__xintA(this: Integer; p_intArray: Integer): Integer;
 var
   l_intArray: Integer;
 begin
   Result := 0;
   l_intArray := p_intArray;
-  jm_shuffleTotal_2__hAI(this, l_intArray, (jr_alen(l_intArray) * 7));
+  jm_shuffleTotal_2__hAI__xintA_int(this, l_intArray, (jr_alen(l_intArray) * 7));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -146,7 +146,7 @@ begin
   end;
   Result := 0;
 end;
-function MyRandomFactory__m_shuffleTotal_2__pAI(this: Integer; p_intArray: Integer; p_shuffleTotal: Integer): Integer;
+function MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int(this: Integer; p_intArray: Integer; p_shuffleTotal: Integer): Integer;
 var
   l_intArray: Integer;
   l_shuffleTotal: Integer;
@@ -155,7 +155,7 @@ var
   l_randomIndex2: Integer;
   l_value: Integer;
   l_index: Integer;
-  jfirst_N68038: Boolean;
+  jfirst_N69133: Boolean;
 begin
   Result := 0;
   l_intArray := p_intArray;
@@ -165,14 +165,14 @@ begin
   l_randomIndex2 := 0;
   l_value := 0;
   l_index := 0;
-  jfirst_N68038 := True;
+  jfirst_N69133 := True;
   while True do
   begin
-    if (not jfirst_N68038) then
+    if (not jfirst_N69133) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68038 := False;
+    jfirst_N69133 := False;
     if (not (l_index < l_shuffleTotal)) then
     begin
       Break;
@@ -210,7 +210,7 @@ begin
   end;
   Result := 0;
 end;
-function MyRandomFactory__m_shuffle2_2__pAA(this: Integer; p_intArray: Integer; p_intArray2: Integer): Integer;
+function MyRandomFactory__m_shuffle2_2__pAA__xintA_intA(this: Integer; p_intArray: Integer; p_intArray2: Integer): Integer;
 var
   l_intArray: Integer;
   l_intArray2: Integer;
@@ -218,7 +218,7 @@ begin
   Result := 0;
   l_intArray := p_intArray;
   l_intArray2 := p_intArray2;
-  jm_shuffle2Total_3__hAAI(this, l_intArray, l_intArray2, (jr_alen(l_intArray) * 7));
+  jm_shuffle2Total_3__hAAI__xintA_intA_int(this, l_intArray, l_intArray2, (jr_alen(l_intArray) * 7));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -226,7 +226,7 @@ begin
   end;
   Result := 0;
 end;
-function MyRandomFactory__m_shuffle2Total_3__pAAI(this: Integer; p_intArray: Integer; p_intArray2: Integer; p_shuffleTotal: Integer): Integer;
+function MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int(this: Integer; p_intArray: Integer; p_intArray2: Integer; p_shuffleTotal: Integer): Integer;
 var
   l_intArray: Integer;
   l_intArray2: Integer;
@@ -237,7 +237,7 @@ var
   l_value: Integer;
   l_value2: Integer;
   l_index: Integer;
-  jfirst_N68683: Boolean;
+  jfirst_N69778: Boolean;
 begin
   Result := 0;
   l_intArray := p_intArray;
@@ -249,14 +249,14 @@ begin
   l_value := 0;
   l_value2 := 0;
   l_index := 0;
-  jfirst_N68683 := True;
+  jfirst_N69778 := True;
   while True do
   begin
-    if (not jfirst_N68683) then
+    if (not jfirst_N69778) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68683 := False;
+    jfirst_N69778 := False;
     if (not (l_index < l_shuffleTotal)) then
     begin
       Break;
@@ -317,17 +317,17 @@ var
   l_commonSeps: Integer;
   l_size2: Integer;
   l_index: Integer;
-  jfirst_N69370: Boolean;
+  jfirst_N70465: Boolean;
   l_intArray: Integer;
   l_intArray2: Integer;
   l_size: Integer;
-  jfirst_N69761: Boolean;
-  jfirst_N69948: Boolean;
-  jfirst_N70182: Boolean;
+  jfirst_N70856: Boolean;
+  jfirst_N71043: Boolean;
+  jfirst_N71277: Boolean;
   l_found: Integer;
-  jfirst_N70400: Boolean;
+  jfirst_N71495: Boolean;
   l_index2: Integer;
-  jfirst_N70429: Boolean;
+  jfirst_N71524: Boolean;
 begin
   Result := 0;
   MyRandomFactory__clinit();
@@ -352,14 +352,14 @@ begin
   end;
   l_size2 := 100;
   l_index := 0;
-  jfirst_N69370 := True;
+  jfirst_N70465 := True;
   while True do
   begin
-    if (not jfirst_N69370) then
+    if (not jfirst_N70465) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69370 := False;
+    jfirst_N70465 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;
@@ -401,14 +401,14 @@ begin
   end;
   l_size := jr_alen(l_intArray);
   l_index := 0;
-  jfirst_N69761 := True;
+  jfirst_N70856 := True;
   while True do
   begin
-    if (not jfirst_N69761) then
+    if (not jfirst_N70856) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69761 := False;
+    jfirst_N70856 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -429,21 +429,21 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_shuffle2_2__hAA(l_randomFactory, l_intArray, l_intArray2);
+  jm_shuffle2_2__hAA__xintA_intA(l_randomFactory, l_intArray, l_intArray2);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
   l_index := 0;
-  jfirst_N69948 := True;
+  jfirst_N71043 := True;
   while True do
   begin
-    if (not jfirst_N69948) then
+    if (not jfirst_N71043) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69948 := False;
+    jfirst_N71043 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -472,14 +472,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70182 := True;
+  jfirst_N71277 := True;
   while True do
   begin
-    if (not jfirst_N70182) then
+    if (not jfirst_N71277) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70182 := False;
+    jfirst_N71277 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -503,28 +503,28 @@ begin
   end;
   l_found := 0;
   l_index := 0;
-  jfirst_N70400 := True;
+  jfirst_N71495 := True;
   while True do
   begin
-    if (not jfirst_N70400) then
+    if (not jfirst_N71495) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70400 := False;
+    jfirst_N71495 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
     l_found := 0;
     l_index2 := 0;
-    jfirst_N70429 := True;
+    jfirst_N71524 := True;
     while True do
     begin
-      if (not jfirst_N70429) then
+      if (not jfirst_N71524) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N70429 := False;
+      jfirst_N71524 := False;
       if (not (l_index2 < l_size)) then
       begin
         Break;

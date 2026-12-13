@@ -65,7 +65,7 @@ begin
   Result := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
   Exit;
 end;
-function NullPlayerGameInputComposite__m_processInput_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
 begin

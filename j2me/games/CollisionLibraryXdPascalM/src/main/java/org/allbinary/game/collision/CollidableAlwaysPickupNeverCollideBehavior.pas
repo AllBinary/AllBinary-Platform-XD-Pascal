@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin

@@ -52,7 +52,7 @@ begin
     Exit;
   end;
   ImageArrayAnimation__initFields(this);
-  jm_setImageArray_1__hA(this, l_imageArray);
+  jm_setImageArray_1__hA__xImageA(this, l_imageArray);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -129,7 +129,7 @@ begin
   Result := ImageArrayAnimation__uget_totalFrames(this);
   Exit;
 end;
-function ImageArrayAnimation__m_setSequence_1__pA(this: Integer; p_sequence: Integer): Integer;
+function ImageArrayAnimation__m_setSequence_1__pA__xintA(this: Integer; p_sequence: Integer): Integer;
 var
   l_sequence: Integer;
 begin
@@ -158,7 +158,7 @@ begin
   Result := ImageArrayAnimation__uget_imageArray(this);
   Exit;
 end;
-function ImageArrayAnimation__m_setImageArray_1__pA(this: Integer; p_imageArray: Integer): Integer;
+function ImageArrayAnimation__m_setImageArray_1__pA__xImageA(this: Integer; p_imageArray: Integer): Integer;
 var
   l_imageArray: Integer;
 begin
@@ -174,7 +174,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageArrayAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;

@@ -66,7 +66,7 @@ begin
   Result := J2SEUtil__sget_instance();
   Exit;
 end;
-function J2SEUtil__m_getHashMapAsArray_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
   l_objectArray: Integer;
@@ -82,7 +82,7 @@ begin
   Result := l_objectArray;
   Exit;
 end;
-function J2SEUtil__m_getMapAsArray_1__pO(this: Integer; p_map: Integer): Integer;
+function J2SEUtil__m_getMapAsArray_1__pO__xMap(this: Integer; p_map: Integer): Integer;
 var
   l_map: Integer;
   l_objectArray: Integer;
@@ -98,7 +98,7 @@ begin
   Result := l_objectArray;
   Exit;
 end;
-function J2SEUtil__m_getSetAsArray_1__pO(this: Integer; p_set: Integer): Integer;
+function J2SEUtil__m_getSetAsArray_1__pO__xSet(this: Integer; p_set: Integer): Integer;
 var
   l_set: Integer;
   l_objectArray: Integer;

@@ -79,7 +79,7 @@ begin
   Result := ShaderUpdater__sget_instance();
   Exit;
 end;
-function ShaderUpdater__m_onSurfaceCreated_2__pOO(this: Integer; p_gl: Integer; p_eglConfig: Integer): Integer;
+function ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(this: Integer; p_gl: Integer; p_eglConfig: Integer): Integer;
 var
   l_gl: Integer;
   l_eglConfig: Integer;

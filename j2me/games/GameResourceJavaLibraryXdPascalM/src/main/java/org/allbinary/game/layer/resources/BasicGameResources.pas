@@ -79,7 +79,7 @@ begin
   end;
   Result := this;
 end;
-function BasicGameResources__m_init_2__pSA(this: Integer; p_ROOT: Integer; p_SIZE: Integer): Integer;
+function BasicGameResources__m_init_2__pSA__xString_StringA(this: Integer; p_ROOT: Integer; p_SIZE: Integer): Integer;
 var
   l_ROOT: Integer;
   l_SIZE: Integer;

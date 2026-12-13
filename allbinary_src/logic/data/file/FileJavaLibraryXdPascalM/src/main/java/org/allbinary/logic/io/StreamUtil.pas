@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function StreamUtil__m_get_3__pOOA(this: Integer; p_inputStream: Integer; p_outputStream: Integer; p_buffer: Integer): Integer;
+function StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA(this: Integer; p_inputStream: Integer; p_outputStream: Integer; p_buffer: Integer): Integer;
 var
   l_inputStream: Integer;
   l_outputStream: Integer;
@@ -88,7 +88,7 @@ begin
   l_len := 0;
   while (1 <> 0) do
   begin
-    l_len := jm_read_3__hAII(l_inputStream, l_buffer, 0, jr_alen(l_buffer));
+    l_len := jm_read_3__hAII__xbyteA_int_int(l_inputStream, l_buffer, 0, jr_alen(l_buffer));
     if (jexc <> 0) then
     begin
       Break;
@@ -100,7 +100,7 @@ begin
     begin
       Break;
     end;
-    jm_write_3__hAII(l_outputStream, l_buffer, 0, l_len);
+    jm_write_3__hAII__xbyteA_int_int(l_outputStream, l_buffer, 0, l_len);
     if (jexc <> 0) then
     begin
       Break;
@@ -114,14 +114,14 @@ begin
   Result := l_outputStream;
   Exit;
 end;
-function StreamUtil__m_getByteArray_3__pOOA(this: Integer; p_inputStream: Integer; p_outputStream2: Integer; p_byteArray: Integer): Integer;
+function StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA(this: Integer; p_inputStream: Integer; p_outputStream2: Integer; p_byteArray: Integer): Integer;
 var
   l_inputStream: Integer;
   l_outputStream2: Integer;
   l_byteArray: Integer;
   l_outputStream: Integer;
   l_e: Integer;
-  jsave_N69233: Integer;
+  jsave_N68212: Integer;
 begin
   Result := 0;
   l_inputStream := p_inputStream;
@@ -130,7 +130,7 @@ begin
   l_outputStream := l_outputStream2;
   while True do
   begin
-    jm_get_3__hOOA(this, l_inputStream, l_outputStream, l_byteArray);
+    jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(this, l_inputStream, l_outputStream, l_byteArray);
     if (jexc <> 0) then
     begin
       Break;
@@ -149,7 +149,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N69233 := jexc;
+  jsave_N68212 := jexc;
   jexc := 0;
   jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream);
   if (jexc <> 0) then
@@ -159,7 +159,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N69233;
+    jexc := jsave_N68212;
   end;
   if (jexc <> 0) then
   begin
@@ -168,7 +168,7 @@ begin
   end;
   Result := 0;
 end;
-function StreamUtil__m_close_1__pO(this: Integer; p_closeable: Integer): Integer;
+function StreamUtil__m_close_1__pO__xCloseable(this: Integer; p_closeable: Integer): Integer;
 var
   l_closeable: Integer;
   l_e: Integer;

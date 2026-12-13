@@ -72,7 +72,7 @@ begin
   Result := 1;
   Exit;
 end;
-function LockedUtil__m_isLockedFeature_1__pO(this: Integer; p_lockableFeatrue: Integer): Integer;
+function LockedUtil__m_isLockedFeature_1__pO__xLockableFeature(this: Integer; p_lockableFeatrue: Integer): Integer;
 var
   l_lockableFeatrue: Integer;
 begin

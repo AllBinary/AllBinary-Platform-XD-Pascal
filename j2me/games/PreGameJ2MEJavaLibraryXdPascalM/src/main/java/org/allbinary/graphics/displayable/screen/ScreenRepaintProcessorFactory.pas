@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function ScreenRepaintProcessorFactory__m_create_1__pO(this: Integer; p_displayable: Integer): Integer;
+function ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable(this: Integer; p_displayable: Integer): Integer;
 var
   l_displayable: Integer;
 begin

@@ -73,7 +73,7 @@ var
 begin
   Result := 0;
   l_baseRaceTrackGeographicMap := p_baseRaceTrackGeographicMap;
-  l_hashtable := jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap);
+  l_hashtable := jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap);
   if (jexc <> 0) then
   begin
     Result := 0;

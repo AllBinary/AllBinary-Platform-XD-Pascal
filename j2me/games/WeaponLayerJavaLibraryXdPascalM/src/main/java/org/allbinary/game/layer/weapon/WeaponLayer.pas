@@ -109,7 +109,7 @@ begin
   end;
   Result := this;
 end;
-function WeaponLayer__m_setCollidableInferface_1__pO(this: Integer; p_collidableInferface: Integer): Integer;
+function WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(this: Integer; p_collidableInferface: Integer): Integer;
 var
   l_collidableInferface: Integer;
 begin
@@ -144,7 +144,7 @@ begin
   WeaponLayer__uset_z(this, l_z);
   Result := 0;
 end;
-function WeaponLayer__m_init_5__pOIIOO(this: Integer; p_sourceLayerInterface: Integer; p_angle: Integer; p_otherAngle: Integer; p_weaponProperties: Integer; p_scoreable: Integer): Integer;
+function WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(this: Integer; p_sourceLayerInterface: Integer; p_angle: Integer; p_otherAngle: Integer; p_weaponProperties: Integer; p_scoreable: Integer): Integer;
 var
   l_sourceLayerInterface: Integer;
   l_angle: Integer;
@@ -211,7 +211,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_init_3__hUII(WeaponLayer__uget_movement(this), jm_getSpeed_0(l_weaponProperties), l_angle, l_otherAngle);
+  jm_init_3__hUII__xBasicDecimal_int_int(WeaponLayer__uget_movement(this), jm_getSpeed_0(l_weaponProperties), l_angle, l_otherAngle);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -241,7 +241,7 @@ begin
   end
   else
   begin
-    jm_setGroupInterface_1__hU(this, jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this)));
+    jm_setGroupInterface_1__hU__xGroupA(this, jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -250,7 +250,7 @@ begin
   end;
   Result := 0;
 end;
-function WeaponLayer__m_processTick_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_indexedAnimationInterface: Integer;
@@ -451,7 +451,7 @@ begin
   Result := WeaponLayer__uget_initDamage(this);
   Exit;
 end;
-function WeaponLayer__m_setAnimationInterface_1__pO(this: Integer; p_animationInterface: Integer): Integer;
+function WeaponLayer__m_setAnimationInterface_1__pO__xAnimation(this: Integer; p_animationInterface: Integer): Integer;
 var
   l_animationInterface: Integer;
 begin
@@ -472,7 +472,7 @@ begin
   Result := WeaponLayer__uget_initAnimationInterface(this);
   Exit;
 end;
-function WeaponLayer__m_setInitAnimationInterfaceP_1__pO(this: Integer; p_initAnimationInterface: Integer): Integer;
+function WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation(this: Integer; p_initAnimationInterface: Integer): Integer;
 var
   l_initAnimationInterface: Integer;
 begin
@@ -493,7 +493,7 @@ begin
   Result := WeaponLayer__uget_sourceLayerInterface(this);
   Exit;
 end;
-function WeaponLayer__m_setOwnerLayerInterface_1__pO(this: Integer; p_sourceLayerInterface: Integer): Integer;
+function WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this: Integer; p_sourceLayerInterface: Integer): Integer;
 var
   l_sourceLayerInterface: Integer;
 begin
@@ -502,7 +502,7 @@ begin
   WeaponLayer__uset_sourceLayerInterface(this, l_sourceLayerInterface);
   Result := 0;
 end;
-function WeaponLayer__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function WeaponLayer__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_viewPosition: Integer;
@@ -523,7 +523,7 @@ begin
   end;
   Result := 0;
 end;
-function WeaponLayer__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function WeaponLayer__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_viewPosition: Integer;
@@ -550,7 +550,7 @@ begin
   Result := WeaponLayer__uget_movement(this);
   Exit;
 end;
-function WeaponLayer__m_setMovement_1__pO(this: Integer; p_movement: Integer): Integer;
+function WeaponLayer__m_setMovement_1__pO__xMovement(this: Integer; p_movement: Integer): Integer;
 var
   l_movement: Integer;
 begin
@@ -578,7 +578,7 @@ begin
   Result := WeaponLayer__uget_multiPlayerType(this);
   Exit;
 end;
-function WeaponLayer__m_setWeaponPropertiesP_1__pO(this: Integer; p_weaponProperties: Integer): Integer;
+function WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties(this: Integer; p_weaponProperties: Integer): Integer;
 var
   l_weaponProperties: Integer;
 begin
@@ -599,7 +599,7 @@ begin
   Result := 1;
   Exit;
 end;
-function WeaponLayer__m_set_1__pO(this: Integer; p_gl: Integer): Integer;
+function WeaponLayer__m_set_1__pO__xGL(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin

@@ -111,7 +111,7 @@ begin
     begin
       Break;
     end;
-    l_keySpec := jm_getInstance_2__hSA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key);
+    l_keySpec := jm_getInstance_2__hSA__xString_byteA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key);
     if (jexc <> 0) then
     begin
       Break;
@@ -156,7 +156,7 @@ begin
   end;
   Result := 0;
 end;
-function AbCrypt__m_encrypt_1__pA(this: Integer; p_array: Integer): Integer;
+function AbCrypt__m_encrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
   l_e: Integer;
@@ -165,7 +165,7 @@ begin
   l_array := p_array;
   while True do
   begin
-    Result := jm_encrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array);
+    Result := jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array);
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -188,7 +188,7 @@ begin
   end;
   Result := 0;
 end;
-function AbCrypt__m_decrypt_1__pA(this: Integer; p_array: Integer): Integer;
+function AbCrypt__m_decrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
   l_e: Integer;
@@ -197,7 +197,7 @@ begin
   l_array := p_array;
   while True do
   begin
-    Result := jm_decrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array);
+    Result := jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array);
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

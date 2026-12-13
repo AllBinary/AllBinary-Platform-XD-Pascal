@@ -73,7 +73,7 @@ begin
   Result := NullTickable__sget_SINGLETON();
   Exit;
 end;
-function NullTickable__m_processTick_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function NullTickable__m_processTick_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
 begin

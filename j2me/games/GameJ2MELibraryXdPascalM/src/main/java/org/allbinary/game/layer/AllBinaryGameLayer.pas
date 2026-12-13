@@ -95,7 +95,7 @@ begin
   end;
   Result := this;
 end;
-function AllBinaryGameLayer__m_set_1__pO(this: Integer; p_gl: Integer): Integer;
+function AllBinaryGameLayer__m_set_1__pO__xGL(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin
@@ -120,7 +120,7 @@ begin
   Result := AllBinaryGameLayer__uget_gameKeyEventList(this);
   Exit;
 end;
-function AllBinaryGameLayer__m_processInput_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
 begin
@@ -134,7 +134,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryGameLayer__m_processTick_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
 begin
@@ -148,7 +148,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryGameLayer__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -173,7 +173,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryGameLayer__m_onChangeEvent_1__pO(this: Integer; p_layerManagerEvent: Integer): Integer;
+function AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent(this: Integer; p_layerManagerEvent: Integer): Integer;
 var
   l_layerManagerEvent: Integer;
 begin
@@ -199,7 +199,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryGameLayer__m_paintFirst_1__pO(this: Integer; p_graphics: Integer): Integer;
+function AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -213,7 +213,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryGameLayer__m_paintDebug_1__pO(this: Integer; p_graphics: Integer): Integer;
+function AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_viewPosition: Integer;

@@ -33,7 +33,7 @@ var
   l_objectArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71134: Boolean;
+  jfirst_N73519: Boolean;
 begin
   Result := 0;
   l_hashtable := p_hashtable;
@@ -60,14 +60,14 @@ begin
   end;
   l_size := jr_alen(l_objectArray);
   l_index := 0;
-  jfirst_N71134 := True;
+  jfirst_N73519 := True;
   while True do
   begin
-    if (not jfirst_N71134) then
+    if (not jfirst_N73519) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71134 := False;
+    jfirst_N73519 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -100,25 +100,25 @@ begin
   end;
   Result := this;
 end;
-function KeyPressesAI__m_processAI_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_index: Integer;
-  jfirst_N71417: Boolean;
+  jfirst_N73802: Boolean;
 begin
   Result := 0;
   l_allBinaryLayerManager := p_allBinaryLayerManager;
   if (KeyPressesAI__uget_on(this) <> 0) then
   begin
     l_index := 0;
-    jfirst_N71417 := True;
+    jfirst_N73802 := True;
     while True do
     begin
-      if (not jfirst_N71417) then
+      if (not jfirst_N73802) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71417 := False;
+      jfirst_N73802 := False;
       if (not (l_index < jr_alen(KeyPressesAI__uget_keys(this)))) then
       begin
         Break;

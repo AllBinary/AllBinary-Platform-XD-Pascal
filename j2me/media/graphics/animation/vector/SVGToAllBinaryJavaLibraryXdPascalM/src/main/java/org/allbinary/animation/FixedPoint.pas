@@ -73,7 +73,7 @@ begin
   Result := FixedPoint__sget_instance();
   Exit;
 end;
-function FixedPoint__m_toFixed_1__pD(this: Integer; p_val: Integer): Integer;
+function FixedPoint__m_toFixed_1__pD__xdouble(this: Integer; p_val: Integer): Integer;
 var
   l_val: Integer;
 begin
@@ -82,7 +82,7 @@ begin
   Result := jr_d2i((jd((jf(l_val) * jf(1199570944)))));
   Exit;
 end;
-function FixedPoint__m_toFixed_1__pD(this: Integer; p_val: Integer): Integer;
+function FixedPoint__m_toFixed_1__pD__xfloat(this: Integer; p_val: Integer): Integer;
 var
   l_val: Integer;
 begin

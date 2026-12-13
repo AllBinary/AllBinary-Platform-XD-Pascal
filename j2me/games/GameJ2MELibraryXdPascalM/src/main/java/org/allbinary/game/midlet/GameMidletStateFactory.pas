@@ -86,7 +86,7 @@ begin
   Result := GameMidletStateFactory__uget_currentGameState(this);
   Exit;
 end;
-function GameMidletStateFactory__m_setCurrentGameState_1__pO(this: Integer; p_currentGameState: Integer): Integer;
+function GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState(this: Integer; p_currentGameState: Integer): Integer;
 var
   l_currentGameState: Integer;
 begin

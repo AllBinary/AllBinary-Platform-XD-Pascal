@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function AnalogLocationInputProcessor__m_process_2__pOO(this: Integer; p_allbinaryLayerManager: Integer; p_analogLocationInput: Integer): Integer;
+function AnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(this: Integer; p_allbinaryLayerManager: Integer; p_analogLocationInput: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_analogLocationInput: Integer;

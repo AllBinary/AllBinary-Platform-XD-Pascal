@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function NullRecordFilter__m_matches_1__pA(this: Integer; p_candidate: Integer): Integer;
+function NullRecordFilter__m_matches_1__pA__xbyteA(this: Integer; p_candidate: Integer): Integer;
 var
   l_candidate: Integer;
 begin

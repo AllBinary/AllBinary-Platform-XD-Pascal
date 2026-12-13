@@ -100,7 +100,7 @@ begin
   end;
   Result := this;
 end;
-function LicenseInitInfoUtil__m_write_1__pO(this: Integer; p_initData: Integer): Integer;
+function LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo(this: Integer; p_initData: Integer): Integer;
 var
   l_initData: Integer;
 begin

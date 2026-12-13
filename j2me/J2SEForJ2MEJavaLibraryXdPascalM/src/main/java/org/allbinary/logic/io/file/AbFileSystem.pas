@@ -142,10 +142,10 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_readAsString_2__hSA(this, l_fileName, l_bytes);
+  Result := jm_readAsString_2__hSA__xString_byteA(this, l_fileName, l_bytes);
   Exit;
 end;
-function AbFileSystem__m_readAsString_2__pSA(this: Integer; p_fileName: Integer; p_bytes: Integer): Integer;
+function AbFileSystem__m_readAsString_2__pSA__xString_byteA(this: Integer; p_fileName: Integer; p_bytes: Integer): Integer;
 var
   l_fileName: Integer;
   l_bytes: Integer;
@@ -153,7 +153,7 @@ var
   l_idFile: Integer;
   l_size: Integer;
   l_e: Integer;
-  jsave_N70581: Integer;
+  jsave_N70023: Integer;
 begin
   Result := 0;
   l_fileName := p_fileName;
@@ -172,7 +172,7 @@ begin
       Break;
     end;
     l_closeable := l_idFile;
-    l_size := jm_read_1__hA(l_idFile, l_bytes);
+    l_size := jm_read_1__hA__xbyteA(l_idFile, l_bytes);
     if (jexc <> 0) then
     begin
       Break;
@@ -195,7 +195,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N70581 := jexc;
+  jsave_N70023 := jexc;
   jexc := 0;
   jm_close_1__hO__xAny(this, l_closeable);
   if (jexc <> 0) then
@@ -205,7 +205,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N70581;
+    jexc := jsave_N70023;
   end;
   if (jexc <> 0) then
   begin
@@ -215,7 +215,7 @@ begin
   Result := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
   Exit;
 end;
-function AbFileSystem__m_close_1__pO(this: Integer; p_closeable: Integer): Integer;
+function AbFileSystem__m_close_1__pO__xAny(this: Integer; p_closeable: Integer): Integer;
 var
   l_closeable: Integer;
   l_inputStream: Integer;

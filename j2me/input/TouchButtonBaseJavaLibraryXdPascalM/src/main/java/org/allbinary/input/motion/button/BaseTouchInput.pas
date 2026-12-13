@@ -67,7 +67,7 @@ end;
 function BaseTouchInput__m_toString_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := jr_classNameOf(this);
+  Result := jm_getName_0(Object__m_getClass_0(this));
   Exit;
 end;
 

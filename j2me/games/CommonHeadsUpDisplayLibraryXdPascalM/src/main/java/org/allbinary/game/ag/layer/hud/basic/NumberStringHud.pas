@@ -89,7 +89,7 @@ begin
   end;
   Result := this;
 end;
-function NumberStringHud__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function NumberStringHud__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -175,7 +175,7 @@ begin
   end;
   Result := 0;
 end;
-function NumberStringHud__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function NumberStringHud__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -189,7 +189,7 @@ begin
   end;
   Result := 0;
 end;
-function NumberStringHud__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -219,13 +219,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0);
+  jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_len2, (l_x - NumberStringHud__uget_offset(this)), l_y, 0);
+  jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, 0, l_len2, (l_x - NumberStringHud__uget_offset(this)), l_y, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -233,7 +233,7 @@ begin
   end;
   Result := 0;
 end;
-function NumberStringHud__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function NumberStringHud__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

@@ -89,7 +89,7 @@ begin
   end;
   Result := 0;
 end;
-function NullCanvas__m_isCommand_1__pO(this: Integer; p_command: Integer): Integer;
+function NullCanvas__m_isCommand_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
   l_command: Integer;
 begin
@@ -103,7 +103,7 @@ begin
   end;
   Result := 0;
 end;
-function NullCanvas__m_addCommand_1__pO(this: Integer; p_command: Integer): Integer;
+function NullCanvas__m_addCommand_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
   l_command: Integer;
 begin
@@ -111,7 +111,7 @@ begin
   l_command := p_command;
   Result := 0;
 end;
-function NullCanvas__m_removeCommand_1__pO(this: Integer; p_command: Integer): Integer;
+function NullCanvas__m_removeCommand_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
   l_command: Integer;
 begin
@@ -124,7 +124,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function NullCanvas__m_setCommandListener_1__pO(this: Integer; p_l: Integer): Integer;
+function NullCanvas__m_setCommandListener_1__pO__xCommandListener(this: Integer; p_l: Integer): Integer;
 var
   l_l: Integer;
 begin
@@ -174,7 +174,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function NullCanvas__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function NullCanvas__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

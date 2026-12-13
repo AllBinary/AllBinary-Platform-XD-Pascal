@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function VectorMirrorGenerator__m_getInstance_2__pAI(this: Integer; p_points: Integer; p_width: Integer): Integer;
+function VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int(this: Integer; p_points: Integer; p_width: Integer): Integer;
 var
   l_points: Integer;
   l_width: Integer;
@@ -91,10 +91,10 @@ var
   l_size: Integer;
   l_pointsBasicArrayList: Integer;
   l_frame: Integer;
-  jfirst_N68710: Boolean;
+  jfirst_N67557: Boolean;
   l_index: Integer;
-  jfirst_N68828: Boolean;
-  jfirst_N69097: Boolean;
+  jfirst_N67675: Boolean;
+  jfirst_N67944: Boolean;
   l_newPoints: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
@@ -119,14 +119,14 @@ begin
       Break;
     end;
     l_frame := 0;
-    jfirst_N68710 := True;
+    jfirst_N67557 := True;
     while True do
     begin
-      if (not jfirst_N68710) then
+      if (not jfirst_N67557) then
       begin
         l_frame := (l_frame + 1);
       end;
-      jfirst_N68710 := False;
+      jfirst_N67557 := False;
       if (not (l_frame < l_size)) then
       begin
         Break;
@@ -143,19 +143,19 @@ begin
         Break;
       end;
       l_index := 0;
-      jfirst_N68828 := True;
+      jfirst_N67675 := True;
       while True do
       begin
-        if (not jfirst_N68828) then
+        if (not jfirst_N67675) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N68828 := False;
+        jfirst_N67675 := False;
         if (not (l_index < l_size2)) then
         begin
           Break;
         end;
-        jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1)));
+        jm_add_1__hU__xGPoint(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1)));
         if (jexc <> 0) then
         begin
           Break;
@@ -176,14 +176,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N69097 := True;
+    jfirst_N67944 := True;
     while True do
     begin
-      if (not jfirst_N69097) then
+      if (not jfirst_N67944) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N69097 := False;
+      jfirst_N67944 := False;
       if (not (l_index < jr_alen(l_points))) then
       begin
         Break;
@@ -232,7 +232,7 @@ begin
   end;
   Result := 0;
 end;
-function VectorMirrorGenerator__m_getInstance_2__pOI(this: Integer; p_pointBasicArrayList: Integer; p_width: Integer): Integer;
+function VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int(this: Integer; p_pointBasicArrayList: Integer; p_width: Integer): Integer;
 var
   l_pointBasicArrayList: Integer;
   l_width: Integer;

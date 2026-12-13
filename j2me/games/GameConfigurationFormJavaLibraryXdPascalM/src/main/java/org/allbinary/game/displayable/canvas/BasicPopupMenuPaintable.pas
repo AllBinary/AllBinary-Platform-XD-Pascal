@@ -113,7 +113,7 @@ begin
   end;
   Result := this;
 end;
-function BasicPopupMenuPaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -236,7 +236,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicPopupMenuPaintable__m_init_1__pO(this: Integer; p_rectangle: Integer): Integer;
+function BasicPopupMenuPaintable__m_init_1__pO__xRectangle(this: Integer; p_rectangle: Integer): Integer;
 var
   l_rectangle: Integer;
   l_width: Integer;
@@ -279,7 +279,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicPopupMenuPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function BasicPopupMenuPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_point: Integer;

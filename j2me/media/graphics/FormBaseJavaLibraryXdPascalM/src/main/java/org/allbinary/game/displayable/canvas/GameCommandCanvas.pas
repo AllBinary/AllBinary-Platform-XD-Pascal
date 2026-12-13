@@ -214,7 +214,7 @@ begin
   end;
   Result := this;
 end;
-function GameCommandCanvas__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -281,7 +281,7 @@ begin
   end;
   Result := 0;
 end;
-function GameCommandCanvas__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -295,7 +295,7 @@ begin
   end;
   Result := 0;
 end;
-function GameCommandCanvas__m_onDisplayChangeEvent_1__pO(this: Integer; p_displayChangeEvent: Integer): Integer;
+function GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: Integer; p_displayChangeEvent: Integer): Integer;
 var
   l_displayChangeEvent: Integer;
 begin
@@ -310,7 +310,7 @@ begin
   GameCommandCanvas__uset_myFontProcessor(this, GameCommandCanvas__uget_updateMyFontProcessor(this));
   Result := 0;
 end;
-function GameCommandCanvas__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function GameCommandCanvas__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
 begin
@@ -730,7 +730,7 @@ begin
   end;
   Result := 0;
 end;
-function GameCommandCanvas__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function GameCommandCanvas__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -756,7 +756,7 @@ begin
   end;
   Result := 0;
 end;
-function GameCommandCanvas__m_setMenuInputProcessor_1__pO(this: Integer; p_menuInputProcessor: Integer): Integer;
+function GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this: Integer; p_menuInputProcessor: Integer): Integer;
 var
   l_menuInputProcessor: Integer;
 begin

@@ -160,12 +160,12 @@ begin
   l_value := p_value;
   while True do
   begin
-    l_crypted := jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value));
+    l_crypted := jm_encrypt_1__hU__xbyteA(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := DatabaseEncoder__s_encode_1__hA(l_crypted);
+    Result := DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted);
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -198,7 +198,7 @@ begin
   l_value := p_value;
   while True do
   begin
-    l_decrypted := jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value));
+    l_decrypted := jm_decrypt_1__hU__xbyteA(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value));
     if (jexc <> 0) then
     begin
       Break;

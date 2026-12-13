@@ -187,7 +187,7 @@ begin
   end;
   Result := this;
 end;
-function GameConfigurationCentral__m_load_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_commonStrings: Integer;
@@ -251,7 +251,7 @@ begin
       begin
         Break;
       end;
-      jm_setValue_1__hU(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))));
+      jm_setValue_1__hU__xInteger(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))));
       if (jexc <> 0) then
       begin
         Break;

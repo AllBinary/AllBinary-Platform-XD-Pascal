@@ -75,7 +75,7 @@ begin
   end;
   Result := this;
 end;
-function EndGameInfo__m_update_2__pOO(this: Integer; p_gameInfo: Integer; p_myCanvas: Integer): Integer;
+function EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas(this: Integer; p_gameInfo: Integer; p_myCanvas: Integer): Integer;
 var
   l_gameInfo: Integer;
   l_myCanvas: Integer;

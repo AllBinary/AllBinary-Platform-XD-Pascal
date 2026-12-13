@@ -66,7 +66,7 @@ begin
   Result := FontDebugFactory__sget_instance();
   Exit;
 end;
-function FontDebugFactory__m_setFont_2__pOO(this: Integer; p_font: Integer; p_graphics: Integer): Integer;
+function FontDebugFactory__m_setFont_2__pOO__xFont_Graphics(this: Integer; p_font: Integer; p_graphics: Integer): Integer;
 var
   l_font: Integer;
   l_graphics: Integer;

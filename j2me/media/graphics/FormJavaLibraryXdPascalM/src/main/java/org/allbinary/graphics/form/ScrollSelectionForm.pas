@@ -283,7 +283,7 @@ begin
   end;
   Result := this;
 end;
-function ScrollSelectionForm__m_init_2__pOO(this: Integer; p_rectangle: Integer; p_formType: Integer): Integer;
+function ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType(this: Integer; p_rectangle: Integer; p_formType: Integer): Integer;
 var
   l_rectangle: Integer;
   l_formType: Integer;
@@ -363,7 +363,7 @@ begin
   end;
   Result := 0;
 end;
-function ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
+function ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_index: Integer;
@@ -387,7 +387,7 @@ begin
   Result := ((l_x + l_width) + ScrollSelectionForm__uget_border(this));
   Exit;
 end;
-function ScrollSelectionForm__m_paintItemVertical_5__pOIOII(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
+function ScrollSelectionForm__m_paintItemVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_index: Integer;
@@ -411,7 +411,7 @@ begin
   Result := ((l_y + l_height) + ScrollSelectionForm__uget_border(this));
   Exit;
 end;
-function ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
+function ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_index: Integer;
@@ -428,7 +428,7 @@ begin
   Result := 0;
   Exit;
 end;
-function ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
+function ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII__xint_ABCustomItem_int_int(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
 var
   l_index: Integer;
   l_item: Integer;
@@ -443,7 +443,7 @@ begin
   Result := (l_dx - ScrollSelectionForm__uget_halfBorder(this));
   Exit;
 end;
-function ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
+function ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
 var
   l_index: Integer;
   l_item: Integer;
@@ -458,7 +458,7 @@ begin
   Result := (l_dx + jm_getDiffX_1__hO__xABCustomItem(this, l_item));
   Exit;
 end;
-function ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
+function ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII__xint_ABCustomItem_int_int(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
 var
   l_index: Integer;
   l_item: Integer;
@@ -473,7 +473,7 @@ begin
   Result := (l_dx + jm_getDiffX_1__hO__xABCustomItem(this, l_item));
   Exit;
 end;
-function ScrollSelectionForm__m_append_1__pO(this: Integer; p_item: Integer): Integer;
+function ScrollSelectionForm__m_append_1__pO__xABCustomItem(this: Integer; p_item: Integer): Integer;
 var
   l_item: Integer;
 begin
@@ -482,7 +482,7 @@ begin
   Result := PaintableForm__m_append_1__hO__xABCustomItem(this, l_item);
   Exit;
 end;
-function ScrollSelectionForm__m_getSelectedItem_1__pO(this: Integer; p_point: Integer): Integer;
+function ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
   l_index: Integer;
@@ -507,13 +507,13 @@ begin
   end;
   Result := 0;
 end;
-function ScrollSelectionForm__m_getItemIndex_1__pO(this: Integer; p_item: Integer): Integer;
+function ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem(this: Integer; p_item: Integer): Integer;
 var
   l_item: Integer;
   l_nextItem: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N84409: Boolean;
+  jfirst_N89449: Boolean;
 begin
   Result := 0;
   l_item := p_item;
@@ -525,14 +525,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N84409 := True;
+  jfirst_N89449 := True;
   while True do
   begin
-    if (not jfirst_N84409) then
+    if (not jfirst_N89449) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N84409 := False;
+    jfirst_N89449 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -562,7 +562,7 @@ begin
   Result := 0;
   Exit;
 end;
-function ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this: Integer; p_point: Integer): Integer;
+function ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
   l_start: Integer;
@@ -577,7 +577,7 @@ var
   l_height: Integer;
   l_diffX: Integer;
   l_index: Integer;
-  jfirst_N85371: Boolean;
+  jfirst_N90411: Boolean;
 begin
   Result := 0;
   l_point := p_point;
@@ -664,14 +664,14 @@ begin
   l_height := 0;
   l_diffX := 0;
   l_index := l_start;
-  jfirst_N85371 := True;
+  jfirst_N90411 := True;
   while True do
   begin
-    if (not jfirst_N85371) then
+    if (not jfirst_N90411) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N85371 := False;
+    jfirst_N90411 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -868,7 +868,7 @@ begin
   Result := ($FFFFFFFF);
   Exit;
 end;
-function ScrollSelectionForm__m_isInForm_1__pO(this: Integer; p_point: Integer): Integer;
+function ScrollSelectionForm__m_isInForm_1__pO__xGPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
 begin
@@ -888,7 +888,7 @@ begin
   Result := 0;
   Exit;
 end;
-function ScrollSelectionForm__m_paintItem_5__pOIOII(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
+function ScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_index: Integer;
@@ -939,7 +939,7 @@ begin
   Result := jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y);
   Exit;
 end;
-function ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
+function ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_index: Integer;
@@ -968,7 +968,7 @@ begin
   Result := jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y);
   Exit;
 end;
-function ScrollSelectionForm__m_getDiffX_1__pO(this: Integer; p_item: Integer): Integer;
+function ScrollSelectionForm__m_getDiffX_1__pO__xABCustomItem(this: Integer; p_item: Integer): Integer;
 var
   l_item: Integer;
 begin
@@ -989,7 +989,7 @@ begin
   Result := ScrollSelectionForm__uget_y(this);
   Exit;
 end;
-function ScrollSelectionForm__m_setButtonBasicColor_1__pO(this: Integer; p_buttonBasicColor: Integer): Integer;
+function ScrollSelectionForm__m_setButtonBasicColor_1__pO__xBasicColor(this: Integer; p_buttonBasicColor: Integer): Integer;
 var
   l_buttonBasicColor: Integer;
 begin

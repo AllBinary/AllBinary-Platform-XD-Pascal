@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI(this: Integer; p_vector: Integer; p_pointsPerFrame: Integer): Integer;
+function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int(this: Integer; p_vector: Integer; p_pointsPerFrame: Integer): Integer;
 var
   l_vector: Integer;
   l_pointsPerFrame: Integer;
@@ -76,9 +76,9 @@ var
   l_nextBasicArrayList: Integer;
   l_framePoints: Integer;
   l_index: Integer;
-  jfirst_N66680: Boolean;
+  jfirst_N66393: Boolean;
   l_pointIndex: Integer;
-  jfirst_N66784: Boolean;
+  jfirst_N66497: Boolean;
 begin
   Result := 0;
   l_vector := p_vector;
@@ -98,14 +98,14 @@ begin
   l_nextBasicArrayList := 0;
   l_framePoints := 0;
   l_index := 0;
-  jfirst_N66680 := True;
+  jfirst_N66393 := True;
   while True do
   begin
-    if (not jfirst_N66680) then
+    if (not jfirst_N66393) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66680 := False;
+    jfirst_N66393 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -121,14 +121,14 @@ begin
       Break;
     end;
     l_pointIndex := 0;
-    jfirst_N66784 := True;
+    jfirst_N66497 := True;
     while True do
     begin
-      if (not jfirst_N66784) then
+      if (not jfirst_N66497) then
       begin
         l_pointIndex := (l_pointIndex + 1);
       end;
-      jfirst_N66784 := False;
+      jfirst_N66497 := False;
       if (not (l_pointIndex < jr_alen(l_framePoints))) then
       begin
         Break;
@@ -157,7 +157,7 @@ begin
   Result := l_points;
   Exit;
 end;
-function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this: Integer; p_vector: Integer): Integer;
+function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList(this: Integer; p_vector: Integer): Integer;
 var
   l_vector: Integer;
   l_size: Integer;
@@ -165,9 +165,9 @@ var
   l_nextBasicArrayList: Integer;
   l_framePoints: Integer;
   l_index: Integer;
-  jfirst_N67376: Boolean;
+  jfirst_N67089: Boolean;
   l_pointIndex: Integer;
-  jfirst_N67548: Boolean;
+  jfirst_N67261: Boolean;
 begin
   Result := 0;
   l_vector := p_vector;
@@ -186,14 +186,14 @@ begin
   l_nextBasicArrayList := 0;
   l_framePoints := 0;
   l_index := 0;
-  jfirst_N67376 := True;
+  jfirst_N67089 := True;
   while True do
   begin
-    if (not jfirst_N67376) then
+    if (not jfirst_N67089) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67376 := False;
+    jfirst_N67089 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -214,14 +214,14 @@ begin
       Break;
     end;
     l_pointIndex := 0;
-    jfirst_N67548 := True;
+    jfirst_N67261 := True;
     while True do
     begin
-      if (not jfirst_N67548) then
+      if (not jfirst_N67261) then
       begin
         l_pointIndex := (l_pointIndex + 1);
       end;
-      jfirst_N67548 := False;
+      jfirst_N67261 := False;
       if (not (l_pointIndex < jr_alen(l_framePoints))) then
       begin
         Break;
@@ -250,13 +250,13 @@ begin
   Result := l_points;
   Exit;
 end;
-function VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO(this: Integer; p_list: Integer): Integer;
+function VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_points: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68045: Boolean;
+  jfirst_N67758: Boolean;
   l_nextPoint: Integer;
 begin
   Result := 0;
@@ -274,14 +274,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68045 := True;
+  jfirst_N67758 := True;
   while True do
   begin
-    if (not jfirst_N68045) then
+    if (not jfirst_N67758) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68045 := False;
+    jfirst_N67758 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

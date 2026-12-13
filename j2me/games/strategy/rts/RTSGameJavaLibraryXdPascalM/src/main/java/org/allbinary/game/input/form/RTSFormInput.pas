@@ -152,7 +152,7 @@ begin
   l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
   l_layerManager := p_layerManager;
   l_point := p_point;
-  l_index := jm_getIndexAt_2__hOO(this, l_rtsPlayerLayerInterface, l_point);
+  l_index := jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this, l_rtsPlayerLayerInterface, l_point);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -180,7 +180,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_processGameSpecific_5__hOOOOI(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
+  jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -194,7 +194,7 @@ var
 begin
   Result := 0;
   l_layerManager := p_layerManager;
-  jm_setAllBinaryGameLayerManager_1__hO(this, l_layerManager);
+  jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_layerManager);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -233,7 +233,7 @@ begin
   l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
   l_layerManager := p_layerManager;
   l_point := p_point;
-  l_index := jm_getIndexAt_2__hOO(this, l_rtsPlayerLayerInterface, l_point);
+  l_index := jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this, l_rtsPlayerLayerInterface, l_point);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -261,7 +261,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_processStickyGameSpecific_5__hOOOOI(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
+  jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -295,7 +295,7 @@ begin
   Result := 0;
   l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
   l_point := p_point;
-  jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_6211fafcf39bb03d)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jls_f64a6acc83ee4041));
+  jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_6211fafcf39bb03d)), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jls_f64a6acc83ee4041));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -307,7 +307,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_getSelectedItem_1__hO(l_scrollSelectionForm, l_point);
+  Result := jm_getSelectedItem_1__hO__xGPoint(l_scrollSelectionForm, l_point);
   Exit;
 end;
 function RTSFormInput__m_getIndexAt_2__pOO(this: Integer; p_rtsPlayerLayerInterface: Integer; p_point: Integer): Integer;
@@ -319,7 +319,7 @@ begin
   Result := 0;
   l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
   l_point := p_point;
-  jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_6211fafcf39bb03d)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jls_f64a6acc83ee4041));
+  jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_6211fafcf39bb03d)), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jls_f64a6acc83ee4041));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -331,7 +331,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_getSelectedIndexForPoint_1__hO(l_scrollSelectionForm, l_point);
+  Result := jm_getSelectedIndexForPoint_1__hO__xGPoint(l_scrollSelectionForm, l_point);
   Exit;
 end;
 function RTSFormInput__m_getInstance_3__pOOO(this: Integer; p_layerManager: Integer; p_aItem: Integer; p_geographicMapCellPosition: Integer): Integer;

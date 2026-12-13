@@ -80,9 +80,9 @@ var
 begin
   Result := 0;
   l_gameLayer := p_gameLayer;
-  if (jm_contains_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer) = 0) then
+  if (jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer) = 0) then
   begin
-    jm_add_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer);
+    jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -114,13 +114,13 @@ var
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
-  jm_remove_1__hO(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface);
+  jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+  BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;

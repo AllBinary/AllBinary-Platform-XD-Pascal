@@ -87,7 +87,7 @@ begin
   end;
   Result := this;
 end;
-function CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this: Integer; p_hashtable: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int(this: Integer; p_hashtable: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_hashtable: Integer;
   l_x: Integer;

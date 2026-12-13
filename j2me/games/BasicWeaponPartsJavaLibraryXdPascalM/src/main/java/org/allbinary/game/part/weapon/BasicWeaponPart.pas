@@ -124,7 +124,7 @@ begin
   end;
   Result := this;
 end;
-function BasicWeaponPart__m_init_4__pOOOO(this: Integer; p_sourceLayerInterface: Integer; p_weaponProperties: Integer; p_scoreableInterface: Integer; p_relativeRelationship: Integer): Integer;
+function BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this: Integer; p_sourceLayerInterface: Integer; p_weaponProperties: Integer; p_scoreableInterface: Integer; p_relativeRelationship: Integer): Integer;
 var
   l_sourceLayerInterface: Integer;
   l_weaponProperties: Integer;
@@ -152,7 +152,7 @@ begin
   BasicWeaponPart__uset_relativeRelationship(this, l_relativeRelationship);
   Result := 0;
 end;
-function BasicWeaponPart__m_process_3__pOII(this: Integer; p_allbinaryLayerManager: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
+function BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short(this: Integer; p_allbinaryLayerManager: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_angle: Integer;
@@ -170,7 +170,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicWeaponPart__m_processScore_5__pOIIOO(this: Integer; p_allbinaryLayerManager: Integer; p_angle: Integer; p_otherAngle: Integer; p_weaponProperties: Integer; p_scoreableInterface: Integer): Integer;
+function BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this: Integer; p_allbinaryLayerManager: Integer; p_angle: Integer; p_otherAngle: Integer; p_weaponProperties: Integer; p_scoreableInterface: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_angle: Integer;
@@ -198,7 +198,7 @@ begin
   Result := BasicWeaponPart__uget_ownerLayerInterface(this);
   Exit;
 end;
-function BasicWeaponPart__m_setOwnerLayerInterface_1__pO(this: Integer; p_ownerLayerInterface: Integer): Integer;
+function BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this: Integer; p_ownerLayerInterface: Integer): Integer;
 var
   l_ownerLayerInterface: Integer;
 begin
@@ -213,7 +213,7 @@ begin
   Result := BasicWeaponPart__uget_animationInterface(this);
   Exit;
 end;
-function BasicWeaponPart__m_setAnimationInterface_1__pO(this: Integer; p_animationInterface: Integer): Integer;
+function BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation(this: Integer; p_animationInterface: Integer): Integer;
 var
   l_animationInterface: Integer;
 begin
@@ -222,7 +222,7 @@ begin
   BasicWeaponPart__uset_animationInterface(this, l_animationInterface);
   Result := 0;
 end;
-function BasicWeaponPart__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function BasicWeaponPart__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_viewPosition: Integer;
@@ -257,7 +257,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicWeaponPart__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function BasicWeaponPart__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -271,7 +271,7 @@ begin
   Result := BasicWeaponPart__uget_weaponProperties(this);
   Exit;
 end;
-function BasicWeaponPart__m_setWeaponProperties_1__pO(this: Integer; p_weaponProperties: Integer): Integer;
+function BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties(this: Integer; p_weaponProperties: Integer): Integer;
 var
   l_weaponProperties: Integer;
 begin

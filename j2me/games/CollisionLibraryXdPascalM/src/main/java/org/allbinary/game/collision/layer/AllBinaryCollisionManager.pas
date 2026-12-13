@@ -67,14 +67,14 @@ begin
   Result := AllBinaryCollisionManager__sget_allBinaryCollisionManager();
   Exit;
 end;
-function AllBinaryCollisionManager__m_process_3__pOOI(this: Integer; p_layerManager: Integer; p_collidableInterfaceCompositeInterface: Integer; p_startIndex: Integer): Integer;
+function AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int(this: Integer; p_layerManager: Integer; p_collidableInterfaceCompositeInterface: Integer; p_startIndex: Integer): Integer;
 var
   l_layerManager: Integer;
   l_collidableInterfaceCompositeInterface: Integer;
   l_startIndex: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69963: Boolean;
+  jfirst_N71981: Boolean;
   l_collidableInterfaceCompositeInterface2: Integer;
 begin
   Result := 0;
@@ -88,14 +88,14 @@ begin
     Exit;
   end;
   l_index := (l_startIndex + 1);
-  jfirst_N69963 := True;
+  jfirst_N71981 := True;
   while True do
   begin
-    if (not jfirst_N69963) then
+    if (not jfirst_N71981) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69963 := False;
+    jfirst_N71981 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -118,7 +118,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryCollisionManager__m_collide_3__pOOO(this: Integer; p_layerManager: Integer; p_collidableInterfaceCompositeInterface: Integer; p_collidableInterfaceCompositeInterface2: Integer): Integer;
+function AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this: Integer; p_layerManager: Integer; p_collidableInterfaceCompositeInterface: Integer; p_collidableInterfaceCompositeInterface2: Integer): Integer;
 var
   l_layerManager: Integer;
   l_collidableInterfaceCompositeInterface: Integer;

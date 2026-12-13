@@ -66,7 +66,7 @@ begin
   Result := PreResourceImageUtil__sget_instance();
   Exit;
 end;
-function PreResourceImageUtil__m_encapsulate_1__pO(this: Integer; p_image: Integer): Integer;
+function PreResourceImageUtil__m_encapsulate_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
 begin
@@ -75,7 +75,7 @@ begin
   Result := l_image;
   Exit;
 end;
-function PreResourceImageUtil__m_updateGL_2__pOO(this: Integer; p_gl: Integer; p_image: Integer): Integer;
+function PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image(this: Integer; p_gl: Integer; p_image: Integer): Integer;
 var
   l_gl: Integer;
   l_image: Integer;
@@ -85,7 +85,7 @@ begin
   l_image := p_image;
   Result := 0;
 end;
-function PreResourceImageUtil__m_update_2__pOO(this: Integer; p_graphics: Integer; p_image: Integer): Integer;
+function PreResourceImageUtil__m_update_2__pOO__xGraphics_Image(this: Integer; p_graphics: Integer; p_image: Integer): Integer;
 var
   l_graphics: Integer;
   l_image: Integer;

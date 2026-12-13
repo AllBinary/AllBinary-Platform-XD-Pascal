@@ -66,7 +66,7 @@ begin
   Result := EnumerationUtil__sget_instance();
   Exit;
 end;
-function EnumerationUtil__m_hasMoreElements_1__pO(this: Integer; p_enumeration: Integer): Integer;
+function EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration(this: Integer; p_enumeration: Integer): Integer;
 var
   l_enumeration: Integer;
 begin
@@ -75,7 +75,7 @@ begin
   Result := jm_hasMoreElements_0(l_enumeration);
   Exit;
 end;
-function EnumerationUtil__m_nextElement_1__pO(this: Integer; p_enumeration: Integer): Integer;
+function EnumerationUtil__m_nextElement_1__pO__xEnumeration(this: Integer; p_enumeration: Integer): Integer;
 var
   l_enumeration: Integer;
 begin
@@ -84,7 +84,7 @@ begin
   Result := jm_nextElement_0(l_enumeration);
   Exit;
 end;
-function EnumerationUtil__m_getAsArray_1__pO(this: Integer; p_enumeration: Integer): Integer;
+function EnumerationUtil__m_getAsArray_1__pO__xEnumeration(this: Integer; p_enumeration: Integer): Integer;
 var
   l_enumeration: Integer;
   l_basicArrayList: Integer;

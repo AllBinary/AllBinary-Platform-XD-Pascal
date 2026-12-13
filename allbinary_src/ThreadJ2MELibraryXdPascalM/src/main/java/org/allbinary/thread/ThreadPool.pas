@@ -132,7 +132,7 @@ function ThreadPool__m_init_0(this: Integer): Integer;
 var
   l_pooledThread: Integer;
   l_i: Integer;
-  jfirst_N70721: Boolean;
+  jfirst_N69255: Boolean;
 begin
   Result := 0;
   if (ThreadPool__uget_isAlive(this) = 0) then
@@ -146,14 +146,14 @@ begin
     end;
     l_pooledThread := 0;
     l_i := 0;
-    jfirst_N70721 := True;
+    jfirst_N69255 := True;
     while True do
     begin
-      if (not jfirst_N70721) then
+      if (not jfirst_N69255) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N70721 := False;
+      jfirst_N69255 := False;
       if (not (l_i < ThreadPool__uget_numThreads(this))) then
       begin
         Break;
@@ -193,14 +193,14 @@ begin
   end;
   Result := 0;
 end;
-function ThreadPool__m_runTaskWithPriority_1__pO(this: Integer; p_task: Integer): Integer;
+function ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this: Integer; p_task: Integer): Integer;
 var
   l_task: Integer;
   l_size: Integer;
   l_runnable: Integer;
   l_lowerPriorityRunnable: Integer;
   l_index: Integer;
-  jfirst_N71167: Boolean;
+  jfirst_N69701: Boolean;
 begin
   Result := 0;
   l_task := p_task;
@@ -224,14 +224,14 @@ begin
     l_runnable := 0;
     l_lowerPriorityRunnable := jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this));
     l_index := 0;
-    jfirst_N71167 := True;
+    jfirst_N69701 := True;
     while True do
     begin
-      if (not jfirst_N71167) then
+      if (not jfirst_N69701) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71167 := False;
+      jfirst_N69701 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -285,7 +285,7 @@ begin
   end;
   Result := 0;
 end;
-function ThreadPool__m_runTask_1__pO(this: Integer; p_task: Integer): Integer;
+function ThreadPool__m_runTask_1__pO__xRunnable(this: Integer; p_task: Integer): Integer;
 var
   l_task: Integer;
 begin
@@ -438,7 +438,7 @@ begin
   end;
   Result := 0;
 end;
-function ThreadPool__m_startTask_1__pO(this: Integer; p_task: Integer): Integer;
+function ThreadPool__m_startTask_1__pO__xRunnable(this: Integer; p_task: Integer): Integer;
 var
   l_task: Integer;
 begin
@@ -446,7 +446,7 @@ begin
   l_task := p_task;
   Result := 0;
 end;
-function ThreadPool__m_completedTask_1__pO(this: Integer; p_task: Integer): Integer;
+function ThreadPool__m_completedTask_1__pO__xRunnable(this: Integer; p_task: Integer): Integer;
 var
   l_task: Integer;
 begin

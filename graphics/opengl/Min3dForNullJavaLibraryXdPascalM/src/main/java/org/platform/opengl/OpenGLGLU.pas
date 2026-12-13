@@ -66,7 +66,7 @@ begin
   Result := OpenGLGLU__sget_instance();
   Exit;
 end;
-function OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(this: Integer; p_gl: Integer; p_eyeX: Integer; p_eyeY: Integer; p_eyeZ: Integer; p_centerX: Integer; p_centerY: Integer; p_centerZ: Integer; p_upX: Integer; p_upY: Integer; p_upZ: Integer): Integer;
+function OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float(this: Integer; p_gl: Integer; p_eyeX: Integer; p_eyeY: Integer; p_eyeZ: Integer; p_centerX: Integer; p_centerY: Integer; p_centerZ: Integer; p_upX: Integer; p_upY: Integer; p_upZ: Integer): Integer;
 var
   l_gl: Integer;
   l_eyeX: Integer;
@@ -98,7 +98,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(this: Integer; p_gl: Integer; p_objX: Integer; p_objY: Integer; p_objZ: Integer; p_model: Integer; p_modelOffset: Integer; p_project: Integer; p_projectOffset: Integer; p_view: Integer; p_viewOffset: Integer; p_win: Integer; p_winOffset: Integer): Integer;
+function OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int(this: Integer; p_gl: Integer; p_objX: Integer; p_objY: Integer; p_objZ: Integer; p_model: Integer; p_modelOffset: Integer; p_project: Integer; p_projectOffset: Integer; p_view: Integer; p_viewOffset: Integer; p_win: Integer; p_winOffset: Integer): Integer;
 var
   l_gl: Integer;
   l_objX: Integer;
@@ -134,7 +134,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(this: Integer; p_gl: Integer; p_winX: Integer; p_winY: Integer; p_winZ: Integer; p_model: Integer; p_modelOffset: Integer; p_project: Integer; p_projectOffset: Integer; p_view: Integer; p_viewOffset: Integer; p_obj: Integer; p_objOffset: Integer): Integer;
+function OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int(this: Integer; p_gl: Integer; p_winX: Integer; p_winY: Integer; p_winZ: Integer; p_model: Integer; p_modelOffset: Integer; p_project: Integer; p_projectOffset: Integer; p_view: Integer; p_viewOffset: Integer; p_obj: Integer; p_objOffset: Integer): Integer;
 var
   l_gl: Integer;
   l_winX: Integer;
@@ -170,7 +170,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLGLU__m_glFrustumf_7__pODDDDDD(this: Integer; p_gl: Integer; p_lt: Integer; p_rt: Integer; p_btm: Integer; p_top: Integer; p_zNear: Integer; p_zFar: Integer): Integer;
+function OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float(this: Integer; p_gl: Integer; p_lt: Integer; p_rt: Integer; p_btm: Integer; p_top: Integer; p_zNear: Integer; p_zFar: Integer): Integer;
 var
   l_gl: Integer;
   l_lt: Integer;

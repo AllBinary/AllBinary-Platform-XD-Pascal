@@ -319,7 +319,7 @@ begin
   Result := Health__uget_health(this);
   Exit;
 end;
-function Health__m_addListener_1__pO(this: Integer; p_healthGraphic: Integer): Integer;
+function Health__m_addListener_1__pO__xHealthListenerInterface(this: Integer; p_healthGraphic: Integer): Integer;
 var
   l_healthGraphic: Integer;
 begin

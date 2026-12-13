@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function SWTProcessor__m_process_1__pO(this: Integer; p_display: Integer): Integer;
+function SWTProcessor__m_process_1__pO__xEclipseDisplay(this: Integer; p_display: Integer): Integer;
 var
   l_display: Integer;
 begin

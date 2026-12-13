@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO(this: Integer; p_highScoresCanvas: Integer): Integer;
+function HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas(this: Integer; p_highScoresCanvas: Integer): Integer;
 var
   l_highScoresCanvas: Integer;
 begin

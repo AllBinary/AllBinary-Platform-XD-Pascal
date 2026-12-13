@@ -69,7 +69,7 @@ begin
   end;
   Result := this;
 end;
-function StupidTimer__m_visitBool_1__pO(this: Integer; p_visitorInterface: Integer): Integer;
+function StupidTimer__m_visitBool_1__pO__xVisitor(this: Integer; p_visitorInterface: Integer): Integer;
 var
   l_visitorInterface: Integer;
   l_result: Integer;
@@ -92,7 +92,7 @@ begin
   Result := l_result2;
   Exit;
 end;
-function StupidTimer__m_visit_2__pOO(this: Integer; p_visitorInterface: Integer; p_timeDelayHelper: Integer): Integer;
+function StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper(this: Integer; p_visitorInterface: Integer; p_timeDelayHelper: Integer): Integer;
 var
   l_visitorInterface: Integer;
   l_timeDelayHelper: Integer;

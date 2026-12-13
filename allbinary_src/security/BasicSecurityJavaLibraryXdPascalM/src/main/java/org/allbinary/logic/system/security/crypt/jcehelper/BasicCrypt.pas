@@ -96,7 +96,7 @@ begin
   end;
   Result := this;
 end;
-function BasicCrypt__m_encrypt_1__pA(this: Integer; p_array: Integer): Integer;
+function BasicCrypt__m_encrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
   l_e: Integer;
@@ -105,7 +105,7 @@ begin
   l_array := p_array;
   while True do
   begin
-    Result := jm_mutilate_1__hA(this, l_array);
+    Result := jm_mutilate_1__hA__xbyteA(this, l_array);
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -128,7 +128,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicCrypt__m_decrypt_1__pA(this: Integer; p_array: Integer): Integer;
+function BasicCrypt__m_decrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
   l_e: Integer;
@@ -137,7 +137,7 @@ begin
   l_array := p_array;
   while True do
   begin
-    Result := jm_mutilate_1__hA(this, l_array);
+    Result := jm_mutilate_1__hA__xbyteA(this, l_array);
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -160,25 +160,25 @@ begin
   end;
   Result := 0;
 end;
-function BasicCrypt__m_mutilate_1__pA(this: Integer; p_array: Integer): Integer;
+function BasicCrypt__m_mutilate_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
   l_value: Integer;
   l_index: Integer;
-  jfirst_N67760: Boolean;
+  jfirst_N68177: Boolean;
 begin
   Result := 0;
   l_array := p_array;
   l_value := 0;
   l_index := 0;
-  jfirst_N67760 := True;
+  jfirst_N68177 := True;
   while True do
   begin
-    if (not jfirst_N67760) then
+    if (not jfirst_N68177) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67760 := False;
+    jfirst_N68177 := False;
     if (not (l_index < jr_alen(BasicCrypt__uget_key(this)))) then
     begin
       Break;
@@ -188,7 +188,7 @@ begin
     begin
       Break;
     end;
-    l_array := jm_xor_2__hAI(BasicCrypt__uget_byteUtil(this), l_array, l_value);
+    l_array := jm_xor_2__hAI__xbyteA_byte(BasicCrypt__uget_byteUtil(this), l_array, l_value);
     if (jexc <> 0) then
     begin
       Break;

@@ -82,7 +82,7 @@ begin
   end;
   Result := this;
 end;
-function OpenGLImageCache__m_addListener_1__pO(this: Integer; p_renderer: Integer): Integer;
+function OpenGLImageCache__m_addListener_1__pO__xAny(this: Integer; p_renderer: Integer): Integer;
 var
   l_renderer: Integer;
 begin
@@ -91,25 +91,25 @@ begin
   OpenGLImageCache__uset_renderer(this, l_renderer);
   Result := 0;
 end;
-function OpenGLImageCache__m_update_1__pO(this: Integer; p_gl: Integer): Integer;
+function OpenGLImageCache__m_update_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
   l_index: Integer;
-  jfirst_N77471: Boolean;
+  jfirst_N75587: Boolean;
   l_openGLESImage: Integer;
 begin
   Result := 0;
   l_gl := p_gl;
   OpenGLImageCache__uset_gl(this, l_gl);
   l_index := (jm_size_0(OpenGLImageCache__uget_list(this)) - 1);
-  jfirst_N77471 := True;
+  jfirst_N75587 := True;
   while True do
   begin
-    if (not jfirst_N77471) then
+    if (not jfirst_N75587) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N77471 := False;
+    jfirst_N75587 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -121,7 +121,7 @@ begin
     end;
     if (l_openGLESImage <> OpenGLESImage__sget_NULL_OPENGL_IMAGE()) then
     begin
-      jm_set_1__hO(l_openGLESImage, l_gl);
+      jm_set_1__hO__xGL10(l_openGLESImage, l_gl);
       if (jexc <> 0) then
       begin
         Break;
@@ -165,7 +165,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_image := jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2);
+  l_image := jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -173,7 +173,7 @@ begin
   end;
   if (l_image <> NullImage__sget_NULL_IMAGE()) then
   begin
-    jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image);
+    jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -183,7 +183,7 @@ begin
   Result := l_image;
   Exit;
 end;
-function OpenGLImageCache__m_createImageFromInputStream_2__pOO(this: Integer; p_key: Integer; p_inputStream: Integer): Integer;
+function OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream(this: Integer; p_key: Integer; p_inputStream: Integer): Integer;
 var
   l_key: Integer;
   l_inputStream: Integer;
@@ -193,13 +193,13 @@ begin
   Result := 0;
   l_key := p_key;
   l_inputStream := p_inputStream;
-  l_cachedImage := jm_getWithKey_1__hO(OpenGLImageCache__uget_imageCache(this), l_key);
+  l_cachedImage := jm_getWithKey_1__hO__xAny(OpenGLImageCache__uget_imageCache(this), l_key);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_image := jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage);
+  l_image := jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -207,7 +207,7 @@ begin
   end;
   if (l_image <> NullImage__sget_NULL_IMAGE()) then
   begin
-    jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image);
+    jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -223,7 +223,7 @@ begin
   Result := OpenGLImageCache__uget_gl(this);
   Exit;
 end;
-function OpenGLImageCache__m_init_1__pO(this: Integer; p_image: Integer): Integer;
+function OpenGLImageCache__m_init_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
   l_e: Integer;
@@ -232,7 +232,7 @@ begin
   l_image := p_image;
   while True do
   begin
-    if (jm_contains_1__hO(OpenGLImageCache__uget_list(this), l_image) <> 0) then
+    if (jm_contains_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image) <> 0) then
     begin
       jthrow(RuntimeException__new_0());
       if (jexc <> 0) then
@@ -240,12 +240,12 @@ begin
         Break;
       end;
     end;
-    jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image);
+    jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hO(OpenGLImageCache__uget_renderer(this), l_image);
+    jm_add_1__hO__xImage(OpenGLImageCache__uget_renderer(this), l_image);
     if (jexc <> 0) then
     begin
       Break;

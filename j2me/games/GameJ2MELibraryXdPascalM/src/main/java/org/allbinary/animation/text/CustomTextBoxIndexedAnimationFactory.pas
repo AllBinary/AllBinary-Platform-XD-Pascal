@@ -97,7 +97,7 @@ begin
   Result := CustomTextBoxIndexedAnimation__new_1(l_customTextBox);
   Exit;
 end;
-function CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+function CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: Integer; p_scaleProperties: Integer): Integer;
 var
   l_scaleProperties: Integer;
   l_fontSize: Integer;

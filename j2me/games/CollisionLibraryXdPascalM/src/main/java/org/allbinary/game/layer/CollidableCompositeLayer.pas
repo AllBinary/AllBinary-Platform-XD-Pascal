@@ -77,7 +77,7 @@ begin
   CollidableCompositeLayer__initFields(this);
   if (l_collidableBaseBehaviorFactory <> CollidableNeverCollideBehaviorFactory__s_getInstance_0()) then
   begin
-    jm_setCollidableInferface_1__hU(this, jm_createBehavior_0(l_collidableBaseBehaviorFactory));
+    jm_setCollidableInferface_1__hU__xCollidableBaseBehavior(this, jm_createBehavior_0(l_collidableBaseBehaviorFactory));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -119,7 +119,7 @@ begin
   Result := CollidableCompositeLayer__uget_collidableInferface(this);
   Exit;
 end;
-function CollidableCompositeLayer__m_setCollidableInferface_1__pO(this: Integer; p_collidableInferface: Integer): Integer;
+function CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(this: Integer; p_collidableInferface: Integer): Integer;
 var
   l_collidableInferface: Integer;
 begin
@@ -134,7 +134,7 @@ begin
   Result := 1;
   Exit;
 end;
-function CollidableCompositeLayer__m_toStringAppend_1__pO(this: Integer; p_stringBuffer: Integer): Integer;
+function CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker(this: Integer; p_stringBuffer: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_commonSeps: Integer;

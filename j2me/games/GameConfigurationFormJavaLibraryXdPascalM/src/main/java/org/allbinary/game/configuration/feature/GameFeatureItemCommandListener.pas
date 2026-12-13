@@ -56,7 +56,7 @@ begin
   end;
   Result := this;
 end;
-function GameFeatureItemCommandListener__m_commandAction_2__pOO(this: Integer; p_command: Integer; p_item: Integer): Integer;
+function GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem(this: Integer; p_command: Integer; p_item: Integer): Integer;
 var
   l_command: Integer;
   l_item: Integer;

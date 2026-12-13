@@ -65,7 +65,7 @@ begin
   end;
   Result := this;
 end;
-function KeyValueDrawString__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function KeyValueDrawString__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_labelWidth: Integer;
@@ -87,7 +87,7 @@ begin
   end;
   Result := 0;
 end;
-function KeyValueDrawString__m_paint_2__pOI(this: Integer; p_graphics: Integer; p_y: Integer): Integer;
+function KeyValueDrawString__m_paint_2__pOI__xGraphics_int(this: Integer; p_graphics: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_y: Integer;

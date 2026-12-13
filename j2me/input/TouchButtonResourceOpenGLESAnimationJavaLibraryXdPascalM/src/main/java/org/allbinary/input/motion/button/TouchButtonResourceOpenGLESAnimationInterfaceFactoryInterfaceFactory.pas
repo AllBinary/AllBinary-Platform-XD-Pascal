@@ -51,7 +51,7 @@ var
 begin
   Result := 0;
   l_level := p_level;
-  TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI(this, OpenGLImageCacheFactory__s_getInstance_0(), l_level);
+  TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI__xImageCache_int(this, OpenGLImageCacheFactory__s_getInstance_0(), l_level);
   if (jexc <> 0) then
   begin
     Result := 0;

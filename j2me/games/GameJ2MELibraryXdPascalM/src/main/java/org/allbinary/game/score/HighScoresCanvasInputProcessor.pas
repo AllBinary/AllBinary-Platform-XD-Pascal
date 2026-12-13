@@ -60,7 +60,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin
@@ -80,7 +80,7 @@ begin
   end;
   Result := 0;
 end;
-function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin
@@ -100,7 +100,7 @@ begin
   end;
   Result := 0;
 end;
-function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin
@@ -120,7 +120,7 @@ begin
   end;
   Result := 0;
 end;
-function HighScoresCanvasInputProcessor__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

@@ -76,7 +76,7 @@ begin
   Result := SpecialAnimation__s_getInstance_0();
   Exit;
 end;
-function NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO(this: Integer; p_animationInterface: Integer): Integer;
+function NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this: Integer; p_animationInterface: Integer): Integer;
 var
   l_animationInterface: Integer;
 begin
@@ -85,7 +85,7 @@ begin
   Result := SpecialAnimation__s_getInstance_0();
   Exit;
 end;
-function NullSpecialAnimationFactory__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+function NullSpecialAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: Integer; p_scaleProperties: Integer): Integer;
 var
   l_scaleProperties: Integer;
 begin

@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function UniformTextureOpenGLProcessor__m_process_3__pOOI(this: Integer; p_gl: Integer; p_unused: Integer; p_index: Integer): Integer;
+function UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int(this: Integer; p_gl: Integer; p_unused: Integer; p_index: Integer): Integer;
 var
   l_gl: Integer;
   l_unused: Integer;

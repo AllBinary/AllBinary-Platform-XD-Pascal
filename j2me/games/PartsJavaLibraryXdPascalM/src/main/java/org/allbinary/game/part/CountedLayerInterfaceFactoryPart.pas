@@ -108,7 +108,7 @@ begin
   end;
   Result := this;
 end;
-function CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -135,7 +135,7 @@ begin
   end;
   Result := 0;
 end;
-function CountedLayerInterfaceFactoryPart__m_init_2__pIO(this: Integer; p_total: Integer; p_countedPickedUpLayerInterfaceFactory: Integer): Integer;
+function CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory(this: Integer; p_total: Integer; p_countedPickedUpLayerInterfaceFactory: Integer): Integer;
 var
   l_total: Integer;
   l_countedPickedUpLayerInterfaceFactory: Integer;
@@ -152,7 +152,7 @@ begin
   CountedLayerInterfaceFactoryPart__uset_total(this, l_total);
   Result := 0;
 end;
-function CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(this: Integer; p_hashtable: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int(this: Integer; p_hashtable: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_hashtable: Integer;
   l_x: Integer;
@@ -208,7 +208,7 @@ begin
   CountedLayerInterfaceFactoryPart__uset_myFontProcessor(this, CountedLayerInterfaceFactoryPart__uget_updateMyFontProcessor(this));
   Result := 0;
 end;
-function CountedLayerInterfaceFactoryPart__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -222,7 +222,7 @@ begin
   end;
   Result := 0;
 end;
-function CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -236,7 +236,7 @@ begin
   Result := CountedLayerInterfaceFactoryPart__uget_animationInterface(this);
   Exit;
 end;
-function CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO(this: Integer; p_animationInterface: Integer): Integer;
+function CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation(this: Integer; p_animationInterface: Integer): Integer;
 var
   l_animationInterface: Integer;
 begin
@@ -272,7 +272,7 @@ begin
   Result := CountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory(this);
   Exit;
 end;
-function CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO(this: Integer; p_countedPickedUpLayerInterfaceFactory: Integer): Integer;
+function CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory(this: Integer; p_countedPickedUpLayerInterfaceFactory: Integer): Integer;
 var
   l_countedPickedUpLayerInterfaceFactory: Integer;
 begin

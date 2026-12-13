@@ -162,7 +162,7 @@ begin
   end;
   Result := this;
 end;
-function ProgressCanvas__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function ProgressCanvas__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -189,7 +189,7 @@ begin
   end;
   Result := 0;
 end;
-function ProgressCanvas__m_init_1__pO(this: Integer; p_gameMidlet: Integer): Integer;
+function ProgressCanvas__m_init_1__pO__xAllBinaryMidlet(this: Integer; p_gameMidlet: Integer): Integer;
 var
   l_gameMidlet: Integer;
 begin
@@ -198,7 +198,7 @@ begin
   ProgressCanvas__uset_allbinaryMidlet(this, l_gameMidlet);
   Result := 0;
 end;
-function ProgressCanvas__m_update_1__pO(this: Integer; p_graphics: Integer): Integer;
+function ProgressCanvas__m_update_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -206,7 +206,7 @@ begin
   l_graphics := p_graphics;
   Result := 0;
 end;
-function ProgressCanvas__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function ProgressCanvas__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
 begin
@@ -508,7 +508,7 @@ begin
   end;
   Result := 0;
 end;
-function ProgressCanvas__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function ProgressCanvas__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -522,7 +522,7 @@ begin
   end;
   Result := 0;
 end;
-function ProgressCanvas__m_paint2_1__pO(this: Integer; p_graphics: Integer): Integer;
+function ProgressCanvas__m_paint2_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -555,7 +555,7 @@ begin
   ProgressCanvas__uset_hasPainted(this, 1);
   Result := 0;
 end;
-function ProgressCanvas__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function ProgressCanvas__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

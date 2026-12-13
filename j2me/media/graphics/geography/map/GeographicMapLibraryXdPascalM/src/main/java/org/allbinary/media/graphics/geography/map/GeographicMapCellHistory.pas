@@ -219,7 +219,7 @@ begin
     begin
       Break;
     end;
-    jm_track_1__hO(this, l_geographicMapCellPosition);
+    jm_track_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition);
     if (jexc <> 0) then
     begin
       Break;
@@ -238,9 +238,9 @@ var
 begin
   Result := 0;
   l_geographicMapCellPosition := p_geographicMapCellPosition;
-  if (jm_contains_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition) = 0) then
+  if (jm_contains_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition) = 0) then
   begin
-    jm_add_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
+    jm_add_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -276,7 +276,7 @@ begin
   Result := 0;
   l_geographicMapCellPosition := p_geographicMapCellPosition;
   l_localList := GeographicMapCellHistory__uget_list(this);
-  l_index := jm_indexOf_1__hO(l_localList, l_geographicMapCellPosition);
+  l_index := jm_indexOf_1__hO__xGeographicMapCellPosition(l_localList, l_geographicMapCellPosition);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -434,9 +434,9 @@ begin
     begin
       Break;
     end;
-    if (jm_contains_1__hO(l_localList, l_geographicMapCellPosition) = 0) then
+    if (jm_contains_1__hO__xGeographicMapCellPosition(l_localList, l_geographicMapCellPosition) = 0) then
     begin
-      jm_add_1__hO(l_inPathButNotTrackedList, l_geographicMapCellPosition);
+      jm_add_1__hO__xGeographicMapCellPosition(l_inPathButNotTrackedList, l_geographicMapCellPosition);
       if (jexc <> 0) then
       begin
         Break;
@@ -459,7 +459,7 @@ var
 begin
   Result := 0;
   l_geographicMapCellPosition := p_geographicMapCellPosition;
-  l_index := jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
+  l_index := jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -494,7 +494,7 @@ var
 begin
   Result := 0;
   l_geographicMapCellPosition := p_geographicMapCellPosition;
-  l_index := jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
+  l_index := jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -512,7 +512,7 @@ begin
     l_TRUE := jgetf_TRUE(GeographicMapCellHistory__uget_booleanFactory(this));
     if (l_value <> l_TRUE) then
     begin
-      jm_set_2__hIO(GeographicMapCellHistory__uget_visitedList(this), l_index, l_TRUE);
+      jm_set_2__hIO__xint_Boolean(GeographicMapCellHistory__uget_visitedList(this), l_index, l_TRUE);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -628,7 +628,7 @@ begin
     begin
       Break;
     end;
-    jm_set_2__hIO(l_localVisitedList, l_index, l_localFalseBoolean);
+    jm_set_2__hIO__xint_Boolean(l_localVisitedList, l_index, l_localFalseBoolean);
     if (jexc <> 0) then
     begin
       Break;
@@ -677,7 +677,7 @@ begin
     end;
   end;
   l_height := (2 * GeographicMapCellHistory__uget_fontHeight(this));
-  jm_paintXY_3__hOII(GeographicMapCellHistory__uget_animation(this), l_graphics, (l_x + GeographicMapCellHistory__uget_halfWidth(this)), (l_y + (l_height)));
+  jm_paintXY_3__hOII__xGraphics_int_int(GeographicMapCellHistory__uget_animation(this), l_graphics, (l_x + GeographicMapCellHistory__uget_halfWidth(this)), (l_y + (l_height)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -703,7 +703,7 @@ begin
   l_geographicMapInterface := p_geographicMapInterface;
   while True do
   begin
-    jm_process_1__hO(GeographicMapCellHistory__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(GeographicMapCellHistory__uget_myFontProcessor(this), l_graphics);
     if (jexc <> 0) then
     begin
       Break;

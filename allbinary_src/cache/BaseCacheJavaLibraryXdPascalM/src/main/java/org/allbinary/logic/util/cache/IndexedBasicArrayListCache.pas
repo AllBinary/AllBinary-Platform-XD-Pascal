@@ -91,7 +91,7 @@ function IndexedBasicArrayListCache__m_init_1__pI(this: Integer; p_size: Integer
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67157: Boolean;
+  jfirst_N66844: Boolean;
 begin
   Result := 0;
   l_size := p_size;
@@ -104,14 +104,14 @@ begin
       Exit;
     end;
     l_index := (l_size - 1);
-    jfirst_N67157 := True;
+    jfirst_N66844 := True;
     while True do
     begin
-      if (not jfirst_N67157) then
+      if (not jfirst_N66844) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N67157 := False;
+      jfirst_N66844 := False;
       if (not (l_index >= IndexedBasicArrayListCache__uget_size(this))) then
       begin
         Break;
@@ -145,7 +145,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function IndexedBasicArrayListCache__m_addObject_1__pO(this: Integer; p_anyType: Integer): Integer;
+function IndexedBasicArrayListCache__m_addObject_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -159,7 +159,7 @@ begin
   end;
   Result := 0;
 end;
-function IndexedBasicArrayListCache__m_add_1__pO(this: Integer; p_cacheableInterface: Integer): Integer;
+function IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface(this: Integer; p_cacheableInterface: Integer): Integer;
 var
   l_cacheableInterface: Integer;
 begin
@@ -173,7 +173,7 @@ begin
   end;
   Result := 0;
 end;
-function IndexedBasicArrayListCache__m_addArray_1__pA(this: Integer; p_cacheableInterfaces: Integer): Integer;
+function IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA(this: Integer; p_cacheableInterfaces: Integer): Integer;
 var
   l_cacheableInterfaces: Integer;
 begin

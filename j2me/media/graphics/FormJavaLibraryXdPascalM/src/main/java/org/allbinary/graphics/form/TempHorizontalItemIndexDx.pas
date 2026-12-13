@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function TempHorizontalItemIndexDx__m_getDx_4__pIOII(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
+function TempHorizontalItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
 var
   l_index: Integer;
   l_item: Integer;

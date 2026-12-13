@@ -73,7 +73,7 @@ begin
   Result := DisposalUtil__sget_instance();
   Exit;
 end;
-function DisposalUtil__m_disposeImage_1__pO(this: Integer; p_image: Integer): Integer;
+function DisposalUtil__m_disposeImage_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
   l_mutableImage: Integer;
@@ -88,7 +88,7 @@ begin
   if (jm_isMutable_0(l_image) <> 0) then
   begin
     l_mutableImage := l_image;
-    jm_disposeResource_1__hO(this, jm_getImage_0(l_mutableImage));
+    jm_disposeResource_1__hO__xResource(this, jm_getImage_0(l_mutableImage));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -100,7 +100,7 @@ begin
   end;
   Result := 0;
 end;
-function DisposalUtil__m_disposeResource_1__pO(this: Integer; p_resource: Integer): Integer;
+function DisposalUtil__m_disposeResource_1__pO__xResource(this: Integer; p_resource: Integer): Integer;
 var
   l_resource: Integer;
 begin

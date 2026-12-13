@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function PlatformBitmapBaseFactory__m_createBitmap_1__pO(this: Integer; p_image: Integer): Integer;
+function PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
 begin

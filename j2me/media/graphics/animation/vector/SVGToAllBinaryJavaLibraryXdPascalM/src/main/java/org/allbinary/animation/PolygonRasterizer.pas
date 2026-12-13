@@ -76,7 +76,7 @@ var
   l_height: Integer;
   l_pointCount: Integer;
   l_i: Integer;
-  jfirst_N66171: Boolean;
+  jfirst_N66157: Boolean;
 begin
   Result := 0;
   l_svgPath := p_svgPath;
@@ -92,14 +92,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N66171 := True;
+  jfirst_N66157 := True;
   while True do
   begin
-    if (not jfirst_N66171) then
+    if (not jfirst_N66157) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N66171 := False;
+    jfirst_N66157 := False;
     if (not (l_i < jr_alen(l_pixelBuffer))) then
     begin
       Break;
@@ -139,12 +139,12 @@ var
   l_minY: Integer;
   l_maxY: Integer;
   l_i: Integer;
-  jfirst_N66781: Boolean;
+  jfirst_N66767: Boolean;
   l_scanlineX: Integer;
   l_scanY: Integer;
-  jfirst_N67299: Boolean;
+  jfirst_N67285: Boolean;
   l_intersectCount: Integer;
-  jfirst_N67334: Boolean;
+  jfirst_N67320: Boolean;
   l_next: Integer;
   l_x1: Integer;
   l_y1: Integer;
@@ -153,16 +153,16 @@ var
   l_interX: Integer;
   jt_0: Integer;
   jt_1: Integer;
-  jfirst_N67936: Boolean;
+  jfirst_N67922: Boolean;
   l_j: Integer;
-  jfirst_N67944: Boolean;
+  jfirst_N67930: Boolean;
   l_temp: Integer;
-  jfirst_N68295: Boolean;
+  jfirst_N68281: Boolean;
   l_startX: Integer;
   l_endX: Integer;
   l_rowOffset: Integer;
   l_pixelX: Integer;
-  jfirst_N68580: Boolean;
+  jfirst_N68566: Boolean;
 begin
   Result := 0;
   l_polyX := p_polyX;
@@ -198,14 +198,14 @@ begin
   l_minY := l_height;
   l_maxY := 0;
   l_i := 0;
-  jfirst_N66781 := True;
+  jfirst_N66767 := True;
   while True do
   begin
-    if (not jfirst_N66781) then
+    if (not jfirst_N66767) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N66781 := False;
+    jfirst_N66767 := False;
     if (not (l_i < l_numPoints)) then
     begin
       Break;
@@ -257,28 +257,28 @@ begin
     Exit;
   end;
   l_scanY := l_minY;
-  jfirst_N67299 := True;
+  jfirst_N67285 := True;
   while True do
   begin
-    if (not jfirst_N67299) then
+    if (not jfirst_N67285) then
     begin
       l_scanY := (l_scanY + 1);
     end;
-    jfirst_N67299 := False;
+    jfirst_N67285 := False;
     if (not (l_scanY <= l_maxY)) then
     begin
       Break;
     end;
     l_intersectCount := 0;
     l_i := 0;
-    jfirst_N67334 := True;
+    jfirst_N67320 := True;
     while True do
     begin
-      if (not jfirst_N67334) then
+      if (not jfirst_N67320) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N67334 := False;
+      jfirst_N67320 := False;
       if (not (l_i < l_numPoints)) then
       begin
         Break;
@@ -317,27 +317,27 @@ begin
       Break;
     end;
     l_i := 0;
-    jfirst_N67936 := True;
+    jfirst_N67922 := True;
     while True do
     begin
-      if (not jfirst_N67936) then
+      if (not jfirst_N67922) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N67936 := False;
+      jfirst_N67922 := False;
       if (not (l_i < (l_intersectCount - 1))) then
       begin
         Break;
       end;
       l_j := (l_i + 1);
-      jfirst_N67944 := True;
+      jfirst_N67930 := True;
       while True do
       begin
-        if (not jfirst_N67944) then
+        if (not jfirst_N67930) then
         begin
           l_j := (l_j + 1);
         end;
-        jfirst_N67944 := False;
+        jfirst_N67930 := False;
         if (not (l_j < l_intersectCount)) then
         begin
           Break;
@@ -371,14 +371,14 @@ begin
       Break;
     end;
     l_i := 0;
-    jfirst_N68295 := True;
+    jfirst_N68281 := True;
     while True do
     begin
-      if (not jfirst_N68295) then
+      if (not jfirst_N68281) then
       begin
         l_i := (l_i + 2);
       end;
-      jfirst_N68295 := False;
+      jfirst_N68281 := False;
       if (not (l_i < l_intersectCount)) then
       begin
         Break;
@@ -407,14 +407,14 @@ begin
       end;
       l_rowOffset := (l_scanY * l_width);
       l_pixelX := l_startX;
-      jfirst_N68580 := True;
+      jfirst_N68566 := True;
       while True do
       begin
-        if (not jfirst_N68580) then
+        if (not jfirst_N68566) then
         begin
           l_pixelX := (l_pixelX + 1);
         end;
-        jfirst_N68580 := False;
+        jfirst_N68566 := False;
         if (not (l_pixelX <= l_endX)) then
         begin
           Break;

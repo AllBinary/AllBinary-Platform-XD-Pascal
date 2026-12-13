@@ -88,7 +88,7 @@ begin
   end;
   Result := this;
 end;
-function GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -131,7 +131,7 @@ begin
   end;
   Result := 0;
 end;
-function GamePerformanceInitUpdatePaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_charArray: Integer;
@@ -140,7 +140,7 @@ var
   l_size3: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71240: Boolean;
+  jfirst_N70362: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -162,14 +162,14 @@ begin
   l_size3 := 0;
   l_size := (jr_alen(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this)) - 2);
   l_index := l_size;
-  jfirst_N71240 := True;
+  jfirst_N70362 := True;
   while True do
   begin
-    if (not jfirst_N71240) then
+    if (not jfirst_N70362) then
     begin
       l_index := (l_index - 2);
     end;
-    jfirst_N71240 := False;
+    jfirst_N70362 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -186,12 +186,12 @@ begin
     end;
     l_size2 := jr_alen(l_charArray);
     l_size3 := jr_alen(l_charArray2);
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_size2, 0, jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), l_index), 0);
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, l_size2, 0, jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), l_index), 0);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_size3, (l_size2 * GamePerformanceInitUpdatePaintable__uget_defaultStringWidth(this)), jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), (l_index + 1)), 0);
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, 0, l_size3, (l_size2 * GamePerformanceInitUpdatePaintable__uget_defaultStringWidth(this)), jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), (l_index + 1)), 0);
     if (jexc <> 0) then
     begin
       Break;

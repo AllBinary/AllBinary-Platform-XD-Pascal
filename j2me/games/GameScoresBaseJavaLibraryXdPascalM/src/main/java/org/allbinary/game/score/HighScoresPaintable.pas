@@ -76,7 +76,7 @@ begin
   end;
   Result := this;
 end;
-function HighScoresPaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -103,7 +103,7 @@ begin
   end;
   Result := 0;
 end;
-function HighScoresPaintable__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
   l_colorChangeEvent: Integer;
@@ -119,7 +119,7 @@ begin
   end;
   Result := 0;
 end;
-function HighScoresPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function HighScoresPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_width: Integer;
@@ -273,7 +273,7 @@ begin
   end;
   Result := 0;
 end;
-function HighScoresPaintable__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -288,7 +288,7 @@ begin
   Result := HighScoresPaintable__uget_basicColor(this);
   Exit;
 end;
-function HighScoresPaintable__m_setHighScores_1__pO(this: Integer; p_highScores: Integer): Integer;
+function HighScoresPaintable__m_setHighScores_1__pO__xHighScores(this: Integer; p_highScores: Integer): Integer;
 var
   l_highScores: Integer;
 begin

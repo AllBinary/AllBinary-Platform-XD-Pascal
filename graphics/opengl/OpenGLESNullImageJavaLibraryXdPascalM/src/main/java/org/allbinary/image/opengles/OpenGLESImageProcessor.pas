@@ -66,7 +66,7 @@ begin
   Result := OpenGLESImageProcessor__sget_instance();
   Exit;
 end;
-function OpenGLESImageProcessor__m_translate_3__pODD(this: Integer; p_gl: Integer; p_translateX: Integer; p_translateY: Integer): Integer;
+function OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float(this: Integer; p_gl: Integer; p_translateX: Integer; p_translateY: Integer): Integer;
 var
   l_gl: Integer;
   l_translateX: Integer;
@@ -78,7 +78,7 @@ begin
   l_translateY := p_translateY;
   Result := 0;
 end;
-function OpenGLESImageProcessor__m_rotate_2__pOD(this: Integer; p_gl: Integer; p_angle: Integer): Integer;
+function OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float(this: Integer; p_gl: Integer; p_angle: Integer): Integer;
 var
   l_gl: Integer;
   l_angle: Integer;
@@ -88,7 +88,7 @@ begin
   l_angle := p_angle;
   Result := 0;
 end;
-function OpenGLESImageProcessor__m_scale_3__pODD(this: Integer; p_gl: Integer; p_scaleX: Integer; p_scaleY: Integer): Integer;
+function OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float(this: Integer; p_gl: Integer; p_scaleX: Integer; p_scaleY: Integer): Integer;
 var
   l_gl: Integer;
   l_scaleX: Integer;
@@ -100,7 +100,7 @@ begin
   l_scaleY := p_scaleY;
   Result := 0;
 end;
-function OpenGLESImageProcessor__m_colorMask_5__pODDDD(this: Integer; p_gl: Integer; p_red: Integer; p_green: Integer; p_blue: Integer; p_alpha: Integer): Integer;
+function OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float(this: Integer; p_gl: Integer; p_red: Integer; p_green: Integer; p_blue: Integer; p_alpha: Integer): Integer;
 var
   l_gl: Integer;
   l_red: Integer;

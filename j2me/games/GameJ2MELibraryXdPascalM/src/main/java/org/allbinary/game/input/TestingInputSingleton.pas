@@ -91,7 +91,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(this: Integer; p_aTestInputInterface: Integer): Integer;
+function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface(this: Integer; p_aTestInputInterface: Integer): Integer;
 var
   l_aTestInputInterface: Integer;
   l_testInputInterface: Integer;
@@ -144,7 +144,7 @@ begin
   end;
   Result := 0;
 end;
-function TestingInputSingleton__m_processInputList_2__pOO(this: Integer; p_allbinaryLayerManager: Integer; p_list: Integer): Integer;
+function TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList(this: Integer; p_allbinaryLayerManager: Integer; p_list: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_list: Integer;
@@ -152,7 +152,7 @@ var
   l_gameKeyEvent: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79115: Boolean;
+  jfirst_N84497: Boolean;
 begin
   Result := 0;
   l_allbinaryLayerManager := p_allbinaryLayerManager;
@@ -166,14 +166,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N79115 := True;
+  jfirst_N84497 := True;
   while True do
   begin
-    if (not jfirst_N79115) then
+    if (not jfirst_N84497) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79115 := False;
+    jfirst_N84497 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -201,7 +201,7 @@ begin
   end;
   Result := 0;
 end;
-function TestingInputSingleton__m_processInput_1__pO(this: Integer; p_allbinaryLayerManager: Integer): Integer;
+function TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager(this: Integer; p_allbinaryLayerManager: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
 begin
@@ -221,7 +221,7 @@ begin
   end;
   Result := 0;
 end;
-function TestingInputSingleton__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function TestingInputSingleton__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -276,7 +276,7 @@ begin
   end;
   Result := this;
 end;
-function TestingInputSingleton_1__m_processEvent_2__pOO(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -327,7 +327,7 @@ begin
   end;
   Result := this;
 end;
-function TestingInputSingleton_2__m_processEvent_2__pOO(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -378,7 +378,7 @@ begin
   end;
   Result := this;
 end;
-function TestingInputSingleton_3__m_processEvent_2__pOO(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -429,7 +429,7 @@ begin
   end;
   Result := this;
 end;
-function TestingInputSingleton_4__m_processEvent_2__pOO(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -480,7 +480,7 @@ begin
   end;
   Result := this;
 end;
-function TestingInputSingleton_5__m_processEvent_2__pOO(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -531,7 +531,7 @@ begin
   end;
   Result := this;
 end;
-function TestingInputSingleton_6__m_processEvent_2__pOO(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_gameKeyEvent: Integer;

@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function LicenseCheckRunnableFactory__m_getInstance_1__pO(this: Integer; p_specialDemoGameMidlet: Integer): Integer;
+function LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet(this: Integer; p_specialDemoGameMidlet: Integer): Integer;
 var
   l_specialDemoGameMidlet: Integer;
 begin

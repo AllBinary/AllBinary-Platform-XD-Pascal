@@ -217,7 +217,7 @@ var
 begin
   Result := 0;
   l_cellPosition := p_cellPosition;
-  Result := BasicGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition);
+  Result := BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition);
   Exit;
 end;
 function BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0(this: Integer): Integer;

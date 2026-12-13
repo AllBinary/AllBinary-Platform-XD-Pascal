@@ -78,7 +78,7 @@ var
   l_indexString: Integer;
   l_stringBuffer: Integer;
   l_i: Integer;
-  jfirst_N82500: Boolean;
+  jfirst_N87397: Boolean;
   l_soundInterface: Integer;
 begin
   Result := 0;
@@ -127,14 +127,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N82500 := True;
+  jfirst_N87397 := True;
   while True do
   begin
-    if (not jfirst_N82500) then
+    if (not jfirst_N87397) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N82500 := False;
+    jfirst_N87397 := False;
     if (not (l_i < jr_alen(l_soundInterfaceArray))) then
     begin
       Break;
@@ -176,7 +176,7 @@ begin
       begin
         Break;
       end;
-      jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_soundInterface));
+      jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(l_soundInterface)));
       if (jexc <> 0) then
       begin
         Break;
@@ -223,7 +223,7 @@ var
   l_progressCanvas: Integer;
   l_player: Integer;
   l_index: Integer;
-  jfirst_N83457: Boolean;
+  jfirst_N88354: Boolean;
 begin
   Result := 0;
   jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_STOP_ALL(Sounds__uget_soundStrings(this)));
@@ -246,14 +246,14 @@ begin
   end;
   l_player := 0;
   l_index := 0;
-  jfirst_N83457 := True;
+  jfirst_N88354 := True;
   while True do
   begin
-    if (not jfirst_N83457) then
+    if (not jfirst_N88354) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83457 := False;
+    jfirst_N88354 := False;
     if (not (l_index < jr_alen(l_soundInterfaceArray))) then
     begin
       Break;
@@ -293,7 +293,7 @@ var
   l_progressCanvas: Integer;
   l_player: Integer;
   l_index: Integer;
-  jfirst_N83962: Boolean;
+  jfirst_N88859: Boolean;
 begin
   Result := 0;
   jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_CLOSE_ALL(Sounds__uget_soundStrings(this)));
@@ -316,14 +316,14 @@ begin
   end;
   l_player := 0;
   l_index := 0;
-  jfirst_N83962 := True;
+  jfirst_N88859 := True;
   while True do
   begin
-    if (not jfirst_N83962) then
+    if (not jfirst_N88859) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83962 := False;
+    jfirst_N88859 := False;
     if (not (l_index < jr_alen(l_soundInterfaceArray))) then
     begin
       Break;

@@ -66,7 +66,7 @@ begin
   Result := ABSystemWrapper__sget_instance();
   Exit;
 end;
-function ABSystemWrapper__m_arraycopy_5__pOIOII(this: Integer; p_src: Integer; p_srcPos: Integer; p_dest: Integer; p_destPos: Integer; p_length: Integer): Integer;
+function ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int(this: Integer; p_src: Integer; p_srcPos: Integer; p_dest: Integer; p_destPos: Integer; p_length: Integer): Integer;
 var
   l_src: Integer;
   l_srcPos: Integer;

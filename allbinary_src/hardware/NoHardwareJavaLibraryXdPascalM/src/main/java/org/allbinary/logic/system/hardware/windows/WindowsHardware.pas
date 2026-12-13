@@ -219,7 +219,7 @@ begin
   Result := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
   Exit;
 end;
-function WindowsHardware__m_compareTo_1__pO(this: Integer; p_hardwareInterface: Integer): Integer;
+function WindowsHardware__m_compareTo_1__pO__xHardwareInterface(this: Integer; p_hardwareInterface: Integer): Integer;
 var
   l_hardwareInterface: Integer;
 begin
@@ -228,7 +228,7 @@ begin
   Result := 1;
   Exit;
 end;
-function WindowsHardware__m_difference_1__pO(this: Integer; p_hardwareInterface: Integer): Integer;
+function WindowsHardware__m_difference_1__pO__xHardwareInterface(this: Integer; p_hardwareInterface: Integer): Integer;
 var
   l_hardwareInterface: Integer;
 begin

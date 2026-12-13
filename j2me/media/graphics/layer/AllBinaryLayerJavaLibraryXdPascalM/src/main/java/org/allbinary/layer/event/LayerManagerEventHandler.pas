@@ -86,7 +86,7 @@ begin
   end;
   Result := this;
 end;
-function LayerManagerEventHandler__m_addListener_1__pO(this: Integer; p_layerManagerEventListener: Integer): Integer;
+function LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener(this: Integer; p_layerManagerEventListener: Integer): Integer;
 var
   l_layerManagerEventListener: Integer;
 begin
@@ -120,7 +120,7 @@ begin
   end;
   Result := 0;
 end;
-function LayerManagerEventHandler__m_removeListener_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -140,21 +140,21 @@ begin
   end;
   Result := 0;
 end;
-function LayerManagerEventHandler__m_fireEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
   l_index: Integer;
-  jfirst_N68378: Boolean;
+  jfirst_N68796: Boolean;
   l_layerManagerEventListener: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_index := jm_size_0(LayerManagerEventHandler__uget_list(this));
-  jfirst_N68378 := True;
+  jfirst_N68796 := True;
   while True do
   begin
-    jfirst_N68378 := False;
+    jfirst_N68796 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -202,11 +202,11 @@ begin
   end;
   Result := 0;
 end;
-function LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
   l_index: Integer;
-  jfirst_N68870: Boolean;
+  jfirst_N69288: Boolean;
   l_layerManagerEventListener: Integer;
   l_e: Integer;
   l_eventListenerInterfaceList: Integer;
@@ -217,10 +217,10 @@ begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_index := jm_size_0(LayerManagerEventHandler__uget_list(this));
-  jfirst_N68870 := True;
+  jfirst_N69288 := True;
   while True do
   begin
-    jfirst_N68870 := False;
+    jfirst_N69288 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -304,7 +304,7 @@ begin
   end;
   Result := 0;
 end;
-function LayerManagerEventHandler__m_process_2__pOO(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
+function LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventObject: Integer;
   l_eventListenerInterface: Integer;

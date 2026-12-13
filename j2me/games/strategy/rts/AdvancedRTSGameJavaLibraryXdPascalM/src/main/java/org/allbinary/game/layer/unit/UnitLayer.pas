@@ -227,7 +227,7 @@ begin
     Exit;
   end;
   UnitLayer__initFields(this);
-  jm_setCollidableInferface_1__hO(this, CollidableUnitBehavior__new_1(1));
+  jm_setCollidableInferface_1__hO__xCollidableUnitBehavior(this, CollidableUnitBehavior__new_1(1));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -296,20 +296,20 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setFrameByDirection_1__hO(UnitLayer__uget_initResourceAnimation(this), l_direction);
+  jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_initResourceAnimation(this), l_direction);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setFrameByDirection_1__hO(UnitLayer__uget_decalAnimation(this), l_direction);
+  jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_decalAnimation(this), l_direction);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
   UnitLayer__uset_rotationAnimationInterfaceP(this, UnitLayer__uget_indexedButShouldBeRotationAnimationInterface(this));
-  jm_setFrameByDirection_1__hO(UnitLayer__uget_rotationAnimationInterfaceP(this), l_direction);
+  jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_rotationAnimationInterfaceP(this), l_direction);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -357,13 +357,13 @@ var
 begin
   Result := 0;
   l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-  AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+  AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setAllBinaryGameLayerManager_1__hO(UnitLayer__uget_initPathAnimation(this), l_allBinaryGameLayerManager);
+  jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(UnitLayer__uget_initPathAnimation(this), l_allBinaryGameLayerManager);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -405,7 +405,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setWaypointBehavior_1__hO(this, UnitWaypointBehavior2__new_2(this, jm_getNextInstance_4__hOUUU(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(this), l_hashtable, UnitLayer__uget_x(this), UnitLayer__uget_y(this), UnitLayer__uget_z(this))));
+  jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2(this, UnitWaypointBehavior2__new_2(this, jm_getNextInstance_4__hOUUU(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(this), l_hashtable, UnitLayer__uget_x(this), UnitLayer__uget_y(this), UnitLayer__uget_z(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -431,13 +431,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), l_waypoint);
+  jm_setWaypoint_1__hO__xWaypointBase(jm_getWaypointBehavior_0(this), l_waypoint);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO(this, l_geographicMapInterface);
+  AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -457,7 +457,7 @@ var
 begin
   Result := 0;
   l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
-  AdvancedRTSGameLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface);
+  AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -537,7 +537,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_currentGeographicMapCellPosition);
+    jm_add_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_currentGeographicMapCellPosition);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -642,9 +642,9 @@ begin
         begin
           Break;
         end;
-        if (jm_contains_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition) = 0) then
+        if (jm_contains_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition) = 0) then
         begin
-          jm_add_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition);
+          jm_add_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition);
           if (jexc <> 0) then
           begin
             Break;
@@ -824,7 +824,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_teleportTo_1__hO(this, l_geographicMapCellPosition);
+    jm_teleportTo_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -841,7 +841,7 @@ begin
   Result := 0;
   l_geographicMapCellHistory := p_geographicMapCellHistory;
   l_geographicMapCellPositionBasicArrayList := p_geographicMapCellPositionBasicArrayList;
-  jm_trackAll_1__hO(l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList);
+  jm_trackAll_1__hO__xBasicArrayList(l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -866,7 +866,7 @@ begin
     end;
     if (jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) <> jr_aget(jm_getGroupInterface_0(this), 0)) then
     begin
-      jm_add_1__hO(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface);
+      jm_add_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface);
       if (jexc <> 0) then
       begin
         Break;
@@ -912,7 +912,7 @@ begin
   end;
   if (jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) <> jr_aget(jm_getGroupInterface_0(this), 0)) then
   begin
-    jm_add_1__hO(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface);
+    jm_add_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -1055,7 +1055,7 @@ begin
   end
   else
   begin
-    AdvancedRTSGameLayer__m_processBuiltTick_1__hO(this, l_allBinaryLayerManager);
+    AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -1068,7 +1068,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_processTick_1__hO(jm_getUnitWaypointBehavior_0(this), l_allBinaryLayerManager);
+  jm_processTick_1__hO__xAllBinaryLayerManager(jm_getUnitWaypointBehavior_0(this), l_allBinaryLayerManager);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1119,7 +1119,7 @@ begin
     Exit;
   end;
   l_raceTrackGeographicMap := l_geographicMapInterface;
-  if (jm_isValid_1__hO(l_raceTrackGeographicMap, l_geographicMapCellPosition) = 0) then
+  if (jm_isValid_1__hO__xGeographicMapCellPosition(l_raceTrackGeographicMap, l_geographicMapCellPosition) = 0) then
   begin
     jthrow(Exception__new_1(jr_concat(jr_str(jls_8b5e691c3115ec0e), jr_strOf(l_geographicMapCellPosition))));
     if (jexc <> 0) then
@@ -1141,7 +1141,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   if (jm_isTimeTNT_0(UnitLayer__uget_fireTimeHelper(this)) <> 0) then
   begin
-    jm_fireAll_1__hO(this, l_layerManager);
+    jm_fireAll_1__hO__xAllBinaryLayerManager(this, l_layerManager);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -1338,7 +1338,7 @@ begin
     begin
       Break;
     end;
-    l_key := GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+    l_key := GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -1421,7 +1421,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_process_3__hOII(l_salvoInterface, l_layerManager, jr_i16(l_angle), jr_i16(90));
+  jm_process_3__hOII__xAllBinaryLayerManager_short_short(l_salvoInterface, l_layerManager, jr_i16(l_angle), jr_i16(90));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1963,7 +1963,7 @@ begin
   end
   else
   begin
-    jm_update_2__hUU(UnitLayer__uget_captionAnimationHelper(this), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(this)));
+    jm_update_2__hSU(UnitLayer__uget_captionAnimationHelper(this), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -2071,12 +2071,12 @@ begin
         end;
         l_x := (UnitLayer__uget_x(this) + l_velocityXScaled);
         l_y := (UnitLayer__uget_y(this) + l_velocityYScaled);
-        l_x := jm_keepOnMapX_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(this));
+        l_x := jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(this));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        l_y := jm_keepOnMapY_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(this));
+        l_y := jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(this));
         if (jexc <> 0) then
         begin
           Break;
@@ -2089,7 +2089,7 @@ begin
       end
       else
       begin
-        l_allbinaryLayer := jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_cellPosition);
+        l_allbinaryLayer := jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_cellPosition);
         if (jexc <> 0) then
         begin
           Break;
@@ -2099,7 +2099,7 @@ begin
         begin
           Break;
         end;
-        jm_addBuildingChase_2__hOO(jm_getUnitWaypointBehavior_0(this), l_allbinaryLayer, l_cellPosition);
+        jm_addBuildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(jm_getUnitWaypointBehavior_0(this), l_allbinaryLayer, l_cellPosition);
         if (jexc <> 0) then
         begin
           Break;
@@ -2186,7 +2186,7 @@ begin
   l_graphics := p_graphics;
   if (jm_isVisible_0(this) <> 0) then
   begin
-    AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics);
+    AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -2210,49 +2210,49 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_paintXY_3__hOII(UnitLayer__uget_decalAnimation(this), l_graphics, l_viewX, l_viewY);
+    jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_decalAnimation(this), l_graphics, l_viewX, l_viewY);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_paintXY_3__hOII(UnitLayer__uget_rangeAnimation(this), l_graphics, l_viewX, l_viewY);
+    jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_rangeAnimation(this), l_graphics, l_viewX, l_viewY);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_paintXY_3__hOII(UnitLayer__uget_sensorRangeAnimation(this), l_graphics, l_viewX, l_viewY);
+    jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_sensorRangeAnimation(this), l_graphics, l_viewX, l_viewY);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_paint_1__hO(UnitLayer__uget_damageFloatersPaintableInterface(this), l_graphics);
+    jm_paint_1__hO__xGraphics(UnitLayer__uget_damageFloatersPaintableInterface(this), l_graphics);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_paint_1__hO(UnitLayer__uget_healthBar(this), l_graphics);
+    jm_paint_1__hO__xGraphics(UnitLayer__uget_healthBar(this), l_graphics);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_paintXY_3__hOII(UnitLayer__uget_captionAnimationHelper(this), l_graphics, l_viewX, l_viewY);
+    jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_captionAnimationHelper(this), l_graphics, l_viewX, l_viewY);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_paintXY_3__hOII(UnitLayer__uget_pathAnimation(this), l_graphics, l_viewX, l_viewY);
+    jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_pathAnimation(this), l_graphics, l_viewX, l_viewY);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_paintXY_3__hOII(UnitLayer__uget_resourceAnimation(this), l_graphics, l_viewX, l_viewY);
+    jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_resourceAnimation(this), l_graphics, l_viewX, l_viewY);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -2274,7 +2274,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_moveAwayFromBuilding_1__hO(jm_getUnitWaypointBehavior_0(this), l_buildingLayer);
+  jm_moveAwayFromBuilding_1__hO__xBuildingLayer(jm_getUnitWaypointBehavior_0(this), l_buildingLayer);
   if (jexc <> 0) then
   begin
     Result := 0;

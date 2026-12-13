@@ -79,7 +79,7 @@ begin
   end;
   Result := this;
 end;
-function LoadGameForm__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function LoadGameForm__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
   l_gameCommandsFactory: Integer;
@@ -169,7 +169,7 @@ begin
   end;
   Result := 0;
 end;
-function LoadGameForm__m_add_3__pOSI(this: Integer; p_list: Integer; p_name: Integer; p_option: Integer): Integer;
+function LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int(this: Integer; p_list: Integer; p_name: Integer; p_option: Integer): Integer;
 var
   l_list: Integer;
   l_name: Integer;
@@ -203,7 +203,7 @@ begin
   end;
   Result := 0;
 end;
-function LoadGameForm__m_getChoiceGroup_3__pOSI(this: Integer; p_list: Integer; p_name: Integer; p_option: Integer): Integer;
+function LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this: Integer; p_list: Integer; p_name: Integer; p_option: Integer): Integer;
 var
   l_list: Integer;
   l_name: Integer;
@@ -213,7 +213,7 @@ var
   l_choiceGroup: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N81117: Boolean;
+  jfirst_N83948: Boolean;
   l_anyType: Integer;
 begin
   Result := 0;
@@ -235,14 +235,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N81117 := True;
+  jfirst_N83948 := True;
   while True do
   begin
-    if (not jfirst_N81117) then
+    if (not jfirst_N83948) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81117 := False;
+    jfirst_N83948 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

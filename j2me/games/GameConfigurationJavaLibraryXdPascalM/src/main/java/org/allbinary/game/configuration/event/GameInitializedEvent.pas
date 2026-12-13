@@ -76,7 +76,7 @@ begin
   Result := GameInitializedEvent__uget_level(this);
   Exit;
 end;
-function GameInitializedEvent__m_setResourceLoadingLevel_1__pO(this: Integer; p_resourceLoadingLevel: Integer): Integer;
+function GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel(this: Integer; p_resourceLoadingLevel: Integer): Integer;
 var
   l_resourceLoadingLevel: Integer;
 begin

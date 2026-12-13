@@ -61,7 +61,7 @@ begin
   end;
   Result := this;
 end;
-function ColorFillBasePaintable__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -97,7 +97,7 @@ begin
   ColorFillBasePaintable__uset_colorP(this, l_color);
   Result := 0;
 end;
-function ColorFillBasePaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function ColorFillBasePaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

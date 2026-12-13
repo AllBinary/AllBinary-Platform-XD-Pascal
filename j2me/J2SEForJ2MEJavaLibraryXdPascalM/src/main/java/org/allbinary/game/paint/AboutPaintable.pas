@@ -113,15 +113,15 @@ begin
   end;
   Result := this;
 end;
-function AboutPaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function AboutPaintable__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
   l_infoSize: Integer;
   l_index: Integer;
-  jfirst_N70383: Boolean;
+  jfirst_N70327: Boolean;
   l_size: Integer;
-  jfirst_N70593: Boolean;
+  jfirst_N70537: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -145,14 +145,14 @@ begin
   end;
   l_infoSize := jr_alen(AboutPaintable__uget_info(this));
   l_index := 0;
-  jfirst_N70383 := True;
+  jfirst_N70327 := True;
   while True do
   begin
-    if (not jfirst_N70383) then
+    if (not jfirst_N70327) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70383 := False;
+    jfirst_N70327 := False;
     if (not (l_index < l_infoSize)) then
     begin
       Break;
@@ -170,14 +170,14 @@ begin
   end;
   l_size := jr_alen(AboutPaintable__uget_developers(this));
   l_index := 0;
-  jfirst_N70593 := True;
+  jfirst_N70537 := True;
   while True do
   begin
-    if (not jfirst_N70593) then
+    if (not jfirst_N70537) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70593 := False;
+    jfirst_N70537 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -207,15 +207,15 @@ begin
   Result := AboutPaintable__uget_paintableArray(this);
   Exit;
 end;
-function AboutPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function AboutPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_halfWidth: Integer;
   l_infoSize: Integer;
   l_index: Integer;
-  jfirst_N71124: Boolean;
+  jfirst_N71068: Boolean;
   l_size: Integer;
-  jfirst_N71377: Boolean;
+  jfirst_N71321: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -239,14 +239,14 @@ begin
   end;
   l_infoSize := jr_alen(AboutPaintable__uget_info(this));
   l_index := 0;
-  jfirst_N71124 := True;
+  jfirst_N71068 := True;
   while True do
   begin
-    if (not jfirst_N71124) then
+    if (not jfirst_N71068) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71124 := False;
+    jfirst_N71068 := False;
     if (not (l_index < l_infoSize)) then
     begin
       Break;
@@ -264,14 +264,14 @@ begin
   end;
   l_size := jr_alen(AboutPaintable__uget_developers(this));
   l_index := 0;
-  jfirst_N71377 := True;
+  jfirst_N71321 := True;
   while True do
   begin
-    if (not jfirst_N71377) then
+    if (not jfirst_N71321) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71377 := False;
+    jfirst_N71321 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

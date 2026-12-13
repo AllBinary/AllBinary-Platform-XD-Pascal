@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function DragVelocityBehavior__m_reduce_3__pOII(this: Integer; p_velocityProperties: Integer; p_nominator: Integer; p_denominator: Integer): Integer;
+function DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int(this: Integer; p_velocityProperties: Integer; p_nominator: Integer; p_denominator: Integer): Integer;
 var
   l_velocityProperties: Integer;
   l_nominator: Integer;
@@ -114,7 +114,7 @@ begin
   end;
   Result := 0;
 end;
-function DragVelocityBehavior__m_reduceX_3__pOII(this: Integer; p_velocityProperties: Integer; p_nominator: Integer; p_denominator: Integer): Integer;
+function DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int(this: Integer; p_velocityProperties: Integer; p_nominator: Integer; p_denominator: Integer): Integer;
 var
   l_velocityProperties: Integer;
   l_nominator: Integer;
@@ -148,7 +148,7 @@ begin
   end;
   Result := 0;
 end;
-function DragVelocityBehavior__m_reduceY_3__pOII(this: Integer; p_velocityProperties: Integer; p_nominator: Integer; p_denominator: Integer): Integer;
+function DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int(this: Integer; p_velocityProperties: Integer; p_nominator: Integer; p_denominator: Integer): Integer;
 var
   l_velocityProperties: Integer;
   l_nominator: Integer;

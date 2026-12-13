@@ -339,7 +339,7 @@ begin
       Exit;
     end;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getPath_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getPath_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;

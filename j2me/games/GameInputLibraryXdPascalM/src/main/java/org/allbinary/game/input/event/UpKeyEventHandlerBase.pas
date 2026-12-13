@@ -82,7 +82,7 @@ begin
   end;
   Result := this;
 end;
-function UpKeyEventHandlerBase__m_addListener_1__pO(this: Integer; p_playerGameInput: Integer): Integer;
+function UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput(this: Integer; p_playerGameInput: Integer): Integer;
 var
   l_playerGameInput: Integer;
 begin
@@ -116,7 +116,7 @@ begin
   end;
   Result := 0;
 end;
-function UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -136,7 +136,7 @@ begin
   end;
   Result := 0;
 end;
-function UpKeyEventHandlerBase__m_removeListener_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -156,11 +156,11 @@ begin
   end;
   Result := 0;
 end;
-function UpKeyEventHandlerBase__m_fireEventForInteger_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
   l_index: Integer;
-  jfirst_N68218: Boolean;
+  jfirst_N68981: Boolean;
   l_playerGameInput: Integer;
   l_e: Integer;
   l_eventListenerInterface: Integer;
@@ -168,10 +168,10 @@ begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_index := jm_size_0(UpKeyEventHandlerBase__uget_list(this));
-  jfirst_N68218 := True;
+  jfirst_N68981 := True;
   while True do
   begin
-    jfirst_N68218 := False;
+    jfirst_N68981 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -252,7 +252,7 @@ begin
   end;
   Result := 0;
 end;
-function UpKeyEventHandlerBase__m_processForInteger_2__pOO(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
+function UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventObject: Integer;
   l_eventListenerInterface: Integer;
@@ -274,7 +274,7 @@ function UpKeyEventHandlerBase__m_toString_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_index: Integer;
-  jfirst_N69328: Boolean;
+  jfirst_N70091: Boolean;
   l_eventListenerInterface: Integer;
   l_e: Integer;
 begin
@@ -304,14 +304,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69328 := True;
+  jfirst_N70091 := True;
   while True do
   begin
-    if (not jfirst_N69328) then
+    if (not jfirst_N70091) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69328 := False;
+    jfirst_N70091 := False;
     if (not (l_index < jm_size_0(UpKeyEventHandlerBase__uget_list(this)))) then
     begin
       Break;

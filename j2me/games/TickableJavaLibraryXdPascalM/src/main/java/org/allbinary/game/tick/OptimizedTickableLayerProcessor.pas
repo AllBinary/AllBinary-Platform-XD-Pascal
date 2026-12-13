@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function OptimizedTickableLayerProcessor__m_processAt_3__pOOI(this: Integer; p_allBinaryLayerManager: Integer; p_layerInterface: Integer; p_index: Integer): Integer;
+function OptimizedTickableLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this: Integer; p_allBinaryLayerManager: Integer; p_layerInterface: Integer; p_index: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_layerInterface: Integer;
@@ -65,7 +65,7 @@ begin
   end;
   Result := 0;
 end;
-function OptimizedTickableLayerProcessor__m_isProcessorLayer_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function OptimizedTickableLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin

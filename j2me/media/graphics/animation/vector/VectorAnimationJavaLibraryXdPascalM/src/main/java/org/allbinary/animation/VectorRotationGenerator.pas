@@ -86,16 +86,16 @@ begin
   end;
   Result := this;
 end;
-function VectorRotationGenerator__m_getInstance_1__pO(this: Integer; p_vectorRotationInfo: Integer): Integer;
+function VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo(this: Integer; p_vectorRotationInfo: Integer): Integer;
 var
   l_vectorRotationInfo: Integer;
 begin
   Result := 0;
   l_vectorRotationInfo := p_vectorRotationInfo;
-  Result := jm_getInstanceFrames_4__hIIUI(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo));
+  Result := jm_getInstanceFrames_4__hIIUI__xint_int_intAA_int(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo));
   Exit;
 end;
-function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: Integer; p_width: Integer; p_height: Integer; p_points: Integer; p_frames: Integer): Integer;
+function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int(this: Integer; p_width: Integer; p_height: Integer; p_points: Integer; p_frames: Integer): Integer;
 var
   l_width: Integer;
   l_height: Integer;
@@ -108,7 +108,7 @@ var
   l_pointFactory: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69311: Boolean;
+  jfirst_N68158: Boolean;
   l_newPoints: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
@@ -139,19 +139,19 @@ begin
     end;
     l_size := jr_alen(l_points);
     l_index := 0;
-    jfirst_N69311 := True;
+    jfirst_N68158 := True;
     while True do
     begin
-      if (not jfirst_N69311) then
+      if (not jfirst_N68158) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N69311 := False;
+      jfirst_N68158 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
       end;
-      jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
+      jm_add_1__hU__xGPoint(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
       if (jexc <> 0) then
       begin
         Break;
@@ -164,7 +164,7 @@ begin
     l_index := 0;
     while (l_index < l_totalAngle) do
     begin
-      jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOU(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(this), l_index)));
+      jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOU__xint_int_BasicArrayList_Angle(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(this), l_index)));
       if (jexc <> 0) then
       begin
         Break;
@@ -209,7 +209,7 @@ begin
   end;
   Result := 0;
 end;
-function VectorRotationGenerator__m_getListAtAngle_4__pIIOO(this: Integer; p_width: Integer; p_height: Integer; p_pointBasicArrayList: Integer; p_angle: Integer): Integer;
+function VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle(this: Integer; p_width: Integer; p_height: Integer; p_pointBasicArrayList: Integer; p_angle: Integer): Integer;
 var
   l_width: Integer;
   l_height: Integer;

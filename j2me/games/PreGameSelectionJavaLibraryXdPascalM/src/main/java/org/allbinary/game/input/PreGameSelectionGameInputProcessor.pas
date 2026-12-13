@@ -130,7 +130,7 @@ begin
     begin
       Break;
     end;
-    l_key := GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+    l_key := GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -168,7 +168,7 @@ begin
           begin
             Break;
           end;
-          jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this));
+          jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this));
           if (jexc <> 0) then
           begin
             Break;
@@ -230,7 +230,7 @@ begin
   Result := PreGameSelectionGameInputProcessor__uget_playerGameInput(this);
   Exit;
 end;
-// jclass PreGameSelectionRunnable extends Processor
+// jclass PreGameSelectionRunnable extends ABRunnable
 // jfield PreGameSelectionRunnable jouter inputProcessor
 // jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 var PreGameSelectionRunnable__sinit: Integer = 0;
@@ -243,7 +243,7 @@ begin
     Exit;
   end;
   PreGameSelectionRunnable__sinit := 1;
-  Processor__clinit();
+  ABRunnable__clinit();
   Result := 0;
 end;
 function PreGameSelectionRunnable__initFields(this: Integer): Integer;
@@ -251,30 +251,31 @@ begin
   Result := 0;
   Result := 0;
 end;
-function PreGameSelectionGameInputProcessor__init_1(this: Integer; p_inputProcessor: Integer): Integer;
+function PreGameSelectionRunnable__init_2(this: Integer; p_jouter: Integer; p_inputProcessor: Integer): Integer;
 var
   l_inputProcessor: Integer;
 begin
   Result := 0;
+  PreGameSelectionRunnable__uset_jouter(this, p_jouter);
   l_inputProcessor := p_inputProcessor;
-  Processor__init_0(this);
+  ABRunnable__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  PreGameSelectionGameInputProcessor__initFields(this);
-  PreGameSelectionGameInputProcessor__uset_inputProcessor(this, l_inputProcessor);
+  PreGameSelectionRunnable__initFields(this);
+  PreGameSelectionRunnable__uset_inputProcessor(this, l_inputProcessor);
   Result := 0;
 end;
-function PreGameSelectionGameInputProcessor__new_1(p_inputProcessor: Integer): Integer;
+function PreGameSelectionRunnable__new_2(p_jouter: Integer; p_inputProcessor: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  PreGameSelectionGameInputProcessor__clinit();
-  this := jnew(jcid_PreGameSelectionGameInputProcessor, jsize_PreGameSelectionGameInputProcessor);
-  PreGameSelectionGameInputProcessor__init_1(this, p_inputProcessor);
+  PreGameSelectionRunnable__clinit();
+  this := jnew(jcid_PreGameSelectionRunnable, jsize_PreGameSelectionRunnable);
+  PreGameSelectionRunnable__init_2(this, p_jouter, p_inputProcessor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -282,7 +283,7 @@ begin
   end;
   Result := this;
 end;
-function PreGameSelectionGameInputProcessor__m_run_0(this: Integer): Integer;
+function PreGameSelectionRunnable__m_run_0(this: Integer): Integer;
 var
   l_e: Integer;
   l_logUtil: Integer;
@@ -301,12 +302,12 @@ begin
     begin
       Break;
     end;
-    jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)), jgetf_nextGameState(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)));
+    jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionRunnable__uget_inputProcessor(this)), jgetf_nextGameState(PreGameSelectionRunnable__uget_inputProcessor(this)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)));
+    jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionRunnable__uget_inputProcessor(this)));
     if (jexc <> 0) then
     begin
       Break;

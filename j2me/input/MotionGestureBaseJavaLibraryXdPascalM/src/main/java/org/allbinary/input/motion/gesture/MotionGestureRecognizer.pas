@@ -148,7 +148,7 @@ begin
   end;
   Result := this;
 end;
-function MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII(this: Integer; p_current: Integer; p_deviceId: Integer; p_button: Integer): Integer;
+function MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int(this: Integer; p_current: Integer; p_deviceId: Integer; p_button: Integer): Integer;
 var
   l_current: Integer;
   l_deviceId: Integer;
@@ -188,7 +188,7 @@ begin
   Result := 1;
   Exit;
 end;
-function MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII(this: Integer; p_current: Integer; p_deviceId: Integer; p_button: Integer): Integer;
+function MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int(this: Integer; p_current: Integer; p_deviceId: Integer; p_button: Integer): Integer;
 var
   l_current: Integer;
   l_deviceId: Integer;
@@ -226,7 +226,7 @@ begin
   Result := 1;
   Exit;
 end;
-function MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this: Integer; p_current: Integer; p_deviceId: Integer; p_buttonMask: Integer): Integer;
+function MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int(this: Integer; p_current: Integer; p_deviceId: Integer; p_buttonMask: Integer): Integer;
 var
   l_current: Integer;
   l_deviceId: Integer;
@@ -270,7 +270,7 @@ begin
     Result := 0;
     Exit;
   end;
-  if ((jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))) < l_minimumMotionGesture) and (jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this))) < l_minimumMotionGesture)) then
+  if ((jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this)))) < jf(jl2d(l_minimumMotionGesture))) and (jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this)))) < jf(jl2d(l_minimumMotionGesture)))) then
   begin
     MotionGestureRecognizer__uset_intermediate(this, l_current);
     Result := 0;
@@ -282,7 +282,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_absGradient := jl2d(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), l_gradient));
+  l_absGradient := jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), l_gradient);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -397,7 +397,7 @@ begin
   Result := 0;
   Exit;
 end;
-function MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII(this: Integer; p_current: Integer; p_deviceId: Integer; p_button: Integer): Integer;
+function MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int(this: Integer; p_current: Integer; p_deviceId: Integer; p_button: Integer): Integer;
 var
   l_current: Integer;
   l_deviceId: Integer;
@@ -435,7 +435,7 @@ begin
   Result := 1;
   Exit;
 end;
-function MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII(this: Integer; p_current: Integer; p_deviceId: Integer; p_button: Integer): Integer;
+function MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int(this: Integer; p_current: Integer; p_deviceId: Integer; p_button: Integer): Integer;
 var
   l_current: Integer;
   l_deviceId: Integer;

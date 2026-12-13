@@ -77,7 +77,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function OnDemandResources__m_initAt_5__pOOISI(this: Integer; p_imageCache: Integer; p_resourceAnimationInterfaceFactoryInterfaceFactory: Integer; p_portion: Integer; p_loadingString: Integer; p_index: Integer): Integer;
+function OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int(this: Integer; p_imageCache: Integer; p_resourceAnimationInterfaceFactoryInterfaceFactory: Integer; p_portion: Integer; p_loadingString: Integer; p_index: Integer): Integer;
 var
   l_imageCache: Integer;
   l_resourceAnimationInterfaceFactoryInterfaceFactory: Integer;

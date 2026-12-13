@@ -79,7 +79,7 @@ end;
 function LocalPlayerInputIdFactory__init_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N67697: Boolean;
+  jfirst_N66741: Boolean;
 begin
   Result := 0;
   Object__init_0(this);
@@ -90,14 +90,14 @@ begin
   end;
   LocalPlayerInputIdFactory__initFields(this);
   l_index := (jr_alen(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this)) - 1);
-  jfirst_N67697 := True;
+  jfirst_N66741 := True;
   while True do
   begin
-    if (not jfirst_N67697) then
+    if (not jfirst_N66741) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67697 := False;
+    jfirst_N66741 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -151,7 +151,7 @@ var
   l_deviceId: Integer;
   l_index: Integer;
   l_playerInputId: Integer;
-  jfirst_N68032: Boolean;
+  jfirst_N67076: Boolean;
 begin
   Result := 0;
   l_deviceId := p_deviceId;
@@ -173,14 +173,14 @@ begin
   else
   begin
     l_index := (LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1);
-    jfirst_N68032 := True;
+    jfirst_N67076 := True;
     while True do
     begin
-      if (not jfirst_N68032) then
+      if (not jfirst_N67076) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N68032 := False;
+      jfirst_N67076 := False;
       if (not (l_index >= 0)) then
       begin
         Break;
@@ -242,19 +242,19 @@ function LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0(this: Integer): In
 var
   l_total: Integer;
   l_index: Integer;
-  jfirst_N68841: Boolean;
+  jfirst_N67885: Boolean;
 begin
   Result := 0;
   l_total := 0;
   l_index := (LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1);
-  jfirst_N68841 := True;
+  jfirst_N67885 := True;
   while True do
   begin
-    if (not jfirst_N68841) then
+    if (not jfirst_N67885) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N68841 := False;
+    jfirst_N67885 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

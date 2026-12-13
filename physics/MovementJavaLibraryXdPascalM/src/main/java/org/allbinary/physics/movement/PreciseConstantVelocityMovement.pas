@@ -57,7 +57,7 @@ begin
   end;
   Result := this;
 end;
-function PreciseConstantVelocityMovement__m_init_3__pOII(this: Integer; p_speedBasicDecimal: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
+function PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(this: Integer; p_speedBasicDecimal: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
 var
   l_speedBasicDecimal: Integer;
   l_angle: Integer;
@@ -69,7 +69,7 @@ begin
   l_otherAngle := p_otherAngle;
   Result := 0;
 end;
-function PreciseConstantVelocityMovement__m_process_1__pO(this: Integer; p_layer: Integer): Integer;
+function PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this: Integer; p_layer: Integer): Integer;
 var
   l_layer: Integer;
   l_mathUtil: Integer;

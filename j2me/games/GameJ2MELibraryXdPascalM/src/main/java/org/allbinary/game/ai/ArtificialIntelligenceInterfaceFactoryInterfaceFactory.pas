@@ -84,7 +84,7 @@ begin
   Result := ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON();
   Exit;
 end;
-function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO(this: Integer; p_hashtable: Integer): Integer;
+function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable(this: Integer; p_hashtable: Integer): Integer;
 var
   l_hashtable: Integer;
   l_typeInteger: Integer;
@@ -114,7 +114,7 @@ begin
   Result := l_artificialIntelligenceInterfaceFactoryInterface;
   Exit;
 end;
-function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(this: Integer; p_artificialIntelligenceInterfaceFactoryInterface: Integer): Integer;
+function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface(this: Integer; p_artificialIntelligenceInterfaceFactoryInterface: Integer): Integer;
 var
   l_artificialIntelligenceInterfaceFactoryInterface: Integer;
 begin

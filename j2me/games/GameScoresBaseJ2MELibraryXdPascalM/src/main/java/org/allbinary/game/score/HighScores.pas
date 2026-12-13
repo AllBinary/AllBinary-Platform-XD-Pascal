@@ -68,7 +68,7 @@ begin
   end;
   Result := this;
 end;
-function HighScores__m_setList_1__pO(this: Integer; p_orderedHighScoresList: Integer): Integer;
+function HighScores__m_setList_1__pO__xBasicArrayList(this: Integer; p_orderedHighScoresList: Integer): Integer;
 var
   l_orderedHighScoresList: Integer;
 begin
@@ -95,7 +95,7 @@ begin
   Result := jm_size_0(jm_getList_0(this));
   Exit;
 end;
-function HighScores__m_addHighScore_1__pO(this: Integer; p_newHighScore: Integer): Integer;
+function HighScores__m_addHighScore_1__pO__xHighScore(this: Integer; p_newHighScore: Integer): Integer;
 var
   l_newHighScore: Integer;
 begin
@@ -127,7 +127,7 @@ begin
   Result := HighScores__uget_columnTwoHeading(this);
   Exit;
 end;
-function HighScores__m_isBestScore_1__pO(this: Integer; p_newHighScore: Integer): Integer;
+function HighScores__m_isBestScore_1__pO__xHighScore(this: Integer; p_newHighScore: Integer): Integer;
 var
   l_newHighScore: Integer;
 begin

@@ -70,7 +70,7 @@ begin
   end;
   Result := this;
 end;
-function BasicConstantVelocityMovement__m_init_3__pOII(this: Integer; p_speedBasicDecimal: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
+function BasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(this: Integer; p_speedBasicDecimal: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
 var
   l_speedBasicDecimal: Integer;
   l_angle: Integer;
@@ -88,7 +88,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setVelocityWithBigDecimal_3__hOUU(BasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle));
+  jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle(BasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -96,7 +96,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(this: Integer; p_layer: Integer; p_radius: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
+function BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(this: Integer; p_layer: Integer; p_radius: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
 var
   l_layer: Integer;
   l_radius: Integer;
@@ -144,7 +144,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicConstantVelocityMovement__m_process_1__pO(this: Integer; p_layer: Integer): Integer;
+function BasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this: Integer; p_layer: Integer): Integer;
 var
   l_layer: Integer;
 begin
@@ -181,7 +181,7 @@ begin
   Result := BasicConstantVelocityMovement__uget_velocityProperties(this);
   Exit;
 end;
-function BasicConstantVelocityMovement__m_setVelocityProperties_1__pO(this: Integer; p_velocityProperties: Integer): Integer;
+function BasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties(this: Integer; p_velocityProperties: Integer): Integer;
 var
   l_velocityProperties: Integer;
 begin
@@ -190,7 +190,7 @@ begin
   BasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties);
   Result := 0;
 end;
-function BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO(this: Integer; p_speedBasicDecimal: Integer): Integer;
+function BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal(this: Integer; p_speedBasicDecimal: Integer): Integer;
 var
   l_speedBasicDecimal: Integer;
 begin

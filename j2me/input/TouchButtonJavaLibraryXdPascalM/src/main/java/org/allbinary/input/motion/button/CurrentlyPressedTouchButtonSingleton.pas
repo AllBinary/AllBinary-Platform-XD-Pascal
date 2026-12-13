@@ -89,7 +89,7 @@ begin
   Result := jm_removeAt_1__hI(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_index);
   Exit;
 end;
-function CurrentlyPressedTouchButtonSingleton__m_remove_1__pO(this: Integer; p_touchButtonInput: Integer): Integer;
+function CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput(this: Integer; p_touchButtonInput: Integer): Integer;
 var
   l_touchButtonInput: Integer;
 begin
@@ -107,7 +107,7 @@ begin
   Result := jr_aget(jgetf_objectArray(CurrentlyPressedTouchButtonSingleton__uget_list(this)), l_index);
   Exit;
 end;
-function CurrentlyPressedTouchButtonSingleton__m_contains_1__pO(this: Integer; p_touchButtonInput: Integer): Integer;
+function CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput(this: Integer; p_touchButtonInput: Integer): Integer;
 var
   l_touchButtonInput: Integer;
 begin
@@ -116,7 +116,7 @@ begin
   Result := jm_contains_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
   Exit;
 end;
-function CurrentlyPressedTouchButtonSingleton__m_add_1__pO(this: Integer; p_touchButtonInput: Integer): Integer;
+function CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput(this: Integer; p_touchButtonInput: Integer): Integer;
 var
   l_touchButtonInput: Integer;
 begin

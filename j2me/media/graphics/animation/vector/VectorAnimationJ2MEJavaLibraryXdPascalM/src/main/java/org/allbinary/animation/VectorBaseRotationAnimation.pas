@@ -44,7 +44,7 @@ begin
     Exit;
   end;
   VectorBaseRotationAnimation__initFields(this);
-  jm_setPoints_1__hA(this, l_currentPoints);
+  jm_setPoints_1__hA__xintAAA(this, l_currentPoints);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -127,7 +127,7 @@ begin
   Result := jr_alen(VectorBaseRotationAnimation__uget_currentPoints(this));
   Exit;
 end;
-function VectorBaseRotationAnimation__m_setSequence_1__pA(this: Integer; p_sequence: Integer): Integer;
+function VectorBaseRotationAnimation__m_setSequence_1__pA__xintA(this: Integer; p_sequence: Integer): Integer;
 var
   l_sequence: Integer;
 begin
@@ -141,7 +141,7 @@ begin
   Result := PrimitiveIntUtil__s_getArrayInstance_0();
   Exit;
 end;
-function VectorBaseRotationAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -248,7 +248,7 @@ begin
   Result := jr_aget(VectorBaseRotationAnimation__uget_currentPoints(this), l_frame);
   Exit;
 end;
-function VectorBaseRotationAnimation__m_setPoints_1__pA(this: Integer; p_currentPoints: Integer): Integer;
+function VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA(this: Integer; p_currentPoints: Integer): Integer;
 var
   l_currentPoints: Integer;
 begin
@@ -269,7 +269,7 @@ begin
   Result := RotationAnimation__m_getBasicColorP_0(this);
   Exit;
 end;
-function VectorBaseRotationAnimation__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin

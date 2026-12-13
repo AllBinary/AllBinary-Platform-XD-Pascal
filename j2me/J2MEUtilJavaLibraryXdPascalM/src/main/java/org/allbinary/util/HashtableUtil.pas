@@ -73,7 +73,7 @@ begin
   Result := HashtableUtil__sget_instance();
   Exit;
 end;
-function HashtableUtil__m_putAll_2__pOO(this: Integer; p_fromHashtable: Integer; p_hashtable: Integer): Integer;
+function HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable(this: Integer; p_fromHashtable: Integer; p_hashtable: Integer): Integer;
 var
   l_fromHashtable: Integer;
   l_hashtable: Integer;
@@ -123,7 +123,7 @@ begin
   end;
   Result := 0;
 end;
-function HashtableUtil__m_getKeysAsArray_1__pO(this: Integer; p_hashtable: Integer): Integer;
+function HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable(this: Integer; p_hashtable: Integer): Integer;
 var
   l_hashtable: Integer;
   l_objectArray: Integer;
@@ -166,7 +166,7 @@ begin
   Result := l_objectArray;
   Exit;
 end;
-function HashtableUtil__m_getKeysAsList_1__pO(this: Integer; p_hashtable: Integer): Integer;
+function HashtableUtil__m_getKeysAsList_1__pO__xABHashtable(this: Integer; p_hashtable: Integer): Integer;
 var
   l_hashtable: Integer;
   l_list: Integer;
@@ -188,7 +188,7 @@ begin
   end;
   while (jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration) <> 0) do
   begin
-    jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+    jm_add_1__hU__xAny(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
     if (jexc <> 0) then
     begin
       Break;

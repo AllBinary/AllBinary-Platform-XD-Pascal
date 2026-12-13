@@ -55,7 +55,7 @@ begin
   l_raceTrackInfo := p_raceTrackInfo;
   l_raceTrackData := p_raceTrackData;
   l_allbinaryTiledLayer := 0;
-  l_tiledLayer := jm_getInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData);
+  l_tiledLayer := jm_getInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -91,7 +91,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_tiledLayer := jm_getMiniInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData);
+  l_tiledLayer := jm_getMiniInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -190,9 +190,9 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jm_isCellPositionWithDrop_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition) <> 0) then
+  if (jm_isCellPositionWithDrop_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition) <> 0) then
   begin
-    l_layer := jm_getLayerInterface_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition);
+    l_layer := jm_getLayerInterface_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition);
     if (jexc <> 0) then
     begin
       Result := 0;

@@ -126,7 +126,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(TileLayerItem__uget_tiledLayer(this), l_graphics);
+  jm_paint_1__hO__xGraphics(TileLayerItem__uget_tiledLayer(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

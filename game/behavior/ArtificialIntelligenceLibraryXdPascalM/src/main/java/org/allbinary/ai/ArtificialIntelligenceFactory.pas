@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function ArtificialIntelligenceFactory__m_getInstance_1__pO(this: Integer; p_anyType: Integer): Integer;
+function ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin

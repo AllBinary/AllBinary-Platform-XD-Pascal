@@ -128,7 +128,7 @@ begin
   Result := l_group;
   Exit;
 end;
-function GroupFactory__m_init_2__pIA(this: Integer; p_groups: Integer; p_nameArray: Integer): Integer;
+function GroupFactory__m_init_2__pIA__xshort_StringA(this: Integer; p_groups: Integer; p_nameArray: Integer): Integer;
 var
   l_groups: Integer;
   l_nameArray: Integer;

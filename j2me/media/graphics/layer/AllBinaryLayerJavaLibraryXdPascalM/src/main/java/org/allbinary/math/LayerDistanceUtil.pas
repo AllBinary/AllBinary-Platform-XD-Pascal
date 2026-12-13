@@ -73,7 +73,7 @@ begin
   Result := LayerDistanceUtil__sget_instance();
   Exit;
 end;
-function LayerDistanceUtil__m_getDistance_2__pOO(this: Integer; p_layerInterface: Integer; p_layerInterface2: Integer): Integer;
+function LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer(this: Integer; p_layerInterface: Integer; p_layerInterface2: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_layerInterface2: Integer;
@@ -98,7 +98,7 @@ begin
   Result := jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this), (((l_dx * l_dx)) + ((l_dy * l_dy))));
   Exit;
 end;
-function LayerDistanceUtil__m_getDistance3D_2__pOO(this: Integer; p_layerInterface: Integer; p_layerInterface2: Integer): Integer;
+function LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer(this: Integer; p_layerInterface: Integer; p_layerInterface2: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_layerInterface2: Integer;
@@ -130,7 +130,7 @@ begin
   Result := jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this), ((((l_dx * l_dx)) + ((l_dy * l_dy))) + ((l_dz * l_dz))));
   Exit;
 end;
-function LayerDistanceUtil__m_getDistanceAt_2__pOO(this: Integer; p_layerInterface: Integer; p_point: Integer): Integer;
+function LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint(this: Integer; p_layerInterface: Integer; p_point: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_point: Integer;

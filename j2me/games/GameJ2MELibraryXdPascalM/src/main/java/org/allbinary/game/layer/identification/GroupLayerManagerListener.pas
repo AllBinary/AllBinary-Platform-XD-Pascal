@@ -91,7 +91,7 @@ var
   l_groupList: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71357: Boolean;
+  jfirst_N82659: Boolean;
 begin
   Result := 0;
   l_groupList := 0;
@@ -102,14 +102,14 @@ begin
     Exit;
   end;
   l_index := (l_size - 1);
-  jfirst_N71357 := True;
+  jfirst_N82659 := True;
   while True do
   begin
-    if (not jfirst_N71357) then
+    if (not jfirst_N82659) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N71357 := False;
+    jfirst_N82659 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -132,7 +132,7 @@ begin
   end;
   Result := 0;
 end;
-function GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO(this: Integer; p_groupInterfaceCompositeInterface: Integer): Integer;
+function GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO__xGroupInterfaceCompositeInterface(this: Integer; p_groupInterfaceCompositeInterface: Integer): Integer;
 var
   l_groupInterfaceCompositeInterface: Integer;
   l_groupInterfaceArray: Integer;
@@ -148,7 +148,7 @@ begin
   Result := jm_getGroupSize_1__hO(this, jr_aget(l_groupInterfaceArray, 0));
   Exit;
 end;
-function GroupLayerManagerListener__m_getGroupSize_1__pO(this: Integer; p_groupInterface: Integer): Integer;
+function GroupLayerManagerListener__m_getGroupSize_1__pO__xGroup(this: Integer; p_groupInterface: Integer): Integer;
 var
   l_groupInterface: Integer;
   l_id: Integer;
@@ -164,7 +164,7 @@ begin
   Result := jm_getGroupSizeById_1__hI(this, l_id);
   Exit;
 end;
-function GroupLayerManagerListener__m_getList_1__pO(this: Integer; p_groupInterface: Integer): Integer;
+function GroupLayerManagerListener__m_getList_1__pO__xGroup(this: Integer; p_groupInterface: Integer): Integer;
 var
   l_groupInterface: Integer;
   l_id: Integer;
@@ -219,13 +219,13 @@ begin
   Result := l_size;
   Exit;
 end;
-function GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(this: Integer; p_groupInterface: Integer): Integer;
+function GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup(this: Integer; p_groupInterface: Integer): Integer;
 var
   l_groupInterface: Integer;
   l_id: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72390: Boolean;
+  jfirst_N83692: Boolean;
   l_groupSize: Integer;
 begin
   Result := 0;
@@ -243,14 +243,14 @@ begin
     Exit;
   end;
   l_index := (l_size - 1);
-  jfirst_N72390 := True;
+  jfirst_N83692 := True;
   while True do
   begin
-    if (not jfirst_N72390) then
+    if (not jfirst_N83692) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N72390 := False;
+    jfirst_N83692 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -282,7 +282,7 @@ begin
   Result := 1;
   Exit;
 end;
-function GroupLayerManagerListener__m_isIdInList_2__pIO(this: Integer; p_id: Integer; p_excludeGroupList: Integer): Integer;
+function GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList(this: Integer; p_id: Integer; p_excludeGroupList: Integer): Integer;
 var
   l_id: Integer;
   l_excludeGroupList: Integer;
@@ -291,10 +291,10 @@ var
   l_groupInterface: Integer;
   l_groupId: Integer;
   l_index: Integer;
-  jfirst_N72862: Boolean;
+  jfirst_N84164: Boolean;
   l_size2: Integer;
   l_index2: Integer;
-  jfirst_N72978: Boolean;
+  jfirst_N84280: Boolean;
 begin
   Result := 0;
   l_id := p_id;
@@ -309,14 +309,14 @@ begin
   l_groupInterface := 0;
   l_groupId := 0;
   l_index := (l_size - 1);
-  jfirst_N72862 := True;
+  jfirst_N84164 := True;
   while True do
   begin
-    if (not jfirst_N72862) then
+    if (not jfirst_N84164) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N72862 := False;
+    jfirst_N84164 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -328,14 +328,14 @@ begin
     end;
     l_size2 := jr_alen(l_groupInterfaceArray);
     l_index2 := 0;
-    jfirst_N72978 := True;
+    jfirst_N84280 := True;
     while True do
     begin
-      if (not jfirst_N72978) then
+      if (not jfirst_N84280) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N72978 := False;
+      jfirst_N84280 := False;
       if (not (l_index2 < l_size2)) then
       begin
         Break;
@@ -369,13 +369,13 @@ begin
   Result := 0;
   Exit;
 end;
-function GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(this: Integer; p_excludeGroupList: Integer; p_maxSize: Integer): Integer;
+function GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int(this: Integer; p_excludeGroupList: Integer; p_maxSize: Integer): Integer;
 var
   l_excludeGroupList: Integer;
   l_maxSize: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73379: Boolean;
+  jfirst_N84681: Boolean;
   l_groupSize: Integer;
 begin
   Result := 0;
@@ -388,14 +388,14 @@ begin
     Exit;
   end;
   l_index := (l_size - 1);
-  jfirst_N73379 := True;
+  jfirst_N84681 := True;
   while True do
   begin
-    if (not jfirst_N73379) then
+    if (not jfirst_N84681) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N73379 := False;
+    jfirst_N84681 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -443,7 +443,7 @@ begin
   end;
   Result := 0;
 end;
-function GroupLayerManagerListener__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -457,7 +457,7 @@ begin
   end;
   Result := 0;
 end;
-function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this: Integer; p_layerManagerEvent: Integer): Integer;
+function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent(this: Integer; p_layerManagerEvent: Integer): Integer;
 var
   l_layerManagerEvent: Integer;
   l_layerInterface: Integer;
@@ -466,7 +466,7 @@ var
   l_id: Integer;
   l_groupList: Integer;
   l_index: Integer;
-  jfirst_N74131: Boolean;
+  jfirst_N85433: Boolean;
 begin
   Result := 0;
   l_layerManagerEvent := p_layerManagerEvent;
@@ -486,14 +486,14 @@ begin
   l_id := 0;
   l_groupList := 0;
   l_index := 0;
-  jfirst_N74131 := True;
+  jfirst_N85433 := True;
   while True do
   begin
-    if (not jfirst_N74131) then
+    if (not jfirst_N85433) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74131 := False;
+    jfirst_N85433 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -535,7 +535,7 @@ begin
   end;
   Result := 0;
 end;
-function GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(this: Integer; p_layerManagerEvent: Integer): Integer;
+function GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent(this: Integer; p_layerManagerEvent: Integer): Integer;
 var
   l_layerManagerEvent: Integer;
   l_layerInterface: Integer;
@@ -544,7 +544,7 @@ var
   l_id: Integer;
   l_groupList: Integer;
   l_index: Integer;
-  jfirst_N74796: Boolean;
+  jfirst_N86098: Boolean;
 begin
   Result := 0;
   l_layerManagerEvent := p_layerManagerEvent;
@@ -564,14 +564,14 @@ begin
   l_id := 0;
   l_groupList := 0;
   l_index := 0;
-  jfirst_N74796 := True;
+  jfirst_N86098 := True;
   while True do
   begin
-    if (not jfirst_N74796) then
+    if (not jfirst_N86098) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74796 := False;
+    jfirst_N86098 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -607,7 +607,7 @@ var
   l_TOTAL_LABEL: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N75334: Boolean;
+  jfirst_N86636: Boolean;
   l_groupList: Integer;
 begin
   Result := 0;
@@ -637,14 +637,14 @@ begin
     Exit;
   end;
   l_index := (l_size - 1);
-  jfirst_N75334 := True;
+  jfirst_N86636 := True;
   while True do
   begin
-    if (not jfirst_N75334) then
+    if (not jfirst_N86636) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N75334 := False;
+    jfirst_N86636 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

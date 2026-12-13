@@ -66,7 +66,7 @@ begin
   end;
   Result := this;
 end;
-function GameInitializationUtil__m_initDemo_3__pOOO(this: Integer; p_abeClientInformation: Integer; p_canvas: Integer; p_gameInitializationInterfaceFactoryInterface: Integer): Integer;
+function GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this: Integer; p_abeClientInformation: Integer; p_canvas: Integer; p_gameInitializationInterfaceFactoryInterface: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_canvas: Integer;
@@ -117,7 +117,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_init_3__hOUI(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)));
+      jm_init_3__hOUI__xAbeClientInformationInterface_CommandListener_int(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -148,7 +148,7 @@ begin
   end;
   Result := 0;
 end;
-function GameInitializationUtil__m_initGame_3__pOOO(this: Integer; p_abeClientInformation: Integer; p_canvas: Integer; p_gameInitializationInterfaceFactoryInterface: Integer): Integer;
+function GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this: Integer; p_abeClientInformation: Integer; p_canvas: Integer; p_gameInitializationInterfaceFactoryInterface: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_canvas: Integer;
@@ -174,7 +174,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_init_3__hOUI(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)));
+    jm_init_3__hOUI__xAbeClientInformationInterface_CommandListener_int(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)));
     if (jexc <> 0) then
     begin
       Result := 0;

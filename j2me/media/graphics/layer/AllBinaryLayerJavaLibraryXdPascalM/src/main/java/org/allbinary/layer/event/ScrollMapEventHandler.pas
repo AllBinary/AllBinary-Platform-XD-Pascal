@@ -67,7 +67,7 @@ begin
   Result := ScrollMapEventHandler__sget_SINGLETON();
   Exit;
 end;
-function ScrollMapEventHandler__m_process_2__pOO(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
+function ScrollMapEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventObject: Integer;
   l_eventListenerInterface: Integer;

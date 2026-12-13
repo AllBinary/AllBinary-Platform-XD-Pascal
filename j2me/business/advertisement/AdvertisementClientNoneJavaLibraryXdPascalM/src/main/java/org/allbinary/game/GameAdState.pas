@@ -54,7 +54,7 @@ begin
   end;
   Result := this;
 end;
-function GameAdState__m_onVirtualKeyboardEvent_1__pO(this: Integer; p_virtualKeyboardEvent: Integer): Integer;
+function GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(this: Integer; p_virtualKeyboardEvent: Integer): Integer;
 var
   l_virtualKeyboardEvent: Integer;
 begin
@@ -62,7 +62,7 @@ begin
   l_virtualKeyboardEvent := p_virtualKeyboardEvent;
   Result := 0;
 end;
-function GameAdState__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function GameAdState__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin

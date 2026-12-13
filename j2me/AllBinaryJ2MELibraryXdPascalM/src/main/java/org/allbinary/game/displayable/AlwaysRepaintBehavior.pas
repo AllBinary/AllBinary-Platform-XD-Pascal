@@ -73,7 +73,7 @@ begin
   Result := AlwaysRepaintBehavior__sget_instanceC();
   Exit;
 end;
-function AlwaysRepaintBehavior__m_repaint_1__pO(this: Integer; p_canvas: Integer): Integer;
+function AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas(this: Integer; p_canvas: Integer): Integer;
 var
   l_canvas: Integer;
   l_features: Integer;
@@ -120,7 +120,7 @@ begin
   end;
   Result := 0;
 end;
-function AlwaysRepaintBehavior__m_onChangeRepaint_1__pO(this: Integer; p_canvas: Integer): Integer;
+function AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas(this: Integer; p_canvas: Integer): Integer;
 var
   l_canvas: Integer;
 begin

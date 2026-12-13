@@ -328,7 +328,7 @@ begin
   end;
   Result := this;
 end;
-function StartCanvas__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function StartCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -342,7 +342,7 @@ begin
   end;
   Result := 0;
 end;
-function StartCanvas__m_onDisplayChangeEvent_1__pO(this: Integer; p_displayChangeEvent: Integer): Integer;
+function StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: Integer; p_displayChangeEvent: Integer): Integer;
 var
   l_displayChangeEvent: Integer;
   l_scrollSelectionForm: Integer;
@@ -542,13 +542,13 @@ begin
   end;
   Result := 0;
 end;
-function StartCanvas__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function StartCanvas__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
   l_commandArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N100582: Boolean;
+  jfirst_N105469: Boolean;
 begin
   Result := 0;
   l_cmdListener := p_cmdListener;
@@ -566,14 +566,14 @@ begin
   end;
   l_size := jr_alen(l_commandArray);
   l_index := 0;
-  jfirst_N100582 := True;
+  jfirst_N105469 := True;
   while True do
   begin
-    if (not jfirst_N100582) then
+    if (not jfirst_N105469) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N100582 := False;
+    jfirst_N105469 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -611,7 +611,7 @@ end;
 function StartCanvas__m_mediaInit_0(this: Integer): Integer;
 begin
   Result := 0;
-  AllBinaryMediaManager__s_init_1__hU(EarlySoundsFactory__s_getInstance_0());
+  AllBinaryMediaManager__s_init_1__hU__xEarlySoundsFactory(EarlySoundsFactory__s_getInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -619,7 +619,7 @@ begin
   end;
   Result := 0;
 end;
-function StartCanvas__m_itemStateChanged_1__pO(this: Integer; p_item: Integer): Integer;
+function StartCanvas__m_itemStateChanged_1__pO__xLcduiItem(this: Integer; p_item: Integer): Integer;
 var
   l_item: Integer;
 begin
@@ -962,7 +962,7 @@ begin
   Result := 0;
   Exit;
 end;
-function StartCanvas__m_setLoadStateHashtable_1__pO(this: Integer; p_hashtable: Integer): Integer;
+function StartCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(this: Integer; p_hashtable: Integer): Integer;
 var
   l_hashtable: Integer;
 begin
@@ -1008,7 +1008,7 @@ begin
   l_isNotUsed := p_isNotUsed;
   Result := 0;
 end;
-function StartCanvas__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function StartCanvas__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -1052,7 +1052,7 @@ begin
   end;
   Result := 0;
 end;
-function StartCanvas__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function StartCanvas__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -1596,7 +1596,7 @@ begin
   end;
   Result := 0;
 end;
-function StartCanvas__m_setGameState_1__pO(this: Integer; p_gameState: Integer): Integer;
+function StartCanvas__m_setGameState_1__pO__xGameState(this: Integer; p_gameState: Integer): Integer;
 var
   l_gameState: Integer;
 begin
@@ -1643,7 +1643,7 @@ begin
   Result := StartCanvas__uget_realHighScoresPaintable(this);
   Exit;
 end;
-function StartCanvas__m_setSpecialAnimationInterface_1__pO(this: Integer; p_specialAnimationInterface: Integer): Integer;
+function StartCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation(this: Integer; p_specialAnimationInterface: Integer): Integer;
 var
   l_specialAnimationInterface: Integer;
 begin
@@ -1664,7 +1664,7 @@ begin
   Result := StartCanvas__uget_specialAnimationInterface(this);
   Exit;
 end;
-function StartCanvas__m_setPaintableInterface_1__pO(this: Integer; p_paintableInterface: Integer): Integer;
+function StartCanvas__m_setPaintableInterface_1__pO__xPaintableInterface(this: Integer; p_paintableInterface: Integer): Integer;
 var
   l_paintableInterface: Integer;
 begin
@@ -1679,7 +1679,7 @@ begin
   Result := StartCanvas__uget_paintableInterface(this);
   Exit;
 end;
-function StartCanvas__m_setDefaultPaintableInterface_1__pO(this: Integer; p_defaultPaintableInterface: Integer): Integer;
+function StartCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable(this: Integer; p_defaultPaintableInterface: Integer): Integer;
 var
   l_defaultPaintableInterface: Integer;
 begin
@@ -1700,7 +1700,7 @@ begin
   Result := StartCanvas__uget_highScoresFactoryInterface(this);
   Exit;
 end;
-function StartCanvas__m_setMenuInputProcessor_1__pO(this: Integer; p_menuInputProcessor: Integer): Integer;
+function StartCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this: Integer; p_menuInputProcessor: Integer): Integer;
 var
   l_menuInputProcessor: Integer;
 begin
@@ -1721,7 +1721,7 @@ begin
   Result := StartCanvas__uget_menuForm(this);
   Exit;
 end;
-function StartCanvas__m_setMenuForm_1__pO(this: Integer; p_menuForm: Integer): Integer;
+function StartCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(this: Integer; p_menuForm: Integer): Integer;
 var
   l_menuForm: Integer;
 begin
@@ -1742,7 +1742,7 @@ begin
   Result := StartCanvas__uget_overlayPaintable(this);
   Exit;
 end;
-function StartCanvas__m_setBasicGameDemoPaintable_1__pO(this: Integer; p_basicGameDemoPaintable: Integer): Integer;
+function StartCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable(this: Integer; p_basicGameDemoPaintable: Integer): Integer;
 var
   l_basicGameDemoPaintable: Integer;
 begin

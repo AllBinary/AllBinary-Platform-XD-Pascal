@@ -73,7 +73,7 @@ begin
   Result := AnimationFactoryImageScaleUtil__sget_instance();
   Exit;
 end;
-function AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this: Integer; p_image: Integer; p_width: Integer; p_height: Integer; p_scaleWidth: Integer; p_scaleHeight: Integer): Integer;
+function AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(this: Integer; p_image: Integer; p_width: Integer; p_height: Integer; p_scaleWidth: Integer; p_scaleHeight: Integer): Integer;
 var
   l_image: Integer;
   l_width: Integer;
@@ -120,7 +120,7 @@ begin
   Result := l_scaledImage;
   Exit;
 end;
-function AnimationFactoryImageScaleUtil__m_processAdjust_1__pO(this: Integer; p_baseImageAnimationFactory: Integer): Integer;
+function AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory(this: Integer; p_baseImageAnimationFactory: Integer): Integer;
 var
   l_baseImageAnimationFactory: Integer;
   l_scaleProperties: Integer;

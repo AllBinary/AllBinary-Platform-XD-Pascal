@@ -92,7 +92,7 @@ begin
   end;
   Result := this;
 end;
-function VectorExplosionGenerator__m_createList_3__pOIO(this: Integer; p_list: Integer; p_howMuch: Integer; p_type: Integer): Integer;
+function VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType(this: Integer; p_list: Integer; p_howMuch: Integer; p_type: Integer): Integer;
 var
   l_list: Integer;
   l_howMuch: Integer;
@@ -101,7 +101,7 @@ var
   l_size: Integer;
   l_points: Integer;
   l_index: Integer;
-  jfirst_N67412: Boolean;
+  jfirst_N67128: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -121,14 +121,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67412 := True;
+  jfirst_N67128 := True;
   while True do
   begin
-    if (not jfirst_N67412) then
+    if (not jfirst_N67128) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67412 := False;
+    jfirst_N67128 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -154,10 +154,10 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_createListFromPoints_4__hOAIO(this, l_list, l_points, l_howMuch, l_type);
+  Result := jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, l_list, l_points, l_howMuch, l_type);
   Exit;
 end;
-function VectorExplosionGenerator__m_getInstance_3__pAIO(this: Integer; p_points: Integer; p_howMuch: Integer; p_type: Integer): Integer;
+function VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType(this: Integer; p_points: Integer; p_howMuch: Integer; p_type: Integer): Integer;
 var
   l_points: Integer;
   l_howMuch: Integer;
@@ -170,7 +170,7 @@ begin
   l_points := p_points;
   l_howMuch := p_howMuch;
   l_type := p_type;
-  l_pointsBasicArrayList := jm_getInstanceStartFrame_4__hAIOZ(this, l_points, l_howMuch, l_type, 1);
+  l_pointsBasicArrayList := jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean(this, l_points, l_howMuch, l_type, 1);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -191,7 +191,7 @@ begin
   Result := l_newPoints;
   Exit;
 end;
-function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this: Integer; p_points: Integer; p_howMuch: Integer; p_type: Integer; p_startFrame: Integer): Integer;
+function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean(this: Integer; p_points: Integer; p_howMuch: Integer; p_type: Integer; p_startFrame: Integer): Integer;
 var
   l_points: Integer;
   l_howMuch: Integer;
@@ -215,7 +215,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA(this, l_points));
+    jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA__xintAA(this, l_points));
     if (jexc <> 0) then
     begin
       Break;
@@ -230,7 +230,7 @@ begin
       begin
         Break;
       end;
-      l_pointBasicArrayList := jm_createListFromPoints_4__hOAIO(this, l_tempBasicArrayList, l_points, l_howMuch, l_type);
+      l_pointBasicArrayList := jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, l_tempBasicArrayList, l_points, l_howMuch, l_type);
       if (jexc <> 0) then
       begin
         Break;
@@ -275,7 +275,7 @@ begin
   end;
   Result := 0;
 end;
-function VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this: Integer; p_tempBasicArrayList: Integer; p_points: Integer; p_howMuch: Integer; p_type: Integer): Integer;
+function VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this: Integer; p_tempBasicArrayList: Integer; p_points: Integer; p_howMuch: Integer; p_type: Integer): Integer;
 var
   l_tempBasicArrayList: Integer;
   l_points: Integer;
@@ -286,7 +286,7 @@ var
   l_sectionBasicArrayList: Integer;
   l_size: Integer;
   l_index2: Integer;
-  jfirst_N69374: Boolean;
+  jfirst_N69090: Boolean;
 begin
   Result := 0;
   l_tempBasicArrayList := p_tempBasicArrayList;
@@ -344,14 +344,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N69374 := True;
+    jfirst_N69090 := True;
     while True do
     begin
-      if (not jfirst_N69374) then
+      if (not jfirst_N69090) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N69374 := False;
+      jfirst_N69090 := False;
       if (not (l_index2 < l_size)) then
       begin
         Break;
@@ -388,13 +388,13 @@ begin
   Result := l_pointBasicArrayList;
   Exit;
 end;
-function VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA(this: Integer; p_points: Integer): Integer;
+function VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA(this: Integer; p_points: Integer): Integer;
 var
   l_points: Integer;
   l_firstPointBasicArrayList: Integer;
   l_pointFactory: Integer;
   l_index: Integer;
-  jfirst_N70022: Boolean;
+  jfirst_N69738: Boolean;
 begin
   Result := 0;
   l_points := p_points;
@@ -420,19 +420,19 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70022 := True;
+  jfirst_N69738 := True;
   while True do
   begin
-    if (not jfirst_N70022) then
+    if (not jfirst_N69738) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70022 := False;
+    jfirst_N69738 := False;
     if (not (l_index < jr_alen(l_points))) then
     begin
       Break;
     end;
-    jm_add_1__hU(l_firstPointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
+    jm_add_1__hU__xGPoint(l_firstPointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
     if (jexc <> 0) then
     begin
       Break;

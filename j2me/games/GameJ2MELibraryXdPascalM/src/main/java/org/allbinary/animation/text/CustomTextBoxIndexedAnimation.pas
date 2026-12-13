@@ -68,7 +68,7 @@ begin
   end;
   Result := this;
 end;
-function CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -82,7 +82,7 @@ begin
   end;
   Result := 0;
 end;
-function CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -96,7 +96,7 @@ begin
   end;
   Result := 0;
 end;
-function CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO(this: Integer; p_text: Integer; p_textChangeListener: Integer): Integer;
+function CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this: Integer; p_text: Integer; p_textChangeListener: Integer): Integer;
 var
   l_text: Integer;
   l_textChangeListener: Integer;
@@ -113,7 +113,7 @@ begin
   CustomTextBoxIndexedAnimation__uset_textChangeListener(this, l_textChangeListener);
   Result := 0;
 end;
-function CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -189,7 +189,7 @@ begin
   Result := jm_getFontHeight_0(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)));
   Exit;
 end;
-function CustomTextBoxIndexedAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -207,7 +207,7 @@ begin
   end;
   Result := 0;
 end;
-function CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;

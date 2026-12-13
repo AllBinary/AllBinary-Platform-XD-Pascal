@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function OpenGLBitmap__m_getPixels_7__pAIIIIII(this: Integer; p_pixels: Integer; p_offset: Integer; p_stride: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer): Integer;
+function OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this: Integer; p_pixels: Integer; p_offset: Integer; p_stride: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_pixels: Integer;
   l_offset: Integer;
@@ -70,7 +70,7 @@ begin
   l_height := p_height;
   Result := 0;
 end;
-function OpenGLBitmap__m_setPixels_7__pAIIIIII(this: Integer; p_pixels: Integer; p_offset: Integer; p_stride: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer): Integer;
+function OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this: Integer; p_pixels: Integer; p_offset: Integer; p_stride: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_pixels: Integer;
   l_offset: Integer;

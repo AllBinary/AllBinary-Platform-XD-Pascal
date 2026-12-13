@@ -64,7 +64,7 @@ begin
   Result := LayerManagerEvent__uget_layerInterface(this);
   Exit;
 end;
-function LayerManagerEvent__m_setLayerInterface_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin

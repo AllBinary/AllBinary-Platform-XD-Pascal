@@ -43,7 +43,7 @@ begin
   end;
   BasicGameDemoPaintable__initFields(this);
   BasicGameDemoPaintable__uset_mainDemoStatePaintable(this, l_mainDemoStatePaintable);
-  jm_setCurrentStatePaintable_1__hU(this, NullPaintable__s_getInstance_0());
+  jm_setCurrentStatePaintable_1__hU__xPaintable(this, NullPaintable__s_getInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -103,7 +103,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicGameDemoPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function BasicGameDemoPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -123,7 +123,7 @@ begin
   Result := BasicGameDemoPaintable__uget_helpPaintableInterface(this);
   Exit;
 end;
-function BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO(this: Integer; p_currentStatePaintable: Integer): Integer;
+function BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable(this: Integer; p_currentStatePaintable: Integer): Integer;
 var
   l_currentStatePaintable: Integer;
 begin

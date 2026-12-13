@@ -65,7 +65,7 @@ begin
   Result := ($FFFFFFFF);
   Exit;
 end;
-function NullReader__m_read_3__pAII(this: Integer; p_cbuf: Integer; p_off: Integer; p_len: Integer): Integer;
+function NullReader__m_read_3__pAII__xcharA_int_int(this: Integer; p_cbuf: Integer; p_off: Integer; p_len: Integer): Integer;
 var
   l_cbuf: Integer;
   l_off: Integer;

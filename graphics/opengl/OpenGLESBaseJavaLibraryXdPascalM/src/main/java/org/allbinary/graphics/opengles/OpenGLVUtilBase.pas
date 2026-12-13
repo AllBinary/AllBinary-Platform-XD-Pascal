@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function OpenGLVUtilBase__m_glTexEnvix_4__pOIII(this: Integer; p_gl: Integer; p_target: Integer; p_pname: Integer; p_param: Integer): Integer;
+function OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int(this: Integer; p_gl: Integer; p_target: Integer; p_pname: Integer; p_param: Integer): Integer;
 var
   l_gl: Integer;
   l_target: Integer;
@@ -58,7 +58,7 @@ begin
   l_param := p_param;
   Result := 0;
 end;
-function OpenGLVUtilBase__m_glTexParameterix_4__pOIII(this: Integer; p_gl: Integer; p_target: Integer; p_pname: Integer; p_param: Integer): Integer;
+function OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int(this: Integer; p_gl: Integer; p_target: Integer; p_pname: Integer; p_param: Integer): Integer;
 var
   l_gl: Integer;
   l_target: Integer;
@@ -72,7 +72,7 @@ begin
   l_param := p_param;
   Result := 0;
 end;
-function OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ(this: Integer; p_gl: Integer; p_textureId: Integer; p_target: Integer; p_generateMipMap: Integer): Integer;
+function OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean(this: Integer; p_gl: Integer; p_textureId: Integer; p_target: Integer; p_generateMipMap: Integer): Integer;
 var
   l_gl: Integer;
   l_textureId: Integer;

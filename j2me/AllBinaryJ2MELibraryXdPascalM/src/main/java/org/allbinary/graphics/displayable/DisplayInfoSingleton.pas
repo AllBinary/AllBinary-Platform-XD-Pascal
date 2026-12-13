@@ -237,7 +237,7 @@ function DisplayInfoSingleton__init_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N78942: Boolean;
+  jfirst_N74100: Boolean;
 begin
   Result := 0;
   Object__init_0(this);
@@ -249,14 +249,14 @@ begin
   DisplayInfoSingleton__initFields(this);
   l_size := jr_alen(DisplayInfoSingleton__uget_last(this));
   l_index := 0;
-  jfirst_N78942 := True;
+  jfirst_N74100 := True;
   while True do
   begin
-    if (not jfirst_N78942) then
+    if (not jfirst_N74100) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N78942 := False;
+    jfirst_N74100 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -735,7 +735,7 @@ begin
   end;
   Result := 0;
 end;
-function DisplayInfoSingleton__m_update_2__pOS(this: Integer; p_displayable: Integer; p_reason: Integer): Integer;
+function DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String(this: Integer; p_displayable: Integer; p_reason: Integer): Integer;
 var
   l_displayable: Integer;
   l_reason: Integer;
@@ -997,7 +997,7 @@ begin
   Result := jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
   Exit;
 end;
-function DisplayInfoSingleton__m_toStringAppend_1__pO(this: Integer; p_stringBuffer: Integer): Integer;
+function DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(this: Integer; p_stringBuffer: Integer): Integer;
 var
   l_stringBuffer: Integer;
   jt_0: Integer;
@@ -1164,7 +1164,7 @@ begin
   begin
     jt_0 := DisplayInfoSingleton__uget_LANDSCAPE(this);
   end;
-  jm_append_1(jt_1, jr_strOf(jt_0));
+  jm_append_1__hO(jt_1, jt_0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1267,7 +1267,7 @@ begin
   end;
   Result := 0;
 end;
-function DisplayInfoSingleton__m_setScalableListener_1__pO(this: Integer; p_scalableListener: Integer): Integer;
+function DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable(this: Integer; p_scalableListener: Integer): Integer;
 var
   l_scalableListener: Integer;
 begin

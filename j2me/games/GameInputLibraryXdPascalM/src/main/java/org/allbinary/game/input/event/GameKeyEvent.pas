@@ -108,7 +108,7 @@ begin
   end;
   Result := this;
 end;
-function GameKeyEvent__m_init_1__pO(this: Integer; p_anyType: Integer): Integer;
+function GameKeyEvent__m_init_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin

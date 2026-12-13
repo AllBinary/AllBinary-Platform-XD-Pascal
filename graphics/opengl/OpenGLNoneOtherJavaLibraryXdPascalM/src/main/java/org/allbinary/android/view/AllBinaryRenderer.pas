@@ -66,7 +66,7 @@ begin
   Result := AllBinaryRenderer__sget_instance();
   Exit;
 end;
-function AllBinaryRenderer__m_setRunnable_1__pO(this: Integer; p_runnable: Integer): Integer;
+function AllBinaryRenderer__m_setRunnable_1__pO__xRunnable(this: Integer; p_runnable: Integer): Integer;
 var
   l_runnable: Integer;
 begin

@@ -229,7 +229,7 @@ begin
   end;
   Result := 0;
 end;
-function NullGameCanvas__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function NullGameCanvas__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
 begin
@@ -257,7 +257,7 @@ begin
   l_isProgress := p_isProgress;
   Result := 0;
 end;
-function NullGameCanvas__m_draw_1__pO(this: Integer; p_graphics: Integer): Integer;
+function NullGameCanvas__m_draw_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

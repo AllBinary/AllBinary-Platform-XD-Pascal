@@ -74,7 +74,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function SpecialGameInput__m_fire_2__pOO(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_layerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -84,7 +84,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   Result := 0;
 end;
-function SpecialGameInput__m_special1_2__pOO(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_layerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -94,7 +94,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   Result := 0;
 end;
-function SpecialGameInput__m_special2_2__pOO(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_layerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -104,7 +104,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   Result := 0;
 end;
-function SpecialGameInput__m_special3_2__pOO(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_layerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -114,7 +114,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   Result := 0;
 end;
-function SpecialGameInput__m_special4_2__pOO(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_layerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -124,7 +124,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   Result := 0;
 end;
-function SpecialGameInput__m_special5_2__pOO(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_layerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -134,7 +134,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   Result := 0;
 end;
-function SpecialGameInput__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function SpecialGameInput__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -142,7 +142,7 @@ begin
   l_graphics := p_graphics;
   Result := 0;
 end;
-function SpecialGameInput__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function SpecialGameInput__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

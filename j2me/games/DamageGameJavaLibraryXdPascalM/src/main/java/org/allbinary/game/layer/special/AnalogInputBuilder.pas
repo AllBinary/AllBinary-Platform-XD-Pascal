@@ -66,7 +66,7 @@ begin
   Result := AnalogInputBuilder__sget_instance();
   Exit;
 end;
-function AnalogInputBuilder__m_disable_2__pAO(this: Integer; p_inputProcessorArray: Integer; p_collidableDestroyableDamageableLayer: Integer): Integer;
+function AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer(this: Integer; p_inputProcessorArray: Integer; p_collidableDestroyableDamageableLayer: Integer): Integer;
 var
   l_inputProcessorArray: Integer;
   l_collidableDestroyableDamageableLayer: Integer;
@@ -112,7 +112,7 @@ begin
   end;
   Result := 0;
 end;
-function AnalogInputBuilder__m_enable_2__pAO(this: Integer; p_inputProcessorArray: Integer; p_collidableDestroyableDamageableLayer: Integer): Integer;
+function AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer(this: Integer; p_inputProcessorArray: Integer; p_collidableDestroyableDamageableLayer: Integer): Integer;
 var
   l_inputProcessorArray: Integer;
   l_collidableDestroyableDamageableLayer: Integer;

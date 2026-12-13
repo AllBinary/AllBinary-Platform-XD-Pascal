@@ -51,7 +51,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function ARectangleFilledAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_unusedX: Integer; p_unusedY: Integer): Integer;
+function ARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_unusedX: Integer; p_unusedY: Integer): Integer;
 var
   l_graphics: Integer;
   l_unusedX: Integer;

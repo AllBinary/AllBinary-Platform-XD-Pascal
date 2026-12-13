@@ -74,7 +74,7 @@ var
 begin
   Result := 0;
   l_geographicMapCellPosition := p_geographicMapCellPosition;
-  l_layerInterface := jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+  l_layerInterface := jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -82,7 +82,7 @@ begin
   end;
   if (l_layerInterface = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()) then
   begin
-    l_layerInterface := jm_getLayerInterface_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+    l_layerInterface := jm_getLayerInterface_1__hO__xGeographicMapCellPosition(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
     if (jexc <> 0) then
     begin
       Result := 0;

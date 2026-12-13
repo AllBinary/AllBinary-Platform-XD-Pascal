@@ -66,7 +66,7 @@ begin
   Result := OpenGLThreadUtil__sget_instance();
   Exit;
 end;
-function OpenGLThreadUtil__m_set_1__pO(this: Integer; p_glSurfaceView: Integer): Integer;
+function OpenGLThreadUtil__m_set_1__pO__xAny(this: Integer; p_glSurfaceView: Integer): Integer;
 var
   l_glSurfaceView: Integer;
 begin

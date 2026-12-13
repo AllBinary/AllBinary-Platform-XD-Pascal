@@ -133,7 +133,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_fireEvent_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_layer), l_terrainEvent);
+      jm_fireEvent_1__hO__xTerrainEvent(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_layer), l_terrainEvent);
       if (jexc <> 0) then
       begin
         Result := 0;

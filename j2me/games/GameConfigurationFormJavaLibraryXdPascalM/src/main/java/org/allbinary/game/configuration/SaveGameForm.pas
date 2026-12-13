@@ -130,7 +130,7 @@ begin
   end;
   Result := this;
 end;
-function SaveGameForm__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function SaveGameForm__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
   l_gameCommandsFactory: Integer;

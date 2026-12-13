@@ -90,7 +90,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  BasicHud__m_paintString_2__hOS(this, l_graphics, PositionWidget__uget_positionString(this));
+  BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PositionWidget__uget_positionString(this));
   if (jexc <> 0) then
   begin
     Result := 0;

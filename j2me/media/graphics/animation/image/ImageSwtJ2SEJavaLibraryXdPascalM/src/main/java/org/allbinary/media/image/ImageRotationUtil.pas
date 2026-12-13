@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function ImageRotationUtil__m_rotateImage_3__pOOI(this: Integer; p_originalImage: Integer; p_image: Integer; p_totalAngle: Integer): Integer;
+function ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(this: Integer; p_originalImage: Integer; p_image: Integer; p_totalAngle: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -101,7 +101,7 @@ begin
   begin
     if (jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) then
     begin
-      l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+      l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -144,7 +144,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle);
+    jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -162,7 +162,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageRotationUtil__m_createRotatedImage_2__pOI(this: Integer; p_originalImage: Integer; p_rotationInDegrees: Integer): Integer;
+function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this: Integer; p_originalImage: Integer; p_rotationInDegrees: Integer): Integer;
 var
   l_originalImage: Integer;
   l_rotationInDegrees: Integer;

@@ -262,7 +262,7 @@ begin
   Result := jm_list_0(AbFile__uget_file(this));
   Exit;
 end;
-function AbFile__m_listWithFilter_1__pO(this: Integer; p_filter: Integer): Integer;
+function AbFile__m_listWithFilter_1__pO__xFilenameFilter(this: Integer; p_filter: Integer): Integer;
 var
   l_filter: Integer;
 begin
@@ -277,7 +277,7 @@ begin
   Result := jm_listFiles_0(AbFile__uget_file(this));
   Exit;
 end;
-function AbFile__m_listFilesFileNameFilter_1__pO(this: Integer; p_filter: Integer): Integer;
+function AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter(this: Integer; p_filter: Integer): Integer;
 var
   l_filter: Integer;
 begin
@@ -286,7 +286,7 @@ begin
   Result := jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter);
   Exit;
 end;
-function AbFile__m_listFilesFileFilter_1__pO(this: Integer; p_filter: Integer): Integer;
+function AbFile__m_listFilesFileFilter_1__pO__xFileFilter(this: Integer; p_filter: Integer): Integer;
 var
   l_filter: Integer;
 begin
@@ -307,13 +307,13 @@ begin
   Result := jm_mkdirs_0(AbFile__uget_file(this));
   Exit;
 end;
-function AbFile__m_renameTo_1__pO(this: Integer; p_dest: Integer): Integer;
+function AbFile__m_renameTo_1__pO__xAbFile(this: Integer; p_dest: Integer): Integer;
 var
   l_dest: Integer;
 begin
   Result := 0;
   l_dest := p_dest;
-  Result := jm_renameTo_1__hO(AbFile__uget_file(this), jm_getFile_0(l_dest));
+  Result := jm_renameTo_1__hO__xFile(AbFile__uget_file(this), jm_getFile_0(l_dest));
   Exit;
 end;
 function AbFile__m_setLastModified_1__pL(this: Integer; p_time: Integer): Integer;
@@ -415,7 +415,7 @@ begin
   Result := jm_getUsableSpace_0(AbFile__uget_file(this));
   Exit;
 end;
-function AbFile__m_compareTo_1__pO(this: Integer; p_pathname: Integer): Integer;
+function AbFile__m_compareTo_1__pO__xFile(this: Integer; p_pathname: Integer): Integer;
 var
   l_pathname: Integer;
 begin
@@ -424,7 +424,7 @@ begin
   Result := jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname);
   Exit;
 end;
-function AbFile__m_equals_1__pO(this: Integer; p_obj: Integer): Integer;
+function AbFile__m_equals_1__pO__xAny(this: Integer; p_obj: Integer): Integer;
 var
   l_obj: Integer;
 begin

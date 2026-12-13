@@ -125,7 +125,7 @@ begin
       begin
         Break;
       end;
-      jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer);
+      jm_setRtsLayer_1__hO__xRTSLayer(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer);
       if (jexc <> 0) then
       begin
         Break;
@@ -147,7 +147,7 @@ begin
     end;
     if (l_waypointLayer <> NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER()) then
     begin
-      jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer);
+      jm_setRtsLayer_1__hO__xPathFindingLayerInterface(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer);
       if (jexc <> 0) then
       begin
         Break;

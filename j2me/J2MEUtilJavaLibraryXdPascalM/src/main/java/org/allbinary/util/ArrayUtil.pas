@@ -73,7 +73,7 @@ begin
   Result := ArrayUtil__sget_instance();
   Exit;
 end;
-function ArrayUtil__m_copyOf_2__pAI(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
+function ArrayUtil__m_copyOf_2__pAI__xAnyA_int(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
 var
   l_original: Integer;
   l_newLength: Integer;
@@ -81,10 +81,10 @@ begin
   Result := 0;
   l_original := p_original;
   l_newLength := p_newLength;
-  Result := jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classNameOf(l_original));
+  Result := jm_copyOfType_3__hAIU(this, l_original, l_newLength, Object__m_getClass_0(l_original));
   Exit;
 end;
-function ArrayUtil__m_copyOfType_3__pAIO(this: Integer; p_original: Integer; p_newLength: Integer; p_newType: Integer): Integer;
+function ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class(this: Integer; p_original: Integer; p_newLength: Integer; p_newType: Integer): Integer;
 var
   l_original: Integer;
   l_newLength: Integer;
@@ -110,7 +110,7 @@ begin
   Result := l_copy;
   Exit;
 end;
-function ArrayUtil__m_copyOfbyte_2__pAI(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
+function ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
 var
   l_original: Integer;
   l_newLength: Integer;
@@ -134,7 +134,7 @@ begin
   Result := l_copy;
   Exit;
 end;
-function ArrayUtil__m_copyOfshort_2__pAI(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
+function ArrayUtil__m_copyOfshort_2__pAI__xshortA_int(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
 var
   l_original: Integer;
   l_newLength: Integer;
@@ -158,7 +158,7 @@ begin
   Result := l_copy;
   Exit;
 end;
-function ArrayUtil__m_copyOfint_2__pAI(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
+function ArrayUtil__m_copyOfint_2__pAI__xintA_int(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
 var
   l_original: Integer;
   l_newLength: Integer;
@@ -182,7 +182,7 @@ begin
   Result := l_copy;
   Exit;
 end;
-function ArrayUtil__m_copyOflong_2__pAI(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
+function ArrayUtil__m_copyOflong_2__pAI__xlongA_int(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
 var
   l_original: Integer;
   l_newLength: Integer;
@@ -206,7 +206,7 @@ begin
   Result := l_copy;
   Exit;
 end;
-function ArrayUtil__m_copyOfchar_2__pAI(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
+function ArrayUtil__m_copyOfchar_2__pAI__xcharA_int(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
 var
   l_original: Integer;
   l_newLength: Integer;
@@ -230,7 +230,7 @@ begin
   Result := l_copy;
   Exit;
 end;
-function ArrayUtil__m_copyOffloat_2__pAI(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
+function ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
 var
   l_original: Integer;
   l_newLength: Integer;
@@ -254,7 +254,7 @@ begin
   Result := l_copy;
   Exit;
 end;
-function ArrayUtil__m_copyOfdouble_2__pAI(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
+function ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
 var
   l_original: Integer;
   l_newLength: Integer;
@@ -278,7 +278,7 @@ begin
   Result := l_copy;
   Exit;
 end;
-function ArrayUtil__m_copyOfboolean_2__pAI(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
+function ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int(this: Integer; p_original: Integer; p_newLength: Integer): Integer;
 var
   l_original: Integer;
   l_newLength: Integer;
@@ -302,14 +302,14 @@ begin
   Result := l_copy;
   Exit;
 end;
-function ArrayUtil__m_reverse_1__pA(this: Integer; p_intArray: Integer): Integer;
+function ArrayUtil__m_reverse_1__pA__xintA(this: Integer; p_intArray: Integer): Integer;
 var
   l_intArray: Integer;
   l_length: Integer;
   l_temp: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70021: Boolean;
+  jfirst_N70715: Boolean;
 begin
   Result := 0;
   l_intArray := p_intArray;
@@ -317,14 +317,14 @@ begin
   l_temp := 0;
   l_size := jidiv(l_length, 2);
   l_index := 0;
-  jfirst_N70021 := True;
+  jfirst_N70715 := True;
   while True do
   begin
-    if (not jfirst_N70021) then
+    if (not jfirst_N70715) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70021 := False;
+    jfirst_N70715 := False;
     if (not (l_index <= l_size)) then
     begin
       Break;
@@ -352,7 +352,7 @@ begin
   end;
   Result := 0;
 end;
-function ArrayUtil__m_flip_3__pAII(this: Integer; p_intArray: Integer; p_width: Integer; p_height: Integer): Integer;
+function ArrayUtil__m_flip_3__pAII__xintA_int_int(this: Integer; p_intArray: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_intArray: Integer;
   l_width: Integer;
@@ -362,9 +362,9 @@ var
   l_index: Integer;
   l_rowIndex: Integer;
   l_y: Integer;
-  jfirst_N70424: Boolean;
+  jfirst_N71118: Boolean;
   l_x: Integer;
-  jfirst_N70432: Boolean;
+  jfirst_N71126: Boolean;
 begin
   Result := 0;
   l_intArray := p_intArray;
@@ -375,27 +375,27 @@ begin
   l_index := 0;
   l_rowIndex := 0;
   l_y := 0;
-  jfirst_N70424 := True;
+  jfirst_N71118 := True;
   while True do
   begin
-    if (not jfirst_N70424) then
+    if (not jfirst_N71118) then
     begin
       l_y := (l_y + 1);
     end;
-    jfirst_N70424 := False;
+    jfirst_N71118 := False;
     if (not (l_y <= jidiv(l_length, 2))) then
     begin
       Break;
     end;
     l_x := 0;
-    jfirst_N70432 := True;
+    jfirst_N71126 := True;
     while True do
     begin
-      if (not jfirst_N70432) then
+      if (not jfirst_N71126) then
       begin
         l_x := (l_x + 1);
       end;
-      jfirst_N70432 := False;
+      jfirst_N71126 := False;
       if (not (l_x < l_width)) then
       begin
         Break;
@@ -430,7 +430,7 @@ begin
   end;
   Result := 0;
 end;
-function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: Integer; p_twoDimensionalIntArray: Integer): Integer;
+function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(this: Integer; p_twoDimensionalIntArray: Integer): Integer;
 var
   l_twoDimensionalIntArray: Integer;
   l_stringBuffer: Integer;
@@ -438,9 +438,9 @@ var
   l_endIndex: Integer;
   l_endIndex2: Integer;
   l_index: Integer;
-  jfirst_N71144: Boolean;
+  jfirst_N71838: Boolean;
   l_index2: Integer;
-  jfirst_N71191: Boolean;
+  jfirst_N71885: Boolean;
 begin
   Result := 0;
   l_twoDimensionalIntArray := p_twoDimensionalIntArray;
@@ -464,14 +464,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71144 := True;
+  jfirst_N71838 := True;
   while True do
   begin
-    if (not jfirst_N71144) then
+    if (not jfirst_N71838) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71144 := False;
+    jfirst_N71838 := False;
     if (not (l_index < l_endIndex)) then
     begin
       Break;
@@ -482,14 +482,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N71191 := True;
+    jfirst_N71885 := True;
     while True do
     begin
-      if (not jfirst_N71191) then
+      if (not jfirst_N71885) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N71191 := False;
+      jfirst_N71885 := False;
       if (not (l_index2 < l_endIndex2)) then
       begin
         Break;
@@ -528,13 +528,13 @@ begin
   Result := jm_toString_0(l_stringBuffer);
   Exit;
 end;
-function ArrayUtil__m_toStringFromObjectArray_1__pA(this: Integer; p_objectArray: Integer): Integer;
+function ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(this: Integer; p_objectArray: Integer): Integer;
 var
   l_objectArray: Integer;
   l_stringBuffer: Integer;
   l_commonSeps: Integer;
   l_index: Integer;
-  jfirst_N71693: Boolean;
+  jfirst_N72387: Boolean;
 begin
   Result := 0;
   l_objectArray := p_objectArray;
@@ -551,14 +551,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71693 := True;
+  jfirst_N72387 := True;
   while True do
   begin
-    if (not jfirst_N71693) then
+    if (not jfirst_N72387) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71693 := False;
+    jfirst_N72387 := False;
     if (not (l_index < jr_alen(l_objectArray))) then
     begin
       Break;
@@ -582,13 +582,13 @@ begin
   Result := jm_toString_0(l_stringBuffer);
   Exit;
 end;
-function ArrayUtil__m_toStringFromByteArray_1__pA(this: Integer; p_byteArray: Integer): Integer;
+function ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(this: Integer; p_byteArray: Integer): Integer;
 var
   l_byteArray: Integer;
   l_stringBuffer: Integer;
   l_commonSeps: Integer;
   l_index: Integer;
-  jfirst_N72073: Boolean;
+  jfirst_N72767: Boolean;
 begin
   Result := 0;
   l_byteArray := p_byteArray;
@@ -605,14 +605,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72073 := True;
+  jfirst_N72767 := True;
   while True do
   begin
-    if (not jfirst_N72073) then
+    if (not jfirst_N72767) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72073 := False;
+    jfirst_N72767 := False;
     if (not (l_index < jr_alen(l_byteArray))) then
     begin
       Break;

@@ -62,7 +62,7 @@ begin
   end;
   Result := this;
 end;
-function ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
   l_e: Integer;
@@ -109,7 +109,7 @@ begin
   end;
   Result := 0;
 end;
-function ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
   l_e: Integer;
@@ -156,7 +156,7 @@ begin
   end;
   Result := 0;
 end;
-function ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
   l_e: Integer;
@@ -203,7 +203,7 @@ begin
   end;
   Result := 0;
 end;
-function ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(this: Integer; p_motionGestureEvent: Integer): Integer;
+function ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_motionGestureEvent: Integer): Integer;
 var
   l_motionGestureEvent: Integer;
   l_e: Integer;

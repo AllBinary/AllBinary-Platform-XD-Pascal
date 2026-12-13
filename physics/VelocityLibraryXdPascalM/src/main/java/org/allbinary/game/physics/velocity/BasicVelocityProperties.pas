@@ -123,7 +123,7 @@ begin
   Result := BasicVelocityProperties__uget_velocityZBasicDecimal(this);
   Exit;
 end;
-function BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO(this: Integer; p_magnitudeBasicDecimal: Integer; p_direction: Integer; p_otherDirection: Integer): Integer;
+function BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(this: Integer; p_magnitudeBasicDecimal: Integer; p_direction: Integer; p_otherDirection: Integer): Integer;
 var
   l_magnitudeBasicDecimal: Integer;
   l_direction: Integer;
@@ -155,7 +155,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(this: Integer; p_magnitude: Integer; p_direction: Integer; p_otherDirection: Integer): Integer;
+function BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction(this: Integer; p_magnitude: Integer; p_direction: Integer; p_otherDirection: Integer): Integer;
 var
   l_magnitude: Integer;
   l_direction: Integer;
@@ -187,7 +187,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO(this: Integer; p_magnitudeBasicDecimal: Integer; p_direction: Integer; p_otherDirection: Integer): Integer;
+function BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(this: Integer; p_magnitudeBasicDecimal: Integer; p_direction: Integer; p_otherDirection: Integer): Integer;
 var
   l_magnitudeBasicDecimal: Integer;
   l_direction: Integer;
@@ -219,7 +219,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(this: Integer; p_magnitude: Integer; p_direction: Integer; p_otherDirection: Integer): Integer;
+function BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction(this: Integer; p_magnitude: Integer; p_direction: Integer; p_otherDirection: Integer): Integer;
 var
   l_magnitude: Integer;
   l_direction: Integer;
@@ -251,7 +251,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(this: Integer; p_magnitudeBasicDecimal: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
+function BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(this: Integer; p_magnitudeBasicDecimal: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
 var
   l_magnitudeBasicDecimal: Integer;
   l_angle: Integer;
@@ -276,7 +276,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(this: Integer; p_magnitudeBasicDecimal: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
+function BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(this: Integer; p_magnitudeBasicDecimal: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
 var
   l_magnitudeBasicDecimal: Integer;
   l_angle: Integer;
@@ -301,7 +301,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicVelocityProperties__m_setVelocity_3__pLOO(this: Integer; p_magnitude: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
+function BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle(this: Integer; p_magnitude: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
 var
   l_magnitude: Integer;
   l_angle: Integer;
@@ -319,7 +319,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicVelocityProperties__m_addVelocity_3__pLOO(this: Integer; p_magnitude: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
+function BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle(this: Integer; p_magnitude: Integer; p_angle: Integer; p_otherAngle: Integer): Integer;
 var
   l_magnitude: Integer;
   l_angle: Integer;

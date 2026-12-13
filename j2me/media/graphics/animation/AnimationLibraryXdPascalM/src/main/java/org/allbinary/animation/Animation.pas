@@ -78,7 +78,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function Animation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function Animation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -96,7 +96,7 @@ begin
   end;
   Result := 0;
 end;
-function Animation__m_paintThreedXYZ_4__pOIII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -122,7 +122,7 @@ begin
   Result := Animation__uget_basicColor(this);
   Exit;
 end;
-function Animation__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function Animation__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -137,7 +137,7 @@ begin
   end;
   Result := 0;
 end;
-function Animation__m_setBackgroundBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -151,7 +151,7 @@ begin
   Result := Animation__uget_changeBasicColorP(this);
   Exit;
 end;
-function Animation__m_changeBasicColor_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function Animation__m_changeBasicColor_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -198,7 +198,7 @@ begin
   l_maxScaleY := p_maxScaleY;
   Result := 0;
 end;
-function Animation__m_set_1__pO(this: Integer; p_gl: Integer): Integer;
+function Animation__m_set_1__pO__xGL(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin

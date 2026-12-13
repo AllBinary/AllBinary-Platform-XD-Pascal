@@ -61,7 +61,7 @@ var
 begin
   Result := 0;
   l_rtsLayer := p_rtsLayer;
-  RTSLayerCompositePaintable__m_update_1__hO(this, l_rtsLayer);
+  RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer(this, l_rtsLayer);
   if (jexc <> 0) then
   begin
     Result := 0;

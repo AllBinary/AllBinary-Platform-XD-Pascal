@@ -101,7 +101,7 @@ begin
             Result := 0;
             Exit;
           end;
-          jm_setHighScoresPaintable_1__hU(EndGameProcessor__uget_gameCanvas(this), jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)));
+          jm_setHighScoresPaintable_1__hU__xHighScoresPaintable(EndGameProcessor__uget_gameCanvas(this), jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)));
           if (jexc <> 0) then
           begin
             Result := 0;
@@ -117,7 +117,7 @@ begin
           Result := 0;
           Exit;
         end;
-        jm_setHighScoresPaintable_1__hU(EndGameProcessor__uget_gameCanvas(this), NullPaintable__s_getInstance_0());
+        jm_setHighScoresPaintable_1__hU__xPaintable(EndGameProcessor__uget_gameCanvas(this), NullPaintable__s_getInstance_0());
         if (jexc <> 0) then
         begin
           Result := 0;

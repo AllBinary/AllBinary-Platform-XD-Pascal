@@ -74,7 +74,7 @@ var
   l_preResourceImageUtil: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71876: Boolean;
+  jfirst_N70260: Boolean;
 begin
   Result := 0;
   l_features := Features__s_getInstance_0();
@@ -105,14 +105,14 @@ begin
     end;
     l_size := jr_alen(l_imageArray);
     l_index := 0;
-    jfirst_N71876 := True;
+    jfirst_N70260 := True;
     while True do
     begin
-      if (not jfirst_N71876) then
+      if (not jfirst_N70260) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71876 := False;
+      jfirst_N70260 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -128,7 +128,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_init_1__hA(l_choiceGroupFactory, l_imageArray);
+    jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -137,7 +137,7 @@ begin
   end;
   Result := 0;
 end;
-function ChoiceGroupImageUtil__m_update_1__pO(this: Integer; p_gl: Integer): Integer;
+function ChoiceGroupImageUtil__m_update_1__pO__xGL(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
   l_features: Integer;
@@ -146,7 +146,7 @@ var
   l_preResourceImageUtil: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72379: Boolean;
+  jfirst_N70763: Boolean;
 begin
   Result := 0;
   l_gl := p_gl;
@@ -178,14 +178,14 @@ begin
     end;
     l_size := jr_alen(l_imageArray);
     l_index := 0;
-    jfirst_N72379 := True;
+    jfirst_N70763 := True;
     while True do
     begin
-      if (not jfirst_N72379) then
+      if (not jfirst_N70763) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N72379 := False;
+      jfirst_N70763 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -202,7 +202,7 @@ begin
       Exit;
     end;
   end;
-  jm_init_1__hA(l_choiceGroupFactory, l_imageArray);
+  jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -210,7 +210,7 @@ begin
   end;
   Result := 0;
 end;
-function ChoiceGroupImageUtil__m_update_1__pO(this: Integer; p_graphics: Integer): Integer;
+function ChoiceGroupImageUtil__m_update_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_features: Integer;
@@ -219,7 +219,7 @@ var
   l_preResourceImageUtil: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72885: Boolean;
+  jfirst_N71269: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -251,14 +251,14 @@ begin
     end;
     l_size := jr_alen(l_imageArray);
     l_index := 0;
-    jfirst_N72885 := True;
+    jfirst_N71269 := True;
     while True do
     begin
-      if (not jfirst_N72885) then
+      if (not jfirst_N71269) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N72885 := False;
+      jfirst_N71269 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -275,7 +275,7 @@ begin
       Exit;
     end;
   end;
-  jm_init_1__hA(l_choiceGroupFactory, l_imageArray);
+  jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray);
   if (jexc <> 0) then
   begin
     Result := 0;

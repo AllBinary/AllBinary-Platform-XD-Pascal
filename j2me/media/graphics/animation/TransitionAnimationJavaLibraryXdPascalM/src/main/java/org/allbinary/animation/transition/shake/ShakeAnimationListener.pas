@@ -59,7 +59,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function ShakeAnimationListener__m_onShakeEvent_1__pO(this: Integer; p_shakeEvent: Integer): Integer;
+function ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent(this: Integer; p_shakeEvent: Integer): Integer;
 var
   l_shakeEvent: Integer;
 begin

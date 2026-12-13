@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function LayerManagerLoggingBase__m_append_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin
@@ -52,7 +52,7 @@ begin
   l_layerInterface := p_layerInterface;
   Result := 0;
 end;
-function LayerManagerLoggingBase__m_appendAt_2__pOI(this: Integer; p_layerInterface: Integer; p_index: Integer): Integer;
+function LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int(this: Integer; p_layerInterface: Integer; p_index: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_index: Integer;
@@ -62,7 +62,7 @@ begin
   l_index := p_index;
   Result := 0;
 end;
-function LayerManagerLoggingBase__m_remove_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin
@@ -70,7 +70,7 @@ begin
   l_layerInterface := p_layerInterface;
   Result := 0;
 end;
-function LayerManagerLoggingBase__m_removeResult_3__pOOZ(this: Integer; p_layerManager: Integer; p_layerInterface: Integer; p_result: Integer): Integer;
+function LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean(this: Integer; p_layerManager: Integer; p_layerInterface: Integer; p_result: Integer): Integer;
 var
   l_layerManager: Integer;
   l_layerInterface: Integer;

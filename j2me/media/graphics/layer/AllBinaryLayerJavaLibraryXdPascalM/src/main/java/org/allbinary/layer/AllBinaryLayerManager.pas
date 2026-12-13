@@ -76,7 +76,7 @@ begin
   Result := AllBinaryLayerManager__uget_basicLayerProcessorArray(this);
   Exit;
 end;
-function AllBinaryLayerManager__m_setLayerProcessorArray_1__pA(this: Integer; p_layerProcessorArray: Integer): Integer;
+function AllBinaryLayerManager__m_setLayerProcessorArray_1__pA__xLayerProcessorA(this: Integer; p_layerProcessorArray: Integer): Integer;
 var
   l_layerProcessorArray: Integer;
 begin
@@ -89,20 +89,20 @@ function AllBinaryLayerManager__m_log_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70008: Boolean;
+  jfirst_N72059: Boolean;
   l_layerProcessorInterface: Integer;
 begin
   Result := 0;
   l_size := jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this));
   l_index := 0;
-  jfirst_N70008 := True;
+  jfirst_N72059 := True;
   while True do
   begin
-    if (not jfirst_N70008) then
+    if (not jfirst_N72059) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70008 := False;
+    jfirst_N72059 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -120,7 +120,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryLayerManager__m_append_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function AllBinaryLayerManager__m_append_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin
@@ -143,7 +143,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryLayerManager__m_appendAt_2__pOI(this: Integer; p_layerInterface: Integer; p_index: Integer): Integer;
+function AllBinaryLayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int(this: Integer; p_layerInterface: Integer; p_index: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_index: Integer;
@@ -168,12 +168,12 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryLayerManager__m_appendProcessors_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function AllBinaryLayerManager__m_appendProcessors_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_layerProcessorInterface: Integer;
   l_index: Integer;
-  jfirst_N70619: Boolean;
+  jfirst_N72670: Boolean;
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
@@ -191,10 +191,10 @@ begin
   end;
   l_layerProcessorInterface := 0;
   l_index := jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this));
-  jfirst_N70619 := True;
+  jfirst_N72670 := True;
   while True do
   begin
-    jfirst_N70619 := False;
+    jfirst_N72670 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -221,12 +221,12 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryLayerManager__m_remove_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function AllBinaryLayerManager__m_remove_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_layerProcessorInterface: Integer;
   l_index: Integer;
-  jfirst_N70987: Boolean;
+  jfirst_N73038: Boolean;
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
@@ -244,10 +244,10 @@ begin
   end;
   l_layerProcessorInterface := 0;
   l_index := jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this));
-  jfirst_N70987 := True;
+  jfirst_N73038 := True;
   while True do
   begin
-    jfirst_N70987 := False;
+    jfirst_N73038 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -282,20 +282,20 @@ var
   l_layerProcessorInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71317: Boolean;
+  jfirst_N73368: Boolean;
 begin
   Result := 0;
   l_layerProcessorInterface := 0;
   l_size := jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this));
   l_index := 0;
-  jfirst_N71317 := True;
+  jfirst_N73368 := True;
   while True do
   begin
-    if (not jfirst_N71317) then
+    if (not jfirst_N73368) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71317 := False;
+    jfirst_N73368 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -323,20 +323,20 @@ var
   l_layerProcessorInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71574: Boolean;
+  jfirst_N73625: Boolean;
 begin
   Result := 0;
   l_layerProcessorInterface := 0;
   l_size := jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this));
   l_index := 0;
-  jfirst_N71574 := True;
+  jfirst_N73625 := True;
   while True do
   begin
-    if (not jfirst_N71574) then
+    if (not jfirst_N73625) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71574 := False;
+    jfirst_N73625 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

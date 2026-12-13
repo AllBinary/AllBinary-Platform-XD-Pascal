@@ -142,7 +142,7 @@ begin
   Result := LayerManagerLogging__sget_instance();
   Exit;
 end;
-function LayerManagerLogging__m_append_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function LayerManagerLogging__m_append_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin
@@ -162,7 +162,7 @@ begin
   end;
   Result := 0;
 end;
-function LayerManagerLogging__m_appendAt_2__pOI(this: Integer; p_layerInterface: Integer; p_index: Integer): Integer;
+function LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int(this: Integer; p_layerInterface: Integer; p_index: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_index: Integer;
@@ -184,7 +184,7 @@ begin
   end;
   Result := 0;
 end;
-function LayerManagerLogging__m_remove_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin
@@ -222,7 +222,7 @@ begin
   end;
   Result := 0;
 end;
-function LayerManagerLogging__m_removeResult_3__pOOZ(this: Integer; p_layerManager: Integer; p_layerInterface: Integer; p_result: Integer): Integer;
+function LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean(this: Integer; p_layerManager: Integer; p_layerInterface: Integer; p_result: Integer): Integer;
 var
   l_layerManager: Integer;
   l_layerInterface: Integer;
@@ -283,14 +283,14 @@ begin
   end;
   Result := 0;
 end;
-function LayerManagerLogging__m_log_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function LayerManagerLogging__m_log_1__pO__xLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
   l_size: Integer;
   l_commonSeps: Integer;
   l_allBinaryLayer: Integer;
   l_index: Integer;
-  jfirst_N72931: Boolean;
+  jfirst_N75714: Boolean;
 begin
   Result := 0;
   l_layerManager := p_layerManager;
@@ -326,14 +326,14 @@ begin
   end;
   l_allBinaryLayer := 0;
   l_index := 0;
-  jfirst_N72931 := True;
+  jfirst_N75714 := True;
   while True do
   begin
-    if (not jfirst_N72931) then
+    if (not jfirst_N75714) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72931 := False;
+    jfirst_N75714 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

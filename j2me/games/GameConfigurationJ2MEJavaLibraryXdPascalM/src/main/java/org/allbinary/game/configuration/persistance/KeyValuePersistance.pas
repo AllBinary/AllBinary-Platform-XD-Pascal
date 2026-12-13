@@ -55,7 +55,7 @@ begin
   end;
   Result := this;
 end;
-function KeyValuePersistance__m_loadAll_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function KeyValuePersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
 begin
@@ -69,7 +69,7 @@ begin
   end;
   Result := 0;
 end;
-function KeyValuePersistance__m_loadAllSize_2__pOI(this: Integer; p_abeClientInformation: Integer; p_size: Integer): Integer;
+function KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int(this: Integer; p_abeClientInformation: Integer; p_size: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_size: Integer;
@@ -85,9 +85,9 @@ var
   l_inputStream: Integer;
   l_id: Integer;
   l_index: Integer;
-  jfirst_N72829: Boolean;
+  jfirst_N71710: Boolean;
   l_e: Integer;
-  jsave_N71857: Integer;
+  jsave_N70738: Integer;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -161,14 +161,14 @@ begin
           Break;
         end;
         l_index := 0;
-        jfirst_N72829 := True;
+        jfirst_N71710 := True;
         while True do
         begin
-          if (not jfirst_N72829) then
+          if (not jfirst_N71710) then
           begin
             l_index := (l_index + 1);
           end;
-          jfirst_N72829 := False;
+          jfirst_N71710 := False;
           if (not (l_index < l_size)) then
           begin
             Break;
@@ -203,7 +203,7 @@ begin
         begin
           Break;
         end;
-        jm_add_1__hU(KeyValuePersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
+        jm_add_1__hU__xInteger(KeyValuePersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
         if (jexc <> 0) then
         begin
           Break;
@@ -227,7 +227,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N71857 := jexc;
+  jsave_N70738 := jexc;
   jexc := 0;
   if (l_recordStore <> 0) then
   begin
@@ -246,7 +246,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N71857;
+    jexc := jsave_N70738;
   end;
   if (jexc <> 0) then
   begin
@@ -255,7 +255,7 @@ begin
   end;
   Result := 0;
 end;
-function KeyValuePersistance__m_save_2__pOO(this: Integer; p_abeClientInformation: Integer; p_hashtable: Integer): Integer;
+function KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(this: Integer; p_abeClientInformation: Integer; p_hashtable: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_hashtable: Integer;
@@ -268,11 +268,11 @@ var
   l_anyType: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73961: Boolean;
+  jfirst_N72842: Boolean;
   l_tsUtil: Integer;
   l_savedGameBytes: Integer;
   l_e: Integer;
-  jsave_N73302: Integer;
+  jsave_N72183: Integer;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -314,14 +314,14 @@ begin
     l_anyType := 0;
     l_size := jr_alen(l_objectArray);
     l_index := 0;
-    jfirst_N73961 := True;
+    jfirst_N72842 := True;
     while True do
     begin
-      if (not jfirst_N73961) then
+      if (not jfirst_N72842) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N73961 := False;
+      jfirst_N72842 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -366,7 +366,7 @@ begin
     begin
       Break;
     end;
-    jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
+    jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
     if (jexc <> 0) then
     begin
       Break;
@@ -384,7 +384,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N73302 := jexc;
+  jsave_N72183 := jexc;
   jexc := 0;
   if (l_recordStore <> 0) then
   begin
@@ -403,7 +403,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N73302;
+    jexc := jsave_N72183;
   end;
   if (jexc <> 0) then
   begin

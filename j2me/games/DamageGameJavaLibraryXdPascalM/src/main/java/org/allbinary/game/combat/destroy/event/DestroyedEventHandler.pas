@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function DestroyedEventHandler__m_addListener_1__pO(this: Integer; p_collidableDestroyableDamageableLayer: Integer): Integer;
+function DestroyedEventHandler__m_addListener_1__pO__xCollidableDestroyableDamageableLayer(this: Integer; p_collidableDestroyableDamageableLayer: Integer): Integer;
 var
   l_collidableDestroyableDamageableLayer: Integer;
 begin
@@ -108,7 +108,7 @@ begin
   end;
   Result := 0;
 end;
-function DestroyedEventHandler__m_removeListener_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -128,21 +128,21 @@ begin
   end;
   Result := 0;
 end;
-function DestroyedEventHandler__m_fireEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
   l_index: Integer;
-  jfirst_N74330: Boolean;
+  jfirst_N76113: Boolean;
   l_collidableDestroyableDamageableLayer: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_index := jm_size_0(DestroyedEventHandler__uget_list(this));
-  jfirst_N74330 := True;
+  jfirst_N76113 := True;
   while True do
   begin
-    jfirst_N74330 := False;
+    jfirst_N76113 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -190,7 +190,7 @@ begin
   end;
   Result := 0;
 end;
-function DestroyedEventHandler__m_process_2__pOO(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
+function DestroyedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventObject: Integer;
   l_eventListenerInterface: Integer;

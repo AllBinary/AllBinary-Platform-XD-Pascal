@@ -124,7 +124,7 @@ begin
   Result := NullReader__sget_NULL_READER();
   Exit;
 end;
-function SimpleFileUtil__m_loadFileAsList_3__pOIA(this: Integer; p_inputStream: Integer; p_max: Integer; p_byteArray1: Integer): Integer;
+function SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA(this: Integer; p_inputStream: Integer; p_max: Integer; p_byteArray1: Integer): Integer;
 var
   l_inputStream: Integer;
   l_max: Integer;
@@ -134,10 +134,10 @@ begin
   l_inputStream := p_inputStream;
   l_max := p_max;
   l_byteArray1 := p_byteArray1;
-  Result := jm_loadFileAsListReturnLine_4__hOIAI(this, l_inputStream, l_max, l_byteArray1, 0);
+  Result := jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int(this, l_inputStream, l_max, l_byteArray1, 0);
   Exit;
 end;
-function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this: Integer; p_inputStream: Integer; p_max: Integer; p_byteArray1: Integer; p_includeReturnLine: Integer): Integer;
+function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(this: Integer; p_inputStream: Integer; p_max: Integer; p_byteArray1: Integer; p_includeReturnLine: Integer): Integer;
 var
   l_inputStream: Integer;
   l_max: Integer;
@@ -177,7 +177,7 @@ begin
     begin
       Break;
     end;
-    l_byteArray := jm_getByteArray_3__hOOA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1);
+    l_byteArray := jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1);
     if (jexc <> 0) then
     begin
       Break;
@@ -262,13 +262,13 @@ begin
   Result := l_stringList;
   Exit;
 end;
-function SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this: Integer; p_stringArray: Integer): Integer;
+function SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA(this: Integer; p_stringArray: Integer): Integer;
 var
   l_stringArray: Integer;
   l_stringMaker: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71858: Boolean;
+  jfirst_N71680: Boolean;
 begin
   Result := 0;
   l_stringArray := p_stringArray;
@@ -280,14 +280,14 @@ begin
   end;
   l_size := jr_alen(l_stringArray);
   l_index := 0;
-  jfirst_N71858 := True;
+  jfirst_N71680 := True;
   while True do
   begin
-    if (not jfirst_N71858) then
+    if (not jfirst_N71680) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71858 := False;
+    jfirst_N71680 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

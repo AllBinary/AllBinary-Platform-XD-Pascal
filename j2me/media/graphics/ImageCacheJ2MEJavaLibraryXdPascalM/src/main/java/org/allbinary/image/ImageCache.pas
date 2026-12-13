@@ -73,7 +73,7 @@ begin
   end;
   Result := this;
 end;
-function ImageCache__m_addListener_1__pO(this: Integer; p_renderer: Integer): Integer;
+function ImageCache__m_addListener_1__pO__xAny(this: Integer; p_renderer: Integer): Integer;
 var
   l_renderer: Integer;
 begin
@@ -81,14 +81,14 @@ begin
   l_renderer := p_renderer;
   Result := 0;
 end;
-function ImageCache__m_getIndex_1__pO(this: Integer; p_key: Integer): Integer;
+function ImageCache__m_getIndex_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
   l_gdResources: Integer;
   l_resourceStringArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N75331: Boolean;
+  jfirst_N73300: Boolean;
 begin
   Result := 0;
   l_key := p_key;
@@ -101,14 +101,14 @@ begin
   l_resourceStringArray := jgetf_resourceStringArray(l_gdResources);
   l_size := jr_alen(l_resourceStringArray);
   l_index := 0;
-  jfirst_N75331 := True;
+  jfirst_N73300 := True;
   while True do
   begin
-    if (not jfirst_N75331) then
+    if (not jfirst_N73300) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75331 := False;
+    jfirst_N73300 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -213,7 +213,7 @@ begin
   Result := l_image;
   Exit;
 end;
-function ImageCache__m_getWithKey_1__pO(this: Integer; p_key: Integer): Integer;
+function ImageCache__m_getWithKey_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
   l_image: Integer;

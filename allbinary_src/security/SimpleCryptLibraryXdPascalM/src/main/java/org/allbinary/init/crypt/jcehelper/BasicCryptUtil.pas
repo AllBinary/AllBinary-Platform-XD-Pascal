@@ -85,7 +85,7 @@ begin
   Result := BasicCryptUtil__sget_instance();
   Exit;
 end;
-function BasicCryptUtil__m_getDecryptedInputStream_2__pOO(this: Integer; p_inputStream: Integer; p_cryptInterface: Integer): Integer;
+function BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface(this: Integer; p_inputStream: Integer; p_cryptInterface: Integer): Integer;
 var
   l_inputStream: Integer;
   l_cryptInterface: Integer;
@@ -127,7 +127,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_decrypted := jm_decrypt_1__hU(l_cryptInterface, jm_toByteArray_0(l_buffer));
+  l_decrypted := jm_decrypt_1__hU__xbyteA(l_cryptInterface, jm_toByteArray_0(l_buffer));
   if (jexc <> 0) then
   begin
     Result := 0;

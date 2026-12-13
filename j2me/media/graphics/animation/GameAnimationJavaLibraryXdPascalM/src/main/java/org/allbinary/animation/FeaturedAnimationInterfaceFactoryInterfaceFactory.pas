@@ -86,7 +86,7 @@ var
   l_scale: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69182: Boolean;
+  jfirst_N69825: Boolean;
   l_featureInterface: Integer;
   l_rectangle: Integer;
 begin
@@ -119,14 +119,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69182 := True;
+  jfirst_N69825 := True;
   while True do
   begin
-    if (not jfirst_N69182) then
+    if (not jfirst_N69825) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69182 := False;
+    jfirst_N69825 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -190,7 +190,7 @@ var
   l_featureInterface: Integer;
   l_animationInterfaceFactoryInterface: Integer;
   l_index: Integer;
-  jfirst_N70174: Boolean;
+  jfirst_N70817: Boolean;
   l_NO_ANIMATION_AVAILABLE_FROM: Integer;
   l_FOR_FACTORIES: Integer;
   l_FOR_RESOURCE: Integer;
@@ -198,9 +198,9 @@ var
   l_RESOURCES_LABEL: Integer;
   l_stringBuffer: Integer;
   l_size2: Integer;
-  jfirst_N71419: Boolean;
-  jfirst_N71660: Boolean;
-  jfirst_N70538: Boolean;
+  jfirst_N72062: Boolean;
+  jfirst_N72303: Boolean;
+  jfirst_N71181: Boolean;
   l_result: Integer;
 begin
   Result := 0;
@@ -226,14 +226,14 @@ begin
   l_featureInterface := 0;
   l_animationInterfaceFactoryInterface := 0;
   l_index := 0;
-  jfirst_N70174 := True;
+  jfirst_N70817 := True;
   while True do
   begin
-    if (not jfirst_N70174) then
+    if (not jfirst_N70817) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70174 := False;
+    jfirst_N70817 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -317,14 +317,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N71419 := True;
+    jfirst_N72062 := True;
     while True do
     begin
-      if (not jfirst_N71419) then
+      if (not jfirst_N72062) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71419 := False;
+      jfirst_N72062 := False;
       if (not (l_index < l_size2)) then
       begin
         Break;
@@ -358,14 +358,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N71660 := True;
+    jfirst_N72303 := True;
     while True do
     begin
-      if (not jfirst_N71660) then
+      if (not jfirst_N72303) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71660 := False;
+      jfirst_N72303 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -425,14 +425,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N70538 := True;
+    jfirst_N71181 := True;
     while True do
     begin
-      if (not jfirst_N70538) then
+      if (not jfirst_N71181) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70538 := False;
+      jfirst_N71181 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

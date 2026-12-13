@@ -56,15 +56,15 @@ function SimultaneousCompoundRotationAnimation__m_setFrame_1__pI(this: Integer; 
 var
   l_frameIndex: Integer;
   l_index: Integer;
-  jfirst_N69077: Boolean;
+  jfirst_N68585: Boolean;
 begin
   Result := 0;
   l_frameIndex := p_frameIndex;
   l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-  jfirst_N69077 := True;
+  jfirst_N68585 := True;
   while True do
   begin
-    jfirst_N69077 := False;
+    jfirst_N68585 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -104,14 +104,14 @@ end;
 function SimultaneousCompoundRotationAnimation__m_previousFrame_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N69471: Boolean;
+  jfirst_N68979: Boolean;
 begin
   Result := 0;
   l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-  jfirst_N69471 := True;
+  jfirst_N68979 := True;
   while True do
   begin
-    jfirst_N69471 := False;
+    jfirst_N68979 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -133,14 +133,14 @@ end;
 function SimultaneousCompoundRotationAnimation__m_nextFrame_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N69616: Boolean;
+  jfirst_N69124: Boolean;
 begin
   Result := 0;
   l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-  jfirst_N69616 := True;
+  jfirst_N69124 := True;
   while True do
   begin
-    jfirst_N69616 := False;
+    jfirst_N69124 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -162,14 +162,14 @@ end;
 function SimultaneousCompoundRotationAnimation__m_previousRotation_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N69772: Boolean;
+  jfirst_N69280: Boolean;
 begin
   Result := 0;
   l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-  jfirst_N69772 := True;
+  jfirst_N69280 := True;
   while True do
   begin
-    jfirst_N69772 := False;
+    jfirst_N69280 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -191,14 +191,14 @@ end;
 function SimultaneousCompoundRotationAnimation__m_nextRotation_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N69917: Boolean;
+  jfirst_N69425: Boolean;
 begin
   Result := 0;
   l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-  jfirst_N69917 := True;
+  jfirst_N69425 := True;
   while True do
   begin
-    jfirst_N69917 := False;
+    jfirst_N69425 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -217,7 +217,7 @@ begin
   end;
   Result := 0;
 end;
-function SimultaneousCompoundRotationAnimation__m_setSequence_1__pA(this: Integer; p_sequence: Integer): Integer;
+function SimultaneousCompoundRotationAnimation__m_setSequence_1__pA__xintA(this: Integer; p_sequence: Integer): Integer;
 var
   l_sequence: Integer;
 begin
@@ -231,23 +231,23 @@ begin
   Result := PrimitiveIntUtil__s_getArrayInstance_0();
   Exit;
 end;
-function SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
   l_y: Integer;
   l_index: Integer;
-  jfirst_N70184: Boolean;
+  jfirst_N69692: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
   l_x := p_x;
   l_y := p_y;
   l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-  jfirst_N70184 := True;
+  jfirst_N69692 := True;
   while True do
   begin
-    jfirst_N70184 := False;
+    jfirst_N69692 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -266,14 +266,14 @@ begin
   end;
   Result := 0;
 end;
-function SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
   l_y: Integer;
   l_z: Integer;
   l_index: Integer;
-  jfirst_N70423: Boolean;
+  jfirst_N69931: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -281,10 +281,10 @@ begin
   l_y := p_y;
   l_z := p_z;
   l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-  jfirst_N70423 := True;
+  jfirst_N69931 := True;
   while True do
   begin
-    jfirst_N70423 := False;
+    jfirst_N69931 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -303,19 +303,19 @@ begin
   end;
   Result := 0;
 end;
-function SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO(this: Integer; p_direction: Integer): Integer;
+function SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this: Integer; p_direction: Integer): Integer;
 var
   l_direction: Integer;
   l_index: Integer;
-  jfirst_N70690: Boolean;
+  jfirst_N70198: Boolean;
 begin
   Result := 0;
   l_direction := p_direction;
   l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-  jfirst_N70690 := True;
+  jfirst_N70198 := True;
   while True do
   begin
-    jfirst_N70690 := False;
+    jfirst_N70198 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -334,19 +334,19 @@ begin
   end;
   Result := 0;
 end;
-function SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO(this: Integer; p_angle: Integer): Integer;
+function SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this: Integer; p_angle: Integer): Integer;
 var
   l_angle: Integer;
   l_index: Integer;
-  jfirst_N70873: Boolean;
+  jfirst_N70381: Boolean;
 begin
   Result := 0;
   l_angle := p_angle;
   l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-  jfirst_N70873 := True;
+  jfirst_N70381 := True;
   while True do
   begin
-    jfirst_N70873 := False;
+    jfirst_N70381 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -365,7 +365,7 @@ begin
   end;
   Result := 0;
 end;
-function SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO(this: Integer; p_newAngle: Integer): Integer;
+function SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this: Integer; p_newAngle: Integer): Integer;
 var
   l_newAngle: Integer;
 begin
@@ -383,15 +383,15 @@ function SimultaneousCompoundRotationAnimation__m_adjustFrame_1__pI(this: Intege
 var
   l_angle: Integer;
   l_index: Integer;
-  jfirst_N71153: Boolean;
+  jfirst_N70661: Boolean;
 begin
   Result := 0;
   l_angle := p_angle;
   l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-  jfirst_N71153 := True;
+  jfirst_N70661 := True;
   while True do
   begin
-    jfirst_N71153 := False;
+    jfirst_N70661 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -422,7 +422,7 @@ begin
   Result := SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this);
   Exit;
 end;
-function SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA(this: Integer; p_animationInterfaceArray: Integer): Integer;
+function SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA(this: Integer; p_animationInterfaceArray: Integer): Integer;
 var
   l_animationInterfaceArray: Integer;
 begin
@@ -431,19 +431,19 @@ begin
   SimultaneousCompoundRotationAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray);
   Result := 0;
 end;
-function SimultaneousCompoundRotationAnimation__m_set_1__pO(this: Integer; p_gl: Integer): Integer;
+function SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
   l_index: Integer;
-  jfirst_N71547: Boolean;
+  jfirst_N71055: Boolean;
 begin
   Result := 0;
   l_gl := p_gl;
   l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this));
-  jfirst_N71547 := True;
+  jfirst_N71055 := True;
   while True do
   begin
-    jfirst_N71547 := False;
+    jfirst_N71055 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

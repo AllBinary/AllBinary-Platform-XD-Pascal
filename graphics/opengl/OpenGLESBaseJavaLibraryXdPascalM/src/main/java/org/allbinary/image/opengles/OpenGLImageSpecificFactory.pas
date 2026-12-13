@@ -79,7 +79,7 @@ begin
   Result := OpenGLImageSpecificFactory__sget_instance();
   Exit;
 end;
-function OpenGLImageSpecificFactory__m_setImageFactory_1__pO(this: Integer; p_imageFactory: Integer): Integer;
+function OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory(this: Integer; p_imageFactory: Integer): Integer;
 var
   l_imageFactory: Integer;
 begin

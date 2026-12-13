@@ -79,7 +79,7 @@ begin
   Result := GravityUtil__sget_instance();
   Exit;
 end;
-function GravityUtil__m_process_2__pOI(this: Integer; p_velocityProperties: Integer; p_customGravity: Integer): Integer;
+function GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int(this: Integer; p_velocityProperties: Integer; p_customGravity: Integer): Integer;
 var
   l_velocityProperties: Integer;
   l_customGravity: Integer;

@@ -113,7 +113,7 @@ begin
     begin
       Break;
     end;
-    l_size := jm_read_1__hA(l_inputStreamReader, l_chars);
+    l_size := jm_read_1__hA__xcharA(l_inputStreamReader, l_chars);
     if (jexc <> 0) then
     begin
       Break;

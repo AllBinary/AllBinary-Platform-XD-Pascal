@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function OpenGLESStrings__m_set_1__pO(this: Integer; p_gl: Integer): Integer;
+function OpenGLESStrings__m_set_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin
@@ -58,25 +58,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESStrings__m_initFont_3__pOII(this: Integer; p_gl: Integer; p_width: Integer; p_height: Integer): Integer;
-var
-  l_gl: Integer;
-  l_width: Integer;
-  l_height: Integer;
-begin
-  Result := 0;
-  l_gl := p_gl;
-  l_width := p_width;
-  l_height := p_height;
-  jthrow(RuntimeException__new_0());
-  if (jexc <> 0) then
-  begin
-    Result := 0;
-    Exit;
-  end;
-  Result := 0;
-end;
-function OpenGLESStrings__m_update_3__pOII(this: Integer; p_gl: Integer; p_width: Integer; p_height: Integer): Integer;
+function OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int(this: Integer; p_gl: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_gl: Integer;
   l_width: Integer;
@@ -94,7 +76,25 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESStrings__m_drawChar_6__pOOCIII(this: Integer; p_gl: Integer; p_graphics: Integer; p_character: Integer; p_x: Integer; p_y: Integer; p_anchor: Integer): Integer;
+function OpenGLESStrings__m_update_3__pOII__xGL10_int_int(this: Integer; p_gl: Integer; p_width: Integer; p_height: Integer): Integer;
+var
+  l_gl: Integer;
+  l_width: Integer;
+  l_height: Integer;
+begin
+  Result := 0;
+  l_gl := p_gl;
+  l_width := p_width;
+  l_height := p_height;
+  jthrow(RuntimeException__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int(this: Integer; p_gl: Integer; p_graphics: Integer; p_character: Integer; p_x: Integer; p_y: Integer; p_anchor: Integer): Integer;
 var
   l_gl: Integer;
   l_graphics: Integer;
@@ -118,7 +118,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESStrings__m_drawChars_8__pOOAIIIII(this: Integer; p_gl: Integer; p_graphics: Integer; p_data: Integer; p_offset: Integer; p_length: Integer; p_x: Integer; p_y: Integer; p_anchor: Integer): Integer;
+function OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int(this: Integer; p_gl: Integer; p_graphics: Integer; p_data: Integer; p_offset: Integer; p_length: Integer; p_x: Integer; p_y: Integer; p_anchor: Integer): Integer;
 var
   l_gl: Integer;
   l_graphics: Integer;
@@ -146,7 +146,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESStrings__m_drawString_6__pOOSIII(this: Integer; p_gl: Integer; p_graphics: Integer; p_string: Integer; p_x: Integer; p_y: Integer; p_anchor: Integer): Integer;
+function OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int(this: Integer; p_gl: Integer; p_graphics: Integer; p_string: Integer; p_x: Integer; p_y: Integer; p_anchor: Integer): Integer;
 var
   l_gl: Integer;
   l_graphics: Integer;
@@ -170,7 +170,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESStrings__m_drawSubstring_8__pOOSIIIII(this: Integer; p_gl: Integer; p_graphics: Integer; p_string: Integer; p_offset: Integer; p_len: Integer; p_x: Integer; p_y: Integer; p_anchor: Integer): Integer;
+function OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int(this: Integer; p_gl: Integer; p_graphics: Integer; p_string: Integer; p_offset: Integer; p_len: Integer; p_x: Integer; p_y: Integer; p_anchor: Integer): Integer;
 var
   l_gl: Integer;
   l_graphics: Integer;
@@ -212,7 +212,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESStrings__m_charsWidth_3__pAII(this: Integer; p_ch: Integer; p_offset: Integer; p_length: Integer): Integer;
+function OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int(this: Integer; p_ch: Integer; p_offset: Integer; p_length: Integer): Integer;
 var
   l_ch: Integer;
   l_offset: Integer;

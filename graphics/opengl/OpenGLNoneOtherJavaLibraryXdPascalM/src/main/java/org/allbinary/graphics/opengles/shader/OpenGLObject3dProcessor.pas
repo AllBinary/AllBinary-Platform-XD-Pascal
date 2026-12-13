@@ -51,7 +51,7 @@ begin
   end;
   Result := this;
 end;
-function OpenGLObject3dProcessor__m_process_2__pOO(this: Integer; p_gl: Integer; p_object3d: Integer): Integer;
+function OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any(this: Integer; p_gl: Integer; p_object3d: Integer): Integer;
 var
   l_gl: Integer;
   l_object3d: Integer;
@@ -61,7 +61,7 @@ begin
   l_object3d := p_object3d;
   Result := 0;
 end;
-function OpenGLObject3dProcessor__m_process_3__pOOI(this: Integer; p_gl: Integer; p_object3d: Integer; p_index: Integer): Integer;
+function OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int(this: Integer; p_gl: Integer; p_object3d: Integer; p_index: Integer): Integer;
 var
   l_gl: Integer;
   l_object3d: Integer;

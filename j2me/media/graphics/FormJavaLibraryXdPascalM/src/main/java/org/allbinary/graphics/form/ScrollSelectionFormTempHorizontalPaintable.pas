@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
+function ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
 var
   l_graphics: Integer;
   l_index: Integer;

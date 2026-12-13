@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO(this: Integer; p_diveBombAI: Integer): Integer;
+function DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI(this: Integer; p_diveBombAI: Integer): Integer;
 var
   l_diveBombAI: Integer;
 begin

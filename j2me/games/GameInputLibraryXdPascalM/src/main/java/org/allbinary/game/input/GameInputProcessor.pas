@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function GameInputProcessor__m_processEvent_2__pOO(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -77,7 +77,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   Result := 0;
 end;
-function GameInputProcessor__m_processReleasedEvent_2__pOO(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -87,7 +87,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   Result := 0;
 end;
-function GameInputProcessor__m_processAnalog_3__pOOI(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer; p_analogValue: Integer): Integer;
+function GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this: Integer; p_allbinaryLayerManager: Integer; p_gameKeyEvent: Integer; p_analogValue: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -99,7 +99,7 @@ begin
   l_analogValue := p_analogValue;
   Result := 0;
 end;
-function GameInputProcessor__m_process_2__pOO(this: Integer; p_allbinaryLayerManager: Integer; p_keyAsInteger: Integer): Integer;
+function GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer(this: Integer; p_allbinaryLayerManager: Integer; p_keyAsInteger: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_keyAsInteger: Integer;
@@ -109,7 +109,7 @@ begin
   l_keyAsInteger := p_keyAsInteger;
   Result := 0;
 end;
-function GameInputProcessor__m_processReleased_2__pOO(this: Integer; p_allbinaryLayerManager: Integer; p_keyAsInteger: Integer): Integer;
+function GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer(this: Integer; p_allbinaryLayerManager: Integer; p_keyAsInteger: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_keyAsInteger: Integer;

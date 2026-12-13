@@ -102,7 +102,7 @@ begin
   Result := ((jm_getZ_0(this) + jm_getDepth_0(ViewPosition__uget_allbinaryLayer(this))));
   Exit;
 end;
-function ViewPosition__m_setAllbinaryLayer_1__pO(this: Integer; p_allbinaryLayer: Integer): Integer;
+function ViewPosition__m_setAllbinaryLayer_1__pO__xAny(this: Integer; p_allbinaryLayer: Integer): Integer;
 var
   l_allbinaryLayer: Integer;
 begin

@@ -87,7 +87,7 @@ begin
   end;
   Result := this;
 end;
-function BasicRandomAI__m_processAI_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_repeat: Integer;
@@ -96,7 +96,7 @@ var
   l_size: Integer;
   l_likelyhoodIntegerKeyArray: Integer;
   l_index: Integer;
-  jfirst_N78216: Boolean;
+  jfirst_N84560: Boolean;
   l_key: Integer;
 begin
   Result := 0;
@@ -137,14 +137,14 @@ begin
       l_size := jr_alen(BasicRandomAI__uget_keyArray(this));
       l_likelyhoodIntegerKeyArray := 0;
       l_index := 0;
-      jfirst_N78216 := True;
+      jfirst_N84560 := True;
       while True do
       begin
-        if (not jfirst_N78216) then
+        if (not jfirst_N84560) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N78216 := False;
+        jfirst_N84560 := False;
         if (not (l_index < l_size)) then
         begin
           Break;

@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function NoPlayerGameInput__m_onDownGameKeyEvent_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin
@@ -75,7 +75,7 @@ begin
   l_gameKeyEvent := p_gameKeyEvent;
   Result := 0;
 end;
-function NoPlayerGameInput__m_onUpGameKeyEvent_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin

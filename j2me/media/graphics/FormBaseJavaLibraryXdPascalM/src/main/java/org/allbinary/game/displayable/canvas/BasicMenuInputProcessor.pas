@@ -66,7 +66,7 @@ begin
   end;
   Result := this;
 end;
-function BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(this: Integer; p_motionGestureEvent: Integer): Integer;
+function BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_motionGestureEvent: Integer): Integer;
 var
   l_motionGestureEvent: Integer;
 begin
@@ -80,7 +80,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO(this: Integer; p_motionGestureEvent: Integer): Integer;
+function BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_motionGestureEvent: Integer): Integer;
 var
   l_motionGestureEvent: Integer;
 begin
@@ -88,7 +88,7 @@ begin
   l_motionGestureEvent := p_motionGestureEvent;
   Result := 0;
 end;
-function BasicMenuInputProcessor__m_setCanvas_1__pO(this: Integer; p_canvas: Integer): Integer;
+function BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas(this: Integer; p_canvas: Integer): Integer;
 var
   l_canvas: Integer;
 begin

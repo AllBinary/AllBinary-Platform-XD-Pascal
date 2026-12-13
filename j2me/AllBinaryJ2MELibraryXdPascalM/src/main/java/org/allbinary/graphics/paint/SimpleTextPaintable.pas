@@ -89,7 +89,7 @@ begin
   end;
   Result := this;
 end;
-function SimpleTextPaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -122,7 +122,7 @@ begin
   end;
   Result := 0;
 end;
-function SimpleTextPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function SimpleTextPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_width: Integer;
@@ -155,7 +155,7 @@ begin
   end;
   Result := 0;
 end;
-function SimpleTextPaintable__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin

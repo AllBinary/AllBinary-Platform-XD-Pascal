@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function HardwareFactory__m_getInstance_1__pO(this: Integer; p_os: Integer): Integer;
+function HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface(this: Integer; p_os: Integer): Integer;
 var
   l_os: Integer;
   l_e: Integer;

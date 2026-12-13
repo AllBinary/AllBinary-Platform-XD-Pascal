@@ -89,7 +89,7 @@ begin
   AdjustCustomTextAnimation__uset_dy(this, l_dy);
   Result := 0;
 end;
-function AdjustCustomTextAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function AdjustCustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;

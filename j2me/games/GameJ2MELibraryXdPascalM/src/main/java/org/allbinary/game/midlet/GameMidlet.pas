@@ -201,7 +201,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addListenerInterface_1__hU(GameFeatureEventHandler__s_getInstance_0(), ChangedGameFeatureListener__s_getInstance_0());
+  jm_addListenerInterface_1__hU__xChangedGameFeatureListener(GameFeatureEventHandler__s_getInstance_0(), ChangedGameFeatureListener__s_getInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -645,7 +645,7 @@ begin
   end;
   Result := 0;
 end;
-function GameMidlet__m_commandAction_2__pOO(this: Integer; p_command: Integer; p_displayable: Integer): Integer;
+function GameMidlet__m_commandAction_2__pOO__xCommand_Displayable(this: Integer; p_command: Integer; p_displayable: Integer): Integer;
 var
   l_command: Integer;
   l_displayable: Integer;
@@ -1133,7 +1133,7 @@ begin
             l_keyValuePersistance := GamePersistanceSingleton__s_getInstance_0();
             if jexc = 0 then
             begin
-              jm_setStartStateHashtable_1__hU(this, jm_get_1__hI(l_keyValuePersistance, l_index));
+              jm_setStartStateHashtable_1__hU__xABHashtable(this, jm_get_1__hI(l_keyValuePersistance, l_index));
             end;
             if jexc = 0 then
             begin
@@ -1327,7 +1327,7 @@ begin
   end;
   Result := 0;
 end;
-function GameMidlet__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -1517,7 +1517,7 @@ begin
   Result := GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this);
   Exit;
 end;
-function GameMidlet__m_setGameCanvasRunnableInterface_1__pO(this: Integer; p_gameCanvasRunnableInterface: Integer): Integer;
+function GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface(this: Integer; p_gameCanvasRunnableInterface: Integer): Integer;
 var
   l_gameCanvasRunnableInterface: Integer;
 begin
@@ -1636,7 +1636,7 @@ begin
   Result := l_hashtable;
   Exit;
 end;
-function GameMidlet__m_setLoadGameForm_1__pO(this: Integer; p_loadGameForm: Integer): Integer;
+function GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm(this: Integer; p_loadGameForm: Integer): Integer;
 var
   l_loadGameForm: Integer;
 begin

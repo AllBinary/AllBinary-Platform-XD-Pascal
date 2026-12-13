@@ -69,7 +69,7 @@ begin
   end;
   Result := this;
 end;
-function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this: Integer; p_allbinaryLayerManager: Integer; p_angle: Integer; p_otherAngle: Integer; p_weaponProperties: Integer; p_scoreableInterface: Integer): Integer;
+function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this: Integer; p_allbinaryLayerManager: Integer; p_angle: Integer; p_otherAngle: Integer; p_weaponProperties: Integer; p_scoreableInterface: Integer): Integer;
 var
   l_allbinaryLayerManager: Integer;
   l_angle: Integer;
@@ -81,7 +81,7 @@ var
   l_next: Integer;
   l_weaponLayer: Integer;
   l_index: Integer;
-  jfirst_N73847: Boolean;
+  jfirst_N75376: Boolean;
 begin
   Result := 0;
   l_allbinaryLayerManager := p_allbinaryLayerManager;
@@ -94,14 +94,14 @@ begin
   l_next := 0;
   l_weaponLayer := 0;
   l_index := 0;
-  jfirst_N73847 := True;
+  jfirst_N75376 := True;
   while True do
   begin
-    if (not jfirst_N73847) then
+    if (not jfirst_N75376) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73847 := False;
+    jfirst_N75376 := False;
     if (not (l_index < ArcedMultiBeamWeaponPart__uget_total(this))) then
     begin
       Break;
@@ -111,7 +111,7 @@ begin
     begin
       Break;
     end;
-    jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+    jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer);
     if (jexc <> 0) then
     begin
       Break;

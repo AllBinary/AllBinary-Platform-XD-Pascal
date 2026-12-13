@@ -91,13 +91,13 @@ begin
   end;
   Result := this;
 end;
-function HelpPaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function HelpPaintable__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70491: Boolean;
+  jfirst_N70347: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -121,14 +121,14 @@ begin
   end;
   l_size := jr_alen(HelpPaintable__uget_inputInfo(this));
   l_index := 0;
-  jfirst_N70491 := True;
+  jfirst_N70347 := True;
   while True do
   begin
-    if (not jfirst_N70491) then
+    if (not jfirst_N70347) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70491 := False;
+    jfirst_N70347 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -152,7 +152,7 @@ begin
   end;
   Result := 0;
 end;
-function HelpPaintable__m_setInputInfoP_1__pA(this: Integer; p_inputInfo: Integer): Integer;
+function HelpPaintable__m_setInputInfoP_1__pA__xStringA(this: Integer; p_inputInfo: Integer): Integer;
 var
   l_inputInfo: Integer;
 begin
@@ -168,13 +168,13 @@ begin
   HelpPaintable__uset_myFontProcessor(this, HelpPaintable__uget_updateMyFontProcessor(this));
   Result := 0;
 end;
-function HelpPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function HelpPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_halfWidth: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71179: Boolean;
+  jfirst_N71035: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -204,14 +204,14 @@ begin
   end;
   l_size := jr_alen(HelpPaintable__uget_inputInfo(this));
   l_index := 0;
-  jfirst_N71179 := True;
+  jfirst_N71035 := True;
   while True do
   begin
-    if (not jfirst_N71179) then
+    if (not jfirst_N71035) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71179 := False;
+    jfirst_N71035 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

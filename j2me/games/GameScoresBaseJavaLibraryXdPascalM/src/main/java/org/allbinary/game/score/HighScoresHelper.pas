@@ -57,13 +57,13 @@ begin
   end;
   Result := this;
 end;
-function HighScoresHelper__m_setHighScoresArray_1__pA(this: Integer; p_highScoresArrayP: Integer): Integer;
+function HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA(this: Integer; p_highScoresArrayP: Integer): Integer;
 var
   l_highScoresArrayP: Integer;
 begin
   Result := 0;
   l_highScoresArrayP := p_highScoresArrayP;
-  HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP);
+  HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this, l_highScoresArrayP);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -123,7 +123,7 @@ var
   l_anyScores: Integer;
   l_highScores: Integer;
   l_index: Integer;
-  jfirst_N67266: Boolean;
+  jfirst_N66933: Boolean;
 begin
   Result := 0;
   if (jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) < 1) then
@@ -134,14 +134,14 @@ begin
   l_anyScores := 0;
   l_highScores := 0;
   l_index := (jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) - 1);
-  jfirst_N67266 := True;
+  jfirst_N66933 := True;
   while True do
   begin
-    if (not jfirst_N67266) then
+    if (not jfirst_N66933) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67266 := False;
+    jfirst_N66933 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

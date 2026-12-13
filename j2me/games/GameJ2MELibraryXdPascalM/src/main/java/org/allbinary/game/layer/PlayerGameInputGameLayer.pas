@@ -79,7 +79,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function PlayerGameInputGameLayer__m_processInput_1__pO(this: Integer; p_myManager: Integer): Integer;
+function PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager(this: Integer; p_myManager: Integer): Integer;
 var
   l_myManager: Integer;
 begin
@@ -87,7 +87,7 @@ begin
   l_myManager := p_myManager;
   Result := 0;
 end;
-function PlayerGameInputGameLayer__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function PlayerGameInputGameLayer__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

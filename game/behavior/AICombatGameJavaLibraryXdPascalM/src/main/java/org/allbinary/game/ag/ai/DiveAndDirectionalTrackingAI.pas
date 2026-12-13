@@ -164,7 +164,7 @@ begin
   end;
   Result := this;
 end;
-function DiveAndDirectionalTrackingAI__m_processAI_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
 begin
@@ -235,7 +235,7 @@ begin
   end;
   Result := 0;
 end;
-function DiveAndDirectionalTrackingAI__m_target_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_lastTrackingEvent: Integer;
@@ -684,7 +684,7 @@ begin
   end;
   Result := 0;
 end;
-function DiveAndDirectionalTrackingAI__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -698,7 +698,7 @@ begin
   end;
   Result := 0;
 end;
-function DiveAndDirectionalTrackingAI__m_onMovement_1__pO(this: Integer; p_trackingEvent: Integer): Integer;
+function DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent(this: Integer; p_trackingEvent: Integer): Integer;
 var
   l_trackingEvent: Integer;
 begin
@@ -712,7 +712,7 @@ begin
   end;
   Result := 0;
 end;
-function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(this: Integer; p_destroyedEvent: Integer): Integer;
+function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent(this: Integer; p_destroyedEvent: Integer): Integer;
 var
   l_destroyedEvent: Integer;
 begin
@@ -735,7 +735,7 @@ begin
   end;
   Result := 0;
 end;
-function DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO(this: Integer; p_lastDirection: Integer): Integer;
+function DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection(this: Integer; p_lastDirection: Integer): Integer;
 var
   l_lastDirection: Integer;
   l_value: Integer;
