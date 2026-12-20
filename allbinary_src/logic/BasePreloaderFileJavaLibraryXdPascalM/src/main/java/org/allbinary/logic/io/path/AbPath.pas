@@ -91,6 +91,7 @@ end;
 function AbPath__s_createAbPath_0: Integer;
 var
   l_EMPTY_STRING: Integer;
+  jreturn_N67067: Integer;
   l_ex: Integer;
 begin
   Result := 0;
@@ -102,7 +103,12 @@ begin
     begin
       Break;
     end;
-    Result := AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING);
+    jreturn_N67067 := AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N67067;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

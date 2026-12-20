@@ -160,17 +160,17 @@ function UpGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject(thi
 var
   l_eventObject: Integer;
   l_index: Integer;
-  jfirst_N68702: Boolean;
+  jfirst_N68264: Boolean;
   l_playerGameInput: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_index := jm_size_0(UpGameKeyEventHandlerBase__uget_list(this));
-  jfirst_N68702 := True;
+  jfirst_N68264 := True;
   while True do
   begin
-    jfirst_N68702 := False;
+    jfirst_N68264 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -241,7 +241,7 @@ var
   l_stringBuffer: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69593: Boolean;
+  jfirst_N69155: Boolean;
   l_eventListenerInterface: Integer;
   l_e: Integer;
 begin
@@ -277,14 +277,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69593 := True;
+  jfirst_N69155 := True;
   while True do
   begin
-    if (not jfirst_N69593) then
+    if (not jfirst_N69155) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69593 := False;
+    jfirst_N69155 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

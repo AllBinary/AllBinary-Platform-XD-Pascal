@@ -46,7 +46,7 @@ begin
     Exit;
   end;
   AllBinaryFlickerAndroidImageRotationAnimationFactory__initFields(this);
-  jm_setImage_1__hO(this, l_image);
+  jm_setImage_1__hO__xImage(this, l_image);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -93,7 +93,7 @@ begin
   Result := AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_angleIncrement(this);
   Exit;
 end;
-function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO(this: Integer; p_image: Integer): Integer;
+function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
 begin
@@ -108,7 +108,7 @@ begin
   Result := AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_image(this);
   Exit;
 end;
-function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: Integer; p_scaleProperties: Integer): Integer;
 var
   l_scaleProperties: Integer;
 begin

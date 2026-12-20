@@ -114,7 +114,7 @@ begin
   end;
   Result := this;
 end;
-function WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
   l_geographicMapCompositeInterface: Integer;
@@ -135,37 +135,37 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(WaypointRTSFormInput__uget_dragToSpotGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(WaypointRTSFormInput__uget_dragToSpotGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(WaypointRTSFormInput__uget_spotTakenGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(WaypointRTSFormInput__uget_spotTakenGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(WaypointRTSFormInput__uget_buildingCollisionGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(WaypointRTSFormInput__uget_buildingCollisionGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(WaypointRTSFormInput__uget_roadCollisionGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(WaypointRTSFormInput__uget_roadCollisionGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(WaypointRTSFormInput__uget_newWaypointGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(WaypointRTSFormInput__uget_newWaypointGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(WaypointRTSFormInput__uget_noMoneyGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(WaypointRTSFormInput__uget_noMoneyGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -173,7 +173,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointRTSFormInput__m_processAtPoint_4__pOOOO(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_point: Integer): Integer;
+function WaypointRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_point: Integer): Integer;
 var
   l_associatedRtsLayer: Integer;
   l_rtsPlayerLayerInterface: Integer;
@@ -266,7 +266,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointRTSFormInput__m_processCellPosition_3__pOOO(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_geographicMapCellPosition: Integer): Integer;
+function WaypointRTSFormInput__m_processCellPosition_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
   l_layerManager: Integer;
@@ -338,7 +338,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_index: Integer): Integer;
+function WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_index: Integer): Integer;
 var
   l_associatedRtsLayer: Integer;
   l_rtsPlayerLayerInterface: Integer;
@@ -385,7 +385,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_layerInterface: Integer; p_itemIndex: Integer): Integer;
+function WaypointRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_layerInterface: Integer; p_itemIndex: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
   l_layerManager: Integer;
@@ -398,7 +398,7 @@ var
   l_raceTrackGeographicMapCellTypeFactory: Integer;
   l_geographicMapCellType: Integer;
   l_index: Integer;
-  jfirst_N92894: Boolean;
+  jfirst_N93689: Boolean;
   l_cost: Integer;
   l_capital: Integer;
   l_stringBuffer: Integer;
@@ -439,7 +439,7 @@ begin
   end;
   if ((jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(DropCellPositionHistory__s_getInstance_0(), l_list) <> 0) or (jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(WaypointCellPositionHistory__s_getInstance_0(), l_list) <> 0)) then
   begin
-    jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -472,10 +472,10 @@ begin
   end;
   l_geographicMapCellType := 0;
   l_index := jm_size_0(l_list);
-  jfirst_N92894 := True;
+  jfirst_N93689 := True;
   while True do
   begin
-    jfirst_N92894 := False;
+    jfirst_N93689 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -488,7 +488,7 @@ begin
     end;
     if (jm_isPath_1__hO__xGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType) <> 0) then
     begin
-      jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
+      jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
       if (jexc <> 0) then
       begin
         Break;
@@ -628,7 +628,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1(l_layerManager, jr_strOf(l_layerInterface));
+    jm_append_1__hO__xRTSLayer(l_layerManager, l_layerInterface);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -655,7 +655,7 @@ begin
   end
   else
   begin
-    jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -675,7 +675,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointRTSFormInput__m_addWayPoint_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function WaypointRTSFormInput__m_addWayPoint_1__pO__xWaypointLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_stickyAssociatedAdvandedRtsLayer: Integer;

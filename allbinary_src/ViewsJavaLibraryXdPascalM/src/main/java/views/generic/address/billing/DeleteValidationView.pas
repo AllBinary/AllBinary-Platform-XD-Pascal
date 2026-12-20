@@ -78,7 +78,7 @@ begin
     Result := 0;
     Exit;
   end;
-  DeleteValidationView__uset_streetAddress(this, jm_get_1__hO(l_billingAddressesEntity, Integer__new_1(DeleteValidationView__uget_value(this))));
+  DeleteValidationView__uset_streetAddress(this, jm_get_1__hO__xInteger(l_billingAddressesEntity, Integer__new_1(DeleteValidationView__uget_value(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -104,7 +104,7 @@ begin
   Result := 0;
   Exit;
 end;
-function DeleteValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function DeleteValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

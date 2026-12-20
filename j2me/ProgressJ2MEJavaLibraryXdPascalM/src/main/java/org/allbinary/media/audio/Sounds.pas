@@ -78,7 +78,7 @@ var
   l_indexString: Integer;
   l_stringBuffer: Integer;
   l_i: Integer;
-  jfirst_N87397: Boolean;
+  jfirst_N82601: Boolean;
   l_soundInterface: Integer;
 begin
   Result := 0;
@@ -127,14 +127,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N87397 := True;
+  jfirst_N82601 := True;
   while True do
   begin
-    if (not jfirst_N87397) then
+    if (not jfirst_N82601) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N87397 := False;
+    jfirst_N82601 := False;
     if (not (l_i < jr_alen(l_soundInterfaceArray))) then
     begin
       Break;
@@ -223,7 +223,7 @@ var
   l_progressCanvas: Integer;
   l_player: Integer;
   l_index: Integer;
-  jfirst_N88354: Boolean;
+  jfirst_N83558: Boolean;
 begin
   Result := 0;
   jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_STOP_ALL(Sounds__uget_soundStrings(this)));
@@ -246,14 +246,14 @@ begin
   end;
   l_player := 0;
   l_index := 0;
-  jfirst_N88354 := True;
+  jfirst_N83558 := True;
   while True do
   begin
-    if (not jfirst_N88354) then
+    if (not jfirst_N83558) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N88354 := False;
+    jfirst_N83558 := False;
     if (not (l_index < jr_alen(l_soundInterfaceArray))) then
     begin
       Break;
@@ -293,7 +293,7 @@ var
   l_progressCanvas: Integer;
   l_player: Integer;
   l_index: Integer;
-  jfirst_N88859: Boolean;
+  jfirst_N84063: Boolean;
 begin
   Result := 0;
   jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_CLOSE_ALL(Sounds__uget_soundStrings(this)));
@@ -316,14 +316,14 @@ begin
   end;
   l_player := 0;
   l_index := 0;
-  jfirst_N88859 := True;
+  jfirst_N84063 := True;
   while True do
   begin
-    if (not jfirst_N88859) then
+    if (not jfirst_N84063) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N88859 := False;
+    jfirst_N84063 := False;
     if (not (l_index < jr_alen(l_soundInterfaceArray))) then
     begin
       Break;

@@ -34,13 +34,13 @@ begin
     Exit;
   end;
   ImageUnifierCell__initFields(this);
-  jm_setWidth_1__hO(this, l_width);
+  jm_setWidth_1__hO__xInteger(this, l_width);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setHeight_1__hO(this, l_height);
+  jm_setHeight_1__hO__xInteger(this, l_height);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -69,7 +69,7 @@ begin
   Result := ImageUnifierCell__uget_width(this);
   Exit;
 end;
-function ImageUnifierCell__m_setWidth_1__pO(this: Integer; p_width: Integer): Integer;
+function ImageUnifierCell__m_setWidth_1__pO__xInteger(this: Integer; p_width: Integer): Integer;
 var
   l_width: Integer;
 begin
@@ -84,7 +84,7 @@ begin
   Result := ImageUnifierCell__uget_height(this);
   Exit;
 end;
-function ImageUnifierCell__m_setHeight_1__pO(this: Integer; p_height: Integer): Integer;
+function ImageUnifierCell__m_setHeight_1__pO__xInteger(this: Integer; p_height: Integer): Integer;
 var
   l_height: Integer;
 begin

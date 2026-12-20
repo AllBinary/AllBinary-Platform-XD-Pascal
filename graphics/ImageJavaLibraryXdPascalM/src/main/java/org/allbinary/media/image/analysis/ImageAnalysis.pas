@@ -74,14 +74,14 @@ begin
   end;
   Result := this;
 end;
-function ImageAnalysis__m_process_2__pAO(this: Integer; p_bufferedImageArray: Integer; p_colorRangeInterface: Integer): Integer;
+function ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface(this: Integer; p_bufferedImageArray: Integer; p_colorRangeInterface: Integer): Integer;
 var
   l_bufferedImageArray: Integer;
   l_colorRangeInterface: Integer;
   l_commonStrings: Integer;
   l_imageAnalysisResultsArray: Integer;
   l_index: Integer;
-  jfirst_N69377: Boolean;
+  jfirst_N70371: Boolean;
 begin
   Result := 0;
   l_bufferedImageArray := p_bufferedImageArray;
@@ -105,14 +105,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69377 := True;
+  jfirst_N70371 := True;
   while True do
   begin
-    if (not jfirst_N69377) then
+    if (not jfirst_N70371) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69377 := False;
+    jfirst_N70371 := False;
     if (not (l_index < jr_alen(l_bufferedImageArray))) then
     begin
       Break;
@@ -140,9 +140,9 @@ var
   l_greenTotal: Integer;
   l_blueTotal: Integer;
   l_indexY: Integer;
-  jfirst_N69755: Boolean;
+  jfirst_N70749: Boolean;
   l_indexX: Integer;
-  jfirst_N69763: Boolean;
+  jfirst_N70757: Boolean;
   l_keyInteger: Integer;
   l_colorCacheable: Integer;
   l_color: Integer;
@@ -163,37 +163,37 @@ begin
   l_greenTotal := 0;
   l_blueTotal := 0;
   l_indexY := 0;
-  jfirst_N69755 := True;
+  jfirst_N70749 := True;
   while True do
   begin
-    if (not jfirst_N69755) then
+    if (not jfirst_N70749) then
     begin
       l_indexY := (l_indexY + 1);
     end;
-    jfirst_N69755 := False;
+    jfirst_N70749 := False;
     if (not (l_indexY < jm_getHeight_0(l_bufferedImage))) then
     begin
       Break;
     end;
     l_indexX := 0;
-    jfirst_N69763 := True;
+    jfirst_N70757 := True;
     while True do
     begin
-      if (not jfirst_N69763) then
+      if (not jfirst_N70757) then
       begin
         l_indexX := (l_indexX + 1);
       end;
-      jfirst_N69763 := False;
+      jfirst_N70757 := False;
       if (not (l_indexX < jm_getWidth_0(l_bufferedImage))) then
       begin
         Break;
       end;
-      l_keyInteger := Integer__s_valueOf_1__hU(jm_getRGB_2__hII(l_bufferedImage, l_indexX, l_indexY));
+      l_keyInteger := Integer__s_valueOf_1__hI(jm_getRGB_2__hII(l_bufferedImage, l_indexX, l_indexY));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_colorCacheable := jm_get_1__hO(ColorCacheFactory__s_getInstance_0(), l_keyInteger);
+      l_colorCacheable := jm_get_1__hO__xInteger(ColorCacheFactory__s_getInstance_0(), l_keyInteger);
       if (jexc <> 0) then
       begin
         Break;
@@ -203,12 +203,12 @@ begin
       begin
         Break;
       end;
-      ImageAnalysis__s_processColorRangeResults_3__hOOO(l_imageAnalysisResults, l_colorRangeInterface, l_color);
+      ImageAnalysis__s_processColorRangeResults_3__hOOO__xImageAnalysisResults_ColorRangeInterface_Color(l_imageAnalysisResults, l_colorRangeInterface, l_color);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      ImageAnalysis__s_processImageColorResults_3__hUOO(jm_getImageColorResults_0(l_imageAnalysisResults), l_colorRangeInterface, l_color);
+      ImageAnalysis__s_processImageColorResults_3__hUOO__xImageColorResults_ColorRangeInterface_Color(jm_getImageColorResults_0(l_imageAnalysisResults), l_colorRangeInterface, l_color);
       if (jexc <> 0) then
       begin
         Break;
@@ -283,7 +283,7 @@ begin
   l_imageAnalysisResults := p_imageAnalysisResults;
   l_colorRangeInterface := p_colorRangeInterface;
   l_color := p_color;
-  if (jm_isInRange_1__hO(l_colorRangeInterface, l_color) <> 0) then
+  if (jm_isInRange_1__hO__xColor(l_colorRangeInterface, l_color) <> 0) then
   begin
     jm_addMatchingPixelsChecked_0(jm_getImageColorRangeResults_0(l_imageAnalysisResults));
     if (jexc <> 0) then

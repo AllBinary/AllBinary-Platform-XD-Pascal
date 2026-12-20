@@ -85,7 +85,7 @@ begin
   Result := ScaleProcessor__sget_instanceC();
   Exit;
 end;
-function ScaleProcessor__m_update_8__pOAAIDDDD(this: Integer; p_originalImage: Integer; p_originalImageArray: Integer; p_ximageToShowArray: Integer; p_unused: Integer; p_scaleX: Integer; p_scaleY: Integer; p_maxScaleX: Integer; p_maxScaleY: Integer): Integer;
+function ScaleProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(this: Integer; p_originalImage: Integer; p_originalImageArray: Integer; p_ximageToShowArray: Integer; p_unused: Integer; p_scaleX: Integer; p_scaleY: Integer; p_maxScaleX: Integer; p_maxScaleY: Integer): Integer;
 var
   l_originalImage: Integer;
   l_originalImageArray: Integer;
@@ -108,7 +108,7 @@ begin
   l_maxScaleY := p_maxScaleY;
   while True do
   begin
-    jm_scale2_8__hOAAIDDDD(ScaleProcessor__uget_imageScaleUtil(this), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY);
+    jm_scale2_8__hOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(ScaleProcessor__uget_imageScaleUtil(this), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY);
     if (jexc <> 0) then
     begin
       Break;

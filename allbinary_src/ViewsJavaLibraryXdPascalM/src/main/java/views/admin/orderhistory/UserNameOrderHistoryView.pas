@@ -106,7 +106,7 @@ end;
 function UserNameOrderHistoryView__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, this);
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -116,6 +116,7 @@ begin
 end;
 function UserNameOrderHistoryView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N77904: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -126,7 +127,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N77904 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77904;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -156,7 +162,7 @@ begin
   end;
   Result := 0;
 end;
-function UserNameOrderHistoryView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function UserNameOrderHistoryView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -164,10 +170,11 @@ var
   l_orderReviewVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77180: Boolean;
+  jfirst_N78337: Boolean;
   l_orderHistory: Integer;
   l_orderHistoryNode: Integer;
   l_orderNode: Integer;
+  jreturn_N79234: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -195,14 +202,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N77180 := True;
+    jfirst_N78337 := True;
     while True do
     begin
-      if (not jfirst_N77180) then
+      if (not jfirst_N78337) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N77180 := False;
+      jfirst_N78337 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -212,7 +219,7 @@ begin
       begin
         Break;
       end;
-      l_orderHistoryNode := jm_toXmlNode_1__hO(l_orderHistory, l_document);
+      l_orderHistoryNode := jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document);
       if (jexc <> 0) then
       begin
         Break;
@@ -222,7 +229,7 @@ begin
       begin
         Break;
       end;
-      jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document));
+      jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document));
       if (jexc <> 0) then
       begin
         Break;
@@ -240,37 +247,42 @@ begin
         Break;
       end;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW()));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_node;
+    jreturn_N79234 := l_node;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79234;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -322,7 +334,7 @@ begin
   Result := 0;
   Exit;
 end;
-function UserNameOrderHistoryView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function UserNameOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

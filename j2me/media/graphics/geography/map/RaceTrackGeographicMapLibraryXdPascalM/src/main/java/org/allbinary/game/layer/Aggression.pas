@@ -95,7 +95,7 @@ begin
   Result := Aggression__uget_ram(this);
   Exit;
 end;
-function Aggression__m_setRam_1__pO(this: Integer; p_ram: Integer): Integer;
+function Aggression__m_setRam_1__pO__xInteger(this: Integer; p_ram: Integer): Integer;
 var
   l_ram: Integer;
 begin
@@ -110,7 +110,7 @@ begin
   Result := Aggression__uget_projectile(this);
   Exit;
 end;
-function Aggression__m_setProjectile_1__pO(this: Integer; p_projectile: Integer): Integer;
+function Aggression__m_setProjectile_1__pO__xInteger(this: Integer; p_projectile: Integer): Integer;
 var
   l_projectile: Integer;
 begin
@@ -125,7 +125,7 @@ begin
   Result := Aggression__uget_drops(this);
   Exit;
 end;
-function Aggression__m_setDrops_1__pO(this: Integer; p_drops: Integer): Integer;
+function Aggression__m_setDrops_1__pO__xInteger(this: Integer; p_drops: Integer): Integer;
 var
   l_drops: Integer;
 begin

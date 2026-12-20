@@ -237,7 +237,7 @@ function DisplayInfoSingleton__init_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N74100: Boolean;
+  jfirst_N78942: Boolean;
 begin
   Result := 0;
   Object__init_0(this);
@@ -249,14 +249,14 @@ begin
   DisplayInfoSingleton__initFields(this);
   l_size := jr_alen(DisplayInfoSingleton__uget_last(this));
   l_index := 0;
-  jfirst_N74100 := True;
+  jfirst_N78942 := True;
   while True do
   begin
-    if (not jfirst_N74100) then
+    if (not jfirst_N78942) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74100 := False;
+    jfirst_N78942 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

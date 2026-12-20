@@ -172,7 +172,7 @@ begin
   Result := 0;
   MyCanvasEventService__clinit();
   l_listener := p_listener;
-  jm_add_2__hOO(MyCanvasEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener);
+  jm_add_2__hOO__xClass_EventListener(MyCanvasEventService__sget_listenerList(), Object__m_getClass_0(l_listener), l_listener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -187,7 +187,7 @@ begin
   Result := 0;
   MyCanvasEventService__clinit();
   l_listener := p_listener;
-  jm_remove_2__hOO(MyCanvasEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener);
+  jm_remove_2__hOO__xClass_EventListener(MyCanvasEventService__sget_listenerList(), Object__m_getClass_0(l_listener), l_listener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -200,7 +200,7 @@ var
   l_evt: Integer;
   l_listeners: Integer;
   l_i: Integer;
-  jfirst_N67262: Boolean;
+  jfirst_N67367: Boolean;
 begin
   Result := 0;
   MyCanvasEventService__clinit();
@@ -212,23 +212,23 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N67262 := True;
+  jfirst_N67367 := True;
   while True do
   begin
-    if (not jfirst_N67262) then
+    if (not jfirst_N67367) then
     begin
       l_i := (l_i + 2);
     end;
-    jfirst_N67262 := False;
+    jfirst_N67367 := False;
     if (not (l_i < jr_alen(l_listeners))) then
     begin
       Break;
     end;
-    if (jr_aget(l_listeners, l_i) = jr_classNameOf(jr_aget(l_listeners, (l_i + 1)))) then
+    if (jr_aget(l_listeners, l_i) = Object__m_getClass_0(jr_aget(l_listeners, (l_i + 1)))) then
     begin
       if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DELETE()) = 0) then
       begin
-        jm_delete_1__hO((jr_aget(l_listeners, (l_i + 1))), l_evt);
+        jm_delete_1__hO__xMyCanvasEvent((jr_aget(l_listeners, (l_i + 1))), l_evt);
         if (jexc <> 0) then
         begin
           Break;
@@ -236,7 +236,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DUPLICATE()) = 0) then
       begin
-        jm_duplicate_1__hO((jr_aget(l_listeners, (l_i + 1))), l_evt);
+        jm_duplicate_1__hO__xMyCanvasEvent((jr_aget(l_listeners, (l_i + 1))), l_evt);
         if (jexc <> 0) then
         begin
           Break;
@@ -244,7 +244,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_SELECT()) = 0) then
       begin
-        jm_select_1__hO((jr_aget(l_listeners, (l_i + 1))), l_evt);
+        jm_select_1__hO__xMyCanvasEvent((jr_aget(l_listeners, (l_i + 1))), l_evt);
         if (jexc <> 0) then
         begin
           Break;
@@ -252,7 +252,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_ROTATE()) = 0) then
       begin
-        jm_rotate_1__hO((jr_aget(l_listeners, (l_i + 1))), l_evt);
+        jm_rotate_1__hO__xMyCanvasEvent((jr_aget(l_listeners, (l_i + 1))), l_evt);
         if (jexc <> 0) then
         begin
           Break;
@@ -260,7 +260,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_EXPLODE()) = 0) then
       begin
-        jm_explode_1__hO((jr_aget(l_listeners, (l_i + 1))), l_evt);
+        jm_explode_1__hO__xMyCanvasEvent((jr_aget(l_listeners, (l_i + 1))), l_evt);
         if (jexc <> 0) then
         begin
           Break;
@@ -268,7 +268,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_AUTOEXPLODE()) = 0) then
       begin
-        jm_autoExplode_1__hO((jr_aget(l_listeners, (l_i + 1))), l_evt);
+        jm_autoExplode_1__hO__xMyCanvasEvent((jr_aget(l_listeners, (l_i + 1))), l_evt);
         if (jexc <> 0) then
         begin
           Break;
@@ -276,7 +276,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_CENTER()) = 0) then
       begin
-        jm_center_1__hO((jr_aget(l_listeners, (l_i + 1))), l_evt);
+        jm_center_1__hO__xMyCanvasEvent((jr_aget(l_listeners, (l_i + 1))), l_evt);
         if (jexc <> 0) then
         begin
           Break;

@@ -56,7 +56,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_inputTypeString := DomNodeHelper__s_getTextNodeValue_1__hO(l_actionNode);
+  l_inputTypeString := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_actionNode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -70,7 +70,7 @@ begin
   end;
   if (l_timeNode <> 0) then
   begin
-    l_delayString := DomNodeHelper__s_getTextNodeValue_1__hO(l_timeNode);
+    l_delayString := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_timeNode);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -92,7 +92,7 @@ begin
       Exit;
     end;
   end;
-  jm_setInputRobotInterface_1__hU(this, jm_get_1__hS(InputRobotFactory__s_getInstance_0(), l_inputTypeString));
+  jm_setInputRobotInterface_1__hU__xInputRobotInterface(this, jm_get_1__hS(InputRobotFactory__s_getInstance_0(), l_inputTypeString));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -162,7 +162,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setInputRobotInterface_1__hU(this, jm_get_1__hO(l_inputRobotFactory, jm_next_0(l_iterator)));
+  jm_setInputRobotInterface_1__hU__xInputRobotInterface(this, jm_get_1__hO__xString(l_inputRobotFactory, jm_next_0(l_iterator)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -238,7 +238,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function BasicProfileActionScriptInput__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function BasicProfileActionScriptInput__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -254,7 +254,7 @@ begin
   Result := l_node;
   Exit;
 end;
-function BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO(this: Integer; p_inputRobotInterface: Integer): Integer;
+function BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO__xInputRobotInterface(this: Integer; p_inputRobotInterface: Integer): Integer;
 var
   l_inputRobotInterface: Integer;
 begin

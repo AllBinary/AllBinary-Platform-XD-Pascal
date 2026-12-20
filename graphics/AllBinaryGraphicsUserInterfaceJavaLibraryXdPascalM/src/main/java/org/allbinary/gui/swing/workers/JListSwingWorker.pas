@@ -34,13 +34,13 @@ begin
     Exit;
   end;
   JListSwingWorker__initFields(this);
-  jm_setJList_1__hO(this, l_jList);
+  jm_setJList_1__hO__xJList(this, l_jList);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setListModel_1__hO(this, l_listModel);
+  jm_setListModel_1__hO__xListModel(this, l_listModel);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -86,7 +86,7 @@ begin
   Result := JListSwingWorker__uget_jList(this);
   Exit;
 end;
-function JListSwingWorker__m_setJList_1__pO(this: Integer; p_jList: Integer): Integer;
+function JListSwingWorker__m_setJList_1__pO__xJList(this: Integer; p_jList: Integer): Integer;
 var
   l_jList: Integer;
 begin
@@ -101,7 +101,7 @@ begin
   Result := JListSwingWorker__uget_listModel(this);
   Exit;
 end;
-function JListSwingWorker__m_setListModel_1__pO(this: Integer; p_listModel: Integer): Integer;
+function JListSwingWorker__m_setListModel_1__pO__xListModel(this: Integer; p_listModel: Integer): Integer;
 var
   l_listModel: Integer;
 begin

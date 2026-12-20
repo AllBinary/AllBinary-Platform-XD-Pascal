@@ -126,8 +126,10 @@ var
   l_border: Integer;
   l_backgroundBasicColor: Integer;
   l_foregroundBasicColor: Integer;
+  jreturn_N80568: Integer;
   l_commonStrings: Integer;
   l_logUtil: Integer;
+  jreturn_N80537: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -142,7 +144,12 @@ begin
   begin
     if (l_formPaintableFactory = ItemPaintableFactory__s_getInstance_0()) then
     begin
-      Result := ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, ($FFFFFFFD), l_backgroundBasicColor, l_foregroundBasicColor);
+      jreturn_N80568 := ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, ($FFFFFFFD), l_backgroundBasicColor, l_foregroundBasicColor);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N80568;
       Exit;
     end
     else
@@ -162,7 +169,12 @@ begin
       begin
         Break;
       end;
-      Result := PaintableForm__s_getNullPaintableForm_0();
+      jreturn_N80537 := PaintableForm__s_getNullPaintableForm_0();
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N80537;
       Exit;
     end;
     Break;
@@ -513,7 +525,7 @@ var
   l_nextItem: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N89449: Boolean;
+  jfirst_N84530: Boolean;
 begin
   Result := 0;
   l_item := p_item;
@@ -525,14 +537,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N89449 := True;
+  jfirst_N84530 := True;
   while True do
   begin
-    if (not jfirst_N89449) then
+    if (not jfirst_N84530) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N89449 := False;
+    jfirst_N84530 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -577,7 +589,7 @@ var
   l_height: Integer;
   l_diffX: Integer;
   l_index: Integer;
-  jfirst_N90411: Boolean;
+  jfirst_N85492: Boolean;
 begin
   Result := 0;
   l_point := p_point;
@@ -664,14 +676,14 @@ begin
   l_height := 0;
   l_diffX := 0;
   l_index := l_start;
-  jfirst_N90411 := True;
+  jfirst_N85492 := True;
   while True do
   begin
-    if (not jfirst_N90411) then
+    if (not jfirst_N85492) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N90411 := False;
+    jfirst_N85492 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

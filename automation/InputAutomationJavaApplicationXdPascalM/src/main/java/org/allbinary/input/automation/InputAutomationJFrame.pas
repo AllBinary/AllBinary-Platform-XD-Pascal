@@ -76,7 +76,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_url := jm_getResource_1__hS(jr_classNameOf(this), jr_str(jls_c2e442cfcf67e7fc));
+  l_url := jm_getResource_1__hS(Object__m_getClass_0(this), jr_str(jls_c2e442cfcf67e7fc));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -88,13 +88,13 @@ begin
     Result := 0;
     Exit;
   end;
-  InputAutomationJFrame__uset_helpSet(this, jm_getHelpSet_1__hO(JavaHelpUtil__s_getInstance_0(), l_url));
+  InputAutomationJFrame__uset_helpSet(this, jm_getHelpSet_1__hO__xURL(JavaHelpUtil__s_getInstance_0(), l_url));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_url := jm_getResource_1__hS(jr_classNameOf(this), jr_str(jls_d1c7c992ac67c36e));
+  l_url := jm_getResource_1__hS(Object__m_getClass_0(this), jr_str(jls_d1c7c992ac67c36e));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -106,7 +106,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setIconImage_1__hU(this, jm_getImage_0(l_imageIcon));
+  jm_setIconImage_1__hU__xImage(this, jm_getImage_0(l_imageIcon));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -135,7 +135,7 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationJFrame__m_helpSetAdded_1__pO(this: Integer; p_helpSetEvent: Integer): Integer;
+function InputAutomationJFrame__m_helpSetAdded_1__pO__xHelpSetEvent(this: Integer; p_helpSetEvent: Integer): Integer;
 var
   l_helpSetEvent: Integer;
 begin
@@ -149,7 +149,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame__m_helpSetRemoved_1__pO(this: Integer; p_helpSetEvent: Integer): Integer;
+function InputAutomationJFrame__m_helpSetRemoved_1__pO__xHelpSetEvent(this: Integer; p_helpSetEvent: Integer): Integer;
 var
   l_helpSetEvent: Integer;
 begin
@@ -175,7 +175,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_init_1__hU(l_inputAutomationConfigurationFactory, InputAutomationClientInformationFactory__s_getInstance_0());
+  jm_init_1__hU__xInputAutomationClientInformation(l_inputAutomationConfigurationFactory, InputAutomationClientInformationFactory__s_getInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -347,7 +347,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setMinimumSize_1__hO(InputAutomationJFrame__uget_noModuleSelectedJDialog(this), Dimension__new_2(200, 100));
+  jm_setMinimumSize_1__hO__xDimension(InputAutomationJFrame__uget_noModuleSelectedJDialog(this), Dimension__new_2(200, 100));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -365,31 +365,31 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(jm_getContentPane_0(InputAutomationJFrame__uget_noModuleSelectedJDialog(this)), l_noModuleSelectedJDialogLayout);
+  jm_setLayout_1__hO__xGroupLayout(jm_getContentPane_0(InputAutomationJFrame__uget_noModuleSelectedJDialog(this)), l_noModuleSelectedJDialogLayout);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setHorizontalGroup_1__hU(l_noModuleSelectedJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_noModuleSelectedJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_noModuleSelectedJDialogLayout)), InputAutomationJFrame__uget_noModuleSelectedJLabel(this)), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())));
+  jm_setHorizontalGroup_1__hU(l_noModuleSelectedJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hI(l_noModuleSelectedJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO__xJLabel(jm_addContainerGap_0(jm_createSequentialGroup_0(l_noModuleSelectedJDialogLayout)), InputAutomationJFrame__uget_noModuleSelectedJLabel(this)), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setVerticalGroup_1__hU(l_noModuleSelectedJDialogLayout, jm_addComponent_5__hOUUII(jm_createParallelGroup_1__hU(l_noModuleSelectedJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), InputAutomationJFrame__uget_noModuleSelectedJLabel(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 48, Short__sget_MAX_VALUE()));
+  jm_setVerticalGroup_1__hU(l_noModuleSelectedJDialogLayout, jm_addComponent_5__hOIIII__xJLabel_int_int_int_short(jm_createParallelGroup_1__hI(l_noModuleSelectedJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), InputAutomationJFrame__uget_noModuleSelectedJLabel(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 48, Short__sget_MAX_VALUE()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  InputAutomationJFrame__u_setDefaultCloseOperation_1__hU(this, WindowConstants__sget_EXIT_ON_CLOSE());
+  InputAutomationJFrame__u_setDefaultCloseOperation_1__hI(this, WindowConstants__sget_EXIT_ON_CLOSE());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setMinimumSize_1__hO(this, Dimension__new_2(325, 215));
+  jm_setMinimumSize_1__hO__xDimension(this, Dimension__new_2(325, 215));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -401,31 +401,31 @@ begin
     Result := 0;
     Exit;
   end;
-  InputAutomationJFrame__u_addWindowFocusListener_1__hO(this, InputAutomationJFrame_1__new_1(this));
+  InputAutomationJFrame__u_addWindowFocusListener_1__hO__xWindowFocusListener(this, InputAutomationJFrame_1__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  InputAutomationJFrame__u_addFocusListener_1__hO(this, InputAutomationJFrame_2__new_1(this));
+  InputAutomationJFrame__u_addFocusListener_1__hO__xFocusAdapter(this, InputAutomationJFrame_2__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setMinimumSize_1__hO(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), Dimension__new_2(320, 200));
+  jm_setMinimumSize_1__hO__xDimension(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), Dimension__new_2(320, 200));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setMinimumSize_1__hO(InputAutomationJFrame__uget_inputAutomationModuleJList(this), Dimension__new_2(200, 0));
+  jm_setMinimumSize_1__hO__xDimension(InputAutomationJFrame__uget_inputAutomationModuleJList(this), Dimension__new_2(200, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_addListSelectionListener_1__hO(InputAutomationJFrame__uget_inputAutomationModuleJList(this), InputAutomationJFrame_3__new_1(this));
+  jm_addListSelectionListener_1__hO__xListSelectionListener(InputAutomationJFrame__uget_inputAutomationModuleJList(this), InputAutomationJFrame_3__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -443,25 +443,25 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(InputAutomationJFrame__uget_inputAutomationModuleJPanel(this), l_inputAutomationModuleJPanelLayout);
+  jm_setLayout_1__hO__xGroupLayout(InputAutomationJFrame__uget_inputAutomationModuleJPanel(this), l_inputAutomationModuleJPanelLayout);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setHorizontalGroup_1__hU(l_inputAutomationModuleJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_inputAutomationModuleJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_4__hOUIU(jm_createSequentialGroup_0(l_inputAutomationModuleJPanelLayout), InputAutomationJFrame__uget_jScrollPane1(this), GroupLayout__sget_PREFERRED_SIZE(), 199, GroupLayout__sget_PREFERRED_SIZE()), 367, Short__sget_MAX_VALUE())));
+  jm_setHorizontalGroup_1__hU(l_inputAutomationModuleJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hI(l_inputAutomationModuleJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_4__hOIII__xJScrollPane_int_int_int(jm_createSequentialGroup_0(l_inputAutomationModuleJPanelLayout), InputAutomationJFrame__uget_jScrollPane1(this), GroupLayout__sget_PREFERRED_SIZE(), 199, GroupLayout__sget_PREFERRED_SIZE()), 367, Short__sget_MAX_VALUE())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setVerticalGroup_1__hU(l_inputAutomationModuleJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_inputAutomationModuleJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addComponent_4__hOUIU(jm_createSequentialGroup_0(l_inputAutomationModuleJPanelLayout), InputAutomationJFrame__uget_jScrollPane1(this), GroupLayout__sget_PREFERRED_SIZE(), 330, GroupLayout__sget_PREFERRED_SIZE()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())));
+  jm_setVerticalGroup_1__hU(l_inputAutomationModuleJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hI(l_inputAutomationModuleJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_4__hOIII__xJScrollPane_int_int_int(jm_createSequentialGroup_0(l_inputAutomationModuleJPanelLayout), InputAutomationJFrame__uget_jScrollPane1(this), GroupLayout__sget_PREFERRED_SIZE(), 330, GroupLayout__sget_PREFERRED_SIZE()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_addTab_2__hSO(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jr_str(jls_bf17ac149e2e7a53), InputAutomationJFrame__uget_inputAutomationModuleJPanel(this));
+  jm_addTab_2__hSO__xString_JPanel(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jr_str(jls_bf17ac149e2e7a53), InputAutomationJFrame__uget_inputAutomationModuleJPanel(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -473,25 +473,25 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this), l_automationModuleConfigurationJPanelLayout);
+  jm_setLayout_1__hO__xGroupLayout(InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this), l_automationModuleConfigurationJPanelLayout);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setHorizontalGroup_1__hU(l_automationModuleConfigurationJPanelLayout, jm_addGap_3__hIII(jm_createParallelGroup_1__hU(l_automationModuleConfigurationJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0, 566, Short__sget_MAX_VALUE()));
+  jm_setHorizontalGroup_1__hU(l_automationModuleConfigurationJPanelLayout, jm_addGap_3__hIII(jm_createParallelGroup_1__hI(l_automationModuleConfigurationJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0, 566, Short__sget_MAX_VALUE()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setVerticalGroup_1__hU(l_automationModuleConfigurationJPanelLayout, jm_addGap_3__hIII(jm_createParallelGroup_1__hU(l_automationModuleConfigurationJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0, 334, Short__sget_MAX_VALUE()));
+  jm_setVerticalGroup_1__hU(l_automationModuleConfigurationJPanelLayout, jm_addGap_3__hIII(jm_createParallelGroup_1__hI(l_automationModuleConfigurationJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0, 334, Short__sget_MAX_VALUE()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_addTab_2__hSO(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jr_str(jls_254f642527b45bc2), InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this));
+  jm_addTab_2__hSO__xString_JPanel(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jr_str(jls_254f642527b45bc2), InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -515,7 +515,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addActionListener_1__hO(InputAutomationJFrame__uget_startJMenuItem(this), InputAutomationJFrame_4__new_1(this));
+  jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_startJMenuItem(this), InputAutomationJFrame_4__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -533,7 +533,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addActionListener_1__hO(InputAutomationJFrame__uget_stopJMenuItem(this), InputAutomationJFrame_5__new_1(this));
+  jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_stopJMenuItem(this), InputAutomationJFrame_5__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -557,7 +557,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addActionListener_1__hO(InputAutomationJFrame__uget_optionsJMenu(this), InputAutomationJFrame_6__new_1(this));
+  jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_optionsJMenu(this), InputAutomationJFrame_6__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -581,7 +581,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addActionListener_1__hO(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this), InputAutomationJFrame_7__new_1(this));
+  jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this), InputAutomationJFrame_7__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -611,7 +611,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addActionListener_1__hO(InputAutomationJFrame__uget_helpJMenuItem(this), InputAutomationJFrame_8__new_1(this));
+  jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_helpJMenuItem(this), InputAutomationJFrame_8__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -629,7 +629,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addActionListener_1__hO(InputAutomationJFrame__uget_updatesJMenuItem(this), InputAutomationJFrame_9__new_1(this));
+  jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_updatesJMenuItem(this), InputAutomationJFrame_9__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -647,7 +647,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addActionListener_1__hO(InputAutomationJFrame__uget_subscriptionJMenuItem(this), InputAutomationJFrame_10__new_1(this));
+  jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_subscriptionJMenuItem(this), InputAutomationJFrame_10__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -665,7 +665,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addActionListener_1__hO(InputAutomationJFrame__uget_modulesJMenuItem(this), InputAutomationJFrame_11__new_1(this));
+  jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_modulesJMenuItem(this), InputAutomationJFrame_11__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -683,7 +683,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addActionListener_1__hO(InputAutomationJFrame__uget_aboutJMenuItem(this), InputAutomationJFrame_12__new_1(this));
+  jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_aboutJMenuItem(this), InputAutomationJFrame_12__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -713,19 +713,19 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(InputAutomationJFrame__u_getContentPane_0(this), l_layout);
+  jm_setLayout_1__hO__xGroupLayout(InputAutomationJFrame__u_getContentPane_0(this), l_layout);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_5__hOUUII(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 571, Short__sget_MAX_VALUE()));
+  jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_5__hOIIII__xJTabbedPane_int_int_int_short(jm_createParallelGroup_1__hI(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 571, Short__sget_MAX_VALUE()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setVerticalGroup_1__hU(l_layout, jm_addComponent_5__hOUUII(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 359, Short__sget_MAX_VALUE()));
+  jm_setVerticalGroup_1__hU(l_layout, jm_addComponent_5__hOIIII__xJTabbedPane_int_int_int_short(jm_createParallelGroup_1__hI(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 359, Short__sget_MAX_VALUE()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -739,7 +739,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_e: Integer;
@@ -773,7 +773,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_e: Integer;
@@ -807,7 +807,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_textJDialog: Integer;
@@ -834,7 +834,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_e: Integer;
@@ -868,7 +868,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -882,7 +882,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -890,7 +890,7 @@ begin
   l_evt := p_evt;
   Result := 0;
 end;
-function InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -898,7 +898,7 @@ begin
   l_evt := p_evt;
   Result := 0;
 end;
-function InputAutomationJFrame__m_formWindowLostFocus_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame__m_formWindowLostFocus_1__pO__xAwtWindowEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -912,7 +912,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame__m_formWindowGainedFocus_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame__m_formWindowGainedFocus_1__pO__xAwtWindowEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -938,7 +938,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame__m_formFocusLost_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame__m_formFocusLost_1__pO__xAwtFocusEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -946,7 +946,7 @@ begin
   l_evt := p_evt;
   Result := 0;
 end;
-function InputAutomationJFrame__m_formFocusGained_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame__m_formFocusGained_1__pO__xAwtFocusEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -954,7 +954,7 @@ begin
   l_evt := p_evt;
   Result := 0;
 end;
-function InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO__xListSelectionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_gameAutomationRobotModuleNameString: Integer;
@@ -987,12 +987,12 @@ begin
       begin
         Break;
       end;
-      jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_4__hUUUU(jm_addGap_3__hIII(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0, 395, Short__sget_MAX_VALUE()), jm_getConfigurationJPanel_0(InputAutomationJFrame__uget_inputAutomationModuleInterface(this)), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()));
+      jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_4__hUIII__xJPanel_int_int_int(jm_addGap_3__hIII(jm_createParallelGroup_1__hI(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0, 395, Short__sget_MAX_VALUE()), jm_getConfigurationJPanel_0(InputAutomationJFrame__uget_inputAutomationModuleInterface(this)), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_setVerticalGroup_1__hU(l_layout, jm_addComponent_4__hUUUU(jm_addGap_3__hIII(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0, 256, Short__sget_MAX_VALUE()), jm_getConfigurationJPanel_0(InputAutomationJFrame__uget_inputAutomationModuleInterface(this)), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()));
+      jm_setVerticalGroup_1__hU(l_layout, jm_addComponent_4__hUIII__xJPanel_int_int_int(jm_addGap_3__hIII(jm_createParallelGroup_1__hI(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0, 256, Short__sget_MAX_VALUE()), jm_getConfigurationJPanel_0(InputAutomationJFrame__uget_inputAutomationModuleInterface(this)), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()));
       if (jexc <> 0) then
       begin
         Break;
@@ -1041,7 +1041,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1073,7 +1073,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_e: Integer;
@@ -1214,19 +1214,19 @@ begin
     Result := 0;
     Exit;
   end;
-  URLGLOBALS__s_init_1__hO(l_appUrlGlobals);
+  URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  WebappClassLoaderInfo__s_setLoader_1__hU(jm_getClassLoader_0(jr_classNameOf(l_appUrlGlobals)));
+  WebappClassLoaderInfo__s_setLoader_1__hU(jm_getClassLoader_0(Object__m_getClass_0(l_appUrlGlobals)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  EventQueue__s_invokeLater_1__hO(InputAutomationJFrame_13__new_2(0, l_inputAutomationBundleActivatorListenerInterface));
+  EventQueue__s_invokeLater_1__hO__xARunnable(InputAutomationJFrame_13__new_2(0, l_inputAutomationBundleActivatorListenerInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1255,7 +1255,7 @@ begin
   Result := InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this);
   Exit;
 end;
-function InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO(this: Integer; p_automationModuleConfigurationJPanel: Integer): Integer;
+function InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO__xJPanel(this: Integer; p_automationModuleConfigurationJPanel: Integer): Integer;
 var
   l_automationModuleConfigurationJPanel: Integer;
 begin
@@ -1264,7 +1264,7 @@ begin
   InputAutomationJFrame__uset_automationModuleConfigurationJPanel(this, l_automationModuleConfigurationJPanel);
   Result := 0;
 end;
-function InputAutomationJFrame__m_onAdd_1__pO(this: Integer; p_inputAutomationRobotChangeEvent: Integer): Integer;
+function InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationRobotChangeEvent(this: Integer; p_inputAutomationRobotChangeEvent: Integer): Integer;
 var
   l_inputAutomationRobotChangeEvent: Integer;
   l_e: Integer;
@@ -1303,7 +1303,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame__m_onRemove_1__pO(this: Integer; p_inputAutomationRobotChangeEvent: Integer): Integer;
+function InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationRobotChangeEvent(this: Integer; p_inputAutomationRobotChangeEvent: Integer): Integer;
 var
   l_inputAutomationRobotChangeEvent: Integer;
   l_e: Integer;
@@ -1342,7 +1342,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame__m_onAdd_1__pO(this: Integer; p_inputAutomationConfigurationChangeEvent: Integer): Integer;
+function InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationConfigurationModuleChangeEvent(this: Integer; p_inputAutomationConfigurationChangeEvent: Integer): Integer;
 var
   l_inputAutomationConfigurationChangeEvent: Integer;
   l_e: Integer;
@@ -1356,7 +1356,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hU(InputAutomationJFrame__uget_inputAutomationModuleConfigurations(this), jm_getInputAutomationModuleConfiguration_0(l_inputAutomationConfigurationChangeEvent));
+    jm_add_1__hU__xInputAutomationModuleConfiguration(InputAutomationJFrame__uget_inputAutomationModuleConfigurations(this), jm_getInputAutomationModuleConfiguration_0(l_inputAutomationConfigurationChangeEvent));
     if (jexc <> 0) then
     begin
       Break;
@@ -1386,7 +1386,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame__m_onRemove_1__pO(this: Integer; p_inputAutomationConfigurationChangeEvent: Integer): Integer;
+function InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationConfigurationModuleChangeEvent(this: Integer; p_inputAutomationConfigurationChangeEvent: Integer): Integer;
 var
   l_inputAutomationConfigurationChangeEvent: Integer;
   l_inputAutomationConfiguration: Integer;
@@ -1443,7 +1443,7 @@ begin
     begin
       Break;
     end;
-    jm_remove_1__hU(l_inputAutomationModuleConfigurations, jm_getInputAutomationModuleConfiguration_0(l_inputAutomationConfigurationChangeEvent));
+    jm_remove_1__hU__xInputAutomationModuleConfiguration(l_inputAutomationModuleConfigurations, jm_getInputAutomationModuleConfiguration_0(l_inputAutomationConfigurationChangeEvent));
     if (jexc <> 0) then
     begin
       Break;
@@ -1507,13 +1507,13 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationJFrame_1__m_windowGainedFocus_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame_1__m_windowGainedFocus_1__pO__xAwtWindowEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU(this, l_evt);
+  InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1521,13 +1521,13 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame_1__m_windowLostFocus_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame_1__m_windowLostFocus_1__pO__xAwtWindowEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  InputAutomationJFrame_1__u_formWindowLostFocus_1__hU(this, l_evt);
+  InputAutomationJFrame_1__u_formWindowLostFocus_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1569,13 +1569,13 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationJFrame_2__m_focusGained_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame_2__m_focusGained_1__pO__xAwtFocusEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  InputAutomationJFrame_2__u_formFocusGained_1__hU(this, l_evt);
+  InputAutomationJFrame_2__u_formFocusGained_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1583,13 +1583,13 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationJFrame_2__m_focusLost_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame_2__m_focusLost_1__pO__xAwtFocusEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  InputAutomationJFrame_2__u_formFocusLost_1__hU(this, l_evt);
+  InputAutomationJFrame_2__u_formFocusLost_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1631,13 +1631,13 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationJFrame_3__m_valueChanged_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame_3__m_valueChanged_1__pO__xListSelectionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU(this, l_evt);
+  InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1679,13 +1679,13 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationJFrame_4__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame_4__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU(this, l_evt);
+  InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1727,13 +1727,13 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationJFrame_5__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame_5__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU(this, l_evt);
+  InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1775,13 +1775,13 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationJFrame_6__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame_6__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU(this, l_evt);
+  InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1823,13 +1823,13 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationJFrame_7__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame_7__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU(this, l_evt);
+  InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1871,13 +1871,13 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationJFrame_8__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame_8__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU(this, l_evt);
+  InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1919,13 +1919,13 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationJFrame_9__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame_9__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU(this, l_evt);
+  InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1967,13 +1967,13 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationJFrame_10__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame_10__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU(this, l_evt);
+  InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2015,13 +2015,13 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationJFrame_11__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame_11__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU(this, l_evt);
+  InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2063,13 +2063,13 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationJFrame_12__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function InputAutomationJFrame_12__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU(this, l_evt);
+  InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2143,7 +2143,7 @@ begin
     begin
       Break;
     end;
-    jm_addListener_1__hU(InputRobotFactory__s_getInstance_0(), InputAutomationJFrame__s_getInstance_0());
+    jm_addListener_1__hU__xInputAutomationJFrame(InputRobotFactory__s_getInstance_0(), InputAutomationJFrame__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Break;

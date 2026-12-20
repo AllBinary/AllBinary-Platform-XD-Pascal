@@ -108,7 +108,7 @@ var
   l_nextLayerInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72815: Boolean;
+  jfirst_N71536: Boolean;
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
@@ -128,14 +128,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N72815 := True;
+    jfirst_N71536 := True;
     while True do
     begin
-      if (not jfirst_N72815) then
+      if (not jfirst_N71536) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N72815 := False;
+      jfirst_N71536 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -176,7 +176,7 @@ var
   l_nextLayerInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73217: Boolean;
+  jfirst_N71938: Boolean;
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
@@ -188,14 +188,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N73217 := True;
+  jfirst_N71938 := True;
   while True do
   begin
-    if (not jfirst_N73217) then
+    if (not jfirst_N71938) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73217 := False;
+    jfirst_N71938 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -349,7 +349,7 @@ var
   l_y: Integer;
   l_comp: Integer;
   l_index: Integer;
-  jfirst_N74388: Boolean;
+  jfirst_N73109: Boolean;
 begin
   Result := 0;
   l_g := p_g;
@@ -357,10 +357,10 @@ begin
   l_y := p_y;
   l_comp := 0;
   l_index := jm_size_0(LayerManager__uget_list(this));
-  jfirst_N74388 := True;
+  jfirst_N73109 := True;
   while True do
   begin
-    jfirst_N74388 := False;
+    jfirst_N73109 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

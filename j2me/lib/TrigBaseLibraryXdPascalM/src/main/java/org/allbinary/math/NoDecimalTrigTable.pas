@@ -4464,10 +4464,10 @@ var
   l_ratio: Integer;
   l_dxl: Integer;
   l_index: Integer;
-  jfirst_N107422: Boolean;
-  jfirst_N107219: Boolean;
-  jfirst_N106876: Boolean;
-  jfirst_N106673: Boolean;
+  jfirst_N106635: Boolean;
+  jfirst_N106432: Boolean;
+  jfirst_N106089: Boolean;
+  jfirst_N105886: Boolean;
   l_stringBuffer: Integer;
 begin
   Result := 0;
@@ -4493,14 +4493,14 @@ begin
   if ((l_dx >= 0) and (l_dy < 0)) then
   begin
     l_index := 180;
-    jfirst_N107422 := True;
+    jfirst_N106635 := True;
     while True do
     begin
-      if (not jfirst_N107422) then
+      if (not jfirst_N106635) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N107422 := False;
+      jfirst_N106635 := False;
       if (not (l_index > 90)) then
       begin
         Break;
@@ -4528,14 +4528,14 @@ begin
   else if ((l_dx < 0) and (l_dy <= 0)) then
   begin
     l_index := 270;
-    jfirst_N107219 := True;
+    jfirst_N106432 := True;
     while True do
     begin
-      if (not jfirst_N107219) then
+      if (not jfirst_N106432) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N107219 := False;
+      jfirst_N106432 := False;
       if (not (l_index > 180)) then
       begin
         Break;
@@ -4555,14 +4555,14 @@ begin
   else if ((l_dx < 0) and (l_dy > 0)) then
   begin
     l_index := ((jr_alen(NoDecimalTrigTable__uget_noDecimalTan(this)) - 1));
-    jfirst_N106876 := True;
+    jfirst_N106089 := True;
     while True do
     begin
-      if (not jfirst_N106876) then
+      if (not jfirst_N106089) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N106876 := False;
+      jfirst_N106089 := False;
       if (not (l_index > 270)) then
       begin
         Break;
@@ -4590,14 +4590,14 @@ begin
   else if ((l_dx >= 0) and (l_dy >= 0)) then
   begin
     l_index := 90;
-    jfirst_N106673 := True;
+    jfirst_N105886 := True;
     while True do
     begin
-      if (not jfirst_N106673) then
+      if (not jfirst_N105886) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N106673 := False;
+      jfirst_N105886 := False;
       if (not (l_index > 0)) then
       begin
         Break;
@@ -4695,9 +4695,9 @@ var
   l_angleFactory: Integer;
   l_angle: Integer;
   l_index: Integer;
-  jfirst_N109280: Boolean;
+  jfirst_N108493: Boolean;
   l_index2: Integer;
-  jfirst_N109288: Boolean;
+  jfirst_N108501: Boolean;
 begin
   Result := 0;
   l_screenX := p_screenX;
@@ -4791,27 +4791,27 @@ begin
   end;
   l_angle := 0;
   l_index := 0;
-  jfirst_N109280 := True;
+  jfirst_N108493 := True;
   while True do
   begin
-    if (not jfirst_N109280) then
+    if (not jfirst_N108493) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N109280 := False;
+    jfirst_N108493 := False;
     if (not (l_index < jr_alen(l_dx))) then
     begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N109288 := True;
+    jfirst_N108501 := True;
     while True do
     begin
-      if (not jfirst_N109288) then
+      if (not jfirst_N108501) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N109288 := False;
+      jfirst_N108501 := False;
       if (not (l_index2 < jr_alen(l_dy))) then
       begin
         Break;

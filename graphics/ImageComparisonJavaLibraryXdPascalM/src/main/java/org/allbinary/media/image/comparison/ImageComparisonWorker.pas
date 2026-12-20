@@ -89,13 +89,13 @@ begin
   ImageComparisonWorker__uset_running(this, l_running);
   Result := 0;
 end;
-function ImageComparisonWorker__m_onCaptureEvent_1__pO(this: Integer; p_capturedImageWorkerResultsEvent: Integer): Integer;
+function ImageComparisonWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent(this: Integer; p_capturedImageWorkerResultsEvent: Integer): Integer;
 var
   l_capturedImageWorkerResultsEvent: Integer;
 begin
   Result := 0;
   l_capturedImageWorkerResultsEvent := p_capturedImageWorkerResultsEvent;
-  jm_add_1__hO(ImageComparisonWorker__uget_bufferedImageVector(this), l_capturedImageWorkerResultsEvent);
+  jm_add_1__hO__xCapturedImageWorkerResultsEvent(ImageComparisonWorker__uget_bufferedImageVector(this), l_capturedImageWorkerResultsEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -112,13 +112,13 @@ begin
   end;
   Result := 0;
 end;
-function ImageComparisonWorker__m_onEvent_1__pO(this: Integer; p_allBinaryEventObject: Integer): Integer;
+function ImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_allBinaryEventObject: Integer): Integer;
 var
   l_allBinaryEventObject: Integer;
 begin
   Result := 0;
   l_allBinaryEventObject := p_allBinaryEventObject;
-  jm_onCaptureEvent_1__hO(this, l_allBinaryEventObject);
+  jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent(this, l_allBinaryEventObject);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -193,17 +193,17 @@ begin
         begin
           Break;
         end;
-        jm_add_1__hO(ImageComparisonResultCacheSingleton__s_getInstance_0(), l_imageComparisonResultFrameCacheable);
+        jm_add_1__hO__xImageComparisonResultFrameCacheable(ImageComparisonResultCacheSingleton__s_getInstance_0(), l_imageComparisonResultFrameCacheable);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_fireEvent_1__hO(this, ImageComparisonResultsEvent__new_2(this, l_imageComparisonResult));
+        jm_fireEvent_1__hO__xImageComparisonResultsEvent(this, ImageComparisonResultsEvent__new_2(this, l_imageComparisonResult));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hO(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_8b72980b141bab7f)), jm_toString_0(l_imageComparisonResult)), jr_str(jls_73aa19f8dbf3813c)), l_frame)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)));
+        jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hO__xLong(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_8b72980b141bab7f)), jm_toString_0(l_imageComparisonResult)), jr_str(jls_73aa19f8dbf3813c)), l_frame)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)));
         if (jexc <> 0) then
         begin
           Break;
@@ -218,7 +218,7 @@ begin
         end;
       end;
     end;
-    jm_removeAt_1(ImageComparisonWorker__uget_bufferedImageVector(this), 0);
+    jm_remove_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 0);
     if (jexc <> 0) then
     begin
       Break;

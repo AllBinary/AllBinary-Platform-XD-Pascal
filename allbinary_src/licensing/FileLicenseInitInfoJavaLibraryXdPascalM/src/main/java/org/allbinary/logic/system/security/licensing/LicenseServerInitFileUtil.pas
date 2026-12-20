@@ -127,7 +127,7 @@ var
   l_b: Integer;
   l_index: Integer;
   l_e: Integer;
-  jsave_N71670: Integer;
+  jsave_N72714: Integer;
 begin
   Result := 0;
   l_fileOutputStream := LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM(this);
@@ -210,7 +210,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N71670 := jexc;
+  jsave_N72714 := jexc;
   jexc := 0;
   jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream);
   if (jexc <> 0) then
@@ -220,7 +220,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N71670;
+    jexc := jsave_N72714;
   end;
   if (jexc <> 0) then
   begin

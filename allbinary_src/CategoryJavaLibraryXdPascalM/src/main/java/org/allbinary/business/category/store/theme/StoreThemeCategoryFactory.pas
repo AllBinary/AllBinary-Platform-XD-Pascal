@@ -74,6 +74,7 @@ end;
 function StoreThemeCategoryFactory__m_getRootInstance_0(this: Integer): Integer;
 var
   l_categoryPropertiesFactoryInterface: Integer;
+  jreturn_N73012: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -84,7 +85,12 @@ begin
     begin
       Break;
     end;
-    Result := StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, 0);
+    jreturn_N73012 := StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, 0);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73012;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -110,18 +116,19 @@ begin
   end;
   Result := 0;
 end;
-function StoreThemeCategoryFactory__m_getRootInstance_1__pO(this: Integer; p_categoryAbPath: Integer): Integer;
+function StoreThemeCategoryFactory__m_getRootInstance_1__pO__xAbPath(this: Integer; p_categoryAbPath: Integer): Integer;
 var
   l_categoryAbPath: Integer;
   l_level: Integer;
   l_categoryPropertiesFactoryInterface: Integer;
+  jreturn_N73394: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_categoryAbPath := p_categoryAbPath;
   while True do
   begin
-    l_level := CategoryUtil__s_getPathLevel_1__hO(l_categoryAbPath);
+    l_level := CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryAbPath);
     if (jexc <> 0) then
     begin
       Break;
@@ -131,7 +138,12 @@ begin
     begin
       Break;
     end;
-    Result := StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level);
+    jreturn_N73394 := StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73394;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -157,34 +169,40 @@ begin
   end;
   Result := 0;
 end;
-function StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO(this: Integer; p_node: Integer): Integer;
+function StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode(this: Integer; p_node: Integer): Integer;
 var
   l_node: Integer;
   l_categoryPropertiesFactoryInterface: Integer;
   l_categoryPath: Integer;
   l_level: Integer;
+  jreturn_N73893: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_node := p_node;
   while True do
   begin
-    l_categoryPropertiesFactoryInterface := RootStoreThemeCategoryPropertiesFactory__new_2(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node);
+    l_categoryPropertiesFactoryInterface := RootStoreThemeCategoryPropertiesFactory__new_b_2(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_categoryPath := AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    l_categoryPath := AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_level := CategoryUtil__s_getPathLevel_1__hO(l_categoryPath);
+    l_level := CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node, l_categoryPropertiesFactoryInterface, l_level);
+    jreturn_N73893 := StoreThemeCategory__new_b_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node, l_categoryPropertiesFactoryInterface, l_level);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73893;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -215,6 +233,7 @@ var
   l_categoryPath: Integer;
   l_level: Integer;
   l_categoryPropertiesFactoryInterface: Integer;
+  jreturn_N74242: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -227,7 +246,12 @@ begin
     begin
       Break;
     end;
-    Result := StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level);
+    jreturn_N74242 := StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74242;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -253,12 +277,13 @@ begin
   end;
   Result := 0;
 end;
-function StoreThemeCategoryFactory__m_getInstance_3__pOOS(this: Integer; p_rootCategoryInterface: Integer; p_parentCategoryInterface: Integer; p_categoryPath: Integer): Integer;
+function StoreThemeCategoryFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String(this: Integer; p_rootCategoryInterface: Integer; p_parentCategoryInterface: Integer; p_categoryPath: Integer): Integer;
 var
   l_rootCategoryInterface: Integer;
   l_parentCategoryInterface: Integer;
   l_categoryPath: Integer;
   l_categoryPropertiesFactoryInterface: Integer;
+  jreturn_N74600: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -272,7 +297,12 @@ begin
     begin
       Break;
     end;
-    Result := StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
+    jreturn_N74600 := StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74600;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -298,11 +328,12 @@ begin
   end;
   Result := 0;
 end;
-function StoreThemeCategoryFactory__m_getInstance_2__pOI(this: Integer; p_node: Integer; p_level: Integer): Integer;
+function StoreThemeCategoryFactory__m_getInstance_2__pOI__xNode_int(this: Integer; p_node: Integer; p_level: Integer): Integer;
 var
   l_node: Integer;
   l_level: Integer;
   l_categoryPropertiesFactoryInterface: Integer;
+  jreturn_N74984: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -310,12 +341,17 @@ begin
   l_level := p_level;
   while True do
   begin
-    l_categoryPropertiesFactoryInterface := CategoryPropertiesFactory__new_1(l_node);
+    l_categoryPropertiesFactoryInterface := CategoryPropertiesFactory__new_b_1(l_node);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level);
+    jreturn_N74984 := StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74984;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -341,12 +377,13 @@ begin
   end;
   Result := 0;
 end;
-function StoreThemeCategoryFactory__m_getInstance_3__pOOO(this: Integer; p_rootCategoryInterface: Integer; p_parentCategoryInterface: Integer; p_node: Integer): Integer;
+function StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node(this: Integer; p_rootCategoryInterface: Integer; p_parentCategoryInterface: Integer; p_node: Integer): Integer;
 var
   l_rootCategoryInterface: Integer;
   l_parentCategoryInterface: Integer;
   l_node: Integer;
   l_categoryPropertiesFactoryInterface: Integer;
+  jreturn_N75338: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -355,12 +392,17 @@ begin
   l_node := p_node;
   while True do
   begin
-    l_categoryPropertiesFactoryInterface := CategoryPropertiesFactory__new_1(l_node);
+    l_categoryPropertiesFactoryInterface := CategoryPropertiesFactory__new_b_1(l_node);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
+    jreturn_N75338 := StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75338;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -386,11 +428,12 @@ begin
   end;
   Result := 0;
 end;
-function StoreThemeCategoryFactory__m_getInstance_2__pOI(this: Integer; p_categoryPropertiesHashMap: Integer; p_level: Integer): Integer;
+function StoreThemeCategoryFactory__m_getInstance_2__pOI__xHashMap_int(this: Integer; p_categoryPropertiesHashMap: Integer; p_level: Integer): Integer;
 var
   l_categoryPropertiesHashMap: Integer;
   l_level: Integer;
   l_categoryPropertiesFactoryInterface: Integer;
+  jreturn_N75718: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -398,12 +441,17 @@ begin
   l_level := p_level;
   while True do
   begin
-    l_categoryPropertiesFactoryInterface := CategoryPropertiesFactory__new_1(l_categoryPropertiesHashMap);
+    l_categoryPropertiesFactoryInterface := CategoryPropertiesFactory__new_c_1(l_categoryPropertiesHashMap);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level);
+    jreturn_N75718 := StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75718;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -429,12 +477,13 @@ begin
   end;
   Result := 0;
 end;
-function StoreThemeCategoryFactory__m_getInstance_3__pOOO(this: Integer; p_rootCategoryInterface: Integer; p_parentCategoryInterface: Integer; p_categoryPropertiesHashMap: Integer): Integer;
+function StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap(this: Integer; p_rootCategoryInterface: Integer; p_parentCategoryInterface: Integer; p_categoryPropertiesHashMap: Integer): Integer;
 var
   l_rootCategoryInterface: Integer;
   l_parentCategoryInterface: Integer;
   l_categoryPropertiesHashMap: Integer;
   l_categoryPropertiesFactoryInterface: Integer;
+  jreturn_N76076: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -443,12 +492,17 @@ begin
   l_categoryPropertiesHashMap := p_categoryPropertiesHashMap;
   while True do
   begin
-    l_categoryPropertiesFactoryInterface := CategoryPropertiesFactory__new_1(l_categoryPropertiesHashMap);
+    l_categoryPropertiesFactoryInterface := CategoryPropertiesFactory__new_c_1(l_categoryPropertiesHashMap);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
+    jreturn_N76076 := StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76076;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

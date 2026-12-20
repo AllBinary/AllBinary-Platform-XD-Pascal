@@ -50,13 +50,13 @@ begin
   end;
   Result := this;
 end;
-function AdvertisementCampaigns__m_add_1__pO(this: Integer; p_advertisementInterface: Integer): Integer;
+function AdvertisementCampaigns__m_add_1__pO__xAdvertisementInterface(this: Integer; p_advertisementInterface: Integer): Integer;
 var
   l_advertisementInterface: Integer;
 begin
   Result := 0;
   l_advertisementInterface := p_advertisementInterface;
-  jm_add_1__hO(AdvertisementCampaigns__uget_advertisementsVector(this), l_advertisementInterface);
+  jm_add_1__hO__xAdvertisementInterface(AdvertisementCampaigns__uget_advertisementsVector(this), l_advertisementInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -85,7 +85,7 @@ begin
   Result := 1;
   Exit;
 end;
-function AdvertisementCampaigns__m_search_1__pO(this: Integer; p_advertisementSearchInterface: Integer): Integer;
+function AdvertisementCampaigns__m_search_1__pO__xAdvertisementSearchInterface(this: Integer; p_advertisementSearchInterface: Integer): Integer;
 var
   l_advertisementSearchInterface: Integer;
 begin

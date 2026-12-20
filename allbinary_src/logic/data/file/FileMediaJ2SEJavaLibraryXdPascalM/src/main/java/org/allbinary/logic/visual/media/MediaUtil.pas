@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function MediaUtil__m_saveImageFile_6__pOSSOII(this: Integer; p_originalImageFile: Integer; p_newImageFileName: Integer; p_category: Integer; p_mediaData: Integer; p_newWidth: Integer; p_newHeight: Integer): Integer;
+function MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int(this: Integer; p_originalImageFile: Integer; p_newImageFileName: Integer; p_category: Integer; p_mediaData: Integer; p_newWidth: Integer; p_newHeight: Integer): Integer;
 var
   l_originalImageFile: Integer;
   l_newImageFileName: Integer;
@@ -107,7 +107,7 @@ begin
       Exit;
     end;
   end;
-  l_bufferedImage := ImageIOUtil__s_read_1__hO(l_originalImageFile);
+  l_bufferedImage := ImageIOUtil__s_read_1__hO__xAbFile(l_originalImageFile);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -124,7 +124,7 @@ begin
   end;
   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
   begin
-    l_hashMap := jm_getImageBufferPropertyHashMap_1__hO(this, l_bufferedImage);
+    l_hashMap := jm_getImageBufferPropertyHashMap_1__hO__xBufferedImage(this, l_bufferedImage);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -155,13 +155,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_newBufferedImage := jm_createBufferedImageForSave_3__hOII(l_imageUtil, l_bufferedImage, l_newWidth, l_newHeight);
+  l_newBufferedImage := jm_createBufferedImageForSave_3__hOII__xBufferedImage_int_int(l_imageUtil, l_bufferedImage, l_newWidth, l_newHeight);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_isWritten := ImageIOUtil__s_write_3__hOSO(l_newBufferedImage, jm_getName_0(l_mediaData), l_imageFile);
+  l_isWritten := ImageIOUtil__s_write_3__hOSO__xRenderedImage_String_AbFile(l_newBufferedImage, jm_getName_0(l_mediaData), l_imageFile);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -268,7 +268,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_appendlong_1__hI(l_stringBuffer, jm_length_0(l_originalImageFile));
+    jm_appendlong_1__hL(l_stringBuffer, jm_length_0(l_originalImageFile));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -280,7 +280,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_appendlong_1__hI(l_stringBuffer, jm_length_0(l_imageFile));
+    jm_appendlong_1__hL(l_stringBuffer, jm_length_0(l_imageFile));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -301,7 +301,7 @@ var
   l_hashMap: Integer;
   l_propertyStringArray: Integer;
   l_index: Integer;
-  jfirst_N73765: Boolean;
+  jfirst_N75186: Boolean;
   l_propertyObject: Integer;
 begin
   Result := 0;
@@ -322,14 +322,14 @@ begin
   if (l_propertyStringArray <> 0) then
   begin
     l_index := 0;
-    jfirst_N73765 := True;
+    jfirst_N75186 := True;
     while True do
     begin
-      if (not jfirst_N73765) then
+      if (not jfirst_N75186) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N73765 := False;
+      jfirst_N75186 := False;
       if (not (l_index < jr_alen(l_propertyStringArray))) then
       begin
         Break;

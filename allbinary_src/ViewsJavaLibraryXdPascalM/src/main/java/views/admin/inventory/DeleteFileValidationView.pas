@@ -85,6 +85,9 @@ begin
 end;
 function DeleteFileValidationView__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N72896: Integer;
+  jreturn_N73007: Integer;
+  jreturn_N73028: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -92,7 +95,12 @@ begin
   begin
     if ((DeleteFileValidationView__uget_id(this) = 0) or (jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this)) = 0)) then
     begin
-      Result := 0;
+      jreturn_N72896 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72896;
       Exit;
     end;
     DeleteFileValidationView__uset_itemInterface(this, jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), DeleteFileValidationView__uget_id(this)));
@@ -102,10 +110,20 @@ begin
     end;
     if (DeleteFileValidationView__uget_itemInterface(this) = 0) then
     begin
-      Result := 0;
+      jreturn_N73007 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73007;
       Exit;
     end;
-    Result := 1;
+    jreturn_N73028 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73028;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -128,7 +146,7 @@ begin
   Result := 0;
   Exit;
 end;
-function DeleteFileValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function DeleteFileValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -140,6 +158,7 @@ end;
 function DeleteFileValidationView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N73470: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -166,7 +185,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N73470 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73470;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -70,7 +70,7 @@ begin
   Result := ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL();
   Exit;
 end;
-function ImageArrayRotationAnimationPool__m_remove_1__pO(this: Integer; p_key: Integer): Integer;
+function ImageArrayRotationAnimationPool__m_remove_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
   l_cacheableInterface: Integer;
@@ -87,7 +87,7 @@ begin
   end;
   l_allBinaryImageRotationAnimationInfo := l_key;
   l_imageArrayRotationAnimationCacheable := (l_cacheableInterface);
-  jm_setImageArray_1__hU(l_imageArrayRotationAnimationCacheable, jm_getImageArray_0(l_allBinaryImageRotationAnimationInfo));
+  jm_setImageArray_1__hU__xImageA(l_imageArrayRotationAnimationCacheable, jm_getImageArray_0(l_allBinaryImageRotationAnimationInfo));
   if (jexc <> 0) then
   begin
     Result := 0;

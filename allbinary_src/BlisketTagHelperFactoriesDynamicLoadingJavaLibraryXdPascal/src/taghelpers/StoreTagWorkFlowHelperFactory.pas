@@ -75,7 +75,7 @@ begin
   end;
   Result := this;
 end;
-function StoreTagWorkFlowHelperFactory__m_getInstance_2__pOO(this: Integer; p_propertiesHashMap: Integer; p_pageContext: Integer): Integer;
+function StoreTagWorkFlowHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(this: Integer; p_propertiesHashMap: Integer; p_pageContext: Integer): Integer;
 var
   l_propertiesHashMap: Integer;
   l_pageContext: Integer;
@@ -83,7 +83,7 @@ begin
   Result := 0;
   l_propertiesHashMap := p_propertiesHashMap;
   l_pageContext := p_pageContext;
-  Result := HelperFactory__s_getInstance_4__hSSOO(StoreTagWorkFlowHelperFactory__uget_FACTORYNAME(this), StoreTagWorkFlowHelperFactory__uget_CLASSNAME(this), l_propertiesHashMap, l_pageContext);
+  Result := HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(StoreTagWorkFlowHelperFactory__uget_FACTORYNAME(this), StoreTagWorkFlowHelperFactory__uget_CLASSNAME(this), l_propertiesHashMap, l_pageContext);
   Exit;
 end;
 // jstr jls_14f1db6e198cb790 "taghelpers.StoreTagWorkFlowHelper"

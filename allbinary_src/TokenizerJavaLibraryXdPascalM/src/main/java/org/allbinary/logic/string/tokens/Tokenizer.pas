@@ -208,7 +208,7 @@ var
   l_end: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71099: Boolean;
+  jfirst_N71549: Boolean;
 begin
   Result := 0;
   l_stringVector := p_stringVector;
@@ -232,14 +232,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71099 := True;
+  jfirst_N71549 := True;
   while True do
   begin
-    if (not jfirst_N71099) then
+    if (not jfirst_N71549) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71099 := False;
+    jfirst_N71549 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

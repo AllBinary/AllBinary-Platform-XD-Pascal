@@ -44,7 +44,7 @@ begin
     Exit;
   end;
   MultipartRequestParams__initFields(this);
-  jm_processMultipartRequest_1__hO(this, l_request);
+  jm_processMultipartRequest_1__hO__xHttpServletRequest(this, l_request);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -80,7 +80,7 @@ begin
     Exit;
   end;
   MultipartRequestParams__initFields(this);
-  jm_processMultipartRequest_1__hO(this, jm_getRequest_0(l_pageContext));
+  jm_processMultipartRequest_1__hO__xHttpServletRequest(this, jm_getRequest_0(l_pageContext));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -109,7 +109,7 @@ begin
   MultipartRequestParams__uset_special(this, 1);
   Result := 0;
 end;
-function MultipartRequestParams__m_processMultipartRequest_1__pO(this: Integer; p_request: Integer): Integer;
+function MultipartRequestParams__m_processMultipartRequest_1__pO__xHttpServletRequest(this: Integer; p_request: Integer): Integer;
 var
   l_request: Integer;
   l_specialRequest: Integer;
@@ -117,7 +117,7 @@ var
   l_fileItemArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79135: Boolean;
+  jfirst_N79908: Boolean;
   l_fileItem: Integer;
   l_name: Integer;
   l_e: Integer;
@@ -131,7 +131,7 @@ begin
     begin
       Break;
     end;
-    l_multipartRequestList := jm_getFileItemStreamList_1__hO(AbFileUploadFactory__s_getInstance_0(), l_request);
+    l_multipartRequestList := jm_getFileItemStreamList_1__hO__xHttpServletRequest(AbFileUploadFactory__s_getInstance_0(), l_request);
     if (jexc <> 0) then
     begin
       Break;
@@ -153,14 +153,14 @@ begin
       end;
       l_size := jr_alen(l_fileItemArray);
       l_index := 0;
-      jfirst_N79135 := True;
+      jfirst_N79908 := True;
       while True do
       begin
-        if (not jfirst_N79135) then
+        if (not jfirst_N79908) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N79135 := False;
+        jfirst_N79908 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
@@ -209,7 +209,7 @@ begin
       begin
         Break;
       end;
-      jm_setMap_1__hO(this, l_specialRequest);
+      jm_setMap_1__hO__xHashMap(this, l_specialRequest);
       if (jexc <> 0) then
       begin
         Break;

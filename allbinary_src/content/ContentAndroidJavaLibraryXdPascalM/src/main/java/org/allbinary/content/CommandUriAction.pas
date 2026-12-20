@@ -79,7 +79,7 @@ begin
   Result := CommandUriAction__sget_instance();
   Exit;
 end;
-function CommandUriAction__m_add_2__pOS(this: Integer; p_command: Integer; p_url: Integer): Integer;
+function CommandUriAction__m_add_2__pOS__xCommand_String(this: Integer; p_command: Integer; p_url: Integer): Integer;
 var
   l_command: Integer;
   l_url: Integer;
@@ -87,7 +87,7 @@ begin
   Result := 0;
   l_command := p_command;
   l_url := p_url;
-  jm_put_2__hOS(CommandUriAction__uget_hashtable(this), l_command, l_url);
+  jm_put_2__hOS__xCommand_String(CommandUriAction__uget_hashtable(this), l_command, l_url);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -95,7 +95,7 @@ begin
   end;
   Result := 0;
 end;
-function CommandUriAction__m_process_1__pO(this: Integer; p_command: Integer): Integer;
+function CommandUriAction__m_process_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
   l_command: Integer;
   l_intent: Integer;
@@ -106,12 +106,12 @@ begin
   l_command := p_command;
   while True do
   begin
-    l_intent := jm_getIntent_1__hO(this, l_command);
+    l_intent := jm_getIntent_1__hO__xCommand(this, l_command);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_startActivity_1__hO(jm_getContext_0(ResourceUtil__s_getInstance_0()), l_intent);
+    jm_startActivity_1__hO__xIntent(jm_getContext_0(ResourceUtil__s_getInstance_0()), l_intent);
     if (jexc <> 0) then
     begin
       Break;
@@ -142,7 +142,7 @@ begin
   end;
   Result := 0;
 end;
-function CommandUriAction__m_getIntent_1__pO(this: Integer; p_command: Integer): Integer;
+function CommandUriAction__m_getIntent_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
   l_command: Integer;
   l_url: Integer;
@@ -151,7 +151,7 @@ var
 begin
   Result := 0;
   l_command := p_command;
-  l_url := jm_get_1__hO(CommandUriAction__uget_hashtable(this), l_command);
+  l_url := jm_get_1__hO__xCommand(CommandUriAction__uget_hashtable(this), l_command);
   if (jexc <> 0) then
   begin
     Result := 0;

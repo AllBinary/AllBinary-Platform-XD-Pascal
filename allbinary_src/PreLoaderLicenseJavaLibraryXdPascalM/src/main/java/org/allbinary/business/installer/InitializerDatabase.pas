@@ -95,7 +95,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71897: Boolean;
+  jfirst_N72840: Boolean;
   l_key: Integer;
   l_values: Integer;
 begin
@@ -135,14 +135,14 @@ begin
   end;
   l_size := jr_alen(l_keyArray);
   l_index := 0;
-  jfirst_N71897 := True;
+  jfirst_N72840 := True;
   while True do
   begin
-    if (not jfirst_N71897) then
+    if (not jfirst_N72840) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71897 := False;
+    jfirst_N72840 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -157,7 +157,7 @@ begin
     begin
       Break;
     end;
-    jm_put_2__hOO(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
+    jm_put_2__hOO__xString_String(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
     if (jexc <> 0) then
     begin
       Break;
@@ -198,7 +198,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_getFormData_2__hOO(this, l_abeClientInformation, l_hashMap);
+  jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap(this, l_abeClientInformation, l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -236,7 +236,7 @@ begin
     Exit;
   end;
   InitializerDatabase__initFields(this);
-  jm_getFormData_2__hOO(this, l_abeClientInformation, l_initHashMap);
+  jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap(this, l_abeClientInformation, l_initHashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -259,7 +259,7 @@ begin
   end;
   Result := this;
 end;
-function InitializerDatabase__m_getFormData_2__pOO(this: Integer; p_abeClientInformation: Integer; p_hashMap: Integer): Integer;
+function InitializerDatabase__m_getFormData_2__pOO__xAbeClientInformationInterface_HashMap(this: Integer; p_abeClientInformation: Integer; p_hashMap: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_hashMap: Integer;
@@ -278,32 +278,32 @@ begin
     begin
       Break;
     end;
-    jm_setAdminDbUserName_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_DBUSER(l_initializerData)));
+    jm_setAdminDbUserName_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_DBUSER(l_initializerData)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_setAdminDbPassword_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_DBPASSWORD(l_initializerData)));
+    jm_setAdminDbPassword_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_DBPASSWORD(l_initializerData)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_setAdminJdbcDriver_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_ADMINJDBCDRIVER(l_initializerData)));
+    jm_setAdminJdbcDriver_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_ADMINJDBCDRIVER(l_initializerData)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_setAdminSchema_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_ADMINSCHEMA(l_initializerData)));
+    jm_setAdminSchema_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_ADMINSCHEMA(l_initializerData)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_setAdminServer_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_ADMINSERVER(l_initializerData)));
+    jm_setAdminServer_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_ADMINSERVER(l_initializerData)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_setAdminPort_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_ADMINPORT(l_initializerData)));
+    jm_setAdminPort_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_ADMINPORT(l_initializerData)));
     if (jexc <> 0) then
     begin
       Break;
@@ -381,6 +381,7 @@ end;
 function InitializerDatabase__m_isJdbcDriverValid_1__pS(this: Integer; p_jdbcDriverClassPathString: Integer): Integer;
 var
   l_jdbcDriverClassPathString: Integer;
+  jreturn_N74583: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -393,7 +394,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N74583 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74583;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -506,7 +512,7 @@ begin
   if (jm_isJdbcDriverValid_1__hS(this, InitializerDatabase__uget_adminJdbcDriver(this)) = 0) then
   begin
     l_isJdbcDriversValid := 0;
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hO(this, jm_getAdminJdbcDriver_0(this))));
+    jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hO(this, jm_getAdminJdbcDriver_0(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -551,6 +557,7 @@ begin
 end;
 function InitializerDatabase__m_createUsers_0(this: Integer): Integer;
 var
+  jreturn_N76150: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -561,7 +568,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N76150 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76150;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -586,6 +598,7 @@ begin
 end;
 function InitializerDatabase__m_createDatabases_0(this: Integer): Integer;
 var
+  jreturn_N76306: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -596,7 +609,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N76306 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76306;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -621,6 +639,7 @@ begin
 end;
 function InitializerDatabase__m_createTables_0(this: Integer): Integer;
 var
+  jreturn_N76458: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -631,7 +650,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N76458 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76458;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

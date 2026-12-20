@@ -72,7 +72,7 @@ var
   l_allViewsToBeModifiedVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N75764: Boolean;
+  jfirst_N77738: Boolean;
   l_transformInfoInterface: Integer;
   l_viewNameOfViewToBeModified: Integer;
   l_stringBuffer: Integer;
@@ -83,6 +83,7 @@ var
   l_pageValidation: Integer;
   l_document: Integer;
   l_documentString: Integer;
+  jreturn_N79603: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -126,14 +127,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N75764 := True;
+    jfirst_N77738 := True;
     while True do
     begin
-      if (not jfirst_N75764) then
+      if (not jfirst_N77738) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N75764 := False;
+      jfirst_N77738 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -181,7 +182,7 @@ begin
       begin
         Break;
       end;
-      l_specifiedTransformInfoInterface := jm_get_3__hSUU(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
+      l_specifiedTransformInfoInterface := jm_get_3__hSUU__xString_HashMap_PageContext(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
       if (jexc <> 0) then
       begin
         Break;
@@ -240,7 +241,7 @@ begin
           Break;
         end;
       end;
-      l_pageValidation := PageValidation__new_1(l_hashMap);
+      l_pageValidation := PageValidation__new_b_1(l_hashMap);
       if (jexc <> 0) then
       begin
         Break;
@@ -256,12 +257,12 @@ begin
         begin
           Break;
         end;
-        jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(l_pageValidation, l_document));
+        jm_appendChild_1__hU__xNode(l_document, jm_toXmlNode_1__hO__xDocument(l_pageValidation, l_document));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        l_documentString := XmlDocumentHelper__s_toString_1__hO(l_document);
+        l_documentString := XmlDocumentHelper__s_toString_1__hO__xDocument(l_document);
         if (jexc <> 0) then
         begin
           Break;
@@ -304,7 +305,7 @@ begin
             Break;
           end;
         end;
-        jm_write_2__hOS(CustomizerUtil__s_getInstance_0(), l_specifiedTransformInfoInterface, l_documentString);
+        jm_write_2__hOS__xTransformInfoInterface_String(CustomizerUtil__s_getInstance_0(), l_specifiedTransformInfoInterface, l_documentString);
         if (jexc <> 0) then
         begin
           Break;
@@ -315,7 +316,12 @@ begin
     begin
       Break;
     end;
-    Result := l_isValid;
+    jreturn_N79603 := l_isValid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79603;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -350,13 +356,14 @@ var
   l_allViewsToBeModifiedVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N78122: Boolean;
+  jfirst_N80096: Boolean;
   l_transformInfoInterface: Integer;
   l_viewNameOfViewToBeModified: Integer;
   l_specifiedTransformInfoInterface: Integer;
   l_hashMap: Integer;
   l_title: Integer;
   l_pageValidation: Integer;
+  jreturn_N80944: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -393,14 +400,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N78122 := True;
+    jfirst_N80096 := True;
     while True do
     begin
-      if (not jfirst_N78122) then
+      if (not jfirst_N80096) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N78122 := False;
+      jfirst_N80096 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -415,7 +422,7 @@ begin
       begin
         Break;
       end;
-      l_specifiedTransformInfoInterface := jm_get_3__hSUU(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
+      l_specifiedTransformInfoInterface := jm_get_3__hSUU__xString_HashMap_PageContext(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
       if (jexc <> 0) then
       begin
         Break;
@@ -446,7 +453,7 @@ begin
           Break;
         end;
       end;
-      l_pageValidation := PageValidation__new_1(l_hashMap);
+      l_pageValidation := PageValidation__new_b_1(l_hashMap);
       if (jexc <> 0) then
       begin
         Break;
@@ -474,7 +481,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N80944 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N80944;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -506,7 +518,7 @@ begin
   Result := 0;
   Exit;
 end;
-function PageValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function PageValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

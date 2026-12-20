@@ -76,7 +76,7 @@ begin
   end;
   Result := this;
 end;
-function MultiSelectPaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -109,16 +109,16 @@ begin
   end;
   Result := 0;
 end;
-function MultiSelectPaintable__m_update_1__pO(this: Integer; p_list: Integer): Integer;
+function MultiSelectPaintable__m_update_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77804: Boolean;
+  jfirst_N77827: Boolean;
   l_rtsLayer: Integer;
   l_COMMA_SEP: Integer;
   l_stringBuffer: Integer;
-  jfirst_N78161: Boolean;
+  jfirst_N78184: Boolean;
   l_rootName: Integer;
 begin
   Result := 0;
@@ -142,14 +142,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N77804 := True;
+  jfirst_N77827 := True;
   while True do
   begin
-    if (not jfirst_N77804) then
+    if (not jfirst_N77827) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N77804 := False;
+    jfirst_N77827 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -186,14 +186,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) - 1);
-  jfirst_N78161 := True;
+  jfirst_N78184 := True;
   while True do
   begin
-    if (not jfirst_N78161) then
+    if (not jfirst_N78184) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N78161 := False;
+    jfirst_N78184 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -241,7 +241,7 @@ begin
   end;
   Result := 0;
 end;
-function MultiSelectPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function MultiSelectPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

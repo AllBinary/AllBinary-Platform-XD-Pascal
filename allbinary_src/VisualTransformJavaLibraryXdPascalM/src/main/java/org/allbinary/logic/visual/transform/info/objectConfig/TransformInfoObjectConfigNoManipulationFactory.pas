@@ -74,12 +74,13 @@ begin
   end;
   Result := this;
 end;
-function TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO(this: Integer; p_transformInfoInterface: Integer; p_objectConfigFileAbPath: Integer): Integer;
+function TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO__xTransformInfoInterface_AbPath(this: Integer; p_transformInfoInterface: Integer; p_objectConfigFileAbPath: Integer): Integer;
 var
   l_transformInfoInterface: Integer;
   l_objectConfigFileAbPath: Integer;
   l_transformInfoObjectConfigData: Integer;
   l_data: Integer;
+  jreturn_N70215: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -93,12 +94,17 @@ begin
     begin
       Break;
     end;
-    l_data := jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(jm_getInstance_0(l_transformInfoObjectConfigData))), l_objectConfigFileAbPath);
+    l_data := jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(jm_getInstance_0(l_transformInfoObjectConfigData))), l_objectConfigFileAbPath);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := TransformInfoObjectConfig__new_2(l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data));
+    jreturn_N70215 := TransformInfoObjectConfig__new_2(l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70215;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

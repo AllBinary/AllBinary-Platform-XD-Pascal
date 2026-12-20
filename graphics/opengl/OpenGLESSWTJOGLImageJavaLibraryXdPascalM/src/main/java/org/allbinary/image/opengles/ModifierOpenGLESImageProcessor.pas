@@ -66,7 +66,7 @@ begin
   Result := ModifierOpenGLESImageProcessor__sget_instanceC();
   Exit;
 end;
-function ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD(this: Integer; p_gl: Integer; p_red: Integer; p_green: Integer; p_blue: Integer; p_alpha: Integer): Integer;
+function ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float(this: Integer; p_gl: Integer; p_red: Integer; p_green: Integer; p_blue: Integer; p_alpha: Integer): Integer;
 var
   l_gl: Integer;
   l_red: Integer;

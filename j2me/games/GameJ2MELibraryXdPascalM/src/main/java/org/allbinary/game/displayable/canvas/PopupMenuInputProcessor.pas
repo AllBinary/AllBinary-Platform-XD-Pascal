@@ -118,7 +118,9 @@ var
   l_key: Integer;
   l_gameKeyEvent: Integer;
   l_index: Integer;
-  jfirst_N90725: Boolean;
+  jfirst_N82925: Boolean;
+  jreturn_N83243: Integer;
+  jreturn_N83223: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -142,14 +144,14 @@ begin
     l_key := 0;
     l_gameKeyEvent := 0;
     l_index := 0;
-    jfirst_N90725 := True;
+    jfirst_N82925 := True;
     while True do
     begin
-      if (not jfirst_N90725) then
+      if (not jfirst_N82925) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N90725 := False;
+      jfirst_N82925 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -183,12 +185,22 @@ begin
     end;
     if ((l_size > 0) or (l_motionInputsIndex >= 0)) then
     begin
-      Result := 1;
+      jreturn_N83243 := 1;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N83243;
       Exit;
     end
     else
     begin
-      Result := ($FFFFFFFF);
+      jreturn_N83223 := ($FFFFFFFF);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N83223;
       Exit;
     end;
     Break;

@@ -96,7 +96,7 @@ begin
   end;
   Result := this;
 end;
-function UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
   l_geographicMapCompositeInterface: Integer;
@@ -117,13 +117,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(UnitRTSFormInput__uget_noMoneyGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(UnitRTSFormInput__uget_noMoneyGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(UnitRTSFormInput__uget_newUnitGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(UnitRTSFormInput__uget_newUnitGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -131,7 +131,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitRTSFormInput__m_processGameSpecific_5__pOOOOI(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_itemIndex: Integer): Integer;
+function UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_itemIndex: Integer): Integer;
 var
   l_associatedRtsLayer: Integer;
   l_rtsPlayerLayerInterface: Integer;
@@ -249,7 +249,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitRTSFormInput__m_attemptBuild_5__pOOOOI(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_layerInterface: Integer; p_itemIndex: Integer): Integer;
+function UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_layerInterface: Integer; p_itemIndex: Integer): Integer;
 var
   l_associatedRtsLayer: Integer;
   l_rtsPlayerLayerInterface: Integer;
@@ -342,7 +342,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_1__hU(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0());
+    jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -391,7 +391,7 @@ begin
   end
   else
   begin
-    jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;

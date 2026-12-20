@@ -85,7 +85,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addDomNodeInterface_1__hO(this, l_paymentProcessorInterface);
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, l_paymentProcessorInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -95,6 +95,7 @@ begin
 end;
 function PaymentProcessorComponent__m_view_0(this: Integer): Integer;
 var
+  jreturn_N70099: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -105,7 +106,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N70099 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70099;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

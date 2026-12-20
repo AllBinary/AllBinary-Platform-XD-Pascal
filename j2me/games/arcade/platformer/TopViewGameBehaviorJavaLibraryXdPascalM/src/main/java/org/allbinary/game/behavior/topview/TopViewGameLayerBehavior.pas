@@ -84,7 +84,7 @@ begin
   end;
   Result := 0;
 end;
-function TopViewGameLayerBehavior__m_land_1__pO(this: Integer; p_velocityProperties: Integer): Integer;
+function TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties(this: Integer; p_velocityProperties: Integer): Integer;
 var
   l_velocityProperties: Integer;
 begin
@@ -113,7 +113,7 @@ begin
   TopViewGameLayerBehavior__uset_isJumpOver(this, 0);
   Result := 0;
 end;
-function TopViewGameLayerBehavior__m_up_4__pOOOI(this: Integer; p_velocityProperties: Integer; p_acceleration: Integer; p_jumpBehavior: Integer; p_accelerationMultiplier: Integer): Integer;
+function TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int(this: Integer; p_velocityProperties: Integer; p_acceleration: Integer; p_jumpBehavior: Integer; p_accelerationMultiplier: Integer): Integer;
 var
   l_velocityProperties: Integer;
   l_acceleration: Integer;
@@ -169,7 +169,7 @@ begin
   end;
   Result := 0;
 end;
-function TopViewGameLayerBehavior__m_inputFrames_1__pO(this: Integer; p_velocityProperties: Integer): Integer;
+function TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties(this: Integer; p_velocityProperties: Integer): Integer;
 var
   l_velocityProperties: Integer;
 begin

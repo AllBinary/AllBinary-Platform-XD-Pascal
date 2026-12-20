@@ -81,7 +81,7 @@ begin
   Result := GeographicMapCellPathHistoryInfo__uget_previousGeographicMapCellPosition(this);
   Exit;
 end;
-function GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO(this: Integer; p_previousGeographicMapCellPosition: Integer): Integer;
+function GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: Integer; p_previousGeographicMapCellPosition: Integer): Integer;
 var
   l_previousGeographicMapCellPosition: Integer;
 begin
@@ -96,7 +96,7 @@ begin
   Result := GeographicMapCellPathHistoryInfo__uget_previousOnPathGeographicMapCellPosition(this);
   Exit;
 end;
-function GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO(this: Integer; p_previousOnPathGeographicMapCellPosition: Integer): Integer;
+function GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: Integer; p_previousOnPathGeographicMapCellPosition: Integer): Integer;
 var
   l_previousOnPathGeographicMapCellPosition: Integer;
 begin
@@ -111,7 +111,7 @@ begin
   Result := GeographicMapCellPathHistoryInfo__uget_nextUnvisitedOnPathGeographicMapCellPosition(this);
   Exit;
 end;
-function GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO(this: Integer; p_nextUnvisitedOnPathGeographicMapCellPosition: Integer): Integer;
+function GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: Integer; p_nextUnvisitedOnPathGeographicMapCellPosition: Integer): Integer;
 var
   l_nextUnvisitedOnPathGeographicMapCellPosition: Integer;
 begin
@@ -126,7 +126,7 @@ begin
   Result := GeographicMapCellPathHistoryInfo__uget_nextOnPathGeographicMapCellPosition(this);
   Exit;
 end;
-function GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO(this: Integer; p_nextOnPathGeographicMapCellPosition: Integer): Integer;
+function GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: Integer; p_nextOnPathGeographicMapCellPosition: Integer): Integer;
 var
   l_nextOnPathGeographicMapCellPosition: Integer;
 begin
@@ -141,7 +141,7 @@ begin
   Result := GeographicMapCellPathHistoryInfo__uget_nextChosenOnPathGeographicMapCellPosition(this);
   Exit;
 end;
-function GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO(this: Integer; p_nextChosenOnPathGeographicMapCellPosition: Integer): Integer;
+function GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: Integer; p_nextChosenOnPathGeographicMapCellPosition: Integer): Integer;
 var
   l_nextChosenOnPathGeographicMapCellPosition: Integer;
 begin

@@ -79,7 +79,7 @@ begin
   Result := WaypointCellPositionHistory__sget_SINGLETON();
   Exit;
 end;
-function WaypointCellPositionHistory__m_add_2__pOO(this: Integer; p_cellPosition: Integer; p_layerInterface: Integer): Integer;
+function WaypointCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer(this: Integer; p_cellPosition: Integer; p_layerInterface: Integer): Integer;
 var
   l_cellPosition: Integer;
   l_layerInterface: Integer;
@@ -101,25 +101,25 @@ begin
   end;
   Result := 0;
 end;
-function WaypointCellPositionHistory__m_addList_2__pOO(this: Integer; p_list: Integer; p_layerInterface: Integer): Integer;
+function WaypointCellPositionHistory__m_addList_2__pOO__xBasicArrayList_AllBinaryLayer(this: Integer; p_list: Integer; p_layerInterface: Integer): Integer;
 var
   l_list: Integer;
   l_layerInterface: Integer;
   l_index: Integer;
-  jfirst_N68961: Boolean;
+  jfirst_N68984: Boolean;
 begin
   Result := 0;
   l_list := p_list;
   l_layerInterface := p_layerInterface;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N68961 := True;
+  jfirst_N68984 := True;
   while True do
   begin
-    if (not jfirst_N68961) then
+    if (not jfirst_N68984) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N68961 := False;
+    jfirst_N68984 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -137,7 +137,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointCellPositionHistory__m_remove_1__pO(this: Integer; p_cellPosition: Integer): Integer;
+function WaypointCellPositionHistory__m_remove_1__pO__xCellPosition(this: Integer; p_cellPosition: Integer): Integer;
 var
   l_cellPosition: Integer;
   l_index: Integer;
@@ -167,7 +167,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointCellPositionHistory__m_removeLayer_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function WaypointCellPositionHistory__m_removeLayer_1__pO__xAllBinaryLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_index: Integer;
@@ -220,7 +220,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO(this: Integer; p_cellPosition: Integer): Integer;
+function WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition(this: Integer; p_cellPosition: Integer): Integer;
 var
   l_cellPosition: Integer;
 begin
@@ -229,23 +229,23 @@ begin
   Result := jm_contains_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
   Exit;
 end;
-function WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this: Integer; p_list: Integer): Integer;
+function WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_index: Integer;
-  jfirst_N69772: Boolean;
+  jfirst_N69795: Boolean;
 begin
   Result := 0;
   l_list := p_list;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N69772 := True;
+  jfirst_N69795 := True;
   while True do
   begin
-    if (not jfirst_N69772) then
+    if (not jfirst_N69795) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N69772 := False;
+    jfirst_N69795 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -264,7 +264,7 @@ begin
   Result := 0;
   Exit;
 end;
-function WaypointCellPositionHistory__m_getLayerInterface_1__pO(this: Integer; p_cellPosition: Integer): Integer;
+function WaypointCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition(this: Integer; p_cellPosition: Integer): Integer;
 var
   l_cellPosition: Integer;
   l_index: Integer;

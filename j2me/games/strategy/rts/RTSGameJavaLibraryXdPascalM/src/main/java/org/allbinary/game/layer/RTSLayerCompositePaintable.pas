@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function RTSLayerCompositePaintable__m_update_1__pO(this: Integer; p_rtsLayer: Integer): Integer;
+function RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer(this: Integer; p_rtsLayer: Integer): Integer;
 var
   l_rtsLayer: Integer;
 begin
@@ -82,7 +82,7 @@ begin
   l_rtsLayer := p_rtsLayer;
   if (jm_isUpgradeable_0(l_rtsLayer) <> 0) then
   begin
-    jm_setUpgradeCost_1__hS(this, jm_toString_0(jm_appendint_1__hU(jm_append_1__hS(StringMaker__new_0(), RTSLayerCompositePaintable__uget_UPGRADE(this)), jm_getUpgradeCost_0(l_rtsLayer))));
+    jm_setUpgradeCost_1__hS(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), RTSLayerCompositePaintable__uget_UPGRADE(this)), jm_getUpgradeCost_0(l_rtsLayer))));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -118,7 +118,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayerCompositePaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function RTSLayerCompositePaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

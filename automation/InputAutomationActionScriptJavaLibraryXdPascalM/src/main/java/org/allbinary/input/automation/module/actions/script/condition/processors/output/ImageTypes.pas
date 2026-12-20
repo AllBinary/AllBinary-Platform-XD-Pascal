@@ -57,7 +57,7 @@ var
   l_node: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N68504: Boolean;
+  jfirst_N70471: Boolean;
   l_childNode: Integer;
   l_nextImageTypeString: Integer;
 begin
@@ -77,14 +77,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68504 := True;
+  jfirst_N70471 := True;
   while True do
   begin
-    if (not jfirst_N68504) then
+    if (not jfirst_N70471) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68504 := False;
+    jfirst_N70471 := False;
     if (not (l_index < jm_getLength_0(l_nodeList))) then
     begin
       Break;
@@ -96,12 +96,12 @@ begin
     end;
     if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_TYPE()) = 0) then
     begin
-      l_nextImageTypeString := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+      l_nextImageTypeString := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_add_1__hU(jm_getVector_0(this), InputImageType__s_getInstance_1__hS(l_nextImageTypeString));
+      jm_add_1__hU__xInputImageType(jm_getVector_0(this), InputImageType__s_getInstance_1__hS(l_nextImageTypeString));
       if (jexc <> 0) then
       begin
         Break;
@@ -143,7 +143,7 @@ var
   l_anyType: Integer;
   l_imageTypes: Integer;
   l_index: Integer;
-  jfirst_N68932: Boolean;
+  jfirst_N70899: Boolean;
   l_imageType: Integer;
 begin
   Result := 0;
@@ -156,24 +156,24 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68932 := True;
+  jfirst_N70899 := True;
   while True do
   begin
-    if (not jfirst_N68932) then
+    if (not jfirst_N70899) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68932 := False;
+    jfirst_N70899 := False;
     if (not (l_index < jr_alen(l_anyType))) then
     begin
       Break;
     end;
-    l_imageType := InputImageType__s_getInstance_1__hO(jr_aget(l_anyType, l_index));
+    l_imageType := InputImageType__s_getInstance_1__hO__xString(jr_aget(l_anyType, l_index));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hO(jm_getVector_0(l_imageTypes), l_imageType);
+    jm_add_1__hO__xInputImageType(jm_getVector_0(l_imageTypes), l_imageType);
     if (jexc <> 0) then
     begin
       Break;
@@ -193,13 +193,13 @@ begin
   Result := ImageTypes__uget_vector(this);
   Exit;
 end;
-function ImageTypes__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ImageTypes__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_newNode: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69369: Boolean;
+  jfirst_N71336: Boolean;
   l_imageType: Integer;
 begin
   Result := 0;
@@ -217,14 +217,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69369 := True;
+  jfirst_N71336 := True;
   while True do
   begin
-    if (not jfirst_N69369) then
+    if (not jfirst_N71336) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69369 := False;
+    jfirst_N71336 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -234,7 +234,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createTextNode_3__hOSS(l_document, ImageActionScriptOutputData__sget_TYPE(), jm_getName_0(l_imageType)));
+    jm_appendChild_1__hU__xNode(l_newNode, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, ImageActionScriptOutputData__sget_TYPE(), jm_getName_0(l_imageType)));
     if (jexc <> 0) then
     begin
       Break;
@@ -253,7 +253,7 @@ var
   l_stringBuffer: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69789: Boolean;
+  jfirst_N71756: Boolean;
   l_imageType: Integer;
 begin
   Result := 0;
@@ -276,14 +276,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69789 := True;
+  jfirst_N71756 := True;
   while True do
   begin
-    if (not jfirst_N69789) then
+    if (not jfirst_N71756) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69789 := False;
+    jfirst_N71756 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

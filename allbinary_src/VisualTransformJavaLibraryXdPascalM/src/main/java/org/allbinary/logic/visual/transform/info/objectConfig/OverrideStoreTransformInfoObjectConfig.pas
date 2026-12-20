@@ -132,14 +132,14 @@ begin
   end;
   Result := this;
 end;
-function OverrideStoreTransformInfoObjectConfig__m_generate_1__pO(this: Integer; p_objectConfigDocument: Integer): Integer;
+function OverrideStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument(this: Integer; p_objectConfigDocument: Integer): Integer;
 var
   l_objectConfigDocument: Integer;
   l_newObjectConfigDocument: Integer;
 begin
   Result := 0;
   l_objectConfigDocument := p_objectConfigDocument;
-  l_newObjectConfigDocument := GenericStoreTransformInfoObjectConfig__m_generate_1__hO(this, l_objectConfigDocument);
+  l_newObjectConfigDocument := GenericStoreTransformInfoObjectConfig__m_generate_1__hO__xDocument(this, l_objectConfigDocument);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -132,7 +132,7 @@ function ThreadPool__m_init_0(this: Integer): Integer;
 var
   l_pooledThread: Integer;
   l_i: Integer;
-  jfirst_N69255: Boolean;
+  jfirst_N70721: Boolean;
 begin
   Result := 0;
   if (ThreadPool__uget_isAlive(this) = 0) then
@@ -146,14 +146,14 @@ begin
     end;
     l_pooledThread := 0;
     l_i := 0;
-    jfirst_N69255 := True;
+    jfirst_N70721 := True;
     while True do
     begin
-      if (not jfirst_N69255) then
+      if (not jfirst_N70721) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N69255 := False;
+      jfirst_N70721 := False;
       if (not (l_i < ThreadPool__uget_numThreads(this))) then
       begin
         Break;
@@ -200,7 +200,7 @@ var
   l_runnable: Integer;
   l_lowerPriorityRunnable: Integer;
   l_index: Integer;
-  jfirst_N69701: Boolean;
+  jfirst_N71167: Boolean;
 begin
   Result := 0;
   l_task := p_task;
@@ -224,14 +224,14 @@ begin
     l_runnable := 0;
     l_lowerPriorityRunnable := jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this));
     l_index := 0;
-    jfirst_N69701 := True;
+    jfirst_N71167 := True;
     while True do
     begin
-      if (not jfirst_N69701) then
+      if (not jfirst_N71167) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N69701 := False;
+      jfirst_N71167 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

@@ -76,7 +76,7 @@ begin
   end;
   Result := this;
 end;
-function SimpleStateTaxModule__m_getTaxRate_2__pOO(this: Integer; p_streetAddress: Integer; p_storeFrontInterface: Integer): Integer;
+function SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface(this: Integer; p_streetAddress: Integer; p_storeFrontInterface: Integer): Integer;
 var
   l_streetAddress: Integer;
   l_storeFrontInterface: Integer;
@@ -86,7 +86,7 @@ var
   l_country: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N72908: Boolean;
+  jfirst_N74058: Boolean;
   l_node: Integer;
   l_taxNodeChildren: Integer;
   l_streetAddressNode: Integer;
@@ -107,7 +107,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_data := jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath);
+  l_data := jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -153,14 +153,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72908 := True;
+  jfirst_N74058 := True;
   while True do
   begin
-    if (not jfirst_N72908) then
+    if (not jfirst_N74058) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72908 := False;
+    jfirst_N74058 := False;
     if (not (l_index < jm_getLength_0(l_nodeList))) then
     begin
       Break;
@@ -175,7 +175,7 @@ begin
     begin
       Break;
     end;
-    l_streetAddressNode := DomSearchHelper__s_getNode_2__hSO(StreetAddressData__sget_NAME(), l_taxNodeChildren);
+    l_streetAddressNode := DomSearchHelper__s_getNode_2__hSO__xString_NodeList(StreetAddressData__sget_NAME(), l_taxNodeChildren);
     if (jexc <> 0) then
     begin
       Break;
@@ -194,12 +194,12 @@ begin
     begin
       if (((l_state <> 0) and (jm_getState_0(l_taxableStreetAddress) <> 0)) and (jm_compareTo_1__hS(l_state, jm_getState_0(l_taxableStreetAddress)) = 0)) then
       begin
-        l_rateNode := DomSearchHelper__s_getNode_2__hSO(TaxData__sget_RATE(), l_taxNodeChildren);
+        l_rateNode := DomSearchHelper__s_getNode_2__hSO__xString_NodeList(TaxData__sget_RATE(), l_taxNodeChildren);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        l_taxRate := DomNodeHelper__s_getTextNodeValue_1__hO(l_rateNode);
+        l_taxRate := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_rateNode);
         if (jexc <> 0) then
         begin
           Break;
@@ -222,7 +222,7 @@ begin
   Result := Float__new_1(0);
   Exit;
 end;
-function SimpleStateTaxModule__m_isValid_2__pOO(this: Integer; p_streetAddress: Integer; p_storeFrontInterface: Integer): Integer;
+function SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface(this: Integer; p_streetAddress: Integer; p_storeFrontInterface: Integer): Integer;
 var
   l_streetAddress: Integer;
   l_storeFrontInterface: Integer;
@@ -232,14 +232,17 @@ var
   l_rootNode: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N74525: Boolean;
+  jfirst_N75675: Boolean;
   l_node: Integer;
   l_taxNodeChildren: Integer;
   l_streetAddressNode: Integer;
   l_stringBuffer: Integer;
   l_taxableStreetAddress: Integer;
   l_stringValidationUtil: Integer;
+  jreturn_N76466: Integer;
   l_state: Integer;
+  jreturn_N76693: Integer;
+  jreturn_N76797: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -254,7 +257,7 @@ begin
     begin
       Break;
     end;
-    l_data := jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath);
+    l_data := jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath);
     if (jexc <> 0) then
     begin
       Break;
@@ -288,14 +291,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N74525 := True;
+    jfirst_N75675 := True;
     while True do
     begin
-      if (not jfirst_N74525) then
+      if (not jfirst_N75675) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N74525 := False;
+      jfirst_N75675 := False;
       if (not (l_index < jm_getLength_0(l_nodeList))) then
       begin
         Break;
@@ -310,7 +313,7 @@ begin
       begin
         Break;
       end;
-      l_streetAddressNode := DomSearchHelper__s_getNode_2__hSO(StreetAddressData__sget_NAME(), l_taxNodeChildren);
+      l_streetAddressNode := DomSearchHelper__s_getNode_2__hSO__xString_NodeList(StreetAddressData__sget_NAME(), l_taxNodeChildren);
       if (jexc <> 0) then
       begin
         Break;
@@ -347,7 +350,7 @@ begin
         begin
           Break;
         end;
-        jm_appendint_1__hU(l_stringBuffer, jm_getLength_0(jm_getChildNodes_0(l_streetAddressNode)));
+        jm_appendint_1__hI(l_stringBuffer, jm_getLength_0(jm_getChildNodes_0(l_streetAddressNode)));
         if (jexc <> 0) then
         begin
           Break;
@@ -370,7 +373,12 @@ begin
       end;
       if (((jm_isEmpty_1__hS(l_stringValidationUtil, l_country) = 0) and (jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress)) = 0)) and (jm_compareTo_1__hS(jm_getCountry_0(l_taxableStreetAddress), SimpleStateTaxModule__uget_ALL(this)) = 0)) then
       begin
-        Result := 1;
+        jreturn_N76466 := 1;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N76466;
         Exit;
       end;
       if (((jm_isEmpty_1__hS(l_stringValidationUtil, l_country) = 0) and (jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress)) = 0)) and (jm_compareTo_1__hS(l_country, jm_getCountry_0(l_taxableStreetAddress)) = 0)) then
@@ -382,7 +390,12 @@ begin
         end;
         if (l_state <> 0) then
         begin
-          Result := 1;
+          jreturn_N76693 := 1;
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N76693;
           Exit;
         end;
       end;
@@ -391,7 +404,12 @@ begin
     begin
       Break;
     end;
-    Result := 0;
+    jreturn_N76797 := 0;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76797;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

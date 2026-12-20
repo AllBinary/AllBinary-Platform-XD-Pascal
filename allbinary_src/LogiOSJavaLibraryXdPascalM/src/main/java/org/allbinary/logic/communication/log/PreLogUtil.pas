@@ -100,16 +100,16 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jr_classNameOf(l_anyType) <> 0) then
+  if (jm_getName_0(Object__m_getClass_0(l_anyType)) <> 0) then
   begin
-    l_className := jr_newString1(jr_classNameOf(l_anyType));
+    l_className := jr_newString1(jm_getName_0(Object__m_getClass_0(l_anyType)));
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
   end;
-  l_message := jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+  l_message := jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -143,7 +143,7 @@ begin
   l_className := p_className;
   l_functionName := p_functionName;
   l_exception := p_exception;
-  l_message := jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+  l_message := jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
   if (jexc <> 0) then
   begin
     Result := 0;

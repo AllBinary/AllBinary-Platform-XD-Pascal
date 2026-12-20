@@ -49,6 +49,7 @@ function CategoryLoaderFactory__s_getInstance_1__pO(p_categoryFactoryInterface: 
 var
   l_categoryFactoryInterface: Integer;
   l_logUtil: Integer;
+  jreturn_N68970: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -63,7 +64,12 @@ begin
   end;
   while True do
   begin
-    Result := CategoryLoader__new_1(l_categoryFactoryInterface);
+    jreturn_N68970 := CategoryLoader__new_1(l_categoryFactoryInterface);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68970;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -101,6 +101,7 @@ end;
 function OrderHistoryRequestHelper__m_setOrderStatus_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N74900: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -132,7 +133,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N74900 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74900;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -164,6 +170,7 @@ var
   l_newStatus: Integer;
   l_success: Integer;
   l_orderHistory: Integer;
+  jreturn_N75508: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -199,7 +206,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N75508 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75508;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

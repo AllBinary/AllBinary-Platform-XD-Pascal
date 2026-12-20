@@ -59,7 +59,7 @@ var
   l_nodeList: Integer;
   l_vector: Integer;
   l_index: Integer;
-  jfirst_N71479: Boolean;
+  jfirst_N77502: Boolean;
   l_childNode: Integer;
   l_keyString: Integer;
   l_time: Integer;
@@ -101,14 +101,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N71479 := True;
+    jfirst_N77502 := True;
     while True do
     begin
-      if (not jfirst_N71479) then
+      if (not jfirst_N77502) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71479 := False;
+      jfirst_N77502 := False;
       if (not (l_index < jm_getLength_0(l_nodeList))) then
       begin
         Break;
@@ -120,12 +120,12 @@ begin
       end;
       if (jm_startsWith_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_KEY()) <> 0) then
       begin
-        l_keyString := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_keyString := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_add_1__hU(l_vector, Integer__s_valueOfString_1(l_keyString));
+        jm_add_1__hU__xInteger(l_vector, Integer__s_valueOfString_1(l_keyString));
         if (jexc <> 0) then
         begin
           Break;
@@ -133,7 +133,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS()) = 0) then
       begin
-        l_time := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_time := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
@@ -146,7 +146,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_PRESS()) = 0) then
       begin
-        l_value := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_value := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
@@ -159,7 +159,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_RELEASE()) = 0) then
       begin
-        l_value := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_value := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
@@ -184,7 +184,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setKeyArray_1__hA(this, jm_toArrayType_1__hA(l_vector, jr_newArray(jm_size_0(l_vector))));
+    jm_setKeyArray_1__hA(this, jm_toArrayType_1__hA__xIntegerA(l_vector, jr_newArray(jm_size_0(l_vector))));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -366,7 +366,7 @@ begin
   Result := KeyboardActionScriptInput__uget_keyArray(this);
   Exit;
 end;
-function KeyboardActionScriptInput__m_setKeyArray_1__pA(this: Integer; p_keyArray: Integer): Integer;
+function KeyboardActionScriptInput__m_setKeyArray_1__pA__xIntegerA(this: Integer; p_keyArray: Integer): Integer;
 var
   l_keyArray: Integer;
 begin
@@ -398,7 +398,7 @@ end;
 function KeyboardActionScriptInput__m_getText_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := jm_getText_1__hA(this, jm_getKeyArray_0(this));
+  Result := jm_getText_1__hA__xIntegerA(this, jm_getKeyArray_0(this));
   Exit;
 end;
 function KeyboardActionScriptInput__m_setText_1__pS(this: Integer; p_text: Integer): Integer;
@@ -420,7 +420,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setKeyArray_1__hA(this, l_integerArray);
+  jm_setKeyArray_1__hA__xIntegerA(this, l_integerArray);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -452,9 +452,9 @@ begin
     begin
       Break;
     end;
-    if (KeyUtil__s_isNormallyDisplayed_1__hO(l_nextInteger) <> 0) then
+    if (KeyUtil__s_isNormallyDisplayed_1__hO__xInteger(l_nextInteger) <> 0) then
     begin
-      jm_append_1__hU(l_stringBuffer, AwtKeyEvent__s_getKeyText_1__hO(l_nextInteger));
+      jm_append_1__hU(l_stringBuffer, AwtKeyEvent__s_getKeyText_1__hO__xInteger(l_nextInteger));
       if (jexc <> 0) then
       begin
         Break;
@@ -531,7 +531,7 @@ begin
           begin
             Break;
           end;
-          jm_add_1__hU(l_vector, Integer__s_valueOfString_1(jm_substring_2__hII(l_nextCharString, l_index, jm_length_0(l_nextCharString))));
+          jm_add_1__hU__xInteger(l_vector, Integer__s_valueOfString_1(jm_substring_2__hII(l_nextCharString, l_index, jm_length_0(l_nextCharString))));
           if (jexc <> 0) then
           begin
             Break;
@@ -557,7 +557,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_integerArray := jm_toArrayType_1__hA(l_vector, jr_newArray(jm_size_0(l_vector)));
+  l_integerArray := jm_toArrayType_1__hA__xIntegerA(l_vector, jr_newArray(jm_size_0(l_vector)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -570,7 +570,7 @@ function KeyboardActionScriptInput__m_toHashMap_0(this: Integer): Integer;
 var
   l_hashMap: Integer;
   l_index: Integer;
-  jfirst_N75165: Boolean;
+  jfirst_N81188: Boolean;
 begin
   Result := 0;
   l_hashMap := jm_createHashMap_0(StdUtil__s_getInstance_0());
@@ -580,14 +580,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N75165 := True;
+  jfirst_N81188 := True;
   while True do
   begin
-    if (not jfirst_N75165) then
+    if (not jfirst_N81188) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75165 := False;
+    jfirst_N81188 := False;
     if (not (l_index < jr_alen(jm_getKeyArray_0(this)))) then
     begin
       Break;
@@ -630,20 +630,20 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function KeyboardActionScriptInput__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function KeyboardActionScriptInput__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
 begin
   Result := 0;
   l_document := p_document;
-  l_node := BasicProfileActionScriptInput__m_toXmlNode_1__hO(this, l_document);
+  l_node := BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument(this, l_document);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, KeyboardActionScriptInputData__sget_NAME(), jm_toHashMap_0(this)));
+  jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, KeyboardActionScriptInputData__sget_NAME(), jm_toHashMap_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -652,7 +652,7 @@ begin
   Result := l_node;
   Exit;
 end;
-function KeyboardActionScriptInput__m_process_1__pO(this: Integer; p_frame: Integer): Integer;
+function KeyboardActionScriptInput__m_process_1__pO__xLong(this: Integer; p_frame: Integer): Integer;
 var
   l_frame: Integer;
 begin
@@ -700,7 +700,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getText_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getText_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function MirrorImageUtil__m_getImage_3__pOZZ(this: Integer; p_bufferedImage: Integer; p_verticle: Integer; p_horizontal: Integer): Integer;
+function MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean(this: Integer; p_bufferedImage: Integer; p_verticle: Integer; p_horizontal: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_verticle: Integer;
@@ -100,7 +100,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_newBufferedImage := jm_create_2__hUU(MirrorImageUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0));
+  l_newBufferedImage := jm_create_2__hII(MirrorImageUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -120,7 +120,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_translate_2__hIU(l_tx, 0, (0 - jm_getHeight_1__hN(l_bufferedImage, 0)));
+    jm_translate_2__hII(l_tx, 0, (0 - jm_getHeight_1__hN(l_bufferedImage, 0)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -147,7 +147,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_translate_2__hUI(l_tx, (0 - jm_getWidth_1__hN(l_bufferedImage, 0)), 0);
+    jm_translate_2__hII(l_tx, (0 - jm_getWidth_1__hN(l_bufferedImage, 0)), 0);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -166,7 +166,7 @@ begin
       Exit;
     end;
   end;
-  jm_drawImage_6__hOIIUUN(l_g, l_bufferedImage, 0, 0, jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0), 0);
+  jm_drawImage_6__hOIIIIN(l_g, l_bufferedImage, 0, 0, jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0), 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -181,7 +181,7 @@ begin
   Result := l_newBufferedImage;
   Exit;
 end;
-function MirrorImageUtil__m_getImages_3__pOZZ(this: Integer; p_bufferedImage: Integer; p_verticle: Integer; p_horizontal: Integer): Integer;
+function MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean(this: Integer; p_bufferedImage: Integer; p_verticle: Integer; p_horizontal: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_verticle: Integer;
@@ -195,9 +195,9 @@ var
   l_bufferedImageArray: Integer;
   l_y: Integer;
   l_index: Integer;
-  jfirst_N70448: Boolean;
+  jfirst_N71541: Boolean;
   l_x: Integer;
-  jfirst_N70646: Boolean;
+  jfirst_N71739: Boolean;
 begin
   Result := 0;
   l_bufferedImage := p_bufferedImage;
@@ -241,14 +241,14 @@ begin
   end;
   l_y := 0;
   l_index := 0;
-  jfirst_N70448 := True;
+  jfirst_N71541 := True;
   while True do
   begin
-    if (not jfirst_N70448) then
+    if (not jfirst_N71541) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70448 := False;
+    jfirst_N71541 := False;
     if (not (l_index < l_numberOfFramesPerOrientation)) then
     begin
       Break;
@@ -266,14 +266,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70646 := True;
+  jfirst_N71739 := True;
   while True do
   begin
-    if (not jfirst_N70646) then
+    if (not jfirst_N71739) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70646 := False;
+    jfirst_N71739 := False;
     if (not (l_index < l_numberOfFramesPerOrientation)) then
     begin
       Break;

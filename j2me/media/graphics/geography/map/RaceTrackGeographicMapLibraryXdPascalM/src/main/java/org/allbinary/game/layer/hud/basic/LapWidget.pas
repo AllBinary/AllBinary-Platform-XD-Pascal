@@ -73,7 +73,7 @@ begin
   end;
   Result := this;
 end;
-function LapWidget__m_update_1__pO(this: Integer; p_lapInfo: Integer): Integer;
+function LapWidget__m_update_1__pO__xLapInfo(this: Integer; p_lapInfo: Integer): Integer;
 var
   l_lapInfo: Integer;
   l_stringBuffer: Integer;
@@ -124,7 +124,7 @@ begin
   end;
   Result := 0;
 end;
-function LapWidget__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function LapWidget__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

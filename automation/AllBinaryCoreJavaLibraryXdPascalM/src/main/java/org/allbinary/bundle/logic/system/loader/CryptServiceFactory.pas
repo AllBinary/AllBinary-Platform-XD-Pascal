@@ -64,7 +64,7 @@ begin
   end;
   Result := this;
 end;
-function CryptServiceFactory__m_getService_2__pOO(this: Integer; p_bundle: Integer; p_registration: Integer): Integer;
+function CryptServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration(this: Integer; p_bundle: Integer; p_registration: Integer): Integer;
 var
   l_bundle: Integer;
   l_registration: Integer;
@@ -81,7 +81,7 @@ begin
   Result := CryptServiceFactory__uget_cryptService(this);
   Exit;
 end;
-function CryptServiceFactory__m_ungetService_3__pOOO(this: Integer; p_bundle: Integer; p_registration: Integer; p_service: Integer): Integer;
+function CryptServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any(this: Integer; p_bundle: Integer; p_registration: Integer; p_service: Integer): Integer;
 var
   l_bundle: Integer;
   l_registration: Integer;

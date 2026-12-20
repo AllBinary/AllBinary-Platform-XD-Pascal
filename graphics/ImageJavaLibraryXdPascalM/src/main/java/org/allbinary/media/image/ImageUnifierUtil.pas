@@ -101,7 +101,7 @@ begin
   Result := jm_getDefaultConfiguration_0(l_gd);
   Exit;
 end;
-function ImageUnifierUtil__m_getImage_2__pAO(this: Integer; p_bufferedImageArray: Integer; p_imageUnifierProperties: Integer): Integer;
+function ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties(this: Integer; p_bufferedImageArray: Integer; p_imageUnifierProperties: Integer): Integer;
 var
   l_bufferedImageArray: Integer;
   l_imageUnifierProperties: Integer;
@@ -111,7 +111,7 @@ var
   l_columnIndex: Integer;
   l_rowIndex: Integer;
   l_index: Integer;
-  jfirst_N69965: Boolean;
+  jfirst_N70687: Boolean;
   jt_0: Integer;
   jt_1: Integer;
   l_x: Integer;
@@ -133,7 +133,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putF_3__hSOS(ImageUnifierUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jls_c6d808643c7f4284), jgetf_WIDTH_LABEL(l_commonLabels)), jr_strOf(jm_getWidth_0(l_newBufferedImage))), jgetf_HEIGHT_LABEL(l_commonLabels)), jr_strOf(jm_getHeight_0(l_newBufferedImage))), this, jr_str(jls_966fc8a50d2f6ebd));
+  jm_putF_3__hSOS(ImageUnifierUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jls_c6d808643c7f4284), jgetf_WIDTH_LABEL(l_commonLabels)), jr_strOfLong(jm_getWidth_0(l_newBufferedImage))), jgetf_HEIGHT_LABEL(l_commonLabels)), jr_strOfLong(jm_getHeight_0(l_newBufferedImage))), this, jr_str(jls_966fc8a50d2f6ebd));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -148,14 +148,14 @@ begin
   l_columnIndex := 0;
   l_rowIndex := 0;
   l_index := 0;
-  jfirst_N69965 := True;
+  jfirst_N70687 := True;
   while True do
   begin
-    if (not jfirst_N69965) then
+    if (not jfirst_N70687) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69965 := False;
+    jfirst_N70687 := False;
     if (not (l_index < jr_alen(l_bufferedImageArray))) then
     begin
       Break;

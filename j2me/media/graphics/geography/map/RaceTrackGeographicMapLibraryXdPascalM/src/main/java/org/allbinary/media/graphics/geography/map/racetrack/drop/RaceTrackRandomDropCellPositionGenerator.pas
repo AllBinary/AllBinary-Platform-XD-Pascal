@@ -125,7 +125,7 @@ begin
   end;
   Result := this;
 end;
-function RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO(this: Integer; p_allBinaryGameLayerManager: Integer; p_geographicMapInterface: Integer): Integer;
+function RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this: Integer; p_allBinaryGameLayerManager: Integer; p_geographicMapInterface: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
   l_geographicMapInterface: Integer;
@@ -160,7 +160,7 @@ begin
   end;
   Result := 0;
 end;
-function RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI(this: Integer; p_allBinaryLayerManager: Integer; p_index: Integer): Integer;
+function RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(this: Integer; p_allBinaryLayerManager: Integer; p_index: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_index: Integer;
@@ -244,7 +244,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_allBinaryLayerManager, jr_strOf(l_pickupLayer));
+  jm_append_1__hO__xRaceTrackPickupLayer(l_allBinaryLayerManager, l_pickupLayer);
   if (jexc <> 0) then
   begin
     Result := 0;

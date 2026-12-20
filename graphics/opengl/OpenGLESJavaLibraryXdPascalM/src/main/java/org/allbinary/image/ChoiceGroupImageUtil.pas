@@ -74,7 +74,7 @@ var
   l_preResourceImageUtil: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70260: Boolean;
+  jfirst_N71911: Boolean;
 begin
   Result := 0;
   l_features := Features__s_getInstance_0();
@@ -105,14 +105,14 @@ begin
     end;
     l_size := jr_alen(l_imageArray);
     l_index := 0;
-    jfirst_N70260 := True;
+    jfirst_N71911 := True;
     while True do
     begin
-      if (not jfirst_N70260) then
+      if (not jfirst_N71911) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70260 := False;
+      jfirst_N71911 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -146,7 +146,7 @@ var
   l_preResourceImageUtil: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70763: Boolean;
+  jfirst_N72414: Boolean;
 begin
   Result := 0;
   l_gl := p_gl;
@@ -178,14 +178,14 @@ begin
     end;
     l_size := jr_alen(l_imageArray);
     l_index := 0;
-    jfirst_N70763 := True;
+    jfirst_N72414 := True;
     while True do
     begin
-      if (not jfirst_N70763) then
+      if (not jfirst_N72414) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70763 := False;
+      jfirst_N72414 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -219,7 +219,7 @@ var
   l_preResourceImageUtil: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71269: Boolean;
+  jfirst_N72920: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -251,14 +251,14 @@ begin
     end;
     l_size := jr_alen(l_imageArray);
     l_index := 0;
-    jfirst_N71269 := True;
+    jfirst_N72920 := True;
     while True do
     begin
-      if (not jfirst_N71269) then
+      if (not jfirst_N72920) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71269 := False;
+      jfirst_N72920 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

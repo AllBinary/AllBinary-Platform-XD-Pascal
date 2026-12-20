@@ -93,7 +93,7 @@ begin
   Result := RTSLayerEvent__uget_rtsLayer(this);
   Exit;
 end;
-function RTSLayerEvent__m_setRtsLayer_1__pO(this: Integer; p_rtsLayer: Integer): Integer;
+function RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface(this: Integer; p_rtsLayer: Integer): Integer;
 var
   l_rtsLayer: Integer;
 begin

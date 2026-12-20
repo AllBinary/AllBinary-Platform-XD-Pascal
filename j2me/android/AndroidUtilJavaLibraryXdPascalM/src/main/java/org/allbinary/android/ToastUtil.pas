@@ -73,7 +73,7 @@ begin
   Result := ToastUtil__sget_instance();
   Exit;
 end;
-function ToastUtil__m_makeToast_4__pOOSI(this: Integer; p_view: Integer; p_context: Integer; p_message: Integer; p_time: Integer): Integer;
+function ToastUtil__m_makeToast_4__pOOSI__xView_Context_String_int(this: Integer; p_view: Integer; p_context: Integer; p_message: Integer; p_time: Integer): Integer;
 var
   l_view: Integer;
   l_context: Integer;
@@ -85,7 +85,7 @@ begin
   l_context := p_context;
   l_message := p_message;
   l_time := p_time;
-  jm_post_1__hO(l_view, MakeToast__new_3(l_context, l_message, l_time));
+  jm_post_1__hO__xMakeToast(l_view, MakeToast__new_3(l_context, l_message, l_time));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -114,7 +114,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function ToastUtil__init_3(this: Integer; p_context: Integer; p_string: Integer; p_time: Integer): Integer;
+function MakeToast__init_3(this: Integer; p_context: Integer; p_string: Integer; p_time: Integer): Integer;
 var
   l_context: Integer;
   l_string: Integer;
@@ -130,20 +130,20 @@ begin
     Result := 0;
     Exit;
   end;
-  ToastUtil__initFields(this);
-  ToastUtil__uset_context(this, l_context);
-  ToastUtil__uset_string(this, l_string);
-  ToastUtil__uset_time(this, l_time);
+  MakeToast__initFields(this);
+  MakeToast__uset_context(this, l_context);
+  MakeToast__uset_string(this, l_string);
+  MakeToast__uset_time(this, l_time);
   Result := 0;
 end;
-function ToastUtil__new_3(p_context: Integer; p_string: Integer; p_time: Integer): Integer;
+function MakeToast__new_3(p_context: Integer; p_string: Integer; p_time: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  ToastUtil__clinit();
-  this := jnew(jcid_ToastUtil, jsize_ToastUtil);
-  ToastUtil__init_3(this, p_context, p_string, p_time);
+  MakeToast__clinit();
+  this := jnew(jcid_MakeToast, jsize_MakeToast);
+  MakeToast__init_3(this, p_context, p_string, p_time);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -151,7 +151,7 @@ begin
   end;
   Result := this;
 end;
-function ToastUtil__m_run_0(this: Integer): Integer;
+function MakeToast__m_run_0(this: Integer): Integer;
 var
   l_logUtil: Integer;
   l_e: Integer;
@@ -166,7 +166,7 @@ begin
   end;
   while True do
   begin
-    jm_show_0(Toast__s_makeText_3__hOSI(ToastUtil__uget_context(this), ToastUtil__uget_string(this), ToastUtil__uget_time(this)));
+    jm_show_0(Toast__s_makeText_3__hOSI(MakeToast__uget_context(this), MakeToast__uget_string(this), MakeToast__uget_time(this)));
     if (jexc <> 0) then
     begin
       Break;

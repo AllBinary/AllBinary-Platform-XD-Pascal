@@ -69,13 +69,13 @@ begin
   Result := 0;
   PointHelper__clinit();
   l_rectangle := p_rectangle;
-  l_x := jd((jf(jl2d(jm_getX_0(l_rectangle))) + jf(jd((jf(jl2d(jm_getWidth_0(l_rectangle))) / jf(PointHelper__sget_two()))))));
+  l_x := jd((jf(jm_getX_0(l_rectangle)) + jf(jd((jf(jm_getWidth_0(l_rectangle)) / jf(PointHelper__sget_two()))))));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_y := jd((jf(jl2d(jm_getY_0(l_rectangle))) + jf(jd((jf(jl2d(jm_getHeight_0(l_rectangle))) / jf(PointHelper__sget_two()))))));
+  l_y := jd((jf(jm_getY_0(l_rectangle)) + jf(jd((jf(jm_getHeight_0(l_rectangle)) / jf(PointHelper__sget_two()))))));
   if (jexc <> 0) then
   begin
     Result := 0;

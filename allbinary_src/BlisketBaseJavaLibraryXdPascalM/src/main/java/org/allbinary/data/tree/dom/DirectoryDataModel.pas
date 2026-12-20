@@ -38,7 +38,7 @@ begin
     Exit;
   end;
   DirectoryDataModel__initFields(this);
-  DirectoryDataModel__uset_fileBasicArrayList(this, jm_search_1__hO(Directory__s_getInstance_0(), l_file));
+  DirectoryDataModel__uset_fileBasicArrayList(this, jm_search_1__hO__xAbFile(Directory__s_getInstance_0(), l_file));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -79,7 +79,7 @@ begin
   Result := 0;
   Exit;
 end;
-function DirectoryDataModel__m_setTransformDocumentInterface_1__pO(this: Integer; p_transformDocumentInterface: Integer): Integer;
+function DirectoryDataModel__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(this: Integer; p_transformDocumentInterface: Integer): Integer;
 var
   l_transformDocumentInterface: Integer;
 begin
@@ -94,7 +94,7 @@ begin
   Result := DirectoryDataModel__uget_transformDocumentInterface(this);
   Exit;
 end;
-function DirectoryDataModel__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function DirectoryDataModel__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_dirNode: Integer;
@@ -102,7 +102,7 @@ var
   l_nextFile: Integer;
   l_fileNode: Integer;
   l_index: Integer;
-  jfirst_N69687: Boolean;
+  jfirst_N70993: Boolean;
 begin
   Result := 0;
   l_document := p_document;
@@ -121,14 +121,14 @@ begin
   l_nextFile := 0;
   l_fileNode := 0;
   l_index := 0;
-  jfirst_N69687 := True;
+  jfirst_N70993 := True;
   while True do
   begin
-    if (not jfirst_N69687) then
+    if (not jfirst_N70993) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69687 := False;
+    jfirst_N70993 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -138,12 +138,12 @@ begin
     begin
       Break;
     end;
-    l_fileNode := jm_toXmlNode_1__hO(FileDomDataModel__new_1(l_nextFile), l_document);
+    l_fileNode := jm_toXmlNode_1__hO__xDocument(FileDomDataModel__new_1(l_nextFile), l_document);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hO(l_dirNode, l_fileNode);
+    jm_appendChild_1__hO__xNode(l_dirNode, l_fileNode);
     if (jexc <> 0) then
     begin
       Break;
@@ -168,19 +168,19 @@ var
   l_node: Integer;
 begin
   Result := 0;
-  l_node := jm_toXmlNode_1__hU(this, jm_getDoc_0(jm_getTransformDocumentInterface_0(this)));
+  l_node := jm_toXmlNode_1__hU__xDocument(this, jm_getDoc_0(jm_getTransformDocumentInterface_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_node);
+  jm_appendChild_1__hO__xNode(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_node);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Result := XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)));
+  Result := XmlDocumentHelper__s_toString_1__hU__xDocument(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)));
   Exit;
 end;
 // jstr jls_736007832d2167ba "dir"

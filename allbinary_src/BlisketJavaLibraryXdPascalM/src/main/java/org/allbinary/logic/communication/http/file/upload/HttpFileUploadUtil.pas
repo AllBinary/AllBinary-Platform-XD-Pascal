@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function HttpFileUploadUtil__m_isValid_1__pO(this: Integer; p_anyType: Integer): Integer;
+function HttpFileUploadUtil__m_isValid_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -89,7 +89,7 @@ begin
     end
     else
     begin
-      jthrow(Exception__new_1(jr_concat(jr_str(jls_825a564ec38ff66a), ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))));
+      jthrow(Exception__new_1(jr_concat(jr_str(jls_825a564ec38ff66a), ClassUtil__s_viewAll_2__hOS__xAny_String(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -100,7 +100,7 @@ begin
   Result := 0;
   Exit;
 end;
-function HttpFileUploadUtil__s_log_1__pO(p_fileItem: Integer): Integer;
+function HttpFileUploadUtil__s_log_1__pO__xFileItemStream(p_fileItem: Integer): Integer;
 var
   l_fileItem: Integer;
   l_logUtil: Integer;
@@ -217,7 +217,7 @@ begin
   end;
   Result := 0;
 end;
-function HttpFileUploadUtil__s_log_1__pO(p_fileItem: Integer): Integer;
+function HttpFileUploadUtil__s_log_1__pO__xFileItem(p_fileItem: Integer): Integer;
 var
   l_fileItem: Integer;
   l_logUtil: Integer;

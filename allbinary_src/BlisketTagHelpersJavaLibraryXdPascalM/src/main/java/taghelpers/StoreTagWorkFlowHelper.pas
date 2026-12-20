@@ -80,6 +80,7 @@ begin
 end;
 function StoreTagWorkFlowHelper__m_process_0(this: Integer): Integer;
 var
+  jreturn_N70388: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -94,7 +95,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_process_0(StoreTagWorkFlowHelper__uget_storeWorkFlowInterface(this));
+    jreturn_N70388 := jm_process_0(StoreTagWorkFlowHelper__uget_storeWorkFlowInterface(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70388;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

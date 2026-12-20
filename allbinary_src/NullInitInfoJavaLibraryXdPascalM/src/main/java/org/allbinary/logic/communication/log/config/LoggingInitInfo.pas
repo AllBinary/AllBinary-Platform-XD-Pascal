@@ -169,12 +169,18 @@ begin
 end;
 function LoggingInitInfo__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N67436: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := 1;
+    jreturn_N67436 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N67436;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -214,7 +220,7 @@ var
   l_allLogTypeVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67701: Boolean;
+  jfirst_N67803: Boolean;
   l_logConfigInfo: Integer;
   l_logTypeVector: Integer;
 begin
@@ -239,14 +245,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67701 := True;
+  jfirst_N67803 := True;
   while True do
   begin
-    if (not jfirst_N67701) then
+    if (not jfirst_N67803) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67701 := False;
+    jfirst_N67803 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -263,7 +269,7 @@ begin
     end;
     if (jm_isEnabled_0(l_logConfigInfo) <> 0) then
     begin
-      jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector);
+      jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector);
       if (jexc <> 0) then
       begin
         Break;
@@ -286,12 +292,18 @@ begin
 end;
 function LoggingInitInfo__m_toString_0(this: Integer): Integer;
 var
+  jreturn_N68201: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := 0;
+    jreturn_N68201 := 0;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68201;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

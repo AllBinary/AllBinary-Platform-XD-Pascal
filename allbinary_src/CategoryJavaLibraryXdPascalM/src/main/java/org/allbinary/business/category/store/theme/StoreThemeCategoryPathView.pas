@@ -48,7 +48,7 @@ begin
   end;
   Result := this;
 end;
-function StoreThemeCategoryPathView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function StoreThemeCategoryPathView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -56,13 +56,13 @@ var
   l_themeArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N68781: Boolean;
+  jfirst_N69909: Boolean;
   l_themeValidation: Integer;
   l_domNodeInterface: Integer;
 begin
   Result := 0;
   l_document := p_document;
-  l_node := CategoryView__m_toXmlNode_1__hO(this, l_document);
+  l_node := CategoryView__m_toXmlNode_1__hO__xDocument(this, l_document);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -82,14 +82,14 @@ begin
   end;
   l_size := jr_alen(l_themeArray);
   l_i := 0;
-  jfirst_N68781 := True;
+  jfirst_N69909 := True;
   while True do
   begin
-    if (not jfirst_N68781) then
+    if (not jfirst_N69909) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N68781 := False;
+    jfirst_N69909 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -104,7 +104,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_domNodeInterface, l_document));
+    jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document));
     if (jexc <> 0) then
     begin
       Break;

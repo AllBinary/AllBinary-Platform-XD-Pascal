@@ -116,7 +116,7 @@ begin
   end;
   Result := this;
 end;
-function FileUtil__m_write_2__pOO(this: Integer; p_inputStream: Integer; p_file: Integer): Integer;
+function FileUtil__m_write_2__pOO__xInputStream_AbFile(this: Integer; p_inputStream: Integer; p_file: Integer): Integer;
 var
   l_inputStream: Integer;
   l_file: Integer;
@@ -125,13 +125,13 @@ begin
   Result := 0;
   l_inputStream := p_inputStream;
   l_file := p_file;
-  l_dataOutputStream := jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_file);
+  l_dataOutputStream := jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_file);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_write_2__hOO(this, l_inputStream, l_dataOutputStream);
+  jm_write_2__hOO__xInputStream_AbDataOutputStream(this, l_inputStream, l_dataOutputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -139,18 +139,18 @@ begin
   end;
   Result := 0;
 end;
-function FileUtil__m_write_2__pOO(this: Integer; p_inputStream: Integer; p_dataOutputStream: Integer): Integer;
+function FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream(this: Integer; p_inputStream: Integer; p_dataOutputStream: Integer): Integer;
 var
   l_inputStream: Integer;
   l_dataOutputStream: Integer;
-  jsave_N73292: Integer;
+  jsave_N73929: Integer;
 begin
   Result := 0;
   l_inputStream := p_inputStream;
   l_dataOutputStream := p_dataOutputStream;
   while True do
   begin
-    l_dataOutputStream := jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, jr_newArray(16384));
+    l_dataOutputStream := jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, jr_newArray(16384));
     if (jexc <> 0) then
     begin
       Break;
@@ -162,9 +162,9 @@ begin
     end;
     Break;
   end;
-  jsave_N73292 := jexc;
+  jsave_N73929 := jexc;
   jexc := 0;
-  jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
+  jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -172,7 +172,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N73292;
+    jexc := jsave_N73929;
   end;
   if (jexc <> 0) then
   begin
@@ -181,12 +181,12 @@ begin
   end;
   Result := 0;
 end;
-function FileUtil__m_write_3__pOOA(this: Integer; p_inputStream: Integer; p_dataOutputStream: Integer; p_buffer: Integer): Integer;
+function FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA(this: Integer; p_inputStream: Integer; p_dataOutputStream: Integer; p_buffer: Integer): Integer;
 var
   l_inputStream: Integer;
   l_dataOutputStream: Integer;
   l_buffer: Integer;
-  jsave_N73533: Integer;
+  jsave_N74170: Integer;
 begin
   Result := 0;
   l_inputStream := p_inputStream;
@@ -194,7 +194,7 @@ begin
   l_buffer := p_buffer;
   while True do
   begin
-    l_dataOutputStream := jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, l_buffer);
+    l_dataOutputStream := jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, l_buffer);
     if (jexc <> 0) then
     begin
       Break;
@@ -206,9 +206,9 @@ begin
     end;
     Break;
   end;
-  jsave_N73533 := jexc;
+  jsave_N74170 := jexc;
   jexc := 0;
-  jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
+  jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -216,7 +216,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N73533;
+    jexc := jsave_N74170;
   end;
   if (jexc <> 0) then
   begin
@@ -225,18 +225,18 @@ begin
   end;
   Result := 0;
 end;
-function FileUtil__m_copy_2__pOO(this: Integer; p_dataInputStream: Integer; p_dataOutputStream: Integer): Integer;
+function FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream(this: Integer; p_dataInputStream: Integer; p_dataOutputStream: Integer): Integer;
 var
   l_dataInputStream: Integer;
   l_dataOutputStream: Integer;
-  jsave_N73781: Integer;
+  jsave_N74418: Integer;
 begin
   Result := 0;
   l_dataInputStream := p_dataInputStream;
   l_dataOutputStream := p_dataOutputStream;
   while True do
   begin
-    l_dataOutputStream := jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_dataInputStream, l_dataOutputStream, jr_newArray(16384));
+    l_dataOutputStream := jm_get_3__hOOA__xAbFileInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_dataInputStream, l_dataOutputStream, jr_newArray(16384));
     if (jexc <> 0) then
     begin
       Break;
@@ -248,15 +248,15 @@ begin
     end;
     Break;
   end;
-  jsave_N73781 := jexc;
+  jsave_N74418 := jexc;
   jexc := 0;
-  jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
+  jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataInputStream);
+  jm_close_1__hO__xAbFileInputStream(StreamUtil__s_getInstance_0(), l_dataInputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -264,7 +264,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N73781;
+    jexc := jsave_N74418;
   end;
   if (jexc <> 0) then
   begin
@@ -273,7 +273,7 @@ begin
   end;
   Result := 0;
 end;
-function FileUtil__m_fixPath_4__pOOOS(this: Integer; p_file: Integer; p_path: Integer; p_realPath: Integer; p_cloud: Integer): Integer;
+function FileUtil__m_fixPath_4__pOOOS__xAbFile_AbPath_AbPath_String(this: Integer; p_file: Integer; p_path: Integer; p_realPath: Integer; p_cloud: Integer): Integer;
 var
   l_file: Integer;
   l_path: Integer;
@@ -315,7 +315,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_create_1__hO(FileUtil__uget_directory(this), l_fixedPath);
+  jm_create_1__hO__xAbPath(FileUtil__uget_directory(this), l_fixedPath);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -345,7 +345,7 @@ begin
   Result := l_outPath;
   Exit;
 end;
-function FileUtil__m_copyToCloud_4__pOOOS(this: Integer; p_file: Integer; p_path: Integer; p_realPath: Integer; p_cloud: Integer): Integer;
+function FileUtil__m_copyToCloud_4__pOOOS__xAbFile_AbPath_AbPath_String(this: Integer; p_file: Integer; p_path: Integer; p_realPath: Integer; p_cloud: Integer): Integer;
 var
   l_file: Integer;
   l_path: Integer;
@@ -357,7 +357,7 @@ begin
   l_path := p_path;
   l_realPath := p_realPath;
   l_cloud := p_cloud;
-  jm_copyToCloud_6__hOOOSZZ(this, l_file, l_path, l_realPath, l_cloud, 0, 0);
+  jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(this, l_file, l_path, l_realPath, l_cloud, 0, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -365,7 +365,7 @@ begin
   end;
   Result := 0;
 end;
-function FileUtil__m_copyToCloud_6__pOOOSZZ(this: Integer; p_file: Integer; p_path: Integer; p_realPath: Integer; p_cloud: Integer; p_overwriteNewer: Integer; p_overwriteAll: Integer): Integer;
+function FileUtil__m_copyToCloud_6__pOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(this: Integer; p_file: Integer; p_path: Integer; p_realPath: Integer; p_cloud: Integer; p_overwriteNewer: Integer; p_overwriteAll: Integer): Integer;
 var
   l_file: Integer;
   l_path: Integer;
@@ -389,17 +389,17 @@ begin
   l_overwriteAll := p_overwriteAll;
   while True do
   begin
-    l_outPath := jm_fixPath_4__hOOOS(this, l_file, l_path, l_realPath, l_cloud);
+    l_outPath := jm_fixPath_4__hOOOS__xAbFile_AbPath_AbPath_String(this, l_file, l_path, l_realPath, l_cloud);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_outFile := AbFile__s_createAbFileFromAbPath_1__hO(l_outPath);
+    l_outFile := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_outPath);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    if (jm_copyPrepare_4__hOOZZ(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll) = 0) then
+    if (jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll) = 0) then
     begin
       Result := 0;
       Exit;
@@ -445,7 +445,7 @@ begin
         end;
       end;
     end;
-    l_dataOutputStream := jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_outFile);
+    l_dataOutputStream := jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_outFile);
     if (jexc <> 0) then
     begin
       Break;
@@ -455,7 +455,7 @@ begin
     begin
       Break;
     end;
-    jm_copy_2__hOO(this, l_fileInputStream, l_dataOutputStream);
+    jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream(this, l_fileInputStream, l_dataOutputStream);
     if (jexc <> 0) then
     begin
       Break;
@@ -513,7 +513,7 @@ begin
   end;
   Result := 0;
 end;
-function FileUtil__m_copyToCloud_2__pOO(this: Integer; p_file: Integer; p_outFile: Integer): Integer;
+function FileUtil__m_copyToCloud_2__pOO__xAbFile_AbFile(this: Integer; p_file: Integer; p_outFile: Integer): Integer;
 var
   l_file: Integer;
   l_outFile: Integer;
@@ -521,7 +521,7 @@ begin
   Result := 0;
   l_file := p_file;
   l_outFile := p_outFile;
-  jm_copyToCloud_4__hOOZZ(this, l_file, l_outFile, 0, 0);
+  jm_copyToCloud_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_file, l_outFile, 0, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -529,7 +529,7 @@ begin
   end;
   Result := 0;
 end;
-function FileUtil__m_copyToCloud_4__pOOZZ(this: Integer; p_file: Integer; p_outFile: Integer; p_overwriteNewer: Integer; p_overwriteAll: Integer): Integer;
+function FileUtil__m_copyToCloud_4__pOOZZ__xAbFile_AbFile_boolean_boolean(this: Integer; p_file: Integer; p_outFile: Integer; p_overwriteNewer: Integer; p_overwriteAll: Integer): Integer;
 var
   l_file: Integer;
   l_outFile: Integer;
@@ -552,7 +552,7 @@ begin
     begin
       Break;
     end;
-    if (jm_copyPrepare_4__hOOZZ(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll) = 0) then
+    if (jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll) = 0) then
     begin
       Result := 0;
       Exit;
@@ -598,7 +598,7 @@ begin
         end;
       end;
     end;
-    l_dataOutputStream := jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_outFile);
+    l_dataOutputStream := jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_outFile);
     if (jexc <> 0) then
     begin
       Break;
@@ -608,7 +608,7 @@ begin
     begin
       Break;
     end;
-    jm_copy_2__hOO(this, l_fileInputStream, l_dataOutputStream);
+    jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream(this, l_fileInputStream, l_dataOutputStream);
     if (jexc <> 0) then
     begin
       Break;
@@ -666,7 +666,7 @@ begin
   end;
   Result := 0;
 end;
-function FileUtil__m_copyPrepare_4__pOOZZ(this: Integer; p_fromFile: Integer; p_toFile: Integer; p_overwriteNewer: Integer; p_overwriteAll: Integer): Integer;
+function FileUtil__m_copyPrepare_4__pOOZZ__xAbFile_AbFile_boolean_boolean(this: Integer; p_fromFile: Integer; p_toFile: Integer; p_overwriteNewer: Integer; p_overwriteAll: Integer): Integer;
 var
   l_fromFile: Integer;
   l_toFile: Integer;
@@ -858,7 +858,7 @@ begin
   Result := 1;
   Exit;
 end;
-function FileUtil__m_copyFile_2__pOO(this: Integer; p_fromFile: Integer; p_toFile: Integer): Integer;
+function FileUtil__m_copyFile_2__pOO__xAbFile_AbFile(this: Integer; p_fromFile: Integer; p_toFile: Integer): Integer;
 var
   l_fromFile: Integer;
   l_toFile: Integer;
@@ -866,7 +866,7 @@ begin
   Result := 0;
   l_fromFile := p_fromFile;
   l_toFile := p_toFile;
-  jm_copyFile_4__hOOZZ(this, l_fromFile, l_toFile, 0, 0);
+  jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_fromFile, l_toFile, 0, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -874,7 +874,7 @@ begin
   end;
   Result := 0;
 end;
-function FileUtil__m_copyFile_4__pOOZZ(this: Integer; p_fromFile: Integer; p_toFile: Integer; p_overwriteNewer: Integer; p_overwriteAll: Integer): Integer;
+function FileUtil__m_copyFile_4__pOOZZ__xAbFile_AbFile_boolean_boolean(this: Integer; p_fromFile: Integer; p_toFile: Integer; p_overwriteNewer: Integer; p_overwriteAll: Integer): Integer;
 var
   l_fromFile: Integer;
   l_toFile: Integer;
@@ -904,7 +904,7 @@ begin
       begin
         Break;
       end;
-      jm_appendlong_1__hI(l_stringBuffer, jm_length_0(l_fromFile));
+      jm_appendlong_1__hL(l_stringBuffer, jm_length_0(l_fromFile));
       if (jexc <> 0) then
       begin
         Break;
@@ -935,22 +935,22 @@ begin
         Break;
       end;
     end;
-    if (jm_copyPrepare_4__hOOZZ(this, l_fromFile, l_toFile, l_overwriteNewer, l_overwriteAll) = 0) then
+    if (jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_fromFile, l_toFile, l_overwriteNewer, l_overwriteAll) = 0) then
     begin
       Result := 0;
       Exit;
     end;
-    l_dataOutputStream := jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_toFile);
+    l_dataOutputStream := jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_toFile);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_fileInputStream := AbFileInputStream__s_createFromAbFile_1__hO(l_fromFile);
+    l_fileInputStream := AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_fromFile);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_copy_2__hOO(this, l_fileInputStream, l_dataOutputStream);
+    jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream(this, l_fileInputStream, l_dataOutputStream);
     if (jexc <> 0) then
     begin
       Break;
@@ -1069,7 +1069,7 @@ begin
   Result := jm_substring_2__hII(l_newDirectory, l_lastIndex, jm_length_0(l_newDirectory));
   Exit;
 end;
-function FileUtil__m_copyDirectoryPortion_6__pOOZZII(this: Integer; p_fromDirectoryAbPath: Integer; p_toDirectoryAbPath: Integer; p_overwriteNewer: Integer; p_overwriteAll: Integer; p_current: Integer; p_total: Integer): Integer;
+function FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int(this: Integer; p_fromDirectoryAbPath: Integer; p_toDirectoryAbPath: Integer; p_overwriteNewer: Integer; p_overwriteAll: Integer; p_current: Integer; p_total: Integer): Integer;
 var
   l_fromDirectoryAbPath: Integer;
   l_toDirectoryAbPath: Integer;
@@ -1086,7 +1086,7 @@ var
   l_end: Integer;
   l_nextFile: Integer;
   l_index: Integer;
-  jfirst_N80906: Boolean;
+  jfirst_N81543: Boolean;
   l_path: Integer;
   l_beginIndex: Integer;
   l_newPath: Integer;
@@ -1099,7 +1099,7 @@ begin
   l_overwriteAll := p_overwriteAll;
   l_current := p_current;
   l_total := p_total;
-  l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_fromDirectoryAbPath);
+  l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromDirectoryAbPath);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1114,7 +1114,7 @@ begin
       Exit;
     end;
   end;
-  l_fileList := jm_search_2__hOZ(FileUtil__uget_directory(this), l_file, 1);
+  l_fileList := jm_search_2__hOZ__xAbFile_boolean(FileUtil__uget_directory(this), l_file, 1);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1198,14 +1198,14 @@ begin
   end;
   l_nextFile := 0;
   l_index := l_start;
-  jfirst_N80906 := True;
+  jfirst_N81543 := True;
   while True do
   begin
-    if (not jfirst_N80906) then
+    if (not jfirst_N81543) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80906 := False;
+    jfirst_N81543 := False;
     if (not (l_index < l_end)) then
     begin
       Break;
@@ -1243,12 +1243,12 @@ begin
       begin
         Break;
       end;
-      l_toFile := AbFile__s_createAbFileFromAbPath_1__hO(AbPath__new_2(l_newPath, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+      l_toFile := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(AbPath__new_2(l_newPath, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_copyFile_4__hOOZZ(this, l_nextFile, l_toFile, l_overwriteNewer, l_overwriteAll);
+      jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_nextFile, l_toFile, l_overwriteNewer, l_overwriteAll);
       if (jexc <> 0) then
       begin
         Break;
@@ -1262,7 +1262,7 @@ begin
   end;
   Result := 0;
 end;
-function FileUtil__m_copyDirectory_2__pOO(this: Integer; p_fromFile: Integer; p_to: Integer): Integer;
+function FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile(this: Integer; p_fromFile: Integer; p_to: Integer): Integer;
 var
   l_fromFile: Integer;
   l_to: Integer;
@@ -1273,7 +1273,7 @@ var
   l_size: Integer;
   l_file: Integer;
   l_index: Integer;
-  jfirst_N82824: Boolean;
+  jfirst_N83461: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -1314,7 +1314,7 @@ begin
         Break;
       end;
     end;
-    l_newDirectory := FileUtil__s_getNewDirectory_1__hO(l_fromFile);
+    l_newDirectory := FileUtil__s_getNewDirectory_1__hO__xAbFile(l_fromFile);
     if (jexc <> 0) then
     begin
       Break;
@@ -1324,7 +1324,7 @@ begin
     begin
       Break;
     end;
-    if (jm_create_1__hO(FileUtil__uget_directory(this), l_newDirectoryAbPath) = 0) then
+    if (jm_create_1__hO__xAbPath(FileUtil__uget_directory(this), l_newDirectoryAbPath) = 0) then
     begin
       jthrow(Exception__new_1(jr_concat(jr_str(jls_6363814d784bc652), jr_strOf(l_newDirectoryAbPath))));
       if (jexc <> 0) then
@@ -1332,7 +1332,7 @@ begin
         Break;
       end;
     end;
-    l_fileArray := FileWrapperUtil__s_wrapFiles_1__hU(jm_listFiles_0(l_fromFile));
+    l_fileArray := FileWrapperUtil__s_wrapFiles_1__hU__xAnyA(jm_listFiles_0(l_fromFile));
     if (jexc <> 0) then
     begin
       Break;
@@ -1383,14 +1383,14 @@ begin
     end;
     l_file := 0;
     l_index := 0;
-    jfirst_N82824 := True;
+    jfirst_N83461 := True;
     while True do
     begin
-      if (not jfirst_N82824) then
+      if (not jfirst_N83461) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N82824 := False;
+      jfirst_N83461 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -1402,7 +1402,7 @@ begin
       end;
       if (jm_isFile_0(l_file) <> 0) then
       begin
-        jm_copyFile_2__hOU(this, l_file, AbFile__s_createAbFilePathAndName_2__hSS(jm_toString_0(l_newDirectoryAbPath), jm_getName_0(l_file)));
+        jm_copyFile_2__hOU__xAbFile_AbFile(this, l_file, AbFile__s_createAbFilePathAndName_2__hSS(jm_toString_0(l_newDirectoryAbPath), jm_getName_0(l_file)));
         if (jexc <> 0) then
         begin
           Break;
@@ -1410,7 +1410,7 @@ begin
       end
       else if (jm_isDirectory_0(l_file) <> 0) then
       begin
-        jm_copyDirectory_2__hOU(this, l_file, AbFile__s_createAbFileFromAbPath_1__hO(l_newDirectoryAbPath));
+        jm_copyDirectory_2__hOU__xAbFile_AbFile(this, l_file, AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_newDirectoryAbPath));
         if (jexc <> 0) then
         begin
           Break;
@@ -1488,7 +1488,7 @@ begin
   end;
   Result := 0;
 end;
-function FileUtil__m_copy_2__pOO(this: Integer; p_fromAbPath: Integer; p_to: Integer): Integer;
+function FileUtil__m_copy_2__pOO__xAbPath_AbPath(this: Integer; p_fromAbPath: Integer; p_to: Integer): Integer;
 var
   l_fromAbPath: Integer;
   l_to: Integer;
@@ -1499,8 +1499,9 @@ var
   l_file: Integer;
   l_fileArray: Integer;
   l_index: Integer;
-  jfirst_N84714: Boolean;
+  jfirst_N85351: Boolean;
   l_aFile: Integer;
+  jreturn_N86676: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -1558,12 +1559,12 @@ begin
         Break;
       end;
     end;
-    l_fromLocationFile := AbFile__s_createAbFileFromAbPath_1__hO(l_fromAbPath);
+    l_fromLocationFile := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromAbPath);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_toLocationFile := AbFile__s_createAbFileFromAbPath_1__hO(l_to);
+    l_toLocationFile := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_to);
     if (jexc <> 0) then
     begin
       Break;
@@ -1572,12 +1573,12 @@ begin
     begin
       if (jm_isDirectory_0(l_toLocationFile) <> 0) then
       begin
-        l_file := AbFile__s_createAbFileWithChild_2__hOS(l_toLocationFile, jm_getName_0(l_fromLocationFile));
+        l_file := AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_toLocationFile, jm_getName_0(l_fromLocationFile));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_copyFile_2__hOO(this, l_fromLocationFile, l_file);
+        jm_copyFile_2__hOO__xAbFile_AbFile(this, l_fromLocationFile, l_file);
         if (jexc <> 0) then
         begin
           Break;
@@ -1628,7 +1629,7 @@ begin
       end
       else
       begin
-        jm_copyFile_2__hOO(this, l_fromLocationFile, l_toLocationFile);
+        jm_copyFile_2__hOO__xAbFile_AbFile(this, l_fromLocationFile, l_toLocationFile);
         if (jexc <> 0) then
         begin
           Break;
@@ -1685,20 +1686,20 @@ begin
             Break;
           end;
         end;
-        l_fileArray := FileWrapperUtil__s_wrapFiles_1__hU(jm_listFiles_0(l_fromLocationFile));
+        l_fileArray := FileWrapperUtil__s_wrapFiles_1__hU__xAnyA(jm_listFiles_0(l_fromLocationFile));
         if (jexc <> 0) then
         begin
           Break;
         end;
         l_index := 0;
-        jfirst_N84714 := True;
+        jfirst_N85351 := True;
         while True do
         begin
-          if (not jfirst_N84714) then
+          if (not jfirst_N85351) then
           begin
             l_index := (l_index + 1);
           end;
-          jfirst_N84714 := False;
+          jfirst_N85351 := False;
           if (not (l_index < jr_alen(l_fileArray))) then
           begin
             Break;
@@ -1710,12 +1711,12 @@ begin
           end;
           if (jm_isFile_0(l_file) <> 0) then
           begin
-            l_aFile := AbFile__s_createAbFileWithChild_2__hOS(l_toLocationFile, jm_getName_0(l_file));
+            l_aFile := AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_toLocationFile, jm_getName_0(l_file));
             if (jexc <> 0) then
             begin
               Break;
             end;
-            jm_copyFile_2__hOO(this, l_file, l_aFile);
+            jm_copyFile_2__hOO__xAbFile_AbFile(this, l_file, l_aFile);
             if (jexc <> 0) then
             begin
               Break;
@@ -1723,7 +1724,7 @@ begin
           end
           else if (jm_isDirectory_0(l_file) <> 0) then
           begin
-            jm_copyDirectory_2__hOO(this, l_file, l_toLocationFile);
+            jm_copyDirectory_2__hOO__xAbFile_AbFile(this, l_file, l_toLocationFile);
             if (jexc <> 0) then
             begin
               Break;
@@ -1761,7 +1762,7 @@ begin
             Break;
           end;
         end;
-        jm_copyDirectory_2__hOO(this, l_fromLocationFile, l_toLocationFile);
+        jm_copyDirectory_2__hOO__xAbFile_AbFile(this, l_fromLocationFile, l_toLocationFile);
         if (jexc <> 0) then
         begin
           Break;
@@ -1776,7 +1777,12 @@ begin
         end;
       end;
     end;
-    Result := 1;
+    jreturn_N86676 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N86676;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -1836,14 +1842,14 @@ begin
   end;
   Result := 0;
 end;
-function FileUtil__m_shouldSkip_2__pOA(this: Integer; p_file: Integer; p_skipFiles: Integer): Integer;
+function FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA(this: Integer; p_file: Integer; p_skipFiles: Integer): Integer;
 var
   l_file: Integer;
   l_skipFiles: Integer;
   l_size: Integer;
   l_skipFile: Integer;
   l_index: Integer;
-  jfirst_N86563: Boolean;
+  jfirst_N87200: Boolean;
 begin
   Result := 0;
   l_file := p_file;
@@ -1851,14 +1857,14 @@ begin
   l_size := jr_alen(l_skipFiles);
   l_skipFile := 0;
   l_index := 0;
-  jfirst_N86563 := True;
+  jfirst_N87200 := True;
   while True do
   begin
-    if (not jfirst_N86563) then
+    if (not jfirst_N87200) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N86563 := False;
+    jfirst_N87200 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -1889,7 +1895,7 @@ var
   l_dataOutputStream: Integer;
   l_fileInputStreamFactory: Integer;
   l_fileOutputStream: Integer;
-  jsave_N86975: Integer;
+  jsave_N87612: Integer;
 begin
   Result := 0;
   l_filePath := p_filePath;
@@ -1917,7 +1923,7 @@ begin
     begin
       Break;
     end;
-    jm_write_3__hUII(l_dataOutputStream, jm_getBytes_0(l_string), 0, jm_length_0(l_string));
+    jm_write_3__hUII__xbyteA_int_int(l_dataOutputStream, jm_getBytes_0(l_string), 0, jm_length_0(l_string));
     if (jexc <> 0) then
     begin
       Break;
@@ -1929,9 +1935,9 @@ begin
     end;
     Break;
   end;
-  jsave_N86975 := jexc;
+  jsave_N87612 := jexc;
   jexc := 0;
-  jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
+  jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1939,7 +1945,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N86975;
+    jexc := jsave_N87612;
   end;
   if (jexc <> 0) then
   begin
@@ -1948,7 +1954,7 @@ begin
   end;
   Result := 0;
 end;
-function FileUtil__m_loadFileAsList_3__pOIA(this: Integer; p_file: Integer; p_max: Integer; p_byteArray1: Integer): Integer;
+function FileUtil__m_loadFileAsList_3__pOIA__xAbFile_int_byteA(this: Integer; p_file: Integer; p_max: Integer; p_byteArray1: Integer): Integer;
 var
   l_file: Integer;
   l_max: Integer;
@@ -1958,7 +1964,7 @@ begin
   l_file := p_file;
   l_max := p_max;
   l_byteArray1 := p_byteArray1;
-  Result := jm_loadFileAsList_3__hOIA(FileUtil2__s_getInstance_0(), l_file, l_max, l_byteArray1);
+  Result := jm_loadFileAsList_3__hOIA__xAbFile_int_byteA(FileUtil2__s_getInstance_0(), l_file, l_max, l_byteArray1);
   Exit;
 end;
 // jstr jls_041bef9ae7f76533 "Write file: "

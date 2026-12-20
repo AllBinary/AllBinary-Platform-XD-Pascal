@@ -88,7 +88,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := CreateUserFactory__s_getInstance_1__hO(l_hashMap);
+  Result := CreateUserFactory__s_getInstance_1__hO__xHashMap(l_hashMap);
   Exit;
 end;
 function NewUserFactory__s_getInstance_2__pOO(p_httpServletRequest: Integer; p_propertiesHashMap: Integer): Integer;
@@ -122,7 +122,7 @@ begin
       Result := 0;
       Exit;
     end;
-    Result := CreateUserFactory__s_getInstance_1__hO(l_requestHashMap);
+    Result := CreateUserFactory__s_getInstance_1__hO__xHashMap(l_requestHashMap);
     Exit;
   end
   else

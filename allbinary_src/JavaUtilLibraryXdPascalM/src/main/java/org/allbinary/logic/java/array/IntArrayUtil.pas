@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function IntArrayUtil__s_toString_1__pA(p_array: Integer): Integer;
+function IntArrayUtil__s_toString_1__pA__xintA(p_array: Integer): Integer;
 var
   l_array: Integer;
   l_stringBuffer: Integer;
@@ -96,7 +96,7 @@ begin
   Result := jm_toString_0(l_stringBuffer);
   Exit;
 end;
-function IntArrayUtil__s_toString_1__pA(p_array: Integer): Integer;
+function IntArrayUtil__s_toString_1__pA__xintAA(p_array: Integer): Integer;
 var
   l_array: Integer;
   l_stringBuffer: Integer;
@@ -185,7 +185,7 @@ begin
   Result := jm_toString_0(l_stringBuffer);
   Exit;
 end;
-function IntArrayUtil__s_toString_1__pA(p_array: Integer): Integer;
+function IntArrayUtil__s_toString_1__pA__xintAAA(p_array: Integer): Integer;
 var
   l_array: Integer;
   l_stringBuffer: Integer;

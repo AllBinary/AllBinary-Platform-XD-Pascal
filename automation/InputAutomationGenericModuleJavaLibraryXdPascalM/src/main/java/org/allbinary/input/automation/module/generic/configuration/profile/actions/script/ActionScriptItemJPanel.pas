@@ -58,7 +58,7 @@ begin
   Result := ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this);
   Exit;
 end;
-function ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO(this: Integer; p_newActionScriptInputJPanel: Integer): Integer;
+function ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO__xJPanel(this: Integer; p_newActionScriptInputJPanel: Integer): Integer;
 var
   l_newActionScriptInputJPanel: Integer;
 begin
@@ -73,7 +73,7 @@ begin
   Result := ActionScriptItemJPanel__uget_removeJPanel(this);
   Exit;
 end;
-function ActionScriptItemJPanel__m_setRemoveJPanel_1__pO(this: Integer; p_removeJPanel: Integer): Integer;
+function ActionScriptItemJPanel__m_setRemoveJPanel_1__pO__xJPanel(this: Integer; p_removeJPanel: Integer): Integer;
 var
   l_removeJPanel: Integer;
 begin
@@ -88,7 +88,7 @@ begin
   Result := ActionScriptItemJPanel__uget_scriptItemJPanel(this);
   Exit;
 end;
-function ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO(this: Integer; p_scriptItemJPanel: Integer): Integer;
+function ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO__xJPanel(this: Integer; p_scriptItemJPanel: Integer): Integer;
 var
   l_scriptItemJPanel: Integer;
 begin
@@ -103,7 +103,7 @@ begin
   Result := ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this);
   Exit;
 end;
-function ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO(this: Integer; p_newActionScriptConditionJPanel: Integer): Integer;
+function ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO__xJPanel(this: Integer; p_newActionScriptConditionJPanel: Integer): Integer;
 var
   l_newActionScriptConditionJPanel: Integer;
 begin
@@ -118,7 +118,7 @@ begin
   Result := ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this);
   Exit;
 end;
-function ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO(this: Integer; p_childActionScriptConditionJPanel: Integer): Integer;
+function ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO__xJPanel(this: Integer; p_childActionScriptConditionJPanel: Integer): Integer;
 var
   l_childActionScriptConditionJPanel: Integer;
 begin
@@ -163,7 +163,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), GridLayout__new_2(1, 0));
+  jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), GridLayout__new_2(1, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -175,7 +175,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this), l_childActionScriptConditionJPanelLayout);
+  jm_setLayout_1__hO__xGroupLayout(ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this), l_childActionScriptConditionJPanelLayout);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -193,25 +193,25 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), GridLayout__new_2(1, 0));
+  jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), GridLayout__new_2(1, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(ActionScriptItemJPanel__uget_scriptItemJPanel(this), GridLayout__new_2(1, 1));
+  jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_scriptItemJPanel(this), GridLayout__new_2(1, 1));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(ActionScriptItemJPanel__uget_removeJPanel(this), GridLayout__new_2(1, 1));
+  jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_removeJPanel(this), GridLayout__new_2(1, 1));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setMinimumSize_1__hO(ActionScriptItemJPanel__uget_removeJPanel(this), Dimension__new_2(30, 20));
+  jm_setMinimumSize_1__hO__xDimension(ActionScriptItemJPanel__uget_removeJPanel(this), Dimension__new_2(30, 20));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -223,19 +223,19 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(this, l_layout);
+  jm_setLayout_1__hO__xGroupLayout(this, l_layout);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_4__hOUUI(jm_addComponent_4__hOUII(jm_addComponent_4__hOUII(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUII(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_createSequentialGroup_0(l_layout), ActionScriptItemJPanel__uget_scriptItemJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), 167, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_removeJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 56, Short__sget_MAX_VALUE())), ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 229, Short__sget_MAX_VALUE()), ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 229, Short__sget_MAX_VALUE()), ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()));
+  jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_4__hOIII__xJPanel_int_int_short(jm_addComponent_4__hOIII__xJPanel_int_int_short(jm_addComponent_4__hOIII__xJPanel_int_int_short(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOIII__xJPanel_int_int_short(jm_addPreferredGap_1__hU(jm_addComponent_4__hOIII__xJPanel_int_int_int(jm_createSequentialGroup_0(l_layout), ActionScriptItemJPanel__uget_scriptItemJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), 167, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_removeJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 56, Short__sget_MAX_VALUE())), ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 229, Short__sget_MAX_VALUE()), ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 229, Short__sget_MAX_VALUE()), ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addComponent_5__hOUUII(jm_addComponent_4__hOUII(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ActionScriptItemJPanel__uget_scriptItemJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 31, Short__sget_MAX_VALUE()), ActionScriptItemJPanel__uget_removeJPanel(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 31, Short__sget_MAX_VALUE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), 28, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), 30, GroupLayout__sget_PREFERRED_SIZE())));
+  jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOIII__xJPanel_int_int_int(jm_addPreferredGap_1__hU(jm_addComponent_4__hOIII__xJPanel_int_int_int(jm_addPreferredGap_1__hU(jm_addComponent_4__hOIII__xJPanel_int_int_int(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addComponent_5__hOUIII(jm_addComponent_4__hOIII__xJPanel_int_int_short(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ActionScriptItemJPanel__uget_scriptItemJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 31, Short__sget_MAX_VALUE()), ActionScriptItemJPanel__uget_removeJPanel(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 31, Short__sget_MAX_VALUE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), 28, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), 30, GroupLayout__sget_PREFERRED_SIZE())));
   if (jexc <> 0) then
   begin
     Result := 0;

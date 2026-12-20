@@ -26,7 +26,7 @@ begin
   Result := 0;
   AbFileOutputStream__clinit();
   l_file := p_file;
-  Result := AbFileOutputStream__new_1(FileOutputStream__new_1(AbFileNativeUtil__s_get_1__hO(l_file)));
+  Result := AbFileOutputStream__new_1(FileOutputStream__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)));
   Exit;
 end;
 function AbFileOutputStream__s_createFromAbFileAppend_2__pOZ(p_file: Integer; p_append: Integer): Integer;
@@ -111,13 +111,13 @@ begin
   Result := jm_getChannel_0(AbFileOutputStream__uget_fileOutputStream(this));
   Exit;
 end;
-function AbFileOutputStream__m_write_1__pA(this: Integer; p_buffer: Integer): Integer;
+function AbFileOutputStream__m_write_1__pA__xbyteA(this: Integer; p_buffer: Integer): Integer;
 var
   l_buffer: Integer;
 begin
   Result := 0;
   l_buffer := p_buffer;
-  jm_write_1__hA(AbFileOutputStream__uget_fileOutputStream(this), l_buffer);
+  jm_write_1__hA__xbyteA(AbFileOutputStream__uget_fileOutputStream(this), l_buffer);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -125,7 +125,7 @@ begin
   end;
   Result := 0;
 end;
-function AbFileOutputStream__m_write_3__pAII(this: Integer; p_buffer: Integer; p_offset: Integer; p_count: Integer): Integer;
+function AbFileOutputStream__m_write_3__pAII__xbyteA_int_int(this: Integer; p_buffer: Integer; p_offset: Integer; p_count: Integer): Integer;
 var
   l_buffer: Integer;
   l_offset: Integer;
@@ -135,7 +135,7 @@ begin
   l_buffer := p_buffer;
   l_offset := p_offset;
   l_count := p_count;
-  jm_write_3__hAII(AbFileOutputStream__uget_fileOutputStream(this), l_buffer, l_offset, l_count);
+  jm_write_3__hAII__xbyteA_int_int(AbFileOutputStream__uget_fileOutputStream(this), l_buffer, l_offset, l_count);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -48,6 +48,7 @@ end;
 function UserEntityFactory__s_getInstance_0: Integer;
 var
   l_logUtil: Integer;
+  jreturn_N71517: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -61,7 +62,12 @@ begin
   end;
   while True do
   begin
-    Result := UserEntity__new_0();
+    jreturn_N71517 := UserEntity__new_0();
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71517;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

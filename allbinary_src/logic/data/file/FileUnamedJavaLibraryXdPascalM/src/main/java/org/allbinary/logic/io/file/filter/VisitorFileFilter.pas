@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function VisitorFileFilter__m_accept_1__pO(this: Integer; p_file: Integer): Integer;
+function VisitorFileFilter__m_accept_1__pO__xFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
   l_abFile: Integer;
@@ -58,13 +58,13 @@ var
 begin
   Result := 0;
   l_file := p_file;
-  l_abFile := FileWrapperUtil__s_wrapFile_1__hO(l_file);
+  l_abFile := FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_isFileAcceptable := jm_booleanValue_0((jm_visit_1__hO(VisitorFileFilter__uget_booleanVisitorInterface(this), l_abFile)));
+  l_isFileAcceptable := jm_booleanValue_0((jm_visit_1__hO__xAbFile(VisitorFileFilter__uget_booleanVisitorInterface(this), l_abFile)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -73,14 +73,14 @@ begin
   Result := Ord(((l_isFileAcceptable <> 0) or (jm_isDirectory_0(l_file) <> 0)));
   Exit;
 end;
-function VisitorFileFilter__m_accept_1__pO(this: Integer; p_file: Integer): Integer;
+function VisitorFileFilter__m_accept_1__pO__xAbFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
   l_isFileAcceptable: Integer;
 begin
   Result := 0;
   l_file := p_file;
-  l_isFileAcceptable := jm_booleanValue_0((jm_visit_1__hO(VisitorFileFilter__uget_booleanVisitorInterface(this), l_file)));
+  l_isFileAcceptable := jm_booleanValue_0((jm_visit_1__hO__xAbFile(VisitorFileFilter__uget_booleanVisitorInterface(this), l_file)));
   if (jexc <> 0) then
   begin
     Result := 0;

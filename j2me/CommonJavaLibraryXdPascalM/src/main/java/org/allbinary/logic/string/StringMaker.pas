@@ -108,7 +108,7 @@ var
   l_start: Integer;
   l_end: Integer;
   l_index: Integer;
-  jfirst_N68467: Boolean;
+  jfirst_N67455: Boolean;
 begin
   Result := 0;
   l_charArray := p_charArray;
@@ -121,14 +121,14 @@ begin
     Exit;
   end;
   l_index := l_start;
-  jfirst_N68467 := True;
+  jfirst_N67455 := True;
   while True do
   begin
-    if (not jfirst_N68467) then
+    if (not jfirst_N67455) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68467 := False;
+    jfirst_N67455 := False;
     if (not (l_index < l_end)) then
     begin
       Break;

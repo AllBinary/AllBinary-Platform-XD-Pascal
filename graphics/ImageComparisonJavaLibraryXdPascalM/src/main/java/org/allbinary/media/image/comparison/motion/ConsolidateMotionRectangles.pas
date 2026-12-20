@@ -46,7 +46,7 @@ var
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69119: Boolean;
+  jfirst_N70265: Boolean;
   l_motionRectangle: Integer;
 begin
   Result := 0;
@@ -71,14 +71,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69119 := True;
+  jfirst_N70265 := True;
   while True do
   begin
-    if (not jfirst_N69119) then
+    if (not jfirst_N70265) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69119 := False;
+    jfirst_N70265 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -88,7 +88,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hU(l_vector, jm_clone_0(l_motionRectangle));
+    jm_add_1__hU__xAny(l_vector, jm_clone_0(l_motionRectangle));
     if (jexc <> 0) then
     begin
       Break;
@@ -128,10 +128,10 @@ var
   l_removeVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69561: Boolean;
+  jfirst_N70707: Boolean;
   l_motionRectangle: Integer;
   l_i: Integer;
-  jfirst_N69635: Boolean;
+  jfirst_N70781: Boolean;
   l_motionRectangle2: Integer;
   l_rectangle: Integer;
   l_rectangle2: Integer;
@@ -166,14 +166,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69561 := True;
+  jfirst_N70707 := True;
   while True do
   begin
-    if (not jfirst_N69561) then
+    if (not jfirst_N70707) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69561 := False;
+    jfirst_N70707 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -184,14 +184,14 @@ begin
       Break;
     end;
     l_i := (l_index + 1);
-    jfirst_N69635 := True;
+    jfirst_N70781 := True;
     while True do
     begin
-      if (not jfirst_N69635) then
+      if (not jfirst_N70781) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N69635 := False;
+      jfirst_N70781 := False;
       if (not (l_i < jm_size_0(l_vector))) then
       begin
         Break;
@@ -217,7 +217,7 @@ begin
       l_bottomY := (jgetf_y(l_rectangle2) + jgetf_height(l_rectangle2));
       if ((((jgetf_x(l_rectangle) <= jgetf_x(l_rectangle2)) and (jgetf_y(l_rectangle) <= jgetf_y(l_rectangle2))) and (l_x2 >= l_rightX)) and (l_y2 >= l_bottomY)) then
       begin
-        jm_add_1__hO(l_removeVector, l_motionRectangle2);
+        jm_add_1__hO__xMotionRectangle(l_removeVector, l_motionRectangle2);
         if (jexc <> 0) then
         begin
           Break;
@@ -234,7 +234,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_remove_1__hO(this, l_removeVector);
+  jm_remove_1__hO__xBasicArrayList(this, l_removeVector);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -242,13 +242,13 @@ begin
   end;
   Result := 0;
 end;
-function ConsolidateMotionRectangles__m_remove_1__pO(this: Integer; p_removeVector: Integer): Integer;
+function ConsolidateMotionRectangles__m_remove_1__pO__xBasicArrayList(this: Integer; p_removeVector: Integer): Integer;
 var
   l_removeVector: Integer;
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70515: Boolean;
+  jfirst_N71661: Boolean;
 begin
   Result := 0;
   l_removeVector := p_removeVector;
@@ -265,19 +265,19 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70515 := True;
+  jfirst_N71661 := True;
   while True do
   begin
-    if (not jfirst_N70515) then
+    if (not jfirst_N71661) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70515 := False;
+    jfirst_N71661 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
-    jm_remove_1__hU(l_vector, jm_get_1__hI(l_removeVector, l_index));
+    jm_remove_1__hU__xAny(l_vector, jm_get_1__hI(l_removeVector, l_index));
     if (jexc <> 0) then
     begin
       Break;

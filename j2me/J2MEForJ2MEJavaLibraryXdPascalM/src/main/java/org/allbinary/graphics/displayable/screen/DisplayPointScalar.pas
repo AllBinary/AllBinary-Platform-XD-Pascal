@@ -84,7 +84,7 @@ begin
   Result := l_value;
   Exit;
 end;
-function DisplayPointScalar__m_process_1__pO(this: Integer; p_point: Integer): Integer;
+function DisplayPointScalar__m_process_1__pO__xGPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
 begin

@@ -84,7 +84,7 @@ begin
   OrderHistoryHelperFactory__clinit();
   l_hashMap := p_hashMap;
   l_pageContext := p_pageContext;
-  Result := HelperFactory__s_getInstance_4__hSSOO(OrderHistoryHelperFactory__uget_FACTORYNAME(0), OrderHistoryHelperFactory__uget_CLASSNAME(0), l_hashMap, l_pageContext);
+  Result := HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(OrderHistoryHelperFactory__uget_FACTORYNAME(0), OrderHistoryHelperFactory__uget_CLASSNAME(0), l_hashMap, l_pageContext);
   Exit;
 end;
 // jstr jls_17f3fd7aaca3fc17 "taghelpers.OrderHistoryHelperFactory"

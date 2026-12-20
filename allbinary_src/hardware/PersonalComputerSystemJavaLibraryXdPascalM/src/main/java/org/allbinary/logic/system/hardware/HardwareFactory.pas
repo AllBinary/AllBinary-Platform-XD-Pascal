@@ -71,6 +71,8 @@ function HardwareFactory__s_getInstance_1__pO(p_os: Integer): Integer;
 var
   l_os: Integer;
   l_operatingSystems: Integer;
+  jreturn_N68415: Integer;
+  jreturn_N68379: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -85,12 +87,22 @@ begin
     end;
     if (jm_compareTo_1__hS(jm_getName_0(l_os), jgetf_LINUX(l_operatingSystems)) = 0) then
     begin
-      Result := LinuxHardware__new_0();
+      jreturn_N68415 := LinuxHardware__new_0();
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N68415;
       Exit;
     end
     else if (jm_indexOf_1__hS(jm_getName_0(l_os), jgetf_WINDOWS(l_operatingSystems)) >= 0) then
     begin
-      Result := WindowsHardware__new_0();
+      jreturn_N68379 := WindowsHardware__new_0();
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N68379;
       Exit;
     end;
     jthrow(Exception__new_1(jr_concat(jr_str(jls_ff49cfa6e6f6446e), jm_getName_0(l_os))));

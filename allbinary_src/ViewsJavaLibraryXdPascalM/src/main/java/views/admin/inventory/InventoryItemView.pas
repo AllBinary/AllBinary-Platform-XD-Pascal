@@ -141,7 +141,7 @@ var
   l_stringBuffer: Integer;
 begin
   Result := 0;
-  jm_setRequestHashMap_1__hU(this, jm_toHashMap_0(MultipartRequestParams__new_1(InventoryItemView__uget_request(this))));
+  jm_setRequestHashMap_1__hU__xHashMap(this, jm_toHashMap_0(MultipartRequestParams__new_1(InventoryItemView__uget_request(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -153,7 +153,7 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject) <> 0) then
+  if (jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject) <> 0) then
   begin
     l_fileItem := l_imageFileItemObject;
     if ((l_fileItem <> 0) and (jm_getSize_0(l_fileItem) > 1)) then
@@ -243,7 +243,7 @@ var
   l_downloadableItem: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N76517: Boolean;
+  jfirst_N77654: Boolean;
 begin
   Result := 0;
   l_vector := BasicArrayListD__new_0();
@@ -260,14 +260,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N76517 := True;
+  jfirst_N77654 := True;
   while True do
   begin
-    if (not jfirst_N76517) then
+    if (not jfirst_N77654) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76517 := False;
+    jfirst_N77654 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -277,7 +277,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(l_vector, DownloadableItemView__new_1(l_downloadableItem));
+    jm_add_1__hO__xDownloadableItemView(l_vector, DownloadableItemView__new_1(l_downloadableItem));
     if (jexc <> 0) then
     begin
       Break;
@@ -288,7 +288,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addDomNodeInterface_1__hO(this, BasicItemView__new_2(InventoryItemView__uget_itemInterface(this), l_vector));
+  jm_addDomNodeInterface_1__hO__xBasicItemView(this, BasicItemView__new_2(InventoryItemView__uget_itemInterface(this), l_vector));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -304,6 +304,7 @@ begin
 end;
 function InventoryItemView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N77978: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -314,7 +315,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N77978 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77978;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -350,7 +356,7 @@ var
   l_fieldNameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77216: Boolean;
+  jfirst_N78353: Boolean;
   l_fieldName: Integer;
   l_storeFrontInterface: Integer;
   l_inventoryUploadMediaUtil: Integer;
@@ -371,14 +377,14 @@ begin
   end;
   l_size := jr_alen(l_fieldNameArray);
   l_index := 0;
-  jfirst_N77216 := True;
+  jfirst_N78353 := True;
   while True do
   begin
-    if (not jfirst_N77216) then
+    if (not jfirst_N78353) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77216 := False;
+    jfirst_N78353 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -419,7 +425,7 @@ begin
   end;
   Result := 0;
 end;
-function InventoryItemView__m_setRequestHashMap_1__pO(this: Integer; p_requestHashMap: Integer): Integer;
+function InventoryItemView__m_setRequestHashMap_1__pO__xHashMap(this: Integer; p_requestHashMap: Integer): Integer;
 var
   l_requestHashMap: Integer;
 begin

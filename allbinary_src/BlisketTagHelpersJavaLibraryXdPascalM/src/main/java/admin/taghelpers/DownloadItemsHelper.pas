@@ -66,6 +66,7 @@ end;
 function DownloadItemsHelper__m_create_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N70819: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -85,7 +86,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N70819 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70819;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -115,6 +121,7 @@ end;
 function DownloadItemsHelper__m_drop_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N71245: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -134,7 +141,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N71245 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71245;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -165,6 +177,7 @@ function DownloadItemsHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N71746: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -185,7 +198,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N71746 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71746;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -216,6 +234,7 @@ function DownloadItemsHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N72214: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -223,7 +242,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_af662664efcc2c53);
-    l_result := jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()));
+    l_result := jm_backupTable_1__hU__xDownloadItemsEntity(AbSqlTableUtil__s_getInstance_0(), jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -236,7 +255,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N72214 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72214;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

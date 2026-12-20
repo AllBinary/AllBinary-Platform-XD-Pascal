@@ -66,6 +66,7 @@ end;
 function CustomItemsHelper__m_create_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N70807: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -85,7 +86,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N70807 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70807;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -115,6 +121,7 @@ end;
 function CustomItemsHelper__m_drop_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N71233: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -134,7 +141,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N71233 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71233;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -165,6 +177,7 @@ function CustomItemsHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N71734: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -185,7 +198,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N71734 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71734;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -216,6 +234,7 @@ function CustomItemsHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N72209: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -223,7 +242,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_af662664efcc2c53);
-    l_result := jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()));
+    l_result := jm_backupTable_1__hU__xCustomItemsEntity(AbSqlTableUtil__s_getInstance_0(), jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -236,7 +255,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N72209 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72209;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

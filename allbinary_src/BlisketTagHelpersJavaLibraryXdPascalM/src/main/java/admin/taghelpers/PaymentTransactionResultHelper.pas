@@ -66,6 +66,7 @@ end;
 function PaymentTransactionResultHelper__m_drop_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N72899: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -85,7 +86,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N72899 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72899;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -115,6 +121,7 @@ end;
 function PaymentTransactionResultHelper__m_create_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N73313: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -134,7 +141,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N73313 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73313;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -165,6 +177,7 @@ function PaymentTransactionResultHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N73787: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -185,7 +198,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N73787 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73787;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -216,6 +234,7 @@ function PaymentTransactionResultHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N74250: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -223,7 +242,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_6f3446d8579a0665);
-    l_result := jm_backupTable_1__hO(AbSqlTableUtil__s_getInstance_0(), TransactionResultEntity__new_0());
+    l_result := jm_backupTable_1__hO__xTransactionResultEntity(AbSqlTableUtil__s_getInstance_0(), TransactionResultEntity__new_0());
     if (jexc <> 0) then
     begin
       Break;
@@ -236,7 +255,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N74250 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74250;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

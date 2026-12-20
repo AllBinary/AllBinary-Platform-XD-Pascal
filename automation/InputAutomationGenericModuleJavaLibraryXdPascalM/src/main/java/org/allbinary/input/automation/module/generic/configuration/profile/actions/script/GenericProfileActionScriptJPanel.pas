@@ -87,7 +87,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setModel_1__hO(jm_getActionScriptJTree_0(this), l_defaultTreeModel);
+  jm_setModel_1__hO__xDefaultTreeModel(jm_getActionScriptJTree_0(this), l_defaultTreeModel);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -113,7 +113,7 @@ begin
   Result := GenericProfileActionScriptJPanel__uget_genericProfileActionScript(this);
   Exit;
 end;
-function GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO(this: Integer; p_genericProfileActionScript: Integer): Integer;
+function GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript(this: Integer; p_genericProfileActionScript: Integer): Integer;
 var
   l_genericProfileActionScript: Integer;
 begin
@@ -128,7 +128,7 @@ begin
   Result := GenericProfileActionScriptJPanel__uget_actionScriptJTree(this);
   Exit;
 end;
-function GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO(this: Integer; p_actionScriptJTree: Integer): Integer;
+function GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO__xJTree(this: Integer; p_actionScriptJTree: Integer): Integer;
 var
   l_actionScriptJTree: Integer;
 begin
@@ -152,19 +152,19 @@ begin
     Result := 0;
     Exit;
   end;
-  GenericProfileActionScriptJPanel__u_setLayout_1__hO(this, GridLayout__new_2(1, 0));
+  GenericProfileActionScriptJPanel__u_setLayout_1__hO__xGridLayout(this, GridLayout__new_2(1, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setPreferredSize_1__hO(GenericProfileActionScriptJPanel__uget_actionScriptJTree(this), Dimension__new_2(500, 500));
+  jm_setPreferredSize_1__hO__xDimension(GenericProfileActionScriptJPanel__uget_actionScriptJTree(this), Dimension__new_2(500, 500));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_addMouseListener_1__hO(GenericProfileActionScriptJPanel__uget_actionScriptJTree(this), GenericProfileActionScriptJPanel_1__new_1(this));
+  jm_addMouseListener_1__hO__xMouseAdapter(GenericProfileActionScriptJPanel__uget_actionScriptJTree(this), GenericProfileActionScriptJPanel_1__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -184,7 +184,7 @@ begin
   end;
   Result := 0;
 end;
-function GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO(this: Integer; p_evt: Integer): Integer;
+function GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_button: Integer;
@@ -226,7 +226,7 @@ begin
           Result := 0;
           Exit;
         end;
-        jm_show_3__hOUU(l_jPopupMenu, jm_getSource_0(l_evt), jm_getX_0(l_evt), jm_getY_0(l_evt));
+        jm_show_3__hOII__xJComponent_int_int(l_jPopupMenu, jm_getSource_0(l_evt), jm_getX_0(l_evt), jm_getY_0(l_evt));
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -237,7 +237,7 @@ begin
   end;
   Result := 0;
 end;
-function GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO(this: Integer; p_evt: Integer): Integer;
+function GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -279,13 +279,13 @@ begin
   end;
   Result := this;
 end;
-function GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO(this: Integer; p_evt: Integer): Integer;
+function GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU(this, l_evt);
+  GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU__xMouseEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -293,13 +293,13 @@ begin
   end;
   Result := 0;
 end;
-function GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO(this: Integer; p_evt: Integer): Integer;
+function GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU(this, l_evt);
+  GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU__xMouseEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;

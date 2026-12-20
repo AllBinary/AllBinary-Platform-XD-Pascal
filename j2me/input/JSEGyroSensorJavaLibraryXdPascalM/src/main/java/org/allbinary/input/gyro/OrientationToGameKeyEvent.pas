@@ -70,7 +70,7 @@ begin
   end;
   Result := this;
 end;
-function OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO(this: Integer; p_allBinaryGyroSensor: Integer): Integer;
+function OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor(this: Integer; p_allBinaryGyroSensor: Integer): Integer;
 var
   l_allBinaryGyroSensor: Integer;
 begin
@@ -90,7 +90,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII(this: Integer; p_orientation: Integer; p_yaw: Integer; p_pitch: Integer; p_roll: Integer): Integer;
+function OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int(this: Integer; p_orientation: Integer; p_yaw: Integer; p_pitch: Integer; p_roll: Integer): Integer;
 var
   l_orientation: Integer;
   l_yaw: Integer;

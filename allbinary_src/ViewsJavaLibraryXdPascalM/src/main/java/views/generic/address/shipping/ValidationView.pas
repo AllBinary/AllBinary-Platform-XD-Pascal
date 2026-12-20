@@ -53,7 +53,7 @@ var
   l_billingAddressesEntity: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72273: Boolean;
+  jfirst_N73430: Boolean;
   l_streetAddress: Integer;
 begin
   Result := 0;
@@ -81,14 +81,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72273 := True;
+  jfirst_N73430 := True;
   while True do
   begin
-    if (not jfirst_N72273) then
+    if (not jfirst_N73430) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72273 := False;
+    jfirst_N73430 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -100,7 +100,7 @@ begin
     end;
     if (jm_isValid_0(l_streetAddress) = 0) then
     begin
-      jm_remove_1__hO(ValidationView__uget_streetAddressList(this), l_streetAddress);
+      jm_remove_1__hO__xStreetAddress(ValidationView__uget_streetAddressList(this), l_streetAddress);
       if (jexc <> 0) then
       begin
         Break;
@@ -132,7 +132,7 @@ begin
   Result := 0;
   Exit;
 end;
-function ValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

@@ -51,7 +51,7 @@ var
 begin
   Result := 0;
   l_userHashMap := p_userHashMap;
-  User__init_1(this, l_userHashMap);
+  User__init_b_1(this, l_userHashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -75,19 +75,19 @@ begin
   end;
   Result := this;
 end;
-function CustomerStoreAdminUser__m_validateSession_1__pO(this: Integer; p_weblisketSession: Integer): Integer;
+function CustomerStoreAdminUser__m_validateSession_1__pO__xWeblisketSessionInterface(this: Integer; p_weblisketSession: Integer): Integer;
 var
   l_weblisketSession: Integer;
 begin
   Result := 0;
   l_weblisketSession := p_weblisketSession;
-  User__m_validateSession_1__hO(this, l_weblisketSession);
+  User__m_validateSession_1__hO__xWeblisketSessionInterface(this, l_weblisketSession);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_updateSession_1__hO(this, l_weblisketSession);
+  jm_updateSession_1__hO__xWeblisketSessionInterface(this, l_weblisketSession);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -95,7 +95,7 @@ begin
   end;
   Result := 0;
 end;
-function CustomerStoreAdminUser__m_updateSession_1__pO(this: Integer; p_weblisketSession: Integer): Integer;
+function CustomerStoreAdminUser__m_updateSession_1__pO__xWeblisketSessionInterface(this: Integer; p_weblisketSession: Integer): Integer;
 var
   l_weblisketSession: Integer;
 begin

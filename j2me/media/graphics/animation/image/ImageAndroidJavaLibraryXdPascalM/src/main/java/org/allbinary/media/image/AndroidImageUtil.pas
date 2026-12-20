@@ -66,7 +66,7 @@ begin
   Result := AndroidImageUtil__sget_instance();
   Exit;
 end;
-function AndroidImageUtil__m_paintBitmap_3__pOOO(this: Integer; p_bitmap: Integer; p_originalBitmap: Integer; p_paint: Integer): Integer;
+function AndroidImageUtil__m_paintBitmap_3__pOOO__xBitmap_Bitmap_Paint(this: Integer; p_bitmap: Integer; p_originalBitmap: Integer; p_paint: Integer): Integer;
 var
   l_bitmap: Integer;
   l_originalBitmap: Integer;
@@ -89,13 +89,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setBitmap_1__hO(l_canvas, l_bitmap);
+  jm_setBitmap_1__hO__xBitmap(l_canvas, l_bitmap);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_drawBitmap_4__hODDO(l_canvas, l_originalBitmap, 0, 0, l_paint);
+  jm_drawBitmap_4__hODDO__xBitmap_float_float_Paint(l_canvas, l_originalBitmap, 0, 0, l_paint);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -103,7 +103,7 @@ begin
   end;
   Result := 0;
 end;
-function AndroidImageUtil__m_paint_3__pOOO(this: Integer; p_image: Integer; p_originalImage: Integer; p_paint: Integer): Integer;
+function AndroidImageUtil__m_paint_3__pOOO__xImage_Image_Paint(this: Integer; p_image: Integer; p_originalImage: Integer; p_paint: Integer): Integer;
 var
   l_image: Integer;
   l_originalImage: Integer;
@@ -130,7 +130,7 @@ begin
     Exit;
   end;
   l_originalAndroidImage := l_originalImage;
-  jm_drawBitmap_4__hUDDO(l_canvas, jm_getBitmap_0(l_originalAndroidImage), 0, 0, l_paint);
+  jm_drawBitmap_4__hUDDO__xBitmap_float_float_Paint(l_canvas, jm_getBitmap_0(l_originalAndroidImage), 0, 0, l_paint);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -138,7 +138,7 @@ begin
   end;
   Result := 0;
 end;
-function AndroidImageUtil__m_rotate_4__pOOOO(this: Integer; p_image: Integer; p_originalImage: Integer; p_matrix: Integer; p_paint: Integer): Integer;
+function AndroidImageUtil__m_rotate_4__pOOOO__xImage_Image_Matrix_Paint(this: Integer; p_image: Integer; p_originalImage: Integer; p_matrix: Integer; p_paint: Integer): Integer;
 var
   l_image: Integer;
   l_originalImage: Integer;
@@ -166,14 +166,14 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_concat_1__hO(l_canvas, l_matrix);
+  jm_concat_1__hO__xMatrix(l_canvas, l_matrix);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
   l_originalAndroidImage := l_originalImage;
-  jm_drawBitmap_4__hUDDO(l_canvas, jm_getBitmap_0(l_originalAndroidImage), 0, 0, l_paint);
+  jm_drawBitmap_4__hUDDO__xBitmap_float_float_Paint(l_canvas, jm_getBitmap_0(l_originalAndroidImage), 0, 0, l_paint);
   if (jexc <> 0) then
   begin
     Result := 0;

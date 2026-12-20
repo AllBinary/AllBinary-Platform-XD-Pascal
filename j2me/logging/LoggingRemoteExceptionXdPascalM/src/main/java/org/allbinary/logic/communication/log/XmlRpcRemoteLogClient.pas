@@ -55,7 +55,7 @@ begin
   end;
   Result := this;
 end;
-function XmlRpcRemoteLogClient__m_get_1__pO(this: Integer; p_anyType: Integer): Integer;
+function XmlRpcRemoteLogClient__m_get_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
   l_param: Integer;
@@ -64,6 +64,7 @@ var
   l_xmlRpcClient: Integer;
   l_hashtable: Integer;
   l_result: Integer;
+  jreturn_N71441: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -95,7 +96,7 @@ begin
     begin
       Break;
     end;
-    jm_setClient_1__hO(this, l_xmlRpcClient);
+    jm_setClient_1__hO__xXmlRpcClient(this, l_xmlRpcClient);
     if (jexc <> 0) then
     begin
       Break;
@@ -106,7 +107,7 @@ begin
       Break;
     end;
     l_hashtable := l_anyType;
-    jm_add_1__hO(l_param, l_hashtable);
+    jm_add_1__hO__xABHashtable(l_param, l_hashtable);
     if (jexc <> 0) then
     begin
       Break;
@@ -121,7 +122,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N71441 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71441;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_IOException))) then
@@ -136,7 +142,7 @@ begin
     end;
     if (jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED(this)) = 0) then
     begin
-      Result := jm_tryAnother_1__hO(this, l_anyType);
+      Result := jm_tryAnother_1__hO__xAny(this, l_anyType);
       Exit;
     end
     else
@@ -153,14 +159,14 @@ begin
   begin
     l_e := jexc;
     jexc := 0;
-    Result := jm_tryAnother_1__hO(this, l_anyType);
+    Result := jm_tryAnother_1__hO__xAny(this, l_anyType);
     Exit;
   end
   else if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
   begin
     l_e := jexc;
     jexc := 0;
-    Result := jm_tryAnother_1__hO(this, l_anyType);
+    Result := jm_tryAnother_1__hO__xAny(this, l_anyType);
     Exit;
   end;
   if (jexc <> 0) then

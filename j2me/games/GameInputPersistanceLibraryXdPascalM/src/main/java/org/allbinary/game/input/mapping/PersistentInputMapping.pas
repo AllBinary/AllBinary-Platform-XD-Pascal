@@ -227,7 +227,7 @@ var
   l_mappedToInput: Integer;
   l_gameActionInput: Integer;
   l_index: Integer;
-  jfirst_N71835: Boolean;
+  jfirst_N72140: Boolean;
   l_stringBuffer: Integer;
 begin
   Result := 0;
@@ -299,14 +299,14 @@ begin
   l_mappedToInput := 0;
   l_gameActionInput := 0;
   l_index := 0;
-  jfirst_N71835 := True;
+  jfirst_N72140 := True;
   while True do
   begin
-    if (not jfirst_N71835) then
+    if (not jfirst_N72140) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71835 := False;
+    jfirst_N72140 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

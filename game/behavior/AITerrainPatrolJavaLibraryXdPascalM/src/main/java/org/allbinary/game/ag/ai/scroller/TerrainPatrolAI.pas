@@ -60,7 +60,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_onTerrainEvent_1__hU(TerrainPatrolAI__uget_terrainEventListener(this), jm_getNext_1__hO(TerrainEventCircularStaticPool__s_getInstance_0(), TerrainPatrolAI__uget_CLIFF(this)));
+  jm_onTerrainEvent_1__hU__xTerrainEvent(TerrainPatrolAI__uget_terrainEventListener(this), jm_getNext_1__hO(TerrainEventCircularStaticPool__s_getInstance_0(), TerrainPatrolAI__uget_CLIFF(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -105,7 +105,7 @@ var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71593: Boolean;
+  jfirst_N71688: Boolean;
   l_terrainEvent: Integer;
   l_basicTerrainInfo: Integer;
   l_angle: Integer;
@@ -124,14 +124,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71593 := True;
+  jfirst_N71688 := True;
   while True do
   begin
-    if (not jfirst_N71593) then
+    if (not jfirst_N71688) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71593 := False;
+    jfirst_N71688 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

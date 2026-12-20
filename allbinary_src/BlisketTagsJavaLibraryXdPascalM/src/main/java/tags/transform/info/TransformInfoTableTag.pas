@@ -28,7 +28,7 @@ begin
     Exit;
   end;
   TransformInfoTableTag__initFields(this);
-  jm_setTagHelperFactory_1__hO(this, TransformInfoHelperFactory__new_0());
+  jm_setTagHelperFactory_1__hO__xTransformInfoHelperFactory(this, TransformInfoHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;

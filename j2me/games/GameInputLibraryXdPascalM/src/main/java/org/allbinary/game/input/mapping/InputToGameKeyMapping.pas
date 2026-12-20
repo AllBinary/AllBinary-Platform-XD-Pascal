@@ -125,18 +125,18 @@ end;
 function InputToGameKeyMapping__m_clear_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N82291: Boolean;
+  jfirst_N75595: Boolean;
 begin
   Result := 0;
   l_index := (jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)) - 1);
-  jfirst_N82291 := True;
+  jfirst_N75595 := True;
   while True do
   begin
-    if (not jfirst_N82291) then
+    if (not jfirst_N75595) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N82291 := False;
+    jfirst_N75595 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -175,20 +175,20 @@ function InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping(this:
 var
   l_inputToGameKeyMapping: Integer;
   l_index: Integer;
-  jfirst_N82527: Boolean;
+  jfirst_N75831: Boolean;
   l_input: Integer;
 begin
   Result := 0;
   l_inputToGameKeyMapping := p_inputToGameKeyMapping;
   l_index := (jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1);
-  jfirst_N82527 := True;
+  jfirst_N75831 := True;
   while True do
   begin
-    if (not jfirst_N82527) then
+    if (not jfirst_N75831) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N82527 := False;
+    jfirst_N75831 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -219,21 +219,21 @@ var
   l_input: Integer;
   l_list: Integer;
   l_index: Integer;
-  jfirst_N82846: Boolean;
+  jfirst_N76150: Boolean;
   l_mappedToInput: Integer;
 begin
   Result := 0;
   l_input := p_input;
   l_list := p_list;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N82846 := True;
+  jfirst_N76150 := True;
   while True do
   begin
-    if (not jfirst_N82846) then
+    if (not jfirst_N76150) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N82846 := False;
+    jfirst_N76150 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -344,7 +344,7 @@ var
   l_list: Integer;
   l_inputFactory: Integer;
   l_index: Integer;
-  jfirst_N83960: Boolean;
+  jfirst_N77264: Boolean;
   l_input: Integer;
 begin
   Result := 0;
@@ -362,14 +362,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N83960 := True;
+  jfirst_N77264 := True;
   while True do
   begin
-    if (not jfirst_N83960) then
+    if (not jfirst_N77264) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83960 := False;
+    jfirst_N77264 := False;
     if (not (l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)))) then
     begin
       Break;
@@ -452,17 +452,17 @@ var
   l_nextKey: Integer;
   l_smallestKey: Integer;
   l_index: Integer;
-  jfirst_N84869: Boolean;
+  jfirst_N78173: Boolean;
 begin
   Result := 0;
   l_canvas := p_canvas;
   l_nextKey := 0;
   l_smallestKey := 0;
   l_index := jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this));
-  jfirst_N84869 := True;
+  jfirst_N78173 := True;
   while True do
   begin
-    jfirst_N84869 := False;
+    jfirst_N78173 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -492,8 +492,8 @@ var
   l_negativePlatformToGameKeyMapping: Integer;
   l_smallestKey: Integer;
   l_index: Integer;
-  jfirst_N85394: Boolean;
-  jfirst_N85544: Boolean;
+  jfirst_N78698: Boolean;
+  jfirst_N78848: Boolean;
   l_t: Integer;
 begin
   Result := 0;
@@ -523,10 +523,10 @@ begin
         Break;
       end;
       l_index := jr_alen(l_negativePlatformToGameKeyMapping);
-      jfirst_N85394 := True;
+      jfirst_N78698 := True;
       while True do
       begin
-        jfirst_N85394 := False;
+        jfirst_N78698 := False;
         l_index := l_index - 1;
         if (not (l_index >= 0)) then
         begin
@@ -545,10 +545,10 @@ begin
       InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(this, l_negativePlatformToGameKeyMapping);
     end;
     l_index := jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this));
-    jfirst_N85544 := True;
+    jfirst_N78848 := True;
     while True do
     begin
-      jfirst_N85544 := False;
+      jfirst_N78848 := False;
       l_index := l_index - 1;
       if (not (l_index >= 0)) then
       begin

@@ -125,7 +125,7 @@ begin
   end;
   Result := this;
 end;
-function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this: Integer; p_geographicMapInterface: Integer; p_mapArray: Integer): Integer;
+function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(this: Integer; p_geographicMapInterface: Integer; p_mapArray: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_mapArray: Integer;
@@ -146,13 +146,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray);
+  jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_init_3__hOOU(PathFindingInfoFactory__uget_basicGeographicMapPathFinder(this), l_geographicMapInterface, PathFindingInfoFactory__uget_basicGeographicMapGraph(this), jm_getInstance_1__hO(PathFindingInfoFactory__uget_pathFinderGraphVisitorFactoryInterface(this), l_geographicMapInterface));
+  jm_init_3__hOOU(PathFindingInfoFactory__uget_basicGeographicMapPathFinder(this), l_geographicMapInterface, PathFindingInfoFactory__uget_basicGeographicMapGraph(this), jm_getInstance_1__hO__xBasicGeographicMap(PathFindingInfoFactory__uget_pathFinderGraphVisitorFactoryInterface(this), l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -167,7 +167,7 @@ begin
   Result := l_pathFindingInfo;
   Exit;
 end;
-function PathFindingInfoFactory__m_init_3__pOOA(this: Integer; p_geographicMapInterface: Integer; p_pathFindingInfo: Integer; p_mapArray: Integer): Integer;
+function PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(this: Integer; p_geographicMapInterface: Integer; p_pathFindingInfo: Integer; p_mapArray: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_pathFindingInfo: Integer;
@@ -177,13 +177,13 @@ begin
   l_geographicMapInterface := p_geographicMapInterface;
   l_pathFindingInfo := p_pathFindingInfo;
   l_mapArray := p_mapArray;
-  BasePathFindingInfoFactory__m_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray);
+  BasePathFindingInfoFactory__m_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_buildPathFindingNodes_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray);
+  jm_buildPathFindingNodes_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -191,7 +191,7 @@ begin
   end;
   Result := 0;
 end;
-function PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO(this: Integer; p_geographicMapInterface: Integer; p_pathFindingInfo: Integer; p_mapArray: Integer; p_cellPosition: Integer): Integer;
+function PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition(this: Integer; p_geographicMapInterface: Integer; p_pathFindingInfo: Integer; p_mapArray: Integer; p_cellPosition: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_pathFindingInfo: Integer;
@@ -210,7 +210,7 @@ var
   l_costFromStart: Integer;
   l_costToEnd: Integer;
   l_index: Integer;
-  jfirst_N72838: Boolean;
+  jfirst_N72853: Boolean;
 begin
   Result := 0;
   l_geographicMapInterface := p_geographicMapInterface;
@@ -260,24 +260,24 @@ begin
   l_costFromStart := 0;
   l_costToEnd := 0;
   l_index := 0;
-  jfirst_N72838 := True;
+  jfirst_N72853 := True;
   while True do
   begin
-    if (not jfirst_N72838) then
+    if (not jfirst_N72853) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72838 := False;
+    jfirst_N72853 := False;
     if (not (l_index < PathFindingInfoFactory__uget_MAX_DIRECTIONS(this))) then
     begin
       Break;
     end;
-    l_row := jm_getBorderingRow_2__hIO(l_basicGeographicMapUtil, l_index, l_cellPosition);
+    l_row := jm_getBorderingRow_2__hIO__xint_GeographicMapCellPosition(l_basicGeographicMapUtil, l_index, l_cellPosition);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_column := jm_getBorderingColumn_2__hIO(l_basicGeographicMapUtil, l_index, l_cellPosition);
+    l_column := jm_getBorderingColumn_2__hIO__xint_GeographicMapCellPosition(l_basicGeographicMapUtil, l_index, l_cellPosition);
     if (jexc <> 0) then
     begin
       Break;
@@ -295,7 +295,7 @@ begin
         Break;
       end;
       l_costToEnd := l_costFromStart;
-      jm_create_5__hOOOII(l_pathFindingNodeCostInfoFactoryInterface, l_geographicMapInterface, l_goingToGeographicMapCellPosition, l_cellPosition, l_costFromStart, l_costToEnd);
+      jm_create_5__hOOOII__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_int_int(l_pathFindingNodeCostInfoFactoryInterface, l_geographicMapInterface, l_goingToGeographicMapCellPosition, l_cellPosition, l_costFromStart, l_costToEnd);
       if (jexc <> 0) then
       begin
         Break;
@@ -309,7 +309,7 @@ begin
   end;
   Result := 0;
 end;
-function PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA(this: Integer; p_geographicMapInterface: Integer; p_pathFindingInfo: Integer; p_mapArray: Integer): Integer;
+function PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(this: Integer; p_geographicMapInterface: Integer; p_pathFindingInfo: Integer; p_mapArray: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_pathFindingInfo: Integer;
@@ -319,9 +319,9 @@ var
   l_totalColumns: Integer;
   l_totalRows: Integer;
   l_column: Integer;
-  jfirst_N73667: Boolean;
+  jfirst_N73682: Boolean;
   l_row: Integer;
-  jfirst_N73675: Boolean;
+  jfirst_N73690: Boolean;
 begin
   Result := 0;
   l_geographicMapInterface := p_geographicMapInterface;
@@ -352,32 +352,32 @@ begin
     Exit;
   end;
   l_column := 0;
-  jfirst_N73667 := True;
+  jfirst_N73682 := True;
   while True do
   begin
-    if (not jfirst_N73667) then
+    if (not jfirst_N73682) then
     begin
       l_column := (l_column + 1);
     end;
-    jfirst_N73667 := False;
+    jfirst_N73682 := False;
     if (not (l_column < l_totalColumns)) then
     begin
       Break;
     end;
     l_row := 0;
-    jfirst_N73675 := True;
+    jfirst_N73690 := True;
     while True do
     begin
-      if (not jfirst_N73675) then
+      if (not jfirst_N73690) then
       begin
         l_row := (l_row + 1);
       end;
-      jfirst_N73675 := False;
+      jfirst_N73690 := False;
       if (not (l_row < l_totalRows)) then
       begin
         Break;
       end;
-      jm_buildPathFindingNodesForCellPosition_4__hOOAU(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray, jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row));
+      jm_buildPathFindingNodesForCellPosition_4__hOOAU__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray, jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row));
       if (jexc <> 0) then
       begin
         Break;

@@ -91,9 +91,13 @@ begin
 end;
 function DeleteFileValidationView__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N76199: Integer;
   l_inventoryEntity: Integer;
+  jreturn_N76350: Integer;
   l_downloadItemsEntity: Integer;
   l_vector: Integer;
+  jreturn_N76525: Integer;
+  jreturn_N76548: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -101,7 +105,12 @@ begin
   begin
     if ((DeleteFileValidationView__uget_id(this) = 0) or (jm_isNumber_1__hU(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this)) = 0)) then
     begin
-      Result := 0;
+      jreturn_N76199 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N76199;
       Exit;
     end;
     l_inventoryEntity := jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0());
@@ -116,7 +125,12 @@ begin
     end;
     if (DeleteFileValidationView__uget_itemInterface(this) = 0) then
     begin
-      Result := 0;
+      jreturn_N76350 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N76350;
       Exit;
     end;
     l_downloadItemsEntity := jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0());
@@ -131,10 +145,20 @@ begin
     end;
     if (jm_size_0(l_vector) <> 1) then
     begin
-      Result := 0;
+      jreturn_N76525 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N76525;
       Exit;
     end;
-    Result := 1;
+    jreturn_N76548 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76548;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -157,7 +181,7 @@ begin
   Result := 0;
   Exit;
 end;
-function DeleteFileValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function DeleteFileValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -171,6 +195,7 @@ var
   l_stringBuffer: Integer;
   l_downloadItemsEntity: Integer;
   l_vector: Integer;
+  jreturn_N77235: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -223,7 +248,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N77235 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77235;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -90,7 +90,7 @@ begin
   end;
   Result := 0;
 end;
-function AdvertisementCampaign__m_search_1__pO(this: Integer; p_advertisementSearchInterface: Integer): Integer;
+function AdvertisementCampaign__m_search_1__pO__xAdvertisementSearchInterface(this: Integer; p_advertisementSearchInterface: Integer): Integer;
 var
   l_advertisementSearchInterface: Integer;
 begin

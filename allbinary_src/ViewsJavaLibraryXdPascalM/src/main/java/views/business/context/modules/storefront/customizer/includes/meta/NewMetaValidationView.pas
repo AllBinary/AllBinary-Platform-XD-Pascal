@@ -63,6 +63,7 @@ begin
 end;
 function NewMetaValidationView__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N71718: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -73,7 +74,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N71718 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71718;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -102,6 +108,7 @@ end;
 function NewMetaValidationView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N71995: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -112,7 +119,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N71995 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71995;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -144,7 +156,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NewMetaValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function NewMetaValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

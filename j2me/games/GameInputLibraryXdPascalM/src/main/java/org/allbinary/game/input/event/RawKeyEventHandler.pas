@@ -127,7 +127,7 @@ var
   l_eventListenerInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68049: Boolean;
+  jfirst_N68223: Boolean;
 begin
   Result := 0;
   l_vector := p_vector;
@@ -139,14 +139,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68049 := True;
+  jfirst_N68223 := True;
   while True do
   begin
-    if (not jfirst_N68049) then
+    if (not jfirst_N68223) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68049 := False;
+    jfirst_N68223 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

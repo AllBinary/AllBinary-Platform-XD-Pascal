@@ -66,7 +66,7 @@ begin
   Result := TouchScreenTypeFactory__sget_instance();
   Exit;
 end;
-function TouchScreenTypeFactory__m_update_1__pO(this: Integer; p_activity: Integer): Integer;
+function TouchScreenTypeFactory__m_update_1__pO__xActivity(this: Integer; p_activity: Integer): Integer;
 var
   l_activity: Integer;
   l_commonStrings: Integer;

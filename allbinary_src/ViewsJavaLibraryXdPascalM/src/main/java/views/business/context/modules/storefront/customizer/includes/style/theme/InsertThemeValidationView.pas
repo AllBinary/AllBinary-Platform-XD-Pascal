@@ -89,6 +89,7 @@ function InsertThemeValidationView__m_isValid_0(this: Integer): Integer;
 var
   l_isValid: Integer;
   l_themeValidation: Integer;
+  jreturn_N73640: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -130,7 +131,12 @@ begin
         Break;
       end;
     end;
-    Result := l_isValid;
+    jreturn_N73640 := l_isValid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73640;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -159,6 +165,7 @@ end;
 function InsertThemeValidationView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N73905: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -169,7 +176,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N73905 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73905;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -201,7 +213,7 @@ begin
   Result := 0;
   Exit;
 end;
-function InsertThemeValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function InsertThemeValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -212,12 +224,18 @@ begin
 end;
 function InsertThemeValidationView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N74210: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jm_generate_2__hUO(StoreCustomizerComponentUtil__s_getInstance_0(), InsertThemeValidationView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this));
+    jreturn_N74210 := jm_generate_2__hUO(StoreCustomizerComponentUtil__s_getInstance_0(), InsertThemeValidationView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74210;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -66,6 +66,7 @@ end;
 function StaticPagesHelper__m_drop_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N70814: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -85,7 +86,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N70814 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70814;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -115,6 +121,7 @@ end;
 function StaticPagesHelper__m_create_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N71240: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -134,7 +141,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N71240 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71240;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -165,6 +177,7 @@ function StaticPagesHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N71716: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -172,7 +185,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_6f3446d8579a0665);
-    l_result := jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), jm_getStaticPagesEntityInstance_0(StaticPagesEntityFactory__s_getInstance_0()), StaticPagesHelper__uget_portion(this));
+    l_result := jm_restoreTable_2__hUO__xStaticPagesEntity_Portion(AbSqlTableUtil__s_getInstance_0(), jm_getStaticPagesEntityInstance_0(StaticPagesEntityFactory__s_getInstance_0()), StaticPagesHelper__uget_portion(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -185,7 +198,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N71716 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71716;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -216,6 +234,7 @@ function StaticPagesHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N72191: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -223,7 +242,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_6f3446d8579a0665);
-    l_result := jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getStaticPagesEntityInstance_0(StaticPagesEntityFactory__s_getInstance_0()));
+    l_result := jm_backupTable_1__hU__xStaticPagesEntity(AbSqlTableUtil__s_getInstance_0(), jm_getStaticPagesEntityInstance_0(StaticPagesEntityFactory__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -236,7 +255,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N72191 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72191;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

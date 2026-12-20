@@ -79,7 +79,7 @@ begin
   Result := InventoryColumnUtil__sget_instance();
   Exit;
 end;
-function InventoryColumnUtil__m_getColumnWhereLike_3__pOSS(this: Integer; p_inventoryEntity: Integer; p_category: Integer; p_column: Integer): Integer;
+function InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String(this: Integer; p_inventoryEntity: Integer; p_category: Integer; p_column: Integer): Integer;
 var
   l_inventoryEntity: Integer;
   l_category: Integer;
@@ -88,7 +88,7 @@ var
   l_vectorOfHashMaps: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71716: Boolean;
+  jfirst_N72392: Boolean;
   l_hashMap: Integer;
   l_categoryName: Integer;
 begin
@@ -121,14 +121,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71716 := True;
+  jfirst_N72392 := True;
   while True do
   begin
-    if (not jfirst_N71716) then
+    if (not jfirst_N72392) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71716 := False;
+    jfirst_N72392 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -145,7 +145,7 @@ begin
     end;
     if ((jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_categoryName) = 0) and (jm_startsWith_1__hS(l_categoryName, l_category) <> 0)) then
     begin
-      jm_add_1__hU(l_keywords, jm_get_1__hS(l_hashMap, l_column));
+      jm_add_1__hU__xObject(l_keywords, jm_get_1__hS(l_hashMap, l_column));
       if (jexc <> 0) then
       begin
         Break;

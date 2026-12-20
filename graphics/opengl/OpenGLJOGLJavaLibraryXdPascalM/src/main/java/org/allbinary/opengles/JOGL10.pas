@@ -310,7 +310,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glColorPointer_4__pIIIO(this: Integer; p_size: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
+function JOGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer(this: Integer; p_size: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
 var
   l_size: Integer;
   l_type: Integer;
@@ -322,7 +322,7 @@ begin
   l_type := p_type;
   l_stride := p_stride;
   l_pointer := p_pointer;
-  jm_glColorPointer_4__hIIIO(JOGL10__uget_gl10(this), l_size, l_type, l_stride, l_pointer);
+  jm_glColorPointer_4__hIIIO__xint_int_int_Buffer(JOGL10__uget_gl10(this), l_size, l_type, l_stride, l_pointer);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -330,7 +330,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(this: Integer; p_target: Integer; p_level: Integer; p_internalformat: Integer; p_width: Integer; p_height: Integer; p_border: Integer; p_imageSize: Integer; p_data: Integer): Integer;
+function JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer(this: Integer; p_target: Integer; p_level: Integer; p_internalformat: Integer; p_width: Integer; p_height: Integer; p_border: Integer; p_imageSize: Integer; p_data: Integer): Integer;
 var
   l_target: Integer;
   l_level: Integer;
@@ -350,7 +350,7 @@ begin
   l_border := p_border;
   l_imageSize := p_imageSize;
   l_data := p_data;
-  jm_glCompressedTexImage2D_8__hIIIIIIIO(JOGL10__uget_gl10(this), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_imageSize, l_data);
+  jm_glCompressedTexImage2D_8__hIIIIIIIO__xint_int_int_int_int_int_int_Buffer(JOGL10__uget_gl10(this), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_imageSize, l_data);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -358,7 +358,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO(this: Integer; p_target: Integer; p_level: Integer; p_xoffset: Integer; p_yoffset: Integer; p_width: Integer; p_height: Integer; p_format: Integer; p_imageSize: Integer; p_data: Integer): Integer;
+function JOGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this: Integer; p_target: Integer; p_level: Integer; p_xoffset: Integer; p_yoffset: Integer; p_width: Integer; p_height: Integer; p_format: Integer; p_imageSize: Integer; p_data: Integer): Integer;
 var
   l_target: Integer;
   l_level: Integer;
@@ -380,7 +380,7 @@ begin
   l_format := p_format;
   l_imageSize := p_imageSize;
   l_data := p_data;
-  jm_glCompressedTexSubImage2D_9__hIIIIIIIIO(JOGL10__uget_gl10(this), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_imageSize, l_data);
+  jm_glCompressedTexSubImage2D_9__hIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(JOGL10__uget_gl10(this), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_imageSize, l_data);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -458,7 +458,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glDeleteTextures_3__pIAI(this: Integer; p_n: Integer; p_textures: Integer; p_offset: Integer): Integer;
+function JOGL10__m_glDeleteTextures_3__pIAI__xint_intA_int(this: Integer; p_n: Integer; p_textures: Integer; p_offset: Integer): Integer;
 var
   l_n: Integer;
   l_textures: Integer;
@@ -468,7 +468,7 @@ begin
   l_n := p_n;
   l_textures := p_textures;
   l_offset := p_offset;
-  jm_glDeleteTextures_3__hIAI(JOGL10__uget_gl10(this), l_n, l_textures, l_offset);
+  jm_glDeleteTextures_3__hIAI__xint_intA_int(JOGL10__uget_gl10(this), l_n, l_textures, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -476,7 +476,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glDeleteTextures_2__pIO(this: Integer; p_n: Integer; p_textures: Integer): Integer;
+function JOGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer(this: Integer; p_n: Integer; p_textures: Integer): Integer;
 var
   l_n: Integer;
   l_textures: Integer;
@@ -484,7 +484,7 @@ begin
   Result := 0;
   l_n := p_n;
   l_textures := p_textures;
-  jm_glDeleteTextures_2__hIO(JOGL10__uget_gl10(this), l_n, l_textures);
+  jm_glDeleteTextures_2__hIO__xint_IntBuffer(JOGL10__uget_gl10(this), l_n, l_textures);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -582,7 +582,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glDrawElements_4__pIIIO(this: Integer; p_mode: Integer; p_count: Integer; p_type: Integer; p_indices: Integer): Integer;
+function JOGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer(this: Integer; p_mode: Integer; p_count: Integer; p_type: Integer; p_indices: Integer): Integer;
 var
   l_mode: Integer;
   l_count: Integer;
@@ -594,7 +594,7 @@ begin
   l_count := p_count;
   l_type := p_type;
   l_indices := p_indices;
-  jm_glDrawElements_4__hIIIO(JOGL10__uget_gl10(this), l_mode, l_count, l_type, l_indices);
+  jm_glDrawElements_4__hIIIO__xint_int_int_Buffer(JOGL10__uget_gl10(this), l_mode, l_count, l_type, l_indices);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -668,7 +668,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glFogfv_3__pIAI(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL10__m_glFogfv_3__pIAI__xint_floatA_int(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -678,7 +678,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glFogfv_3__hIAI(JOGL10__uget_gl10(this), l_pname, l_params, l_offset);
+  jm_glFogfv_3__hIAI__xint_floatA_int(JOGL10__uget_gl10(this), l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -686,7 +686,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glFogfv_2__pIO(this: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL10__m_glFogfv_2__pIO__xint_FloatBuffer(this: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -694,7 +694,7 @@ begin
   Result := 0;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glFogfv_2__hIO(JOGL10__uget_gl10(this), l_pname, l_params);
+  jm_glFogfv_2__hIO__xint_FloatBuffer(JOGL10__uget_gl10(this), l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -740,7 +740,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glGenTextures_3__pIAI(this: Integer; p_n: Integer; p_textures: Integer; p_offset: Integer): Integer;
+function JOGL10__m_glGenTextures_3__pIAI__xint_intA_int(this: Integer; p_n: Integer; p_textures: Integer; p_offset: Integer): Integer;
 var
   l_n: Integer;
   l_textures: Integer;
@@ -750,7 +750,7 @@ begin
   l_n := p_n;
   l_textures := p_textures;
   l_offset := p_offset;
-  jm_glGenTextures_3__hIAI(JOGL10__uget_gl10(this), l_n, l_textures, l_offset);
+  jm_glGenTextures_3__hIAI__xint_intA_int(JOGL10__uget_gl10(this), l_n, l_textures, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -758,7 +758,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glGenTextures_2__pIO(this: Integer; p_n: Integer; p_textures: Integer): Integer;
+function JOGL10__m_glGenTextures_2__pIO__xint_IntBuffer(this: Integer; p_n: Integer; p_textures: Integer): Integer;
 var
   l_n: Integer;
   l_textures: Integer;
@@ -766,7 +766,7 @@ begin
   Result := 0;
   l_n := p_n;
   l_textures := p_textures;
-  jm_glGenTextures_2__hIO(JOGL10__uget_gl10(this), l_n, l_textures);
+  jm_glGenTextures_2__hIO__xint_IntBuffer(JOGL10__uget_gl10(this), l_n, l_textures);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -780,7 +780,7 @@ begin
   Result := jm_glGetError_0(JOGL10__uget_gl10(this));
   Exit;
 end;
-function JOGL10__m_glGetIntegerv_3__pIAI(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL10__m_glGetIntegerv_3__pIAI__xint_intA_int(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -790,7 +790,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glGetIntegerv_3__hIAI(JOGL10__uget_gl10(this), l_pname, l_params, l_offset);
+  jm_glGetIntegerv_3__hIAI__xint_intA_int(JOGL10__uget_gl10(this), l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -798,7 +798,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glGetIntegerv_2__pIO(this: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer(this: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -806,7 +806,7 @@ begin
   Result := 0;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glGetIntegerv_2__hIO(JOGL10__uget_gl10(this), l_pname, l_params);
+  jm_glGetIntegerv_2__hIO__xint_IntBuffer(JOGL10__uget_gl10(this), l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -855,7 +855,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glLightModelfv_3__pIAI(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL10__m_glLightModelfv_3__pIAI__xint_floatA_int(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -865,7 +865,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glLightModelfv_3__hIAI(JOGL10__uget_gl10(this), l_pname, l_params, l_offset);
+  jm_glLightModelfv_3__hIAI__xint_floatA_int(JOGL10__uget_gl10(this), l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -873,7 +873,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glLightModelfv_2__pIO(this: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer(this: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -881,7 +881,7 @@ begin
   Result := 0;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glLightModelfv_2__hIO(JOGL10__uget_gl10(this), l_pname, l_params);
+  jm_glLightModelfv_2__hIO__xint_FloatBuffer(JOGL10__uget_gl10(this), l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -907,7 +907,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glLightfv_4__pIIAI(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_light: Integer;
   l_pname: Integer;
@@ -919,7 +919,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glLightfv_4__hIIAI(JOGL10__uget_gl10(this), l_light, l_pname, l_params, l_offset);
+  jm_glLightfv_4__hIIAI__xint_int_floatA_int(JOGL10__uget_gl10(this), l_light, l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -927,7 +927,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glLightfv_3__pIIO(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_light: Integer;
   l_pname: Integer;
@@ -937,7 +937,7 @@ begin
   l_light := p_light;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glLightfv_3__hIIO(JOGL10__uget_gl10(this), l_light, l_pname, l_params);
+  jm_glLightfv_3__hIIO__xint_int_FloatBuffer(JOGL10__uget_gl10(this), l_light, l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -970,7 +970,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glLoadMatrixf_2__pAI(this: Integer; p_m: Integer; p_offset: Integer): Integer;
+function JOGL10__m_glLoadMatrixf_2__pAI__xfloatA_int(this: Integer; p_m: Integer; p_offset: Integer): Integer;
 var
   l_m: Integer;
   l_offset: Integer;
@@ -978,7 +978,7 @@ begin
   Result := 0;
   l_m := p_m;
   l_offset := p_offset;
-  jm_glLoadMatrixf_2__hAI(JOGL10__uget_gl10(this), l_m, l_offset);
+  jm_glLoadMatrixf_2__hAI__xfloatA_int(JOGL10__uget_gl10(this), l_m, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -986,13 +986,13 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glLoadMatrixf_1__pO(this: Integer; p_m: Integer): Integer;
+function JOGL10__m_glLoadMatrixf_1__pO__xFloatBuffer(this: Integer; p_m: Integer): Integer;
 var
   l_m: Integer;
 begin
   Result := 0;
   l_m := p_m;
-  jm_glLoadMatrixf_1__hO(JOGL10__uget_gl10(this), l_m);
+  jm_glLoadMatrixf_1__hO__xFloatBuffer(JOGL10__uget_gl10(this), l_m);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1032,7 +1032,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glMaterialfv_4__pIIAI(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_face: Integer;
   l_pname: Integer;
@@ -1044,7 +1044,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glMaterialfv_4__hIIAI(JOGL10__uget_gl10(this), l_face, l_pname, l_params, l_offset);
+  jm_glMaterialfv_4__hIIAI__xint_int_floatA_int(JOGL10__uget_gl10(this), l_face, l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1052,7 +1052,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glMaterialfv_3__pIIO(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_face: Integer;
   l_pname: Integer;
@@ -1062,7 +1062,7 @@ begin
   l_face := p_face;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glMaterialfv_3__hIIO(JOGL10__uget_gl10(this), l_face, l_pname, l_params);
+  jm_glMaterialfv_3__hIIO__xint_int_FloatBuffer(JOGL10__uget_gl10(this), l_face, l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1084,7 +1084,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glMultMatrixf_2__pAI(this: Integer; p_m: Integer; p_offset: Integer): Integer;
+function JOGL10__m_glMultMatrixf_2__pAI__xfloatA_int(this: Integer; p_m: Integer; p_offset: Integer): Integer;
 var
   l_m: Integer;
   l_offset: Integer;
@@ -1092,7 +1092,7 @@ begin
   Result := 0;
   l_m := p_m;
   l_offset := p_offset;
-  jm_glMultMatrixf_2__hAI(JOGL10__uget_gl10(this), l_m, l_offset);
+  jm_glMultMatrixf_2__hAI__xfloatA_int(JOGL10__uget_gl10(this), l_m, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1100,13 +1100,13 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glMultMatrixf_1__pO(this: Integer; p_m: Integer): Integer;
+function JOGL10__m_glMultMatrixf_1__pO__xFloatBuffer(this: Integer; p_m: Integer): Integer;
 var
   l_m: Integer;
 begin
   Result := 0;
   l_m := p_m;
-  jm_glMultMatrixf_1__hO(JOGL10__uget_gl10(this), l_m);
+  jm_glMultMatrixf_1__hO__xFloatBuffer(JOGL10__uget_gl10(this), l_m);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1154,7 +1154,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glNormalPointer_3__pIIO(this: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
+function JOGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer(this: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
 var
   l_type: Integer;
   l_stride: Integer;
@@ -1164,7 +1164,7 @@ begin
   l_type := p_type;
   l_stride := p_stride;
   l_pointer := p_pointer;
-  jm_glNormalPointer_3__hIIO(JOGL10__uget_gl10(this), l_type, l_stride, l_pointer);
+  jm_glNormalPointer_3__hIIO__xint_int_Buffer(JOGL10__uget_gl10(this), l_type, l_stride, l_pointer);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1264,7 +1264,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glReadPixels_7__pIIIIIIO(this: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer; p_format: Integer; p_type: Integer; p_pixels: Integer): Integer;
+function JOGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer(this: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer; p_format: Integer; p_type: Integer; p_pixels: Integer): Integer;
 var
   l_x: Integer;
   l_y: Integer;
@@ -1282,7 +1282,7 @@ begin
   l_format := p_format;
   l_type := p_type;
   l_pixels := p_pixels;
-  jm_glReadPixels_7__hIIIIIIO(JOGL10__uget_gl10(this), l_x, l_y, l_width, l_height, l_format, l_type, l_pixels);
+  jm_glReadPixels_7__hIIIIIIO__xint_int_int_int_int_int_Buffer(JOGL10__uget_gl10(this), l_x, l_y, l_width, l_height, l_format, l_type, l_pixels);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1466,7 +1466,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glTexCoordPointer_4__pIIIO(this: Integer; p_size: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
+function JOGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer(this: Integer; p_size: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
 var
   l_size: Integer;
   l_type: Integer;
@@ -1478,7 +1478,7 @@ begin
   l_type := p_type;
   l_stride := p_stride;
   l_pointer := p_pointer;
-  jm_glTexCoordPointer_4__hIIIO(JOGL10__uget_gl10(this), l_size, l_type, l_stride, l_pointer);
+  jm_glTexCoordPointer_4__hIIIO__xint_int_int_Buffer(JOGL10__uget_gl10(this), l_size, l_type, l_stride, l_pointer);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1504,7 +1504,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glTexEnvfv_4__pIIAI(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -1516,7 +1516,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glTexEnvfv_4__hIIAI(JOGL10__uget_gl10(this), l_target, l_pname, l_params, l_offset);
+  jm_glTexEnvfv_4__hIIAI__xint_int_floatA_int(JOGL10__uget_gl10(this), l_target, l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1524,7 +1524,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glTexEnvfv_3__pIIO(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -1534,7 +1534,7 @@ begin
   l_target := p_target;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glTexEnvfv_3__hIIO(JOGL10__uget_gl10(this), l_target, l_pname, l_params);
+  jm_glTexEnvfv_3__hIIO__xint_int_FloatBuffer(JOGL10__uget_gl10(this), l_target, l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1542,7 +1542,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glTexImage2D_9__pIIIIIIIIO(this: Integer; p_target: Integer; p_level: Integer; p_internalformat: Integer; p_width: Integer; p_height: Integer; p_border: Integer; p_format: Integer; p_type: Integer; p_pixels: Integer): Integer;
+function JOGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this: Integer; p_target: Integer; p_level: Integer; p_internalformat: Integer; p_width: Integer; p_height: Integer; p_border: Integer; p_format: Integer; p_type: Integer; p_pixels: Integer): Integer;
 var
   l_target: Integer;
   l_level: Integer;
@@ -1564,7 +1564,7 @@ begin
   l_format := p_format;
   l_type := p_type;
   l_pixels := p_pixels;
-  jm_glTexImage2D_9__hIIIIIIIIO(JOGL10__uget_gl10(this), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_format, l_type, l_pixels);
+  jm_glTexImage2D_9__hIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(JOGL10__uget_gl10(this), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_format, l_type, l_pixels);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1608,7 +1608,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glTexSubImage2D_9__pIIIIIIIIO(this: Integer; p_target: Integer; p_level: Integer; p_xoffset: Integer; p_yoffset: Integer; p_width: Integer; p_height: Integer; p_format: Integer; p_type: Integer; p_pixels: Integer): Integer;
+function JOGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this: Integer; p_target: Integer; p_level: Integer; p_xoffset: Integer; p_yoffset: Integer; p_width: Integer; p_height: Integer; p_format: Integer; p_type: Integer; p_pixels: Integer): Integer;
 var
   l_target: Integer;
   l_level: Integer;
@@ -1630,7 +1630,7 @@ begin
   l_format := p_format;
   l_type := p_type;
   l_pixels := p_pixels;
-  jm_glTexSubImage2D_9__hIIIIIIIIO(JOGL10__uget_gl10(this), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_type, l_pixels);
+  jm_glTexSubImage2D_9__hIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(JOGL10__uget_gl10(this), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_type, l_pixels);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1656,7 +1656,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL10__m_glVertexPointer_4__pIIIO(this: Integer; p_size: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
+function JOGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer(this: Integer; p_size: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
 var
   l_size: Integer;
   l_type: Integer;
@@ -1668,7 +1668,7 @@ begin
   l_type := p_type;
   l_stride := p_stride;
   l_pointer := p_pointer;
-  jm_glVertexPointer_4__hIIIO(JOGL10__uget_gl10(this), l_size, l_type, l_stride, l_pointer);
+  jm_glVertexPointer_4__hIIIO__xint_int_int_Buffer(JOGL10__uget_gl10(this), l_size, l_type, l_stride, l_pointer);
   if (jexc <> 0) then
   begin
     Result := 0;

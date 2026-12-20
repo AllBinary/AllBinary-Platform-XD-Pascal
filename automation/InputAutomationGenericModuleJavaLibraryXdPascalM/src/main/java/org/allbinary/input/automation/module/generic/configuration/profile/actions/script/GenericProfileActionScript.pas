@@ -53,7 +53,7 @@ var
   l_actionScriptNode: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N70421: Boolean;
+  jfirst_N76421: Boolean;
   l_actionConditionNode: Integer;
 begin
   Result := 0;
@@ -67,7 +67,7 @@ begin
   end;
   GenericProfileActionScript__initFields(this);
   GenericProfileActionScript__uset_genericProfileActionJPanel(this, l_genericProfileActionJPanel);
-  jm_setProfileActionConditionInterfaceVector_1__hO(this, BasicArrayListD__new_0());
+  jm_setProfileActionConditionInterfaceVector_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -88,14 +88,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N70421 := True;
+    jfirst_N76421 := True;
     while True do
     begin
-      if (not jfirst_N70421) then
+      if (not jfirst_N76421) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70421 := False;
+      jfirst_N76421 := False;
       if (not (l_index < jm_getLength_0(l_nodeList))) then
       begin
         Break;
@@ -107,7 +107,7 @@ begin
       end;
       if (jm_getNodeType_0(l_actionConditionNode) = Node__sget_ELEMENT_NODE()) then
       begin
-        jm_addCondition_1__hU(this, ProfileActionScriptConditionFactory__s_getInstance_1__hO(l_actionConditionNode));
+        jm_addCondition_1__hU__xProfileActionScriptConditionInterface(this, ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode(l_actionConditionNode));
         if (jexc <> 0) then
         begin
           Break;
@@ -160,7 +160,7 @@ begin
   end;
   GenericProfileActionScript__initFields(this);
   GenericProfileActionScript__uset_genericProfileActionJPanel(this, l_genericProfileActionJPanel);
-  jm_setProfileActionConditionInterfaceVector_1__hO(this, BasicArrayListD__new_0());
+  jm_setProfileActionConditionInterfaceVector_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -183,7 +183,7 @@ begin
   end;
   Result := this;
 end;
-function GenericProfileActionScript__m_addCondition_1__pO(this: Integer; p_profileActionScriptNodeInterface: Integer): Integer;
+function GenericProfileActionScript__m_addCondition_1__pO__xProfileActionScriptNodeInterface(this: Integer; p_profileActionScriptNodeInterface: Integer): Integer;
 var
   l_profileActionScriptNodeInterface: Integer;
 begin
@@ -195,13 +195,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(jm_getProfileActionConditionInterfaceVector_0(this), l_profileActionScriptNodeInterface);
+  jm_add_1__hO__xProfileActionScriptNodeInterface(jm_getProfileActionConditionInterfaceVector_0(this), l_profileActionScriptNodeInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(this, l_profileActionScriptNodeInterface);
+  jm_add_1__hO__xProfileActionScriptNodeInterface(this, l_profileActionScriptNodeInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -209,7 +209,7 @@ begin
   end;
   Result := 0;
 end;
-function GenericProfileActionScript__m_removeCondition_1__pO(this: Integer; p_profileActionScriptNodeInterface: Integer): Integer;
+function GenericProfileActionScript__m_removeCondition_1__pO__xProfileActionScriptNodeInterface(this: Integer; p_profileActionScriptNodeInterface: Integer): Integer;
 var
   l_profileActionScriptNodeInterface: Integer;
 begin
@@ -221,13 +221,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_remove_1__hO(jm_getProfileActionConditionInterfaceVector_0(this), l_profileActionScriptNodeInterface);
+  jm_remove_1__hO__xProfileActionScriptNodeInterface(jm_getProfileActionConditionInterfaceVector_0(this), l_profileActionScriptNodeInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_remove_1__hO(this, l_profileActionScriptNodeInterface);
+  jm_remove_1__hO__xProfileActionScriptNodeInterface(this, l_profileActionScriptNodeInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -261,7 +261,7 @@ begin
   Result := GenericProfileActionScript__uget_profileActionConditionInterfaceVector(this);
   Exit;
 end;
-function GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO(this: Integer; p_profileActionConditionInterfaceVector: Integer): Integer;
+function GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO__xBasicArrayList(this: Integer; p_profileActionConditionInterfaceVector: Integer): Integer;
 var
   l_profileActionConditionInterfaceVector: Integer;
 begin
@@ -270,14 +270,14 @@ begin
   GenericProfileActionScript__uset_profileActionConditionInterfaceVector(this, l_profileActionConditionInterfaceVector);
   Result := 0;
 end;
-function GenericProfileActionScript__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function GenericProfileActionScript__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71570: Boolean;
+  jfirst_N77570: Boolean;
   l_profileActionConditionInterface: Integer;
 begin
   Result := 0;
@@ -301,14 +301,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71570 := True;
+  jfirst_N77570 := True;
   while True do
   begin
-    if (not jfirst_N71570) then
+    if (not jfirst_N77570) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71570 := False;
+    jfirst_N77570 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -318,7 +318,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_profileActionConditionInterface, l_document));
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_profileActionConditionInterface, l_document));
     if (jexc <> 0) then
     begin
       Break;

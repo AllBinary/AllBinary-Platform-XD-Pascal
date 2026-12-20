@@ -92,19 +92,19 @@ end;
 function WaypointEventHandlerFactory__s_removeAll_0: Integer;
 var
   l_index: Integer;
-  jfirst_N67895: Boolean;
+  jfirst_N69113: Boolean;
 begin
   Result := 0;
   WaypointEventHandlerFactory__clinit();
   l_index := (jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1);
-  jfirst_N67895 := True;
+  jfirst_N69113 := True;
   while True do
   begin
-    if (not jfirst_N67895) then
+    if (not jfirst_N69113) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67895 := False;
+    jfirst_N69113 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

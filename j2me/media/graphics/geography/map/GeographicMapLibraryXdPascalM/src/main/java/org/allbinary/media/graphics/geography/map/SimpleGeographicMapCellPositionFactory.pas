@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII(this: Integer; p_geographicMapInterface: Integer; p_i_column: Integer; p_i_row: Integer; p_columns: Integer; p_rows: Integer; p_width: Integer; p_height: Integer): Integer;
+function SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int(this: Integer; p_geographicMapInterface: Integer; p_i_column: Integer; p_i_row: Integer; p_columns: Integer; p_rows: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_i_column: Integer;

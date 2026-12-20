@@ -77,7 +77,7 @@ begin
     Exit;
   end;
   User__initFields(this);
-  jm_getFormData_1__hU(this, jm_toHashMap_0(RequestParams__new_1(l_request)));
+  jm_getFormData_1__hU__xHashMap(this, jm_toHashMap_0(RequestParams__new_1(l_request)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -119,7 +119,7 @@ begin
     Exit;
   end;
   User__initFields(this);
-  jm_getFormData_1__hO(this, l_userHashMap);
+  jm_getFormData_1__hO__xHashMap(this, l_userHashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -148,7 +148,7 @@ begin
   end;
   Result := this;
 end;
-function User__m_getFormData_1__pO(this: Integer; p_userHashMap: Integer): Integer;
+function User__m_getFormData_1__pO__xHashMap(this: Integer; p_userHashMap: Integer): Integer;
 var
   l_userHashMap: Integer;
   l_stringUtil: Integer;
@@ -171,7 +171,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_passwordString := jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PASSWORD()));
+  l_passwordString := jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PASSWORD()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -185,26 +185,26 @@ begin
   end;
   if ((jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_userName(this)) <> 0) and (jm_isEmpty_1__hS(l_stringValidationUtil, l_passwordString) <> 0)) then
   begin
-    User__uset_userName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEUSERNAME())));
+    User__uset_userName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEUSERNAME())));
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    l_passwordString := jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEPASSWORD()));
+    l_passwordString := jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEPASSWORD()));
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
   end;
-  l_encryption := jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENCRYPTION(EntryData__s_getInstance_0())));
+  l_encryption := jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENCRYPTION(EntryData__s_getInstance_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_secret := jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECRET()));
+  l_secret := jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECRET()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -216,103 +216,103 @@ begin
     Result := 0;
     Exit;
   end;
-  User__uset_prefixName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PREFIXNAME())));
+  User__uset_prefixName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PREFIXNAME())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_firstName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FIRSTNAME())));
+  User__uset_firstName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FIRSTNAME())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_lastName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_LASTNAME())));
+  User__uset_lastName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_LASTNAME())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_middleName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MIDDLENAME())));
+  User__uset_middleName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MIDDLENAME())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_suffixName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SUFFIXNAME())));
+  User__uset_suffixName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SUFFIXNAME())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_company(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_COMPANY())));
+  User__uset_company(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_COMPANY())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_positionAtCompany(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_POSITIONATCOMPANY())));
+  User__uset_positionAtCompany(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_POSITIONATCOMPANY())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_mainEmail(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MAINEMAIL())));
+  User__uset_mainEmail(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MAINEMAIL())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_secondaryEmail(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECONDARYEMAIL())));
+  User__uset_secondaryEmail(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECONDARYEMAIL())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_homePhone(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_HOMEPHONE())));
+  User__uset_homePhone(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_HOMEPHONE())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_cellPhone(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_CELLPHONE())));
+  User__uset_cellPhone(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_CELLPHONE())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_workPhone(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_WORKPHONE())));
+  User__uset_workPhone(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_WORKPHONE())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_otherContact(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_OTHERCONTACT())));
+  User__uset_otherContact(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_OTHERCONTACT())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_electronicDevice(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_ELECTRONICDEVICE())));
+  User__uset_electronicDevice(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_ELECTRONICDEVICE())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_fax(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FAX())));
+  User__uset_fax(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FAX())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_role(this, UserRoleB__s_getRole_1__hO(jm_get_1__hS(l_userHashMap, jm_toString_0(UserRoleData__sget_NAME()))));
+  User__uset_role(this, UserRoleB__s_getRole_1__hO__xString(jm_get_1__hS(l_userHashMap, jm_toString_0(UserRoleData__sget_NAME()))));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  User__uset_permissions(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PERMISSIONS())));
+  User__uset_permissions(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PERMISSIONS())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -320,7 +320,7 @@ begin
   end;
   if ((jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_permissions(this)) = 0) and (jm_compareTo_1__hS(User__uget_permissions(this), jgetf_NAME(StoreFrontData__s_getInstance_0())) = 0)) then
   begin
-    User__uset_permissions(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))));
+    User__uset_permissions(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -331,7 +331,7 @@ begin
   begin
     User__uset_permissions(this, jr_str(jls_e885f2c56f959230));
   end;
-  User__uset_enable(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENABLE(EntryData__s_getInstance_0()))));
+  User__uset_enable(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENABLE(EntryData__s_getInstance_0()))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -343,6 +343,7 @@ function User__m_isValid_0(this: Integer): Integer;
 var
   l_valid: Integer;
   l_stringValidationUtil: Integer;
+  jreturn_N81163: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -375,7 +376,12 @@ begin
     begin
       l_valid := 0;
     end;
-    Result := l_valid;
+    jreturn_N81163 := l_valid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N81163;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -411,6 +417,7 @@ function User__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringValidationUtil: Integer;
   l_stringBuffer: Integer;
+  jreturn_N81951: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -460,7 +467,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N81951 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N81951;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -630,7 +642,7 @@ begin
   User__uset_fax(this, l_value);
   Result := 0;
 end;
-function User__m_setRole_1__pO(this: Integer; p_role: Integer): Integer;
+function User__m_setRole_1__pO__xUserRole(this: Integer; p_role: Integer): Integer;
 var
   l_role: Integer;
 begin
@@ -971,7 +983,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addAllList_1__hU(l_values, jm_toVector_1__hS(User__uget_password(this), User__uget_secret(this)));
+  jm_addAllList_1__hU__xBasicArrayList(l_values, jm_toVector_1__hS(User__uget_password(this), User__uget_secret(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1147,7 +1159,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putAll_1__hU(l_values, jm_toHashMap_1__hS(User__uget_password(this), User__uget_secret(this)));
+  jm_putAll_1__hU__xHashMap(l_values, jm_toHashMap_1__hS(User__uget_password(this), User__uget_secret(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1186,7 +1198,7 @@ begin
   Result := jm_toHashMap_1__hS(User__uget_password(this), User__uget_secret(this));
   Exit;
 end;
-function User__m_validateSession_1__pO(this: Integer; p_weblisketSession: Integer): Integer;
+function User__m_validateSession_1__pO__xWeblisketSessionInterface(this: Integer; p_weblisketSession: Integer): Integer;
 var
   l_weblisketSession: Integer;
 begin
@@ -1212,7 +1224,7 @@ begin
   end;
   Result := 0;
 end;
-function User__m_updateSession_1__pO(this: Integer; p_weblisketSession: Integer): Integer;
+function User__m_updateSession_1__pO__xWeblisketSessionInterface(this: Integer; p_weblisketSession: Integer): Integer;
 var
   l_weblisketSession: Integer;
 begin
@@ -1238,7 +1250,7 @@ begin
   Result := 0;
   Exit;
 end;
-function User__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function User__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -1253,7 +1265,7 @@ begin
   Result := User__uget_userConfigurationInterface(this);
   Exit;
 end;
-function User__m_setUserConfigurationInterface_1__pO(this: Integer; p_userConfigurationInterface: Integer): Integer;
+function User__m_setUserConfigurationInterface_1__pO__xUserConfigurationInterface(this: Integer; p_userConfigurationInterface: Integer): Integer;
 var
   l_userConfigurationInterface: Integer;
 begin

@@ -63,7 +63,7 @@ begin
     Exit;
   end;
   ImageJPanel__uset_bufferedImage(this, l_bufferedImage);
-  jm_setSize_2__hUU(this, jm_getWidth_1__hN(ImageJPanel__uget_bufferedImage(this), 0), jm_getHeight_1__hN(ImageJPanel__uget_bufferedImage(this), 0));
+  jm_setSize_2__hII(this, jm_getWidth_1__hN(ImageJPanel__uget_bufferedImage(this), 0), jm_getHeight_1__hN(ImageJPanel__uget_bufferedImage(this), 0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -86,7 +86,7 @@ begin
   end;
   Result := this;
 end;
-function ImageJPanel__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function ImageJPanel__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -100,7 +100,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_drawImage_6__hOIIUUN(l_graphics, ImageJPanel__uget_bufferedImage(this), 0, 0, jm_getWidth_1__hN(ImageJPanel__uget_bufferedImage(this), 0), jm_getHeight_1__hN(ImageJPanel__uget_bufferedImage(this), 0), 0);
+    jm_drawImage_6__hOIIIIN(l_graphics, ImageJPanel__uget_bufferedImage(this), 0, 0, jm_getWidth_1__hN(ImageJPanel__uget_bufferedImage(this), 0), jm_getHeight_1__hN(ImageJPanel__uget_bufferedImage(this), 0), 0);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -121,7 +121,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(this, l_layout);
+  jm_setLayout_1__hO__xGroupLayout(this, l_layout);
   if (jexc <> 0) then
   begin
     Result := 0;

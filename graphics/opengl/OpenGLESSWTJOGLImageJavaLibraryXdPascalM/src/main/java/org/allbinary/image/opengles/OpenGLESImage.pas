@@ -111,7 +111,7 @@ begin
     Exit;
   end;
   OpenGLESImage__initFields(this);
-  OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO(l_bitmapFactory, l_image));
+  OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO__xImage(l_bitmapFactory, l_image));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -150,16 +150,16 @@ end;
 function OpenGLESImage__m_getHeight_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := (jd((jf(jm_getHeight_0(OpenGLESImage__uget_openGLBitmap(this))) * jf(jgetf_scaleY2(OpenGLESImage__uget_openGLESImageProperties(this))))));
+  Result := jr_d2i((jd((jf(jl2d(jm_getHeight_0(OpenGLESImage__uget_openGLBitmap(this)))) * jf(jgetf_scaleY2(OpenGLESImage__uget_openGLESImageProperties(this)))))));
   Exit;
 end;
 function OpenGLESImage__m_getWidth_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := (jd((jf(jm_getWidth_0(OpenGLESImage__uget_openGLBitmap(this))) * jf(jgetf_scaleX2(OpenGLESImage__uget_openGLESImageProperties(this))))));
+  Result := jr_d2i((jd((jf(jl2d(jm_getWidth_0(OpenGLESImage__uget_openGLBitmap(this)))) * jf(jgetf_scaleX2(OpenGLESImage__uget_openGLESImageProperties(this)))))));
   Exit;
 end;
-function OpenGLESImage__m_set_1__pO(this: Integer; p_gl: Integer): Integer;
+function OpenGLESImage__m_set_1__pO__xGL(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin
@@ -173,7 +173,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESImage__m_initTexture_1__pO(this: Integer; p_gl: Integer): Integer;
+function OpenGLESImage__m_initTexture_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
   l_textures: Integer;
@@ -208,14 +208,14 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_glDeleteTextures_3__hIAI(l_gl, 1, l_textures, 0);
+      jm_glDeleteTextures_3__hIAI__xint_intA_int(l_gl, 1, l_textures, 0);
       if (jexc <> 0) then
       begin
         Result := 0;
         Exit;
       end;
     end;
-    jm_glGenTextures_3__hIAI(l_gl, 1, l_textures, 0);
+    jm_glGenTextures_3__hIAI__xint_intA_int(l_gl, 1, l_textures, 0);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -257,7 +257,7 @@ begin
   Result := 0;
   Exit;
 end;
-function OpenGLESImage__m_drawRegion_9__pOIDDDDIII(this: Integer; p_gl: Integer; p_viewHeight: Integer; p_x_src: Integer; p_y_src: Integer; p_width: Integer; p_height: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this: Integer; p_gl: Integer; p_viewHeight: Integer; p_x_src: Integer; p_y_src: Integer; p_width: Integer; p_height: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_gl: Integer;
   l_viewHeight: Integer;
@@ -281,7 +281,7 @@ begin
   l_z := p_z;
   Result := 0;
 end;
-function OpenGLESImage__m_draw_4__pOIII(this: Integer; p_gl: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int(this: Integer; p_gl: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_gl: Integer;
   l_x: Integer;

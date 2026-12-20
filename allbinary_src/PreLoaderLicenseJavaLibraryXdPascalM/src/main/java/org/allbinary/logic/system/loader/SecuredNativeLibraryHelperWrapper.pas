@@ -50,13 +50,13 @@ begin
   end;
   Result := this;
 end;
-function SecuredNativeLibraryHelperWrapper__m_unlock_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function SecuredNativeLibraryHelperWrapper__m_unlock_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
-  Result := jm_unlock_1__hS(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this), jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, jm_getName_0(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this))));
+  Result := jm_unlock_1__hS(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this), jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, jm_getName_0(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this))));
   Exit;
 end;
 

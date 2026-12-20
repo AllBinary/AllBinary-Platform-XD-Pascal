@@ -65,6 +65,7 @@ var
   l_domNodeInterface: Integer;
   l_document: Integer;
   l_documentString: Integer;
+  jreturn_N72999: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -76,7 +77,7 @@ begin
     begin
       Break;
     end;
-    l_categoryLoaderInterface := CategoryLoaderFactory__s_getInstance_1__hO(l_categoryFactoryInterface);
+    l_categoryLoaderInterface := CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface(l_categoryFactoryInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -86,7 +87,7 @@ begin
     begin
       Break;
     end;
-    l_storeThemeCategoryInterface := jm_getAll_1__hO(l_categoryLoaderInterface, l_rootStoreThemeCategoryInterface);
+    l_storeThemeCategoryInterface := jm_getAll_1__hO__xCategoryInterface(l_categoryLoaderInterface, l_rootStoreThemeCategoryInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -107,12 +108,12 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(l_domNodeInterface, l_document));
+    jm_appendChild_1__hU__xNode(l_document, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_documentString := XmlDocumentHelper__s_toString_1__hO(l_document);
+    l_documentString := XmlDocumentHelper__s_toString_1__hO__xDocument(l_document);
     if (jexc <> 0) then
     begin
       Break;
@@ -130,7 +131,12 @@ begin
     begin
       Break;
     end;
-    Result := l_isValid;
+    jreturn_N72999 := l_isValid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72999;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -159,6 +165,7 @@ end;
 function EditThemeValidationView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N73306: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -174,7 +181,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N73306 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73306;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -206,7 +218,7 @@ begin
   Result := 0;
   Exit;
 end;
-function EditThemeValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function EditThemeValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

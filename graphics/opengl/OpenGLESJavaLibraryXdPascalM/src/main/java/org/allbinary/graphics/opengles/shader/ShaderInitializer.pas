@@ -73,7 +73,7 @@ begin
   Result := ShaderInitializer__sget_instance();
   Exit;
 end;
-function ShaderInitializer__m_init_3__pOAA(this: Integer; p_gl: Integer; p_shader: Integer; p_attributeArray: Integer): Integer;
+function ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA(this: Integer; p_gl: Integer; p_shader: Integer; p_attributeArray: Integer): Integer;
 var
   l_gl: Integer;
   l_shader: Integer;

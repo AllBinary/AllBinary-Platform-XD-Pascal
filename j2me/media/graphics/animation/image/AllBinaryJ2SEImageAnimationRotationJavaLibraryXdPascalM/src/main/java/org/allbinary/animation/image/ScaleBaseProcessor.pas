@@ -66,7 +66,7 @@ begin
   Result := ScaleBaseProcessor__sget_instance();
   Exit;
 end;
-function ScaleBaseProcessor__m_update_8__pOAAIDDDD(this: Integer; p_originalImage: Integer; p_originalImageArray: Integer; p_imageToShowArray: Integer; p_index: Integer; p_scaleX: Integer; p_scaleY: Integer; p_maxScaleX: Integer; p_maxScaleY: Integer): Integer;
+function ScaleBaseProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(this: Integer; p_originalImage: Integer; p_originalImageArray: Integer; p_imageToShowArray: Integer; p_index: Integer; p_scaleX: Integer; p_scaleY: Integer; p_maxScaleX: Integer; p_maxScaleY: Integer): Integer;
 var
   l_originalImage: Integer;
   l_originalImageArray: Integer;

@@ -297,7 +297,7 @@ var
   l_inputToGameKeyMapping: Integer;
   l_touchButtonInput: Integer;
   l_index: Integer;
-  jfirst_N70818: Boolean;
+  jfirst_N71630: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -310,14 +310,14 @@ begin
   end;
   l_touchButtonInput := 0;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N70818 := True;
+  jfirst_N71630 := True;
   while True do
   begin
-    if (not jfirst_N70818) then
+    if (not jfirst_N71630) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N70818 := False;
+    jfirst_N71630 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

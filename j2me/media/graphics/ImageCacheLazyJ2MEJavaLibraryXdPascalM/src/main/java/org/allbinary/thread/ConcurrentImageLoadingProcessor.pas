@@ -75,7 +75,7 @@ begin
   end;
   Result := 0;
 end;
-// jclass ImageCacheRunnable extends BaseImageLoadingProcessor
+// jclass ImageCacheRunnable extends ABRunnable
 // jfield ImageCacheRunnable jouter imageCache
 // jouter ImageCacheRunnable ConcurrentImageLoadingProcessor
 var ImageCacheRunnable__sinit: Integer = 0;
@@ -88,7 +88,7 @@ begin
     Exit;
   end;
   ImageCacheRunnable__sinit := 1;
-  BaseImageLoadingProcessor__clinit();
+  ABRunnable__clinit();
   Result := 0;
 end;
 function ImageCacheRunnable__initFields(this: Integer): Integer;
@@ -96,30 +96,31 @@ begin
   Result := 0;
   Result := 0;
 end;
-function ConcurrentImageLoadingProcessor__init_1(this: Integer; p_imageCache: Integer): Integer;
+function ImageCacheRunnable__init_2(this: Integer; p_jouter: Integer; p_imageCache: Integer): Integer;
 var
   l_imageCache: Integer;
 begin
   Result := 0;
+  ImageCacheRunnable__uset_jouter(this, p_jouter);
   l_imageCache := p_imageCache;
-  BaseImageLoadingProcessor__init_0(this);
+  ABRunnable__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  ConcurrentImageLoadingProcessor__initFields(this);
-  ConcurrentImageLoadingProcessor__uset_imageCache(this, l_imageCache);
+  ImageCacheRunnable__initFields(this);
+  ImageCacheRunnable__uset_imageCache(this, l_imageCache);
   Result := 0;
 end;
-function ConcurrentImageLoadingProcessor__new_1(p_imageCache: Integer): Integer;
+function ImageCacheRunnable__new_2(p_jouter: Integer; p_imageCache: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  ConcurrentImageLoadingProcessor__clinit();
-  this := jnew(jcid_ConcurrentImageLoadingProcessor, jsize_ConcurrentImageLoadingProcessor);
-  ConcurrentImageLoadingProcessor__init_1(this, p_imageCache);
+  ImageCacheRunnable__clinit();
+  this := jnew(jcid_ImageCacheRunnable, jsize_ImageCacheRunnable);
+  ImageCacheRunnable__init_2(this, p_jouter, p_imageCache);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -127,7 +128,7 @@ begin
   end;
   Result := this;
 end;
-function ConcurrentImageLoadingProcessor__m_run_0(this: Integer): Integer;
+function ImageCacheRunnable__m_run_0(this: Integer): Integer;
 var
   l_logUtil: Integer;
   l_progressCanvas: Integer;
@@ -148,17 +149,17 @@ begin
     begin
       Break;
     end;
-    jm_waitForLoadNow_0(ConcurrentImageLoadingProcessor__uget_imageCache(this));
+    jm_waitForLoadNow_0(ImageCacheRunnable__uget_imageCache(this));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_loadImages_0(ConcurrentImageLoadingProcessor__uget_imageCache(this));
+    jm_loadImages_0(ImageCacheRunnable__uget_imageCache(this));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_loadRemainingAnimations_0(ConcurrentImageLoadingProcessor__uget_imageCache(this));
+    jm_loadRemainingAnimations_0(ImageCacheRunnable__uget_imageCache(this));
     if (jexc <> 0) then
     begin
       Break;

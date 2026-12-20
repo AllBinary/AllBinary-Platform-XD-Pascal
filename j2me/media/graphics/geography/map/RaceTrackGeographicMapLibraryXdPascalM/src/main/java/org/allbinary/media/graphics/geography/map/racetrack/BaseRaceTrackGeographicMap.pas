@@ -134,7 +134,7 @@ begin
   Result := BaseRaceTrackGeographicMap__uget_raceTrackInfo(this);
   Exit;
 end;
-function BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(this: Integer; p_aRaceTrackInfo: Integer): Integer;
+function BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo(this: Integer; p_aRaceTrackInfo: Integer): Integer;
 var
   l_aRaceTrackInfo: Integer;
 begin
@@ -143,7 +143,7 @@ begin
   BaseRaceTrackGeographicMap__uset_raceTrackInfo(this, l_aRaceTrackInfo);
   Result := 0;
 end;
-function BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO(this: Integer; p_miniBasicGeographicMap: Integer): Integer;
+function BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap(this: Integer; p_miniBasicGeographicMap: Integer): Integer;
 var
   l_miniBasicGeographicMap: Integer;
 begin
@@ -164,7 +164,7 @@ begin
   Result := BaseRaceTrackGeographicMap__uget_raceTrackData(this);
   Exit;
 end;
-function BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO(this: Integer; p_raceTrackData: Integer): Integer;
+function BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData(this: Integer; p_raceTrackData: Integer): Integer;
 var
   l_raceTrackData: Integer;
 begin
@@ -211,7 +211,7 @@ begin
   Result := BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(this, l_cellTypeId);
   Exit;
 end;
-function BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO(this: Integer; p_cellPosition: Integer): Integer;
+function BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(this: Integer; p_cellPosition: Integer): Integer;
 var
   l_cellPosition: Integer;
 begin

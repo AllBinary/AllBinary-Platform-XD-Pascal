@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function ShippingMethodsView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ShippingMethodsView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_shippingMethodsNode: Integer;
@@ -78,7 +78,7 @@ var
   l_shippingVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73750: Boolean;
+  jfirst_N74878: Boolean;
   l_shippingMethodNode: Integer;
   l_shipping: Integer;
   l_shippingView: Integer;
@@ -87,6 +87,7 @@ var
   l_taxRate: Integer;
   l_tax: Integer;
   l_total: Integer;
+  jreturn_N76181: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -129,14 +130,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N73750 := True;
+    jfirst_N74878 := True;
     while True do
     begin
-      if (not jfirst_N73750) then
+      if (not jfirst_N74878) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N73750 := False;
+      jfirst_N74878 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -152,12 +153,12 @@ begin
         Break;
       end;
       l_shippingView := l_shipping;
-      jm_appendChild_1__hU(l_shippingMethodNode, jm_toXmlNode_1__hO(l_shippingView, l_document));
+      jm_appendChild_1__hU__xNode(l_shippingMethodNode, jm_toXmlNode_1__hO__xDocument(l_shippingView, l_document));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_shippingCost := jm_getCost_1__hO(l_shipping, l_order);
+      l_shippingCost := jm_getCost_1__hO__xOrderInterface(l_shipping, l_order);
       if (jexc <> 0) then
       begin
         Break;
@@ -167,7 +168,7 @@ begin
       begin
         Break;
       end;
-      l_taxRate := jm_getTaxRate_2__hOO(jm_getInstance_2__hUO(TaxFactory__s_getInstance_0(), ShippingMethodsView__uget_abeClientInformation(this), ShippingMethodsView__uget_storeFrontInterface(this)), l_streetAddress, ShippingMethodsView__uget_storeFrontInterface(this));
+      l_taxRate := jm_getTaxRate_2__hOO__xStreetAddress_StoreFrontInterface(jm_getInstance_2__hUO(TaxFactory__s_getInstance_0(), ShippingMethodsView__uget_abeClientInformation(this), ShippingMethodsView__uget_storeFrontInterface(this)), l_streetAddress, ShippingMethodsView__uget_storeFrontInterface(this));
       if (jexc <> 0) then
       begin
         Break;
@@ -197,7 +198,7 @@ begin
       begin
         Break;
       end;
-      jm_multiply_1__hO(l_tax, l_taxRate);
+      jm_multiply_1__hO__xFloat(l_tax, l_taxRate);
       if (jexc <> 0) then
       begin
         Break;
@@ -207,37 +208,37 @@ begin
       begin
         Break;
       end;
-      jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_SHIPPINGCOST(), jm_toString_0(l_shippingCost)));
+      jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_SHIPPINGCOST(), jm_toString_0(l_shippingCost)));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_TAXRATE(), jm_toString_0(l_taxRate)));
+      jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_TAXRATE(), jm_toString_0(l_taxRate)));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_SUBTOTAL(), jm_toString_0(l_subTotal)));
+      jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_SUBTOTAL(), jm_toString_0(l_subTotal)));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOUS(l_document, ShippingMethodsData__sget_TAX(), jm_toString_0(l_tax)));
+      jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOUS(l_document, ShippingMethodsData__sget_TAX(), jm_toString_0(l_tax)));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_TOTAL(), jm_toString_0(l_total)));
+      jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_TOTAL(), jm_toString_0(l_total)));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getName_0(jm_getDefault_0(ShippingMethodsView__uget_shippingMethods(this)))));
+      jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getName_0(jm_getDefault_0(ShippingMethodsView__uget_shippingMethods(this)))));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_appendChild_1__hO(l_shippingMethodsNode, l_shippingMethodNode);
+      jm_appendChild_1__hO__xNode(l_shippingMethodsNode, l_shippingMethodNode);
       if (jexc <> 0) then
       begin
         Break;
@@ -247,7 +248,12 @@ begin
     begin
       Break;
     end;
-    Result := l_shippingMethodsNode;
+    jreturn_N76181 := l_shippingMethodsNode;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76181;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -280,7 +286,7 @@ end;
 function ShippingMethodsView__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, this);
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -290,6 +296,7 @@ begin
 end;
 function ShippingMethodsView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N76503: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -301,7 +308,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N76503 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76503;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

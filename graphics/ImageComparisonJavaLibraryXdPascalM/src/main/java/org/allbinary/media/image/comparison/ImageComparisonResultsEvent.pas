@@ -34,7 +34,7 @@ begin
     Exit;
   end;
   ImageComparisonResultsEvent__initFields(this);
-  jm_setImageComparisonResult_1__hO(this, l_imageComparisonInfo);
+  jm_setImageComparisonResult_1__hO__xImageComparisonResult(this, l_imageComparisonInfo);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -63,7 +63,7 @@ begin
   Result := ImageComparisonResultsEvent__uget_imageComparisonResult(this);
   Exit;
 end;
-function ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO(this: Integer; p_imageComparisonResult: Integer): Integer;
+function ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO__xImageComparisonResult(this: Integer; p_imageComparisonResult: Integer): Integer;
 var
   l_imageComparisonResult: Integer;
 begin

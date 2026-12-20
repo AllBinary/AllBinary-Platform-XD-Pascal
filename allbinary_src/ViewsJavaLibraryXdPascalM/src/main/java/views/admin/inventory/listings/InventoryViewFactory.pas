@@ -49,6 +49,7 @@ function InventoryViewFactory__s_getInstance_1__pO(p_searchRequest: Integer): In
 var
   l_searchRequest: Integer;
   l_logUtil: Integer;
+  jreturn_N69675: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -63,7 +64,12 @@ begin
   end;
   while True do
   begin
-    Result := InventorySearch__new_1(l_searchRequest);
+    jreturn_N69675 := InventorySearch__new_1(l_searchRequest);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69675;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

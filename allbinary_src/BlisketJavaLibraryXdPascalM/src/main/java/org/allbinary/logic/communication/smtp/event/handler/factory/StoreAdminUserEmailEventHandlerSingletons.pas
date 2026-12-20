@@ -95,7 +95,7 @@ begin
   end;
   Result := this;
 end;
-function StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO(this: Integer; p_userEmailEventNameData: Integer; p_abeClientInformation: Integer; p_storeFrontInterface: Integer): Integer;
+function StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xUserEmailEventNameData_AbeClientInformationInterface_StoreFrontInterface(this: Integer; p_userEmailEventNameData: Integer; p_abeClientInformation: Integer; p_storeFrontInterface: Integer): Integer;
 var
   l_userEmailEventNameData: Integer;
   l_abeClientInformation: Integer;
@@ -117,7 +117,7 @@ begin
       Exit;
     end;
   end;
-  l_userEmailEventHandler := jm_get_1__hO(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData);
+  l_userEmailEventHandler := jm_get_1__hO__xUserEmailEventNameData(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -134,19 +134,19 @@ begin
         Exit;
       end;
     end;
-    l_userVector := jm_getStoreManagers_1__hO(UserEntityFactory__s_getInstance_0(), l_storeFrontInterface);
+    l_userVector := jm_getStoreManagers_1__hO__xStoreFrontInterface(UserEntityFactory__s_getInstance_0(), l_storeFrontInterface);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    l_newUserEmailEventHandler := jm_getEventHandler_3__hOOO(EmailEventHandlerUtil__s_getInstance_0(), l_abeClientInformation, l_userEmailEventNameData, l_userVector);
+    l_newUserEmailEventHandler := jm_getEventHandler_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList(EmailEventHandlerUtil__s_getInstance_0(), l_abeClientInformation, l_userEmailEventNameData, l_userVector);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_put_2__hOO(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData, l_newUserEmailEventHandler);
+    jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData, l_newUserEmailEventHandler);
     if (jexc <> 0) then
     begin
       Result := 0;

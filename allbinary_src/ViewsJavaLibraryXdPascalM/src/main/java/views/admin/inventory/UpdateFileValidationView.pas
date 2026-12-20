@@ -73,15 +73,21 @@ end;
 function UpdateFileValidationView__m_isValid_0(this: Integer): Integer;
 var
   l_command: Integer;
+  jreturn_N79190: Integer;
+  jreturn_N79390: Integer;
   l_storeFrontInterface: Integer;
   l_stringBuffer: Integer;
   l_fullCategory: Integer;
   l_categoryFile: Integer;
+  jreturn_N79894: Integer;
   l_inventoryEntity: Integer;
+  jreturn_N80022: Integer;
   l_anyType: Integer;
   l_fileItem: Integer;
   l_size: Integer;
   l_fileName: Integer;
+  jreturn_N80372: Integer;
+  jreturn_N80398: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -102,7 +108,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N79190 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N79190;
       Exit;
     end;
     if (jm_isValid_0(BasicItemValidation__new_1(UpdateFileValidationView__uget_itemInterface(this))) = 0) then
@@ -115,7 +126,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N79390 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N79390;
       Exit;
     end;
     l_storeFrontInterface := StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this)));
@@ -163,7 +179,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N79894 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N79894;
       Exit;
     end;
     l_inventoryEntity := jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0());
@@ -173,7 +194,12 @@ begin
     end;
     if (jm_getItem_1__hS(l_inventoryEntity, jm_getId_0(UpdateFileValidationView__uget_itemInterface(this))) = 0) then
     begin
-      Result := 0;
+      jreturn_N80022 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N80022;
       Exit;
     end;
     l_anyType := jm_get_1__hS(jm_getRequestHashMap_0(this), jgetf_IMAGE(UpdateFileValidationView__uget_basicItemData(this)));
@@ -181,7 +207,7 @@ begin
     begin
       Break;
     end;
-    if (jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_anyType) <> 0) then
+    if (jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_anyType) <> 0) then
     begin
       l_fileItem := l_anyType;
       l_size := jm_getSize_0(l_fileItem);
@@ -194,18 +220,28 @@ begin
       begin
         Break;
       end;
-      HttpFileUploadUtil__s_log_1__hO(l_fileItem);
+      HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem);
       if (jexc <> 0) then
       begin
         Break;
       end;
       if (jm_isValid_2__hSL(this, l_fileName, l_size) = 0) then
       begin
-        Result := 0;
+        jreturn_N80372 := 0;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N80372;
         Exit;
       end;
     end;
-    Result := 1;
+    jreturn_N80398 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N80398;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -237,7 +273,7 @@ begin
   Result := 0;
   Exit;
 end;
-function UpdateFileValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function UpdateFileValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -277,7 +313,7 @@ begin
     Result := jgetf_SPACE(CommonSeps__s_getInstance_0());
     Exit;
   end;
-  jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(BasicItemValidation__new_1(UpdateFileValidationView__uget_itemInterface(this))));
+  jm_append_1__hU__xString(l_stringBuffer, jm_validationInfo_0(BasicItemValidation__new_1(UpdateFileValidationView__uget_itemInterface(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -341,7 +377,7 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_anyType) <> 0) then
+  if (jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_anyType) <> 0) then
   begin
     l_fileItem := l_anyType;
     l_size := jm_getSize_0(l_fileItem);
@@ -362,7 +398,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_validationInfo_4__hOSSL(this, l_stringBuffer, l_fileName, l_fileItemFieldName, l_size);
+    jm_validationInfo_4__hOSSL__xStringMaker_String_String_long(this, l_stringBuffer, l_fileName, l_fileItemFieldName, l_size);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -452,7 +488,7 @@ begin
   Result := 1;
   Exit;
 end;
-function UpdateFileValidationView__m_validationInfo_4__pOSSL(this: Integer; p_stringBuffer: Integer; p_fileName: Integer; p_fileItemFieldName: Integer; p_size: Integer): Integer;
+function UpdateFileValidationView__m_validationInfo_4__pOSSL__xStringMaker_String_String_long(this: Integer; p_stringBuffer: Integer; p_fileName: Integer; p_fileItemFieldName: Integer; p_size: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_fileName: Integer;

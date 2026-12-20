@@ -82,7 +82,7 @@ begin
   end;
   Result := this;
 end;
-function BasicProfileActionScriptProcessorNode__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function BasicProfileActionScriptProcessorNode__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;

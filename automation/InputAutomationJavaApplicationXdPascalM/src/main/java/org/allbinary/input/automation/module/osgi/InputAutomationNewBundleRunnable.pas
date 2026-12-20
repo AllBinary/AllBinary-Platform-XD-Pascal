@@ -128,7 +128,7 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationNewBundleRunnable__m_setThread_1__pO(this: Integer; p_thread: Integer): Integer;
+function InputAutomationNewBundleRunnable__m_setThread_1__pO__xThread(this: Integer; p_thread: Integer): Integer;
 var
   l_thread: Integer;
 begin
@@ -157,7 +157,7 @@ var
   l_size: Integer;
   l_bundle: Integer;
   l_index: Integer;
-  jfirst_N73647: Boolean;
+  jfirst_N75898: Boolean;
 begin
   Result := 0;
   jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str(jls_c2b17852c3466535));
@@ -180,19 +180,19 @@ begin
   end;
   l_bundle := 0;
   l_index := 0;
-  jfirst_N73647 := True;
+  jfirst_N75898 := True;
   while True do
   begin
-    if (not jfirst_N73647) then
+    if (not jfirst_N75898) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73647 := False;
+    jfirst_N75898 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
-    l_bundle := jm_install_1__hO(this, jm_get_1__hI(l_list, l_index));
+    l_bundle := jm_install_1__hO__xURL(this, jm_get_1__hI(l_list, l_index));
     if (jexc <> 0) then
     begin
       Break;
@@ -220,7 +220,7 @@ var
   l_size: Integer;
   l_file: Integer;
   l_index: Integer;
-  jfirst_N74175: Boolean;
+  jfirst_N76426: Boolean;
   l_fileInputStream: Integer;
   l_jarInputStream: Integer;
   l_manifest: Integer;
@@ -259,14 +259,14 @@ begin
   end;
   l_file := 0;
   l_index := 0;
-  jfirst_N74175 := True;
+  jfirst_N76426 := True;
   while True do
   begin
-    if (not jfirst_N74175) then
+    if (not jfirst_N76426) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74175 := False;
+    jfirst_N76426 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -305,7 +305,7 @@ begin
         end;
         if (l_symbolicName <> 0) then
         begin
-          jm_put_2__hSO(l_hashMap, l_symbolicName, URL__new_1(jr_concat(InputAutomationNewBundleRunnable__sget_FILE(), jm_getAbsolutePath_0(l_file))));
+          jm_put_2__hSO__xString_URL(l_hashMap, l_symbolicName, URL__new_1(jr_concat(InputAutomationNewBundleRunnable__sget_FILE(), jm_getAbsolutePath_0(l_file))));
           if (jexc <> 0) then
           begin
             Break;
@@ -376,7 +376,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_search_2__hOU(SubDirectory__s_getInstance_0(), l_jarFileFilter, FileWrapperUtil__s_wrapFile_1__hO(l_file));
+  Result := jm_search_2__hOU__xFileFilter_AbFile(SubDirectory__s_getInstance_0(), l_jarFileFilter, FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file));
   Exit;
 end;
 function InputAutomationNewBundleRunnable__m_getInstalledJarSymbolicNameBasicArrayList_0(this: Integer): Integer;
@@ -385,7 +385,7 @@ var
   l_bundleContext: Integer;
   l_bundleArray: Integer;
   l_index: Integer;
-  jfirst_N75623: Boolean;
+  jfirst_N77874: Boolean;
   l_bundle: Integer;
 begin
   Result := 0;
@@ -422,14 +422,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N75623 := True;
+    jfirst_N77874 := True;
     while True do
     begin
-      if (not jfirst_N75623) then
+      if (not jfirst_N77874) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N75623 := False;
+      jfirst_N77874 := False;
       if (not (l_index < jr_alen(l_bundleArray))) then
       begin
         Break;
@@ -461,7 +461,7 @@ var
   l_size: Integer;
   l_nextSymbolicName: Integer;
   l_index: Integer;
-  jfirst_N76035: Boolean;
+  jfirst_N78286: Boolean;
 begin
   Result := 0;
   l_symbolicName := p_symbolicName;
@@ -485,14 +485,14 @@ begin
   end;
   l_nextSymbolicName := 0;
   l_index := 0;
-  jfirst_N76035 := True;
+  jfirst_N78286 := True;
   while True do
   begin
-    if (not jfirst_N76035) then
+    if (not jfirst_N78286) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76035 := False;
+    jfirst_N78286 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -524,7 +524,7 @@ var
   l_symbolicNameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N76608: Boolean;
+  jfirst_N78859: Boolean;
   l_symbolicName: Integer;
 begin
   Result := 0;
@@ -566,14 +566,14 @@ begin
   end;
   l_size := jr_alen(l_symbolicNameArray);
   l_index := 0;
-  jfirst_N76608 := True;
+  jfirst_N78859 := True;
   while True do
   begin
-    if (not jfirst_N76608) then
+    if (not jfirst_N78859) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76608 := False;
+    jfirst_N78859 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -585,7 +585,7 @@ begin
     end;
     if (jm_isInstalled_1__hS(this, l_symbolicName) = 0) then
     begin
-      jm_add_1__hU(l_vector, jm_get_1__hS(l_hashMap, l_symbolicName));
+      jm_add_1__hU__xObject(l_vector, jm_get_1__hS(l_hashMap, l_symbolicName));
       if (jexc <> 0) then
       begin
         Break;
@@ -600,7 +600,7 @@ begin
   Result := l_vector;
   Exit;
 end;
-function InputAutomationNewBundleRunnable__m_install_1__pO(this: Integer; p_url: Integer): Integer;
+function InputAutomationNewBundleRunnable__m_install_1__pO__xURL(this: Integer; p_url: Integer): Integer;
 var
   l_url: Integer;
   l_bundleContext: Integer;

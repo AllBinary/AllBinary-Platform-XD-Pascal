@@ -28,7 +28,7 @@ var
   l_orderHistoryInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71042: Boolean;
+  jfirst_N71689: Boolean;
 begin
   Result := 0;
   l_storeFrontInterface := p_storeFrontInterface;
@@ -69,7 +69,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_orderHistoryInterfaceVector := jm_getStoreOrders_1__hO(l_orderHistoryEntityInterface, l_storeFrontInterface);
+  l_orderHistoryInterfaceVector := jm_getStoreOrders_1__hO__xStoreFrontInterface(l_orderHistoryEntityInterface, l_storeFrontInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -84,14 +84,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71042 := True;
+  jfirst_N71689 := True;
   while True do
   begin
-    if (not jfirst_N71042) then
+    if (not jfirst_N71689) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71042 := False;
+    jfirst_N71689 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -102,22 +102,22 @@ begin
       Break;
     end;
     l_numberOfOrders := (l_numberOfOrders + 1);
-    jm_add_1__hU(StoreFrontOrdersHistoryStatistics__uget_subTotalMoney(this), jm_getSubTotal_0(l_orderHistoryInterface));
+    jm_add_1__hU__xMoney(StoreFrontOrdersHistoryStatistics__uget_subTotalMoney(this), jm_getSubTotal_0(l_orderHistoryInterface));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hU(StoreFrontOrdersHistoryStatistics__uget_shippingCostMoney(this), jm_getShippingCost_0(l_orderHistoryInterface));
+    jm_add_1__hU__xMoney(StoreFrontOrdersHistoryStatistics__uget_shippingCostMoney(this), jm_getShippingCost_0(l_orderHistoryInterface));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hU(StoreFrontOrdersHistoryStatistics__uget_taxesMoney(this), jm_getTaxes_0(l_orderHistoryInterface));
+    jm_add_1__hU__xMoney(StoreFrontOrdersHistoryStatistics__uget_taxesMoney(this), jm_getTaxes_0(l_orderHistoryInterface));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hU(StoreFrontOrdersHistoryStatistics__uget_totalMoney(this), jm_getTotal_0(l_orderHistoryInterface));
+    jm_add_1__hU__xMoney(StoreFrontOrdersHistoryStatistics__uget_totalMoney(this), jm_getTotal_0(l_orderHistoryInterface));
     if (jexc <> 0) then
     begin
       Break;

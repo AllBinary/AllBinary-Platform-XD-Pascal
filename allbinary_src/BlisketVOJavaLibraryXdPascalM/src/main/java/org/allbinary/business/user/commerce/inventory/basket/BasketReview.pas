@@ -58,13 +58,13 @@ begin
   Result := 1;
   Exit;
 end;
-function BasketReview__m_addItem_1__pO(this: Integer; p_item: Integer): Integer;
+function BasketReview__m_addItem_1__pO__xItem(this: Integer; p_item: Integer): Integer;
 var
   l_item: Integer;
 begin
   Result := 0;
   l_item := p_item;
-  jm_add_1__hO(BasketReview__uget_items(this), l_item);
+  jm_add_1__hO__xItem(BasketReview__uget_items(this), l_item);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -84,7 +84,7 @@ var
   l_itemArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72493: Boolean;
+  jfirst_N74619: Boolean;
   l_item: Integer;
 begin
   Result := 0;
@@ -97,14 +97,14 @@ begin
   end;
   l_size := jr_alen(l_itemArray);
   l_index := 0;
-  jfirst_N72493 := True;
+  jfirst_N74619 := True;
   while True do
   begin
-    if (not jfirst_N72493) then
+    if (not jfirst_N74619) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72493 := False;
+    jfirst_N74619 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -116,7 +116,7 @@ begin
     end;
     if (jm_compareTo_1__hS(jm_getId_0(l_item), l_id) = 0) then
     begin
-      jm_remove_1__hO(BasketReview__uget_items(this), l_item);
+      jm_remove_1__hO__xItem(BasketReview__uget_items(this), l_item);
       if (jexc <> 0) then
       begin
         Break;
@@ -137,7 +137,7 @@ var
   l_itemArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72864: Boolean;
+  jfirst_N74990: Boolean;
   l_item: Integer;
 begin
   Result := 0;
@@ -151,14 +151,14 @@ begin
   end;
   l_size := jr_alen(l_itemArray);
   l_index := 0;
-  jfirst_N72864 := True;
+  jfirst_N74990 := True;
   while True do
   begin
-    if (not jfirst_N72864) then
+    if (not jfirst_N74990) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72864 := False;
+    jfirst_N74990 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -190,7 +190,7 @@ var
   l_itemArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73276: Boolean;
+  jfirst_N75402: Boolean;
   l_item: Integer;
 begin
   Result := 0;
@@ -203,14 +203,14 @@ begin
   end;
   l_size := jr_alen(l_itemArray);
   l_index := 0;
-  jfirst_N73276 := True;
+  jfirst_N75402 := True;
   while True do
   begin
-    if (not jfirst_N73276) then
+    if (not jfirst_N75402) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73276 := False;
+    jfirst_N75402 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -246,7 +246,7 @@ var
   l_itemArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73741: Boolean;
+  jfirst_N75867: Boolean;
   l_item: Integer;
 begin
   Result := 0;
@@ -264,14 +264,14 @@ begin
   end;
   l_size := jr_alen(l_itemArray);
   l_index := 0;
-  jfirst_N73741 := True;
+  jfirst_N75867 := True;
   while True do
   begin
-    if (not jfirst_N73741) then
+    if (not jfirst_N75867) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73741 := False;
+    jfirst_N75867 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -301,7 +301,7 @@ var
   l_itemArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N74071: Boolean;
+  jfirst_N76197: Boolean;
   l_item: Integer;
 begin
   Result := 0;
@@ -314,14 +314,14 @@ begin
   end;
   l_size := jr_alen(l_itemArray);
   l_index := 0;
-  jfirst_N74071 := True;
+  jfirst_N76197 := True;
   while True do
   begin
-    if (not jfirst_N74071) then
+    if (not jfirst_N76197) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74071 := False;
+    jfirst_N76197 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -345,14 +345,14 @@ begin
   Result := Integer__new_1(0);
   Exit;
 end;
-function BasketReview__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function BasketReview__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
   l_itemArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N74533: Boolean;
+  jfirst_N76659: Boolean;
   l_item: Integer;
 begin
   Result := 0;
@@ -371,14 +371,14 @@ begin
   end;
   l_size := jr_alen(l_itemArray);
   l_index := 0;
-  jfirst_N74533 := True;
+  jfirst_N76659 := True;
   while True do
   begin
-    if (not jfirst_N74533) then
+    if (not jfirst_N76659) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74533 := False;
+    jfirst_N76659 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -388,7 +388,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(ItemView__new_2(l_item, BasicArrayListD__new_0()), l_document));
+    jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(ItemView__new_2(l_item, BasicArrayListD__new_0()), l_document));
     if (jexc <> 0) then
     begin
       Break;

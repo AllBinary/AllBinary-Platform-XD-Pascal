@@ -107,6 +107,7 @@ function ShippingHelper__m_setShippingType_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_order: Integer;
+  jreturn_N72120: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -132,7 +133,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N72120 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72120;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

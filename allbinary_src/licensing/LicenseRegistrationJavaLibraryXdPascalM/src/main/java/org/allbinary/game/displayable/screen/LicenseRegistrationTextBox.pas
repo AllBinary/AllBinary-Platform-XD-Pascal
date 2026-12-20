@@ -101,7 +101,7 @@ begin
   end;
   Result := this;
 end;
-function LicenseRegistrationTextBox__m_initCommands_1__pO(this: Integer; p_cmdListener: Integer): Integer;
+function LicenseRegistrationTextBox__m_initCommands_1__pO__xCommandListener(this: Integer; p_cmdListener: Integer): Integer;
 var
   l_cmdListener: Integer;
 begin
@@ -125,13 +125,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addCommand_1__hO(this, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this));
+  jm_addCommand_1__hO__xCommand(this, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setCommandListener_1__hO(this, l_cmdListener);
+  jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -246,19 +246,19 @@ begin
   end;
   Result := 0;
 end;
-function LicenseRegistrationTextBox__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function LicenseRegistrationTextBox__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
   Result := 0;
   l_graphics := p_graphics;
-  CustomTextBox__m_paint_1__hO(this, l_graphics);
+  CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_paint_1__hO(LicenseRegistrationTextBox__uget_paintable(this), l_graphics);
+  jm_paint_1__hO__xGraphics(LicenseRegistrationTextBox__uget_paintable(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

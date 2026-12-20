@@ -239,6 +239,7 @@ var
   l_backupFilePath: Integer;
   l_backupFile: Integer;
   l_outputStream: Integer;
+  jreturn_N78437: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -260,14 +261,14 @@ begin
     begin
       Break;
     end;
-    l_backupFile := AbFile__s_createAbFile_1__hO(l_backupFilePath);
+    l_backupFile := AbFile__s_createAbFile_1__hO__xAbPath(l_backupFilePath);
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (jm_exists_0(l_backupFile) <> 0) then
     begin
-      jm_backupFile_3__hOSS(this, l_backupFilePath, l_backupPath, l_tableName);
+      jm_backupFile_3__hOSS__xAbPath_String_String(this, l_backupFilePath, l_backupPath, l_tableName);
       if (jexc <> 0) then
       begin
         Break;
@@ -288,7 +289,12 @@ begin
     begin
       Break;
     end;
-    Result := l_outputStream;
+    jreturn_N78437 := l_outputStream;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78437;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -314,7 +320,7 @@ begin
   end;
   Result := 0;
 end;
-function AbSqlTableUtil__m_backupFile_3__pOSS(this: Integer; p_path: Integer; p_backupPath: Integer; p_tableName: Integer): Integer;
+function AbSqlTableUtil__m_backupFile_3__pOSS__xAbPath_String_String(this: Integer; p_path: Integer; p_backupPath: Integer; p_tableName: Integer): Integer;
 var
   l_path: Integer;
   l_backupPath: Integer;
@@ -326,6 +332,7 @@ var
   l_fileName: Integer;
   l_backupAbPath: Integer;
   l_backupFileBak: Integer;
+  jreturn_N79550: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -408,7 +415,7 @@ begin
         Break;
       end;
     end;
-    Directory__s_create_1__hO(l_backupAbPath);
+    Directory__s_create_1__hO__xAbPath(l_backupAbPath);
     if (jexc <> 0) then
     begin
       Break;
@@ -423,12 +430,17 @@ begin
     begin
       Break;
     end;
-    jm_copy_2__hOO(FileUtil__s_getInstance_0(), l_path, l_backupAbPath);
+    jm_copy_2__hOO__xAbPath_AbPath(FileUtil__s_getInstance_0(), l_path, l_backupAbPath);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N79550 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79550;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -520,7 +532,7 @@ begin
   Result := jm_toString_0(l_stringBuffer);
   Exit;
 end;
-function AbSqlTableUtil__m_backupTable_1__pO(this: Integer; p_abSqlTable: Integer): Integer;
+function AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable(this: Integer; p_abSqlTable: Integer): Integer;
 var
   l_abSqlTable: Integer;
   l_tableName: Integer;
@@ -534,9 +546,10 @@ var
   l_stringBuffer: Integer;
   l_outputStream: Integer;
   l_i: Integer;
-  jfirst_N78376: Boolean;
+  jfirst_N81251: Boolean;
   l_value: Integer;
   l_sqlStatementLine: Integer;
+  jreturn_N81820: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -556,7 +569,7 @@ begin
     begin
       Break;
     end;
-    if (Directory__s_create_1__hO(AbPath__new_1(l_path)) = 0) then
+    if (Directory__s_create_1__hO__xAbPath(AbPath__new_1(l_path)) = 0) then
     begin
       if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
       begin
@@ -610,14 +623,14 @@ begin
         Break;
       end;
       l_i := 1;
-      jfirst_N78376 := True;
+      jfirst_N81251 := True;
       while True do
       begin
-        if (not jfirst_N78376) then
+        if (not jfirst_N81251) then
         begin
           l_i := (l_i + 1);
         end;
-        jfirst_N78376 := False;
+        jfirst_N81251 := False;
         if (not (l_i < l_colNum)) then
         begin
           Break;
@@ -627,7 +640,7 @@ begin
         begin
           Break;
         end;
-        jm_append_1(l_stringBuffer, jr_strOf(jm_convertNewLines_1__hS(this, l_value)));
+        jm_append_1__hO(l_stringBuffer, jm_convertNewLines_1__hS(this, l_value));
         if (jexc <> 0) then
         begin
           Break;
@@ -642,7 +655,7 @@ begin
       begin
         Break;
       end;
-      jm_append_1__hU(l_stringBuffer, jm_getString_1__hI(l_rset, l_colNum));
+      jm_append_1__hS(l_stringBuffer, jm_getString_1__hI(l_rset, l_colNum));
       if (jexc <> 0) then
       begin
         Break;
@@ -665,7 +678,7 @@ begin
           Break;
         end;
       end;
-      jm_write_1__hU(l_outputStream, jm_getBytes_0(l_sqlStatementLine));
+      jm_write_1__hU__xbyteA(l_outputStream, jm_getBytes_0(l_sqlStatementLine));
       if (jexc <> 0) then
       begin
         Break;
@@ -675,12 +688,17 @@ begin
     begin
       Break;
     end;
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_outputStream);
+    jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_outputStream);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jr_concat(jr_concat(AbSqlTableUtil__uget_TABLE_LABEL(this), l_tableName), AbSqlTableUtil__uget_BACKUP_SUCCESS(this));
+    jreturn_N81820 := jr_concat(jr_concat(AbSqlTableUtil__uget_TABLE_LABEL(this), l_tableName), AbSqlTableUtil__uget_BACKUP_SUCCESS(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N81820;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -706,7 +724,7 @@ begin
   end;
   Result := 0;
 end;
-function AbSqlTableUtil__m_restoreTable_2__pOO(this: Integer; p_abSqlTable: Integer; p_portion: Integer): Integer;
+function AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion(this: Integer; p_abSqlTable: Integer; p_portion: Integer): Integer;
 var
   l_abSqlTable: Integer;
   l_portion: Integer;
@@ -721,6 +739,7 @@ var
   l_end: Integer;
   l_stringBuffer: Integer;
   l_line: Integer;
+  jreturn_N83622: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -746,7 +765,7 @@ begin
     end;
     if (l_current = 0) then
     begin
-      if (Directory__s_create_1__hO(AbPath__new_1(l_path)) <> 0) then
+      if (Directory__s_create_1__hO__xAbPath(AbPath__new_1(l_path)) <> 0) then
       begin
         if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
         begin
@@ -873,7 +892,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N83622 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N83622;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

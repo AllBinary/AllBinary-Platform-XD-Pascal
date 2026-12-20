@@ -64,7 +64,7 @@ begin
   end;
   Result := this;
 end;
-function StaticPathGenerator__m_init_2__pOI(this: Integer; p_geographicMapInterface: Integer; p_totalPaths: Integer): Integer;
+function StaticPathGenerator__m_init_2__pOI__xAny_int(this: Integer; p_geographicMapInterface: Integer; p_totalPaths: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_totalPaths: Integer;
@@ -74,7 +74,7 @@ begin
   l_totalPaths := p_totalPaths;
   Result := 0;
 end;
-function StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO(this: Integer; p_geographicMapCellPositionFactory: Integer; p_pathList: Integer): Integer;
+function StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO__xBasicGeographicMapCellPositionFactory_BasicArrayList(this: Integer; p_geographicMapCellPositionFactory: Integer; p_pathList: Integer): Integer;
 var
   l_geographicMapCellPositionFactory: Integer;
   l_pathList: Integer;
@@ -83,7 +83,7 @@ var
   l_basicGeographicMapCellPosition: Integer;
   l_geographicMapCellPosition: Integer;
   l_index: Integer;
-  jfirst_N71604: Boolean;
+  jfirst_N71612: Boolean;
 begin
   Result := 0;
   l_geographicMapCellPositionFactory := p_geographicMapCellPositionFactory;
@@ -103,14 +103,14 @@ begin
   l_basicGeographicMapCellPosition := 0;
   l_geographicMapCellPosition := 0;
   l_index := 0;
-  jfirst_N71604 := True;
+  jfirst_N71612 := True;
   while True do
   begin
-    if (not jfirst_N71604) then
+    if (not jfirst_N71612) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71604 := False;
+    jfirst_N71612 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -125,7 +125,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(l_list, l_geographicMapCellPosition);
+    jm_add_1__hO__xGeographicMapCellPosition(l_list, l_geographicMapCellPosition);
     if (jexc <> 0) then
     begin
       Break;
@@ -139,7 +139,7 @@ begin
   Result := l_list;
   Exit;
 end;
-function StaticPathGenerator__m_createList_4__pOOOI(this: Integer; p_geographicMapInterface: Integer; p_geographicMapCellHistory: Integer; p_pathFindingInfo: Integer; p_totalPaths: Integer): Integer;
+function StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int(this: Integer; p_geographicMapInterface: Integer; p_geographicMapCellHistory: Integer; p_pathFindingInfo: Integer; p_totalPaths: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_geographicMapCellHistory: Integer;
@@ -156,7 +156,8 @@ var
   l_size: Integer;
   l_pathList: Integer;
   l_index: Integer;
-  jfirst_N72558: Boolean;
+  jfirst_N72566: Boolean;
+  jreturn_N72967: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -182,7 +183,7 @@ begin
     begin
       Break;
     end;
-    l_list := jm_getOrCreate_1__hO(l_pathCacheFactory, l_mapIdInteger);
+    l_list := jm_getOrCreate_1__hO__xInteger(l_pathCacheFactory, l_mapIdInteger);
     if (jexc <> 0) then
     begin
       Break;
@@ -209,7 +210,7 @@ begin
       begin
         Break;
       end;
-      l_basicList := jm_getOrCreate_1__hU(l_pathCacheFactory, jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
+      l_basicList := jm_getOrCreate_1__hU__xInteger(l_pathCacheFactory, jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
       if (jexc <> 0) then
       begin
         Break;
@@ -221,24 +222,24 @@ begin
       end;
       l_pathList := 0;
       l_index := 0;
-      jfirst_N72558 := True;
+      jfirst_N72566 := True;
       while True do
       begin
-        if (not jfirst_N72558) then
+        if (not jfirst_N72566) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N72558 := False;
+        jfirst_N72566 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
         end;
-        l_pathList := jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO(this, l_geographicMapCellPositionFactory, jm_get_1__hI(l_basicList, l_index));
+        l_pathList := jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO__xBasicGeographicMapCellPositionFactory_BasicArrayList(this, l_geographicMapCellPositionFactory, jm_get_1__hI(l_basicList, l_index));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_add_1__hO(l_list, l_pathList);
+        jm_add_1__hO__xBasicArrayList(l_list, l_pathList);
         if (jexc <> 0) then
         begin
           Break;
@@ -248,23 +249,28 @@ begin
       begin
         Break;
       end;
-      jm_add_2__hOO(l_pathCacheFactory, l_mapIdInteger, l_list);
+      jm_add_2__hOO__xInteger_BasicArrayList(l_pathCacheFactory, l_mapIdInteger, l_list);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_remove_1__hU(l_pathCacheFactory, jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
+      jm_remove_1__hU__xInteger(l_pathCacheFactory, jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
       if (jexc <> 0) then
       begin
         Break;
       end;
     end;
-    jm_putF_3__hSOS(StaticPathGenerator__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_5c3aa09642e36d66)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_list))), this, jgetf_GET_INSTANCE(l_commonStrings));
+    jm_putF_3__hSOS(StaticPathGenerator__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_5c3aa09642e36d66)), jm_toString_1__hO__xBasicArrayList(StringUtil__s_getInstance_0(), l_list))), this, jgetf_GET_INSTANCE(l_commonStrings));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_list;
+    jreturn_N72967 := l_list;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72967;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

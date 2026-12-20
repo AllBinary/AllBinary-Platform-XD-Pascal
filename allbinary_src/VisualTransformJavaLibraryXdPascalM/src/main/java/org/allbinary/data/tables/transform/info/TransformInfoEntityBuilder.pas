@@ -48,7 +48,7 @@ function TransformInfoEntityBuilder__s_getInstance_0: Integer;
 begin
   Result := 0;
   TransformInfoEntityBuilder__clinit();
-  Result := TransformInfoEntityFactory__s_getInstance_3__hUUU(TransformInfoObjectConfigGeneratorFactory__s_getInstance_0(), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfoHttpStoreFactory__s_getInstance_0());
+  Result := TransformInfoEntityFactory__s_getInstance_3__hUUU__xTransformInfoObjectConfigGeneratorFactory_TransformInfoObjectConfigAndManipulatorFactory_TransformInfoHttpStoreFactory(TransformInfoObjectConfigGeneratorFactory__s_getInstance_0(), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfoHttpStoreFactory__s_getInstance_0());
   Exit;
 end;
 

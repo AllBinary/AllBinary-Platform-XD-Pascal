@@ -52,13 +52,13 @@ begin
   end;
   Result := this;
 end;
-function PropertiesJPanel__m_set_1__pO(this: Integer; p_panel: Integer): Integer;
+function PropertiesJPanel__m_set_1__pO__xJPanel(this: Integer; p_panel: Integer): Integer;
 var
   l_panel: Integer;
 begin
   Result := 0;
   l_panel := p_panel;
-  jm_add_1__hO(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), l_panel);
+  jm_add_1__hO__xJPanel(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), l_panel);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -153,13 +153,13 @@ begin
     Result := 0;
     Exit;
   end;
-  PropertiesJPanel__u_setLayout_1__hO(this, GridLayout__new_2(2, 1));
+  PropertiesJPanel__u_setLayout_1__hO__xGridLayout(this, GridLayout__new_2(2, 1));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), GridLayout__new_0());
+  jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), GridLayout__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -171,13 +171,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(PropertiesJPanel__uget_modifierJPanel(this), GridLayout__new_2(6, 0));
+  jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_modifierJPanel(this), GridLayout__new_2(6, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setFont_1__hO(PropertiesJPanel__uget_copyVerticalJButton(this), Font__new_3(jr_str(jls_d2ab42830caa7a02), 0, 10));
+  jm_setFont_1__hO__xFont(PropertiesJPanel__uget_copyVerticalJButton(this), Font__new_3(jr_str(jls_d2ab42830caa7a02), 0, 10));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -195,7 +195,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setFont_1__hO(PropertiesJPanel__uget_copyHorizontalJButton(this), Font__new_3(jr_str(jls_d2ab42830caa7a02), 0, 10));
+  jm_setFont_1__hO__xFont(PropertiesJPanel__uget_copyHorizontalJButton(this), Font__new_3(jr_str(jls_d2ab42830caa7a02), 0, 10));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -213,13 +213,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(PropertiesJPanel__uget_rotateJPanel(this), GridLayout__new_2(1, 2));
+  jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_rotateJPanel(this), GridLayout__new_2(1, 2));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setFont_1__hO(PropertiesJPanel__uget_rotateJButton(this), Font__new_3(jr_str(jls_d2ab42830caa7a02), 0, 10));
+  jm_setFont_1__hO__xFont(PropertiesJPanel__uget_rotateJButton(this), Font__new_3(jr_str(jls_d2ab42830caa7a02), 0, 10));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -255,13 +255,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(PropertiesJPanel__uget_jPanel7(this), GridLayout__new_2(1, 2));
+  jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_jPanel7(this), GridLayout__new_2(1, 2));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setFont_1__hO(PropertiesJPanel__uget_upJButton(this), Font__new_3(jr_str(jls_d2ab42830caa7a02), 0, 10));
+  jm_setFont_1__hO__xFont(PropertiesJPanel__uget_upJButton(this), Font__new_3(jr_str(jls_d2ab42830caa7a02), 0, 10));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -279,7 +279,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setFont_1__hO(PropertiesJPanel__uget_downJButton(this), Font__new_3(jr_str(jls_d2ab42830caa7a02), 0, 10));
+  jm_setFont_1__hO__xFont(PropertiesJPanel__uget_downJButton(this), Font__new_3(jr_str(jls_d2ab42830caa7a02), 0, 10));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -303,13 +303,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(PropertiesJPanel__uget_jPanel8(this), GridLayout__new_2(1, 2));
+  jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_jPanel8(this), GridLayout__new_2(1, 2));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setFont_1__hO(PropertiesJPanel__uget_leftJButton(this), Font__new_3(jr_str(jls_d2ab42830caa7a02), 0, 10));
+  jm_setFont_1__hO__xFont(PropertiesJPanel__uget_leftJButton(this), Font__new_3(jr_str(jls_d2ab42830caa7a02), 0, 10));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -327,7 +327,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setFont_1__hO(PropertiesJPanel__uget_rightJButton(this), Font__new_3(jr_str(jls_d2ab42830caa7a02), 0, 10));
+  jm_setFont_1__hO__xFont(PropertiesJPanel__uget_rightJButton(this), Font__new_3(jr_str(jls_d2ab42830caa7a02), 0, 10));
   if (jexc <> 0) then
   begin
     Result := 0;

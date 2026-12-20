@@ -65,7 +65,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setTransformDocumentInterface_1__hU(this, TransformHttpRequestDocumentFactory__s_getInstance_2__hUU(jm_getPageContext_0(this), jm_getWeblisketSession_0(this)));
+  jm_setTransformDocumentInterface_1__hU__xTransformDocumentInterface(this, TransformHttpRequestDocumentFactory__s_getInstance_2__hUU(jm_getPageContext_0(this), jm_getWeblisketSession_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -100,7 +100,7 @@ begin
   Result := HttpComponentView__uget_transformDocumentInterface(this);
   Exit;
 end;
-function HttpComponentView__m_setTransformDocumentInterface_1__pO(this: Integer; p_transformDocumentInterface: Integer): Integer;
+function HttpComponentView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(this: Integer; p_transformDocumentInterface: Integer): Integer;
 var
   l_transformDocumentInterface: Integer;
 begin
@@ -109,13 +109,13 @@ begin
   HttpComponentView__uset_transformDocumentInterface(this, l_transformDocumentInterface);
   Result := 0;
 end;
-function HttpComponentView__m_addDomNodeInterface_1__pO(this: Integer; p_domNodeInterface: Integer): Integer;
+function HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface(this: Integer; p_domNodeInterface: Integer): Integer;
 var
   l_domNodeInterface: Integer;
 begin
   Result := 0;
   l_domNodeInterface := p_domNodeInterface;
-  jm_add_1__hO(HttpComponentView__uget_domNodeInterfaceVector(this), l_domNodeInterface);
+  jm_add_1__hO__xDomNodeInterface(HttpComponentView__uget_domNodeInterfaceVector(this), l_domNodeInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -127,8 +127,9 @@ function HttpComponentView__m_toXmlDoc_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72441: Boolean;
+  jfirst_N73577: Boolean;
   l_domNodeInterface: Integer;
+  jreturn_N73792: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -140,14 +141,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N72441 := True;
+    jfirst_N73577 := True;
     while True do
     begin
-      if (not jfirst_N72441) then
+      if (not jfirst_N73577) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N72441 := False;
+      jfirst_N73577 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -157,7 +158,7 @@ begin
       begin
         Break;
       end;
-      jm_appendChild_1__hU(jm_getBaseNode_0(HttpComponentView__uget_transformDocumentInterface(this)), jm_toXmlNode_1__hU(l_domNodeInterface, jm_getDoc_0(HttpComponentView__uget_transformDocumentInterface(this))));
+      jm_appendChild_1__hU__xNode(jm_getBaseNode_0(HttpComponentView__uget_transformDocumentInterface(this)), jm_toXmlNode_1__hU__xDocument(l_domNodeInterface, jm_getDoc_0(HttpComponentView__uget_transformDocumentInterface(this))));
       if (jexc <> 0) then
       begin
         Break;
@@ -167,7 +168,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_getDoc_0(jm_getTransformDocumentInterface_0(this));
+    jreturn_N73792 := jm_getDoc_0(jm_getTransformDocumentInterface_0(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73792;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -210,7 +216,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_node := DomNodeHelper__s_getFirstChildElement_1__hO(l_document);
+  l_node := DomNodeHelper__s_getFirstChildElement_1__hO__xDocument(l_document);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -218,7 +224,7 @@ begin
   end;
   if (l_node <> 0) then
   begin
-    l_dataNode := jm_importNode_2__hOZ(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)), l_node, 1);
+    l_dataNode := jm_importNode_2__hOZ__xNode_boolean(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)), l_node, 1);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -226,7 +232,7 @@ begin
     end;
     if (l_dataNode <> 0) then
     begin
-      jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode);
+      jm_appendChild_1__hO__xNode(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -241,6 +247,7 @@ function HttpComponentView__m_view_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N74516: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -261,7 +268,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N74516 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74516;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

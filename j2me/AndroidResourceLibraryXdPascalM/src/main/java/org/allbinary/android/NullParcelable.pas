@@ -70,7 +70,7 @@ begin
   end;
   Result := 0;
 end;
-function NullParcelable__m_writeToParcel_2__pOI(this: Integer; p_dest: Integer; p_flags: Integer): Integer;
+function NullParcelable__m_writeToParcel_2__pOI__xParcel_int(this: Integer; p_dest: Integer; p_flags: Integer): Integer;
 var
   l_dest: Integer;
   l_flags: Integer;

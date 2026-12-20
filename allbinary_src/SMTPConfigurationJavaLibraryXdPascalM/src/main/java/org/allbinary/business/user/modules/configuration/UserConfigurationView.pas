@@ -52,7 +52,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_emailConfigurationNode := DomSearchHelper__s_getNode_2__hSO(UserEmailConfigurationData__sget_NAME(), l_childNodeList);
+  l_emailConfigurationNode := DomSearchHelper__s_getNode_2__hSO__xString_NodeList(UserEmailConfigurationData__sget_NAME(), l_childNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -70,43 +70,43 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setUserEmailConfigurationInterface_1__hO(UserConfigurationView__uget_userConfigurationInterface(this), l_userEmailConfigurationInterface);
+  jm_setUserEmailConfigurationInterface_1__hO__xUserEmailConfigurationInterface(UserConfigurationView__uget_userConfigurationInterface(this), l_userEmailConfigurationInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_timeCreatedNode := DomSearchHelper__s_getNode_2__hSO(jgetf_TIMECREATED(EntryData__s_getInstance_0()), l_childNodeList);
+  l_timeCreatedNode := DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_TIMECREATED(EntryData__s_getInstance_0()), l_childNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_timeCreatedView := TimeCreatedView__new_1(l_timeCreatedNode);
+  l_timeCreatedView := TimeCreatedView__new_b_1(l_timeCreatedNode);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTimeCreated_1__hU(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeCreated_0(l_timeCreatedView));
+  jm_setTimeCreated_1__hU__xTimeCreated(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeCreated_0(l_timeCreatedView));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_timeLastModifiedNode := DomSearchHelper__s_getNode_2__hSO(jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_childNodeList);
+  l_timeLastModifiedNode := DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_childNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_timeLastModifiedView := TimeLastModifiedView__new_1(l_timeLastModifiedNode);
+  l_timeLastModifiedView := TimeLastModifiedView__new_b_1(l_timeLastModifiedNode);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTimeLastModified_1__hU(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeLastModified_0(l_timeLastModifiedView));
+  jm_setTimeLastModified_1__hU__xTimeLastModified(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeLastModified_0(l_timeLastModifiedView));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -166,7 +166,7 @@ begin
   Result := UserConfigurationView__uget_userConfigurationInterface(this);
   Exit;
 end;
-function UserConfigurationView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function UserConfigurationView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -182,13 +182,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_userEmailConfigurationView := UserEmailConfigurationView__new_1(jm_getUserEmailConfigurationInterface_0(UserConfigurationView__uget_userConfigurationInterface(this)));
+  l_userEmailConfigurationView := UserEmailConfigurationView__new_b_1(jm_getUserEmailConfigurationInterface_0(UserConfigurationView__uget_userConfigurationInterface(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_userEmailConfigurationView, l_document));
+  jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailConfigurationView, l_document));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -200,7 +200,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_timeCreatedView, l_document));
+  jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_timeCreatedView, l_document));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -212,7 +212,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_timeLastModifiedView, l_document));
+  jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_timeLastModifiedView, l_document));
   if (jexc <> 0) then
   begin
     Result := 0;

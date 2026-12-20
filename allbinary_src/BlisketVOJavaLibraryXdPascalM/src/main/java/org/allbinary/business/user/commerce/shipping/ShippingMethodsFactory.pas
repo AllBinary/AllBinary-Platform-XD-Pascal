@@ -109,7 +109,7 @@ var
   l_data: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N72554: Boolean;
+  jfirst_N74521: Boolean;
   l_node: Integer;
   l_shippingMethodNodeChildren: Integer;
   l_shippingMethodNameNode: Integer;
@@ -177,7 +177,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_data := jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_abPath);
+  l_data := jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_abPath);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -202,14 +202,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72554 := True;
+  jfirst_N74521 := True;
   while True do
   begin
-    if (not jfirst_N72554) then
+    if (not jfirst_N74521) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72554 := False;
+    jfirst_N74521 := False;
     if (not (l_index < jm_getLength_0(l_nodeList))) then
     begin
       Break;
@@ -224,7 +224,7 @@ begin
     begin
       Break;
     end;
-    l_shippingMethodNameNode := DomSearchHelper__s_getNode_2__hSO(ShippingMethodData__sget_NAME(), l_shippingMethodNodeChildren);
+    l_shippingMethodNameNode := DomSearchHelper__s_getNode_2__hSO__xString_NodeList(ShippingMethodData__sget_NAME(), l_shippingMethodNodeChildren);
     if (jexc <> 0) then
     begin
       Break;
@@ -234,17 +234,17 @@ begin
     begin
       Break;
     end;
-    l_shippingMethodClassName := DomNodeHelper__s_getTextNodeValue_1__hO(l_classNameNode);
+    l_shippingMethodClassName := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_classNameNode);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_shippingMethodInterface := jm_getInstance_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_shippingMethodClassName);
+    l_shippingMethodInterface := jm_getInstance_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_shippingMethodClassName);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hO(ShippingMethodsFactory__uget_shippingVector(this), l_shippingMethodInterface);
+    jm_add_1__hO__xShippingInterface(ShippingMethodsFactory__uget_shippingVector(this), l_shippingMethodInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -254,7 +254,7 @@ begin
     begin
       Break;
     end;
-    l_defaultShippingMethodNameNodeValue := DomNodeHelper__s_getTextNodeValue_1__hO(l_defaultShippingMethodNameNode);
+    l_defaultShippingMethodNameNodeValue := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_defaultShippingMethodNameNode);
     if (jexc <> 0) then
     begin
       Break;
@@ -283,7 +283,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_1__hO(ShippingMethodsFactory__uget_shippingVector(this), NoShippingModuleView__new_0());
+    jm_add_1__hO__xNoShippingModuleView(ShippingMethodsFactory__uget_shippingVector(this), NoShippingModuleView__new_0());
     if (jexc <> 0) then
     begin
       Result := 0;

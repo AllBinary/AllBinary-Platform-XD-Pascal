@@ -49,6 +49,7 @@ function PaymentFactory__s_getInstance_1__pO(p_request: Integer): Integer;
 var
   l_request: Integer;
   l_logUtil: Integer;
+  jreturn_N68986: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -63,7 +64,12 @@ begin
   end;
   while True do
   begin
-    Result := Payment__new_1(l_request);
+    jreturn_N68986 := Payment__new_b_1(l_request);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68986;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

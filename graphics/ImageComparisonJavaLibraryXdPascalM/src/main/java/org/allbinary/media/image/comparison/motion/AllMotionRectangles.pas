@@ -46,7 +46,7 @@ begin
     Exit;
   end;
   AllMotionRectangles__initFields(this);
-  jm_createMotionRectangles_1__hO(this, l_imageComparisonResult);
+  jm_createMotionRectangles_1__hO__xImageComparisonResult(this, l_imageComparisonResult);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -69,13 +69,13 @@ begin
   end;
   Result := this;
 end;
-function AllMotionRectangles__m_createMotionRectangles_1__pO(this: Integer; p_imageComparisonInfo: Integer): Integer;
+function AllMotionRectangles__m_createMotionRectangles_1__pO__xImageComparisonResult(this: Integer; p_imageComparisonInfo: Integer): Integer;
 var
   l_imageComparisonInfo: Integer;
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67928: Boolean;
+  jfirst_N68443: Boolean;
   l_pixelDelta: Integer;
 begin
   Result := 0;
@@ -93,14 +93,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67928 := True;
+  jfirst_N68443 := True;
   while True do
   begin
-    if (not jfirst_N67928) then
+    if (not jfirst_N68443) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67928 := False;
+    jfirst_N68443 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -110,7 +110,7 @@ begin
     begin
       Break;
     end;
-    jm_addPixelDeltaToAMotionRectangle_1__hO(this, l_pixelDelta);
+    jm_addPixelDeltaToAMotionRectangle_1__hO__xPixelDelta(this, l_pixelDelta);
     if (jexc <> 0) then
     begin
       Break;
@@ -123,13 +123,13 @@ begin
   end;
   Result := 0;
 end;
-function AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO(this: Integer; p_pixelDelta: Integer): Integer;
+function AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO__xPixelDelta(this: Integer; p_pixelDelta: Integer): Integer;
 var
   l_pixelDelta: Integer;
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68245: Boolean;
+  jfirst_N68760: Boolean;
   l_motionRectangle: Integer;
   l_newWidth: Integer;
   l_newHeight: Integer;
@@ -149,14 +149,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68245 := True;
+  jfirst_N68760 := True;
   while True do
   begin
-    if (not jfirst_N68245) then
+    if (not jfirst_N68760) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68245 := False;
+    jfirst_N68760 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -166,7 +166,7 @@ begin
     begin
       Break;
     end;
-    if (AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO(this, l_motionRectangle, l_pixelDelta) <> 0) then
+    if (AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta(this, l_motionRectangle, l_pixelDelta) <> 0) then
     begin
       l_newWidth := (jm_getX_0(jm_getPoint_0(l_pixelDelta)) - jgetf_x(jm_getRectangle_0(l_motionRectangle)));
       if (jexc <> 0) then
@@ -211,7 +211,7 @@ begin
   Result := 0;
   Exit;
 end;
-function AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO(this: Integer; p_pixelDelta: Integer): Integer;
+function AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO__xPixelDelta(this: Integer; p_pixelDelta: Integer): Integer;
 var
   l_pixelDelta: Integer;
   l_newRectangle: Integer;
@@ -219,7 +219,7 @@ var
 begin
   Result := 0;
   l_pixelDelta := p_pixelDelta;
-  if (AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO(this, l_pixelDelta) = 0) then
+  if (AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO__xPixelDelta(this, l_pixelDelta) = 0) then
   begin
     l_newRectangle := Rectangle__new_4(jm_getX_0(jm_getPoint_0(l_pixelDelta)), jm_getY_0(jm_getPoint_0(l_pixelDelta)), 1, 1);
     if (jexc <> 0) then
@@ -233,13 +233,13 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_1__hO(jm_getPixelDeltaVector_0(l_motionRectangle), l_pixelDelta);
+    jm_add_1__hO__xPixelDelta(jm_getPixelDeltaVector_0(l_motionRectangle), l_pixelDelta);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_add_1__hO(jm_getVector_0(this), l_motionRectangle);
+    jm_add_1__hO__xMotionRectangle(jm_getVector_0(this), l_motionRectangle);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -248,7 +248,7 @@ begin
   end;
   Result := 0;
 end;
-function AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO(this: Integer; p_motionRectangle: Integer; p_pixelDelta: Integer): Integer;
+function AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta(this: Integer; p_motionRectangle: Integer; p_pixelDelta: Integer): Integer;
 var
   l_motionRectangle: Integer;
   l_pixelDelta: Integer;
@@ -273,13 +273,13 @@ begin
   end;
   if (l_isPixelLeftOfTheRectangle = 0) then
   begin
-    Result := jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO(this, l_motionRectangle, l_pixelDelta);
+    Result := jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta(this, l_motionRectangle, l_pixelDelta);
     Exit;
   end;
   Result := 0;
   Exit;
 end;
-function AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO(this: Integer; p_motionRectangle: Integer; p_pixelDelta: Integer): Integer;
+function AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta(this: Integer; p_motionRectangle: Integer; p_pixelDelta: Integer): Integer;
 var
   l_motionRectangle: Integer;
   l_pixelDelta: Integer;

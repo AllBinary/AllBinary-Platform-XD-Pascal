@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function PlatformImage__m_getImage_1__pO(this: Integer; p_graphicsSurface2: Integer): Integer;
+function PlatformImage__m_getImage_1__pO__xAny(this: Integer; p_graphicsSurface2: Integer): Integer;
 var
   l_graphicsSurface2: Integer;
 begin
@@ -53,7 +53,7 @@ begin
   Result := NullImage__sget_NULL_IMAGE();
   Exit;
 end;
-function PlatformImage__m_getSurfaceWidth_2__pOI(this: Integer; p_graphicsSurface2: Integer; p_width: Integer): Integer;
+function PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int(this: Integer; p_graphicsSurface2: Integer; p_width: Integer): Integer;
 var
   l_graphicsSurface2: Integer;
   l_width: Integer;
@@ -64,7 +64,7 @@ begin
   Result := l_width;
   Exit;
 end;
-function PlatformImage__m_getSurfaceHeight_2__pOI(this: Integer; p_graphicsSurface2: Integer; p_height: Integer): Integer;
+function PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int(this: Integer; p_graphicsSurface2: Integer; p_height: Integer): Integer;
 var
   l_graphicsSurface2: Integer;
   l_height: Integer;
@@ -75,7 +75,7 @@ begin
   Result := l_height;
   Exit;
 end;
-function PlatformImage__m_getWidth_2__pOI(this: Integer; p_image: Integer; p_width: Integer): Integer;
+function PlatformImage__m_getWidth_2__pOI__xImage_int(this: Integer; p_image: Integer; p_width: Integer): Integer;
 var
   l_image: Integer;
   l_width: Integer;
@@ -86,7 +86,7 @@ begin
   Result := l_width;
   Exit;
 end;
-function PlatformImage__m_getHeight_2__pOI(this: Integer; p_image: Integer; p_height: Integer): Integer;
+function PlatformImage__m_getHeight_2__pOI__xImage_int(this: Integer; p_image: Integer; p_height: Integer): Integer;
 var
   l_image: Integer;
   l_height: Integer;
@@ -97,7 +97,7 @@ begin
   Result := l_height;
   Exit;
 end;
-function PlatformImage__m_getGraphics_4__pOIIO(this: Integer; p_graphicsSurface: Integer; p_width: Integer; p_height: Integer; p_image: Integer): Integer;
+function PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image(this: Integer; p_graphicsSurface: Integer; p_width: Integer; p_height: Integer; p_image: Integer): Integer;
 var
   l_graphicsSurface: Integer;
   l_width: Integer;
@@ -117,7 +117,7 @@ begin
   end;
   Result := 0;
 end;
-function PlatformImage__m_drawImage_6__pOIIIOO(this: Integer; p_image: Integer; p_x: Integer; p_y: Integer; p_anchor: Integer; p_g2: Integer; p_g: Integer): Integer;
+function PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any(this: Integer; p_image: Integer; p_x: Integer; p_y: Integer; p_anchor: Integer; p_g2: Integer; p_g: Integer): Integer;
 var
   l_image: Integer;
   l_x: Integer;
@@ -135,7 +135,7 @@ begin
   l_g := p_g;
   Result := 0;
 end;
-function PlatformImage__m_drawRegion_10__pOIIIIIIIIO(this: Integer; p_image: Integer; p_x_src: Integer; p_y_src: Integer; p_width: Integer; p_height: Integer; p_transform: Integer; p_x_dst: Integer; p_y_dst: Integer; p_anchor: Integer; p_g: Integer): Integer;
+function PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics(this: Integer; p_image: Integer; p_x_src: Integer; p_y_src: Integer; p_width: Integer; p_height: Integer; p_transform: Integer; p_x_dst: Integer; p_y_dst: Integer; p_anchor: Integer; p_g: Integer): Integer;
 var
   l_image: Integer;
   l_x_src: Integer;
@@ -161,7 +161,7 @@ begin
   l_g := p_g;
   Result := 0;
 end;
-function PlatformImage__m_getRGB_8__pAIIIIIIO(this: Integer; p_argb: Integer; p_offset: Integer; p_scanlength: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer; p_image: Integer): Integer;
+function PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image(this: Integer; p_argb: Integer; p_offset: Integer; p_scanlength: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer; p_image: Integer): Integer;
 var
   l_argb: Integer;
   l_offset: Integer;
@@ -183,7 +183,7 @@ begin
   l_image := p_image;
   Result := 0;
 end;
-function PlatformImage__m_setRGB_8__pAIIIIIIO(this: Integer; p_argb: Integer; p_offset: Integer; p_scanlength: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer; p_image: Integer): Integer;
+function PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image(this: Integer; p_argb: Integer; p_offset: Integer; p_scanlength: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer; p_image: Integer): Integer;
 var
   l_argb: Integer;
   l_offset: Integer;
@@ -205,7 +205,7 @@ begin
   l_image := p_image;
   Result := 0;
 end;
-function PlatformImage__m_getData_1__pO(this: Integer; p_image: Integer): Integer;
+function PlatformImage__m_getData_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
 begin

@@ -74,10 +74,11 @@ begin
   Result := ShippingAddressView__uget_request(this);
   Exit;
 end;
-function ShippingAddressView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ShippingAddressView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_formNode: Integer;
+  jreturn_N71993: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -89,12 +90,17 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_formNode, jm_toXmlNode_1__hO(ShippingAddressView__uget_streetAddress(this), l_document));
+    jm_appendChild_1__hU__xNode(l_formNode, jm_toXmlNode_1__hO__xDocument(ShippingAddressView__uget_streetAddress(this), l_document));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_formNode;
+    jreturn_N71993 := l_formNode;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71993;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -127,13 +133,13 @@ end;
 function ShippingAddressView__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, this);
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_addDomNodeInterface_1__hO(this, StatesView__new_0());
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, StatesView__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -143,6 +149,7 @@ begin
 end;
 function ShippingAddressView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N72357: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -153,7 +160,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N72357 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72357;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

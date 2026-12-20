@@ -66,7 +66,7 @@ begin
   Result := AdvancedRTSLayerUtil__sget_instance();
   Exit;
 end;
-function AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(this: Integer; p_baseRaceTrackGeographicMap: Integer): Integer;
+function AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap(this: Integer; p_baseRaceTrackGeographicMap: Integer): Integer;
 var
   l_baseRaceTrackGeographicMap: Integer;
   l_hashtable: Integer;

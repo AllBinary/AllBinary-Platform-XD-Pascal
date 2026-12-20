@@ -79,14 +79,14 @@ begin
   Result := AssignWaypointsUtil__sget_instance();
   Exit;
 end;
-function AssignWaypointsUtil__m_set_2__pOO(this: Integer; p_unitLayer: Integer; p_ownerAdvancedRTSGameLayer: Integer): Integer;
+function AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer(this: Integer; p_unitLayer: Integer; p_ownerAdvancedRTSGameLayer: Integer): Integer;
 var
   l_unitLayer: Integer;
   l_ownerAdvancedRTSGameLayer: Integer;
   l_list: Integer;
   l_unitWaypointBehavior: Integer;
   l_index: Integer;
-  jfirst_N79143: Boolean;
+  jfirst_N79166: Boolean;
   l_ownedWaypointLayer: Integer;
   l_waypointLayer: Integer;
   l_e: Integer;
@@ -108,14 +108,14 @@ begin
       Break;
     end;
     l_index := (jm_size_0(l_list) - 1);
-    jfirst_N79143 := True;
+    jfirst_N79166 := True;
     while True do
     begin
-      if (not jfirst_N79143) then
+      if (not jfirst_N79166) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N79143 := False;
+      jfirst_N79166 := False;
       if (not (l_index >= 0)) then
       begin
         Break;

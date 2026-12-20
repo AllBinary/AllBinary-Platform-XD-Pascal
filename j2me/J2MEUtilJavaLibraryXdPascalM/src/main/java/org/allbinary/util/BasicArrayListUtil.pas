@@ -118,7 +118,7 @@ var
   l_size: Integer;
   l_secondSwapIndex: Integer;
   l_index: Integer;
-  jfirst_N68332: Boolean;
+  jfirst_N68257: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -132,14 +132,14 @@ begin
   l_size := jidiv(l_lastMinusOneIndex, 2);
   l_secondSwapIndex := 0;
   l_index := 0;
-  jfirst_N68332 := True;
+  jfirst_N68257 := True;
   while True do
   begin
-    if (not jfirst_N68332) then
+    if (not jfirst_N68257) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68332 := False;
+    jfirst_N68257 := False;
     if (not (l_index <= l_size)) then
     begin
       Break;
@@ -175,7 +175,7 @@ var
   l_size: Integer;
   l_stringBuffer: Integer;
   l_index: Integer;
-  jfirst_N68858: Boolean;
+  jfirst_N68783: Boolean;
   l_usedList: Integer;
 begin
   Result := 0;
@@ -206,14 +206,14 @@ begin
     Exit;
   end;
   l_index := (l_size - 1);
-  jfirst_N68858 := True;
+  jfirst_N68783 := True;
   while True do
   begin
-    if (not jfirst_N68858) then
+    if (not jfirst_N68783) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N68858 := False;
+    jfirst_N68783 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

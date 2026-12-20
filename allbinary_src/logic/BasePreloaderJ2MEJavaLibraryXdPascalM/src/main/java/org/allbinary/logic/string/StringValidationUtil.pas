@@ -99,21 +99,21 @@ var
   l_value: Integer;
   l_numberOfDecimalPoints: Integer;
   l_index: Integer;
-  jfirst_N66988: Boolean;
+  jfirst_N66526: Boolean;
   l_digit: Integer;
 begin
   Result := 0;
   l_value := p_value;
   l_numberOfDecimalPoints := 0;
   l_index := 0;
-  jfirst_N66988 := True;
+  jfirst_N66526 := True;
   while True do
   begin
-    if (not jfirst_N66988) then
+    if (not jfirst_N66526) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66988 := False;
+    jfirst_N66526 := False;
     if (not (l_index < jm_length_0(l_value))) then
     begin
       Break;

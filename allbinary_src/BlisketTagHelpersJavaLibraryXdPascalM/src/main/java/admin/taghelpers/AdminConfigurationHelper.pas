@@ -60,6 +60,7 @@ end;
 function AdminConfigurationHelper__m_create_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N69078: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -75,7 +76,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N69078 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69078;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -105,6 +111,7 @@ end;
 function AdminConfigurationHelper__m_drop_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N69476: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -120,7 +127,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N69476 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69476;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -150,6 +162,7 @@ end;
 function AdminConfigurationHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N69771: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -157,7 +170,12 @@ begin
   while True do
   begin
     l_success := jr_str(jls_f58750818f145587);
-    Result := l_success;
+    jreturn_N69771 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69771;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -187,6 +205,7 @@ end;
 function AdminConfigurationHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N70154: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -202,7 +221,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N70154 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70154;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -106,7 +106,7 @@ begin
     begin
       Break;
     end;
-    Security__s_addProvider_1__hO(l_sunJce);
+    Security__s_addProvider_1__hO__xProvider(l_sunJce);
     if (jexc <> 0) then
     begin
       Break;
@@ -121,7 +121,7 @@ begin
     begin
       Break;
     end;
-    AbBasicCrypt__uset_secretKey(this, jm_generateSecret_1__hO(l_keyFactory, l_keySpec));
+    AbBasicCrypt__uset_secretKey(this, jm_generateSecret_1__hO__xKeySpec(l_keyFactory, l_keySpec));
     if (jexc <> 0) then
     begin
       Break;
@@ -157,22 +157,23 @@ begin
   end;
   Result := 0;
 end;
-function AbBasicCrypt__m_encrypt_1__pA(this: Integer; p_array: Integer): Integer;
+function AbBasicCrypt__m_encrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
   l_ivArray: Integer;
   l_encrypted: Integer;
   l_result: Integer;
   l_index: Integer;
-  jfirst_N67833: Boolean;
-  jfirst_N67968: Boolean;
+  jfirst_N69550: Boolean;
+  jfirst_N69685: Boolean;
+  jreturn_N69837: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_array := p_array;
   while True do
   begin
-    jm_init_2__hUO(AbBasicCrypt__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), AbBasicCrypt__uget_secretKey(this));
+    jm_init_2__hIO__xint_SecretKey(AbBasicCrypt__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), AbBasicCrypt__uget_secretKey(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -182,7 +183,7 @@ begin
     begin
       Break;
     end;
-    l_encrypted := jm_doFinal_1__hA(AbBasicCrypt__uget_cipher(this), l_array);
+    l_encrypted := jm_doFinal_1__hA__xbyteA(AbBasicCrypt__uget_cipher(this), l_array);
     if (jexc <> 0) then
     begin
       Break;
@@ -198,14 +199,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N67833 := True;
+    jfirst_N69550 := True;
     while True do
     begin
-      if (not jfirst_N67833) then
+      if (not jfirst_N69550) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N67833 := False;
+      jfirst_N69550 := False;
       if (not (l_index < jr_alen(l_ivArray))) then
       begin
         Break;
@@ -221,14 +222,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N67968 := True;
+    jfirst_N69685 := True;
     while True do
     begin
-      if (not jfirst_N67968) then
+      if (not jfirst_N69685) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N67968 := False;
+      jfirst_N69685 := False;
       if (not (l_index < jr_alen(l_encrypted))) then
       begin
         Break;
@@ -243,7 +244,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N69837 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69837;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -266,22 +272,23 @@ begin
   end;
   Result := 0;
 end;
-function AbBasicCrypt__m_decrypt_1__pA(this: Integer; p_array: Integer): Integer;
+function AbBasicCrypt__m_decrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
   l_ivArray: Integer;
   l_index: Integer;
-  jfirst_N68380: Boolean;
+  jfirst_N70097: Boolean;
   l_result: Integer;
-  jfirst_N68642: Boolean;
+  jfirst_N70359: Boolean;
   l_decrypted: Integer;
+  jreturn_N70581: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_array := p_array;
   while True do
   begin
-    jm_init_2__hUO(AbBasicCrypt__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), AbBasicCrypt__uget_secretKey(this));
+    jm_init_2__hIO__xint_SecretKey(AbBasicCrypt__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), AbBasicCrypt__uget_secretKey(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -292,14 +299,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N68380 := True;
+    jfirst_N70097 := True;
     while True do
     begin
-      if (not jfirst_N68380) then
+      if (not jfirst_N70097) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N68380 := False;
+      jfirst_N70097 := False;
       if (not (l_index < 8)) then
       begin
         Break;
@@ -325,14 +332,14 @@ begin
       Break;
     end;
     l_index := jr_alen(l_ivArray);
-    jfirst_N68642 := True;
+    jfirst_N70359 := True;
     while True do
     begin
-      if (not jfirst_N68642) then
+      if (not jfirst_N70359) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N68642 := False;
+      jfirst_N70359 := False;
       if (not (l_index < jr_alen(l_array))) then
       begin
         Break;
@@ -347,12 +354,17 @@ begin
     begin
       Break;
     end;
-    l_decrypted := jm_doFinal_1__hA(AbBasicCrypt__uget_cipher(this), l_result);
+    l_decrypted := jm_doFinal_1__hA__xbyteA(AbBasicCrypt__uget_cipher(this), l_result);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N70581 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70581;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

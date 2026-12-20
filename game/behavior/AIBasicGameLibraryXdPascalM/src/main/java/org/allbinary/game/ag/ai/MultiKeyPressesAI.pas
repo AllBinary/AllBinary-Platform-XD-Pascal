@@ -85,9 +85,9 @@ var
   l_keys: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N74170: Boolean;
+  jfirst_N71880: Boolean;
   l_key: Integer;
-  jfirst_N73949: Boolean;
+  jfirst_N71659: Boolean;
 begin
   Result := 0;
   l_gameInput := jm_getGameInput_0(this);
@@ -101,14 +101,14 @@ begin
   if (jm_isOn_0(this) <> 0) then
   begin
     l_index := 0;
-    jfirst_N74170 := True;
+    jfirst_N71880 := True;
     while True do
     begin
-      if (not jfirst_N74170) then
+      if (not jfirst_N71880) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N74170 := False;
+      jfirst_N71880 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -136,14 +136,14 @@ begin
   else
   begin
     l_index := 0;
-    jfirst_N73949 := True;
+    jfirst_N71659 := True;
     while True do
     begin
-      if (not jfirst_N73949) then
+      if (not jfirst_N71659) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N73949 := False;
+      jfirst_N71659 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

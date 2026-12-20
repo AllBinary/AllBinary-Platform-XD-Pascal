@@ -76,31 +76,31 @@ begin
   Result := Vector__m_isEmpty_0(this);
   Exit;
 end;
-function ABVector__m_contains_1__pO(this: Integer; p_obj: Integer): Integer;
+function ABVector__m_contains_1__pO__xAny(this: Integer; p_obj: Integer): Integer;
 var
   l_obj: Integer;
 begin
   Result := 0;
   l_obj := p_obj;
-  Result := Vector__m_contains_1__hO(this, l_obj);
+  Result := Vector__m_contains_1__hO__xAny(this, l_obj);
   Exit;
 end;
-function ABVector__m_indexOf_1__pO(this: Integer; p_obj: Integer): Integer;
+function ABVector__m_indexOf_1__pO__xAny(this: Integer; p_obj: Integer): Integer;
 var
   l_obj: Integer;
 begin
   Result := 0;
   l_obj := p_obj;
-  Result := Vector__m_indexOf_1__hO(this, l_obj);
+  Result := Vector__m_indexOf_1__hO__xAny(this, l_obj);
   Exit;
 end;
-function ABVector__m_lastIndexOf_1__pO(this: Integer; p_obj: Integer): Integer;
+function ABVector__m_lastIndexOf_1__pO__xAny(this: Integer; p_obj: Integer): Integer;
 var
   l_obj: Integer;
 begin
   Result := 0;
   l_obj := p_obj;
-  Result := Vector__m_lastIndexOf_1__hO(this, l_obj);
+  Result := Vector__m_lastIndexOf_1__hO__xAny(this, l_obj);
   Exit;
 end;
 function ABVector__m_elementAt_1__pI(this: Integer; p_index: Integer): Integer;
@@ -124,7 +124,7 @@ begin
   Result := Vector__m_lastElement_0(this);
   Exit;
 end;
-function ABVector__m_setElementAt_2__pOI(this: Integer; p_obj: Integer; p_index: Integer): Integer;
+function ABVector__m_setElementAt_2__pOI__xE_int(this: Integer; p_obj: Integer; p_index: Integer): Integer;
 var
   l_obj: Integer;
   l_index: Integer;
@@ -132,7 +132,7 @@ begin
   Result := 0;
   l_obj := p_obj;
   l_index := p_index;
-  Vector__m_setElementAt_2__hOI(this, l_obj, l_index);
+  Vector__m_setElementAt_2__hOI__xE_int(this, l_obj, l_index);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -154,13 +154,13 @@ begin
   end;
   Result := 0;
 end;
-function ABVector__m_addElement_1__pO(this: Integer; p_obj: Integer): Integer;
+function ABVector__m_addElement_1__pO__xE(this: Integer; p_obj: Integer): Integer;
 var
   l_obj: Integer;
 begin
   Result := 0;
   l_obj := p_obj;
-  Vector__m_addElement_1__hO(this, l_obj);
+  Vector__m_addElement_1__hO__xE(this, l_obj);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -168,7 +168,7 @@ begin
   end;
   Result := 0;
 end;
-function ABVector__m_insertElementAt_2__pOI(this: Integer; p_obj: Integer; p_index: Integer): Integer;
+function ABVector__m_insertElementAt_2__pOI__xE_int(this: Integer; p_obj: Integer; p_index: Integer): Integer;
 var
   l_obj: Integer;
   l_index: Integer;
@@ -176,7 +176,7 @@ begin
   Result := 0;
   l_obj := p_obj;
   l_index := p_index;
-  Vector__m_insertElementAt_2__hOI(this, l_obj, l_index);
+  Vector__m_insertElementAt_2__hOI__xE_int(this, l_obj, l_index);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -184,13 +184,13 @@ begin
   end;
   Result := 0;
 end;
-function ABVector__m_removeElement_1__pO(this: Integer; p_obj: Integer): Integer;
+function ABVector__m_removeElement_1__pO__xAny(this: Integer; p_obj: Integer): Integer;
 var
   l_obj: Integer;
 begin
   Result := 0;
   l_obj := p_obj;
-  Result := Vector__m_removeElement_1__hO(this, l_obj);
+  Result := Vector__m_removeElement_1__hO__xAny(this, l_obj);
   Exit;
 end;
 function ABVector__m_removeAllElements_0(this: Integer): Integer;
@@ -216,7 +216,7 @@ begin
   Result := Vector__m_toArray_0(this);
   Exit;
 end;
-function ABVector__m_set_2__pIO(this: Integer; p_index: Integer; p_element: Integer): Integer;
+function ABVector__m_set_2__pIO__xint_E(this: Integer; p_index: Integer; p_element: Integer): Integer;
 var
   l_index: Integer;
   l_element: Integer;
@@ -224,28 +224,28 @@ begin
   Result := 0;
   l_index := p_index;
   l_element := p_element;
-  Result := Vector__m_set_2__hIO(this, l_index, l_element);
+  Result := Vector__m_set_2__hIO__xint_E(this, l_index, l_element);
   Exit;
 end;
-function ABVector__m_add_1__pO(this: Integer; p_element: Integer): Integer;
+function ABVector__m_add_1__pO__xE(this: Integer; p_element: Integer): Integer;
 var
   l_element: Integer;
 begin
   Result := 0;
   l_element := p_element;
-  Result := Vector__m_add_1__hO(this, l_element);
+  Result := Vector__m_add_1__hO__xE(this, l_element);
   Exit;
 end;
-function ABVector__m_remove_1__pO(this: Integer; p_obj: Integer): Integer;
+function ABVector__m_remove_1__pO__xAny(this: Integer; p_obj: Integer): Integer;
 var
   l_obj: Integer;
 begin
   Result := 0;
   l_obj := p_obj;
-  Result := Vector__m_remove_1__hO(this, l_obj);
+  Result := Vector__m_remove_1__hO__xAny(this, l_obj);
   Exit;
 end;
-function ABVector__m_add_2__pIO(this: Integer; p_index: Integer; p_element: Integer): Integer;
+function ABVector__m_add_2__pIO__xint_E(this: Integer; p_index: Integer; p_element: Integer): Integer;
 var
   l_index: Integer;
   l_element: Integer;
@@ -253,7 +253,7 @@ begin
   Result := 0;
   l_index := p_index;
   l_element := p_element;
-  Vector__m_add_2__hIO(this, l_index, l_element);
+  Vector__m_add_2__hIO__xint_E(this, l_index, l_element);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -281,13 +281,13 @@ begin
   end;
   Result := 0;
 end;
-function ABVector__m_equals_1__pO(this: Integer; p_obj: Integer): Integer;
+function ABVector__m_equals_1__pO__xAny(this: Integer; p_obj: Integer): Integer;
 var
   l_obj: Integer;
 begin
   Result := 0;
   l_obj := p_obj;
-  Result := Vector__m_equals_1__hO(this, l_obj);
+  Result := Vector__m_equals_1__hO__xAny(this, l_obj);
   Exit;
 end;
 function ABVector__m_hashCode_0(this: Integer): Integer;

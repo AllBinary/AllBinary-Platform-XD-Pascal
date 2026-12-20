@@ -105,7 +105,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function BasicPlayer__m_addPlayerListener_1__pO(this: Integer; p_playerListener: Integer): Integer;
+function BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener(this: Integer; p_playerListener: Integer): Integer;
 var
   l_playerListener: Integer;
 begin
@@ -122,7 +122,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicPlayer__m_removePlayerListener_1__pO(this: Integer; p_playerListener: Integer): Integer;
+function BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener(this: Integer; p_playerListener: Integer): Integer;
 var
   l_playerListener: Integer;
 begin
@@ -169,7 +169,7 @@ begin
   Result := BasicPlayer__uget_timeBase(this);
   Exit;
 end;
-function BasicPlayer__m_setTimeBase_1__pO(this: Integer; p_timeBase: Integer): Integer;
+function BasicPlayer__m_setTimeBase_1__pO__xTimeBase(this: Integer; p_timeBase: Integer): Integer;
 var
   l_timeBase: Integer;
 begin

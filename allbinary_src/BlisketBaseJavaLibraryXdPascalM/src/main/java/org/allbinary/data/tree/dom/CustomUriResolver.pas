@@ -71,6 +71,7 @@ var
   l_base: Integer;
   l_stringBuffer: Integer;
   l_fileAbPath: Integer;
+  jreturn_N70932: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -166,7 +167,12 @@ begin
         Break;
       end;
     end;
-    Result := StreamSource__new_1(jm_getInputStream_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath));
+    jreturn_N70932 := StreamSource__new_1(jm_getInputStream_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70932;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_TransformerException))) then

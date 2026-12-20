@@ -420,13 +420,13 @@ begin
   end;
   Result := 0;
 end;
-function ScrollMapPlayerGameInput__m_processInput_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
   l_size: Integer;
   l_key: Integer;
   l_index: Integer;
-  jfirst_N81940: Boolean;
+  jfirst_N82018: Boolean;
   l_gameKeyEvent: Integer;
   l_e: Integer;
 begin
@@ -441,14 +441,14 @@ begin
     end;
     l_key := 0;
     l_index := 0;
-    jfirst_N81940 := True;
+    jfirst_N82018 := True;
     while True do
     begin
-      if (not jfirst_N81940) then
+      if (not jfirst_N82018) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N81940 := False;
+      jfirst_N82018 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

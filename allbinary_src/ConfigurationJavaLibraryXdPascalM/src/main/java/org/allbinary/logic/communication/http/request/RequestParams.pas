@@ -160,7 +160,7 @@ begin
   end;
   Result := this;
 end;
-function RequestParams__m_setMap_1__pO(this: Integer; p_map: Integer): Integer;
+function RequestParams__m_setMap_1__pO__xMap(this: Integer; p_map: Integer): Integer;
 var
   l_map: Integer;
 begin
@@ -175,7 +175,7 @@ begin
   Result := RequestParams__uget_map(this);
   Exit;
 end;
-function RequestParams__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function RequestParams__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -184,9 +184,10 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N70374: Boolean;
+  jfirst_N72615: Boolean;
   l_key: Integer;
   l_values: Integer;
+  jreturn_N73177: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -215,14 +216,14 @@ begin
     end;
     l_size := jr_alen(l_keyArray);
     l_i := 0;
-    jfirst_N70374 := True;
+    jfirst_N72615 := True;
     while True do
     begin
-      if (not jfirst_N70374) then
+      if (not jfirst_N72615) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N70374 := False;
+      jfirst_N72615 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -267,7 +268,7 @@ begin
       begin
         Break;
       end;
-      jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_4__hOSOO(l_document, RequestData__sget_PARAMETER(), jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))));
+      jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_4__hOSOO__xDocument_String_String_String(l_document, RequestData__sget_PARAMETER(), jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))));
       if (jexc <> 0) then
       begin
         Break;
@@ -277,7 +278,12 @@ begin
     begin
       Break;
     end;
-    Result := l_node;
+    jreturn_N73177 := l_node;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73177;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -308,7 +314,7 @@ var
   l_size: Integer;
   l_stringBuffer: Integer;
   l_i: Integer;
-  jfirst_N71326: Boolean;
+  jfirst_N73567: Boolean;
   l_key: Integer;
   l_values: Integer;
 begin
@@ -339,14 +345,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N71326 := True;
+  jfirst_N73567 := True;
   while True do
   begin
-    if (not jfirst_N71326) then
+    if (not jfirst_N73567) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N71326 := False;
+    jfirst_N73567 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -361,7 +367,7 @@ begin
     begin
       Break;
     end;
-    jm_put_2__hOO(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
+    jm_put_2__hOO__xString_String(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
     if (jexc <> 0) then
     begin
       Break;

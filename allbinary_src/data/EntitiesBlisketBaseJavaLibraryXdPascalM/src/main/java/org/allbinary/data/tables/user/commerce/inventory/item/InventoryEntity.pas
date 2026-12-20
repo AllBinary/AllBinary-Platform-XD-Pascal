@@ -70,7 +70,7 @@ begin
   end;
   Result := this;
 end;
-function InventoryEntity__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function InventoryEntity__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
   l_e: Integer;
@@ -79,7 +79,7 @@ begin
   l_values := p_values;
   while True do
   begin
-    AbSqlBean__m_insert_1__hO(this, l_values);
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -160,7 +160,7 @@ begin
   end;
   Result := 0;
 end;
-function InventoryEntity__m_getItems_1__pO(this: Integer; p_storeFrontInterface: Integer): Integer;
+function InventoryEntity__m_getItems_1__pO__xStoreFrontInterface(this: Integer; p_storeFrontInterface: Integer): Integer;
 var
   l_storeFrontInterface: Integer;
   l_itemVector: Integer;
@@ -168,7 +168,7 @@ var
   l_itemHashMapVector: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N76006: Boolean;
+  jfirst_N76682: Boolean;
   l_itemHashMap: Integer;
   l_category: Integer;
 begin
@@ -195,7 +195,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_itemHashMapVector := AbSqlBean__m_getRows_1__hO(this, l_keysAndValues);
+  l_itemHashMapVector := AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -208,14 +208,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N76006 := True;
+  jfirst_N76682 := True;
   while True do
   begin
-    if (not jfirst_N76006) then
+    if (not jfirst_N76682) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N76006 := False;
+    jfirst_N76682 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -234,7 +234,7 @@ begin
       end;
       if ((jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_category) = 0) and (jm_startsWith_1__hS(l_category, jm_getCategoryPath_0(l_storeFrontInterface)) <> 0)) then
       begin
-        jm_add_1__hO(l_itemVector, BasicItem__new_1(l_itemHashMap));
+        jm_add_1__hO__xBasicItem(l_itemVector, BasicItem__new_1(l_itemHashMap));
         if (jexc <> 0) then
         begin
           Break;
@@ -270,7 +270,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_itemHashMap := AbSqlBean__m_getRow_1__hO(this, l_keysAndValues);
+  l_itemHashMap := AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keysAndValues);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -701,13 +701,13 @@ begin
   Result := AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
   Exit;
 end;
-function InventoryEntity__m_update_1__pO(this: Integer; p_updatedValues: Integer): Integer;
+function InventoryEntity__m_update_1__pO__xHashMap(this: Integer; p_updatedValues: Integer): Integer;
 var
   l_updatedValues: Integer;
 begin
   Result := 0;
   l_updatedValues := p_updatedValues;
-  AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_ID(InventoryEntity__uget_basicItemData(this)), jm_get_1__hS(l_updatedValues, jgetf_ID(InventoryEntity__uget_basicItemData(this))), l_updatedValues);
+  AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_ID(InventoryEntity__uget_basicItemData(this)), jm_get_1__hS(l_updatedValues, jgetf_ID(InventoryEntity__uget_basicItemData(this))), l_updatedValues);
   if (jexc <> 0) then
   begin
     Result := 0;

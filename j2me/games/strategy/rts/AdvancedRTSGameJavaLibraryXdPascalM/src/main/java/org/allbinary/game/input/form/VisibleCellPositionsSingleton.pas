@@ -116,7 +116,7 @@ begin
   end;
   Result := this;
 end;
-function VisibleCellPositionsSingleton__m_init_1__pO(this: Integer; p_simpleTiledLayer: Integer): Integer;
+function VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer(this: Integer; p_simpleTiledLayer: Integer): Integer;
 var
   l_simpleTiledLayer: Integer;
   l_rows: Integer;
@@ -164,7 +164,7 @@ begin
   end;
   Result := 0;
 end;
-function VisibleCellPositionsSingleton__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -178,7 +178,7 @@ begin
   end;
   Result := 0;
 end;
-function VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO(this: Integer; p_event: Integer): Integer;
+function VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent(this: Integer; p_event: Integer): Integer;
 var
   l_event: Integer;
 begin
@@ -187,7 +187,7 @@ begin
   VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer(this, VisibleCellPositionsSingleton__uget_simpleTiledLayer(this));
   Result := 0;
 end;
-function VisibleCellPositionsSingleton__m_onMoveEvent_1__pO(this: Integer; p_scrollMapEvent: Integer): Integer;
+function VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent(this: Integer; p_scrollMapEvent: Integer): Integer;
 var
   l_scrollMapEvent: Integer;
 begin
@@ -201,7 +201,7 @@ begin
   end;
   Result := 0;
 end;
-function VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO(this: Integer; p_list: Integer): Integer;
+function VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_index: Integer;
@@ -241,7 +241,7 @@ begin
   end;
   Result := 0;
 end;
-function VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO(this: Integer; p_list: Integer): Integer;
+function VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_index: Integer;
@@ -360,7 +360,7 @@ begin
   end;
   Result := 0;
 end;
-function VisibleCellPositionsSingleton__m_addCellPositions_1__pO(this: Integer; p_list: Integer): Integer;
+function VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_index: Integer;
@@ -400,7 +400,7 @@ begin
   end;
   Result := 0;
 end;
-function VisibleCellPositionsSingleton__m_isVisible_1__pO(this: Integer; p_cellPosition: Integer): Integer;
+function VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition(this: Integer; p_cellPosition: Integer): Integer;
 var
   l_cellPosition: Integer;
 begin
@@ -434,7 +434,7 @@ begin
   end;
   Result := 0;
 end;
-function VisibleCellPositionsSingleton__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -448,7 +448,7 @@ begin
   end;
   Result := 0;
 end;
-function VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO(this: Integer; p_simpleTiledLayer: Integer): Integer;
+function VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer(this: Integer; p_simpleTiledLayer: Integer): Integer;
 var
   l_simpleTiledLayer: Integer;
 begin

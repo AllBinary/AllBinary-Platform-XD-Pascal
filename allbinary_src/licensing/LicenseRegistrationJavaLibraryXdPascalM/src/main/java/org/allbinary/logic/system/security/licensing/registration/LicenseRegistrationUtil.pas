@@ -100,7 +100,7 @@ begin
     begin
       Break;
     end;
-    jm_get_1__hO(XmlRpcRemoteLicenseRegistrationClient__new_1(l_abeClientInformation), l_hashtable);
+    jm_get_1__hO__xABHashtable(XmlRpcRemoteLicenseRegistrationClient__new_1(l_abeClientInformation), l_hashtable);
     if (jexc <> 0) then
     begin
       Break;

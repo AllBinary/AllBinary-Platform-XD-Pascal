@@ -69,7 +69,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseServiceReference__m_compareTo_1__pO(this: Integer; p_o: Integer): Integer;
+function BaseServiceReference__m_compareTo_1__pO__xAny(this: Integer; p_o: Integer): Integer;
 var
   l_o: Integer;
 begin

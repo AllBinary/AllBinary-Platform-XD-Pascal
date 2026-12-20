@@ -87,7 +87,7 @@ var
   l_shipping: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70384: Boolean;
+  jfirst_N70494: Boolean;
   l_error: Integer;
 begin
   Result := 0;
@@ -100,14 +100,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70384 := True;
+  jfirst_N70494 := True;
   while True do
   begin
-    if (not jfirst_N70384) then
+    if (not jfirst_N70494) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70384 := False;
+    jfirst_N70494 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

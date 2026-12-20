@@ -81,7 +81,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getHost_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getHost_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -93,25 +93,25 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getUserNameKey_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getUserNameKey_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getUserName_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getUserName_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getPasswordKey_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getPasswordKey_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getPassword_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getPassword_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -166,7 +166,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getSchema_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getSchema_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -178,7 +178,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getServer_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getServer_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -192,7 +192,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getPort_0(this)));
+    jm_append_1__hO(l_stringBuffer, jm_getPort_0(this));
     if (jexc <> 0) then
     begin
       Result := 0;

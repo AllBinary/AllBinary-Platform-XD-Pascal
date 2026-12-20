@@ -86,7 +86,7 @@ begin
   end;
   Result := this;
 end;
-function ViewSwapper__m_setMainViews_1__pA(this: Integer; p_viewArray: Integer): Integer;
+function ViewSwapper__m_setMainViews_1__pA__xViewA(this: Integer; p_viewArray: Integer): Integer;
 var
   l_viewArray: Integer;
 begin
@@ -95,7 +95,7 @@ begin
   ViewSwapper__uset_mainViewArray(this, l_viewArray);
   Result := 0;
 end;
-function ViewSwapper__m_setTopViewArray_1__pA(this: Integer; p_topViewArray: Integer): Integer;
+function ViewSwapper__m_setTopViewArray_1__pA__xViewA(this: Integer; p_topViewArray: Integer): Integer;
 var
   l_topViewArray: Integer;
 begin

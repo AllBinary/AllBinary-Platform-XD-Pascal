@@ -98,7 +98,7 @@ begin
   ResourceUtil__uset_ext(this, l_ext);
   Result := 0;
 end;
-function ResourceUtil__m_setClassLoader_1__pO(this: Integer; p_classLoader: Integer): Integer;
+function ResourceUtil__m_setClassLoader_1__pO__xClassLoader(this: Integer; p_classLoader: Integer): Integer;
 var
   l_classLoader: Integer;
 begin
@@ -164,7 +164,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray);
+    jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -176,7 +176,7 @@ begin
   Result := l_inputStream;
   Exit;
 end;
-function ResourceUtil__m_addResource_2__pSO(this: Integer; p_resource: Integer; p_value: Integer): Integer;
+function ResourceUtil__m_addResource_2__pSO__xString_Integer(this: Integer; p_resource: Integer; p_value: Integer): Integer;
 var
   l_resource: Integer;
   l_value: Integer;

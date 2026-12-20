@@ -548,7 +548,7 @@ var
   l_commandArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N105469: Boolean;
+  jfirst_N100806: Boolean;
 begin
   Result := 0;
   l_cmdListener := p_cmdListener;
@@ -566,14 +566,14 @@ begin
   end;
   l_size := jr_alen(l_commandArray);
   l_index := 0;
-  jfirst_N105469 := True;
+  jfirst_N100806 := True;
   while True do
   begin
-    if (not jfirst_N105469) then
+    if (not jfirst_N100806) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N105469 := False;
+    jfirst_N100806 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -53,7 +53,7 @@ begin
   Result := 0;
   ClassLoaderUtil__clinit();
   l_anyType := p_anyType;
-  l_classLoader := jm_getClassLoader_0(jr_classNameOf(l_anyType));
+  l_classLoader := jm_getClassLoader_0(Object__m_getClass_0(l_anyType));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -61,7 +61,7 @@ begin
   end;
   if (l_classLoader <> 0) then
   begin
-    Result := jr_concat(jr_str(jls_a2a1680d328dc081), jr_classNameOf(l_classLoader));
+    Result := jr_concat(jr_str(jls_a2a1680d328dc081), jm_getName_0(Object__m_getClass_0(l_classLoader)));
     Exit;
   end;
   jthrow(Exception__new_1(jr_str(jls_71cc729cc29a1ecf)));

@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI(this: Integer; p_layerInterface: Integer; p_location: Integer): Integer;
+function HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI__xAllBinaryLayer_int(this: Integer; p_layerInterface: Integer; p_location: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_location: Integer;
@@ -65,7 +65,7 @@ begin
   Result := 0;
   Exit;
 end;
-function HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO(this: Integer; p_animationInterface: Integer): Integer;
+function HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation(this: Integer; p_animationInterface: Integer): Integer;
 var
   l_animationInterface: Integer;
 begin
@@ -74,7 +74,7 @@ begin
   Result := 0;
   Exit;
 end;
-function HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+function HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this: Integer; p_scaleProperties: Integer): Integer;
 var
   l_scaleProperties: Integer;
 begin

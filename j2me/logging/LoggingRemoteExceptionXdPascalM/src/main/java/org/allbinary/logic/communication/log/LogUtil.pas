@@ -92,7 +92,7 @@ begin
   end;
   Result := this;
 end;
-function LogUtil__m_putL_1__pO(this: Integer; p_log: Integer): Integer;
+function LogUtil__m_putL_1__pO__xLog(this: Integer; p_log: Integer): Integer;
 var
   l_log: Integer;
   l_specialMessage: Integer;
@@ -131,7 +131,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception);
+  jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -139,7 +139,7 @@ begin
   end;
   Result := 0;
 end;
-function LogUtil__m_putF_3__pSOS(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer): Integer;
+function LogUtil__m_putF_3__pSOS__xString_Any_String(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer): Integer;
 var
   l_specialMessage: Integer;
   l_anyType: Integer;
@@ -163,7 +163,7 @@ begin
   l_functionName := p_functionName;
   Result := 0;
 end;
-function LogUtil__m_put_4__pSOSO(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer; p_exception: Integer): Integer;
+function LogUtil__m_put_4__pSOSO__xString_Any_String_Any(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer; p_exception: Integer): Integer;
 var
   l_specialMessage: Integer;
   l_anyType: Integer;
@@ -181,12 +181,12 @@ begin
   l_exception := p_exception;
   if (l_exception <> 0) then
   begin
-    if (jm_compareTo_1__hS(jr_classNameOf(l_exception), jm_getName_0(jr_str(jls_2e97dbf00f5b9826))) = 0) then
+    if (jm_compareTo_1__hS(jm_getName_0(Object__m_getClass_0(l_exception)), jm_getName_0(jr_classObject(jcid_XmlRpcException))) = 0) then
     begin
       Result := 0;
       Exit;
     end;
-    if (jm_compareTo_1__hS(jr_classNameOf(l_exception), jm_getName_0(jr_str(jls_be3bf3cb01e0cae1))) = 0) then
+    if (jm_compareTo_1__hS(jm_getName_0(Object__m_getClass_0(l_exception)), jm_getName_0(jr_classObject(jcid_IOException))) = 0) then
     begin
       Result := 0;
       Exit;
@@ -200,16 +200,16 @@ begin
         Exit;
       end;
       LogUtil__uset_isFirstException(this, 0);
-      if ((l_anyType <> 0) and (jr_classNameOf(l_anyType) <> 0)) then
+      if ((l_anyType <> 0) and (jm_getName_0(Object__m_getClass_0(l_anyType)) <> 0)) then
       begin
-        l_className := jr_newString1(jr_classNameOf(l_anyType));
+        l_className := jr_newString1(jm_getName_0(Object__m_getClass_0(l_anyType)));
         if (jexc <> 0) then
         begin
           Result := 0;
           Exit;
         end;
       end;
-      l_message := jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+      l_message := jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -260,7 +260,7 @@ begin
         begin
           Break;
         end;
-        jm_get_1__hO(XmlRpcRemoteLogClient__new_1(LogUtil__uget_abeClientInformation(this)), l_hashtable);
+        jm_get_1__hO__xABHashtable(XmlRpcRemoteLogClient__new_1(LogUtil__uget_abeClientInformation(this)), l_hashtable);
         if (jexc <> 0) then
         begin
           Break;
@@ -293,9 +293,7 @@ begin
   end;
   Result := 0;
 end;
-// jstr jls_2e97dbf00f5b9826 "XmlRpcException"
 // jstr jls_78e731027d8fd50e "message"
 // jstr jls_b0d4998a26f5b574 "Exception"
-// jstr jls_be3bf3cb01e0cae1 "IOException"
 // jstr jls_c2fe6c27f15e0adb "Eeeek"
 

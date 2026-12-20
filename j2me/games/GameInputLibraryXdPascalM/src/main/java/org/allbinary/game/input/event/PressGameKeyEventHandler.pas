@@ -132,17 +132,17 @@ function PressGameKeyEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this
 var
   l_eventObject: Integer;
   l_index: Integer;
-  jfirst_N67936: Boolean;
+  jfirst_N68945: Boolean;
   l_playerGameInput: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_index := jm_size_0(PressGameKeyEventHandler__uget_list(this));
-  jfirst_N67936 := True;
+  jfirst_N68945 := True;
   while True do
   begin
-    jfirst_N67936 := False;
+    jfirst_N68945 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

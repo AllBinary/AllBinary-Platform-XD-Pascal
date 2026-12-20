@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function ImageFileFilter__m_accept_1__pO(this: Integer; p_f: Integer): Integer;
+function ImageFileFilter__m_accept_1__pO__xFile(this: Integer; p_f: Integer): Integer;
 var
   l_f: Integer;
   l_s: Integer;

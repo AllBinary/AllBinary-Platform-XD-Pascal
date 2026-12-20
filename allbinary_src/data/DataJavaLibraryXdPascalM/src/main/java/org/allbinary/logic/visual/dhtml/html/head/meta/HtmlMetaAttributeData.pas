@@ -53,7 +53,7 @@ begin
   end;
   Result := this;
 end;
-function HtmlMetaAttributeData__m_equals_1__pO(this: Integer; p_htmlMetaAttributeData: Integer): Integer;
+function HtmlMetaAttributeData__m_equals_1__pO__xHtmlMetaAttributeData(this: Integer; p_htmlMetaAttributeData: Integer): Integer;
 var
   l_htmlMetaAttributeData: Integer;
 begin

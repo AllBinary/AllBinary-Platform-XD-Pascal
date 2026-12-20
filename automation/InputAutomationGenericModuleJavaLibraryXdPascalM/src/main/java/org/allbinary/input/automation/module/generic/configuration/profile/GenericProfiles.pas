@@ -117,7 +117,7 @@ begin
       Result := 0;
       Exit;
     end;
-    l_length := jm_read_1__hA(l_idFile, l_bytes);
+    l_length := jm_read_1__hA__xbyteA(l_idFile, l_bytes);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -147,7 +147,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_putF_3__hSOS(GenericProfiles__uget_logUtil(this), jr_concat(jr_str(jls_a802e3eaf83faae6), jr_strOf(jm_getLength_0(l_nodeList))), this, jr_str(jls_7ce8f415cbdbd467));
+    jm_putF_3__hSOS(GenericProfiles__uget_logUtil(this), jr_concat(jr_str(jls_a802e3eaf83faae6), jr_strOfLong(jm_getLength_0(l_nodeList))), this, jr_str(jls_7ce8f415cbdbd467));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -155,7 +155,7 @@ begin
     end;
     if (l_nodeList <> 0) then
     begin
-      jm_initProfiles_1__hU(this, jm_item_1__hI(l_nodeList, 0));
+      jm_initProfiles_1__hU__xNode(this, jm_item_1__hI(l_nodeList, 0));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -210,12 +210,12 @@ begin
   end;
   Result := this;
 end;
-function GenericProfiles__m_initProfiles_1__pO(this: Integer; p_node: Integer): Integer;
+function GenericProfiles__m_initProfiles_1__pO__xNode(this: Integer; p_node: Integer): Integer;
 var
   l_node: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N71762: Boolean;
+  jfirst_N74869: Boolean;
   l_profileNameNode: Integer;
   l_genericProfile: Integer;
 begin
@@ -228,14 +228,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71762 := True;
+  jfirst_N74869 := True;
   while True do
   begin
-    if (not jfirst_N71762) then
+    if (not jfirst_N74869) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71762 := False;
+    jfirst_N74869 := False;
     if (not (l_index < jm_getLength_0(l_nodeList))) then
     begin
       Break;
@@ -252,7 +252,7 @@ begin
       begin
         Break;
       end;
-      jm_put_2__hSO(GenericProfiles__uget_hashMap(this), jm_getName_0(l_genericProfile), l_genericProfile);
+      jm_put_2__hSO__xString_GenericProfile(GenericProfiles__uget_hashMap(this), jm_getName_0(l_genericProfile), l_genericProfile);
       if (jexc <> 0) then
       begin
         Break;
@@ -315,7 +315,7 @@ var
 begin
   Result := 0;
   l_name := p_name;
-  jm_put_2__hSO(GenericProfiles__uget_hashMap(this), l_name, GenericProfile__new_1(l_name));
+  jm_put_2__hSO__xString_GenericProfile(GenericProfiles__uget_hashMap(this), l_name, GenericProfile__new_b_1(l_name));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -373,7 +373,7 @@ begin
   end;
   Result := 0;
 end;
-function GenericProfiles__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function GenericProfiles__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -381,7 +381,7 @@ var
   l_nameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73066: Boolean;
+  jfirst_N76173: Boolean;
   l_genericProfile: Integer;
 begin
   Result := 0;
@@ -406,24 +406,24 @@ begin
   end;
   l_size := jr_alen(l_nameArray);
   l_index := 0;
-  jfirst_N73066 := True;
+  jfirst_N76173 := True;
   while True do
   begin
-    if (not jfirst_N73066) then
+    if (not jfirst_N76173) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73066 := False;
+    jfirst_N76173 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
-    l_genericProfile := jm_get_1__hO(GenericProfiles__uget_hashMap(this), jr_aget(l_nameArray, l_index));
+    l_genericProfile := jm_get_1__hO__xString(GenericProfiles__uget_hashMap(this), jr_aget(l_nameArray, l_index));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_genericProfile, l_document));
+    jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_genericProfile, l_document));
     if (jexc <> 0) then
     begin
       Break;
@@ -449,13 +449,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_node := jm_toXmlNode_1__hO(this, l_document);
+  l_node := jm_toXmlNode_1__hO__xDocument(this, l_document);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_document, l_node);
+  jm_appendChild_1__hO__xNode(l_document, l_node);
   if (jexc <> 0) then
   begin
     Result := 0;

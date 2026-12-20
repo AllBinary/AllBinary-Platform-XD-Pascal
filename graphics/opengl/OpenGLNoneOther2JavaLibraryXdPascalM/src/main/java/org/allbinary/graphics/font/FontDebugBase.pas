@@ -73,7 +73,7 @@ begin
   Result := FontDebugBase__sget_instanceBase();
   Exit;
 end;
-function FontDebugBase__m_debugMetrics_4__pODOO(this: Integer; p_currentFont: Integer; p_convertedTextSize: Integer; p_displayMetrics: Integer; p_stringBuffer: Integer): Integer;
+function FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker(this: Integer; p_currentFont: Integer; p_convertedTextSize: Integer; p_displayMetrics: Integer; p_stringBuffer: Integer): Integer;
 var
   l_currentFont: Integer;
   l_convertedTextSize: Integer;
@@ -87,7 +87,7 @@ begin
   l_stringBuffer := p_stringBuffer;
   Result := 0;
 end;
-function FontDebugBase__m_debugDpi_2__pIO(this: Integer; p_densityDpi: Integer; p_stringBuffer: Integer): Integer;
+function FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker(this: Integer; p_densityDpi: Integer; p_stringBuffer: Integer): Integer;
 var
   l_densityDpi: Integer;
   l_stringBuffer: Integer;
@@ -97,7 +97,7 @@ begin
   l_stringBuffer := p_stringBuffer;
   Result := 0;
 end;
-function FontDebugBase__m_debugDimension_4__pODIO(this: Integer; p_currentFont: Integer; p_convertedTextSize: Integer; p_longestDimensionTotalPixels: Integer; p_stringBuffer: Integer): Integer;
+function FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker(this: Integer; p_currentFont: Integer; p_convertedTextSize: Integer; p_longestDimensionTotalPixels: Integer; p_stringBuffer: Integer): Integer;
 var
   l_currentFont: Integer;
   l_convertedTextSize: Integer;

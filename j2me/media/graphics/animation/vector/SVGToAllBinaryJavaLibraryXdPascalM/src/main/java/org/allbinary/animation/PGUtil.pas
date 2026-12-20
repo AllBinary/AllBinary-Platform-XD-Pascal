@@ -66,7 +66,7 @@ begin
   Result := PGUtil__sget_instance();
   Exit;
 end;
-function PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI(this: Integer; p_x0: Integer; p_y0: Integer; p_x1: Integer; p_y1: Integer; p_x2: Integer; p_y2: Integer; p_x3: Integer; p_y3: Integer; p_outX: Integer; p_outY: Integer; p_count: Integer; p_maxPoints: Integer): Integer;
+function PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int(this: Integer; p_x0: Integer; p_y0: Integer; p_x1: Integer; p_y1: Integer; p_x2: Integer; p_y2: Integer; p_x3: Integer; p_y3: Integer; p_outX: Integer; p_outY: Integer; p_count: Integer; p_maxPoints: Integer): Integer;
 var
   l_x0: Integer;
   l_y0: Integer;

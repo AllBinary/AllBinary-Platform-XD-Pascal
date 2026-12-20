@@ -90,6 +90,8 @@ end;
 function BasketHelper__m_isBasketEmpty_0(this: Integer): Integer;
 var
   l_basket: Integer;
+  jreturn_N71867: Integer;
+  jreturn_N71840: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -102,12 +104,22 @@ begin
     end;
     if (jm_intValue_0(jm_getNumberOfItems_0(l_basket)) <= 0) then
     begin
-      Result := 1;
+      jreturn_N71867 := 1;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71867;
       Exit;
     end
     else
     begin
-      Result := 0;
+      jreturn_N71840 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71840;
       Exit;
     end;
     Break;

@@ -55,7 +55,7 @@ begin
   end;
   Result := this;
 end;
-function XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(this: Integer; p_anyType: Integer; p_cryptInterface: Integer): Integer;
+function XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO__xAny_CryptInterface(this: Integer; p_anyType: Integer; p_cryptInterface: Integer): Integer;
 var
   l_anyType: Integer;
   l_cryptInterface: Integer;
@@ -66,7 +66,9 @@ var
   l_hashtable: Integer;
   l_result: Integer;
   l_resultHashtable: Integer;
+  jreturn_N72324: Integer;
   l_abeLicenseInterface: Integer;
+  jreturn_N72531: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -119,7 +121,7 @@ begin
     begin
       Break;
     end;
-    jm_setClient_1__hO(this, l_xmlRpcClient);
+    jm_setClient_1__hO__xXmlRpcClient(this, l_xmlRpcClient);
     if (jexc <> 0) then
     begin
       Break;
@@ -139,7 +141,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(l_param, l_hashtable);
+    jm_add_1__hO__xABHashtable(l_param, l_hashtable);
     if (jexc <> 0) then
     begin
       Break;
@@ -155,14 +157,19 @@ begin
       Break;
     end;
     l_resultHashtable := l_result;
-    if (AbeClientLicense__s_hasRequiredKeys_1__hO(l_resultHashtable) = 0) then
+    if (AbeClientLicense__s_hasRequiredKeys_1__hO__xABHashtable(l_resultHashtable) = 0) then
     begin
       jm_putF_3__hUOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this), XmlRpcAbeLicenseRetrievalClient__uget_INVALID(this), this, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this)));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jm_tryAnother_1__hO(this, l_anyType);
+      jreturn_N72324 := jm_tryAnother_1__hO__xAny(this, l_anyType);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72324;
       Exit;
     end;
     l_abeLicenseInterface := AbeClientLicense__new_1(l_resultHashtable);
@@ -176,7 +183,12 @@ begin
       Break;
     end;
     XmlRpcAbeLicenseRetrievalClient__uset_isOnline(this, 1);
-    Result := l_abeLicenseInterface;
+    jreturn_N72531 := l_abeLicenseInterface;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72531;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_IOException))) then
@@ -197,7 +209,7 @@ begin
     end;
     if (jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcAbeLicenseRetrievalClient__uget_HOST_NOT_RESOLVED(this)) = 0) then
     begin
-      Result := jm_tryAnother_1__hO(this, l_anyType);
+      Result := jm_tryAnother_1__hO__xAny(this, l_anyType);
       Exit;
     end
     else
@@ -221,7 +233,7 @@ begin
       Result := 0;
       Exit;
     end;
-    Result := jm_tryAnother_1__hO(this, l_anyType);
+    Result := jm_tryAnother_1__hO__xAny(this, l_anyType);
     Exit;
   end
   else if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -234,7 +246,7 @@ begin
       Result := 0;
       Exit;
     end;
-    Result := jm_tryAnother_1__hO(this, l_anyType);
+    Result := jm_tryAnother_1__hO__xAny(this, l_anyType);
     Exit;
   end;
   if (jexc <> 0) then

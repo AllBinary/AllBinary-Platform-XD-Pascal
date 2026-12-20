@@ -79,7 +79,7 @@ begin
   Result := ImageCompleteUtil__sget_instance();
   Exit;
 end;
-function ImageCompleteUtil__m_waitForImage_2__pOS(this: Integer; p_image: Integer; p_name: Integer): Integer;
+function ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(this: Integer; p_image: Integer; p_name: Integer): Integer;
 var
   l_image: Integer;
   l_name: Integer;
@@ -89,7 +89,7 @@ begin
   l_name := p_name;
   Result := 0;
 end;
-function ImageCompleteUtil__m_isReady_3__pOSO(this: Integer; p_image: Integer; p_name: Integer; p_timeDelayHelper: Integer): Integer;
+function ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper(this: Integer; p_image: Integer; p_name: Integer; p_timeDelayHelper: Integer): Integer;
 var
   l_image: Integer;
   l_name: Integer;
@@ -122,7 +122,7 @@ begin
   end;
   if (jm_isReady_0(l_image) = 0) then
   begin
-    jm_init_1__hU(l_image, jm_getImage_0(l_image));
+    jm_init_1__hU__xAny(l_image, jm_getImage_0(l_image));
     if (jexc <> 0) then
     begin
       Result := 0;

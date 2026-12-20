@@ -114,7 +114,7 @@ begin
   Result := ResourceUtil__uget_context(this);
   Exit;
 end;
-function ResourceUtil__m_setContextFromActivity_1__pO(this: Integer; p_activity: Integer): Integer;
+function ResourceUtil__m_setContextFromActivity_1__pO__xActivity(this: Integer; p_activity: Integer): Integer;
 var
   l_activity: Integer;
 begin
@@ -123,7 +123,7 @@ begin
   ResourceUtil__uset_context(this, l_activity);
   Result := 0;
 end;
-function ResourceUtil__m_setContext_1__pO(this: Integer; p_aContext: Integer): Integer;
+function ResourceUtil__m_setContext_1__pO__xContext(this: Integer; p_aContext: Integer): Integer;
 var
   l_aContext: Integer;
 begin
@@ -157,7 +157,7 @@ begin
   Result := l_value;
   Exit;
 end;
-function ResourceUtil__m_addResource_2__pSO(this: Integer; p_resource: Integer; p_value: Integer): Integer;
+function ResourceUtil__m_addResource_2__pSO__xString_Integer(this: Integer; p_resource: Integer; p_value: Integer): Integer;
 var
   l_resource: Integer;
   l_value: Integer;
@@ -173,7 +173,7 @@ begin
       Result := 0;
       Exit;
     end;
-    if (jm_containsDuplicate_2__hSO(this, l_resource, l_value) <> 0) then
+    if (jm_containsDuplicate_2__hSO__xString_Integer(this, l_resource, l_value) <> 0) then
     begin
       ForcedLogUtil__s_log_2__hSO(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_2247c86cc9e16bae)), l_resource)), this);
       if (jexc <> 0) then
@@ -183,7 +183,7 @@ begin
       end;
     end;
   end;
-  jm_put_2__hSO(ResourceUtil__uget_hashMap(this), l_resource, l_value);
+  jm_put_2__hSO__xString_Integer(ResourceUtil__uget_hashMap(this), l_resource, l_value);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -191,13 +191,13 @@ begin
   end;
   Result := 0;
 end;
-function ResourceUtil__m_containsDuplicate_2__pSO(this: Integer; p_resource: Integer; p_value: Integer): Integer;
+function ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer(this: Integer; p_resource: Integer; p_value: Integer): Integer;
 var
   l_resource: Integer;
   l_value: Integer;
   l_objectArray: Integer;
   l_index: Integer;
-  jfirst_N72382: Boolean;
+  jfirst_N74658: Boolean;
   l_integer: Integer;
 begin
   Result := 0;
@@ -210,16 +210,16 @@ begin
     Exit;
   end;
   l_index := jr_alen(l_objectArray);
-  jfirst_N72382 := True;
+  jfirst_N74658 := True;
   while True do
   begin
-    jfirst_N72382 := False;
+    jfirst_N74658 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
       Break;
     end;
-    l_integer := jm_get_1__hO(ResourceUtil__uget_hashMap(this), jr_aget(l_objectArray, l_index));
+    l_integer := jm_get_1__hO__xAny(ResourceUtil__uget_hashMap(this), jr_aget(l_objectArray, l_index));
     if (jexc <> 0) then
     begin
       Break;
@@ -244,13 +244,13 @@ begin
   Result := 0;
   Exit;
 end;
-function ResourceUtil__m_setResources_1__pO(this: Integer; p_resources: Integer): Integer;
+function ResourceUtil__m_setResources_1__pO__xResources(this: Integer; p_resources: Integer): Integer;
 var
   l_resources: Integer;
 begin
   Result := 0;
   l_resources := p_resources;
-  jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_986e2fa346344272)), jr_classNameOf(l_resources))), this, jr_str(jls_d585e31cc2722a3c));
+  jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_986e2fa346344272)), jm_getName_0(Object__m_getClass_0(l_resources)))), this, jr_str(jls_d585e31cc2722a3c));
   if (jexc <> 0) then
   begin
     Result := 0;

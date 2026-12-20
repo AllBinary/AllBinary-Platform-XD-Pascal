@@ -81,7 +81,7 @@ begin
     begin
       Break;
     end;
-    jm_put_2__hSO(l_whereHashMap, OrderData__sget_ID(), l_orderNumber);
+    jm_put_2__hSO__xString_String(l_whereHashMap, OrderData__sget_ID(), l_orderNumber);
     if (jexc <> 0) then
     begin
       Break;
@@ -91,7 +91,7 @@ begin
     begin
       Break;
     end;
-    AbSqlBean__m_deleteWhere_1__hO(this, l_whereHashMap);
+    AbSqlBean__m_deleteWhere_1__hO__xHashMap(this, l_whereHashMap);
     if (jexc <> 0) then
     begin
       Break;
@@ -127,7 +127,7 @@ begin
   end;
   Result := 0;
 end;
-function TransactionEntity__m_add_3__pSSO(this: Integer; p_userName: Integer; p_orderNumber: Integer; p_paymentTransactionInterface: Integer): Integer;
+function TransactionEntity__m_add_3__pSSO__xString_String_PaymentTransactionInterface(this: Integer; p_userName: Integer; p_orderNumber: Integer; p_paymentTransactionInterface: Integer): Integer;
 var
   l_userName: Integer;
   l_orderNumber: Integer;
@@ -183,7 +183,7 @@ begin
     begin
       Break;
     end;
-    AbSqlBean__m_insert_1__hO(this, l_values);
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
     if (jexc <> 0) then
     begin
       Break;

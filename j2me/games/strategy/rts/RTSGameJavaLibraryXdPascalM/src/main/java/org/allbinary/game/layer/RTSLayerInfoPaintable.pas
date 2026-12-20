@@ -63,7 +63,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayerInfoPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function RTSLayerInfoPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -77,7 +77,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO(this: Integer; p_hudPaintable: Integer): Integer;
+function RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable(this: Integer; p_hudPaintable: Integer): Integer;
 var
   l_hudPaintable: Integer;
 begin
@@ -86,7 +86,7 @@ begin
   RTSLayerInfoPaintable__uset_initUpdatePaintable(this, l_hudPaintable);
   Result := 0;
 end;
-function RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO(this: Integer; p_hudPaintable: Integer): Integer;
+function RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable(this: Integer; p_hudPaintable: Integer): Integer;
 var
   l_hudPaintable: Integer;
 begin

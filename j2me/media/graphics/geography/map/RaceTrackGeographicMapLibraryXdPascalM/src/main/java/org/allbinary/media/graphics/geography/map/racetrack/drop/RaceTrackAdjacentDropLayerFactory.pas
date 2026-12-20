@@ -103,7 +103,7 @@ begin
   Result := jm_getRandom_1__hO(RaceTrackAdjacentDropLayerFactory__uget_basicArrayListUtil(this), RaceTrackAdjacentDropLayerFactory__uget_list(this));
   Exit;
 end;
-function RaceTrackAdjacentDropLayerFactory__m_add_1__pO(this: Integer; p_layerInterfaceFactoryInterface: Integer): Integer;
+function RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface(this: Integer; p_layerInterfaceFactoryInterface: Integer): Integer;
 var
   l_layerInterfaceFactoryInterface: Integer;
 begin

@@ -74,7 +74,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setGenericProfileActions_1__hO(this, l_genericProfileActions);
+  jm_setGenericProfileActions_1__hO__xGenericProfileActions(this, l_genericProfileActions);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -106,7 +106,7 @@ var
   l_actionNameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71987: Boolean;
+  jfirst_N77157: Boolean;
   l_actionNameString: Integer;
   l_genericProfileAction: Integer;
   l_genericProfileActionScript: Integer;
@@ -153,14 +153,14 @@ begin
     end;
     l_size := jr_alen(l_actionNameArray);
     l_index := 0;
-    jfirst_N71987 := True;
+    jfirst_N77157 := True;
     while True do
     begin
-      if (not jfirst_N71987) then
+      if (not jfirst_N77157) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71987 := False;
+      jfirst_N77157 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -191,7 +191,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_get_1__hO(l_cacheInterface, l_anyType);
+    jm_get_1__hO__xAny(l_cacheInterface, l_anyType);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -238,7 +238,7 @@ begin
   Result := TestInputAutomationCaptureWorker__uget_genericProfileActions(this);
   Exit;
 end;
-function TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO(this: Integer; p_genericProfileActions: Integer): Integer;
+function TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO__xGenericProfileActions(this: Integer; p_genericProfileActions: Integer): Integer;
 var
   l_genericProfileActions: Integer;
 begin

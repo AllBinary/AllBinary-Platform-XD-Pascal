@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function NullKeyInputViewComposite__m_setKeyInputView_1__pO(this: Integer; p_keyInputView: Integer): Integer;
+function NullKeyInputViewComposite__m_setKeyInputView_1__pO__xView(this: Integer; p_keyInputView: Integer): Integer;
 var
   l_keyInputView: Integer;
 begin
@@ -89,7 +89,7 @@ begin
   end;
   Result := 0;
 end;
-function NullKeyInputViewComposite__m_runOnUiThread_1__pO(this: Integer; p_action: Integer): Integer;
+function NullKeyInputViewComposite__m_runOnUiThread_1__pO__xRunnable(this: Integer; p_action: Integer): Integer;
 var
   l_action: Integer;
 begin

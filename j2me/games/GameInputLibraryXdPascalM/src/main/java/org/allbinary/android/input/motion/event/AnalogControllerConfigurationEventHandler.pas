@@ -132,17 +132,17 @@ function AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinar
 var
   l_eventObject: Integer;
   l_index: Integer;
-  jfirst_N67381: Boolean;
+  jfirst_N67668: Boolean;
   l_playerGameInput: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_index := jm_size_0(AnalogControllerConfigurationEventHandler__uget_list(this));
-  jfirst_N67381 := True;
+  jfirst_N67668 := True;
   while True do
   begin
-    jfirst_N67381 := False;
+    jfirst_N67668 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

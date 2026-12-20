@@ -141,16 +141,16 @@ var
   l_list: Integer;
   l_gameKeyEvent: Integer;
   l_index: Integer;
-  jfirst_N67890: Boolean;
+  jfirst_N69046: Boolean;
 begin
   Result := 0;
   l_list := GameInput__uget_gameKeyEventList(this);
   l_gameKeyEvent := 0;
   l_index := jm_size_0(l_list);
-  jfirst_N67890 := True;
+  jfirst_N69046 := True;
   while True do
   begin
-    jfirst_N67890 := False;
+    jfirst_N69046 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -183,10 +183,10 @@ var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68233: Boolean;
+  jfirst_N69389: Boolean;
   l_anyType: Integer;
   l_index2: Integer;
-  jfirst_N68296: Boolean;
+  jfirst_N69452: Boolean;
 begin
   Result := 0;
   l_removeList := GameInput__uget_removalGameKeyEventList(this);
@@ -198,14 +198,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68233 := True;
+  jfirst_N69389 := True;
   while True do
   begin
-    if (not jfirst_N68233) then
+    if (not jfirst_N69389) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68233 := False;
+    jfirst_N69389 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -216,10 +216,10 @@ begin
       Break;
     end;
     l_index2 := jm_size_0(l_list);
-    jfirst_N68296 := True;
+    jfirst_N69452 := True;
     while True do
     begin
-      jfirst_N68296 := False;
+      jfirst_N69452 := False;
       l_index2 := l_index2 - 1;
       if (not (l_index2 >= 0)) then
       begin

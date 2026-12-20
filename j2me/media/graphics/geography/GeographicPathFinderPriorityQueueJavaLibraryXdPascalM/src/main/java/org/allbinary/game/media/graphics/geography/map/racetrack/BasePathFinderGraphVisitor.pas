@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function BasePathFinderGraphVisitor__m_visit_3__pOOO(this: Integer; p_graph: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer): Integer;
+function BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList(this: Integer; p_graph: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer): Integer;
 var
   l_graph: Integer;
   l_startPathFindingNodeList: Integer;
@@ -71,7 +71,7 @@ begin
   l_endPathFindingNodeList := p_endPathFindingNodeList;
   Result := 0;
 end;
-function BasePathFinderGraphVisitor__m_fixPath_3__pOOO(this: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer; p_pathList: Integer): Integer;
+function BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(this: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer; p_pathList: Integer): Integer;
 var
   l_startPathFindingNodeList: Integer;
   l_endPathFindingNodeList: Integer;
@@ -121,7 +121,7 @@ begin
   end;
   Result := 0;
 end;
-function BasePathFinderGraphVisitor__m_isValid_1__pO(this: Integer; p_graphPath: Integer): Integer;
+function BasePathFinderGraphVisitor__m_isValid_1__pO__xAny(this: Integer; p_graphPath: Integer): Integer;
 var
   l_graphPath: Integer;
 begin
@@ -130,7 +130,7 @@ begin
   Result := 0;
   Exit;
 end;
-function BasePathFinderGraphVisitor__m_getInvalidReason_1__pO(this: Integer; p_graphPath: Integer): Integer;
+function BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xAny(this: Integer; p_graphPath: Integer): Integer;
 var
   l_graphPath: Integer;
 begin

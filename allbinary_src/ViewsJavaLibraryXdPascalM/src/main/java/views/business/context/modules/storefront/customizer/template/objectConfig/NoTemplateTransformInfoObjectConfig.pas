@@ -133,7 +133,7 @@ begin
   end;
   Result := this;
 end;
-function NoTemplateTransformInfoObjectConfig__m_generate_1__pO(this: Integer; p_objectConfigDocument: Integer): Integer;
+function NoTemplateTransformInfoObjectConfig__m_generate_1__pO__xDocument(this: Integer; p_objectConfigDocument: Integer): Integer;
 var
   l_objectConfigDocument: Integer;
   l_docString: Integer;
@@ -147,7 +147,7 @@ var
 begin
   Result := 0;
   l_objectConfigDocument := p_objectConfigDocument;
-  l_docString := XmlDocumentHelper__s_toString_1__hO(l_objectConfigDocument);
+  l_docString := XmlDocumentHelper__s_toString_1__hO__xDocument(l_objectConfigDocument);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -224,7 +224,7 @@ begin
   end;
   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
   begin
-    jm_putF_3__hSOS(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jls_29b3d12a3ed7ae73), XmlDocumentHelper__s_toString_1__hO(l_newObjectConfigDocument)), this, jr_str(jls_5af88faf08a9099a));
+    jm_putF_3__hSOS(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jls_29b3d12a3ed7ae73), XmlDocumentHelper__s_toString_1__hO__xDocument(l_newObjectConfigDocument)), this, jr_str(jls_5af88faf08a9099a));
     if (jexc <> 0) then
     begin
       Result := 0;

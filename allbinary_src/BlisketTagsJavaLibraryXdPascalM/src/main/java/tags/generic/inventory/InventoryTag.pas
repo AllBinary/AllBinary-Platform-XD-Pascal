@@ -70,7 +70,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -176,7 +176,7 @@ begin
     begin
       Break;
     end;
-    l_helperClass := jr_classNameOf(l_anyType);
+    l_helperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -266,6 +266,9 @@ begin
 end;
 function InventoryTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N73002: Integer;
+  jreturn_N72923: Integer;
+  jreturn_N72841: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -290,7 +293,12 @@ begin
         begin
           Break;
         end;
-        Result := InventoryTag__uget_EVAL_BODY_INCLUDE(this);
+        jreturn_N73002 := InventoryTag__uget_EVAL_BODY_INCLUDE(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N73002;
         Exit;
       end
       else if (jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEWSUMMARY()) = 0) then
@@ -310,7 +318,12 @@ begin
         begin
           Break;
         end;
-        Result := InventoryTag__uget_EVAL_BODY_INCLUDE(this);
+        jreturn_N72923 := InventoryTag__uget_EVAL_BODY_INCLUDE(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72923;
         Exit;
       end
       else if (jm_compareTo_1__hU(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) = 0) then
@@ -325,7 +338,12 @@ begin
         begin
           Break;
         end;
-        Result := StoreValidationTransformTag__m_doStartTag_0(this);
+        jreturn_N72841 := StoreValidationTransformTag__m_doStartTag_0(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72841;
         Exit;
       end
       else

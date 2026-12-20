@@ -107,7 +107,7 @@ begin
   Result := l_keyDirection;
   Exit;
 end;
-function BasicDirectionAIHelper__m_getAIKeyPressed_1__pO(this: Integer; p_frame: Integer): Integer;
+function BasicDirectionAIHelper__m_getAIKeyPressed_1__pO__xInteger(this: Integer; p_frame: Integer): Integer;
 var
   l_frame: Integer;
   l_angle: Integer;
@@ -132,7 +132,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO(this: Integer; p_geographicMapDirectionData: Integer): Integer;
+function BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO__xDirection(this: Integer; p_geographicMapDirectionData: Integer): Integer;
 var
   l_geographicMapDirectionData: Integer;
   l_keyDirection: Integer;

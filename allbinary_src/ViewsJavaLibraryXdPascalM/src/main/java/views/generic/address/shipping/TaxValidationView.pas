@@ -54,7 +54,7 @@ var
   l_streetAddressList: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72579: Boolean;
+  jfirst_N73736: Boolean;
   l_aStreetAddress: Integer;
 begin
   Result := 0;
@@ -82,14 +82,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72579 := True;
+  jfirst_N73736 := True;
   while True do
   begin
-    if (not jfirst_N72579) then
+    if (not jfirst_N73736) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72579 := False;
+    jfirst_N73736 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -126,7 +126,7 @@ begin
   Result := 0;
   Exit;
 end;
-function TaxValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function TaxValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

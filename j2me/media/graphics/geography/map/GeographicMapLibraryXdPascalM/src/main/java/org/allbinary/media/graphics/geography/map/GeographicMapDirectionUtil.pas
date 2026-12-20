@@ -86,7 +86,7 @@ begin
   end;
   Result := this;
 end;
-function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO(this: Integer; p_fromGeographicMapCellPosition: Integer; p_toGeographicMapCellPosition: Integer): Integer;
+function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this: Integer; p_fromGeographicMapCellPosition: Integer; p_toGeographicMapCellPosition: Integer): Integer;
 var
   l_fromGeographicMapCellPosition: Integer;
   l_toGeographicMapCellPosition: Integer;
@@ -166,7 +166,7 @@ begin
   Result := jgetf_NOT_BORDERED_WITH(l_directionFactory);
   Exit;
 end;
-function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO(this: Integer; p_fromGeographicMapCellPosition: Integer; p_toGeographicMapCellPosition: Integer): Integer;
+function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this: Integer; p_fromGeographicMapCellPosition: Integer; p_toGeographicMapCellPosition: Integer): Integer;
 var
   l_fromGeographicMapCellPosition: Integer;
   l_toGeographicMapCellPosition: Integer;
@@ -275,7 +275,7 @@ begin
   Result := jgetf_NOT_BORDERED_WITH(l_directionFactory);
   Exit;
 end;
-function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO(this: Integer; p_fromGeographicMapCellPosition: Integer; p_toGeographicMapCellPosition: Integer): Integer;
+function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this: Integer; p_fromGeographicMapCellPosition: Integer; p_toGeographicMapCellPosition: Integer): Integer;
 var
   l_fromGeographicMapCellPosition: Integer;
   l_toGeographicMapCellPosition: Integer;
@@ -366,7 +366,7 @@ begin
   end;
   Result := 0;
 end;
-function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO(this: Integer; p_fromGeographicMapCellPosition: Integer; p_toGeographicMapCellPosition: Integer): Integer;
+function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this: Integer; p_fromGeographicMapCellPosition: Integer; p_toGeographicMapCellPosition: Integer): Integer;
 var
   l_fromGeographicMapCellPosition: Integer;
   l_toGeographicMapCellPosition: Integer;

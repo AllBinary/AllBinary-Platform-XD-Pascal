@@ -77,13 +77,19 @@ end;
 function HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface(this: Integer; p_os: Integer): Integer;
 var
   l_os: Integer;
+  jreturn_N66945: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_os := p_os;
   while True do
   begin
-    Result := HardwareFactory__uget_SINGLETON(this);
+    jreturn_N66945 := HardwareFactory__uget_SINGLETON(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N66945;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

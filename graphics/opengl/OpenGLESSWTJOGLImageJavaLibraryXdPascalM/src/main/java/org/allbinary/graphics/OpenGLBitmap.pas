@@ -76,7 +76,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLBitmap__m_getPixels_7__pAIIIIII(this: Integer; p_pixels: Integer; p_offset: Integer; p_stride: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer): Integer;
+function OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this: Integer; p_pixels: Integer; p_offset: Integer; p_stride: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_pixels: Integer;
   l_offset: Integer;
@@ -99,7 +99,7 @@ begin
   if (jm_isMutable_0(OpenGLBitmap__uget_image(this)) <> 0) then
   begin
     l_mutableImage := OpenGLBitmap__uget_image(this);
-    jm_getRGB_7__hAIIIIII(l_mutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
+    jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_mutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -109,7 +109,7 @@ begin
   else
   begin
     l_immutableImage := OpenGLBitmap__uget_image(this);
-    jm_getRGB_7__hAIIIIII(l_immutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
+    jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_immutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -118,7 +118,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLBitmap__m_setPixels_7__pAIIIIII(this: Integer; p_pixels: Integer; p_offset: Integer; p_stride: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer): Integer;
+function OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this: Integer; p_pixels: Integer; p_offset: Integer; p_stride: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_pixels: Integer;
   l_offset: Integer;
@@ -136,7 +136,7 @@ begin
   l_y := p_y;
   l_width := p_width;
   l_height := p_height;
-  jm_setRGB2_7__hAIIIIII(OpenGLBitmap__uget_image(this), l_pixels, l_offset, l_height, l_x, l_y, l_width, l_height);
+  jm_setRGB2_7__hAIIIIII__xintA_int_int_int_int_int_int(OpenGLBitmap__uget_image(this), l_pixels, l_offset, l_height, l_x, l_y, l_width, l_height);
   if (jexc <> 0) then
   begin
     Result := 0;

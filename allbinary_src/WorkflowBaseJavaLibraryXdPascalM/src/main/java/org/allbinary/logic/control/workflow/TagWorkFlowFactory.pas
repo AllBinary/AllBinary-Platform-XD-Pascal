@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function TagWorkFlowFactory__m_getInstance_3__pOOO(this: Integer; p_abeClientInformation: Integer; p_propertiesHashMap: Integer; p_pageContext: Integer): Integer;
+function TagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext(this: Integer; p_abeClientInformation: Integer; p_propertiesHashMap: Integer; p_pageContext: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_propertiesHashMap: Integer;
@@ -82,6 +82,7 @@ var
   l_workFlowClassName: Integer;
   l_params: Integer;
   l_classes: Integer;
+  jreturn_N70737: Integer;
   l_e: Integer;
   l_stringBuffer: Integer;
   l_commonStrings: Integer;
@@ -107,12 +108,12 @@ begin
     begin
       Break;
     end;
-    jr_aset(l_classes, 0, jr_classNameOf(l_propertiesHashMap));
+    jr_aset(l_classes, 0, Object__m_getClass_0(l_propertiesHashMap));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jr_aset(l_classes, 1, jm_getClass_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str(jls_cb86803df62d7033)));
+    jr_aset(l_classes, 1, jm_getClass_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str(jls_cb86803df62d7033)));
     if (jexc <> 0) then
     begin
       Break;
@@ -127,7 +128,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params);
+    jreturn_N70737 := jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70737;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -166,7 +172,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_append_1__hS(l_stringBuffer, jr_classNameOf(TagWorkFlowFactory__sget_instance()));
+      jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(TagWorkFlowFactory__sget_instance())));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -228,7 +234,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_append_1__hS(l_stringBuffer, jr_classNameOf(TagWorkFlowFactory__sget_instance()));
+      jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(TagWorkFlowFactory__sget_instance())));
       if (jexc <> 0) then
       begin
         Result := 0;

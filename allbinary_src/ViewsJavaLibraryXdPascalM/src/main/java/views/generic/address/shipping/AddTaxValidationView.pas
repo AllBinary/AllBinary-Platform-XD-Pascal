@@ -59,12 +59,17 @@ function AddTaxValidationView__m_isValid_0(this: Integer): Integer;
 var
   l_storeFrontInterface: Integer;
   l_taxInterface: Integer;
+  jreturn_N76524: Integer;
+  jreturn_N76614: Integer;
   l_billingAddressesEntity: Integer;
   l_streetAddressList: Integer;
+  jreturn_N76769: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N75681: Boolean;
+  jfirst_N76838: Boolean;
   l_aStreetAddress: Integer;
+  jreturn_N76972: Integer;
+  jreturn_N77061: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -87,12 +92,22 @@ begin
     end;
     if (l_taxInterface = 0) then
     begin
-      Result := 0;
+      jreturn_N76524 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N76524;
       Exit;
     end;
     if (jm_isValid_2__hUO(l_taxInterface, AddTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) = 0) then
     begin
-      Result := 0;
+      jreturn_N76614 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N76614;
       Exit;
     end;
     l_billingAddressesEntity := ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this)));
@@ -107,7 +122,12 @@ begin
     end;
     if (l_streetAddressList = 0) then
     begin
-      Result := 0;
+      jreturn_N76769 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N76769;
       Exit;
     end;
     l_size := jm_size_0(l_streetAddressList);
@@ -116,14 +136,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N75681 := True;
+    jfirst_N76838 := True;
     while True do
     begin
-      if (not jfirst_N75681) then
+      if (not jfirst_N76838) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N75681 := False;
+      jfirst_N76838 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -135,7 +155,12 @@ begin
       end;
       if (jm_compareTo_1__hU(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) = 0) then
       begin
-        Result := 0;
+        jreturn_N76972 := 0;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N76972;
         Exit;
       end;
     end;
@@ -143,7 +168,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N77061 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77061;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -178,8 +208,9 @@ var
   l_streetAddressList: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N76638: Boolean;
+  jfirst_N77795: Boolean;
   l_aStreetAddress: Integer;
+  jreturn_N78025: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -235,14 +266,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N76638 := True;
+    jfirst_N77795 := True;
     while True do
     begin
-      if (not jfirst_N76638) then
+      if (not jfirst_N77795) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N76638 := False;
+      jfirst_N77795 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -265,7 +296,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N78025 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78025;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -297,7 +333,7 @@ begin
   Result := 0;
   Exit;
 end;
-function AddTaxValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function AddTaxValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

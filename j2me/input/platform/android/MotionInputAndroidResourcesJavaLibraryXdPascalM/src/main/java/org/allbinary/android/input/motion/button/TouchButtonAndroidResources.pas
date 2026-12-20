@@ -52,7 +52,7 @@ var
   l_RESOURCE_STRING_ARRAY: Integer;
   l_RESOURCE_ARRAY: Integer;
   l_index: Integer;
-  jfirst_N70302: Boolean;
+  jfirst_N70457: Boolean;
 begin
   Result := 0;
   l_resourceUtil := ResourceUtil__s_getInstance_0();
@@ -147,7 +147,7 @@ begin
     end;
     if (jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_addResource_2__hSU(l_resourceUtil, jgetf_HINT(jr_aget(l_RESOURCE_STRING_ARRAY, 2)), Integer__s_valueOf_1__hI(jgetf_ouya_o(jgetf_raw(l_androidResources))));
+      jm_addResource_2__hSU__xString_Integer(l_resourceUtil, jgetf_HINT(jr_aget(l_RESOURCE_STRING_ARRAY, 2)), Integer__s_valueOf_1__hI(jgetf_ouya_o(jgetf_raw(l_androidResources))));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -213,19 +213,19 @@ begin
     end;
   end;
   l_index := 0;
-  jfirst_N70302 := True;
+  jfirst_N70457 := True;
   while True do
   begin
-    if (not jfirst_N70302) then
+    if (not jfirst_N70457) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70302 := False;
+    jfirst_N70457 := False;
     if (not (l_index < jr_alen(l_RESOURCE_ARRAY))) then
     begin
       Break;
     end;
-    jm_addResource_2__hSU(l_resourceUtil, jgetf_RESOURCE(jr_aget(l_RESOURCE_STRING_ARRAY, l_index)), Integer__s_valueOf_1__hI(jr_aget(l_RESOURCE_ARRAY, l_index)));
+    jm_addResource_2__hSU__xString_Integer(l_resourceUtil, jgetf_RESOURCE(jr_aget(l_RESOURCE_STRING_ARRAY, l_index)), Integer__s_valueOf_1__hI(jr_aget(l_RESOURCE_ARRAY, l_index)));
     if (jexc <> 0) then
     begin
       Break;

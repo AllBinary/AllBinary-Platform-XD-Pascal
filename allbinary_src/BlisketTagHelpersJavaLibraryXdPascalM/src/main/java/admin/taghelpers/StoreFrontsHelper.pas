@@ -102,6 +102,7 @@ end;
 function StoreFrontsHelper__m_drop_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N71735: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -121,7 +122,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N71735 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71735;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -151,6 +157,7 @@ end;
 function StoreFrontsHelper__m_create_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N72161: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -170,7 +177,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N72161 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72161;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -201,6 +213,7 @@ function StoreFrontsHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N72644: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -221,7 +234,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N72644 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72644;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -252,6 +270,7 @@ function StoreFrontsHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N73116: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -259,7 +278,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_6f3446d8579a0665);
-    l_result := jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()));
+    l_result := jm_backupTable_1__hU__xStoreFrontsEntity(AbSqlTableUtil__s_getInstance_0(), jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -272,7 +291,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N73116 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73116;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -306,8 +330,9 @@ var
   l_storeSelect: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73050: Boolean;
+  jfirst_N73840: Boolean;
   l_storeName: Integer;
+  jreturn_N74139: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -340,14 +365,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N73050 := True;
+    jfirst_N73840 := True;
     while True do
     begin
-      if (not jfirst_N73050) then
+      if (not jfirst_N73840) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N73050 := False;
+      jfirst_N73840 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -376,7 +401,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N74139 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74139;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

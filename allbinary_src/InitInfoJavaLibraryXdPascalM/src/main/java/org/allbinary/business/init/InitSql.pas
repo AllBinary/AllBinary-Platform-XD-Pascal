@@ -134,7 +134,7 @@ begin
     Exit;
   end;
   InitSql__initFields(this);
-  jm_setDatabaseConnectionInfoInterface_1__hO(this, l_databaseConnectionInfoInterface);
+  jm_setDatabaseConnectionInfoInterface_1__hO__xDbConnectionInfo(this, l_databaseConnectionInfoInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -166,7 +166,7 @@ begin
   InitSql__uset_tableName(this, l_tableName);
   Result := 0;
 end;
-function InitSql__m_setDatabaseConnectionInfoInterface_1__pO(this: Integer; p_databaseConnectionInfoInterface: Integer): Integer;
+function InitSql__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo(this: Integer; p_databaseConnectionInfoInterface: Integer): Integer;
 var
   l_databaseConnectionInfoInterface: Integer;
 begin
@@ -179,6 +179,7 @@ function InitSql__m_createTable_1__pS(this: Integer; p_tableData: Integer): Inte
 var
   l_tableData: Integer;
   l_stringBuffer: Integer;
+  jreturn_N79079: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -210,7 +211,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N79079 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79079;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -239,6 +245,7 @@ end;
 function InitSql__m_dropTable_0(this: Integer): Integer;
 var
   l_sqlStatement: Integer;
+  jreturn_N79395: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -250,7 +257,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N79395 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79395;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -276,7 +288,7 @@ begin
   end;
   Result := 0;
 end;
-function InitSql__m_getRow_1__pO(this: Integer; p_keysAndValues: Integer): Integer;
+function InitSql__m_getRow_1__pO__xHashMap(this: Integer; p_keysAndValues: Integer): Integer;
 var
   l_keysAndValues: Integer;
   l_stringBuffer: Integer;
@@ -285,7 +297,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N76551: Boolean;
+  jfirst_N79920: Boolean;
   l_key: Integer;
   l_value: Integer;
   l_sqlStatement: Integer;
@@ -293,9 +305,11 @@ var
   l_resultSetMetaData: Integer;
   l_columnCount: Integer;
   l_index: Integer;
-  jfirst_N77366: Boolean;
+  jfirst_N80735: Boolean;
   l_columnName: Integer;
   l_field: Integer;
+  jreturn_N81095: Integer;
+  jreturn_N81244: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -339,14 +353,14 @@ begin
     end;
     l_size := jr_alen(l_keyArray);
     l_i := 0;
-    jfirst_N76551 := True;
+    jfirst_N79920 := True;
     while True do
     begin
-      if (not jfirst_N76551) then
+      if (not jfirst_N79920) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N76551 := False;
+      jfirst_N79920 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -371,7 +385,7 @@ begin
       begin
         Break;
       end;
-      jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)));
+      jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_value));
       if (jexc <> 0) then
       begin
         Break;
@@ -430,14 +444,14 @@ begin
         Break;
       end;
       l_index := 1;
-      jfirst_N77366 := True;
+      jfirst_N80735 := True;
       while True do
       begin
-        if (not jfirst_N77366) then
+        if (not jfirst_N80735) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N77366 := False;
+        jfirst_N80735 := False;
         if (not (l_index <= l_columnCount)) then
         begin
           Break;
@@ -470,7 +484,12 @@ begin
           Break;
         end;
       end;
-      Result := l_result;
+      jreturn_N81095 := l_result;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N81095;
       Exit;
     end;
     if (jexc <> 0) then
@@ -485,7 +504,12 @@ begin
         Break;
       end;
     end;
-    Result := 0;
+    jreturn_N81244 := 0;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N81244;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -511,7 +535,7 @@ begin
   end;
   Result := 0;
 end;
-function InitSql__m_updateWhere_3__pSSO(this: Integer; p_key: Integer; p_value: Integer; p_updatedKeyValuePairs: Integer): Integer;
+function InitSql__m_updateWhere_3__pSSO__xString_String_HashMap(this: Integer; p_key: Integer; p_value: Integer; p_updatedKeyValuePairs: Integer): Integer;
 var
   l_key: Integer;
   l_value: Integer;
@@ -520,7 +544,7 @@ var
   l_columnArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N78372: Boolean;
+  jfirst_N81741: Boolean;
   l_columnName: Integer;
   l_columnValue: Integer;
   l_sqlStatement: Integer;
@@ -563,14 +587,14 @@ begin
     end;
     l_size := jr_alen(l_columnArray);
     l_i := 0;
-    jfirst_N78372 := True;
+    jfirst_N81741 := True;
     while True do
     begin
-      if (not jfirst_N78372) then
+      if (not jfirst_N81741) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N78372 := False;
+      jfirst_N81741 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -607,7 +631,7 @@ begin
       else
       begin
       end;
-      jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_columnValue)));
+      jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_columnValue));
       if (jexc <> 0) then
       begin
         Break;
@@ -645,7 +669,7 @@ begin
     begin
       Break;
     end;
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)));
+    jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_value));
     if (jexc <> 0) then
     begin
       Break;
@@ -696,13 +720,13 @@ begin
   end;
   Result := 0;
 end;
-function InitSql__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function InitSql__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
   l_stringBuffer: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N79780: Boolean;
+  jfirst_N83149: Boolean;
   l_value: Integer;
   l_sqlStatement: Integer;
   l_e: Integer;
@@ -741,19 +765,19 @@ begin
       Break;
     end;
     l_i := 0;
-    jfirst_N79780 := True;
+    jfirst_N83149 := True;
     while True do
     begin
-      if (not jfirst_N79780) then
+      if (not jfirst_N83149) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N79780 := False;
+      jfirst_N83149 := False;
       if (not (l_i < (l_size - 1))) then
       begin
         Break;
       end;
-      l_value := jm_getValue_1__hO(this, jm_get_1__hI(l_values, l_i));
+      l_value := jm_getValue_1__hO__xString(this, jm_get_1__hI(l_values, l_i));
       if (jexc <> 0) then
       begin
         Break;
@@ -773,7 +797,7 @@ begin
     begin
       Break;
     end;
-    l_value := jm_getValue_1__hO(this, jm_get_1__hI(l_values, (jm_size_0(l_values) - 1)));
+    l_value := jm_getValue_1__hO__xString(this, jm_get_1__hI(l_values, (jm_size_0(l_values) - 1)));
     if (jexc <> 0) then
     begin
       Break;
@@ -852,6 +876,7 @@ var
   l_statement: Integer;
   l_stmt: Integer;
   l_rset: Integer;
+  jreturn_N84328: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -886,7 +911,12 @@ begin
     begin
       Break;
     end;
-    Result := l_rset;
+    jreturn_N84328 := l_rset;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N84328;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_SQLException))) then
@@ -1001,7 +1031,7 @@ begin
       begin
         Break;
       end;
-      PreLogUtil__s_put_3__hSSS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_5c204c5155438fa1)), jr_classNameOf(InitSql__uget_databaseConnectionInfoInterface(this))), jr_str(jls_43507709cb1d4cc8)), l_jdbcDriver)), InitSql__uget_INIT_SQL(this), jr_str(jls_7e1eb1b920237786));
+      PreLogUtil__s_put_3__hSSS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_5c204c5155438fa1)), jm_getName_0(Object__m_getClass_0(InitSql__uget_databaseConnectionInfoInterface(this)))), jr_str(jls_43507709cb1d4cc8)), l_jdbcDriver)), InitSql__uget_INIT_SQL(this), jr_str(jls_7e1eb1b920237786));
       if (jexc <> 0) then
       begin
         Break;

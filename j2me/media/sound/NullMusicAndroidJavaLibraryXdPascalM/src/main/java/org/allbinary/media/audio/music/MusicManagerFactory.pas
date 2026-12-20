@@ -51,8 +51,7 @@ begin
   Result := 0;
   MusicManagerFactory__clinit();
   l_soundList := p_soundList;
-  Result := MusicManager__new_2(jr_str(jls_e3a54fe8cb2bd1ad), l_soundList);
+  Result := MusicManager__new_2(jr_classObject(jcid_MusicService), l_soundList);
   Exit;
 end;
-// jstr jls_e3a54fe8cb2bd1ad "MusicService"
 

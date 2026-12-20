@@ -51,7 +51,8 @@ var
   l_array: Integer;
   l_stringBuffer: Integer;
   l_index: Integer;
-  jfirst_N68798: Boolean;
+  jfirst_N69133: Boolean;
+  jreturn_N69377: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -67,14 +68,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N68798 := True;
+    jfirst_N69133 := True;
     while True do
     begin
-      if (not jfirst_N68798) then
+      if (not jfirst_N69133) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N68798 := False;
+      jfirst_N69133 := False;
       if (not (l_index < jr_alen(l_array))) then
       begin
         Break;
@@ -97,7 +98,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N69377 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69377;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -135,7 +141,8 @@ var
   l_decode: Integer;
   l_byteOfData: Integer;
   l_index: Integer;
-  jfirst_N69581: Boolean;
+  jfirst_N69916: Boolean;
+  jreturn_N70103: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -166,14 +173,14 @@ begin
     end;
     l_byteOfData := 0;
     l_index := 0;
-    jfirst_N69581 := True;
+    jfirst_N69916 := True;
     while True do
     begin
-      if (not jfirst_N69581) then
+      if (not jfirst_N69916) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N69581 := False;
+      jfirst_N69916 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -193,7 +200,12 @@ begin
     begin
       Break;
     end;
-    Result := l_decode;
+    jreturn_N70103 := l_decode;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70103;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

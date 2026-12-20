@@ -69,13 +69,14 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N70363: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_helperClass := jr_classNameOf(jm_getHelper_0(this));
+    l_helperClass := Object__m_getClass_0(jm_getHelper_0(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -90,7 +91,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N70363 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70363;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -122,13 +128,14 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N70806: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_helperClass := jr_classNameOf(jm_getHelper_0(this));
+    l_helperClass := Object__m_getClass_0(jm_getHelper_0(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -143,7 +150,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N70806 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70806;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -175,13 +187,14 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N71237: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_helperClass := jr_classNameOf(jm_getHelper_0(this));
+    l_helperClass := Object__m_getClass_0(jm_getHelper_0(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -196,7 +209,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N71237 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71237;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -229,6 +247,7 @@ var
   l_stringBuffer: Integer;
   l_commonStrings: Integer;
   l_output: Integer;
+  jreturn_N72624: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -336,7 +355,12 @@ begin
         end;
       end;
     end;
-    Result := ModifyTag__uget_EVAL_BODY_INCLUDE(this);
+    jreturn_N72624 := ModifyTag__uget_EVAL_BODY_INCLUDE(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72624;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

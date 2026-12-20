@@ -100,6 +100,7 @@ var
   l_osArch: Integer;
   l_osVersion: Integer;
   l_log: Integer;
+  jreturn_N71439: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -210,7 +211,12 @@ begin
         Break;
       end;
     end;
-    Result := OperatingSystemFactory__uget_genericOperatingSystem(this);
+    jreturn_N71439 := OperatingSystemFactory__uget_genericOperatingSystem(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71439;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

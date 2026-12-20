@@ -51,13 +51,13 @@ begin
   end;
   Result := this;
 end;
-function RequestHandler__m_init_1__pO(this: Integer; p_config: Integer): Integer;
+function RequestHandler__m_init_1__pO__xServletConfig(this: Integer; p_config: Integer): Integer;
 var
   l_config: Integer;
 begin
   Result := 0;
   l_config := p_config;
-  HttpServlet__m_init_1__hO(this, l_config);
+  HttpServlet__m_init_1__hO__xServletConfig(this, l_config);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -70,7 +70,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function RequestHandler__m_processRequest_2__pOO(this: Integer; p_request: Integer; p_response: Integer): Integer;
+function RequestHandler__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse(this: Integer; p_request: Integer; p_response: Integer): Integer;
 var
   l_request: Integer;
   l_response: Integer;
@@ -100,7 +100,7 @@ begin
     end;
     if (l_workflowInterface <> 0) then
     begin
-      jm_print_1__hU(l_out, jm_process_0(l_workflowInterface));
+      jm_print_1__hU__xInteger(l_out, jm_process_0(l_workflowInterface));
       if (jexc <> 0) then
       begin
         Break;
@@ -165,7 +165,7 @@ begin
   end;
   Result := 0;
 end;
-function RequestHandler__m_doGet_2__pOO(this: Integer; p_request: Integer; p_response: Integer): Integer;
+function RequestHandler__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse(this: Integer; p_request: Integer; p_response: Integer): Integer;
 var
   l_request: Integer;
   l_response: Integer;
@@ -173,7 +173,7 @@ begin
   Result := 0;
   l_request := p_request;
   l_response := p_response;
-  jm_processRequest_2__hOO(this, l_request, l_response);
+  jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -181,7 +181,7 @@ begin
   end;
   Result := 0;
 end;
-function RequestHandler__m_doPost_2__pOO(this: Integer; p_request: Integer; p_response: Integer): Integer;
+function RequestHandler__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse(this: Integer; p_request: Integer; p_response: Integer): Integer;
 var
   l_request: Integer;
   l_response: Integer;
@@ -189,7 +189,7 @@ begin
   Result := 0;
   l_request := p_request;
   l_response := p_response;
-  jm_processRequest_2__hOO(this, l_request, l_response);
+  jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response);
   if (jexc <> 0) then
   begin
     Result := 0;

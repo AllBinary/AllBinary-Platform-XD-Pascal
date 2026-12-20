@@ -87,6 +87,7 @@ var
   l_chars: Integer;
   l_size: Integer;
   l_partnerString: Integer;
+  jreturn_N71899: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -113,7 +114,7 @@ begin
     begin
       Break;
     end;
-    l_size := jm_read_1__hA(l_inputStreamReader, l_chars);
+    l_size := jm_read_1__hA__xcharA(l_inputStreamReader, l_chars);
     if (jexc <> 0) then
     begin
       Break;
@@ -136,7 +137,12 @@ begin
     begin
       Break;
     end;
-    Result := l_partnerString;
+    jreturn_N71899 := l_partnerString;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71899;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

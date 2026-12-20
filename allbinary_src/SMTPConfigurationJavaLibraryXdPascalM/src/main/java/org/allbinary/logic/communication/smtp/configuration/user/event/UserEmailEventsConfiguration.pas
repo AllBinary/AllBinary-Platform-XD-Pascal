@@ -126,7 +126,7 @@ begin
   Result := UserEmailEventsConfiguration__uget_emailEventHashMap(this);
   Exit;
 end;
-function UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO(this: Integer; p_userEmailEventConfigurationInterface: Integer): Integer;
+function UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO__xUserEmailEventConfigurationInterface(this: Integer; p_userEmailEventConfigurationInterface: Integer): Integer;
 var
   l_userEmailEventConfigurationInterface: Integer;
 begin
@@ -141,7 +141,7 @@ begin
       Exit;
     end;
   end;
-  jm_put_2__hSO(UserEmailEventsConfiguration__uget_emailEventHashMap(this), jm_getName_0(l_userEmailEventConfigurationInterface), l_userEmailEventConfigurationInterface);
+  jm_put_2__hSO__xString_UserEmailEventConfigurationInterface(UserEmailEventsConfiguration__uget_emailEventHashMap(this), jm_getName_0(l_userEmailEventConfigurationInterface), l_userEmailEventConfigurationInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -149,7 +149,7 @@ begin
   end;
   Result := 0;
 end;
-function UserEmailEventsConfiguration__m_getEventListener_3__pOOO(this: Integer; p_abeClientInformation: Integer; p_userEmailEventNameData: Integer; p_userInterface: Integer): Integer;
+function UserEmailEventsConfiguration__m_getEventListener_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(this: Integer; p_abeClientInformation: Integer; p_userEmailEventNameData: Integer; p_userInterface: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_userEmailEventNameData: Integer;
@@ -166,7 +166,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := UserEmailEventListenerFactory__s_getInstance_3__hOOO(l_abeClientInformation, l_userEmailEventConfigurationInterface, l_userInterface);
+  Result := UserEmailEventListenerFactory__s_getInstance_3__hOOO__xAbeClientInformationInterface_UserEmailEventConfigurationInterface_UserInterface(l_abeClientInformation, l_userEmailEventConfigurationInterface, l_userInterface);
   Exit;
 end;
 // jstr jls_369d5c0505f7fdb8 " Constructor"

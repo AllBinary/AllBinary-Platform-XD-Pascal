@@ -61,6 +61,7 @@ end;
 function KeylessBasicArrayListCache__m_get_0(this: Integer): Integer;
 var
   l_list: Integer;
+  jreturn_N68206: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -79,7 +80,12 @@ begin
     begin
       Break;
     end;
-    Result := l_list;
+    jreturn_N68206 := l_list;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68206;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -106,7 +112,7 @@ function KeylessBasicArrayListCache__m_clear_0(this: Integer): Integer;
 var
   l_basicArrayList: Integer;
   l_index: Integer;
-  jfirst_N68248: Boolean;
+  jfirst_N68422: Boolean;
 begin
   Result := 0;
   IndexedBasicArrayListCache__m_clear_0(this);
@@ -117,14 +123,14 @@ begin
   end;
   l_basicArrayList := 0;
   l_index := (jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1);
-  jfirst_N68248 := True;
+  jfirst_N68422 := True;
   while True do
   begin
-    if (not jfirst_N68248) then
+    if (not jfirst_N68422) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N68248 := False;
+    jfirst_N68422 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -153,7 +159,7 @@ var
   l_S_LABEL: Integer;
   l_basicArrayList: Integer;
   l_index: Integer;
-  jfirst_N68642: Boolean;
+  jfirst_N68816: Boolean;
 begin
   Result := 0;
   l_stringBuffer := StringMaker__new_0();
@@ -177,14 +183,14 @@ begin
   l_S_LABEL := jr_str(jls_4c456cc99bc5edac);
   l_basicArrayList := 0;
   l_index := (jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1);
-  jfirst_N68642 := True;
+  jfirst_N68816 := True;
   while True do
   begin
-    if (not jfirst_N68642) then
+    if (not jfirst_N68816) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N68642 := False;
+    jfirst_N68816 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

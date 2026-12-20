@@ -119,10 +119,10 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_readAsString_2__hSA(this, l_fileName, l_bytes);
+  Result := jm_readAsString_2__hSA__xString_byteA(this, l_fileName, l_bytes);
   Exit;
 end;
-function AbFileSystem__m_readAsString_2__pSA(this: Integer; p_fileName: Integer; p_bytes: Integer): Integer;
+function AbFileSystem__m_readAsString_2__pSA__xString_byteA(this: Integer; p_fileName: Integer; p_bytes: Integer): Integer;
 var
   l_fileName: Integer;
   l_bytes: Integer;
@@ -133,10 +133,11 @@ begin
   Result := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
   Exit;
 end;
-function AbFileSystem__m_close_1__pO(this: Integer; p_closeable: Integer): Integer;
+function AbFileSystem__m_close_1__pO__xAny(this: Integer; p_closeable: Integer): Integer;
 var
   l_closeable: Integer;
   l_inputStream: Integer;
+  jreturn_N69699: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -152,7 +153,12 @@ begin
         Break;
       end;
     end;
-    Result := 1;
+    jreturn_N69699 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69699;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

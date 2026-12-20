@@ -64,7 +64,7 @@ begin
   end;
   Result := this;
 end;
-function RemoteHighScoresProcessor__m_process_3__pOOO(this: Integer; p_remoteHighScores: Integer; p_abeClientInformation: Integer; p_gameInfo: Integer): Integer;
+function RemoteHighScoresProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInformationInterface_GameInfo(this: Integer; p_remoteHighScores: Integer; p_abeClientInformation: Integer; p_gameInfo: Integer): Integer;
 var
   l_remoteHighScores: Integer;
   l_abeClientInformation: Integer;
@@ -96,7 +96,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putAll_2__hUO(HashtableUtil__s_getInstance_0(), jm_toHashtable_0(l_gameInfo), l_hashtable);
+  jm_putAll_2__hUO__xABHashtable_ABHashtable(HashtableUtil__s_getInstance_0(), jm_toHashtable_0(l_gameInfo), l_hashtable);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -140,7 +140,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_update_1__hO(l_remoteHighScores, l_resultHashtable);
+    jm_update_1__hO__xABHashtable(l_remoteHighScores, l_resultHashtable);
     if (jexc <> 0) then
     begin
       Result := 0;

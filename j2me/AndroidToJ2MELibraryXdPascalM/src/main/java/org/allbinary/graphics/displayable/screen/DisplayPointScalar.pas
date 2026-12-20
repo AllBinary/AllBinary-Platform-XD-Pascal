@@ -66,7 +66,7 @@ begin
   Result := DisplayPointScalar__sget_instance();
   Exit;
 end;
-function DisplayPointScalar__m_process_1__pO(this: Integer; p_point: Integer): Integer;
+function DisplayPointScalar__m_process_1__pO__xGPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
 begin

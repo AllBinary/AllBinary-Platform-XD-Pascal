@@ -268,7 +268,7 @@ var
   l_stringMaker: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71680: Boolean;
+  jfirst_N73602: Boolean;
 begin
   Result := 0;
   l_stringArray := p_stringArray;
@@ -280,14 +280,14 @@ begin
   end;
   l_size := jr_alen(l_stringArray);
   l_index := 0;
-  jfirst_N71680 := True;
+  jfirst_N73602 := True;
   while True do
   begin
-    if (not jfirst_N71680) then
+    if (not jfirst_N73602) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71680 := False;
+    jfirst_N73602 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

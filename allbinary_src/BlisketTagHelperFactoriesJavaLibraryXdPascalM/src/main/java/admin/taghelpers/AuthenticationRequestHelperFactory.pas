@@ -52,10 +52,11 @@ begin
   end;
   Result := this;
 end;
-function AuthenticationRequestHelperFactory__m_getInstance_2__pOO(this: Integer; p_hashMap: Integer; p_pageContext: Integer): Integer;
+function AuthenticationRequestHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(this: Integer; p_hashMap: Integer; p_pageContext: Integer): Integer;
 var
   l_hashMap: Integer;
   l_pageContext: Integer;
+  jreturn_N69525: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -63,7 +64,12 @@ begin
   l_pageContext := p_pageContext;
   while True do
   begin
-    Result := AuthenticationRequestHelper__new_2(l_hashMap, l_pageContext);
+    jreturn_N69525 := AuthenticationRequestHelper__new_2(l_hashMap, l_pageContext);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69525;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -89,10 +95,11 @@ begin
   end;
   Result := 0;
 end;
-function AuthenticationRequestHelperFactory__m_getInstance_2__pOO(this: Integer; p_hashMap: Integer; p_httpServletRequest: Integer): Integer;
+function AuthenticationRequestHelperFactory__m_getInstance_2__pOO__xHashMap_HttpServletRequest(this: Integer; p_hashMap: Integer; p_httpServletRequest: Integer): Integer;
 var
   l_hashMap: Integer;
   l_httpServletRequest: Integer;
+  jreturn_N69824: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -100,7 +107,12 @@ begin
   l_httpServletRequest := p_httpServletRequest;
   while True do
   begin
-    Result := AuthenticationRequestHelper__new_2(l_hashMap, l_httpServletRequest);
+    jreturn_N69824 := AuthenticationRequestHelper__new_b_2(l_hashMap, l_httpServletRequest);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69824;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

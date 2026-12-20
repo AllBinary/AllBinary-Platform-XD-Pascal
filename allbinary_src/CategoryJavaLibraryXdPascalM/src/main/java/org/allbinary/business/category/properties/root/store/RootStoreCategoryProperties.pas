@@ -166,7 +166,7 @@ begin
   end;
   RootStoreCategoryProperties__initFields(this);
   RootStoreCategoryProperties__uset_transformInfoInterface(this, l_transformInfoInterface);
-  l_categoryPath := CategoryUtil__s_getNameFromNode_1__hO(l_node);
+  l_categoryPath := CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -330,7 +330,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setRootFilePath_1__hO(this, AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), l_postPath), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+  jm_setRootFilePath_1__hO__xAbPath(this, AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), l_postPath), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -356,7 +356,7 @@ begin
   Result := jm_getValue_0(this);
   Exit;
 end;
-function RootStoreCategoryProperties__m_setPath_1__pO(this: Integer; p_path: Integer): Integer;
+function RootStoreCategoryProperties__m_setPath_1__pO__xAbPath(this: Integer; p_path: Integer): Integer;
 var
   l_path: Integer;
 begin
@@ -365,7 +365,7 @@ begin
   RootStoreCategoryProperties__uset_abPath(this, l_path);
   Result := 0;
 end;
-function RootStoreCategoryProperties__m_setRootFilePath_1__pO(this: Integer; p_value: Integer): Integer;
+function RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin
@@ -392,7 +392,7 @@ begin
   Result := RootStoreCategoryProperties__uget_webAppAbPath(this);
   Exit;
 end;
-function RootStoreCategoryProperties__m_getPath_1__pO(this: Integer; p_categoryHierarchyInterface: Integer): Integer;
+function RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface(this: Integer; p_categoryHierarchyInterface: Integer): Integer;
 var
   l_categoryHierarchyInterface: Integer;
 begin
@@ -468,7 +468,7 @@ begin
   Result := 0;
   Exit;
 end;
-function RootStoreCategoryProperties__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

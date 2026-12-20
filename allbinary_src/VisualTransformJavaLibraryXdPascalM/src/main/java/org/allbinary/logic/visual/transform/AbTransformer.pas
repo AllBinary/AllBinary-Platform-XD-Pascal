@@ -68,7 +68,7 @@ begin
   Result := AbTransformer__uget_transformInfoInterface(this);
   Exit;
 end;
-function AbTransformer__m_setInputStream_1__pO(this: Integer; p_inputStream: Integer): Integer;
+function AbTransformer__m_setInputStream_1__pO__xInputStream(this: Integer; p_inputStream: Integer): Integer;
 var
   l_inputStream: Integer;
 begin
@@ -77,7 +77,7 @@ begin
   AbTransformer__uset_inputStream(this, l_inputStream);
   Result := 0;
 end;
-function AbTransformer__m_setURIResolver_1__pO(this: Integer; p_uriResolver: Integer): Integer;
+function AbTransformer__m_setURIResolver_1__pO__xURIResolver(this: Integer; p_uriResolver: Integer): Integer;
 var
   l_uriResolver: Integer;
 begin
@@ -109,6 +109,7 @@ var
   l_xmlDocumentStr: Integer;
   l_result: Integer;
   l_transformInfoObjectConfigGeneratorInterface: Integer;
+  jreturn_N72280: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -149,7 +150,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_process_1__hS(l_transformInfoObjectConfigGeneratorInterface, l_result);
+    jreturn_N72280 := jm_process_1__hS(l_transformInfoObjectConfigGeneratorInterface, l_result);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72280;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

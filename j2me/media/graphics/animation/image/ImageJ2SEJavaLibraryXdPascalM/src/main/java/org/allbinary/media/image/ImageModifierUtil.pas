@@ -79,7 +79,7 @@ begin
   Result := ImageModifierUtil__sget_instance();
   Exit;
 end;
-function ImageModifierUtil__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -87,7 +87,7 @@ begin
   l_basicColor := p_basicColor;
   Result := 0;
 end;
-function ImageModifierUtil__m_setColor_4__pOOIO(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
+function ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
 var
   l_unusedOriginalImage: Integer;
   l_image: Integer;
@@ -106,16 +106,16 @@ var
   l_gx: Integer;
   l_bx: Integer;
   l_index: Integer;
-  jfirst_N72282: Boolean;
+  jfirst_N73972: Boolean;
   l_index2: Integer;
-  jfirst_N72290: Boolean;
+  jfirst_N73980: Boolean;
 begin
   Result := 0;
   l_unusedOriginalImage := p_unusedOriginalImage;
   l_image := p_image;
   l_imageIndex := p_imageIndex;
   l_basicColor := p_basicColor;
-  l_newBufferedImage := jm_getBufferedImage_1__hO(ImageModifierUtil__uget_imageUtil(this), l_image);
+  l_newBufferedImage := jm_getBufferedImage_1__hO__xImage(ImageModifierUtil__uget_imageUtil(this), l_image);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -143,27 +143,27 @@ begin
   l_gx := 0;
   l_bx := 0;
   l_index := 0;
-  jfirst_N72282 := True;
+  jfirst_N73972 := True;
   while True do
   begin
-    if (not jfirst_N72282) then
+    if (not jfirst_N73972) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72282 := False;
+    jfirst_N73972 := False;
     if (not (l_index < l_width)) then
     begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N72290 := True;
+    jfirst_N73980 := True;
     while True do
     begin
-      if (not jfirst_N72290) then
+      if (not jfirst_N73980) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N72290 := False;
+      jfirst_N73980 := False;
       if (not (l_index2 < l_height)) then
       begin
         Break;
@@ -178,22 +178,22 @@ begin
       begin
         Break;
       end;
-      l_ax := jm_getAlpha_1__hO(l_colorModel, l_dataElements);
+      l_ax := jm_getAlpha_1__hO__xAny(l_colorModel, l_dataElements);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_rx := jm_getRed_1__hO(l_colorModel, l_dataElements);
+      l_rx := jm_getRed_1__hO__xAny(l_colorModel, l_dataElements);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_gx := jm_getGreen_1__hO(l_colorModel, l_dataElements);
+      l_gx := jm_getGreen_1__hO__xAny(l_colorModel, l_dataElements);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_bx := jm_getBlue_1__hO(l_colorModel, l_dataElements);
+      l_bx := jm_getBlue_1__hO__xAny(l_colorModel, l_dataElements);
       if (jexc <> 0) then
       begin
         Break;
@@ -219,7 +219,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_changeColor_4__pOOIO(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
+function ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
 var
   l_unusedOriginalImage: Integer;
   l_image: Integer;
@@ -239,16 +239,16 @@ var
   l_gx: Integer;
   l_bx: Integer;
   l_index: Integer;
-  jfirst_N73576: Boolean;
+  jfirst_N75266: Boolean;
   l_index2: Integer;
-  jfirst_N73584: Boolean;
+  jfirst_N75274: Boolean;
 begin
   Result := 0;
   l_unusedOriginalImage := p_unusedOriginalImage;
   l_image := p_image;
   l_imageIndex := p_imageIndex;
   l_basicColor := p_basicColor;
-  l_newBufferedImage := jm_getBufferedImage_1__hO(ImageModifierUtil__uget_imageUtil(this), l_image);
+  l_newBufferedImage := jm_getBufferedImage_1__hO__xImage(ImageModifierUtil__uget_imageUtil(this), l_image);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -277,27 +277,27 @@ begin
   l_gx := 0;
   l_bx := 0;
   l_index := 0;
-  jfirst_N73576 := True;
+  jfirst_N75266 := True;
   while True do
   begin
-    if (not jfirst_N73576) then
+    if (not jfirst_N75266) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73576 := False;
+    jfirst_N75266 := False;
     if (not (l_index < l_width)) then
     begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N73584 := True;
+    jfirst_N75274 := True;
     while True do
     begin
-      if (not jfirst_N73584) then
+      if (not jfirst_N75274) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N73584 := False;
+      jfirst_N75274 := False;
       if (not (l_index2 < l_height)) then
       begin
         Break;
@@ -312,22 +312,22 @@ begin
       begin
         Break;
       end;
-      l_ax := jm_getAlpha_1__hO(l_colorModel, l_dataElements);
+      l_ax := jm_getAlpha_1__hO__xAny(l_colorModel, l_dataElements);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_rx := jm_getRed_1__hO(l_colorModel, l_dataElements);
+      l_rx := jm_getRed_1__hO__xAny(l_colorModel, l_dataElements);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_gx := jm_getGreen_1__hO(l_colorModel, l_dataElements);
+      l_gx := jm_getGreen_1__hO__xAny(l_colorModel, l_dataElements);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_bx := jm_getBlue_1__hO(l_colorModel, l_dataElements);
+      l_bx := jm_getBlue_1__hO__xAny(l_colorModel, l_dataElements);
       if (jexc <> 0) then
       begin
         Break;
@@ -353,7 +353,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_setAlpha_4__pOOII(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alphaInt: Integer): Integer;
+function ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alphaInt: Integer): Integer;
 var
   l_unusedOriginalImage: Integer;
   l_image: Integer;
@@ -365,9 +365,9 @@ var
   l_height: Integer;
   l_raster: Integer;
   l_index: Integer;
-  jfirst_N74573: Boolean;
+  jfirst_N76263: Boolean;
   l_index2: Integer;
-  jfirst_N74581: Boolean;
+  jfirst_N76271: Boolean;
 begin
   Result := 0;
   l_unusedOriginalImage := p_unusedOriginalImage;
@@ -375,7 +375,7 @@ begin
   l_imageIndex := p_imageIndex;
   l_alphaInt := p_alphaInt;
   l_alpha := jr_i8(l_alphaInt);
-  l_newBufferedImage := jm_getBufferedImage_1__hO(ImageModifierUtil__uget_imageUtil(this), l_image);
+  l_newBufferedImage := jm_getBufferedImage_1__hO__xImage(ImageModifierUtil__uget_imageUtil(this), l_image);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -400,27 +400,27 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N74573 := True;
+  jfirst_N76263 := True;
   while True do
   begin
-    if (not jfirst_N74573) then
+    if (not jfirst_N76263) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74573 := False;
+    jfirst_N76263 := False;
     if (not (l_index < l_width)) then
     begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N74581 := True;
+    jfirst_N76271 := True;
     while True do
     begin
-      if (not jfirst_N74581) then
+      if (not jfirst_N76271) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N74581 := False;
+      jfirst_N76271 := False;
       if (not (l_index2 < l_height)) then
       begin
         Break;
@@ -453,15 +453,16 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_getImageArray_1__pA(this: Integer; p_originalImageArray: Integer): Integer;
+function ImageModifierUtil__m_getImageArray_1__pA__xImageA(this: Integer; p_originalImageArray: Integer): Integer;
 var
   l_originalImageArray: Integer;
   l_newImageArray: Integer;
   l_size: Integer;
   l_originalImage: Integer;
   l_index: Integer;
-  jfirst_N75156: Boolean;
+  jfirst_N76846: Boolean;
   l_image: Integer;
+  jreturn_N77150: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -477,14 +478,14 @@ begin
     l_size := jr_alen(l_newImageArray);
     l_originalImage := 0;
     l_index := 0;
-    jfirst_N75156 := True;
+    jfirst_N76846 := True;
     while True do
     begin
-      if (not jfirst_N75156) then
+      if (not jfirst_N76846) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N75156 := False;
+      jfirst_N76846 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -499,7 +500,7 @@ begin
       begin
         Break;
       end;
-      jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, Anchor__sget_TOP_LEFT());
+      jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, Anchor__sget_TOP_LEFT());
       if (jexc <> 0) then
       begin
         Break;
@@ -514,7 +515,12 @@ begin
     begin
       Break;
     end;
-    Result := l_newImageArray;
+    jreturn_N77150 := l_newImageArray;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77150;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -543,7 +549,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_handleImage_3__pAIO(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer): Integer;
+function ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer): Integer;
 var
   l_imageArray: Integer;
   l_index: Integer;

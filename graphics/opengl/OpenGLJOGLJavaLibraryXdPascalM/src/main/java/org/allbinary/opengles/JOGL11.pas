@@ -97,7 +97,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glBufferData_4__pIIOI(this: Integer; p_target: Integer; p_size: Integer; p_data: Integer; p_usage: Integer): Integer;
+function JOGL11__m_glBufferData_4__pIIOI__xint_int_Buffer_int(this: Integer; p_target: Integer; p_size: Integer; p_data: Integer; p_usage: Integer): Integer;
 var
   l_target: Integer;
   l_size: Integer;
@@ -109,7 +109,7 @@ begin
   l_size := p_size;
   l_data := p_data;
   l_usage := p_usage;
-  jm_glBufferData_4__hIIOI(JOGL11__uget_gl11(this), l_target, l_size, l_data, l_usage);
+  jm_glBufferData_4__hIIOI__xint_int_Buffer_int(JOGL11__uget_gl11(this), l_target, l_size, l_data, l_usage);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -117,7 +117,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glBufferSubData_4__pIIIO(this: Integer; p_target: Integer; p_offset: Integer; p_size: Integer; p_data: Integer): Integer;
+function JOGL11__m_glBufferSubData_4__pIIIO__xint_int_int_Buffer(this: Integer; p_target: Integer; p_offset: Integer; p_size: Integer; p_data: Integer): Integer;
 var
   l_target: Integer;
   l_offset: Integer;
@@ -129,7 +129,7 @@ begin
   l_offset := p_offset;
   l_size := p_size;
   l_data := p_data;
-  jm_glBufferSubData_4__hIIIO(JOGL11__uget_gl11(this), l_target, l_offset, l_size, l_data);
+  jm_glBufferSubData_4__hIIIO__xint_int_int_Buffer(JOGL11__uget_gl11(this), l_target, l_offset, l_size, l_data);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -137,7 +137,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glClipPlanef_3__pIAI(this: Integer; p_plane: Integer; p_equation: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glClipPlanef_3__pIAI__xint_floatA_int(this: Integer; p_plane: Integer; p_equation: Integer; p_offset: Integer): Integer;
 var
   l_plane: Integer;
   l_equation: Integer;
@@ -147,7 +147,7 @@ begin
   l_plane := p_plane;
   l_equation := p_equation;
   l_offset := p_offset;
-  jm_glClipPlanef_3__hIAI(JOGL11__uget_gl11(this), l_plane, l_equation, l_offset);
+  jm_glClipPlanef_3__hIAI__xint_floatA_int(JOGL11__uget_gl11(this), l_plane, l_equation, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -155,7 +155,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glClipPlanef_2__pIO(this: Integer; p_plane: Integer; p_equation: Integer): Integer;
+function JOGL11__m_glClipPlanef_2__pIO__xint_FloatBuffer(this: Integer; p_plane: Integer; p_equation: Integer): Integer;
 var
   l_plane: Integer;
   l_equation: Integer;
@@ -163,7 +163,7 @@ begin
   Result := 0;
   l_plane := p_plane;
   l_equation := p_equation;
-  jm_glClipPlanef_2__hIO(JOGL11__uget_gl11(this), l_plane, l_equation);
+  jm_glClipPlanef_2__hIO__xint_FloatBuffer(JOGL11__uget_gl11(this), l_plane, l_equation);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -211,7 +211,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glDeleteBuffers_3__pIAI(this: Integer; p_n: Integer; p_buffers: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glDeleteBuffers_3__pIAI__xint_intA_int(this: Integer; p_n: Integer; p_buffers: Integer; p_offset: Integer): Integer;
 var
   l_n: Integer;
   l_buffers: Integer;
@@ -221,7 +221,7 @@ begin
   l_n := p_n;
   l_buffers := p_buffers;
   l_offset := p_offset;
-  jm_glDeleteBuffers_3__hIAI(JOGL11__uget_gl11(this), l_n, l_buffers, l_offset);
+  jm_glDeleteBuffers_3__hIAI__xint_intA_int(JOGL11__uget_gl11(this), l_n, l_buffers, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -229,7 +229,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glDeleteBuffers_2__pIO(this: Integer; p_n: Integer; p_buffers: Integer): Integer;
+function JOGL11__m_glDeleteBuffers_2__pIO__xint_IntBuffer(this: Integer; p_n: Integer; p_buffers: Integer): Integer;
 var
   l_n: Integer;
   l_buffers: Integer;
@@ -237,7 +237,7 @@ begin
   Result := 0;
   l_n := p_n;
   l_buffers := p_buffers;
-  jm_glDeleteBuffers_2__hIO(JOGL11__uget_gl11(this), l_n, l_buffers);
+  jm_glDeleteBuffers_2__hIO__xint_IntBuffer(JOGL11__uget_gl11(this), l_n, l_buffers);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -265,7 +265,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGenBuffers_3__pIAI(this: Integer; p_n: Integer; p_buffers: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glGenBuffers_3__pIAI__xint_intA_int(this: Integer; p_n: Integer; p_buffers: Integer; p_offset: Integer): Integer;
 var
   l_n: Integer;
   l_buffers: Integer;
@@ -275,7 +275,7 @@ begin
   l_n := p_n;
   l_buffers := p_buffers;
   l_offset := p_offset;
-  jm_glGenBuffers_3__hIAI(JOGL11__uget_gl11(this), l_n, l_buffers, l_offset);
+  jm_glGenBuffers_3__hIAI__xint_intA_int(JOGL11__uget_gl11(this), l_n, l_buffers, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -283,7 +283,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGenBuffers_2__pIO(this: Integer; p_n: Integer; p_buffers: Integer): Integer;
+function JOGL11__m_glGenBuffers_2__pIO__xint_IntBuffer(this: Integer; p_n: Integer; p_buffers: Integer): Integer;
 var
   l_n: Integer;
   l_buffers: Integer;
@@ -291,7 +291,7 @@ begin
   Result := 0;
   l_n := p_n;
   l_buffers := p_buffers;
-  jm_glGenBuffers_2__hIO(JOGL11__uget_gl11(this), l_n, l_buffers);
+  jm_glGenBuffers_2__hIO__xint_IntBuffer(JOGL11__uget_gl11(this), l_n, l_buffers);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -299,7 +299,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetBufferParameteriv_4__pIIAI(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glGetBufferParameteriv_4__pIIAI__xint_int_intA_int(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -311,7 +311,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glGetBufferParameteriv_4__hIIAI(JOGL11__uget_gl11(this), l_target, l_pname, l_params, l_offset);
+  jm_glGetBufferParameteriv_4__hIIAI__xint_int_intA_int(JOGL11__uget_gl11(this), l_target, l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -319,7 +319,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetBufferParameteriv_3__pIIO(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL11__m_glGetBufferParameteriv_3__pIIO__xint_int_IntBuffer(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -329,7 +329,7 @@ begin
   l_target := p_target;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glGetBufferParameteriv_3__hIIO(JOGL11__uget_gl11(this), l_target, l_pname, l_params);
+  jm_glGetBufferParameteriv_3__hIIO__xint_int_IntBuffer(JOGL11__uget_gl11(this), l_target, l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -337,7 +337,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetClipPlanef_3__pIAI(this: Integer; p_pname: Integer; p_eqn: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glGetClipPlanef_3__pIAI__xint_floatA_int(this: Integer; p_pname: Integer; p_eqn: Integer; p_offset: Integer): Integer;
 var
   l_pname: Integer;
   l_eqn: Integer;
@@ -347,7 +347,7 @@ begin
   l_pname := p_pname;
   l_eqn := p_eqn;
   l_offset := p_offset;
-  jm_glGetClipPlanef_3__hIAI(JOGL11__uget_gl11(this), l_pname, l_eqn, l_offset);
+  jm_glGetClipPlanef_3__hIAI__xint_floatA_int(JOGL11__uget_gl11(this), l_pname, l_eqn, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -355,7 +355,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetClipPlanef_2__pIO(this: Integer; p_pname: Integer; p_eqn: Integer): Integer;
+function JOGL11__m_glGetClipPlanef_2__pIO__xint_FloatBuffer(this: Integer; p_pname: Integer; p_eqn: Integer): Integer;
 var
   l_pname: Integer;
   l_eqn: Integer;
@@ -363,7 +363,7 @@ begin
   Result := 0;
   l_pname := p_pname;
   l_eqn := p_eqn;
-  jm_glGetClipPlanef_2__hIO(JOGL11__uget_gl11(this), l_pname, l_eqn);
+  jm_glGetClipPlanef_2__hIO__xint_FloatBuffer(JOGL11__uget_gl11(this), l_pname, l_eqn);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -371,7 +371,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetFloatv_3__pIAI(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glGetFloatv_3__pIAI__xint_floatA_int(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -381,7 +381,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glGetFloatv_3__hIAI(JOGL11__uget_gl11(this), l_pname, l_params, l_offset);
+  jm_glGetFloatv_3__hIAI__xint_floatA_int(JOGL11__uget_gl11(this), l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -389,7 +389,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetFloatv_2__pIO(this: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL11__m_glGetFloatv_2__pIO__xint_FloatBuffer(this: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -397,7 +397,7 @@ begin
   Result := 0;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glGetFloatv_2__hIO(JOGL11__uget_gl11(this), l_pname, l_params);
+  jm_glGetFloatv_2__hIO__xint_FloatBuffer(JOGL11__uget_gl11(this), l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -405,7 +405,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetLightfv_4__pIIAI(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glGetLightfv_4__pIIAI__xint_int_floatA_int(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_light: Integer;
   l_pname: Integer;
@@ -417,7 +417,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glGetLightfv_4__hIIAI(JOGL11__uget_gl11(this), l_light, l_pname, l_params, l_offset);
+  jm_glGetLightfv_4__hIIAI__xint_int_floatA_int(JOGL11__uget_gl11(this), l_light, l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -425,7 +425,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetLightfv_3__pIIO(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL11__m_glGetLightfv_3__pIIO__xint_int_FloatBuffer(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_light: Integer;
   l_pname: Integer;
@@ -435,7 +435,7 @@ begin
   l_light := p_light;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glGetLightfv_3__hIIO(JOGL11__uget_gl11(this), l_light, l_pname, l_params);
+  jm_glGetLightfv_3__hIIO__xint_int_FloatBuffer(JOGL11__uget_gl11(this), l_light, l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -443,7 +443,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetMaterialfv_4__pIIAI(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glGetMaterialfv_4__pIIAI__xint_int_floatA_int(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_face: Integer;
   l_pname: Integer;
@@ -455,7 +455,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glGetMaterialfv_4__hIIAI(JOGL11__uget_gl11(this), l_face, l_pname, l_params, l_offset);
+  jm_glGetMaterialfv_4__hIIAI__xint_int_floatA_int(JOGL11__uget_gl11(this), l_face, l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -463,7 +463,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetMaterialfv_3__pIIO(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL11__m_glGetMaterialfv_3__pIIO__xint_int_FloatBuffer(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_face: Integer;
   l_pname: Integer;
@@ -473,7 +473,7 @@ begin
   l_face := p_face;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glGetMaterialfv_3__hIIO(JOGL11__uget_gl11(this), l_face, l_pname, l_params);
+  jm_glGetMaterialfv_3__hIIO__xint_int_FloatBuffer(JOGL11__uget_gl11(this), l_face, l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -481,7 +481,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetTexEnviv_4__pIIAI(this: Integer; p_env: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glGetTexEnviv_4__pIIAI__xint_int_intA_int(this: Integer; p_env: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_env: Integer;
   l_pname: Integer;
@@ -493,7 +493,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glGetTexEnviv_4__hIIAI(JOGL11__uget_gl11(this), l_env, l_pname, l_params, l_offset);
+  jm_glGetTexEnviv_4__hIIAI__xint_int_intA_int(JOGL11__uget_gl11(this), l_env, l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -501,7 +501,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetTexEnviv_3__pIIO(this: Integer; p_env: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL11__m_glGetTexEnviv_3__pIIO__xint_int_IntBuffer(this: Integer; p_env: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_env: Integer;
   l_pname: Integer;
@@ -511,7 +511,7 @@ begin
   l_env := p_env;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glGetTexEnviv_3__hIIO(JOGL11__uget_gl11(this), l_env, l_pname, l_params);
+  jm_glGetTexEnviv_3__hIIO__xint_int_IntBuffer(JOGL11__uget_gl11(this), l_env, l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -519,7 +519,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetTexParameterfv_4__pIIAI(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glGetTexParameterfv_4__pIIAI__xint_int_floatA_int(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -531,7 +531,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glGetTexParameterfv_4__hIIAI(JOGL11__uget_gl11(this), l_target, l_pname, l_params, l_offset);
+  jm_glGetTexParameterfv_4__hIIAI__xint_int_floatA_int(JOGL11__uget_gl11(this), l_target, l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -539,7 +539,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetTexParameterfv_3__pIIO(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL11__m_glGetTexParameterfv_3__pIIO__xint_int_FloatBuffer(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -549,7 +549,7 @@ begin
   l_target := p_target;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glGetTexParameterfv_3__hIIO(JOGL11__uget_gl11(this), l_target, l_pname, l_params);
+  jm_glGetTexParameterfv_3__hIIO__xint_int_FloatBuffer(JOGL11__uget_gl11(this), l_target, l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -557,7 +557,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetTexParameteriv_4__pIIAI(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glGetTexParameteriv_4__pIIAI__xint_int_intA_int(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -569,7 +569,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glGetTexParameteriv_4__hIIAI(JOGL11__uget_gl11(this), l_target, l_pname, l_params, l_offset);
+  jm_glGetTexParameteriv_4__hIIAI__xint_int_intA_int(JOGL11__uget_gl11(this), l_target, l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -577,7 +577,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glGetTexParameteriv_3__pIIO(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL11__m_glGetTexParameteriv_3__pIIO__xint_int_IntBuffer(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -587,7 +587,7 @@ begin
   l_target := p_target;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glGetTexParameteriv_3__hIIO(JOGL11__uget_gl11(this), l_target, l_pname, l_params);
+  jm_glGetTexParameteriv_3__hIIO__xint_int_IntBuffer(JOGL11__uget_gl11(this), l_target, l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -656,7 +656,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glPointParameterfv_3__pIAI(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glPointParameterfv_3__pIAI__xint_floatA_int(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -666,7 +666,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glPointParameterfv_3__hIAI(JOGL11__uget_gl11(this), l_pname, l_params, l_offset);
+  jm_glPointParameterfv_3__hIAI__xint_floatA_int(JOGL11__uget_gl11(this), l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -674,7 +674,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glPointParameterfv_2__pIO(this: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL11__m_glPointParameterfv_2__pIO__xint_FloatBuffer(this: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -682,7 +682,7 @@ begin
   Result := 0;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glPointParameterfv_2__hIO(JOGL11__uget_gl11(this), l_pname, l_params);
+  jm_glPointParameterfv_2__hIO__xint_FloatBuffer(JOGL11__uget_gl11(this), l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -728,7 +728,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glTexEnviv_4__pIIAI(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glTexEnviv_4__pIIAI__xint_int_intA_int(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -740,7 +740,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glTexEnviv_4__hIIAI(JOGL11__uget_gl11(this), l_target, l_pname, l_params, l_offset);
+  jm_glTexEnviv_4__hIIAI__xint_int_intA_int(JOGL11__uget_gl11(this), l_target, l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -748,7 +748,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glTexEnviv_3__pIIO(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL11__m_glTexEnviv_3__pIIO__xint_int_IntBuffer(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -758,7 +758,7 @@ begin
   l_target := p_target;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glTexEnviv_3__hIIO(JOGL11__uget_gl11(this), l_target, l_pname, l_params);
+  jm_glTexEnviv_3__hIIO__xint_int_IntBuffer(JOGL11__uget_gl11(this), l_target, l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -766,7 +766,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glTexParameterfv_4__pIIAI(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glTexParameterfv_4__pIIAI__xint_int_floatA_int(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -778,7 +778,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glTexParameterfv_4__hIIAI(JOGL11__uget_gl11(this), l_target, l_pname, l_params, l_offset);
+  jm_glTexParameterfv_4__hIIAI__xint_int_floatA_int(JOGL11__uget_gl11(this), l_target, l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -786,7 +786,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glTexParameterfv_3__pIIO(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL11__m_glTexParameterfv_3__pIIO__xint_int_FloatBuffer(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -796,7 +796,7 @@ begin
   l_target := p_target;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glTexParameterfv_3__hIIO(JOGL11__uget_gl11(this), l_target, l_pname, l_params);
+  jm_glTexParameterfv_3__hIIO__xint_int_FloatBuffer(JOGL11__uget_gl11(this), l_target, l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -822,7 +822,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glTexParameteriv_4__pIIAI(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glTexParameteriv_4__pIIAI__xint_int_intA_int(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -834,7 +834,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glTexParameteriv_4__hIIAI(JOGL11__uget_gl11(this), l_target, l_pname, l_params, l_offset);
+  jm_glTexParameteriv_4__hIIAI__xint_int_intA_int(JOGL11__uget_gl11(this), l_target, l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -842,7 +842,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glTexParameteriv_3__pIIO(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
+function JOGL11__m_glTexParameteriv_3__pIIO__xint_int_IntBuffer(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -852,7 +852,7 @@ begin
   l_target := p_target;
   l_pname := p_pname;
   l_params := p_params;
-  jm_glTexParameteriv_3__hIIO(JOGL11__uget_gl11(this), l_target, l_pname, l_params);
+  jm_glTexParameteriv_3__hIIO__xint_int_IntBuffer(JOGL11__uget_gl11(this), l_target, l_pname, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -860,7 +860,7 @@ begin
   end;
   Result := 0;
 end;
-function JOGL11__m_glTexParameterxv_4__pIIAI(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function JOGL11__m_glTexParameterxv_4__pIIAI__xint_int_intA_int(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -872,7 +872,7 @@ begin
   l_pname := p_pname;
   l_params := p_params;
   l_offset := p_offset;
-  jm_glTexParameteriv_4__hIIAI(JOGL11__uget_gl11(this), l_target, l_pname, l_params, l_offset);
+  jm_glTexParameteriv_4__hIIAI__xint_int_intA_int(JOGL11__uget_gl11(this), l_target, l_pname, l_params, l_offset);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -151,9 +151,10 @@ var
   l_idFile: Integer;
   l_idOutFile: Integer;
   l_idLong: Integer;
+  jreturn_N74283: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
-  jsave_N73346: Integer;
+  jsave_N73843: Integer;
 begin
   Result := 0;
   l_idData := 0;
@@ -195,7 +196,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_idLong);
+    jreturn_N74283 := jm_toString_0(l_idLong);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74283;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -220,15 +226,15 @@ begin
     Result := jr_str(jls_902b0d55fddef6f8);
     Exit;
   end;
-  jsave_N73346 := jexc;
+  jsave_N73843 := jexc;
   jexc := 0;
-  jm_close_1__hO(StreamUtil__s_getInstance_0(), l_idData);
+  jm_close_1__hO__xAbDataInputStream(StreamUtil__s_getInstance_0(), l_idData);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_close_1__hO(StreamUtil__s_getInstance_0(), l_idOutData);
+  jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_idOutData);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -236,7 +242,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N73346;
+    jexc := jsave_N73843;
   end;
   if (jexc <> 0) then
   begin

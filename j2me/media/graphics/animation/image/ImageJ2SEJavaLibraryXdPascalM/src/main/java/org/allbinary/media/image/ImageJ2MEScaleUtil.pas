@@ -67,14 +67,14 @@ begin
   end;
   Result := this;
 end;
-function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this: Integer; p_images: Integer; p_width: Integer; p_height: Integer): Integer;
+function ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int(this: Integer; p_images: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_images: Integer;
   l_width: Integer;
   l_height: Integer;
   l_scaledImages: Integer;
   l_index: Integer;
-  jfirst_N70315: Boolean;
+  jfirst_N70350: Boolean;
 begin
   Result := 0;
   l_images := p_images;
@@ -87,10 +87,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(l_images);
-  jfirst_N70315 := True;
+  jfirst_N70350 := True;
   while True do
   begin
-    jfirst_N70315 := False;
+    jfirst_N70350 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -110,7 +110,7 @@ begin
   Result := l_scaledImages;
   Exit;
 end;
-function ImageJ2MEScaleUtil__m_scale_3__pOII(this: Integer; p_image: Integer; p_width: Integer; p_height: Integer): Integer;
+function ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int(this: Integer; p_image: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_image: Integer;
   l_width: Integer;
@@ -125,9 +125,9 @@ var
   l_dx: Integer;
   l_dy: Integer;
   l_index: Integer;
-  jfirst_N71158: Boolean;
+  jfirst_N71193: Boolean;
   l_index2: Integer;
-  jfirst_N71217: Boolean;
+  jfirst_N71252: Boolean;
   jt_0: Integer;
   jt_1: Integer;
   l_scaledImage: Integer;
@@ -154,7 +154,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_getRGB_7__hAIIIIII(l_image, l_originalData, 0, jm_getWidth_0(l_image), 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image));
+  jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_image, l_originalData, 0, jm_getWidth_0(l_image), 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -172,10 +172,10 @@ begin
   l_dx := 0;
   l_dy := 0;
   l_index := l_height;
-  jfirst_N71158 := True;
+  jfirst_N71193 := True;
   while True do
   begin
-    jfirst_N71158 := False;
+    jfirst_N71193 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -183,10 +183,10 @@ begin
     end;
     l_dy := jishr(((l_index * l_heightRatioFactor)), 3);
     l_index2 := l_width;
-    jfirst_N71217 := True;
+    jfirst_N71252 := True;
     while True do
     begin
-      jfirst_N71217 := False;
+      jfirst_N71252 := False;
       l_index2 := l_index2 - 1;
       if (not (l_index2 >= 0)) then
       begin
@@ -212,7 +212,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_scaledImage := Image__s_createRGBImage_4__hAIIZ(l_scaledData, l_width, l_height, 1);
+  l_scaledImage := Image__s_createRGBImage_4__hAIIZ__xintA_int_int_boolean(l_scaledData, l_width, l_height, 1);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function AbFileUploadFactory__m_getFileItemStreamList_1__pO(this: Integer; p_httpServletRequest: Integer): Integer;
+function AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest(this: Integer; p_httpServletRequest: Integer): Integer;
 var
   l_httpServletRequest: Integer;
   l_fileUpload: Integer;
@@ -82,6 +82,7 @@ var
   l_items: Integer;
   l_fileItemStream: Integer;
   l_fileItem: Integer;
+  jreturn_N78845: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -94,7 +95,7 @@ begin
     begin
       Break;
     end;
-    l_iterator := jm_getItemIterator_1__hO(l_fileUpload, l_httpServletRequest);
+    l_iterator := jm_getItemIterator_1__hO__xHttpServletRequest(l_fileUpload, l_httpServletRequest);
     if (jexc <> 0) then
     begin
       Break;
@@ -111,17 +112,17 @@ begin
       begin
         Break;
       end;
-      HttpFileUploadUtil__s_log_1__hO(l_fileItemStream);
+      HttpFileUploadUtil__s_log_1__hO__xFileItemStream(l_fileItemStream);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_fileItem := AbFileItem__new_3(jm_getName_0(l_fileItemStream), jm_getFieldName_0(l_fileItemStream), jm_getBytes_1__hO(FileItemUtil__s_getInstance_0(), l_fileItemStream));
+      l_fileItem := AbFileItem__new_3(jm_getName_0(l_fileItemStream), jm_getFieldName_0(l_fileItemStream), jm_getBytes_1__hO__xFileItemStream(FileItemUtil__s_getInstance_0(), l_fileItemStream));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_add_1__hO(l_items, l_fileItem);
+      jm_add_1__hO__xAbFileItem(l_items, l_fileItem);
       if (jexc <> 0) then
       begin
         Break;
@@ -131,7 +132,12 @@ begin
     begin
       Break;
     end;
-    Result := l_items;
+    jreturn_N78845 := l_items;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78845;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -167,10 +173,11 @@ begin
   end;
   Result := 0;
 end;
-function AbFileUploadFactory__m_getFileItemList_1__pO(this: Integer; p_httpServletRequest: Integer): Integer;
+function AbFileUploadFactory__m_getFileItemList_1__pO__xHttpServletRequest(this: Integer; p_httpServletRequest: Integer): Integer;
 var
   l_httpServletRequest: Integer;
   l_abFileUpload: Integer;
+  jreturn_N79195: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -183,7 +190,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_parseRequest_1__hO(l_abFileUpload, l_httpServletRequest);
+    jreturn_N79195 := jm_parseRequest_1__hO__xHttpServletRequest(l_abFileUpload, l_httpServletRequest);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79195;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

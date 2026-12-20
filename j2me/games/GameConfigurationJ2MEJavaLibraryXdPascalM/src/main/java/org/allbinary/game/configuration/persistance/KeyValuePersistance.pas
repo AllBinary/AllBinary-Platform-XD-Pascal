@@ -85,9 +85,9 @@ var
   l_inputStream: Integer;
   l_id: Integer;
   l_index: Integer;
-  jfirst_N71710: Boolean;
+  jfirst_N73419: Boolean;
   l_e: Integer;
-  jsave_N70738: Integer;
+  jsave_N72447: Integer;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -161,14 +161,14 @@ begin
           Break;
         end;
         l_index := 0;
-        jfirst_N71710 := True;
+        jfirst_N73419 := True;
         while True do
         begin
-          if (not jfirst_N71710) then
+          if (not jfirst_N73419) then
           begin
             l_index := (l_index + 1);
           end;
-          jfirst_N71710 := False;
+          jfirst_N73419 := False;
           if (not (l_index < l_size)) then
           begin
             Break;
@@ -227,7 +227,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N70738 := jexc;
+  jsave_N72447 := jexc;
   jexc := 0;
   if (l_recordStore <> 0) then
   begin
@@ -246,7 +246,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N70738;
+    jexc := jsave_N72447;
   end;
   if (jexc <> 0) then
   begin
@@ -268,11 +268,11 @@ var
   l_anyType: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72842: Boolean;
+  jfirst_N74551: Boolean;
   l_tsUtil: Integer;
   l_savedGameBytes: Integer;
   l_e: Integer;
-  jsave_N72183: Integer;
+  jsave_N73892: Integer;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -314,14 +314,14 @@ begin
     l_anyType := 0;
     l_size := jr_alen(l_objectArray);
     l_index := 0;
-    jfirst_N72842 := True;
+    jfirst_N74551 := True;
     while True do
     begin
-      if (not jfirst_N72842) then
+      if (not jfirst_N74551) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N72842 := False;
+      jfirst_N74551 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -384,7 +384,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N72183 := jexc;
+  jsave_N73892 := jexc;
   jexc := 0;
   if (l_recordStore <> 0) then
   begin
@@ -403,7 +403,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N72183;
+    jexc := jsave_N73892;
   end;
   if (jexc <> 0) then
   begin

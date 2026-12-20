@@ -107,7 +107,7 @@ begin
   begin
     l_x := 550;
   end;
-  jm_setLayout_1__hO(jm_getContentPane_0(l_error), GridLayout__new_2(1, 1));
+  jm_setLayout_1__hO__xGridLayout(jm_getContentPane_0(l_error), GridLayout__new_2(1, 1));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -122,7 +122,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_1__hO(jm_getContentPane_0(l_error), JScrollPane__new_1(JTextArea__new_1(l_msg)));
+    jm_add_1__hO__xJScrollPane(jm_getContentPane_0(l_error), JScrollPane__new_1(JTextArea__new_1(l_msg)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -138,7 +138,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_1__hO(jm_getContentPane_0(l_error), JScrollPane__new_1(JLabel__new_1(l_msg)));
+    jm_add_1__hO__xJScrollPane(jm_getContentPane_0(l_error), JScrollPane__new_1(JLabel__new_1(l_msg)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -153,7 +153,7 @@ begin
   end;
   Result := 0;
 end;
-function GuiLog__m_put_3__pSOS(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer): Integer;
+function GuiLog__m_put_3__pSOS__xString_Any_String(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer): Integer;
 var
   l_specialMessage: Integer;
   l_anyType: Integer;
@@ -166,13 +166,14 @@ begin
   Result := jm_put_4__hSOSN(this, l_specialMessage, l_anyType, l_functionName, 0);
   Exit;
 end;
-function GuiLog__m_put_4__pSOSO(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer; p_exception: Integer): Integer;
+function GuiLog__m_put_4__pSOSO__xString_Any_String_Exception(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer; p_exception: Integer): Integer;
 var
   l_specialMessage: Integer;
   l_anyType: Integer;
   l_functionName: Integer;
   l_exception: Integer;
   l_data: Integer;
+  jreturn_N75509: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -182,7 +183,7 @@ begin
   l_exception := p_exception;
   while True do
   begin
-    l_data := jm_get_4__hSSSO(GuiLog__uget_logFormatUtil(this), l_specialMessage, jr_classNameOf(l_anyType), l_functionName, l_exception);
+    l_data := jm_get_4__hSSSO__xString_String_String_Exception(GuiLog__uget_logFormatUtil(this), l_specialMessage, jm_getName_0(Object__m_getClass_0(l_anyType)), l_functionName, l_exception);
     if (jexc <> 0) then
     begin
       Break;
@@ -197,7 +198,12 @@ begin
     begin
       Break;
     end;
-    Result := l_data;
+    jreturn_N75509 := l_data;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75509;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -233,13 +239,14 @@ begin
   Result := jm_put_4__hSSSN(this, l_specialMessage, l_className, l_functionName, 0);
   Exit;
 end;
-function GuiLog__m_put_4__pSSSO(this: Integer; p_specialMessage: Integer; p_className: Integer; p_functionName: Integer; p_exception: Integer): Integer;
+function GuiLog__m_put_4__pSSSO__xString_String_String_Exception(this: Integer; p_specialMessage: Integer; p_className: Integer; p_functionName: Integer; p_exception: Integer): Integer;
 var
   l_specialMessage: Integer;
   l_className: Integer;
   l_functionName: Integer;
   l_exception: Integer;
   l_data: Integer;
+  jreturn_N76012: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -249,7 +256,7 @@ begin
   l_exception := p_exception;
   while True do
   begin
-    l_data := jm_get_4__hSSSO(GuiLog__uget_logFormatUtil(this), l_specialMessage, l_className, l_functionName, l_exception);
+    l_data := jm_get_4__hSSSO__xString_String_String_Exception(GuiLog__uget_logFormatUtil(this), l_specialMessage, l_className, l_functionName, l_exception);
     if (jexc <> 0) then
     begin
       Break;
@@ -264,7 +271,12 @@ begin
     begin
       Break;
     end;
-    Result := l_data;
+    jreturn_N76012 := l_data;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76012;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

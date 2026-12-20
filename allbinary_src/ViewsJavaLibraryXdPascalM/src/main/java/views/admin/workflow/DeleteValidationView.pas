@@ -72,6 +72,9 @@ begin
 end;
 function DeleteValidationView__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N72344: Integer;
+  jreturn_N72562: Integer;
+  jreturn_N72585: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -79,7 +82,12 @@ begin
   begin
     if (DeleteValidationView__uget_workFlowName(this) = 0) then
     begin
-      Result := 0;
+      jreturn_N72344 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72344;
       Exit;
     end;
     if (jm_get_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), DeleteValidationView__uget_workFlowName(this), jm_getStoreName_0(jm_getWeblisketSession_0(this))) = 0) then
@@ -92,10 +100,20 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N72562 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72562;
       Exit;
     end;
-    Result := 1;
+    jreturn_N72585 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72585;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -124,6 +142,7 @@ end;
 function DeleteValidationView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N73125: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -158,7 +177,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N73125 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73125;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -190,7 +214,7 @@ begin
   Result := 0;
   Exit;
 end;
-function DeleteValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function DeleteValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

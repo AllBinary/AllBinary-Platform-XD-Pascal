@@ -88,7 +88,7 @@ var
   l_aList: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N66750: Boolean;
+  jfirst_N67100: Boolean;
 begin
   Result := 0;
   l_aList := p_aList;
@@ -104,14 +104,14 @@ begin
     Exit;
   end;
   l_i := (l_size - 1);
-  jfirst_N66750 := True;
+  jfirst_N67100 := True;
   while True do
   begin
-    if (not jfirst_N66750) then
+    if (not jfirst_N67100) then
     begin
       l_i := (l_i - 1);
     end;
-    jfirst_N66750 := False;
+    jfirst_N67100 := False;
     if (not (l_i >= 0)) then
     begin
       Break;

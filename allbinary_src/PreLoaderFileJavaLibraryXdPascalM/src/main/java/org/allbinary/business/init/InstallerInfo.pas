@@ -160,7 +160,7 @@ begin
   end;
   while True do
   begin
-    l_newFile := AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+    l_newFile := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
     if (jexc <> 0) then
     begin
       Break;
@@ -170,7 +170,7 @@ begin
     begin
       Break;
     end;
-    l_dataOutputStream := jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_newFile);
+    l_dataOutputStream := jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_newFile);
     if (jexc <> 0) then
     begin
       Break;
@@ -185,12 +185,12 @@ begin
     begin
       Break;
     end;
-    jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedUserName));
+    jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedUserName));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedPassword));
+    jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedPassword));
     if (jexc <> 0) then
     begin
       Break;
@@ -244,7 +244,7 @@ begin
   end;
   while True do
   begin
-    l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+    l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
     if (jexc <> 0) then
     begin
       Break;
@@ -271,12 +271,12 @@ begin
       begin
         Break;
       end;
-      jm_setUserName_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_decryptedUserName));
+      jm_setUserName_1__hU__xString(this, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_decryptedUserName));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_setPassword_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(2), l_decryptedPassword));
+      jm_setPassword_1__hU__xString(this, jm_decrypt_1__hS(WeakCrypt__new_1(2), l_decryptedPassword));
       if (jexc <> 0) then
       begin
         Break;

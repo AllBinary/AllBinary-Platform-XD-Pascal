@@ -50,20 +50,20 @@ begin
   end;
   Result := this;
 end;
-function CategoriesView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function CategoriesView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
   l_childArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N67865: Boolean;
+  jfirst_N68993: Boolean;
   l_childCategoryInterface: Integer;
   l_childCategoryNode: Integer;
 begin
   Result := 0;
   l_document := p_document;
-  l_node := jm_toXmlNode_1__hO(CategoryView__new_1(CategoriesView__uget_categoryInterface(this)), l_document);
+  l_node := jm_toXmlNode_1__hO__xDocument(CategoryView__new_1(CategoriesView__uget_categoryInterface(this)), l_document);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -77,14 +77,14 @@ begin
   end;
   l_size := jr_alen(l_childArray);
   l_i := 0;
-  jfirst_N67865 := True;
+  jfirst_N68993 := True;
   while True do
   begin
-    if (not jfirst_N67865) then
+    if (not jfirst_N68993) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N67865 := False;
+    jfirst_N68993 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -94,12 +94,12 @@ begin
     begin
       Break;
     end;
-    l_childCategoryNode := jm_toXmlNode_1__hO(CategoriesView__new_1(l_childCategoryInterface), l_document);
+    l_childCategoryNode := jm_toXmlNode_1__hO__xDocument(CategoriesView__new_1(l_childCategoryInterface), l_document);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hO(l_node, l_childCategoryNode);
+    jm_appendChild_1__hO__xNode(l_node, l_childCategoryNode);
     if (jexc <> 0) then
     begin
       Break;

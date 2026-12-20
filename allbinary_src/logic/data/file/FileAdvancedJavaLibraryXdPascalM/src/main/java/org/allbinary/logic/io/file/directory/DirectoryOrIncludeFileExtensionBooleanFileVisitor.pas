@@ -83,7 +83,7 @@ begin
   end;
   Result := this;
 end;
-function DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO(this: Integer; p_file: Integer): Integer;
+function DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO__xAbFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
 begin
@@ -96,7 +96,7 @@ begin
   end;
   if ((DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this) = 0) or (jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this)) >= 0)) then
   begin
-    Result := IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO(this, l_file);
+    Result := IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile(this, l_file);
     Exit;
   end
   else

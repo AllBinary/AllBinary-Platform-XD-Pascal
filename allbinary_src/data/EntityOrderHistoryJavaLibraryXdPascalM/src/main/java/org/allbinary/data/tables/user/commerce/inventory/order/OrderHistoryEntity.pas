@@ -64,7 +64,7 @@ begin
   end;
   Result := this;
 end;
-function OrderHistoryEntity__m_insert_2__pSO(this: Integer; p_userName: Integer; p_order: Integer): Integer;
+function OrderHistoryEntity__m_insert_2__pSO__xString_Order(this: Integer; p_userName: Integer; p_order: Integer): Integer;
 var
   l_userName: Integer;
   l_order: Integer;
@@ -129,7 +129,7 @@ begin
     begin
       Break;
     end;
-    l_shippingCost := jm_getCost_1__hO(l_shippingInterface, l_order);
+    l_shippingCost := jm_getCost_1__hO__xOrder(l_shippingInterface, l_order);
     if (jexc <> 0) then
     begin
       Break;
@@ -144,7 +144,7 @@ begin
     begin
       Break;
     end;
-    l_taxRate := jm_getTaxRate_2__hOO(jm_getInstance_2__hOO(TaxFactory__s_getInstance_0(), l_abeClientInformation, l_storeFrontInterface), l_shippingAddress, l_storeFrontInterface);
+    l_taxRate := jm_getTaxRate_2__hOO__xStreetAddress_StoreFrontInterface(jm_getInstance_2__hOO__xAbeClientInformationInterface_StoreFrontInterface(TaxFactory__s_getInstance_0(), l_abeClientInformation, l_storeFrontInterface), l_shippingAddress, l_storeFrontInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -174,7 +174,7 @@ begin
     begin
       Break;
     end;
-    jm_multiply_1__hO(l_tax, l_taxRate);
+    jm_multiply_1__hO__xFloat(l_tax, l_taxRate);
     if (jexc <> 0) then
     begin
       Break;
@@ -266,7 +266,7 @@ begin
       begin
         Break;
       end;
-      jm_add_1__hU(l_vector, jm_getExpiration_0(l_paymentInterface));
+      jm_add_1__hU__xString(l_vector, jm_getExpiration_0(l_paymentInterface));
       if (jexc <> 0) then
       begin
         Break;
@@ -276,7 +276,7 @@ begin
       begin
         Break;
       end;
-      jm_add_1__hU(l_vector, jm_encrypt_1__hS(SuperCrypt__new_1(l_random), jm_getNumber_0(l_paymentInterface)));
+      jm_add_1__hU__xString(l_vector, jm_encrypt_1__hS(SuperCrypt__new_1(l_random), jm_getNumber_0(l_paymentInterface)));
       if (jexc <> 0) then
       begin
         Break;
@@ -497,7 +497,7 @@ begin
     begin
       Break;
     end;
-    jm_insert_1__hO(this, l_vector);
+    jm_insert_1__hO__xBasicArrayList(this, l_vector);
     if (jexc <> 0) then
     begin
       Break;
@@ -533,7 +533,7 @@ begin
   end;
   Result := 0;
 end;
-function OrderHistoryEntity__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function OrderHistoryEntity__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
   l_e: Integer;
@@ -542,7 +542,7 @@ begin
   l_values := p_values;
   while True do
   begin
-    AbSqlBean__m_insert_1__hO(this, l_values);
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -628,7 +628,7 @@ begin
         Break;
       end;
     end;
-    AbSqlBean__m_updateWhere_3__hSSO(this, OrderData__sget_ID(), l_orderId, l_updateHashMap);
+    AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this, OrderData__sget_ID(), l_orderId, l_updateHashMap);
     if (jexc <> 0) then
     begin
       Break;
@@ -695,7 +695,7 @@ begin
     begin
       Break;
     end;
-    AbSqlBean__m_updateWhere_3__hSSO(this, OrderData__sget_ID(), l_orderId, l_updateHashMap);
+    AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this, OrderData__sget_ID(), l_orderId, l_updateHashMap);
     if (jexc <> 0) then
     begin
       Break;
@@ -723,7 +723,7 @@ begin
   end;
   Result := 0;
 end;
-function OrderHistoryEntity__m_getStoreOrders_1__pO(this: Integer; p_storeFrontInterface: Integer): Integer;
+function OrderHistoryEntity__m_getStoreOrders_1__pO__xStoreFrontInterface(this: Integer; p_storeFrontInterface: Integer): Integer;
 var
   l_storeFrontInterface: Integer;
   l_orderReviewVector: Integer;
@@ -731,7 +731,7 @@ var
   l_orderHashMapVector: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N86272: Boolean;
+  jfirst_N87744: Boolean;
   l_orderReviewHashMap: Integer;
   l_orderReview: Integer;
 begin
@@ -755,7 +755,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_orderHashMapVector := AbSqlBean__m_getRows_1__hO(this, l_whereHashMap);
+  l_orderHashMapVector := AbSqlBean__m_getRows_1__hO__xHashMap(this, l_whereHashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -768,14 +768,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N86272 := True;
+  jfirst_N87744 := True;
   while True do
   begin
-    if (not jfirst_N86272) then
+    if (not jfirst_N87744) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N86272 := False;
+    jfirst_N87744 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -785,12 +785,12 @@ begin
     begin
       Break;
     end;
-    l_orderReview := OrderHistory__new_2(Basket__new_0(), l_orderReviewHashMap);
+    l_orderReview := OrderHistory__new_b_2(Basket__new_0(), l_orderReviewHashMap);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hO(l_orderReviewVector, l_orderReview);
+    jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview);
     if (jexc <> 0) then
     begin
       Break;
@@ -812,7 +812,7 @@ var
   l_orderHashMapVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N86814: Boolean;
+  jfirst_N88286: Boolean;
   l_orderReviewHashMap: Integer;
   l_orderReview: Integer;
 begin
@@ -836,7 +836,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_orderHashMapVector := AbSqlBean__m_getRows_1__hO(this, l_whereHashMap);
+  l_orderHashMapVector := AbSqlBean__m_getRows_1__hO__xHashMap(this, l_whereHashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -849,14 +849,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N86814 := True;
+  jfirst_N88286 := True;
   while True do
   begin
-    if (not jfirst_N86814) then
+    if (not jfirst_N88286) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N86814 := False;
+    jfirst_N88286 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -866,12 +866,12 @@ begin
     begin
       Break;
     end;
-    l_orderReview := OrderHistory__new_2(Basket__new_0(), l_orderReviewHashMap);
+    l_orderReview := OrderHistory__new_b_2(Basket__new_0(), l_orderReviewHashMap);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hO(l_orderReviewVector, l_orderReview);
+    jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview);
     if (jexc <> 0) then
     begin
       Break;
@@ -895,7 +895,7 @@ var
   l_orderHashMapVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N87384: Boolean;
+  jfirst_N88856: Boolean;
   l_orderReviewHashMap: Integer;
   l_orderReview: Integer;
 begin
@@ -921,7 +921,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_orderHashMapVector := AbSqlBean__m_getRowsWhereBetween_4__hOSSS(this, l_whereHashMap, OrderHistoryData__sget_ORDERDATE(), l_fromDate, l_toDate);
+  l_orderHashMapVector := AbSqlBean__m_getRowsWhereBetween_4__hOSSS__xHashMap_String_String_String(this, l_whereHashMap, OrderHistoryData__sget_ORDERDATE(), l_fromDate, l_toDate);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -934,14 +934,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N87384 := True;
+  jfirst_N88856 := True;
   while True do
   begin
-    if (not jfirst_N87384) then
+    if (not jfirst_N88856) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N87384 := False;
+    jfirst_N88856 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -951,12 +951,12 @@ begin
     begin
       Break;
     end;
-    l_orderReview := OrderHistory__new_2(Basket__new_0(), l_orderReviewHashMap);
+    l_orderReview := OrderHistory__new_b_2(Basket__new_0(), l_orderReviewHashMap);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hO(l_orderReviewVector, l_orderReview);
+    jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview);
     if (jexc <> 0) then
     begin
       Break;
@@ -978,7 +978,7 @@ var
   l_orderHashMapVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N87882: Boolean;
+  jfirst_N89354: Boolean;
   l_orderReviewHashMap: Integer;
   l_orderReview: Integer;
 begin
@@ -1004,14 +1004,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N87882 := True;
+  jfirst_N89354 := True;
   while True do
   begin
-    if (not jfirst_N87882) then
+    if (not jfirst_N89354) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N87882 := False;
+    jfirst_N89354 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -1021,12 +1021,12 @@ begin
     begin
       Break;
     end;
-    l_orderReview := OrderHistory__new_2(Basket__new_0(), l_orderReviewHashMap);
+    l_orderReview := OrderHistory__new_b_2(Basket__new_0(), l_orderReviewHashMap);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hO(l_orderReviewVector, l_orderReview);
+    jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview);
     if (jexc <> 0) then
     begin
       Break;
@@ -1061,7 +1061,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_orderReviewHashMap := AbSqlBean__m_getRow_1__hO(this, l_whereHashMap);
+  l_orderReviewHashMap := AbSqlBean__m_getRow_1__hO__xHashMap(this, l_whereHashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1069,7 +1069,7 @@ begin
   end;
   if (l_orderReviewHashMap <> 0) then
   begin
-    l_orderHistory := OrderHistory__new_2(Basket__new_0(), l_orderReviewHashMap);
+    l_orderHistory := OrderHistory__new_b_2(Basket__new_0(), l_orderReviewHashMap);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -1598,7 +1598,7 @@ begin
   Result := AbSqlBean__m_dropTable_0(this);
   Exit;
 end;
-function OrderHistoryEntity__m_update_2__pOO(this: Integer; p_whereHashMap: Integer; p_orderHashMap: Integer): Integer;
+function OrderHistoryEntity__m_update_2__pOO__xHashMap_HashMap(this: Integer; p_whereHashMap: Integer; p_orderHashMap: Integer): Integer;
 var
   l_whereHashMap: Integer;
   l_orderHashMap: Integer;
@@ -1609,7 +1609,7 @@ begin
   l_orderHashMap := p_orderHashMap;
   while True do
   begin
-    OrderHistoryEntity__u_updateWhere_2__hOO(this, l_whereHashMap, l_orderHashMap);
+    OrderHistoryEntity__u_updateWhere_2__hOO__xHashMap_HashMap(this, l_whereHashMap, l_orderHashMap);
     if (jexc <> 0) then
     begin
       Break;

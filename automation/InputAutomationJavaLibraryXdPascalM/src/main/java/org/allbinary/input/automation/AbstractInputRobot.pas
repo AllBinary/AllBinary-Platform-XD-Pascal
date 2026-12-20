@@ -38,7 +38,7 @@ begin
     Exit;
   end;
   AbstractInputRobot__initFields(this);
-  jm_setHelpSet_1__hO(this, l_helpSet);
+  jm_setHelpSet_1__hO__xHelpSet(this, l_helpSet);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -67,7 +67,7 @@ begin
   Result := AbstractInputRobot__uget_helpSet(this);
   Exit;
 end;
-function AbstractInputRobot__m_mouseMove_1__pO(this: Integer; p_point: Integer): Integer;
+function AbstractInputRobot__m_mouseMove_1__pO__xPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
 begin
@@ -87,7 +87,7 @@ begin
   end;
   Result := 0;
 end;
-function AbstractInputRobot__m_mouseMoveToTarget_3__pOOO(this: Integer; p_rectangle: Integer; p_x: Integer; p_y: Integer): Integer;
+function AbstractInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer(this: Integer; p_rectangle: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_rectangle: Integer;
   l_x: Integer;
@@ -98,7 +98,7 @@ begin
   l_rectangle := p_rectangle;
   l_x := p_x;
   l_y := p_y;
-  l_point := PointHelper__s_getCenterPoint_1__hO(l_rectangle);
+  l_point := PointHelper__s_getCenterPoint_1__hO__xRectangle(l_rectangle);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -118,13 +118,13 @@ begin
   end;
   Result := 0;
 end;
-function AbstractInputRobot__m_mouseMoveToTarget_1__pO(this: Integer; p_rectangle: Integer): Integer;
+function AbstractInputRobot__m_mouseMoveToTarget_1__pO__xRectangle(this: Integer; p_rectangle: Integer): Integer;
 var
   l_rectangle: Integer;
 begin
   Result := 0;
   l_rectangle := p_rectangle;
-  jm_mouseMoveToTarget_3__hOII(this, l_rectangle, 0, 0);
+  jm_mouseMoveToTarget_3__hOII__xRectangle_int_int(this, l_rectangle, 0, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -132,7 +132,7 @@ begin
   end;
   Result := 0;
 end;
-function AbstractInputRobot__m_mouseMove_2__pOO(this: Integer; p_x: Integer; p_y: Integer): Integer;
+function AbstractInputRobot__m_mouseMove_2__pOO__xInteger_Integer(this: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_x: Integer;
   l_y: Integer;
@@ -148,7 +148,7 @@ begin
   end;
   Result := 0;
 end;
-function AbstractInputRobot__m_setHelpSet_1__pO(this: Integer; p_helpSet: Integer): Integer;
+function AbstractInputRobot__m_setHelpSet_1__pO__xHelpSet(this: Integer; p_helpSet: Integer): Integer;
 var
   l_helpSet: Integer;
 begin

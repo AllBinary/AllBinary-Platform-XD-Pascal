@@ -47,6 +47,7 @@ begin
 end;
 function ViewCustomizersTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N67071: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -62,7 +63,12 @@ begin
     begin
       Break;
     end;
-    Result := StoreValidationTransformTag__m_doStartTag_0(this);
+    jreturn_N67071 := StoreValidationTransformTag__m_doStartTag_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N67071;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

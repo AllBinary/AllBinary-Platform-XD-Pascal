@@ -88,7 +88,7 @@ begin
   end;
   Result := this;
 end;
-function SavedCaptureImagesWorker__m_setThread_1__pO(this: Integer; p_thread: Integer): Integer;
+function SavedCaptureImagesWorker__m_setThread_1__pO__xThread(this: Integer; p_thread: Integer): Integer;
 var
   l_thread: Integer;
 begin
@@ -189,13 +189,13 @@ begin
       end;
       if (jm_isFile_0(l_file) <> 0) then
       begin
-        l_bufferedImage := ImageIO__s_read_1__hO(l_file);
+        l_bufferedImage := ImageIO__s_read_1__hO__xFile(l_file);
         if (jexc <> 0) then
         begin
           Break;
         end;
         SavedCaptureImagesWorker__sset_index((SavedCaptureImagesWorker__sget_index() + 1));
-        jm_add_1__hO(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame));
+        jm_add_1__hO__xBufferedImageFrameCacheable(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame));
         if (jexc <> 0) then
         begin
           Break;
@@ -205,7 +205,7 @@ begin
         begin
           Break;
         end;
-        jm_fireEvent_1__hO(this, l_capturedImageEvent);
+        jm_fireEvent_1__hO__xCapturedImageWorkerResultsEvent(this, l_capturedImageEvent);
         if (jexc <> 0) then
         begin
           Break;

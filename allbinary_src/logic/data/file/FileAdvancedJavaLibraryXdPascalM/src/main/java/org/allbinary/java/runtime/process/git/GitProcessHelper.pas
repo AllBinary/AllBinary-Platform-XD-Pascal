@@ -120,7 +120,7 @@ var
   l_start: Integer;
   l_relativePath: Integer;
   l_index: Integer;
-  jfirst_N78428: Boolean;
+  jfirst_N79760: Boolean;
 begin
   Result := 0;
   l_rootAsString := p_rootAsString;
@@ -162,14 +162,14 @@ begin
   l_start := 0;
   l_relativePath := 0;
   l_index := 0;
-  jfirst_N78428 := True;
+  jfirst_N79760 := True;
   while True do
   begin
-    if (not jfirst_N78428) then
+    if (not jfirst_N79760) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N78428 := False;
+    jfirst_N79760 := False;
     if (not (l_index < jr_alen(l_output))) then
     begin
       Break;
@@ -200,19 +200,20 @@ begin
   Result := l_files;
   Exit;
 end;
-function GitProcessHelper__m_isTracked_1__pO(this: Integer; p_file: Integer): Integer;
+function GitProcessHelper__m_isTracked_1__pO__xAbFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
   l_nativeFile: Integer;
   l_parentFile: Integer;
   l_process: Integer;
+  jreturn_N80563: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_file := p_file;
   while True do
   begin
-    l_nativeFile := AbFileNativeUtil__s_get_1__hO(l_file);
+    l_nativeFile := AbFileNativeUtil__s_get_1__hO__xAbFile(l_file);
     if (jexc <> 0) then
     begin
       Break;
@@ -232,7 +233,12 @@ begin
     begin
       Break;
     end;
-    Result := Ord((jm_waitFor_0(l_process) = 0));
+    jreturn_N80563 := Ord((jm_waitFor_0(l_process) = 0));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N80563;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -80,7 +80,7 @@ begin
   jt_3 := jt_0;
   jt_1 := jr_newArray(1);
   jr_aput(jt_1, 0, l_value);
-  jm_put_2__hAA(jt_2, jt_3, jt_1);
+  jm_put_2__hAA__xStringA_StringA(jt_2, jt_3, jt_1);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -124,7 +124,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hAA(Replace__uget_hashMap(this), l_keys, l_values);
+  jm_put_2__hAA__xStringA_StringA(Replace__uget_hashMap(this), l_keys, l_values);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -198,7 +198,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_index2: Integer;
-  jfirst_N70836: Boolean;
+  jfirst_N71612: Boolean;
   l_foundTotal: Integer;
   l_index: Integer;
   l_nextKey: Integer;
@@ -228,14 +228,14 @@ begin
   end;
   l_size := jr_alen(l_keyArray);
   l_index2 := 0;
-  jfirst_N70836 := True;
+  jfirst_N71612 := True;
   while True do
   begin
-    if (not jfirst_N70836) then
+    if (not jfirst_N71612) then
     begin
       l_index2 := (l_index2 + 1);
     end;
-    jfirst_N70836 := False;
+    jfirst_N71612 := False;
     if (not (l_index2 < l_size)) then
     begin
       Break;
@@ -245,7 +245,7 @@ begin
     begin
       Break;
     end;
-    l_values := jm_get_1__hA(Replace__uget_hashMap(this), l_keys);
+    l_values := jm_get_1__hA__xStringA(Replace__uget_hashMap(this), l_keys);
     if (jexc <> 0) then
     begin
       Break;
@@ -411,7 +411,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_index2: Integer;
-  jfirst_N72844: Boolean;
+  jfirst_N73620: Boolean;
   l_index: Integer;
   l_begin: Integer;
   l_end: Integer;
@@ -435,14 +435,14 @@ begin
   end;
   l_size := jr_alen(l_keyArray);
   l_index2 := 0;
-  jfirst_N72844 := True;
+  jfirst_N73620 := True;
   while True do
   begin
-    if (not jfirst_N72844) then
+    if (not jfirst_N73620) then
     begin
       l_index2 := (l_index2 + 1);
     end;
-    jfirst_N72844 := False;
+    jfirst_N73620 := False;
     if (not (l_index2 < l_size)) then
     begin
       Break;
@@ -564,7 +564,7 @@ begin
     begin
       Break;
     end;
-    URLGLOBALS__s_init_1__hO(l_appUrlGlobals);
+    URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals);
     if (jexc <> 0) then
     begin
       Break;

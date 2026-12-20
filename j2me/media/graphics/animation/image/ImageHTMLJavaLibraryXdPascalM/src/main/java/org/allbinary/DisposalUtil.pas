@@ -66,7 +66,7 @@ begin
   Result := DisposalUtil__sget_instance();
   Exit;
 end;
-function DisposalUtil__m_dispose_1__pO(this: Integer; p_resource: Integer): Integer;
+function DisposalUtil__m_dispose_1__pO__xResource(this: Integer; p_resource: Integer): Integer;
 var
   l_resource: Integer;
 begin

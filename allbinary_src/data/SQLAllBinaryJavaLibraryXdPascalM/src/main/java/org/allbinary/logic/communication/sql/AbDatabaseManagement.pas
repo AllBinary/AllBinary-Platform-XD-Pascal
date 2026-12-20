@@ -202,6 +202,7 @@ end;
 function AbDatabaseManagement__m_getHostName_0(this: Integer): Integer;
 var
   l_addr: Integer;
+  jreturn_N71616: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -212,7 +213,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_getHostName_0(l_addr);
+    jreturn_N71616 := jm_getHostName_0(l_addr);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71616;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -342,6 +348,7 @@ var
   l_userName: Integer;
   l_password: Integer;
   l_hostName: Integer;
+  jreturn_N72543: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -368,7 +375,12 @@ begin
         Break;
       end;
     end;
-    Result := 1;
+    jreturn_N72543 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72543;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -395,6 +407,7 @@ function AbDatabaseManagement__m_addDb_1__pS(this: Integer; p_db: Integer): Inte
 var
   l_db: Integer;
   l_sqlStatement: Integer;
+  jreturn_N72917: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -417,7 +430,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N72917 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72917;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

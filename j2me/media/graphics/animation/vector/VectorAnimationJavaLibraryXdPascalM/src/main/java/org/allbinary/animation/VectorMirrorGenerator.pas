@@ -91,11 +91,12 @@ var
   l_size: Integer;
   l_pointsBasicArrayList: Integer;
   l_frame: Integer;
-  jfirst_N67557: Boolean;
+  jfirst_N68710: Boolean;
   l_index: Integer;
-  jfirst_N67675: Boolean;
-  jfirst_N67944: Boolean;
+  jfirst_N68828: Boolean;
+  jfirst_N69097: Boolean;
   l_newPoints: Integer;
+  jreturn_N69332: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -119,14 +120,14 @@ begin
       Break;
     end;
     l_frame := 0;
-    jfirst_N67557 := True;
+    jfirst_N68710 := True;
     while True do
     begin
-      if (not jfirst_N67557) then
+      if (not jfirst_N68710) then
       begin
         l_frame := (l_frame + 1);
       end;
-      jfirst_N67557 := False;
+      jfirst_N68710 := False;
       if (not (l_frame < l_size)) then
       begin
         Break;
@@ -143,14 +144,14 @@ begin
         Break;
       end;
       l_index := 0;
-      jfirst_N67675 := True;
+      jfirst_N68828 := True;
       while True do
       begin
-        if (not jfirst_N67675) then
+        if (not jfirst_N68828) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N67675 := False;
+        jfirst_N68828 := False;
         if (not (l_index < l_size2)) then
         begin
           Break;
@@ -176,14 +177,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N67944 := True;
+    jfirst_N69097 := True;
     while True do
     begin
-      if (not jfirst_N67944) then
+      if (not jfirst_N69097) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N67944 := False;
+      jfirst_N69097 := False;
       if (not (l_index < jr_alen(l_points))) then
       begin
         Break;
@@ -203,7 +204,12 @@ begin
     begin
       Break;
     end;
-    Result := l_newPoints;
+    jreturn_N69332 := l_newPoints;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69332;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

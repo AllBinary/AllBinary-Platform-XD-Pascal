@@ -73,6 +73,7 @@ end;
 function AddValidationStoreFrontView__m_isValid_0(this: Integer): Integer;
 var
   l_valid: Integer;
+  jreturn_N74825: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -87,11 +88,16 @@ begin
     begin
       l_valid := 0;
     end;
-    if (jm_isFile_0(AbFile__s_createAbFileFromAbPath_1__hO(AbPath__new_2(jm_getStoreViewsPath_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))) <> 0) then
+    if (jm_isFile_0(AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(AbPath__new_2(jm_getStoreViewsPath_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))) <> 0) then
     begin
       l_valid := 0;
     end;
-    Result := l_valid;
+    jreturn_N74825 := l_valid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74825;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -152,6 +158,7 @@ end;
 function AddValidationStoreFrontView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N75610: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -164,7 +171,7 @@ begin
     end;
     if (jm_isValid_0(AddValidationStoreFrontView__uget_newStoreFrontInterface(this)) = 0) then
     begin
-      jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(AddValidationStoreFrontView__uget_newStoreFrontInterface(this)));
+      jm_append_1__hU__xString(l_stringBuffer, jm_validationInfo_0(AddValidationStoreFrontView__uget_newStoreFrontInterface(this)));
       if (jexc <> 0) then
       begin
         Break;
@@ -178,7 +185,7 @@ begin
         Break;
       end;
     end;
-    if (jm_isFile_0(AbFile__s_createAbFileFromAbPath_1__hO(AbPath__new_2(jm_getStoreViewsPath_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))) <> 0) then
+    if (jm_isFile_0(AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(AbPath__new_2(jm_getStoreViewsPath_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))) <> 0) then
     begin
       jm_append_1__hS(l_stringBuffer, jr_str(jls_e55d2154b72830fb));
       if (jexc <> 0) then
@@ -186,7 +193,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N75610 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75610;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -218,7 +230,7 @@ begin
   Result := 0;
   Exit;
 end;
-function AddValidationStoreFrontView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function AddValidationStoreFrontView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

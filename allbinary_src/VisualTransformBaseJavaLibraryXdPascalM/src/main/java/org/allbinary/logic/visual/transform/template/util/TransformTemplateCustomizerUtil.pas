@@ -161,7 +161,7 @@ begin
   jt_1 := l_hashMap;
   jt_0 := jr_newArray(1);
   jr_aput(jt_0, 0, jr_concat(l_viewName, l_SPACE));
-  jm_put_2__hAA(jt_1, jt_0, l_ONE_EMPTY_STRING_ARRAY);
+  jm_put_2__hAA__xStringA_StringA(jt_1, jt_0, l_ONE_EMPTY_STRING_ARRAY);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -170,7 +170,7 @@ begin
   jt_3 := l_hashMap;
   jt_2 := jr_newArray(1);
   jr_aput(jt_2, 0, jr_concat(l_storeName, l_SPACE));
-  jm_put_2__hAA(jt_3, jt_2, l_ONE_EMPTY_STRING_ARRAY);
+  jm_put_2__hAA__xStringA_StringA(jt_3, jt_2, l_ONE_EMPTY_STRING_ARRAY);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -179,7 +179,7 @@ begin
   jt_5 := l_hashMap;
   jt_4 := jr_newArray(1);
   jr_aput(jt_4, 0, TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME(this));
-  jm_put_2__hAA(jt_5, jt_4, l_ONE_EMPTY_STRING_ARRAY);
+  jm_put_2__hAA__xStringA_StringA(jt_5, jt_4, l_ONE_EMPTY_STRING_ARRAY);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -188,7 +188,7 @@ begin
   jt_7 := l_hashMap;
   jt_6 := jr_newArray(1);
   jr_aput(jt_6, 0, TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY(this));
-  jm_put_2__hAA(jt_7, jt_6, l_ONE_EMPTY_STRING_ARRAY);
+  jm_put_2__hAA__xStringA_StringA(jt_7, jt_6, l_ONE_EMPTY_STRING_ARRAY);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -197,7 +197,7 @@ begin
   jt_9 := l_hashMap;
   jt_8 := jr_newArray(1);
   jr_aput(jt_8, 0, TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY(this));
-  jm_put_2__hAA(jt_9, jt_8, l_ONE_EMPTY_STRING_ARRAY);
+  jm_put_2__hAA__xStringA_StringA(jt_9, jt_8, l_ONE_EMPTY_STRING_ARRAY);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -206,7 +206,7 @@ begin
   jt_11 := l_hashMap;
   jt_10 := jr_newArray(1);
   jr_aput(jt_10, 0, TransformTemplateCustomizerUtil__uget_GLOBALS_NEW(this));
-  jm_put_2__hAA(jt_11, jt_10, l_ONE_EMPTY_STRING_ARRAY);
+  jm_put_2__hAA__xStringA_StringA(jt_11, jt_10, l_ONE_EMPTY_STRING_ARRAY);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -215,7 +215,7 @@ begin
   jt_13 := l_hashMap;
   jt_12 := jr_newArray(1);
   jr_aput(jt_12, 0, TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT(this));
-  jm_put_2__hAA(jt_13, jt_12, l_ONE_EMPTY_STRING_ARRAY);
+  jm_put_2__hAA__xStringA_StringA(jt_13, jt_12, l_ONE_EMPTY_STRING_ARRAY);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -224,7 +224,7 @@ begin
   jt_15 := l_hashMap;
   jt_14 := jr_newArray(1);
   jr_aput(jt_14, 0, TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE(this));
-  jm_put_2__hAA(jt_15, jt_14, l_ONE_EMPTY_STRING_ARRAY);
+  jm_put_2__hAA__xStringA_StringA(jt_15, jt_14, l_ONE_EMPTY_STRING_ARRAY);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -233,7 +233,7 @@ begin
   jt_17 := l_hashMap;
   jt_16 := jr_newArray(1);
   jr_aput(jt_16, 0, TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT(this));
-  jm_put_2__hAA(jt_17, jt_16, l_ONE_EMPTY_STRING_ARRAY);
+  jm_put_2__hAA__xStringA_StringA(jt_17, jt_16, l_ONE_EMPTY_STRING_ARRAY);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -242,7 +242,7 @@ begin
   jt_19 := l_hashMap;
   jt_18 := jr_newArray(1);
   jr_aput(jt_18, 0, TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE(this));
-  jm_put_2__hAA(jt_19, jt_18, l_ONE_EMPTY_STRING_ARRAY);
+  jm_put_2__hAA__xStringA_StringA(jt_19, jt_18, l_ONE_EMPTY_STRING_ARRAY);
   if (jexc <> 0) then
   begin
     Result := 0;

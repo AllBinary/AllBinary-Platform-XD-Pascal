@@ -88,7 +88,7 @@ begin
   Result := 0;
   Exit;
 end;
-function OpenGLVersionValidator__m_setShaderComposite_2__pOO(this: Integer; p_shaderComposite: Integer; p_anyType: Integer): Integer;
+function OpenGLVersionValidator__m_setShaderComposite_2__pOO__xShaderComposite_Any(this: Integer; p_shaderComposite: Integer; p_anyType: Integer): Integer;
 var
   l_shaderComposite: Integer;
   l_anyType: Integer;

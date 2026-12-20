@@ -157,7 +157,7 @@ begin
   end;
   Result := 0;
 end;
-function AbSqlRow__m_updateWhere_3__pSSO(this: Integer; p_key: Integer; p_value: Integer; p_updatedKeyValuePairs: Integer): Integer;
+function AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap(this: Integer; p_key: Integer; p_value: Integer; p_updatedKeyValuePairs: Integer): Integer;
 var
   l_key: Integer;
   l_value: Integer;
@@ -166,7 +166,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N72687: Boolean;
+  jfirst_N75338: Boolean;
   l_columnName: Integer;
   l_columnValue: Integer;
   l_sqlStatement: Integer;
@@ -209,14 +209,14 @@ begin
     end;
     l_size := jr_alen(l_keyArray);
     l_i := 0;
-    jfirst_N72687 := True;
+    jfirst_N75338 := True;
     while True do
     begin
-      if (not jfirst_N72687) then
+      if (not jfirst_N75338) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N72687 := False;
+      jfirst_N75338 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -258,7 +258,7 @@ begin
           Break;
         end;
       end;
-      jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_columnValue)));
+      jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_columnValue));
       if (jexc <> 0) then
       begin
         Break;
@@ -296,7 +296,7 @@ begin
     begin
       Break;
     end;
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)));
+    jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_value));
     if (jexc <> 0) then
     begin
       Break;
@@ -347,7 +347,7 @@ begin
   end;
   Result := 0;
 end;
-function AbSqlRow__m_updateWhere_2__pOO(this: Integer; p_whereKeyValuePairs: Integer; p_updatedKeyValuePairs: Integer): Integer;
+function AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap(this: Integer; p_whereKeyValuePairs: Integer; p_updatedKeyValuePairs: Integer): Integer;
 var
   l_whereKeyValuePairs: Integer;
   l_updatedKeyValuePairs: Integer;
@@ -355,13 +355,13 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N74271: Boolean;
+  jfirst_N76922: Boolean;
   l_columnName: Integer;
   l_columnValue: Integer;
   l_set: Integer;
   l_keyArray2: Integer;
   l_size2: Integer;
-  jfirst_N75220: Boolean;
+  jfirst_N77871: Boolean;
   l_key: Integer;
   l_value: Integer;
   l_sqlStatement: Integer;
@@ -403,14 +403,14 @@ begin
     end;
     l_size := jr_alen(l_keyArray);
     l_i := 0;
-    jfirst_N74271 := True;
+    jfirst_N76922 := True;
     while True do
     begin
-      if (not jfirst_N74271) then
+      if (not jfirst_N76922) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N74271 := False;
+      jfirst_N76922 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -460,7 +460,7 @@ begin
           Break;
         end;
       end;
-      jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_columnValue)));
+      jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_columnValue));
       if (jexc <> 0) then
       begin
         Break;
@@ -500,14 +500,14 @@ begin
     end;
     l_size2 := jr_alen(l_keyArray2);
     l_i := 0;
-    jfirst_N75220 := True;
+    jfirst_N77871 := True;
     while True do
     begin
-      if (not jfirst_N75220) then
+      if (not jfirst_N77871) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N75220 := False;
+      jfirst_N77871 := False;
       if (not (l_i < l_size2)) then
       begin
         Break;
@@ -532,7 +532,7 @@ begin
       begin
         Break;
       end;
-      jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)));
+      jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_value));
       if (jexc <> 0) then
       begin
         Break;
@@ -710,7 +710,7 @@ begin
   end;
   Result := 0;
 end;
-function AbSqlRow__m_deleteWhere_1__pO(this: Integer; p_keysAndValues: Integer): Integer;
+function AbSqlRow__m_deleteWhere_1__pO__xHashMap(this: Integer; p_keysAndValues: Integer): Integer;
 var
   l_keysAndValues: Integer;
   l_stringBuffer: Integer;
@@ -718,7 +718,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N77340: Boolean;
+  jfirst_N79991: Boolean;
   l_key: Integer;
   l_value: Integer;
   l_sqlStatement: Integer;
@@ -770,14 +770,14 @@ begin
     end;
     l_size := jr_alen(l_keyArray);
     l_i := 0;
-    jfirst_N77340 := True;
+    jfirst_N79991 := True;
     while True do
     begin
-      if (not jfirst_N77340) then
+      if (not jfirst_N79991) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N77340 := False;
+      jfirst_N79991 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -802,7 +802,7 @@ begin
       begin
         Break;
       end;
-      jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)));
+      jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_value));
       if (jexc <> 0) then
       begin
         Break;
@@ -866,12 +866,12 @@ begin
   end;
   Result := 0;
 end;
-function AbSqlRow__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function AbSqlRow__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
   l_stringBuffer: Integer;
   l_i: Integer;
-  jfirst_N78403: Boolean;
+  jfirst_N81054: Boolean;
   l_value: Integer;
   l_sqlStatement: Integer;
   l_e: Integer;
@@ -905,19 +905,19 @@ begin
   while True do
   begin
     l_i := 0;
-    jfirst_N78403 := True;
+    jfirst_N81054 := True;
     while True do
     begin
-      if (not jfirst_N78403) then
+      if (not jfirst_N81054) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N78403 := False;
+      jfirst_N81054 := False;
       if (not (l_i < (jm_size_0(l_values) - 1))) then
       begin
         Break;
       end;
-      l_value := jm_getValue_1__hO(this, jm_get_1__hI(l_values, l_i));
+      l_value := jm_getValue_1__hO__xString(this, jm_get_1__hI(l_values, l_i));
       if (jexc <> 0) then
       begin
         Break;
@@ -942,7 +942,7 @@ begin
     begin
       Break;
     end;
-    l_value := jm_getValue_1__hO(this, jm_get_1__hI(l_values, (jm_size_0(l_values) - 1)));
+    l_value := jm_getValue_1__hO__xString(this, jm_get_1__hI(l_values, (jm_size_0(l_values) - 1)));
     if (jexc <> 0) then
     begin
       Break;
@@ -1003,7 +1003,7 @@ begin
   end;
   Result := 0;
 end;
-function AbSqlRow__m_getRow_1__pO(this: Integer; p_keysAndValues: Integer): Integer;
+function AbSqlRow__m_getRow_1__pO__xHashMap(this: Integer; p_keysAndValues: Integer): Integer;
 var
   l_keysAndValues: Integer;
   l_stringBuffer: Integer;
@@ -1012,16 +1012,18 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79760: Boolean;
+  jfirst_N82411: Boolean;
   l_key: Integer;
   l_value: Integer;
   l_sqlStatement: Integer;
   l_rset: Integer;
   l_resultSetMetaData: Integer;
   l_columnCount: Integer;
-  jfirst_N80608: Boolean;
+  jfirst_N83259: Boolean;
   l_columnName: Integer;
   l_field: Integer;
+  jreturn_N83614: Integer;
+  jreturn_N83758: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -1065,14 +1067,14 @@ begin
     end;
     l_size := jr_alen(l_keyArray);
     l_index := 0;
-    jfirst_N79760 := True;
+    jfirst_N82411 := True;
     while True do
     begin
-      if (not jfirst_N79760) then
+      if (not jfirst_N82411) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N79760 := False;
+      jfirst_N82411 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -1097,7 +1099,7 @@ begin
       begin
         Break;
       end;
-      jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)));
+      jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_value));
       if (jexc <> 0) then
       begin
         Break;
@@ -1156,14 +1158,14 @@ begin
         Break;
       end;
       l_index := 1;
-      jfirst_N80608 := True;
+      jfirst_N83259 := True;
       while True do
       begin
-        if (not jfirst_N80608) then
+        if (not jfirst_N83259) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N80608 := False;
+        jfirst_N83259 := False;
         if (not (l_index <= l_columnCount)) then
         begin
           Break;
@@ -1196,7 +1198,12 @@ begin
           Break;
         end;
       end;
-      Result := l_result;
+      jreturn_N83614 := l_result;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N83614;
       Exit;
     end;
     if (jexc <> 0) then
@@ -1211,7 +1218,12 @@ begin
         Break;
       end;
     end;
-    Result := 0;
+    jreturn_N83758 := 0;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N83758;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -1237,16 +1249,16 @@ begin
   end;
   Result := 0;
 end;
-function AbSqlRow__m_getRows_1__pO(this: Integer; p_keysAndValues: Integer): Integer;
+function AbSqlRow__m_getRows_1__pO__xHashMap(this: Integer; p_keysAndValues: Integer): Integer;
 var
   l_keysAndValues: Integer;
 begin
   Result := 0;
   l_keysAndValues := p_keysAndValues;
-  Result := jm_getRows_2__hOS(this, l_keysAndValues, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+  Result := jm_getRows_2__hOS__xHashMap_String(this, l_keysAndValues, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
   Exit;
 end;
-function AbSqlRow__m_getRows_2__pOS(this: Integer; p_keysAndValues: Integer; p_more: Integer): Integer;
+function AbSqlRow__m_getRows_2__pOS__xHashMap_String(this: Integer; p_keysAndValues: Integer; p_more: Integer): Integer;
 var
   l_keysAndValues: Integer;
   l_more: Integer;
@@ -1256,7 +1268,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N81822: Boolean;
+  jfirst_N84473: Boolean;
   l_key: Integer;
   l_value: Integer;
   l_sqlStatement: Integer;
@@ -1264,10 +1276,11 @@ var
   l_resultSetMetaData: Integer;
   l_result: Integer;
   l_columnCount: Integer;
-  jfirst_N82725: Boolean;
+  jfirst_N85376: Boolean;
   l_columnName: Integer;
   l_field: Integer;
   l_resultAsString: Integer;
+  jreturn_N85841: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -1316,14 +1329,14 @@ begin
     end;
     l_size := jr_alen(l_keyArray);
     l_index := 0;
-    jfirst_N81822 := True;
+    jfirst_N84473 := True;
     while True do
     begin
-      if (not jfirst_N81822) then
+      if (not jfirst_N84473) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N81822 := False;
+      jfirst_N84473 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -1348,7 +1361,7 @@ begin
       begin
         Break;
       end;
-      jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)));
+      jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_value));
       if (jexc <> 0) then
       begin
         Break;
@@ -1412,14 +1425,14 @@ begin
         Break;
       end;
       l_index := 1;
-      jfirst_N82725 := True;
+      jfirst_N85376 := True;
       while True do
       begin
-        if (not jfirst_N82725) then
+        if (not jfirst_N85376) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N82725 := False;
+        jfirst_N85376 := False;
         if (not (l_index <= l_columnCount)) then
         begin
           Break;
@@ -1457,7 +1470,7 @@ begin
           Break;
         end;
       end;
-      jm_add_1__hO(l_rows, l_result);
+      jm_add_1__hO__xHashMap(l_rows, l_result);
       if (jexc <> 0) then
       begin
         Break;
@@ -1467,7 +1480,12 @@ begin
     begin
       Break;
     end;
-    Result := l_rows;
+    jreturn_N85841 := l_rows;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N85841;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -1503,9 +1521,10 @@ var
   l_result: Integer;
   l_columnCount: Integer;
   l_index: Integer;
-  jfirst_N84028: Boolean;
+  jfirst_N86679: Boolean;
   l_columnName: Integer;
   l_field: Integer;
+  jreturn_N87098: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -1570,14 +1589,14 @@ begin
         Break;
       end;
       l_index := 1;
-      jfirst_N84028 := True;
+      jfirst_N86679 := True;
       while True do
       begin
-        if (not jfirst_N84028) then
+        if (not jfirst_N86679) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N84028 := False;
+        jfirst_N86679 := False;
         if (not (l_index <= l_columnCount)) then
         begin
           Break;
@@ -1610,7 +1629,7 @@ begin
           Break;
         end;
       end;
-      jm_add_1__hO(l_rows, l_result);
+      jm_add_1__hO__xHashMap(l_rows, l_result);
       if (jexc <> 0) then
       begin
         Break;
@@ -1620,7 +1639,12 @@ begin
     begin
       Break;
     end;
-    Result := l_rows;
+    jreturn_N87098 := l_rows;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N87098;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -1646,7 +1670,7 @@ begin
   end;
   Result := 0;
 end;
-function AbSqlRow__m_getRowsWhereBetween_4__pOSSS(this: Integer; p_whereKeyValuePairs: Integer; p_betweenColumn: Integer; p_smallest: Integer; p_largest: Integer): Integer;
+function AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String(this: Integer; p_whereKeyValuePairs: Integer; p_betweenColumn: Integer; p_smallest: Integer; p_largest: Integer): Integer;
 var
   l_whereKeyValuePairs: Integer;
   l_betweenColumn: Integer;
@@ -1660,7 +1684,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N85087: Boolean;
+  jfirst_N87738: Boolean;
   l_sqlStatement: Integer;
   l_rset: Integer;
   l_resultSetMetaData: Integer;
@@ -1669,7 +1693,8 @@ var
   l_columnCount: Integer;
   l_columnName: Integer;
   l_field: Integer;
-  jfirst_N86329: Boolean;
+  jfirst_N88980: Boolean;
+  jreturn_N89365: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -1721,14 +1746,14 @@ begin
     end;
     l_size := jr_alen(l_keyArray);
     l_index := 0;
-    jfirst_N85087 := True;
+    jfirst_N87738 := True;
     while True do
     begin
-      if (not jfirst_N85087) then
+      if (not jfirst_N87738) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N85087 := False;
+      jfirst_N87738 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -1753,7 +1778,7 @@ begin
       begin
         Break;
       end;
-      jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)));
+      jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_value));
       if (jexc <> 0) then
       begin
         Break;
@@ -1864,14 +1889,14 @@ begin
         Break;
       end;
       l_index := 1;
-      jfirst_N86329 := True;
+      jfirst_N88980 := True;
       while True do
       begin
-        if (not jfirst_N86329) then
+        if (not jfirst_N88980) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N86329 := False;
+        jfirst_N88980 := False;
         if (not (l_index <= l_columnCount)) then
         begin
           Break;
@@ -1904,7 +1929,7 @@ begin
           Break;
         end;
       end;
-      jm_add_1__hO(l_rows, l_result);
+      jm_add_1__hO__xHashMap(l_rows, l_result);
       if (jexc <> 0) then
       begin
         Break;
@@ -1914,7 +1939,12 @@ begin
     begin
       Break;
     end;
-    Result := l_rows;
+    jreturn_N89365 := l_rows;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N89365;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -1956,7 +1986,8 @@ var
   l_columnNames: Integer;
   l_columnCount: Integer;
   l_index: Integer;
-  jfirst_N88110: Boolean;
+  jfirst_N90761: Boolean;
+  jreturn_N91146: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -2084,14 +2115,14 @@ begin
         Break;
       end;
       l_index := 1;
-      jfirst_N88110 := True;
+      jfirst_N90761 := True;
       while True do
       begin
-        if (not jfirst_N88110) then
+        if (not jfirst_N90761) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N88110 := False;
+        jfirst_N90761 := False;
         if (not (l_index <= l_columnCount)) then
         begin
           Break;
@@ -2124,7 +2155,7 @@ begin
           Break;
         end;
       end;
-      jm_add_1__hO(l_rows, l_result);
+      jm_add_1__hO__xHashMap(l_rows, l_result);
       if (jexc <> 0) then
       begin
         Break;
@@ -2134,7 +2165,12 @@ begin
     begin
       Break;
     end;
-    Result := l_rows;
+    jreturn_N91146 := l_rows;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N91146;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -77,7 +77,7 @@ begin
   end;
   Result := this;
 end;
-function PlayerComposite__m_addPlayerListener_1__pO(this: Integer; p_playerListener: Integer): Integer;
+function PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener(this: Integer; p_playerListener: Integer): Integer;
 var
   l_playerListener: Integer;
 begin
@@ -91,7 +91,7 @@ begin
   end;
   Result := 0;
 end;
-function PlayerComposite__m_removePlayerListener_1__pO(this: Integer; p_playerListener: Integer): Integer;
+function PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener(this: Integer; p_playerListener: Integer): Integer;
 var
   l_playerListener: Integer;
 begin
@@ -151,7 +151,7 @@ begin
   Result := jm_getTimeBase_0((PlayerComposite__uget_player(this)));
   Exit;
 end;
-function PlayerComposite__m_setTimeBase_1__pO(this: Integer; p_timeBase: Integer): Integer;
+function PlayerComposite__m_setTimeBase_1__pO__xTimeBase(this: Integer; p_timeBase: Integer): Integer;
 var
   l_timeBase: Integer;
 begin
@@ -252,13 +252,19 @@ end;
 function PlayerComposite__m_setMediaTime_1__pL(this: Integer; p_now: Integer): Integer;
 var
   l_now: Integer;
+  jreturn_N81094: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_now := p_now;
   while True do
   begin
-    Result := jm_setMediaTime_1__hL(PlayerComposite__uget_player(this), l_now);
+    jreturn_N81094 := jm_setMediaTime_1__hL(PlayerComposite__uget_player(this), l_now);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N81094;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

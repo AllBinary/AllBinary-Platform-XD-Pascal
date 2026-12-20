@@ -80,10 +80,12 @@ begin
   end;
   Result := this;
 end;
-function HardwareFactory__m_getInstance_1__pO(this: Integer; p_os: Integer): Integer;
+function HardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem(this: Integer; p_os: Integer): Integer;
 var
   l_os: Integer;
   l_operatingSystems: Integer;
+  jreturn_N68925: Integer;
+  jreturn_N68901: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -98,12 +100,22 @@ begin
     end;
     if (jm_compareTo_2__hSS(HardwareFactory__uget_tsUtil(this), jm_getName_0(l_os), jgetf_ANDROID(l_operatingSystems)) = 0) then
     begin
-      Result := AndroidHardware__new_0();
+      jreturn_N68925 := AndroidHardware__new_0();
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N68925;
       Exit;
     end
     else if (jm_compareTo_2__hSS(HardwareFactory__uget_tsUtil(this), jm_getName_0(l_os), jgetf_HARMONY(l_operatingSystems)) = 0) then
     begin
-      Result := AndroidHardware__new_0();
+      jreturn_N68901 := AndroidHardware__new_0();
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N68901;
       Exit;
     end;
     jthrow(Exception__new_1(jr_concat(jr_str(jls_ff49cfa6e6f6446e), jm_getName_0(l_os))));

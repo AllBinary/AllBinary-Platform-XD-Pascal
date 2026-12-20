@@ -61,11 +61,12 @@ begin
   end;
   Result := this;
 end;
-function AdvertisementAreaView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function AdvertisementAreaView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_advertisementAreasEntityInterface: Integer;
   l_advertisementAreaInterface: Integer;
+  jreturn_N71728: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -82,7 +83,12 @@ begin
     begin
       Break;
     end;
-    Result := 0;
+    jreturn_N71728 := 0;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71728;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -115,7 +121,7 @@ end;
 function AdvertisementAreaView__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, this);
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -125,6 +131,7 @@ begin
 end;
 function AdvertisementAreaView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N72049: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -135,7 +142,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N72049 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72049;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

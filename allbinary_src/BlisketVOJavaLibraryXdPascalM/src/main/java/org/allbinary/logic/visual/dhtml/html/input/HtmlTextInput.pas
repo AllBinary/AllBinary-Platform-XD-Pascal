@@ -37,13 +37,13 @@ begin
     Exit;
   end;
   HtmlTextInput__initFields(this);
-  HtmlTextInput__u_setSize_1__hO(this, Integer__new_1(19));
+  HtmlTextInput__u_setSize_1__hO__xInteger(this, Integer__new_1(19));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  HtmlTextInput__u_setMaxLength_1__hO(this, Integer__new_1(60));
+  HtmlTextInput__u_setMaxLength_1__hO__xInteger(this, Integer__new_1(60));
   if (jexc <> 0) then
   begin
     Result := 0;

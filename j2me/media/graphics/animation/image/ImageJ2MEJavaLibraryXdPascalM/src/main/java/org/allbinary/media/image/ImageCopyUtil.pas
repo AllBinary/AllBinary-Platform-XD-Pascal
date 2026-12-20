@@ -110,7 +110,7 @@ begin
   end;
   Result := this;
 end;
-function ImageCopyUtil__m_createImageForRotation_1__pO(this: Integer; p_originalImage: Integer): Integer;
+function ImageCopyUtil__m_createImageForRotation_1__pO__xImage(this: Integer; p_originalImage: Integer): Integer;
 var
   l_originalImage: Integer;
 begin
@@ -119,7 +119,7 @@ begin
   Result := jm_createImage_1__hO__xImage(this, l_originalImage);
   Exit;
 end;
-function ImageCopyUtil__m_createImage_1__pO(this: Integer; p_originalImage: Integer): Integer;
+function ImageCopyUtil__m_createImage_1__pO__xImage(this: Integer; p_originalImage: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -165,7 +165,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageCopyUtil__m_createImageScale_3__pODZ(this: Integer; p_originalImage: Integer; p_canvasScale: Integer; p_resize: Integer): Integer;
+function ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this: Integer; p_originalImage: Integer; p_canvasScale: Integer; p_resize: Integer): Integer;
 var
   l_originalImage: Integer;
   l_canvasScale: Integer;

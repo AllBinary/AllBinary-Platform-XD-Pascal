@@ -37,13 +37,13 @@ begin
     Exit;
   end;
   HtmlPasswordInput__initFields(this);
-  HtmlPasswordInput__u_setSize_1__hO(this, Integer__new_1(32));
+  HtmlPasswordInput__u_setSize_1__hO__xInteger(this, Integer__new_1(32));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  HtmlPasswordInput__u_setMaxLength_1__hO(this, Integer__new_1(128));
+  HtmlPasswordInput__u_setMaxLength_1__hO__xInteger(this, Integer__new_1(128));
   if (jexc <> 0) then
   begin
     Result := 0;

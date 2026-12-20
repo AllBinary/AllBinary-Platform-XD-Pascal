@@ -75,7 +75,7 @@ var
   l_size: Integer;
   l_urlArray: Integer;
   l_i: Integer;
-  jfirst_N67186: Boolean;
+  jfirst_N67181: Boolean;
   l_nextURL: Integer;
 begin
   Result := 0;
@@ -101,14 +101,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N67186 := True;
+  jfirst_N67181 := True;
   while True do
   begin
-    if (not jfirst_N67186) then
+    if (not jfirst_N67181) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N67186 := False;
+    jfirst_N67181 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -128,7 +128,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(JavaHelpSetNotifier__sget_vector(), l_url);
+  jm_add_1__hO__xURL(JavaHelpSetNotifier__sget_vector(), l_url);
   if (jexc <> 0) then
   begin
     Result := 0;

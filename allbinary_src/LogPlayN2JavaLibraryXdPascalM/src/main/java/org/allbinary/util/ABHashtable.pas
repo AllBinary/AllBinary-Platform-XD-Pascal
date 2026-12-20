@@ -63,40 +63,40 @@ begin
   Result := Hashtable__m_elements_0(this);
   Exit;
 end;
-function ABHashtable__m_contains_1__pO(this: Integer; p_value: Integer): Integer;
+function ABHashtable__m_contains_1__pO__xAny(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin
   Result := 0;
   l_value := p_value;
-  Result := Hashtable__m_contains_1__hO(this, l_value);
+  Result := Hashtable__m_contains_1__hO__xAny(this, l_value);
   Exit;
 end;
-function ABHashtable__m_containsValue_1__pO(this: Integer; p_value: Integer): Integer;
+function ABHashtable__m_containsValue_1__pO__xAny(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin
   Result := 0;
   l_value := p_value;
-  Result := Hashtable__m_containsValue_1__hO(this, l_value);
+  Result := Hashtable__m_containsValue_1__hO__xAny(this, l_value);
   Exit;
 end;
-function ABHashtable__m_containsKey_1__pO(this: Integer; p_key: Integer): Integer;
+function ABHashtable__m_containsKey_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
 begin
   Result := 0;
   l_key := p_key;
-  Result := Hashtable__m_containsKey_1__hO(this, l_key);
+  Result := Hashtable__m_containsKey_1__hO__xAny(this, l_key);
   Exit;
 end;
-function ABHashtable__m_get_1__pO(this: Integer; p_key: Integer): Integer;
+function ABHashtable__m_get_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
 begin
   Result := 0;
   l_key := p_key;
-  Result := Hashtable__m_get_1__hO(this, l_key);
+  Result := Hashtable__m_get_1__hO__xAny(this, l_key);
   Exit;
 end;
 function ABHashtable__m_clear_0(this: Integer): Integer;
@@ -122,13 +122,13 @@ begin
   Result := Hashtable__m_toString_0(this);
   Exit;
 end;
-function ABHashtable__m_equals_1__pO(this: Integer; p_obj: Integer): Integer;
+function ABHashtable__m_equals_1__pO__xAny(this: Integer; p_obj: Integer): Integer;
 var
   l_obj: Integer;
 begin
   Result := 0;
   l_obj := p_obj;
-  Result := Hashtable__m_equals_1__hO(this, l_obj);
+  Result := Hashtable__m_equals_1__hO__xAny(this, l_obj);
   Exit;
 end;
 function ABHashtable__m_hashCode_0(this: Integer): Integer;

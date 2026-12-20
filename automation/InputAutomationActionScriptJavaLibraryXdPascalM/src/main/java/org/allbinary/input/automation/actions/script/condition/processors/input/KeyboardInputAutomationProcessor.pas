@@ -53,9 +53,9 @@ var
   l_inputRobotInterface: Integer;
   l_integer: Integer;
   l_index: Integer;
-  jfirst_N70549: Boolean;
-  jfirst_N70748: Boolean;
-  jfirst_N70090: Boolean;
+  jfirst_N70758: Boolean;
+  jfirst_N70957: Boolean;
+  jfirst_N70299: Boolean;
   l_timeHelper: Integer;
   l_toLong: Integer;
 begin
@@ -95,14 +95,14 @@ begin
   if (jm_getDelayBetweenKeys_0(l_keyActionScriptInputInterface) = 0) then
   begin
     l_index := 0;
-    jfirst_N70549 := True;
+    jfirst_N70758 := True;
     while True do
     begin
-      if (not jfirst_N70549) then
+      if (not jfirst_N70758) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70549 := False;
+      jfirst_N70758 := False;
       if (not (l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)))) then
       begin
         Break;
@@ -128,14 +128,14 @@ begin
       Exit;
     end;
     l_index := (jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)) - 1);
-    jfirst_N70748 := True;
+    jfirst_N70957 := True;
     while True do
     begin
-      if (not jfirst_N70748) then
+      if (not jfirst_N70957) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N70748 := False;
+      jfirst_N70957 := False;
       if (not (l_index >= 0)) then
       begin
         Break;
@@ -158,14 +158,14 @@ begin
   else
   begin
     l_index := 0;
-    jfirst_N70090 := True;
+    jfirst_N70299 := True;
     while True do
     begin
-      if (not jfirst_N70090) then
+      if (not jfirst_N70299) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70090 := False;
+      jfirst_N70299 := False;
       if (not (l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)))) then
       begin
         Break;

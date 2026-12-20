@@ -56,7 +56,7 @@ var
 begin
   Result := 0;
   l_transformInfoInterface := p_transformInfoInterface;
-  TransformInfoDomNode__init_1(this, l_transformInfoInterface);
+  TransformInfoDomNode__init_b_1(this, l_transformInfoInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -88,7 +88,7 @@ begin
   Result := 0;
   l_name := p_name;
   l_mappedName := p_mappedName;
-  TransformInfoDomNode__init_2(this, l_name, l_mappedName);
+  TransformInfoDomNode__init_b_2(this, l_name, l_mappedName);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -118,7 +118,7 @@ var
 begin
   Result := 0;
   l_name := p_name;
-  TransformInfoDomNode__init_2(this, l_name, 0);
+  TransformInfoDomNode__init_b_2(this, l_name, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -142,7 +142,7 @@ begin
   end;
   Result := this;
 end;
-function TransformInfoDomNodeView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function TransformInfoDomNodeView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_transformInfoData: Integer;
@@ -183,7 +183,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setNamedItem_1__hO(l_componentNodeAttributes, l_viewNameAttr);
+  jm_setNamedItem_1__hO__xAttr(l_componentNodeAttributes, l_viewNameAttr);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -203,7 +203,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setNamedItem_1__hO(l_componentNodeAttributes, l_mappedNameAttr);
+    jm_setNamedItem_1__hO__xAttr(l_componentNodeAttributes, l_mappedNameAttr);
     if (jexc <> 0) then
     begin
       Result := 0;

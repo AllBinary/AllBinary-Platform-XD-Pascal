@@ -66,6 +66,7 @@ end;
 function SpecialItemsHelper__m_create_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N70807: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -85,7 +86,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N70807 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70807;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -115,6 +121,7 @@ end;
 function SpecialItemsHelper__m_drop_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N71233: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -134,7 +141,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N71233 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71233;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -165,6 +177,7 @@ function SpecialItemsHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N71731: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -172,7 +185,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_6f3446d8579a0665);
-    l_result := jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), jm_getSpecialItemsEntityInstance_0(SpecialItemsEntityFactory__s_getInstance_0()), SpecialItemsHelper__uget_portion(this));
+    l_result := jm_restoreTable_2__hUO__xSpecialItemsEntity_Portion(AbSqlTableUtil__s_getInstance_0(), jm_getSpecialItemsEntityInstance_0(SpecialItemsEntityFactory__s_getInstance_0()), SpecialItemsHelper__uget_portion(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -185,7 +198,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N71731 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71731;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -216,6 +234,7 @@ function SpecialItemsHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N72206: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -223,7 +242,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_6f3446d8579a0665);
-    l_result := jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getSpecialItemsEntityInstance_0(SpecialItemsEntityFactory__s_getInstance_0()));
+    l_result := jm_backupTable_1__hU__xSpecialItemsEntity(AbSqlTableUtil__s_getInstance_0(), jm_getSpecialItemsEntityInstance_0(SpecialItemsEntityFactory__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -236,7 +255,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N72206 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72206;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

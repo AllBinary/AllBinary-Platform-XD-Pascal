@@ -100,7 +100,7 @@ begin
   end;
   Result := this;
 end;
-function SelectionHudPaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_commonButtons: Integer;
@@ -120,7 +120,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setHeight_1__hU(this, (jgetf_STANDARD_BUTTON_SIZE(l_commonButtons) + jm_getHeight_0(l_font)));
+  jm_setHeight_1__hI(this, (jgetf_STANDARD_BUTTON_SIZE(l_commonButtons) + jm_getHeight_0(l_font)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -202,7 +202,7 @@ begin
   Result := SelectionHudPaintable__uget_primitiveLongUtil(this);
   Exit;
 end;
-function SelectionHudPaintable__m_setAnimationInterface_1__pO(this: Integer; p_animationInterface: Integer): Integer;
+function SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation(this: Integer; p_animationInterface: Integer): Integer;
 var
   l_animationInterface: Integer;
 begin
@@ -232,7 +232,7 @@ begin
   Result := SelectionHudPaintable__uget_name(this);
   Exit;
 end;
-function SelectionHudPaintable__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -295,7 +295,7 @@ begin
   Result := SelectionHudPaintable__uget_x(this);
   Exit;
 end;
-function SelectionHudPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function SelectionHudPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

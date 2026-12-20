@@ -315,7 +315,7 @@ var
   l_hardwareBuffer: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72061: Boolean;
+  jfirst_N72780: Boolean;
   l_componentInterface: Integer;
 begin
   Result := 0;
@@ -332,14 +332,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72061 := True;
+  jfirst_N72780 := True;
   while True do
   begin
-    if (not jfirst_N72061) then
+    if (not jfirst_N72780) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72061 := False;
+    jfirst_N72780 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -368,7 +368,7 @@ begin
   Result := jm_toString_0(l_hardwareBuffer);
   Exit;
 end;
-function WindowsHardware__m_compareTo_1__pO(this: Integer; p_hardwareInterface: Integer): Integer;
+function WindowsHardware__m_compareTo_1__pO__xHardwareInterface(this: Integer; p_hardwareInterface: Integer): Integer;
 var
   l_hardwareInterface: Integer;
 begin
@@ -377,7 +377,7 @@ begin
   Result := 1;
   Exit;
 end;
-function WindowsHardware__m_difference_1__pO(this: Integer; p_hardwareInterface: Integer): Integer;
+function WindowsHardware__m_difference_1__pO__xHardwareInterface(this: Integer; p_hardwareInterface: Integer): Integer;
 var
   l_hardwareInterface: Integer;
 begin

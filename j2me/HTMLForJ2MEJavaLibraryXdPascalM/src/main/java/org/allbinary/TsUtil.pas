@@ -84,7 +84,7 @@ begin
   Result := Float__s_intBitsToFloat_1__hI(l_bits);
   Exit;
 end;
-function TsUtil__m_hashCode_1__pO(this: Integer; p_anyType: Integer): Integer;
+function TsUtil__m_hashCode_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -93,7 +93,7 @@ begin
   Result := jm_hashCode_0(l_anyType);
   Exit;
 end;
-function TsUtil__m_waitFor_2__pOL(this: Integer; p_any: Integer; p_timeoutMillis: Integer): Integer;
+function TsUtil__m_waitFor_2__pOL__xAny_long(this: Integer; p_any: Integer; p_timeoutMillis: Integer): Integer;
 var
   l_any: Integer;
   l_timeoutMillis: Integer;
@@ -109,7 +109,7 @@ begin
   end;
   Result := 0;
 end;
-function TsUtil__m_getRecord_2__pOI(this: Integer; p_anyType: Integer; p_recordId: Integer): Integer;
+function TsUtil__m_getRecord_2__pOI__xAny_int(this: Integer; p_anyType: Integer; p_recordId: Integer): Integer;
 var
   l_anyType: Integer;
   l_recordId: Integer;
@@ -128,7 +128,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0);
+  jm_getRecord_3__hIAI__xint_byteA_int(l_recordStore, l_recordId, l_data, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -167,7 +167,7 @@ begin
   Result := jm_equalsIgnoreCase_1__hS(l_a, l_b);
   Exit;
 end;
-function TsUtil__m_equalsNotstring_2__pOO(this: Integer; p_anyType: Integer; p_object2: Integer): Integer;
+function TsUtil__m_equalsNotstring_2__pOO__xAny_Any(this: Integer; p_anyType: Integer; p_object2: Integer): Integer;
 var
   l_anyType: Integer;
   l_object2: Integer;
@@ -175,7 +175,7 @@ begin
   Result := 0;
   l_anyType := p_anyType;
   l_object2 := p_object2;
-  Result := jm_equals_1__hO(l_anyType, l_object2);
+  Result := jm_equals_1__hO__xAny(l_anyType, l_object2);
   Exit;
 end;
 function TsUtil__m_toNumberFromChar_1__pC(this: Integer; p_value: Integer): Integer;
@@ -205,7 +205,7 @@ begin
   Result := jm_getBytes_0(l_string);
   Exit;
 end;
-function TsUtil__m_isItemListener_1__pO(this: Integer; p_owner: Integer): Integer;
+function TsUtil__m_isItemListener_1__pO__xDisplayable(this: Integer; p_owner: Integer): Integer;
 var
   l_owner: Integer;
 begin

@@ -70,7 +70,7 @@ begin
   end;
   Result := this;
 end;
-function DownloadItemsEntity__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function DownloadItemsEntity__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
   l_e: Integer;
@@ -79,7 +79,7 @@ begin
   l_values := p_values;
   while True do
   begin
-    AbSqlBean__m_insert_1__hO(this, l_values);
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -160,13 +160,13 @@ begin
   end;
   Result := 0;
 end;
-function DownloadItemsEntity__m_update_1__pO(this: Integer; p_updatedValues: Integer): Integer;
+function DownloadItemsEntity__m_update_1__pO__xHashMap(this: Integer; p_updatedValues: Integer): Integer;
 var
   l_updatedValues: Integer;
 begin
   Result := 0;
   l_updatedValues := p_updatedValues;
-  AbSqlBean__m_updateWhere_3__hSOO(this, DownloadItemData__sget_ID(), jm_get_1__hS(l_updatedValues, DownloadItemData__sget_ID()), l_updatedValues);
+  AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, DownloadItemData__sget_ID(), jm_get_1__hS(l_updatedValues, DownloadItemData__sget_ID()), l_updatedValues);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -182,7 +182,7 @@ var
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N74605: Boolean;
+  jfirst_N75281: Boolean;
   l_hashMap: Integer;
 begin
   Result := 0;
@@ -205,7 +205,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_vector := AbSqlBean__m_getRows_1__hO(this, l_keysAndValues);
+  l_vector := AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -218,14 +218,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N74605 := True;
+  jfirst_N75281 := True;
   while True do
   begin
-    if (not jfirst_N74605) then
+    if (not jfirst_N75281) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74605 := False;
+    jfirst_N75281 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -235,7 +235,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(l_returnVector, DownloadableItem__new_1(l_hashMap));
+    jm_add_1__hO__xDownloadableItem(l_returnVector, DownloadableItem__new_b_1(l_hashMap));
     if (jexc <> 0) then
     begin
       Break;
@@ -267,7 +267,7 @@ var
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N75244: Boolean;
+  jfirst_N75920: Boolean;
   l_hashMap: Integer;
 begin
   Result := 0;
@@ -297,7 +297,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_vector := AbSqlBean__m_getRows_1__hO(this, l_keysAndValues);
+  l_vector := AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -310,14 +310,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N75244 := True;
+  jfirst_N75920 := True;
   while True do
   begin
-    if (not jfirst_N75244) then
+    if (not jfirst_N75920) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75244 := False;
+    jfirst_N75920 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -327,7 +327,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(l_returnVector, DownloadableItem__new_1(l_hashMap));
+    jm_add_1__hO__xDownloadableItem(l_returnVector, DownloadableItem__new_b_1(l_hashMap));
     if (jexc <> 0) then
     begin
       Break;

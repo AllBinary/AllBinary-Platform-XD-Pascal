@@ -66,7 +66,7 @@ begin
   Result := DisposalUtil__sget_instance();
   Exit;
 end;
-function DisposalUtil__m_disposeImage_1__pO(this: Integer; p_image: Integer): Integer;
+function DisposalUtil__m_disposeImage_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
 begin
@@ -74,7 +74,7 @@ begin
   l_image := p_image;
   Result := 0;
 end;
-function DisposalUtil__m_disposeResource_1__pO(this: Integer; p_resource: Integer): Integer;
+function DisposalUtil__m_disposeResource_1__pO__xResource(this: Integer; p_resource: Integer): Integer;
 var
   l_resource: Integer;
 begin

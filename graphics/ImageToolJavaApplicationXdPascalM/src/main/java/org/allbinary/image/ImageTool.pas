@@ -59,7 +59,7 @@ begin
   Result := 0;
   ImageTool__clinit();
   l_args := p_args;
-  EventQueue__s_invokeLater_1__hO(ImageTool_1__new_1(0));
+  EventQueue__s_invokeLater_1__hO__xARunnable(ImageTool_1__new_1(0));
   if (jexc <> 0) then
   begin
     Result := 0;

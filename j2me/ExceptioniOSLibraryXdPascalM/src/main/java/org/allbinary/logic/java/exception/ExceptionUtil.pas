@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function ExceptionUtil__m_getStackTrace_1__pO(this: Integer; p_e: Integer): Integer;
+function ExceptionUtil__m_getStackTrace_1__pO__xThrowable(this: Integer; p_e: Integer): Integer;
 var
   l_e: Integer;
   l_bs: Integer;

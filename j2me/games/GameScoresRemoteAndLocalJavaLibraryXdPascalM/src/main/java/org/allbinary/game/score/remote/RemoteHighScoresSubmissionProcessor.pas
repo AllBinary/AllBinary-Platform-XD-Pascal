@@ -64,7 +64,7 @@ begin
   end;
   Result := this;
 end;
-function RemoteHighScoresSubmissionProcessor__m_process_3__pOOO(this: Integer; p_remoteHighScores: Integer; p_abeClientInformation: Integer; p_highScore: Integer): Integer;
+function RemoteHighScoresSubmissionProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInformationInterface_HighScore(this: Integer; p_remoteHighScores: Integer; p_abeClientInformation: Integer; p_highScore: Integer): Integer;
 var
   l_remoteHighScores: Integer;
   l_abeClientInformation: Integer;
@@ -148,7 +148,7 @@ begin
       begin
         Break;
       end;
-      jm_update_1__hO(l_remoteHighScores, l_resultHashtable);
+      jm_update_1__hO__xABHashtable(l_remoteHighScores, l_resultHashtable);
       if (jexc <> 0) then
       begin
         Break;

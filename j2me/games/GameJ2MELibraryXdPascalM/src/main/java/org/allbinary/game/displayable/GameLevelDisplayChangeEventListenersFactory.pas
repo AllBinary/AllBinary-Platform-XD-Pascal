@@ -98,7 +98,7 @@ var
   l_displayChangeEventHandler: Integer;
   l_displayChangeEventListener: Integer;
   l_index: Integer;
-  jfirst_N67040: Boolean;
+  jfirst_N67390: Boolean;
 begin
   Result := 0;
   l_displayChangeEventHandler := DisplayChangeEventHandler__s_getInstance_0();
@@ -109,10 +109,10 @@ begin
   end;
   l_displayChangeEventListener := 0;
   l_index := jm_size_0(GameLevelDisplayChangeEventListenersFactory__uget_list(this));
-  jfirst_N67040 := True;
+  jfirst_N67390 := True;
   while True do
   begin
-    jfirst_N67040 := False;
+    jfirst_N67390 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

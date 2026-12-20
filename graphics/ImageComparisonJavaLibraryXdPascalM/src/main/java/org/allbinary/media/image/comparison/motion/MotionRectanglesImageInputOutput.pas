@@ -58,7 +58,7 @@ begin
   end;
   Result := this;
 end;
-function MotionRectanglesImageInputOutput__m_save_1__pO(this: Integer; p_frame: Integer): Integer;
+function MotionRectanglesImageInputOutput__m_save_1__pO__xLong(this: Integer; p_frame: Integer): Integer;
 var
   l_frame: Integer;
   l_commonStrings: Integer;
@@ -73,7 +73,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_motionRectanglesResultsFrameCacheable := jm_get_1__hO((AllMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame);
+  l_motionRectanglesResultsFrameCacheable := jm_get_1__hO__xLong((AllMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -87,31 +87,13 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_save_2__hOO(this, l_motionRectangles, l_frame);
+    jm_save_2__hOO__xMotionRectangles_Long(this, l_motionRectangles, l_frame);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    l_motionRectanglesResultsFrameCacheable := jm_get_1__hO((ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame);
-    if (jexc <> 0) then
-    begin
-      Result := 0;
-      Exit;
-    end;
-    l_motionRectangles := jm_getMotionRectangles_0(l_motionRectanglesResultsFrameCacheable);
-    if (jexc <> 0) then
-    begin
-      Result := 0;
-      Exit;
-    end;
-    jm_save_2__hOO(this, l_motionRectangles, l_frame);
-    if (jexc <> 0) then
-    begin
-      Result := 0;
-      Exit;
-    end;
-    l_motionRectanglesResultsFrameCacheable := jm_get_1__hO((ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame);
+    l_motionRectanglesResultsFrameCacheable := jm_get_1__hO__xLong((ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -123,7 +105,25 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_save_2__hOO(this, l_motionRectangles, l_frame);
+    jm_save_2__hOO__xMotionRectangles_Long(this, l_motionRectangles, l_frame);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    l_motionRectanglesResultsFrameCacheable := jm_get_1__hO__xLong((ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    l_motionRectangles := jm_getMotionRectangles_0(l_motionRectanglesResultsFrameCacheable);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    jm_save_2__hOO__xMotionRectangles_Long(this, l_motionRectangles, l_frame);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -141,7 +141,7 @@ begin
   end;
   Result := 0;
 end;
-function MotionRectanglesImageInputOutput__m_save_2__pOO(this: Integer; p_motionRectangles: Integer; p_frame: Integer): Integer;
+function MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long(this: Integer; p_motionRectangles: Integer; p_frame: Integer): Integer;
 var
   l_motionRectangles: Integer;
   l_frame: Integer;
@@ -156,16 +156,16 @@ var
   l_bufferedImageInfo: Integer;
   l_poolInterface: Integer;
   l_index: Integer;
-  jfirst_N72815: Boolean;
+  jfirst_N74027: Boolean;
   l_bufferedImageGraphicsArray: Integer;
-  jfirst_N73216: Boolean;
+  jfirst_N74428: Boolean;
   l_rectangelList: Integer;
   l_size: Integer;
   l_index2: Integer;
-  jfirst_N73454: Boolean;
+  jfirst_N74666: Boolean;
   l_motionRectangle: Integer;
   l_rectangle: Integer;
-  jfirst_N73571: Boolean;
+  jfirst_N74783: Boolean;
   l_imagePersistanceUtil: Integer;
 begin
   Result := 0;
@@ -309,7 +309,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_bufferedImageInfo := BufferedImageInfoFactory__s_getInstance_3__hIIU(jgetf_imageWidth(l_imageComparisonInfo), jgetf_imageHeight(l_imageComparisonInfo), jm_getType_0(l_originalBufferedImage));
+  l_bufferedImageInfo := BufferedImageInfoFactory__s_getInstance_3__hIII(jgetf_imageWidth(l_imageComparisonInfo), jgetf_imageHeight(l_imageComparisonInfo), jm_getType_0(l_originalBufferedImage));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -322,19 +322,19 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72815 := True;
+  jfirst_N74027 := True;
   while True do
   begin
-    if (not jfirst_N72815) then
+    if (not jfirst_N74027) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72815 := False;
+    jfirst_N74027 := False;
     if (not (l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this))) then
     begin
       Break;
     end;
-    jr_aset(l_bufferedImageCacheables, l_index, jm_remove_1__hO(l_poolInterface, l_bufferedImageInfo));
+    jr_aset(l_bufferedImageCacheables, l_index, jm_remove_1__hO__xBufferedImageInfo(l_poolInterface, l_bufferedImageInfo));
     if (jexc <> 0) then
     begin
       Break;
@@ -368,14 +368,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N73216 := True;
+  jfirst_N74428 := True;
   while True do
   begin
-    if (not jfirst_N73216) then
+    if (not jfirst_N74428) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73216 := False;
+    jfirst_N74428 := False;
     if (not (l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this))) then
     begin
       Break;
@@ -404,14 +404,14 @@ begin
     Exit;
   end;
   l_index2 := 0;
-  jfirst_N73454 := True;
+  jfirst_N74666 := True;
   while True do
   begin
-    if (not jfirst_N73454) then
+    if (not jfirst_N74666) then
     begin
       l_index2 := (l_index2 + 1);
     end;
-    jfirst_N73454 := False;
+    jfirst_N74666 := False;
     if (not (l_index2 < l_size)) then
     begin
       Break;
@@ -427,14 +427,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N73571 := True;
+    jfirst_N74783 := True;
     while True do
     begin
-      if (not jfirst_N73571) then
+      if (not jfirst_N74783) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N73571 := False;
+      jfirst_N74783 := False;
       if (not (l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this))) then
       begin
         Break;

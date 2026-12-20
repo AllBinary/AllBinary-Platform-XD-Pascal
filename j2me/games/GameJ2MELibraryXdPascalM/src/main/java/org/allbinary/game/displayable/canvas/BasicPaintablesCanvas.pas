@@ -66,7 +66,7 @@ function BasicPaintablesCanvas__m_paint_1__pO__xGraphics(this: Integer; p_graphi
 var
   l_graphics: Integer;
   l_index: Integer;
-  jfirst_N87287: Boolean;
+  jfirst_N79120: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -83,14 +83,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1);
-  jfirst_N87287 := True;
+  jfirst_N79120 := True;
   while True do
   begin
-    if (not jfirst_N87287) then
+    if (not jfirst_N79120) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N87287 := False;
+    jfirst_N79120 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

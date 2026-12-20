@@ -181,7 +181,7 @@ var
   l_dataOutputStream: Integer;
   l_fileInputStreamFactory: Integer;
   l_fileOutputStream: Integer;
-  jsave_N71475: Integer;
+  jsave_N71948: Integer;
 begin
   Result := 0;
   l_dataOutputStream := 0;
@@ -219,9 +219,9 @@ begin
     end;
     Break;
   end;
-  jsave_N71475 := jexc;
+  jsave_N71948 := jexc;
   jexc := 0;
-  jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
+  jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -229,7 +229,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N71475;
+    jexc := jsave_N71948;
   end;
   if (jexc <> 0) then
   begin
@@ -241,7 +241,7 @@ end;
 function RegistrationConfiguration__m_toString_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_5dcec1eb46ab1f2e)), jr_strOf(jm_getRegistrationCode_0(this))));
+  Result := jm_toString_0(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_5dcec1eb46ab1f2e)), jm_getRegistrationCode_0(this)));
   Exit;
 end;
 function RegistrationConfiguration__m_setRegistrationCode_1__pS(this: Integer; p_registrationCode: Integer): Integer;

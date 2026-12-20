@@ -125,7 +125,7 @@ begin
     Result := 0;
     Exit;
   end;
-  AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface);
+  AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface(l_soundsFactoryInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -167,7 +167,7 @@ var
   l_player2: Integer;
   l_androidMediaPlayerWrapper: Integer;
   l_i: Integer;
-  jfirst_N76307: Boolean;
+  jfirst_N76459: Boolean;
 begin
   Result := 0;
   AllBinaryMediaManager__clinit();
@@ -208,14 +208,14 @@ begin
     l_player2 := 0;
     l_androidMediaPlayerWrapper := 0;
     l_i := 0;
-    jfirst_N76307 := True;
+    jfirst_N76459 := True;
     while True do
     begin
-      if (not jfirst_N76307) then
+      if (not jfirst_N76459) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N76307 := False;
+      jfirst_N76459 := False;
       if (not (l_i < jr_alen(l_soundInterfaceArray))) then
       begin
         Break;
@@ -237,7 +237,7 @@ begin
           if jisa(jclass(l_player2), jcid_AndroidMediaPlayerWrapper) then
           begin
             l_androidMediaPlayerWrapper := l_player2;
-            jm_waitForMediaPlayer_1__hU(MediaPlayerUtil__s_getInstance_0(), jm_getMediaPlayer_0(l_androidMediaPlayerWrapper));
+            jm_waitForMediaPlayer_1__hU__xMediaPlayer(MediaPlayerUtil__s_getInstance_0(), jm_getMediaPlayer_0(l_androidMediaPlayerWrapper));
             if (jexc <> 0) then
             begin
               Break;
@@ -245,7 +245,7 @@ begin
           end
           else
           begin
-            jthrow(Exception__new_1(jr_concat(jr_str(jls_361b5fb9ca0b6595), jr_classNameOf(l_player))));
+            jthrow(Exception__new_1(jr_concat(jr_str(jls_361b5fb9ca0b6595), jm_getName_0(Object__m_getClass_0(l_player)))));
             if (jexc <> 0) then
             begin
               Break;
@@ -291,6 +291,7 @@ function AllBinaryMediaManager__s_createPlayer_1__pS(p_resource: Integer): Integ
 var
   l_resource: Integer;
   l_logUtil: Integer;
+  jreturn_N77292: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -307,7 +308,12 @@ begin
   begin
     while True do
     begin
-      Result := AndroidMediaPlayerWrapper__new_1(l_resource);
+      jreturn_N77292 := AndroidMediaPlayerWrapper__new_1(l_resource);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N77292;
       Exit;
     end;
     if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

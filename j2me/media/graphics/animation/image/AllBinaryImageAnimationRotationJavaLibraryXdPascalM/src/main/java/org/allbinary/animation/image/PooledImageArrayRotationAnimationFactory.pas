@@ -153,7 +153,7 @@ begin
   Result := AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__hOU(PooledImageArrayRotationAnimationFactory__uget_allBinaryImageRotationAnimationInfo(this), jm_getOrCreateInstance_0(PooledImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this)));
   Exit;
 end;
-function PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+function PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: Integer; p_scaleProperties: Integer): Integer;
 var
   l_scaleProperties: Integer;
 begin

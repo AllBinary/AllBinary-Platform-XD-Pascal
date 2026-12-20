@@ -62,7 +62,7 @@ begin
   end;
   Result := this;
 end;
-function ImageArrayRotationAnimationInfo__m_setImageArray_1__pA(this: Integer; p_imageArray: Integer): Integer;
+function ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA(this: Integer; p_imageArray: Integer): Integer;
 var
   l_imageArray: Integer;
 begin

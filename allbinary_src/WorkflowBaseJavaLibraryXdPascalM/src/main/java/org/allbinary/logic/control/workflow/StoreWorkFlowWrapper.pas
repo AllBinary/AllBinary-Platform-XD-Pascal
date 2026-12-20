@@ -60,6 +60,7 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N70024: Integer;
   l_e: Integer;
   l_error: Integer;
   l_commonStrings: Integer;
@@ -67,7 +68,7 @@ begin
   Result := 0;
   while True do
   begin
-    l_helperClass := jr_classNameOf(jm_getWorkFlowObject_0(this));
+    l_helperClass := Object__m_getClass_0(jm_getWorkFlowObject_0(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -82,7 +83,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N70024 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70024;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -152,7 +152,7 @@ var
   l_point: Integer;
   l_touchButton: Integer;
   l_index: Integer;
-  jfirst_N69783: Boolean;
+  jfirst_N70833: Boolean;
 begin
   Result := 0;
   l_x := p_x;
@@ -188,14 +188,14 @@ begin
     l_point := 0;
     l_touchButton := 0;
     l_index := (jm_size_0(l_list) - 1);
-    jfirst_N69783 := True;
+    jfirst_N70833 := True;
     while True do
     begin
-      if (not jfirst_N69783) then
+      if (not jfirst_N70833) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N69783 := False;
+      jfirst_N70833 := False;
       if (not (l_index >= 0)) then
       begin
         Break;
@@ -252,7 +252,7 @@ var
   l_touchButtonInput: Integer;
   l_gameKeyEvent: Integer;
   l_index: Integer;
-  jfirst_N70581: Boolean;
+  jfirst_N71631: Boolean;
 begin
   Result := 0;
   l_x := p_x;
@@ -270,14 +270,14 @@ begin
   l_touchButtonInput := 0;
   l_gameKeyEvent := 0;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N70581 := True;
+  jfirst_N71631 := True;
   while True do
   begin
-    if (not jfirst_N70581) then
+    if (not jfirst_N71631) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N70581 := False;
+    jfirst_N71631 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

@@ -70,7 +70,7 @@ begin
         Result := 0;
         Exit;
       end;
-      Result := jm_getInstance_1__hO(jm_getUserFactory_0(l_role), l_hashMap);
+      Result := jm_getInstance_1__hO__xHashMap(jm_getUserFactory_0(l_role), l_hashMap);
       Exit;
     end
     else

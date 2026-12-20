@@ -66,7 +66,7 @@ begin
   Result := AbXslHelper__sget_instance();
   Exit;
 end;
-function AbXslHelper__m_translate_2__pOO(this: Integer; p_xslFile: Integer; p_xmlFile: Integer): Integer;
+function AbXslHelper__m_translate_2__pOO__xAbFile_AbFile(this: Integer; p_xslFile: Integer; p_xmlFile: Integer): Integer;
 var
   l_xslFile: Integer;
   l_xmlFile: Integer;
@@ -77,7 +77,7 @@ begin
   Result := jm_translate_2__hSS(this, jm_getAbsolutePath_0(l_xslFile), jm_getAbsolutePath_0(l_xmlFile));
   Exit;
 end;
-function AbXslHelper__m_translate_2__pOO(this: Integer; p_xslPath: Integer; p_xmlPath: Integer): Integer;
+function AbXslHelper__m_translate_2__pOO__xAbPath_AbPath(this: Integer; p_xslPath: Integer; p_xmlPath: Integer): Integer;
 var
   l_xslPath: Integer;
   l_xmlPath: Integer;
@@ -93,6 +93,7 @@ var
   l_xsltFilePath: Integer;
   l_xmlFilePath: Integer;
   l_outputStream: Integer;
+  jreturn_N68899: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -105,7 +106,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(jm_translate_3__hOOO(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream)));
+    jreturn_N68899 := jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream)));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68899;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

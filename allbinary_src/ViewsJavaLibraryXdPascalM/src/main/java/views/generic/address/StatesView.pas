@@ -58,13 +58,14 @@ begin
   end;
   Result := this;
 end;
-function StatesView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function StatesView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
   l_statesFile: Integer;
   l_lineReader: Integer;
   l_option: Integer;
+  jreturn_N71879: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -93,7 +94,7 @@ begin
       begin
         Break;
       end;
-      jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, StreetAddressData__sget_STATE(), l_option));
+      jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, StreetAddressData__sget_STATE(), l_option));
       if (jexc <> 0) then
       begin
         Break;
@@ -103,7 +104,12 @@ begin
     begin
       Break;
     end;
-    Result := l_node;
+    jreturn_N71879 := l_node;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71879;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

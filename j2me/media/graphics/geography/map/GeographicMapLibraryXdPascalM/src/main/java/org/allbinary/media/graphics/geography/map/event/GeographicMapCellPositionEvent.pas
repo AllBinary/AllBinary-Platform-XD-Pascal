@@ -58,7 +58,7 @@ begin
   end;
   Result := this;
 end;
-function GeographicMapCellPositionEvent__m_init_1__pO(this: Integer; p_anyType: Integer): Integer;
+function GeographicMapCellPositionEvent__m_init_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -72,7 +72,7 @@ begin
   end;
   Result := 0;
 end;
-function GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
 begin

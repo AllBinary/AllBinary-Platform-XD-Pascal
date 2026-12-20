@@ -60,7 +60,7 @@ begin
   Result := 0;
   Exit;
 end;
-function AutoValidationInventoryView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function AutoValidationInventoryView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

@@ -78,7 +78,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jr_aset(AllBinaryHTMLImageRotationAnimation__uget_twoImages(this), 1, jm_createImage_1__hO(ImageCopyUtil__s_getInstance_0(), l_image));
+  jr_aset(AllBinaryHTMLImageRotationAnimation__uget_twoImages(this), 1, jm_createImage_1__hO__xImage(ImageCopyUtil__s_getInstance_0(), l_image));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -113,7 +113,7 @@ begin
   end;
   Result := this;
 end;
-function AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO(this: Integer; p_image: Integer): Integer;
+function AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
   l_htmlImage: Integer;
@@ -143,7 +143,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_canvas := jm_get_1__hO(l_htmlGraphics, l_canvasImage);
+  l_canvas := jm_get_1__hO__xHtmlImage(l_htmlGraphics, l_canvasImage);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -158,7 +158,7 @@ begin
   Result := l_canvas;
   Exit;
 end;
-function AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
   l_changed: Integer;
@@ -170,7 +170,7 @@ begin
   begin
     l_changed := 1;
   end;
-  ImageBaseRotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+  ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -344,7 +344,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;

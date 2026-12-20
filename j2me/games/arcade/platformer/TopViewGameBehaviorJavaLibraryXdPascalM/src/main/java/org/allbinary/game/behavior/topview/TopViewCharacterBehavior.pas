@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(this: Integer; p_layer: Integer; p_direction: Integer; p_x: Integer; p_y: Integer; p_geographicMapInterfaceArray: Integer; p_geographicMapCellPosition: Integer): Integer;
+function TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition(this: Integer; p_layer: Integer; p_direction: Integer; p_x: Integer; p_y: Integer; p_geographicMapInterfaceArray: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_layer: Integer;
   l_direction: Integer;
@@ -62,7 +62,7 @@ begin
   l_geographicMapCellPosition := p_geographicMapCellPosition;
   Result := 0;
 end;
-function TopViewCharacterBehavior__m_terrainMove_4__pOAII(this: Integer; p_layer: Integer; p_geographicMapInterfaceArray: Integer; p_x: Integer; p_y: Integer): Integer;
+function TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int(this: Integer; p_layer: Integer; p_geographicMapInterfaceArray: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_layer: Integer;
   l_geographicMapInterfaceArray: Integer;
@@ -76,14 +76,14 @@ begin
   l_y := p_y;
   Result := 0;
 end;
-function TopViewCharacterBehavior__m_hasSolidBlock_2__pAA(this: Integer; p_geographicMapInterfaceArray: Integer; p_geographicMapCellTypeArray: Integer): Integer;
+function TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA(this: Integer; p_geographicMapInterfaceArray: Integer; p_geographicMapCellTypeArray: Integer): Integer;
 var
   l_geographicMapInterfaceArray: Integer;
   l_geographicMapCellTypeArray: Integer;
   l_size: Integer;
   l_basicTopViewGeographicMapCellTypeFactory: Integer;
   l_index: Integer;
-  jfirst_N70375: Boolean;
+  jfirst_N70398: Boolean;
 begin
   Result := 0;
   l_geographicMapInterfaceArray := p_geographicMapInterfaceArray;
@@ -91,14 +91,14 @@ begin
   l_size := jr_alen(l_geographicMapInterfaceArray);
   l_basicTopViewGeographicMapCellTypeFactory := 0;
   l_index := 0;
-  jfirst_N70375 := True;
+  jfirst_N70398 := True;
   while True do
   begin
-    if (not jfirst_N70375) then
+    if (not jfirst_N70398) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70375 := False;
+    jfirst_N70398 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -140,7 +140,7 @@ var
   l_size3: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70362: Boolean;
+  jfirst_N71248: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -162,14 +162,14 @@ begin
   l_size3 := 0;
   l_size := (jr_alen(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this)) - 2);
   l_index := l_size;
-  jfirst_N70362 := True;
+  jfirst_N71248 := True;
   while True do
   begin
-    if (not jfirst_N70362) then
+    if (not jfirst_N71248) then
     begin
       l_index := (l_index - 2);
     end;
-    jfirst_N70362 := False;
+    jfirst_N71248 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

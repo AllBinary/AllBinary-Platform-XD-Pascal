@@ -100,7 +100,7 @@ begin
   end;
   Result := this;
 end;
-function QuoteHelper__m_emailUser_1__pO(this: Integer; p_quoteRequest: Integer): Integer;
+function QuoteHelper__m_emailUser_1__pO__xQuoteRequest(this: Integer; p_quoteRequest: Integer): Integer;
 var
   l_quoteRequest: Integer;
   l_user: Integer;
@@ -176,7 +176,7 @@ begin
   end;
   Result := 0;
 end;
-function QuoteHelper__m_emailAdmins_1__pO(this: Integer; p_quoteRequest: Integer): Integer;
+function QuoteHelper__m_emailAdmins_1__pO__xQuoteRequest(this: Integer; p_quoteRequest: Integer): Integer;
 var
   l_quoteRequest: Integer;
   l_adminEmailSubject: Integer;
@@ -320,9 +320,10 @@ var
   l_id: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79497: Boolean;
+  jfirst_N80418: Boolean;
   l_nextId: Integer;
   l_quoteRequest: Integer;
+  jreturn_N80791: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -350,14 +351,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N79497 := True;
+    jfirst_N80418 := True;
     while True do
     begin
-      if (not jfirst_N79497) then
+      if (not jfirst_N80418) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N79497 := False;
+      jfirst_N80418 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -383,17 +384,22 @@ begin
     end;
     if (l_quoteRequest <> 0) then
     begin
-      jm_emailUser_1__hO(this, l_quoteRequest);
+      jm_emailUser_1__hO__xQuoteRequest(this, l_quoteRequest);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_emailAdmins_1__hO(this, l_quoteRequest);
+      jm_emailAdmins_1__hO__xQuoteRequest(this, l_quoteRequest);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jr_str(jls_7ec5253df6a55ac0);
+      jreturn_N80791 := jr_str(jls_7ec5253df6a55ac0);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N80791;
       Exit;
     end
     else
@@ -432,6 +438,7 @@ end;
 function QuoteHelper__m_drop_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N81192: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -451,7 +458,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N81192 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N81192;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -481,6 +493,7 @@ end;
 function QuoteHelper__m_create_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N81618: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -500,7 +513,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N81618 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N81618;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -531,6 +549,7 @@ function QuoteHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N82101: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -538,7 +557,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_6f3446d8579a0665);
-    l_result := jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), QuoteHelper__uget_portion(this));
+    l_result := jm_restoreTable_2__hUO__xQuoteRequestEntity_Portion(AbSqlTableUtil__s_getInstance_0(), jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), QuoteHelper__uget_portion(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -551,7 +570,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N82101 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N82101;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -582,6 +606,7 @@ function QuoteHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N82576: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -589,7 +614,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_6f3446d8579a0665);
-    l_result := jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()));
+    l_result := jm_backupTable_1__hU__xQuoteRequestEntity(AbSqlTableUtil__s_getInstance_0(), jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -602,7 +627,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N82576 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N82576;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

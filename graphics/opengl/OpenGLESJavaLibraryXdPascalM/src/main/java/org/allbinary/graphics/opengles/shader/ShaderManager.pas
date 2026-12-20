@@ -93,7 +93,7 @@ begin
   end;
   Result := this;
 end;
-function ShaderManager__m_load_4__pOSAI(this: Integer; p_gl: Integer; p_resource: Integer; p_shaderAsStringArray: Integer; p_shaderType: Integer): Integer;
+function ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int(this: Integer; p_gl: Integer; p_resource: Integer; p_shaderAsStringArray: Integer; p_shaderType: Integer): Integer;
 var
   l_gl: Integer;
   l_resource: Integer;
@@ -108,7 +108,7 @@ begin
   Result := ($FFFFFFFF);
   Exit;
 end;
-function ShaderManager__m_loadShader_4__pOSOI(this: Integer; p_gl: Integer; p_resource: Integer; p_stringList: Integer; p_shaderType: Integer): Integer;
+function ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int(this: Integer; p_gl: Integer; p_resource: Integer; p_stringList: Integer; p_shaderType: Integer): Integer;
 var
   l_gl: Integer;
   l_resource: Integer;

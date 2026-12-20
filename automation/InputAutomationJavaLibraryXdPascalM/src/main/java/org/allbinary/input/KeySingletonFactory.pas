@@ -37,7 +37,7 @@ var
   l_commonStrings: Integer;
   l_STATIC_BLOCK: Integer;
   l_index: Integer;
-  jfirst_N72130: Boolean;
+  jfirst_N72849: Boolean;
   l_keyAsString: Integer;
   l_e: Integer;
 begin
@@ -255,14 +255,14 @@ begin
   while True do
   begin
     l_index := 0;
-    jfirst_N72130 := True;
+    jfirst_N72849 := True;
     while True do
     begin
-      if (not jfirst_N72130) then
+      if (not jfirst_N72849) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N72130 := False;
+      jfirst_N72849 := False;
       if (not (l_index < jr_alen(KeySingletonFactory__uget_keyArray(0)))) then
       begin
         Break;

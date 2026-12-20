@@ -66,7 +66,7 @@ begin
   end;
   Result := this;
 end;
-function PlatformTextureBaseFactory__m_load_6__pOIIOIZ(this: Integer; p_gl: Integer; p_target: Integer; p_level: Integer; p_image: Integer; p_border: Integer; p_flip: Integer): Integer;
+function PlatformTextureBaseFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean(this: Integer; p_gl: Integer; p_target: Integer; p_level: Integer; p_image: Integer; p_border: Integer; p_flip: Integer): Integer;
 var
   l_gl: Integer;
   l_target: Integer;

@@ -66,7 +66,7 @@ begin
   Result := TiledLayerUtil__sget_instance();
   Exit;
 end;
-function TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII(this: Integer; p_terrainTiledLayer: Integer; p_x: Integer; p_width: Integer; p_mapBorderBufferWidth: Integer): Integer;
+function TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int(this: Integer; p_terrainTiledLayer: Integer; p_x: Integer; p_width: Integer; p_mapBorderBufferWidth: Integer): Integer;
 var
   l_terrainTiledLayer: Integer;
   l_x: Integer;
@@ -98,7 +98,7 @@ begin
   Result := l_newX;
   Exit;
 end;
-function TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII(this: Integer; p_terrainTiledLayer: Integer; p_y: Integer; p_height: Integer; p_mapBorderBufferHeight: Integer): Integer;
+function TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int(this: Integer; p_terrainTiledLayer: Integer; p_y: Integer; p_height: Integer; p_mapBorderBufferHeight: Integer): Integer;
 var
   l_terrainTiledLayer: Integer;
   l_y: Integer;
@@ -130,7 +130,7 @@ begin
   Result := l_newY;
   Exit;
 end;
-function TiledLayerUtil__m_keepOnMapX_3__pOII(this: Integer; p_terrainTiledLayer: Integer; p_x: Integer; p_width: Integer): Integer;
+function TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int(this: Integer; p_terrainTiledLayer: Integer; p_x: Integer; p_width: Integer): Integer;
 var
   l_terrainTiledLayer: Integer;
   l_x: Integer;
@@ -160,7 +160,7 @@ begin
   Result := l_newX;
   Exit;
 end;
-function TiledLayerUtil__m_keepOnMapY_3__pOII(this: Integer; p_terrainTiledLayer: Integer; p_y: Integer; p_height: Integer): Integer;
+function TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int(this: Integer; p_terrainTiledLayer: Integer; p_y: Integer; p_height: Integer): Integer;
 var
   l_terrainTiledLayer: Integer;
   l_y: Integer;

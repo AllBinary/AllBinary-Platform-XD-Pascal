@@ -82,7 +82,7 @@ begin
   end;
   Result := this;
 end;
-function WorkFlowEntity__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function WorkFlowEntity__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
   l_e: Integer;
@@ -91,7 +91,7 @@ begin
   l_values := p_values;
   while True do
   begin
-    AbSqlBean__m_insert_1__hO(this, l_values);
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -154,7 +154,7 @@ begin
     begin
       Break;
     end;
-    AbSqlBean__m_deleteWhere_1__hO(this, l_keysAndValues);
+    AbSqlBean__m_deleteWhere_1__hO__xHashMap(this, l_keysAndValues);
     if (jexc <> 0) then
     begin
       Break;
@@ -196,6 +196,7 @@ var
   l_storeName: Integer;
   l_keysAndValues: Integer;
   l_hashMap: Integer;
+  jreturn_N75817: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -218,12 +219,17 @@ begin
     begin
       Break;
     end;
-    l_hashMap := AbSqlBean__m_getRow_1__hO(this, l_keysAndValues);
+    l_hashMap := AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keysAndValues);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jm_getInstance_2__hOO(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this), l_hashMap);
+    jreturn_N75817 := jm_getInstance_2__hOO(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this), l_hashMap);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75817;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -281,8 +287,9 @@ var
   l_hashMapVector: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N75882: Boolean;
+  jfirst_N76558: Boolean;
   l_workFlowHashMap: Integer;
+  jreturn_N76791: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -304,7 +311,7 @@ begin
     begin
       Break;
     end;
-    l_hashMapVector := AbSqlBean__m_getRows_1__hO(this, l_keysAndValues);
+    l_hashMapVector := AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues);
     if (jexc <> 0) then
     begin
       Break;
@@ -315,14 +322,14 @@ begin
       Break;
     end;
     l_i := 0;
-    jfirst_N75882 := True;
+    jfirst_N76558 := True;
     while True do
     begin
-      if (not jfirst_N75882) then
+      if (not jfirst_N76558) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N75882 := False;
+      jfirst_N76558 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -334,7 +341,7 @@ begin
       end;
       if (l_workFlowHashMap <> 0) then
       begin
-        jm_add_1__hU(l_workFlowsVector, jm_getInstance_2__hOO(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this), l_workFlowHashMap));
+        jm_add_1__hU__xWorkFlowInterface(l_workFlowsVector, jm_getInstance_2__hOO__xAbeClientInformationInterface_HashMap(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this), l_workFlowHashMap));
         if (jexc <> 0) then
         begin
           Break;
@@ -345,7 +352,12 @@ begin
     begin
       Break;
     end;
-    Result := l_workFlowsVector;
+    jreturn_N76791 := l_workFlowsVector;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76791;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -371,7 +383,7 @@ begin
   end;
   Result := 0;
 end;
-function WorkFlowEntity__m_update_1__pO(this: Integer; p_updatedValues: Integer): Integer;
+function WorkFlowEntity__m_update_1__pO__xHashMap(this: Integer; p_updatedValues: Integer): Integer;
 var
   l_updatedValues: Integer;
   l_wherekeysAndValues: Integer;
@@ -386,17 +398,17 @@ begin
     begin
       Break;
     end;
-    jm_put_2__hSO(l_wherekeysAndValues, jgetf_NAME(WorkFlowData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(WorkFlowData__s_getInstance_0())));
+    jm_put_2__hSO__xString_String(l_wherekeysAndValues, jgetf_NAME(WorkFlowData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(WorkFlowData__s_getInstance_0())));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_put_2__hSO(l_wherekeysAndValues, jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(StoreFrontData__s_getInstance_0())));
+    jm_put_2__hSO__xString_String(l_wherekeysAndValues, jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(StoreFrontData__s_getInstance_0())));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    AbSqlBean__m_updateWhere_2__hOO(this, l_wherekeysAndValues, l_updatedValues);
+    AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this, l_wherekeysAndValues, l_updatedValues);
     if (jexc <> 0) then
     begin
       Break;

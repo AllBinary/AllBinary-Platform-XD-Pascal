@@ -79,13 +79,13 @@ begin
   Result := ImagePersistanceUtil__sget_instance();
   Exit;
 end;
-function ImagePersistanceUtil__m_saveWithBatik_2__pOO(this: Integer; p_file: Integer; p_bufferedImage: Integer): Integer;
+function ImagePersistanceUtil__m_saveWithBatik_2__pOO__xAbFile_BufferedImage(this: Integer; p_file: Integer; p_bufferedImage: Integer): Integer;
 var
   l_file: Integer;
   l_bufferedImage: Integer;
   l_batikPNGImageWriter: Integer;
   l_fileOutputStream: Integer;
-  jsave_N69321: Integer;
+  jsave_N72735: Integer;
 begin
   Result := 0;
   l_file := p_file;
@@ -96,7 +96,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_fileOutputStream := AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+  l_fileOutputStream := AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -104,14 +104,14 @@ begin
   end;
   while True do
   begin
-    jm_writeImage_2__hOO(l_batikPNGImageWriter, l_bufferedImage, l_fileOutputStream);
+    jm_writeImage_2__hOO__xBufferedImage_AbFileOutputStream(l_batikPNGImageWriter, l_bufferedImage, l_fileOutputStream);
     if (jexc <> 0) then
     begin
       Break;
     end;
     Break;
   end;
-  jsave_N69321 := jexc;
+  jsave_N72735 := jexc;
   jexc := 0;
   jm_flush_0(l_fileOutputStream);
   if (jexc <> 0) then
@@ -119,7 +119,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream);
+  jm_close_1__hO__xAbFileOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -127,7 +127,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N69321;
+    jexc := jsave_N72735;
   end;
   if (jexc <> 0) then
   begin
@@ -142,7 +142,7 @@ begin
   end;
   Result := 0;
 end;
-function ImagePersistanceUtil__m_saveWithImageIO_2__pSO(this: Integer; p_filePath: Integer; p_bufferedImage: Integer): Integer;
+function ImagePersistanceUtil__m_saveWithImageIO_2__pSO__xString_BufferedImage(this: Integer; p_filePath: Integer; p_bufferedImage: Integer): Integer;
 var
   l_filePath: Integer;
   l_bufferedImage: Integer;
@@ -150,7 +150,7 @@ begin
   Result := 0;
   l_filePath := p_filePath;
   l_bufferedImage := p_bufferedImage;
-  jm_saveWithImageIO_2__hOO(this, File__new_1(l_filePath), l_bufferedImage);
+  jm_saveWithImageIO_2__hOO__xFile_BufferedImage(this, File__new_1(l_filePath), l_bufferedImage);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -158,7 +158,7 @@ begin
   end;
   Result := 0;
 end;
-function ImagePersistanceUtil__m_saveWithImageIO_2__pOO(this: Integer; p_file: Integer; p_bufferedImage: Integer): Integer;
+function ImagePersistanceUtil__m_saveWithImageIO_2__pOO__xFile_BufferedImage(this: Integer; p_file: Integer; p_bufferedImage: Integer): Integer;
 var
   l_file: Integer;
   l_bufferedImage: Integer;
@@ -167,7 +167,7 @@ var
   l_iter: Integer;
   l_iwp: Integer;
   l_e: Integer;
-  jsave_N69786: Integer;
+  jsave_N73200: Integer;
   l_e2: Integer;
 begin
   Result := 0;
@@ -197,12 +197,12 @@ begin
     begin
       Break;
     end;
-    l_ios := ImageIO__s_createImageOutputStream_1__hO(l_file);
+    l_ios := ImageIO__s_createImageOutputStream_1__hO__xFile(l_file);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_setOutput_1__hO(l_writer, l_ios);
+    jm_setOutput_1__hO__xImageOutputStream(l_writer, l_ios);
     if (jexc <> 0) then
     begin
       Break;
@@ -212,7 +212,7 @@ begin
     begin
       Break;
     end;
-    jm_setCompressionMode_1__hU(l_iwp, ImageWriteParam__sget_MODE_EXPLICIT());
+    jm_setCompressionMode_1__hI(l_iwp, ImageWriteParam__sget_MODE_EXPLICIT());
     if (jexc <> 0) then
     begin
       Break;
@@ -245,7 +245,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N69786 := jexc;
+  jsave_N73200 := jexc;
   jexc := 0;
   while True do
   begin
@@ -260,7 +260,7 @@ begin
       begin
         if (l_ios <> 0) then
         begin
-          jm_putF_3__hSOS(ImagePersistanceUtil__uget_logUtil(this), jm_toString_0(l_ios), l_ios, jgetf_CLOSE(ImagePersistanceUtil__uget_commonStrings(this)));
+          jm_putF_3__hSOS__xString_ImageOutputStream_String(ImagePersistanceUtil__uget_logUtil(this), jm_toString_0(l_ios), l_ios, jgetf_CLOSE(ImagePersistanceUtil__uget_commonStrings(this)));
           if (jexc <> 0) then
           begin
             Break;
@@ -316,7 +316,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N69786;
+    jexc := jsave_N73200;
   end;
   if (jexc <> 0) then
   begin

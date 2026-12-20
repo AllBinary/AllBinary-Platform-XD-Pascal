@@ -60,7 +60,7 @@ begin
   Result := 0;
   Exit;
 end;
-function GatewayValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function GatewayValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -86,7 +86,7 @@ begin
   Result := 0;
   Exit;
 end;
-function GatewayValidationView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function GatewayValidationView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

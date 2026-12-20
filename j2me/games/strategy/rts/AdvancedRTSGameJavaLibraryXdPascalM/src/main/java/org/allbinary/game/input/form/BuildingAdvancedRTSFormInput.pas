@@ -70,7 +70,7 @@ begin
   end;
   Result := this;
 end;
-function BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
   l_geographicMapCompositeInterface: Integer;
@@ -91,7 +91,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(BuildingAdvancedRTSFormInput__uget_atLeastOneHouseGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(BuildingAdvancedRTSFormInput__uget_atLeastOneHouseGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -114,7 +114,7 @@ begin
   end;
   Result := 0;
 end;
-function BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerInterface: Integer): Integer;
+function BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerInterface: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
   l_layerInterface: Integer;
@@ -140,7 +140,7 @@ begin
   end;
   if ((l_totalHouses < 1) and (jm_indexOf_1__hS(jm_getName_0(l_layerInterface), jr_str(jls_e755ad7518a58719)) < 0)) then
   begin
-    jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -161,7 +161,7 @@ begin
   Result := BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerInterface);
   Exit;
 end;
-function BuildingAdvancedRTSFormInput__m_add_3__pOOO(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_layerInterface: Integer): Integer;
+function BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_layerInterface: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
   l_layerManager: Integer;

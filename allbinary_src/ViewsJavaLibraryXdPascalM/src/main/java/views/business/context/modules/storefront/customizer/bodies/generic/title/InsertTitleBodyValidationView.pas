@@ -45,7 +45,7 @@ begin
     Result := 0;
     Exit;
   end;
-  InsertTitleBodyValidationView__uset_titleBody(this, TitleBodyValidation__new_1(l_requestHashMap));
+  InsertTitleBodyValidationView__uset_titleBody(this, TitleBodyValidation__new_b_1(l_requestHashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -77,6 +77,7 @@ end;
 function InsertTitleBodyValidationView__m_isValid_0(this: Integer): Integer;
 var
   l_isValid: Integer;
+  jreturn_N73096: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -103,7 +104,12 @@ begin
         Break;
       end;
     end;
-    Result := l_isValid;
+    jreturn_N73096 := l_isValid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73096;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -132,6 +138,7 @@ end;
 function InsertTitleBodyValidationView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N73403: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -147,7 +154,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N73403 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73403;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -179,7 +191,7 @@ begin
   Result := 0;
   Exit;
 end;
-function InsertTitleBodyValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function InsertTitleBodyValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -190,12 +202,18 @@ begin
 end;
 function InsertTitleBodyValidationView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N73704: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jm_generate_2__hUO(StoreCustomizerComponentUtil__s_getInstance_0(), InsertTitleBodyValidationView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this));
+    jreturn_N73704 := jm_generate_2__hUO(StoreCustomizerComponentUtil__s_getInstance_0(), InsertTitleBodyValidationView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73704;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

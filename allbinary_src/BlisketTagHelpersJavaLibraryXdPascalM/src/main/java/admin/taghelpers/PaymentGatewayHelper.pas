@@ -106,6 +106,7 @@ function PaymentGatewayHelper__m_insert_0(this: Integer): Integer;
 var
   l_paymentGatewayInterface: Integer;
   l_success: Integer;
+  jreturn_N72778: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -122,7 +123,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface);
+    jm_add_1__hO__xPaymentGatewayInterface(PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -136,7 +137,12 @@ begin
         Break;
       end;
     end;
-    Result := jr_concat(l_success, jr_str(jls_c5a0e9b5c299ec39));
+    jreturn_N72778 := jr_concat(l_success, jr_str(jls_c5a0e9b5c299ec39));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72778;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -168,6 +174,7 @@ var
   l_paymentGatewayInterface: Integer;
   l_stringBuffer: Integer;
   l_success: Integer;
+  jreturn_N73649: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -217,7 +224,7 @@ begin
         Break;
       end;
     end;
-    jm_update_1__hO(PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface);
+    jm_update_1__hO__xPaymentGatewayInterface(PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -231,7 +238,12 @@ begin
         Break;
       end;
     end;
-    Result := jr_concat(l_success, jr_str(jls_c5a0e9b5c299ec39));
+    jreturn_N73649 := jr_concat(l_success, jr_str(jls_c5a0e9b5c299ec39));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73649;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -265,6 +277,7 @@ var
   l_gatewayName: Integer;
   l_stringBuffer: Integer;
   l_success: Integer;
+  jreturn_N74511: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -291,7 +304,7 @@ begin
     begin
       Break;
     end;
-    jm_remove_2__hSU(PaymentGatewayEntityFactory__s_getInstance_0(), l_storeName, jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), l_gatewayName));
+    jm_remove_2__hSU__xString_BasicPaymentType(PaymentGatewayEntityFactory__s_getInstance_0(), l_storeName, jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), l_gatewayName));
     if (jexc <> 0) then
     begin
       Break;
@@ -334,7 +347,12 @@ begin
         Break;
       end;
     end;
-    Result := jr_concat(l_success, jr_str(jls_c5a0e9b5c299ec39));
+    jreturn_N74511 := jr_concat(l_success, jr_str(jls_c5a0e9b5c299ec39));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74511;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -364,6 +382,7 @@ end;
 function PaymentGatewayHelper__m_drop_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N74978: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -383,7 +402,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N74978 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74978;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -413,6 +437,7 @@ end;
 function PaymentGatewayHelper__m_create_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N75396: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -432,7 +457,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N75396 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75396;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -463,6 +493,7 @@ function PaymentGatewayHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N75874: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -483,7 +514,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N75874 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75874;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -514,6 +550,7 @@ function PaymentGatewayHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N76341: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -521,7 +558,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_6f3446d8579a0665);
-    l_result := jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), PaymentGatewayEntityFactory__s_getInstance_0());
+    l_result := jm_backupTable_1__hU__xPaymentGatewayEntity(AbSqlTableUtil__s_getInstance_0(), PaymentGatewayEntityFactory__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Break;
@@ -534,7 +571,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N76341 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76341;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

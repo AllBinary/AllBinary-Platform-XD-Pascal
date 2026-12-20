@@ -51,7 +51,7 @@ begin
   end;
   Result := this;
 end;
-function TerrainEventListener__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function TerrainEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -65,7 +65,7 @@ begin
   end;
   Result := 0;
 end;
-function TerrainEventListener__m_onTerrainEvent_1__pO(this: Integer; p_terrainEvent: Integer): Integer;
+function TerrainEventListener__m_onTerrainEvent_1__pO__xTerrainEvent(this: Integer; p_terrainEvent: Integer): Integer;
 var
   l_terrainEvent: Integer;
 begin

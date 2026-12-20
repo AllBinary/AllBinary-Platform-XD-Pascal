@@ -126,7 +126,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jr_aset(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), 1, jm_createImageForRotation_1__hO(ImageCopyUtil__s_getInstance_0(), l_image));
+  jr_aset(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), 1, jm_createImageForRotation_1__hO__xImage(ImageCopyUtil__s_getInstance_0(), l_image));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -149,7 +149,7 @@ begin
   end;
   Result := this;
 end;
-function AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
   l_changed: Integer;
@@ -161,7 +161,7 @@ begin
   begin
     l_changed := 1;
   end;
-  ImageBaseRotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+  ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -184,7 +184,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
   l_changed: Integer;
@@ -196,7 +196,7 @@ begin
   begin
     l_changed := 1;
   end;
-  ImageBaseRotationAnimation__m_changeBasicColor_1__hO(this, l_basicColor);
+  ImageBaseRotationAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -415,7 +415,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -438,9 +438,9 @@ var
   l_disposalUtil: Integer;
   l_size2: Integer;
   l_index: Integer;
-  jfirst_N77868: Boolean;
+  jfirst_N77903: Boolean;
   l_size: Integer;
-  jfirst_N78037: Boolean;
+  jfirst_N78072: Boolean;
 begin
   Result := 0;
   ImageBaseRotationAnimation__m_close_0(this);
@@ -457,14 +457,14 @@ begin
   end;
   l_size2 := jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this));
   l_index := 0;
-  jfirst_N77868 := True;
+  jfirst_N77903 := True;
   while True do
   begin
-    if (not jfirst_N77868) then
+    if (not jfirst_N77903) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77868 := False;
+    jfirst_N77903 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;
@@ -482,14 +482,14 @@ begin
   end;
   l_size := jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this));
   l_index := 0;
-  jfirst_N78037 := True;
+  jfirst_N78072 := True;
   while True do
   begin
-    if (not jfirst_N78037) then
+    if (not jfirst_N78072) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N78037 := False;
+    jfirst_N78072 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -524,9 +524,9 @@ var
   l_disposalUtil: Integer;
   l_size2: Integer;
   l_index: Integer;
-  jfirst_N78386: Boolean;
+  jfirst_N78421: Boolean;
   l_size: Integer;
-  jfirst_N78555: Boolean;
+  jfirst_N78590: Boolean;
 begin
   Result := 0;
   ImageBaseRotationAnimation__m_finalize_0(this);
@@ -543,14 +543,14 @@ begin
   end;
   l_size2 := jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this));
   l_index := 0;
-  jfirst_N78386 := True;
+  jfirst_N78421 := True;
   while True do
   begin
-    if (not jfirst_N78386) then
+    if (not jfirst_N78421) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N78386 := False;
+    jfirst_N78421 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;
@@ -568,14 +568,14 @@ begin
   end;
   l_size := jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this));
   l_index := 0;
-  jfirst_N78555 := True;
+  jfirst_N78590 := True;
   while True do
   begin
-    if (not jfirst_N78555) then
+    if (not jfirst_N78590) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N78555 := False;
+    jfirst_N78590 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

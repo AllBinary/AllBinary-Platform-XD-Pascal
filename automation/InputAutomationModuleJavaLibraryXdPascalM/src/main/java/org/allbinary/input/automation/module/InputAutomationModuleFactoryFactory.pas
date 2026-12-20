@@ -76,7 +76,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(this, l_inputAutomationModuleConfiguration);
+    jm_add_1__hO__xInputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration);
     if (jexc <> 0) then
     begin
       Break;
@@ -93,7 +93,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jls_79ad8cca3dd11f39), jr_strOfLong(jm_size_0(InputAutomationModuleFactoryFactory__uget_hashMap(this)))), jr_str(jls_6666cd76f9695646)), jr_strOf(jm_getSize_0(jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))))), jr_str(jls_df93056e61cdeba8)), this, jr_str(jls_7ce8f415cbdbd467));
+  jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jls_79ad8cca3dd11f39), jr_strOfLong(jm_size_0(InputAutomationModuleFactoryFactory__uget_hashMap(this)))), jr_str(jls_6666cd76f9695646)), jr_strOfLong(jm_getSize_0(jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))))), jr_str(jls_df93056e61cdeba8)), this, jr_str(jls_7ce8f415cbdbd467));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -116,7 +116,7 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationModuleFactoryFactory__m_add_1__pO(this: Integer; p_inputAutomationModuleConfiguration: Integer): Integer;
+function InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfiguration(this: Integer; p_inputAutomationModuleConfiguration: Integer): Integer;
 var
   l_inputAutomationModuleConfiguration: Integer;
   l_inputAutomationModuleInterface: Integer;
@@ -131,7 +131,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSO(InputAutomationModuleFactoryFactory__uget_hashMap(this), jm_getName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleInterface);
+  jm_put_2__hSO__xString_InputAutomationModuleFactoryInterface(InputAutomationModuleFactoryFactory__uget_hashMap(this), jm_getName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -149,7 +149,7 @@ begin
     Result := 0;
     Exit;
   end;
-  if (JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet) = 0) then
+  if (JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet(l_helpSet) = 0) then
   begin
     l_helpSetEvent := HelpSetEvent__new_3(this, l_helpSet, HelpSetEvent__sget_HELPSET_ADDED());
     if (jexc <> 0) then
@@ -157,7 +157,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_helpSetAdded_1__hO(InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface(this), l_helpSetEvent);
+    jm_helpSetAdded_1__hO__xHelpSetEvent(InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface(this), l_helpSetEvent);
     if (jexc <> 0) then
     begin
       Result := 0;

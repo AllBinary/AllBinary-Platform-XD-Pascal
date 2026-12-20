@@ -73,7 +73,7 @@ begin
   Result := CloudStreamUtil__sget_instance();
   Exit;
 end;
-function CloudStreamUtil__m_getFile_1__pO(this: Integer; p_file: Integer): Integer;
+function CloudStreamUtil__m_getFile_1__pO__xAbFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
   l_inputStream: Integer;
@@ -81,7 +81,7 @@ var
 begin
   Result := 0;
   l_file := p_file;
-  l_inputStream := AbFileInputStream__s_createFromAbFile_1__hO(l_file);
+  l_inputStream := AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -108,7 +108,7 @@ begin
   Result := l_inputStream;
   Exit;
 end;
-function CloudStreamUtil__m_getFileAnyWhere_1__pO(this: Integer; p_file: Integer): Integer;
+function CloudStreamUtil__m_getFileAnyWhere_1__pO__xAbFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
   l_inputStream: Integer;
@@ -142,7 +142,7 @@ begin
   end
   else
   begin
-    l_inputStream := AbFileInputStream__s_createFromAbFile_1__hO(l_file);
+    l_inputStream := AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -170,7 +170,7 @@ begin
   Result := l_inputStream;
   Exit;
 end;
-function CloudStreamUtil__m_getFileLocal_1__pO(this: Integer; p_file: Integer): Integer;
+function CloudStreamUtil__m_getFileLocal_1__pO__xAbFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
   l_inputStream: Integer;

@@ -46,7 +46,7 @@ begin
     Exit;
   end;
   TestRemoteLogUtil__initFields(this);
-  jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(this)), TestRemoteLogUtil__sget_PATH());
+  jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(Object__m_getClass_0(this)), TestRemoteLogUtil__sget_PATH());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -64,7 +64,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jls_0cbc6611f5540bd0), jr_str(jls_3b5abaddc0344111), Exception__new_1(jr_str(jls_354bd603234dc3fb)));
+  jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jls_0cbc6611f5540bd0), jr_str(jls_3b5abaddc0344111), Exception__new_1(jr_str(jls_354bd603234dc3fb)));
   if (jexc <> 0) then
   begin
     Result := 0;

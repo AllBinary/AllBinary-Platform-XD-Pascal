@@ -52,7 +52,7 @@ begin
   end;
   Result := this;
 end;
-function HelperFactory__s_getInstance_5__pOSSOO(p_abeClientInformation: Integer; p_factoryName: Integer; p_className: Integer; p_hashMap: Integer; p_httpServletRequest: Integer): Integer;
+function HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_String_String_HashMap_HttpServletRequest(p_abeClientInformation: Integer; p_factoryName: Integer; p_className: Integer; p_hashMap: Integer; p_httpServletRequest: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_factoryName: Integer;
@@ -64,6 +64,7 @@ var
   l_classes: Integer;
   l_abeFactory: Integer;
   l_anyType: Integer;
+  jreturn_N70505: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -97,12 +98,12 @@ begin
     begin
       Break;
     end;
-    jr_aset(l_classes, 0, jr_classNameOf(l_hashMap));
+    jr_aset(l_classes, 0, Object__m_getClass_0(l_hashMap));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jr_aset(l_classes, 1, jm_getClass_2__hOS(l_abeFactory, l_abeClientInformation, jr_str(jls_27f057dc05893489)));
+    jr_aset(l_classes, 1, jm_getClass_2__hOS__xAbeClientInformationInterface_String(l_abeFactory, l_abeClientInformation, jr_str(jls_27f057dc05893489)));
     if (jexc <> 0) then
     begin
       Break;
@@ -117,12 +118,17 @@ begin
     begin
       Break;
     end;
-    l_anyType := jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params);
+    l_anyType := jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_anyType;
+    jreturn_N70505 := l_anyType;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70505;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -175,7 +181,7 @@ begin
   end;
   Result := 0;
 end;
-function HelperFactory__s_getInstance_5__pOSSOO(p_abeClientInformation: Integer; p_factoryName: Integer; p_className: Integer; p_hashMap: Integer; p_pageContext: Integer): Integer;
+function HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_String_String_HashMap_PageContext(p_abeClientInformation: Integer; p_factoryName: Integer; p_className: Integer; p_hashMap: Integer; p_pageContext: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_factoryName: Integer;
@@ -187,6 +193,7 @@ var
   l_classes: Integer;
   l_abeFactory: Integer;
   l_anyType: Integer;
+  jreturn_N71606: Integer;
   l_e: Integer;
   l_error: Integer;
   l_commonStrings: Integer;
@@ -221,12 +228,12 @@ begin
     begin
       Break;
     end;
-    jr_aset(l_classes, 0, jr_classNameOf(l_hashMap));
+    jr_aset(l_classes, 0, Object__m_getClass_0(l_hashMap));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jr_aset(l_classes, 1, jm_getClass_2__hOS(l_abeFactory, l_abeClientInformation, jr_str(jls_cb86803df62d7033)));
+    jr_aset(l_classes, 1, jm_getClass_2__hOS__xAbeClientInformationInterface_String(l_abeFactory, l_abeClientInformation, jr_str(jls_cb86803df62d7033)));
     if (jexc <> 0) then
     begin
       Break;
@@ -241,12 +248,17 @@ begin
     begin
       Break;
     end;
-    l_anyType := jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params);
+    l_anyType := jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_anyType;
+    jreturn_N71606 := l_anyType;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71606;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -317,6 +329,7 @@ var
   l_classes: Integer;
   l_abeFactory: Integer;
   l_anyType: Integer;
+  jreturn_N72820: Integer;
   l_e: Integer;
   l_error: Integer;
   l_commonStrings: Integer;
@@ -352,17 +365,17 @@ begin
     begin
       Break;
     end;
-    jr_aset(l_classes, 0, jr_classNameOf(l_hashMap));
+    jr_aset(l_classes, 0, Object__m_getClass_0(l_hashMap));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jr_aset(l_classes, 1, jr_classNameOf(l_specialhashMap));
+    jr_aset(l_classes, 1, Object__m_getClass_0(l_specialhashMap));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jr_aset(l_classes, 2, jm_getClass_2__hOS(l_abeFactory, l_abeClientInformation, jr_str(jls_cb86803df62d7033)));
+    jr_aset(l_classes, 2, jm_getClass_2__hOS__xAbeClientInformationInterface_String(l_abeFactory, l_abeClientInformation, jr_str(jls_cb86803df62d7033)));
     if (jexc <> 0) then
     begin
       Break;
@@ -382,12 +395,17 @@ begin
     begin
       Break;
     end;
-    l_anyType := jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params);
+    l_anyType := jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_anyType;
+    jreturn_N72820 := l_anyType;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72820;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -452,6 +470,7 @@ var
   l_className: Integer;
   l_logUtil: Integer;
   l_anyType: Integer;
+  jreturn_N73609: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -468,12 +487,17 @@ begin
   end;
   while True do
   begin
-    l_anyType := jm_getInstance_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className);
+    l_anyType := jm_getInstance_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_anyType;
+    jreturn_N73609 := l_anyType;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73609;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

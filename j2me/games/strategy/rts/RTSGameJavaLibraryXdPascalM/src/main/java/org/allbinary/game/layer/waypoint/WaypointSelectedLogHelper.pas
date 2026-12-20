@@ -85,7 +85,7 @@ begin
   Result := WaypointSelectedLogHelper__sget_instanceC();
   Exit;
 end;
-function WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_advancedRTSGameLayer: Integer): Integer;
+function WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_advancedRTSGameLayer: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_advancedRTSGameLayer: Integer;
@@ -141,7 +141,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_advancedRTSGameLayer: Integer): Integer;
+function WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_advancedRTSGameLayer: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_advancedRTSGameLayer: Integer;
@@ -197,7 +197,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_advancedRTSGameLayer: Integer; p_list: Integer): Integer;
+function WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_advancedRTSGameLayer: Integer; p_list: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_advancedRTSGameLayer: Integer;
@@ -240,7 +240,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_index: Integer; p_rtsLayer: Integer; p_waypointName: Integer): Integer;
+function WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_index: Integer; p_rtsLayer: Integer; p_waypointName: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_index: Integer;
@@ -303,7 +303,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_index: Integer; p_rtsLayer: Integer; p_waypointName: Integer; p_list: Integer): Integer;
+function WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_index: Integer; p_rtsLayer: Integer; p_waypointName: Integer; p_list: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_index: Integer;
@@ -374,7 +374,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_pathsList: Integer): Integer;
+function WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_pathsList: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_pathsList: Integer;
@@ -440,7 +440,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
+function WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
 begin
@@ -454,7 +454,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointSelectedLogHelper__m_needToMove_2__pOO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_unitWaypointBehavior: Integer): Integer;
+function WaypointSelectedLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_unitWaypointBehavior: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_unitWaypointBehavior: Integer;
@@ -470,7 +470,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
+function WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
 begin
@@ -484,7 +484,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_existingCurrentPathGeographicMapCellPosition: Integer; p_currentPathGeographicMapCellPosition: Integer): Integer;
+function WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_existingCurrentPathGeographicMapCellPosition: Integer; p_currentPathGeographicMapCellPosition: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_existingCurrentPathGeographicMapCellPosition: Integer;
@@ -505,7 +505,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_existingNextUnvisitedPathGeographicMapCellPosition: Integer; p_nextUnvisitedPathGeographicMapCellPosition: Integer): Integer;
+function WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_existingNextUnvisitedPathGeographicMapCellPosition: Integer; p_nextUnvisitedPathGeographicMapCellPosition: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_existingNextUnvisitedPathGeographicMapCellPosition: Integer;

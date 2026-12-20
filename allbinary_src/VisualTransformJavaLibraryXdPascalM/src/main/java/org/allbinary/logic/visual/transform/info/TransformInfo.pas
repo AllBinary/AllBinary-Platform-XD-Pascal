@@ -180,7 +180,7 @@ begin
   end;
   Result := this;
 end;
-function TransformInfo__m_override_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function TransformInfo__m_override_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
   l_transformInfoData: Integer;
@@ -335,7 +335,7 @@ begin
         Exit;
       end;
     end;
-    l_fileDataString := jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aObject));
+    l_fileDataString := jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aObject));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -346,7 +346,7 @@ begin
       TransformInfo__uset_anyType(this, l_fileDataString);
     end;
   end;
-  if (jm_isEmpty_1__hO(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData))) = 0) then
+  if (jm_isEmpty_1__hO__xString(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData))) = 0) then
   begin
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
@@ -357,7 +357,7 @@ begin
         Exit;
       end;
     end;
-    jm_setObjectConfig_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData)));
+    jm_setObjectConfig_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -398,7 +398,7 @@ begin
   begin
     if (jm_getObjectConfigInterface_0(this) = 0) then
     begin
-      jm_setObjectConfigInterface_1__hO(this, TransformInfoObjectConfig__new_1(this));
+      jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfig(this, TransformInfoObjectConfig__new_1(this));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -439,7 +439,7 @@ begin
         Exit;
       end;
     end;
-    l_fileDataString := jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aTemplate));
+    l_fileDataString := jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aTemplate));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -477,7 +477,7 @@ begin
         Exit;
       end;
     end;
-    l_fileDataString := jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aData));
+    l_fileDataString := jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aData));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -574,7 +574,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getObjectFile_0(this)));
+    jm_append_1__hO(l_stringBuffer, jm_getObjectFile_0(this));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -645,7 +645,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getObjectConfigFile_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getObjectConfigFile_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -693,7 +693,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getObjectFile_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getObjectFile_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -738,7 +738,7 @@ begin
   Result := TransformInfo__uget_storeName(this);
   Exit;
 end;
-function TransformInfo__m_setObject_1__pO(this: Integer; p_anyType: Integer): Integer;
+function TransformInfo__m_setObject_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -790,7 +790,7 @@ begin
   Result := 0;
   l_value := p_value;
   TransformInfo__uset_objectConfigFileName(this, l_value);
-  jm_setObjectConfigInterface_1__hU(this, jm_getInstance_3__hOOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfo__uget_abeClientInformation(this), this, jm_getObjectConfigFilePath_0(this)));
+  jm_setObjectConfigInterface_1__hU__xTransformInfoObjectConfigInterface(this, jm_getInstance_3__hOOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfo__uget_abeClientInformation(this), this, jm_getObjectConfigFilePath_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -811,7 +811,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setObjectConfigInterface_1__hU(this, jm_getInstance_3__hOOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfo__uget_abeClientInformation(this), this, l_document));
+  jm_setObjectConfigInterface_1__hU__xTransformInfoObjectConfigInterface(this, jm_getInstance_3__hOOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfo__uget_abeClientInformation(this), this, l_document));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -961,7 +961,7 @@ begin
     begin
       if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
       begin
-        jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str(jls_2c0371b7c4dfa672), XmlDocumentHelper__s_toString_1__hU(DomDocumentHelper__s_create_1__hS(TransformInfo__uget_data(this)))), this, jr_str(jls_d1f9cbce4edc427c));
+        jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str(jls_2c0371b7c4dfa672), XmlDocumentHelper__s_toString_1__hU__xDocument(DomDocumentHelper__s_create_1__hS(TransformInfo__uget_data(this)))), this, jr_str(jls_d1f9cbce4edc427c));
         if (jexc <> 0) then
         begin
           Break;
@@ -1143,7 +1143,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData), Encoder__s_encode_1__hU(jm_getBytes_0(jm_toString_0(jm_getObjectConfigInterface_0(this)))));
+  jm_put_2__hSS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData), Encoder__s_encode_1__hU__xbyteA(jm_getBytes_0(jm_toString_0(jm_getObjectConfigInterface_0(this)))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1167,7 +1167,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSS(l_hashMap, jgetf_DATA(l_transformInfoData), Encoder__s_encode_1__hU(jm_getBytes_0(TransformInfo__uget_data(this))));
+  jm_put_2__hSS(l_hashMap, jgetf_DATA(l_transformInfoData), Encoder__s_encode_1__hU__xbyteA(jm_getBytes_0(TransformInfo__uget_data(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1237,7 +1237,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hS(l_vector, Encoder__s_encode_1__hU(jm_getBytes_0(jm_toString_0(jm_getObjectConfigInterface_0(this)))));
+  jm_add_1__hS(l_vector, Encoder__s_encode_1__hU__xbyteA(jm_getBytes_0(jm_toString_0(jm_getObjectConfigInterface_0(this)))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1261,7 +1261,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hS(l_vector, Encoder__s_encode_1__hU(jm_getBytes_0(TransformInfo__uget_data(this))));
+  jm_add_1__hS(l_vector, Encoder__s_encode_1__hU__xbyteA(jm_getBytes_0(TransformInfo__uget_data(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1318,7 +1318,7 @@ begin
   Result := TransformInfo__uget_objectConfigInterface(this);
   Exit;
 end;
-function TransformInfo__m_setObjectConfigInterface_1__pO(this: Integer; p_objectConfigInterface: Integer): Integer;
+function TransformInfo__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface(this: Integer; p_objectConfigInterface: Integer): Integer;
 var
   l_objectConfigInterface: Integer;
 begin

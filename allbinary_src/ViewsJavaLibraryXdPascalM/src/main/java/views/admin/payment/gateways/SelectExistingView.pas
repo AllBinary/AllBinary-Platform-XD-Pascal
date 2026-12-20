@@ -59,6 +59,7 @@ function SelectExistingView__m_view_0(this: Integer): Integer;
 var
   l_paymentGatewayEntityInterface: Integer;
   l_existingGateways: Integer;
+  jreturn_N71200: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -74,7 +75,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_view_0(PaymentGatewaysView__new_2(jm_getTransformInfoInterface_0(this), l_existingGateways));
+    jreturn_N71200 := jm_view_0(PaymentGatewaysView__new_2(jm_getTransformInfoInterface_0(this), l_existingGateways));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71200;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

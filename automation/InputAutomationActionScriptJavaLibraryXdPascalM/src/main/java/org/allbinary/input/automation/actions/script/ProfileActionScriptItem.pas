@@ -303,7 +303,7 @@ var
   l_jMenuItemDelete: Integer;
 begin
   Result := 0;
-  jm_setJPopupMenu_1__hO(this, JPopupMenu__new_0());
+  jm_setJPopupMenu_1__hO__xJPopupMenu(this, JPopupMenu__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -333,13 +333,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(jm_getJPopupMenu_0(this), l_jMenuItemEdit);
+  jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this), l_jMenuItemEdit);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(jm_getJPopupMenu_0(this), l_jMenuItemDelete);
+  jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this), l_jMenuItemDelete);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -347,7 +347,7 @@ begin
   end;
   Result := 0;
 end;
-function ProfileActionScriptItem__m_process_1__pO(this: Integer; p_frame: Integer): Integer;
+function ProfileActionScriptItem__m_process_1__pO__xLong(this: Integer; p_frame: Integer): Integer;
 var
   l_frame: Integer;
 begin
@@ -378,7 +378,7 @@ begin
   end;
   Result := 0;
 end;
-function ProfileActionScriptItem__m_actionPerformed_1__pO(this: Integer; p_actionEvent: Integer): Integer;
+function ProfileActionScriptItem__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_actionEvent: Integer): Integer;
 var
   l_actionEvent: Integer;
 begin
@@ -395,7 +395,7 @@ begin
   end;
   Result := 0;
 end;
-function ProfileActionScriptItem__m_setJPopupMenu_1__pO(this: Integer; p_jPopupMenu: Integer): Integer;
+function ProfileActionScriptItem__m_setJPopupMenu_1__pO__xJPopupMenu(this: Integer; p_jPopupMenu: Integer): Integer;
 var
   l_jPopupMenu: Integer;
 begin

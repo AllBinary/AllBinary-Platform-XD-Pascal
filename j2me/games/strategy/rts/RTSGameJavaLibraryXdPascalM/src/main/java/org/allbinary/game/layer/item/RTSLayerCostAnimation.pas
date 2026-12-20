@@ -95,7 +95,7 @@ begin
   end;
   Result := this;
 end;
-function RTSLayerCostAnimation__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -128,7 +128,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayerCostAnimation__m_onEvent_1__pO(this: Integer; p_event: Integer): Integer;
+function RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_event: Integer): Integer;
 var
   l_event: Integer;
 begin
@@ -142,7 +142,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayerCostAnimation__m_onTechEvent_1__pO(this: Integer; p_event: Integer): Integer;
+function RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject(this: Integer; p_event: Integer): Integer;
 var
   l_event: Integer;
   l_e: Integer;
@@ -201,7 +201,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayerCostAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;

@@ -135,7 +135,7 @@ begin
   Result := LicenseInitInfo__uget_serverVector(this);
   Exit;
 end;
-function LicenseInitInfo__m_setServerList_1__pO(this: Integer; p_servers: Integer): Integer;
+function LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList(this: Integer; p_servers: Integer): Integer;
 var
   l_servers: Integer;
 begin

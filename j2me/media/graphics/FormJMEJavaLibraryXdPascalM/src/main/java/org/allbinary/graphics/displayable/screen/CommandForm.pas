@@ -207,7 +207,7 @@ function CommandForm__m_removeAllCommands_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N76852: Boolean;
+  jfirst_N79336: Boolean;
 begin
   Result := 0;
   l_size := jm_size_0(CommandForm__uget_commandStack(this));
@@ -217,14 +217,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N76852 := True;
+  jfirst_N79336 := True;
   while True do
   begin
-    if (not jfirst_N76852) then
+    if (not jfirst_N79336) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76852 := False;
+    jfirst_N79336 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

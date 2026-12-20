@@ -57,7 +57,7 @@ begin
       Exit;
     end;
   end;
-  jm_override_1__hO(this, l_propertiesHashMap);
+  jm_override_1__hO__xHashMap(this, l_propertiesHashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -112,13 +112,13 @@ begin
       Exit;
     end;
   end;
-  jm_set_1__hU(this, jm_toHashMap_0(RequestParams__new_1(l_request)));
+  jm_set_1__hU__xHashMap(this, jm_toHashMap_0(RequestParams__new_1(l_request)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_override_1__hO(this, l_propertiesHashMap);
+  jm_override_1__hO__xHashMap(this, l_propertiesHashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -173,7 +173,7 @@ begin
       Exit;
     end;
   end;
-  jm_set_1__hO(this, l_databaseHashMap);
+  jm_set_1__hO__xHashMap(this, l_databaseHashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -226,7 +226,7 @@ begin
       Exit;
     end;
   end;
-  jm_set_1__hO(this, l_propertiesHashMap);
+  jm_set_1__hO__xHashMap(this, l_propertiesHashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -285,7 +285,7 @@ begin
   end;
   Result := this;
 end;
-function TransformInfoHttp__m_set_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function TransformInfoHttp__m_set_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
   l_transformInfoData: Integer;
@@ -309,25 +309,25 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setName_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_NAME(l_transformInfoData)));
+  jm_setName_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_NAME(l_transformInfoData)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setStoreName_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())));
+  jm_setStoreName_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setObjectFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTFILENAME(l_transformInfoData)));
+  jm_setObjectFile_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTFILENAME(l_transformInfoData)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setObject_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_OBJECT(l_transformInfoData)));
+  jm_setObject_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_OBJECT(l_transformInfoData)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -363,34 +363,34 @@ begin
       Exit;
     end;
   end;
-  if (jm_isEmpty_1__hO(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData))) = 0) then
+  if (jm_isEmpty_1__hO__xString(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData))) = 0) then
   begin
-    jm_setObjectConfigFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData)));
+    jm_setObjectConfigFile_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData)));
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
   end;
-  jm_setTemplateFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_TEMPLATEFILENAME(l_transformInfoData)));
+  jm_setTemplateFile_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_TEMPLATEFILENAME(l_transformInfoData)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTemplate_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_TEMPLATE(l_transformInfoData)));
+  jm_setTemplate_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_TEMPLATE(l_transformInfoData)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setDataFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_DATAFILENAME(l_transformInfoData)));
+  jm_setDataFile_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_DATAFILENAME(l_transformInfoData)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setData_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_DATA(l_transformInfoData)));
+  jm_setData_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_DATA(l_transformInfoData)));
   if (jexc <> 0) then
   begin
     Result := 0;

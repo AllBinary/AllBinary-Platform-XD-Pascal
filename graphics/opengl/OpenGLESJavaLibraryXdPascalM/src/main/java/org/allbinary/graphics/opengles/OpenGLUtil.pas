@@ -139,7 +139,7 @@ begin
   Result := OpenGLUtil__sget_instance();
   Exit;
 end;
-function OpenGLUtil__m_onSurfaceCreated_1__pO(this: Integer; p_gl: Integer): Integer;
+function OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
   l_e: Integer;
@@ -177,7 +177,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLUtil__m_onSurfaceCreated_2__pOO(this: Integer; p_gl: Integer; p_loadTextures: Integer): Integer;
+function OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures(this: Integer; p_gl: Integer; p_loadTextures: Integer): Integer;
 var
   l_gl: Integer;
   l_loadTextures: Integer;
@@ -218,7 +218,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLUtil__m_onSurfaceChanged_2__pOO(this: Integer; p_gl: Integer; p_graphics: Integer): Integer;
+function OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics(this: Integer; p_gl: Integer; p_graphics: Integer): Integer;
 var
   l_gl: Integer;
   l_graphics: Integer;
@@ -275,7 +275,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLUtil__m_addImage_1__pO(this: Integer; p_image: Integer): Integer;
+function OpenGLUtil__m_addImage_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
   l_encapsulateImage: Integer;
@@ -313,7 +313,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLUtil__m_addRunnable_1__pO(this: Integer; p_runnable: Integer): Integer;
+function OpenGLUtil__m_addRunnable_1__pO__xRunnable(this: Integer; p_runnable: Integer): Integer;
 var
   l_runnable: Integer;
 begin
@@ -341,7 +341,7 @@ var
   l_runnable: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N88818: Boolean;
+  jfirst_N88954: Boolean;
 begin
   Result := 0;
   l_runnable := 0;
@@ -352,14 +352,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N88818 := True;
+  jfirst_N88954 := True;
   while True do
   begin
-    if (not jfirst_N88818) then
+    if (not jfirst_N88954) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N88818 := False;
+    jfirst_N88954 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -388,13 +388,13 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLUtil__m_set_1__pO(this: Integer; p_gl: Integer): Integer;
+function OpenGLUtil__m_set_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
   l_size: Integer;
   l_image: Integer;
   l_index2: Integer;
-  jfirst_N89117: Boolean;
+  jfirst_N89253: Boolean;
 begin
   Result := 0;
   l_gl := p_gl;
@@ -406,14 +406,14 @@ begin
   end;
   l_image := 0;
   l_index2 := 0;
-  jfirst_N89117 := True;
+  jfirst_N89253 := True;
   while True do
   begin
-    if (not jfirst_N89117) then
+    if (not jfirst_N89253) then
     begin
       l_index2 := (l_index2 + 1);
     end;
-    jfirst_N89117 := False;
+    jfirst_N89253 := False;
     if (not (l_index2 < l_size)) then
     begin
       Break;

@@ -76,7 +76,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(this: Integer; p_gameKeyEvent: Integer): Integer;
+function GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent(this: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_gameKeyEvent: Integer;
 begin
@@ -91,7 +91,7 @@ begin
   Result := GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this);
   Exit;
 end;
-function GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO(this: Integer; p_gameKey: Integer): Integer;
+function GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey(this: Integer; p_gameKey: Integer): Integer;
 var
   l_gameKey: Integer;
 begin

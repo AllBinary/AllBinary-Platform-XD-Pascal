@@ -54,7 +54,7 @@ begin
   NoLicense__clinit();
   l_classLoader := p_classLoader;
   l_pathString := p_pathString;
-  Globals__s_init_2__hOS(l_classLoader, l_pathString);
+  Globals__s_init_2__hOS__xClassLoader_String(l_classLoader, l_pathString);
   if (jexc <> 0) then
   begin
     Result := 0;

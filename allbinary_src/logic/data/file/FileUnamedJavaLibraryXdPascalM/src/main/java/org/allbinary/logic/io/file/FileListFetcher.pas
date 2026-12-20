@@ -77,18 +77,24 @@ function FileListFetcher__m_getFiles_1__pS(this: Integer; p_path: Integer): Inte
 var
   l_path: Integer;
   l_files: Integer;
+  jreturn_N69188: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_path := p_path;
   while True do
   begin
-    l_files := jm_search_1__hU(FileListFetcher__uget_subDirectory(this), AbFile__s_createAbFile_1__hS(l_path));
+    l_files := jm_search_1__hU__xAbFile(FileListFetcher__uget_subDirectory(this), AbFile__s_createAbFile_1__hS(l_path));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_files;
+    jreturn_N69188 := l_files;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69188;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -116,16 +122,17 @@ begin
   Result := 0;
   Exit;
 end;
-function FileListFetcher__m_getFiles_2__pSA(this: Integer; p_path: Integer; p_includeExtensions: Integer): Integer;
+function FileListFetcher__m_getFiles_2__pSA__xString_StringA(this: Integer; p_path: Integer; p_includeExtensions: Integer): Integer;
 var
   l_path: Integer;
   l_includeExtensions: Integer;
   l_includeExtensionBasicArrayList: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69323: Boolean;
+  jfirst_N69489: Boolean;
   l_visitorFileFilter: Integer;
   l_files: Integer;
+  jreturn_N69769: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -140,14 +147,14 @@ begin
     end;
     l_size := jr_alen(l_includeExtensions);
     l_index := 0;
-    jfirst_N69323 := True;
+    jfirst_N69489 := True;
     while True do
     begin
-      if (not jfirst_N69323) then
+      if (not jfirst_N69489) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N69323 := False;
+      jfirst_N69489 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -167,12 +174,17 @@ begin
     begin
       Break;
     end;
-    l_files := jm_search_2__hOU(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
+    l_files := jm_search_2__hOU__xVisitorFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_files;
+    jreturn_N69769 := l_files;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69769;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -207,6 +219,7 @@ var
   l_includeExtensionBasicArrayList: Integer;
   l_visitorFileFilter: Integer;
   l_files: Integer;
+  jreturn_N70254: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -229,12 +242,17 @@ begin
     begin
       Break;
     end;
-    l_files := jm_search_2__hOU(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
+    l_files := jm_search_2__hOU__xVisitorFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_files;
+    jreturn_N70254 := l_files;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70254;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -270,6 +288,7 @@ var
   l_includeExtensionBasicArrayList: Integer;
   l_visitorFileFilter: Integer;
   l_files: Integer;
+  jreturn_N70742: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -293,12 +312,17 @@ begin
     begin
       Break;
     end;
-    l_files := jm_search_2__hOU(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
+    l_files := jm_search_2__hOU__xVisitorFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_files;
+    jreturn_N70742 := l_files;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70742;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -326,16 +350,17 @@ begin
   Result := 0;
   Exit;
 end;
-function FileListFetcher__m_getTrackedFiles_2__pSA(this: Integer; p_path: Integer; p_includeExtensions: Integer): Integer;
+function FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA(this: Integer; p_path: Integer; p_includeExtensions: Integer): Integer;
 var
   l_path: Integer;
   l_includeExtensions: Integer;
   l_includeExtensionBasicArrayList: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70932: Boolean;
+  jfirst_N71098: Boolean;
   l_visitorFileFilter: Integer;
   l_files: Integer;
+  jreturn_N71378: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -350,14 +375,14 @@ begin
     end;
     l_size := jr_alen(l_includeExtensions);
     l_index := 0;
-    jfirst_N70932 := True;
+    jfirst_N71098 := True;
     while True do
     begin
-      if (not jfirst_N70932) then
+      if (not jfirst_N71098) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70932 := False;
+      jfirst_N71098 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -377,12 +402,17 @@ begin
     begin
       Break;
     end;
-    l_files := jm_search_2__hOU(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
+    l_files := jm_search_2__hOU__xVisitorFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_files;
+    jreturn_N71378 := l_files;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71378;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -417,6 +447,7 @@ var
   l_includeExtensionBasicArrayList: Integer;
   l_visitorFileFilter: Integer;
   l_files: Integer;
+  jreturn_N71863: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -439,12 +470,17 @@ begin
     begin
       Break;
     end;
-    l_files := jm_search_2__hOU(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
+    l_files := jm_search_2__hOU__xVisitorFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_files;
+    jreturn_N71863 := l_files;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71863;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -477,6 +513,7 @@ var
   l_path: Integer;
   l_visitorFileFilter: Integer;
   l_files: Integer;
+  jreturn_N72255: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -488,12 +525,17 @@ begin
     begin
       Break;
     end;
-    l_files := jm_search_2__hOU(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
+    l_files := jm_search_2__hOU__xVisitorFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_files;
+    jreturn_N72255 := l_files;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72255;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

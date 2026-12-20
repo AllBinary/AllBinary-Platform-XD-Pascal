@@ -94,7 +94,7 @@ begin
   end;
   if (RTSPlayerGameInput__uget_rtsPlayerLayerInterface(this) <> NullRTSLayer__sget_NULL_RTS_LAYER()) then
   begin
-    jm_setSelectedRtsFormInput_1__hU(this, jm_getRTSFormInput_0(RTSPlayerGameInput__uget_rtsPlayerLayerInterface(this)));
+    jm_setSelectedRtsFormInput_1__hU__xRTSFormInput(this, jm_getRTSFormInput_0(RTSPlayerGameInput__uget_rtsPlayerLayerInterface(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -137,7 +137,7 @@ begin
   end;
   Result := this;
 end;
-function RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
 begin
@@ -160,7 +160,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO(this: Integer; p_displayChangeEvent: Integer): Integer;
+function RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: Integer; p_displayChangeEvent: Integer): Integer;
 var
   l_displayChangeEvent: Integer;
   l_e: Integer;
@@ -304,13 +304,13 @@ begin
   end;
   Result := 0;
 end;
-function RTSPlayerGameInput__m_processInput_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
   l_size: Integer;
   l_key: Integer;
   l_index: Integer;
-  jfirst_N97708: Boolean;
+  jfirst_N97840: Boolean;
   l_gameKeyEvent: Integer;
   l_e: Integer;
 begin
@@ -330,14 +330,14 @@ begin
     end;
     l_key := 0;
     l_index := 0;
-    jfirst_N97708 := True;
+    jfirst_N97840 := True;
     while True do
     begin
-      if (not jfirst_N97708) then
+      if (not jfirst_N97840) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N97708 := False;
+      jfirst_N97840 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -413,7 +413,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSPlayerGameInput__m_processMotionInput_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function RTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
 begin
@@ -421,7 +421,7 @@ begin
   l_layerManager := p_layerManager;
   Result := 0;
 end;
-function RTSPlayerGameInput__m_select_1__pO(this: Integer; p_motionGestureEvent: Integer): Integer;
+function RTSPlayerGameInput__m_select_1__pO__xMotionGestureEvent(this: Integer; p_motionGestureEvent: Integer): Integer;
 var
   l_motionGestureEvent: Integer;
   l_point: Integer;
@@ -481,7 +481,7 @@ begin
   end;
   if (l_geographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) then
   begin
-    jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+    jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -536,7 +536,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(this: Integer; p_rtsLayer: Integer; p_geographicMapCellPosition: Integer): Integer;
+function RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition(this: Integer; p_rtsLayer: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_rtsLayer: Integer;
   l_geographicMapCellPosition: Integer;
@@ -552,7 +552,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSPlayerGameInput__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function RTSPlayerGameInput__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_geographicMapCellPosition: Integer;
@@ -563,7 +563,7 @@ var
   l_width: Integer;
   l_height: Integer;
   l_index: Integer;
-  jfirst_N100237: Boolean;
+  jfirst_N100369: Boolean;
   l_rtsLayer: Integer;
   l_point: Integer;
 begin
@@ -610,14 +610,14 @@ begin
   if (jm_size_0(l_list) > 0) then
   begin
     l_index := (jm_size_0(l_list) - 1);
-    jfirst_N100237 := True;
+    jfirst_N100369 := True;
     while True do
     begin
-      if (not jfirst_N100237) then
+      if (not jfirst_N100369) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N100237 := False;
+      jfirst_N100369 := False;
       if (not (l_index >= 0)) then
       begin
         Break;
@@ -695,7 +695,7 @@ begin
   Result := RTSPlayerGameInput__uget_selectedRtsFormInput(this);
   Exit;
 end;
-function RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO(this: Integer; p_selectedRtsFormInput: Integer): Integer;
+function RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput(this: Integer; p_selectedRtsFormInput: Integer): Integer;
 var
   l_selectedRtsFormInput: Integer;
 begin

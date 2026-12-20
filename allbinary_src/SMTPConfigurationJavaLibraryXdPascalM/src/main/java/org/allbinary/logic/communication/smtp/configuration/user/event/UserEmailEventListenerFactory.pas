@@ -70,7 +70,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jr_aset(l_classes, 0, jr_str(jls_da57625b9f374c1b));
+  jr_aset(l_classes, 0, jr_classObject(jcid_UserInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -82,8 +82,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getEventListenerClassPath_0(l_userEmailEventConfigurationInterface), l_classes, l_params);
+  Result := jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getEventListenerClassPath_0(l_userEmailEventConfigurationInterface), l_classes, l_params);
   Exit;
 end;
-// jstr jls_da57625b9f374c1b "UserInterface"
 

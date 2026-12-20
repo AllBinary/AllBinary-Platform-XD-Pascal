@@ -73,7 +73,7 @@ begin
   Result := OrderProcessorUtil__sget_instance();
   Exit;
 end;
-function OrderProcessorUtil__m_process_2__pSO(this: Integer; p_userName: Integer; p_order: Integer): Integer;
+function OrderProcessorUtil__m_process_2__pSO__xString_Order(this: Integer; p_userName: Integer; p_order: Integer): Integer;
 var
   l_userName: Integer;
   l_order: Integer;

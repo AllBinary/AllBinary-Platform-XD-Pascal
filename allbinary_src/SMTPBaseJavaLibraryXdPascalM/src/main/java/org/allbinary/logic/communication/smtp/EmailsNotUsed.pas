@@ -64,15 +64,16 @@ begin
   end;
   Result := this;
 end;
-function EmailsNotUsed__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function EmailsNotUsed__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70765: Boolean;
+  jfirst_N72710: Boolean;
   l_email: Integer;
   l_emailNode: Integer;
+  jreturn_N73079: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -99,14 +100,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N70765 := True;
+    jfirst_N72710 := True;
     while True do
     begin
-      if (not jfirst_N70765) then
+      if (not jfirst_N72710) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70765 := False;
+      jfirst_N72710 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -116,14 +117,14 @@ begin
       begin
         Break;
       end;
-      l_emailNode := jm_toXmlNode_1__hO(l_email, l_document);
+      l_emailNode := jm_toXmlNode_1__hO__xDocument(l_email, l_document);
       if (jexc <> 0) then
       begin
         Break;
       end;
       if (l_emailNode <> 0) then
       begin
-        jm_appendChild_1__hO(l_node, l_emailNode);
+        jm_appendChild_1__hO__xNode(l_node, l_emailNode);
         if (jexc <> 0) then
         begin
           Break;
@@ -142,7 +143,12 @@ begin
         Break;
       end;
     end;
-    Result := l_node;
+    jreturn_N73079 := l_node;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73079;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -159,7 +165,7 @@ begin
       end;
     end;
     l_error := jr_str(jls_de8db8dd677b38e1);
-    Result := BasicErrorNodeUtil__s_get_2__hOS(l_document, l_error);
+    Result := BasicErrorNodeUtil__s_get_2__hOS__xDocument_String(l_document, l_error);
     Exit;
   end;
   if (jexc <> 0) then

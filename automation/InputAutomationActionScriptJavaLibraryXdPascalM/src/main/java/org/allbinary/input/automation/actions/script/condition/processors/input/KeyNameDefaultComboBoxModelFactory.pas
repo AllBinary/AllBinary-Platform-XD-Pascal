@@ -50,7 +50,7 @@ var
   l_defaultComboBoxModel: Integer;
   l_keyArray: Integer;
   l_index: Integer;
-  jfirst_N66702: Boolean;
+  jfirst_N66976: Boolean;
   l_keyAsString: Integer;
 begin
   Result := 0;
@@ -68,14 +68,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N66702 := True;
+  jfirst_N66976 := True;
   while True do
   begin
-    if (not jfirst_N66702) then
+    if (not jfirst_N66976) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66702 := False;
+    jfirst_N66976 := False;
     if (not (l_index < jr_alen(l_keyArray))) then
     begin
       Break;

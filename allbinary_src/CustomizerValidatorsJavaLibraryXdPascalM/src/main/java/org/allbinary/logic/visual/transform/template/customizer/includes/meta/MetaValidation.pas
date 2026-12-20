@@ -110,13 +110,19 @@ end;
 function MetaValidation__m_isValid_0(this: Integer): Integer;
 var
   l_valid: Integer;
+  jreturn_N72888: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
     l_valid := 1;
-    Result := l_valid;
+    jreturn_N72888 := l_valid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72888;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -145,6 +151,7 @@ end;
 function MetaValidation__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N73161: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -155,7 +162,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N73161 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73161;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -187,7 +199,7 @@ begin
   Result := 0;
   Exit;
 end;
-function MetaValidation__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function MetaValidation__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -241,7 +253,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function MetaValidation__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function MetaValidation__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;

@@ -66,7 +66,7 @@ begin
   Result := DecalAnimationInterfaceFactory__sget_instance();
   Exit;
 end;
-function DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO(this: Integer; p_basicGameResources: Integer; p_basicColor: Integer): Integer;
+function DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor(this: Integer; p_basicGameResources: Integer; p_basicColor: Integer): Integer;
 var
   l_basicGameResources: Integer;
   l_basicColor: Integer;

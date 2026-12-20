@@ -48,7 +48,7 @@ begin
   end;
   Result := this;
 end;
-function TopULayerBounds__m_visit_1__pO(this: Integer; p_boundsVisitorInterface: Integer): Integer;
+function TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface(this: Integer; p_boundsVisitorInterface: Integer): Integer;
 var
   l_boundsVisitorInterface: Integer;
 begin

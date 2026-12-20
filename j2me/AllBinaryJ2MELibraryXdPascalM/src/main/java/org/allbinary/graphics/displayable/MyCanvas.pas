@@ -223,7 +223,7 @@ function MyCanvas__m_removeAllCommands_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N87247: Boolean;
+  jfirst_N81370: Boolean;
 begin
   Result := 0;
   l_size := jm_size_0(MyCanvas__uget_commandStack(this));
@@ -233,14 +233,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N87247 := True;
+  jfirst_N81370 := True;
   while True do
   begin
-    if (not jfirst_N87247) then
+    if (not jfirst_N81370) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N87247 := False;
+    jfirst_N81370 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

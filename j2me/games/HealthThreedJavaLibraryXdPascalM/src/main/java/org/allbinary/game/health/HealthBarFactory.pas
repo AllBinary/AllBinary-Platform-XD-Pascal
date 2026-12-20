@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function HealthBarFactory__m_getInstance_4__pOOII(this: Integer; p_layerInterface: Integer; p_healthInterface: Integer; p_location: Integer; p_direction: Integer): Integer;
+function HealthBarFactory__m_getInstance_4__pOOII__xAllBinaryLayer_Health_int_int(this: Integer; p_layerInterface: Integer; p_healthInterface: Integer; p_location: Integer; p_direction: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_healthInterface: Integer;
@@ -72,7 +72,7 @@ begin
       Result := 0;
       Exit;
     end;
-    Result := HealthBar__new_4(l_layerInterface, l_healthInterface, jm_getInstanceByLocation_2__hOI(l_healthBarAnimationInterfaceFactory, l_layerInterface, l_location), l_direction);
+    Result := HealthBar__new_4(l_layerInterface, l_healthInterface, jm_getInstanceByLocation_2__hOI__xAllBinaryLayer_int(l_healthBarAnimationInterfaceFactory, l_layerInterface, l_location), l_direction);
     Exit;
   end
   else

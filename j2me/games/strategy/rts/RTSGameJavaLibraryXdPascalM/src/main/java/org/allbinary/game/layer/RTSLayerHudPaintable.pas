@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function RTSLayerHudPaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -142,12 +142,12 @@ begin
   RTSLayerHudPaintable__uset_myFontProcessor(this, RTSLayerHudPaintable__uget_updateMyFontProcessor(this));
   Result := 0;
 end;
-function RTSLayerHudPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function RTSLayerHudPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77858: Boolean;
+  jfirst_N77881: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -159,14 +159,14 @@ begin
   end;
   l_size := jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this));
   l_index := 0;
-  jfirst_N77858 := True;
+  jfirst_N77881 := True;
   while True do
   begin
-    if (not jfirst_N77858) then
+    if (not jfirst_N77881) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77858 := False;
+    jfirst_N77881 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -184,7 +184,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayerHudPaintable__m_setRtsLayer_1__pO(this: Integer; p_rtsLayer: Integer): Integer;
+function RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer(this: Integer; p_rtsLayer: Integer): Integer;
 var
   l_rtsLayer: Integer;
 begin

@@ -69,7 +69,7 @@ begin
     Exit;
   end;
   GameSkill__initFields(this);
-  jm_setGameSkillType_1__hO(this, l_gameSkillType);
+  jm_setGameSkillType_1__hO__xGameSkillType(this, l_gameSkillType);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -122,7 +122,7 @@ begin
   Result := GameSkill__uget_gameSkillType(this);
   Exit;
 end;
-function GameSkill__m_setGameSkillType_1__pO(this: Integer; p_gameSkillType: Integer): Integer;
+function GameSkill__m_setGameSkillType_1__pO__xGameSkillType(this: Integer; p_gameSkillType: Integer): Integer;
 var
   l_gameSkillType: Integer;
 begin
@@ -161,13 +161,13 @@ begin
   GameSkill__uset_time(this, l_time);
   Result := 0;
 end;
-function GameSkill__m_addProperty_1__pO(this: Integer; p_gameSkillPropertyInterface: Integer): Integer;
+function GameSkill__m_addProperty_1__pO__xGameSkillPropertyInterface(this: Integer; p_gameSkillPropertyInterface: Integer): Integer;
 var
   l_gameSkillPropertyInterface: Integer;
 begin
   Result := 0;
   l_gameSkillPropertyInterface := p_gameSkillPropertyInterface;
-  jm_add_1__hO(GameSkill__uget_vector(this), l_gameSkillPropertyInterface);
+  jm_add_1__hO__xGameSkillPropertyInterface(GameSkill__uget_vector(this), l_gameSkillPropertyInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -235,7 +235,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getExtra_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getExtra_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;

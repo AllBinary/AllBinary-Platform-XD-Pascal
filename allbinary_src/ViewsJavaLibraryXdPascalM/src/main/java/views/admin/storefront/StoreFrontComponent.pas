@@ -72,12 +72,18 @@ begin
 end;
 function StoreFrontComponent__m_view_0(this: Integer): Integer;
 var
+  jreturn_N71227: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N71227 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71227;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

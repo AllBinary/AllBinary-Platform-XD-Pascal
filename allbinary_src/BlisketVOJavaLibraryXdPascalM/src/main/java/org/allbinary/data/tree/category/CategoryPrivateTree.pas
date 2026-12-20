@@ -72,7 +72,7 @@ begin
   end;
   Result := this;
 end;
-function CategoryPrivateTree__m_save_1__pO(this: Integer; p_categoryInterface: Integer): Integer;
+function CategoryPrivateTree__m_save_1__pO__xCategoryInterface(this: Integer; p_categoryInterface: Integer): Integer;
 var
   l_categoryInterface: Integer;
   l_document: Integer;
@@ -101,7 +101,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_write_2__hUO(l_cryptFileWriter, jm_getFilePath_0(l_categoryInterface), l_document);
+  jm_write_2__hUO__xAbPath_Document(l_cryptFileWriter, jm_getFilePath_0(l_categoryInterface), l_document);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -118,7 +118,7 @@ begin
   end;
   Result := 0;
 end;
-function CategoryPrivateTree__m_delete_1__pO(this: Integer; p_categoryInterface: Integer): Integer;
+function CategoryPrivateTree__m_delete_1__pO__xCategoryInterface(this: Integer; p_categoryInterface: Integer): Integer;
 var
   l_categoryInterface: Integer;
   l_categoryFile: Integer;
@@ -127,7 +127,7 @@ begin
   l_categoryInterface := p_categoryInterface;
   if (jm_isLeaf_0(l_categoryInterface) <> 0) then
   begin
-    l_categoryFile := AbFile__s_createAbFileFromAbPath_1__hU(jm_getFilePath_0(l_categoryInterface));
+    l_categoryFile := AbFile__s_createAbFileFromAbPath_1__hU__xAbPath(jm_getFilePath_0(l_categoryInterface));
     if (jexc <> 0) then
     begin
       Result := 0;

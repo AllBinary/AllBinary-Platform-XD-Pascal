@@ -105,7 +105,7 @@ var
   l_abeClientInformation: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69950: Boolean;
+  jfirst_N69517: Boolean;
   l_integer: Integer;
 begin
   Result := 0;
@@ -117,14 +117,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69950 := True;
+  jfirst_N69517 := True;
   while True do
   begin
-    if (not jfirst_N69950) then
+    if (not jfirst_N69517) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69950 := False;
+    jfirst_N69517 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -159,7 +159,7 @@ var
   l_deleteId: Integer;
   l_recordStore: Integer;
   l_e: Integer;
-  jsave_N70261: Integer;
+  jsave_N69828: Integer;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -195,7 +195,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N70261 := jexc;
+  jsave_N69828 := jexc;
   jexc := 0;
   if (l_recordStore <> 0) then
   begin
@@ -214,7 +214,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N70261;
+    jexc := jsave_N69828;
   end;
   if (jexc <> 0) then
   begin

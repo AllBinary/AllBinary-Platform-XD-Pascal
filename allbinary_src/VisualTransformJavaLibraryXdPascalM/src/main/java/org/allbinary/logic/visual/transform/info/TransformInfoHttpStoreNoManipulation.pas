@@ -62,7 +62,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setObjectConfigInterface_1__hU(this, jm_getInstance_2__hOU(TransformInfoObjectConfigNoManipulationFactory__s_getInstance_0(), this, jm_getObjectConfigFilePath_0(this)));
+  jm_setObjectConfigInterface_1__hU__xTransformInfoObjectConfigInterface(this, jm_getInstance_2__hOU(TransformInfoObjectConfigNoManipulationFactory__s_getInstance_0(), this, jm_getObjectConfigFilePath_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

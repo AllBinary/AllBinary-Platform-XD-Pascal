@@ -74,10 +74,11 @@ begin
   end;
   Result := this;
 end;
-function ValidationOnlyTempUtil__m_view_1__pO(this: Integer; p_validationComponentInterface: Integer): Integer;
+function ValidationOnlyTempUtil__m_view_1__pO__xValidationComponentInterface(this: Integer; p_validationComponentInterface: Integer): Integer;
 var
   l_validationComponentInterface: Integer;
   l_commonStrings: Integer;
+  jreturn_N69239: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -98,7 +99,12 @@ begin
         Break;
       end;
     end;
-    Result := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    jreturn_N69239 := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69239;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

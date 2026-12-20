@@ -152,8 +152,9 @@ var
   l_closeable: Integer;
   l_idFile: Integer;
   l_size: Integer;
+  jreturn_N71339: Integer;
   l_e: Integer;
-  jsave_N70023: Integer;
+  jsave_N71134: Integer;
 begin
   Result := 0;
   l_fileName := p_fileName;
@@ -179,7 +180,12 @@ begin
     end;
     if (l_size > 0) then
     begin
-      Result := jr_newString3(l_bytes, 0, l_size);
+      jreturn_N71339 := jr_newString3(l_bytes, 0, l_size);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71339;
       Exit;
     end;
     Break;
@@ -195,7 +201,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N70023 := jexc;
+  jsave_N71134 := jexc;
   jexc := 0;
   jm_close_1__hO__xAny(this, l_closeable);
   if (jexc <> 0) then
@@ -205,7 +211,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N70023;
+    jexc := jsave_N71134;
   end;
   if (jexc <> 0) then
   begin
@@ -219,6 +225,7 @@ function AbFileSystem__m_close_1__pO__xAny(this: Integer; p_closeable: Integer):
 var
   l_closeable: Integer;
   l_inputStream: Integer;
+  jreturn_N71706: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -234,7 +241,12 @@ begin
         Break;
       end;
     end;
-    Result := 1;
+    jreturn_N71706 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71706;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -67,7 +67,7 @@ var
   l_max_x: Integer;
   l_y: Integer;
   l_index: Integer;
-  jfirst_N67176: Boolean;
+  jfirst_N68170: Boolean;
   l_colorInteger: Integer;
   l_automaticCacheInterface: Integer;
   l_colorCacheable: Integer;
@@ -80,19 +80,19 @@ begin
   l_max_x := p_max_x;
   l_y := p_y;
   l_index := jm_intValue_0(l_max_x);
-  jfirst_N67176 := True;
+  jfirst_N68170 := True;
   while True do
   begin
-    if (not jfirst_N67176) then
+    if (not jfirst_N68170) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67176 := False;
+    jfirst_N68170 := False;
     if (not (l_index > jm_intValue_0(l_min_x))) then
     begin
       Break;
     end;
-    l_colorInteger := Integer__s_valueOf_1__hU(jm_getRGB_2__hII(l_bufferedImage, l_index, jm_intValue_0(l_y)));
+    l_colorInteger := Integer__s_valueOf_1__hI(jm_getRGB_2__hII(l_bufferedImage, l_index, jm_intValue_0(l_y)));
     if (jexc <> 0) then
     begin
       Break;
@@ -102,7 +102,7 @@ begin
     begin
       Break;
     end;
-    l_colorCacheable := jm_get_1__hO(l_automaticCacheInterface, l_colorInteger);
+    l_colorCacheable := jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger);
     if (jexc <> 0) then
     begin
       Break;

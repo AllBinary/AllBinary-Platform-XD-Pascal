@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function ImageRotationUtil__m_createRotatedImage_2__pOI(this: Integer; p_originalImage: Integer; p_rotationInDegrees: Integer): Integer;
+function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this: Integer; p_originalImage: Integer; p_rotationInDegrees: Integer): Integer;
 var
   l_originalImage: Integer;
   l_rotationInDegrees: Integer;
@@ -137,7 +137,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageRotationUtil__uget_anchor(this));
+    jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageRotationUtil__uget_anchor(this));
     if (jexc <> 0) then
     begin
       Result := 0;

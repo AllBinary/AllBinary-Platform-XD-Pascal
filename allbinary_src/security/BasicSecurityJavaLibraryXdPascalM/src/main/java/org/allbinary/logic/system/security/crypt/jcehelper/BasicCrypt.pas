@@ -99,13 +99,19 @@ end;
 function BasicCrypt__m_encrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
+  jreturn_N67313: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_array := p_array;
   while True do
   begin
-    Result := jm_mutilate_1__hA__xbyteA(this, l_array);
+    jreturn_N67313 := jm_mutilate_1__hA__xbyteA(this, l_array);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N67313;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -131,13 +137,19 @@ end;
 function BasicCrypt__m_decrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
+  jreturn_N67529: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_array := p_array;
   while True do
   begin
-    Result := jm_mutilate_1__hA__xbyteA(this, l_array);
+    jreturn_N67529 := jm_mutilate_1__hA__xbyteA(this, l_array);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N67529;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -165,20 +177,20 @@ var
   l_array: Integer;
   l_value: Integer;
   l_index: Integer;
-  jfirst_N68177: Boolean;
+  jfirst_N67760: Boolean;
 begin
   Result := 0;
   l_array := p_array;
   l_value := 0;
   l_index := 0;
-  jfirst_N68177 := True;
+  jfirst_N67760 := True;
   while True do
   begin
-    if (not jfirst_N68177) then
+    if (not jfirst_N67760) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68177 := False;
+    jfirst_N67760 := False;
     if (not (l_index < jr_alen(BasicCrypt__uget_key(this)))) then
     begin
       Break;

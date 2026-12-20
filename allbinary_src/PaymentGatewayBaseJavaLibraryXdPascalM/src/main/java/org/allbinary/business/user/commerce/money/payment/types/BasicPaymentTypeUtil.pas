@@ -74,13 +74,13 @@ begin
   end;
   Result := this;
 end;
-function BasicPaymentTypeUtil__m_add_1__pO(this: Integer; p_paymentType: Integer): Integer;
+function BasicPaymentTypeUtil__m_add_1__pO__xBasicPaymentType(this: Integer; p_paymentType: Integer): Integer;
 var
   l_paymentType: Integer;
 begin
   Result := 0;
   l_paymentType := p_paymentType;
-  jm_add_1__hO(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType);
+  jm_add_1__hO__xBasicPaymentType(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -93,7 +93,7 @@ var
   l_paymentTypeString: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N67760: Boolean;
+  jfirst_N68407: Boolean;
   l_paymentType: Integer;
 begin
   Result := 0;
@@ -105,14 +105,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N67760 := True;
+  jfirst_N68407 := True;
   while True do
   begin
-    if (not jfirst_N67760) then
+    if (not jfirst_N68407) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N67760 := False;
+    jfirst_N68407 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -141,22 +141,22 @@ begin
   end;
   Result := 0;
 end;
-function BasicPaymentTypeUtil__m_isContain_1__pO(this: Integer; p_paymentType: Integer): Integer;
+function BasicPaymentTypeUtil__m_isContain_1__pO__xBasicPaymentType(this: Integer; p_paymentType: Integer): Integer;
 var
   l_paymentType: Integer;
 begin
   Result := 0;
   l_paymentType := p_paymentType;
-  Result := jm_contains_1__hO(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType);
+  Result := jm_contains_1__hO__xBasicPaymentType(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType);
   Exit;
 end;
-function BasicPaymentTypeUtil__m_difference_1__pO(this: Integer; p_a_PaymentTypeVector: Integer): Integer;
+function BasicPaymentTypeUtil__m_difference_1__pO__xBasicArrayList(this: Integer; p_a_PaymentTypeVector: Integer): Integer;
 var
   l_a_PaymentTypeVector: Integer;
   l_diff: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N68228: Boolean;
+  jfirst_N68875: Boolean;
   l_paymentType: Integer;
 begin
   Result := 0;
@@ -174,14 +174,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N68228 := True;
+  jfirst_N68875 := True;
   while True do
   begin
-    if (not jfirst_N68228) then
+    if (not jfirst_N68875) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N68228 := False;
+    jfirst_N68875 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -191,9 +191,9 @@ begin
     begin
       Break;
     end;
-    if (jm_contains_1__hO(l_a_PaymentTypeVector, l_paymentType) = 0) then
+    if (jm_contains_1__hO__xBasicPaymentType(l_a_PaymentTypeVector, l_paymentType) = 0) then
     begin
-      jm_add_1__hO(l_diff, l_paymentType);
+      jm_add_1__hO__xBasicPaymentType(l_diff, l_paymentType);
       if (jexc <> 0) then
       begin
         Break;

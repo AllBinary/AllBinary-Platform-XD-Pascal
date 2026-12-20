@@ -72,7 +72,7 @@ begin
   end;
   Result := this;
 end;
-function StoreFrontView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function StoreFrontView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_hashMap: Integer;
@@ -123,7 +123,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_node := ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(l_storeFrontData), l_hashMap);
+  l_node := ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(l_storeFrontData), l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;

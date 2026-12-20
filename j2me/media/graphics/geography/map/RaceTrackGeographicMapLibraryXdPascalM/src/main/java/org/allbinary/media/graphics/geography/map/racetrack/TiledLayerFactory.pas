@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function TiledLayerFactory__m_getInstance_1__pO(this: Integer; p_raceTrackData: Integer): Integer;
+function TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData(this: Integer; p_raceTrackData: Integer): Integer;
 var
   l_raceTrackData: Integer;
   l_mapArray: Integer;
@@ -60,7 +60,7 @@ begin
   Result := TiledLayer__new_5(jr_alen(jr_aget(l_mapArray, 0)), jr_alen(l_mapArray), jm_getTileSetImage_0(l_raceTrackData), jm_getCellWidth_0(l_raceTrackData), jm_getCellHeight_0(l_raceTrackData));
   Exit;
 end;
-function TiledLayerFactory__m_getMiniInstance_1__pO(this: Integer; p_raceTrackData: Integer): Integer;
+function TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData(this: Integer; p_raceTrackData: Integer): Integer;
 var
   l_raceTrackData: Integer;
   l_mapArray: Integer;

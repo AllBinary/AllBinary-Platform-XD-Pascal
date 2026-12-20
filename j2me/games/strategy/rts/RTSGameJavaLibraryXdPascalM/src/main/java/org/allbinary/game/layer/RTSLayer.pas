@@ -338,7 +338,7 @@ begin
   end;
   Result := this;
 end;
-function RTSLayer__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function RTSLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
   l_geographicMapCompositeInterface: Integer;
@@ -387,7 +387,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer__m_updateWaypointBehavior_1__pO(this: Integer; p_geographicMapInterface: Integer): Integer;
+function RTSLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(this: Integer; p_geographicMapInterface: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
 begin
@@ -401,7 +401,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer__m_construct_1__pO(this: Integer; p_rtsPlayerLayerInterface: Integer): Integer;
+function RTSLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this: Integer; p_rtsPlayerLayerInterface: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
 begin
@@ -489,7 +489,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer__m_processBuiltTick_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function RTSLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
 begin
@@ -498,7 +498,7 @@ begin
   RTSLayer__uset_animationInterface(this, RTSLayer__uget_indexedButShouldBeRotationAnimationInterface(this));
   Result := 0;
 end;
-function RTSLayer__m_processTick_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_e: Integer;
@@ -543,7 +543,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer__m_processInput_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function RTSLayer__m_processInput_1__pO__xAllBinaryLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
 begin
@@ -556,7 +556,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function RTSLayer__m_onMovement_1__pO(this: Integer; p_trackingEvent: Integer): Integer;
+function RTSLayer__m_onMovement_1__pO__xTrackingEvent(this: Integer; p_trackingEvent: Integer): Integer;
 var
   l_trackingEvent: Integer;
 begin
@@ -564,7 +564,7 @@ begin
   l_trackingEvent := p_trackingEvent;
   Result := 0;
 end;
-function RTSLayer__m_onMovementFound_1__pO(this: Integer; p_trackingEvent: Integer): Integer;
+function RTSLayer__m_onMovementFound_1__pO__xTrackingEvent(this: Integer; p_trackingEvent: Integer): Integer;
 var
   l_trackingEvent: Integer;
 begin
@@ -572,7 +572,7 @@ begin
   l_trackingEvent := p_trackingEvent;
   Result := 0;
 end;
-function RTSLayer__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function RTSLayer__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_viewPosition: Integer;
@@ -770,7 +770,7 @@ begin
   Result := RTSLayer__uget_animationInterface(this);
   Exit;
 end;
-function RTSLayer__m_setAnimationInterface_1__pO(this: Integer; p_animationInterface: Integer): Integer;
+function RTSLayer__m_setAnimationInterface_1__pO__xAnimation(this: Integer; p_animationInterface: Integer): Integer;
 var
   l_animationInterface: Integer;
 begin
@@ -779,7 +779,7 @@ begin
   RTSLayer__uset_animationInterface(this, l_animationInterface);
   Result := 0;
 end;
-function RTSLayer__m_setTarget_1__pO(this: Integer; p_targetGameLayer: Integer): Integer;
+function RTSLayer__m_setTarget_1__pO__xPathFindingLayerInterface(this: Integer; p_targetGameLayer: Integer): Integer;
 var
   l_targetGameLayer: Integer;
   l_anotherTargetDistance: Integer;
@@ -850,7 +850,7 @@ begin
   Result := RTSLayer__uget_healthInterface(this);
   Exit;
 end;
-function RTSLayer__m_setHealthInterface_1__pO(this: Integer; p_healthInterface: Integer): Integer;
+function RTSLayer__m_setHealthInterface_1__pO__xHealth(this: Integer; p_healthInterface: Integer): Integer;
 var
   l_healthInterface: Integer;
 begin
@@ -913,7 +913,7 @@ begin
   Result := 1;
   Exit;
 end;
-function RTSLayer__m_handleCost_1__pO(this: Integer; p_ownerLayer: Integer): Integer;
+function RTSLayer__m_handleCost_1__pO__xPathFindingLayerInterface(this: Integer; p_ownerLayer: Integer): Integer;
 var
   l_ownerLayer: Integer;
 begin
@@ -990,7 +990,7 @@ begin
   Result := RTSLayer__uget_showMoreCaptionStates(this);
   Exit;
 end;
-function RTSLayer__m_init_2__pOO(this: Integer; p_geographicMapCellHistory: Integer; p_geographicMapCellPositionBasicArrayList: Integer): Integer;
+function RTSLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(this: Integer; p_geographicMapCellHistory: Integer; p_geographicMapCellPositionBasicArrayList: Integer): Integer;
 var
   l_geographicMapCellHistory: Integer;
   l_geographicMapCellPositionBasicArrayList: Integer;
@@ -1022,7 +1022,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
 begin
@@ -1036,7 +1036,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer__m_setClosestGeographicMapCellHistory_1__pO(this: Integer; p_pathsList: Integer): Integer;
+function RTSLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(this: Integer; p_pathsList: Integer): Integer;
 var
   l_pathsList: Integer;
 begin
@@ -1044,7 +1044,7 @@ begin
   l_pathsList := p_pathsList;
   Result := 0;
 end;
-function RTSLayer__m_teleportTo_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function RTSLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
 begin
@@ -1106,7 +1106,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer__m_buildingChase_2__pOO(this: Integer; p_allbinaryLayer: Integer; p_cellPosition: Integer): Integer;
+function RTSLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this: Integer; p_allbinaryLayer: Integer; p_cellPosition: Integer): Integer;
 var
   l_allbinaryLayer: Integer;
   l_cellPosition: Integer;
@@ -1189,7 +1189,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer__m_setRotationAnimationInterface_1__pO(this: Integer; p_rotationAnimationInterface: Integer): Integer;
+function RTSLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation(this: Integer; p_rotationAnimationInterface: Integer): Integer;
 var
   l_rotationAnimationInterface: Integer;
 begin

@@ -100,7 +100,7 @@ begin
   end;
   Result := this;
 end;
-function CategoryEntity__m_insert_1__pO(this: Integer; p_category: Integer): Integer;
+function CategoryEntity__m_insert_1__pO__xCategory(this: Integer; p_category: Integer): Integer;
 var
   l_category: Integer;
   l_categoryVector: Integer;
@@ -121,17 +121,17 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hU(l_values, jm_get_1__hI(l_categoryVector, 0));
+    jm_add_1__hU__xAny(l_values, jm_get_1__hI(l_categoryVector, 0));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hU(l_values, jm_get_1__hI(l_categoryVector, 1));
+    jm_add_1__hU__xAny(l_values, jm_get_1__hI(l_categoryVector, 1));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    AbSqlBean__m_insert_1__hO(this, l_values);
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -292,13 +292,13 @@ begin
   Result := AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
   Exit;
 end;
-function CategoryEntity__m_update_1__pO(this: Integer; p_updatedValues: Integer): Integer;
+function CategoryEntity__m_update_1__pO__xHashMap(this: Integer; p_updatedValues: Integer): Integer;
 var
   l_updatedValues: Integer;
 begin
   Result := 0;
   l_updatedValues := p_updatedValues;
-  AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_NAME(CategoryData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(CategoryData__s_getInstance_0())), l_updatedValues);
+  AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_NAME(CategoryData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(CategoryData__s_getInstance_0())), l_updatedValues);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -312,13 +312,13 @@ begin
   Result := AbSqlBean__m_dropTable_0(this);
   Exit;
 end;
-function CategoryEntity__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function CategoryEntity__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
 begin
   Result := 0;
   l_values := p_values;
-  AbSqlBean__m_insert_1__hO(this, l_values);
+  AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
   if (jexc <> 0) then
   begin
     Result := 0;

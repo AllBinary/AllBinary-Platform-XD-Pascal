@@ -45,13 +45,13 @@ begin
   end;
   Result := this;
 end;
-function UserFactory__m_getInstance_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function UserFactory__m_getInstance_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
 begin
   Result := 0;
   l_hashMap := p_hashMap;
-  Result := User__new_1(l_hashMap);
+  Result := User__new_b_1(l_hashMap);
   Exit;
 end;
 

@@ -147,7 +147,7 @@ var
   l_highScores: Integer;
   l_highScoresAsString: Integer;
   l_index: Integer;
-  jfirst_N87094: Boolean;
+  jfirst_N80190: Boolean;
 begin
   Result := 0;
   jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(this)))), this, jr_str(jls_8190d211cf39cdd4));
@@ -177,14 +177,14 @@ begin
   l_highScores := 0;
   l_highScoresAsString := 0;
   l_index := 0;
-  jfirst_N87094 := True;
+  jfirst_N80190 := True;
   while True do
   begin
-    if (not jfirst_N87094) then
+    if (not jfirst_N80190) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N87094 := False;
+    jfirst_N80190 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -129,13 +129,13 @@ begin
   end;
   if (l_cpu <> 0) then
   begin
-    jm_add_1__hO(LinuxHardware__uget_cpuInterfaceVector(this), l_cpu);
+    jm_add_1__hO__xCpu(LinuxHardware__uget_cpuInterfaceVector(this), l_cpu);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_add_1__hO(LinuxHardware__uget_componentInterfaceVector(this), l_cpu);
+    jm_add_1__hO__xCpu(LinuxHardware__uget_componentInterfaceVector(this), l_cpu);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -179,7 +179,7 @@ begin
   l_lineNumberReader := 0;
   while True do
   begin
-    jm_init_2__hOS(this, l_lineNumberReader, l_filePath);
+    jm_init_2__hOS__xLineNumberReader_String(this, l_lineNumberReader, l_filePath);
     if (jexc <> 0) then
     begin
       Break;
@@ -213,7 +213,7 @@ begin
   end;
   Result := 0;
 end;
-function LinuxHardware__m_init_2__pOS(this: Integer; p_lineNumberReader: Integer; p_filePath: Integer): Integer;
+function LinuxHardware__m_init_2__pOS__xLineNumberReader_String(this: Integer; p_lineNumberReader: Integer; p_filePath: Integer): Integer;
 var
   l_lineNumberReader: Integer;
   l_filePath: Integer;
@@ -224,7 +224,7 @@ var
   l_componentData: Integer;
   l_componentType: Integer;
   l_componentInterface: Integer;
-  jsave_N91296: Integer;
+  jsave_N92384: Integer;
 begin
   Result := 0;
   l_lineNumberReader := p_lineNumberReader;
@@ -303,7 +303,7 @@ begin
     end;
     if (l_lineNumberReader = 0) then
     begin
-      l_fileVector := jm_search_2__hSU(SubDirectory__s_getInstance_0(), l_filePath, AbFile__s_createAbFile_1__hS(jgetf_PATH_START(FilePathData__s_getInstance_0())));
+      l_fileVector := jm_search_2__hSU__xString_AbFile(SubDirectory__s_getInstance_0(), l_filePath, AbFile__s_createAbFile_1__hS(jgetf_PATH_START(FilePathData__s_getInstance_0())));
       if (jexc <> 0) then
       begin
         Break;
@@ -429,7 +429,7 @@ begin
         end;
         if (l_componentInterface <> 0) then
         begin
-          jm_add_1__hO(LinuxHardware__uget_componentInterfaceVector(this), l_componentInterface);
+          jm_add_1__hO__xHardwareComponentInterface(LinuxHardware__uget_componentInterfaceVector(this), l_componentInterface);
           if (jexc <> 0) then
           begin
             Break;
@@ -459,7 +459,7 @@ begin
     end;
     Break;
   end;
-  jsave_N91296 := jexc;
+  jsave_N92384 := jexc;
   jexc := 0;
   if (l_lineNumberReader <> 0) then
   begin
@@ -472,7 +472,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N91296;
+    jexc := jsave_N92384;
   end;
   if (jexc <> 0) then
   begin
@@ -594,7 +594,7 @@ var
   l_hardwareBuffer: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N94618: Boolean;
+  jfirst_N95706: Boolean;
   l_componentInterface: Integer;
 begin
   Result := 0;
@@ -611,14 +611,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N94618 := True;
+  jfirst_N95706 := True;
   while True do
   begin
-    if (not jfirst_N94618) then
+    if (not jfirst_N95706) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N94618 := False;
+    jfirst_N95706 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -662,7 +662,7 @@ begin
   Result := jm_toString_0(l_hardwareBuffer);
   Exit;
 end;
-function LinuxHardware__m_compareTo_1__pO(this: Integer; p_hardwareInterface: Integer): Integer;
+function LinuxHardware__m_compareTo_1__pO__xHardwareInterface(this: Integer; p_hardwareInterface: Integer): Integer;
 var
   l_hardwareInterface: Integer;
 begin
@@ -671,7 +671,7 @@ begin
   Result := 1;
   Exit;
 end;
-function LinuxHardware__m_difference_1__pO(this: Integer; p_hardwareInterface: Integer): Integer;
+function LinuxHardware__m_difference_1__pO__xHardwareInterface(this: Integer; p_hardwareInterface: Integer): Integer;
 var
   l_hardwareInterface: Integer;
 begin

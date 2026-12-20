@@ -50,7 +50,7 @@ begin
       Exit;
     end;
   end;
-  jm_setUserEmailEventsConfigurationInterface_1__hO(this, UserEmailEventsConfiguration__new_0());
+  jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration(this, UserEmailEventsConfiguration__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -95,7 +95,7 @@ begin
       Exit;
     end;
   end;
-  jm_setUserEmailEventsConfigurationInterface_1__hO(this, UserEmailEventsConfiguration__new_1(l_hashMap));
+  jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration(this, UserEmailEventsConfiguration__new_1(l_hashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -124,7 +124,7 @@ begin
   Result := UserEmailConfiguration__uget_userEmailEventsConfigurationInterface(this);
   Exit;
 end;
-function UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO(this: Integer; p_userEmailEventsConfigurationInterface: Integer): Integer;
+function UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO__xUserEmailEventsConfigurationInterface(this: Integer; p_userEmailEventsConfigurationInterface: Integer): Integer;
 var
   l_userEmailEventsConfigurationInterface: Integer;
 begin

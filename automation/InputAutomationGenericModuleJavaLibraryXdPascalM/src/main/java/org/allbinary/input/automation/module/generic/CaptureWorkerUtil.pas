@@ -60,7 +60,7 @@ var
   l_commonStrings: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68287: Boolean;
+  jfirst_N68496: Boolean;
   l_profileActionConditionInterface: Integer;
 begin
   Result := 0;
@@ -92,14 +92,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68287 := True;
+  jfirst_N68496 := True;
   while True do
   begin
-    if (not jfirst_N68287) then
+    if (not jfirst_N68496) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68287 := False;
+    jfirst_N68496 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -109,9 +109,9 @@ begin
     begin
       Break;
     end;
-    if (jm_shouldProcess_1__hO(l_profileActionConditionInterface, l_frame) <> 0) then
+    if (jm_shouldProcess_1__hO__xLong(l_profileActionConditionInterface, l_frame) <> 0) then
     begin
-      jm_process_1__hO(l_profileActionConditionInterface, l_frame);
+      jm_process_1__hO__xLong(l_profileActionConditionInterface, l_frame);
       if (jexc <> 0) then
       begin
         Break;

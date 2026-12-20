@@ -120,7 +120,7 @@ begin
   Result := MotionGestureEvent__uget_motionGesture(this);
   Exit;
 end;
-function MotionGestureEvent__m_setMotionGesture_1__pO(this: Integer; p_motionGesture: Integer): Integer;
+function MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput(this: Integer; p_motionGesture: Integer): Integer;
 var
   l_motionGesture: Integer;
 begin
@@ -135,7 +135,7 @@ begin
   Result := MotionGestureEvent__uget_previousPoint(this);
   Exit;
 end;
-function MotionGestureEvent__m_setPreviousPoint_1__pO(this: Integer; p_previousPoint: Integer): Integer;
+function MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint(this: Integer; p_previousPoint: Integer): Integer;
 var
   l_previousPoint: Integer;
 begin
@@ -150,7 +150,7 @@ begin
   Result := MotionGestureEvent__uget_currentPoint(this);
   Exit;
 end;
-function MotionGestureEvent__m_setCurrentPoint_1__pO(this: Integer; p_currentPoint: Integer): Integer;
+function MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint(this: Integer; p_currentPoint: Integer): Integer;
 var
   l_currentPoint: Integer;
 begin

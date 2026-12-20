@@ -76,6 +76,7 @@ function AdminConfigurationRequestHelper__m_insert_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_adminConfigurationInterface: Integer;
+  jreturn_N69721: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -109,7 +110,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N69721 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69721;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -139,6 +145,7 @@ end;
 function AdminConfigurationRequestHelper__m_delete_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N70104: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -154,7 +161,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N70104 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70104;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -185,6 +197,7 @@ function AdminConfigurationRequestHelper__m_update_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_adminConfigurationInterface: Integer;
+  jreturn_N70552: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -205,7 +218,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N70552 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70552;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

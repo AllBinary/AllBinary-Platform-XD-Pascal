@@ -66,7 +66,7 @@ begin
   Result := DataOutputStreamFactory__sget_instance();
   Exit;
 end;
-function DataOutputStreamFactory__m_getInstanceForAbFile_1__pO(this: Integer; p_file: Integer): Integer;
+function DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
   l_idFileOutputStream: Integer;
@@ -74,7 +74,7 @@ var
 begin
   Result := 0;
   l_file := p_file;
-  l_idFileOutputStream := AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+  l_idFileOutputStream := AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
   if (jexc <> 0) then
   begin
     Result := 0;

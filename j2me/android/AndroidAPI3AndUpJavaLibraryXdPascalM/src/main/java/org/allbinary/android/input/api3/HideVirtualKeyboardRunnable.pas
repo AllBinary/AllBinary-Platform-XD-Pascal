@@ -108,7 +108,7 @@ begin
     begin
       Break;
     end;
-    jm_hideSoftInputFromWindow_2__hOI(l_inputMethodManager, l_token, 0);
+    jm_hideSoftInputFromWindow_2__hOI__xIBinder_int(l_inputMethodManager, l_token, 0);
     if (jexc <> 0) then
     begin
       Break;

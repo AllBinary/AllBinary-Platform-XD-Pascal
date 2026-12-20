@@ -57,6 +57,7 @@ var
   l_id: Integer;
   l_logUtil: Integer;
   l_orderHistoryEntityInterface: Integer;
+  jreturn_N73181: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -76,7 +77,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_getOrder_1__hS(l_orderHistoryEntityInterface, l_id);
+    jreturn_N73181 := jm_getOrder_1__hS(l_orderHistoryEntityInterface, l_id);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73181;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

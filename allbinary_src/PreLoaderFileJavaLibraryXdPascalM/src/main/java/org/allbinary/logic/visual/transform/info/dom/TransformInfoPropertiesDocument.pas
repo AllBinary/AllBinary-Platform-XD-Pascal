@@ -45,7 +45,7 @@ begin
     Result := 0;
     Exit;
   end;
-  TransformInfoPropertiesDocument__uset_document(this, DomDocumentFileHelper__s_createDocument_1__hO(l_xmlFile));
+  TransformInfoPropertiesDocument__uset_document(this, DomDocumentFileHelper__s_createDocument_1__hO__xAbFile(l_xmlFile));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -78,7 +78,8 @@ var
   l_node: Integer;
   l_transformInfoProperties: Integer;
   l_index: Integer;
-  jfirst_N71845: Boolean;
+  jfirst_N73812: Boolean;
+  jreturn_N74045: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -100,7 +101,7 @@ begin
     begin
       Break;
     end;
-    l_transformInfoNodeVector := DomSearchHelper__s_getAllNodes_2__hSO(jgetf_NAME(TransformInfoData__s_getInstance_0()), l_transformInfosChildNodeList);
+    l_transformInfoNodeVector := DomSearchHelper__s_getAllNodes_2__hSO__xString_NodeList(jgetf_NAME(TransformInfoData__s_getInstance_0()), l_transformInfosChildNodeList);
     if (jexc <> 0) then
     begin
       Break;
@@ -121,14 +122,14 @@ begin
     l_node := 0;
     l_transformInfoProperties := 0;
     l_index := 0;
-    jfirst_N71845 := True;
+    jfirst_N73812 := True;
     while True do
     begin
-      if (not jfirst_N71845) then
+      if (not jfirst_N73812) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71845 := False;
+      jfirst_N73812 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -138,12 +139,12 @@ begin
       begin
         Break;
       end;
-      l_transformInfoProperties := jm_getInstance_1__hO(TransformInfoPropertiesFactory__s_getInstance_0(), l_node);
+      l_transformInfoProperties := jm_getInstance_1__hO__xNode(TransformInfoPropertiesFactory__s_getInstance_0(), l_node);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_put_2__hSO(l_transformInfoPropertiesHashMap, jm_getName_0(l_transformInfoProperties), l_transformInfoProperties);
+      jm_put_2__hSO__xString_TransformInfoProperties(l_transformInfoPropertiesHashMap, jm_getName_0(l_transformInfoProperties), l_transformInfoProperties);
       if (jexc <> 0) then
       begin
         Break;
@@ -153,7 +154,12 @@ begin
     begin
       Break;
     end;
-    Result := l_transformInfoPropertiesHashMap;
+    jreturn_N74045 := l_transformInfoPropertiesHashMap;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74045;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

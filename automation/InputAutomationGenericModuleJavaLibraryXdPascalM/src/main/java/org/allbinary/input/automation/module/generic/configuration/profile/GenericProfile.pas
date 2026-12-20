@@ -30,7 +30,7 @@ var
   l_node: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N71119: Boolean;
+  jfirst_N76622: Boolean;
   l_profileNode: Integer;
   l_genericProfileDataWorkerType: Integer;
 begin
@@ -43,7 +43,7 @@ begin
     Exit;
   end;
   GenericProfile__initFields(this);
-  jm_setName_1__hS(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_node));
+  jm_setName_1__hS(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -61,21 +61,21 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putF_3__hSOS(GenericProfile__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jls_ade219425cdcce27), jm_getName_0(this)), jr_str(jls_358d7a5b9f30060b)), jr_strOf(jm_getLength_0(l_nodeList))), this, jr_str(jls_7ce8f415cbdbd467));
+  jm_putF_3__hSOS(GenericProfile__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jls_ade219425cdcce27), jm_getName_0(this)), jr_str(jls_358d7a5b9f30060b)), jr_strOfLong(jm_getLength_0(l_nodeList))), this, jr_str(jls_7ce8f415cbdbd467));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
   l_index := 0;
-  jfirst_N71119 := True;
+  jfirst_N76622 := True;
   while True do
   begin
-    if (not jfirst_N71119) then
+    if (not jfirst_N76622) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71119 := False;
+    jfirst_N76622 := False;
     if (not (l_index < jm_getLength_0(l_nodeList))) then
     begin
       Break;
@@ -87,7 +87,7 @@ begin
     end;
     if (jm_compareTo_1__hS(jm_getNodeName_0(l_profileNode), GenericProfileDataWorkerData__sget_NAME()) = 0) then
     begin
-      l_genericProfileDataWorkerType := GenericProfileDataWorkerType__s_getInstance_1__hO(l_profileNode);
+      l_genericProfileDataWorkerType := GenericProfileDataWorkerType__s_getInstance_1__hO__xNode(l_profileNode);
       if (jexc <> 0) then
       begin
         Break;
@@ -97,7 +97,7 @@ begin
       begin
         Break;
       end;
-      jm_add_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType);
+      jm_add_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType);
       if (jexc <> 0) then
       begin
         Break;
@@ -174,15 +174,15 @@ begin
   Result := GenericProfile__uget_vector(this);
   Exit;
 end;
-function GenericProfile__m_add_1__pO(this: Integer; p_genericProfileDataWorkerType: Integer): Integer;
+function GenericProfile__m_add_1__pO__xGenericProfileDataWorkerType(this: Integer; p_genericProfileDataWorkerType: Integer): Integer;
 var
   l_genericProfileDataWorkerType: Integer;
 begin
   Result := 0;
   l_genericProfileDataWorkerType := p_genericProfileDataWorkerType;
-  if (jm_contains_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType) = 0) then
+  if (jm_contains_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType) = 0) then
   begin
-    jm_add_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType);
+    jm_add_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -191,13 +191,13 @@ begin
   end;
   Result := 0;
 end;
-function GenericProfile__m_remove_1__pO(this: Integer; p_genericProfileDataWorkerType: Integer): Integer;
+function GenericProfile__m_remove_1__pO__xGenericProfileDataWorkerType(this: Integer; p_genericProfileDataWorkerType: Integer): Integer;
 var
   l_genericProfileDataWorkerType: Integer;
 begin
   Result := 0;
   l_genericProfileDataWorkerType := p_genericProfileDataWorkerType;
-  jm_remove_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType);
+  jm_remove_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -205,18 +205,18 @@ begin
   end;
   Result := 0;
 end;
-function GenericProfile__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function GenericProfile__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71978: Boolean;
+  jfirst_N77481: Boolean;
   l_genericProfileDataWorkerType: Integer;
 begin
   Result := 0;
   l_document := p_document;
-  l_node := ModDomHelper__s_createTextNode_3__hOSS(l_document, GenericProfileData__sget_NAME(), GenericProfile__uget_name(this));
+  l_node := ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, GenericProfileData__sget_NAME(), GenericProfile__uget_name(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -229,14 +229,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71978 := True;
+  jfirst_N77481 := True;
   while True do
   begin
-    if (not jfirst_N71978) then
+    if (not jfirst_N77481) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71978 := False;
+    jfirst_N77481 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -246,7 +246,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_genericProfileDataWorkerType, l_document));
+    jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_genericProfileDataWorkerType, l_document));
     if (jexc <> 0) then
     begin
       Break;
@@ -281,7 +281,7 @@ begin
   Result := GenericProfile__uget_genericProfileActions(this);
   Exit;
 end;
-function GenericProfile__m_setGenericProfileActions_1__pO(this: Integer; p_genericProfileActions: Integer): Integer;
+function GenericProfile__m_setGenericProfileActions_1__pO__xGenericProfileActions(this: Integer; p_genericProfileActions: Integer): Integer;
 var
   l_genericProfileActions: Integer;
 begin

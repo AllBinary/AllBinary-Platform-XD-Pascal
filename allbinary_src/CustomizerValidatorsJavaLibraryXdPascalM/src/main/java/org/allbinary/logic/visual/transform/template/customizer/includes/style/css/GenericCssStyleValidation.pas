@@ -102,7 +102,7 @@ begin
     Exit;
   end;
   GenericCssStyleValidation__initFields(this);
-  jm_getFormData_1__hO(this, l_hashMap);
+  jm_getFormData_1__hO__xHashMap(this, l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -125,7 +125,7 @@ begin
   end;
   Result := this;
 end;
-function GenericCssStyleValidation__m_getFormData_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function GenericCssStyleValidation__m_getFormData_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
 begin
@@ -136,6 +136,7 @@ end;
 function GenericCssStyleValidation__m_isValid_0(this: Integer): Integer;
 var
   l_isValid: Integer;
+  jreturn_N71946: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -158,7 +159,12 @@ begin
         Break;
       end;
     end;
-    Result := l_isValid;
+    jreturn_N71946 := l_isValid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71946;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -187,6 +193,7 @@ end;
 function GenericCssStyleValidation__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N72215: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -197,7 +204,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N72215 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72215;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -229,7 +241,7 @@ begin
   Result := 0;
   Exit;
 end;
-function GenericCssStyleValidation__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function GenericCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -238,14 +250,14 @@ begin
   Result := 0;
   Exit;
 end;
-function GenericCssStyleValidation__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function GenericCssStyleValidation__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
 begin
   Result := 0;
   l_document := p_document;
-  l_node := ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(BodyData__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+  l_node := ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(BodyData__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;

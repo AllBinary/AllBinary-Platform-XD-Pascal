@@ -52,7 +52,7 @@ begin
       Exit;
     end;
   end;
-  l_scale := jm_getScaleImage_1__hO(ScreenRelationalUtil__s_getInstance_0(), l_image);
+  l_scale := jm_getScaleImage_1__hO__xImage(ScreenRelationalUtil__s_getInstance_0(), l_image);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -52,13 +52,13 @@ begin
   end;
   Result := this;
 end;
-function BasicQueue__m_offer_1__pO(this: Integer; p_anyType: Integer): Integer;
+function BasicQueue__m_offer_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
   Result := 0;
   l_anyType := p_anyType;
-  jm_add_1__hO(BasicQueue__uget_queueVector(this), l_anyType);
+  jm_add_1__hO__xAny(BasicQueue__uget_queueVector(this), l_anyType);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -67,13 +67,13 @@ begin
   Result := 1;
   Exit;
 end;
-function BasicQueue__m_remove_1__pO(this: Integer; p_anyType: Integer): Integer;
+function BasicQueue__m_remove_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
   Result := 0;
   l_anyType := p_anyType;
-  jm_remove_1__hO(BasicQueue__uget_queueVector(this), l_anyType);
+  jm_remove_1__hO__xAny(BasicQueue__uget_queueVector(this), l_anyType);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -92,7 +92,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_remove_1__hO(BasicQueue__uget_queueVector(this), l_anyType);
+  jm_remove_1__hO__xAny(BasicQueue__uget_queueVector(this), l_anyType);
   if (jexc <> 0) then
   begin
     Result := 0;

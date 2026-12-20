@@ -89,13 +89,13 @@ begin
     begin
       Break;
     end;
-    l_helperClass := jr_classNameOf(l_anyType);
+    l_helperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
     end;
     jt_0 := jr_newArray(1);
-    jr_aput(jt_0, 0, jr_classNameOf(CustomLoaderTag__uget_webappPath(this)));
+    jr_aput(jt_0, 0, Object__m_getClass_0(CustomLoaderTag__uget_webappPath(this)));
     l_methodParams := jt_0;
     if (jexc <> 0) then
     begin
@@ -104,12 +104,12 @@ begin
     jt_1 := jr_newArray(1);
     jr_aput(jt_1, 0, CustomLoaderTag__uget_webappPath(this));
     l_methodArgs := jt_1;
-    l_setMethod := jm_getMethod_2__hSA(l_helperClass, jr_str(jls_da04d1ca5adc1798), l_methodParams);
+    l_setMethod := jm_getMethod_2__hSA__xString_ClassA(l_helperClass, jr_str(jls_da04d1ca5adc1798), l_methodParams);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_invoke_2__hOA(l_setMethod, l_anyType, l_methodArgs);
+    jm_invoke_2__hOA__xAny_AnyA(l_setMethod, l_anyType, l_methodArgs);
     if (jexc <> 0) then
     begin
       Break;
@@ -150,6 +150,7 @@ begin
 end;
 function CustomLoaderTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N72928: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -179,7 +180,12 @@ begin
         end;
       end;
     end;
-    Result := CustomLoaderTag__uget_SKIP_BODY(this);
+    jreturn_N72928 := CustomLoaderTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72928;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

@@ -58,7 +58,7 @@ begin
   end;
   Result := this;
 end;
-function UspsShippingModule__m_getCost_1__pO(this: Integer; p_order: Integer): Integer;
+function UspsShippingModule__m_getCost_1__pO__xOrderInterface(this: Integer; p_order: Integer): Integer;
 var
   l_order: Integer;
 begin

@@ -96,6 +96,7 @@ var
   l_rset: Integer;
   l_intValue: Integer;
   l_largestAsString: Integer;
+  jreturn_N73835: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -230,7 +231,12 @@ begin
         Break;
       end;
     end;
-    Result := l_largestAsString;
+    jreturn_N73835 := l_largestAsString;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73835;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -264,6 +270,7 @@ var
   l_sqlStatement: Integer;
   l_rset: Integer;
   l_field: Integer;
+  jreturn_N74919: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -367,7 +374,12 @@ begin
         Break;
       end;
     end;
-    Result := l_column;
+    jreturn_N74919 := l_column;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74919;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -403,6 +415,7 @@ var
   l_column: Integer;
   l_rset: Integer;
   l_field: Integer;
+  jreturn_N76160: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -540,7 +553,12 @@ begin
         Break;
       end;
     end;
-    Result := l_column;
+    jreturn_N76160 := l_column;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76160;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

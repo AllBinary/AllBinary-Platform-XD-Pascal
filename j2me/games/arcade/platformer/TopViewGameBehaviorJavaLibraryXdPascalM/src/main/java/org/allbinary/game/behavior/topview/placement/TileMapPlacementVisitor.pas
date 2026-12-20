@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function TileMapPlacementVisitor__m_visit_2__pOA(this: Integer; p_lastMap: Integer; p_mapData: Integer): Integer;
+function TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(this: Integer; p_lastMap: Integer; p_mapData: Integer): Integer;
 var
   l_lastMap: Integer;
   l_mapData: Integer;

@@ -88,7 +88,7 @@ var
 begin
   Result := 0;
   l_hashMap := p_hashMap;
-  TitleView__init_1(this, l_hashMap);
+  TitleView__init_b_1(this, l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -115,6 +115,7 @@ end;
 function TitleValidation__m_isValid_0(this: Integer): Integer;
 var
   l_valid: Integer;
+  jreturn_N71803: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -141,7 +142,12 @@ begin
         Break;
       end;
     end;
-    Result := l_valid;
+    jreturn_N71803 := l_valid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71803;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -170,6 +176,7 @@ end;
 function TitleValidation__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N72095: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -185,7 +192,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N72095 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72095;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -217,7 +229,7 @@ begin
   Result := 0;
   Exit;
 end;
-function TitleValidation__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function TitleValidation__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

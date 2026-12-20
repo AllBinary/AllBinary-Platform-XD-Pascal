@@ -85,7 +85,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_format_1__hO(l_simpleDataFormat, l_date);
+  Result := jm_format_1__hO__xDate(l_simpleDataFormat, l_date);
   Exit;
 end;
 // jstr jls_6af0dab1a4fac60d "yyyy-MM-dd HH:mm:ss.SSS"

@@ -108,7 +108,7 @@ var
   l_total: Integer;
   l_features: Integer;
   l_index: Integer;
-  jfirst_N79692: Boolean;
+  jfirst_N75319: Boolean;
   l_isSelected: Integer;
   l_selectedChoiceLabel: Integer;
   l_gameFeature: Integer;
@@ -161,14 +161,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N79692 := True;
+  jfirst_N75319 := True;
   while True do
   begin
-    if (not jfirst_N79692) then
+    if (not jfirst_N75319) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79692 := False;
+    jfirst_N75319 := False;
     if (not (l_index < jr_alen(l_selectedArray_return))) then
     begin
       Break;
@@ -263,7 +263,7 @@ var
   l_total: Integer;
   l_features: Integer;
   l_index: Integer;
-  jfirst_N80794: Boolean;
+  jfirst_N76421: Boolean;
   l_isSelected: Integer;
   l_selectedChoiceLabel: Integer;
   l_gameFeature: Integer;
@@ -316,14 +316,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N80794 := True;
+  jfirst_N76421 := True;
   while True do
   begin
-    if (not jfirst_N80794) then
+    if (not jfirst_N76421) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80794 := False;
+    jfirst_N76421 := False;
     if (not (l_index < jr_alen(l_selectedArray_return))) then
     begin
       Break;
@@ -407,7 +407,7 @@ var
   l_selectedArray_return: Integer;
   l_total: Integer;
   l_index: Integer;
-  jfirst_N81850: Boolean;
+  jfirst_N77477: Boolean;
   l_isSelected: Integer;
   l_selectedChoiceLabel: Integer;
 begin
@@ -453,14 +453,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N81850 := True;
+  jfirst_N77477 := True;
   while True do
   begin
-    if (not jfirst_N81850) then
+    if (not jfirst_N77477) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81850 := False;
+    jfirst_N77477 := False;
     if (not (l_index < jr_alen(l_selectedArray_return))) then
     begin
       Break;
@@ -567,7 +567,7 @@ var
   l_anyType: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N83075: Boolean;
+  jfirst_N78702: Boolean;
 begin
   Result := 0;
   l_selectedChoiceLabel := p_selectedChoiceLabel;
@@ -599,14 +599,14 @@ begin
   l_anyType := 0;
   l_size := jr_alen(l_objectArray);
   l_index := 0;
-  jfirst_N83075 := True;
+  jfirst_N78702 := True;
   while True do
   begin
-    if (not jfirst_N83075) then
+    if (not jfirst_N78702) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83075 := False;
+    jfirst_N78702 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -642,7 +642,7 @@ var
   l_addIndex: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N83518: Boolean;
+  jfirst_N79145: Boolean;
 begin
   Result := 0;
   l_gameFeature := p_gameFeature;
@@ -668,14 +668,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N83518 := True;
+    jfirst_N79145 := True;
     while True do
     begin
-      if (not jfirst_N83518) then
+      if (not jfirst_N79145) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N83518 := False;
+      jfirst_N79145 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

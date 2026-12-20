@@ -193,7 +193,7 @@ var
   l_y: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70862: Boolean;
+  jfirst_N77379: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -207,14 +207,14 @@ begin
   end;
   l_size := jr_alen(TextAnimation__uget_textArrayP(this));
   l_index := 0;
-  jfirst_N70862 := True;
+  jfirst_N77379 := True;
   while True do
   begin
-    if (not jfirst_N70862) then
+    if (not jfirst_N77379) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70862 := False;
+    jfirst_N77379 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -258,7 +258,7 @@ var
   l_endIndex: Integer;
   l_textArray: Integer;
   l_size: Integer;
-  jfirst_N71935: Boolean;
+  jfirst_N78452: Boolean;
 begin
   Result := 0;
   l_text := p_text;
@@ -322,14 +322,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N71935 := True;
+    jfirst_N78452 := True;
     while True do
     begin
-      if (not jfirst_N71935) then
+      if (not jfirst_N78452) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71935 := False;
+      jfirst_N78452 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

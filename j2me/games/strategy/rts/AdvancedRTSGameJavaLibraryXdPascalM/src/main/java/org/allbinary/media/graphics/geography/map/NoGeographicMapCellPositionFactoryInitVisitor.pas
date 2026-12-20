@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(this: Integer; p_tiledLayer: Integer; p_cellPosition: Integer): Integer;
+function NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition(this: Integer; p_tiledLayer: Integer; p_cellPosition: Integer): Integer;
 var
   l_tiledLayer: Integer;
   l_cellPosition: Integer;

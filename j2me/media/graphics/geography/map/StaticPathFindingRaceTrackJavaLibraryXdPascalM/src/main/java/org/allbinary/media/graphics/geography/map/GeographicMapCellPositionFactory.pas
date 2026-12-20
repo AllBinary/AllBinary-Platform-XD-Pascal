@@ -66,7 +66,7 @@ begin
   end;
   Result := this;
 end;
-function GeographicMapCellPositionFactory__m_getInstance_1__pO(this: Integer; p_geographicMapInterface: Integer): Integer;
+function GeographicMapCellPositionFactory__m_getInstance_1__pO__xBasicGeographicMap(this: Integer; p_geographicMapInterface: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_commonStrings: Integer;
@@ -87,7 +87,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_geographicMapCellPositionFactoryCanBeNull := jm_get_1__hU(GeographicMapCellPositionFactory__sget_hashtable(), jm_getDataId_0(l_allBinaryTiledLayer));
+  l_geographicMapCellPositionFactoryCanBeNull := jm_get_1__hU__xInteger(GeographicMapCellPositionFactory__sget_hashtable(), jm_getDataId_0(l_allBinaryTiledLayer));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -107,7 +107,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_put_2__hUO(GeographicMapCellPositionFactory__sget_hashtable(), jm_getDataId_0(l_allBinaryTiledLayer), l_geographicMapCellPositionFactoryCanBeNull);
+    jm_put_2__hUO__xInteger_Any(GeographicMapCellPositionFactory__sget_hashtable(), jm_getDataId_0(l_allBinaryTiledLayer), l_geographicMapCellPositionFactoryCanBeNull);
     if (jexc <> 0) then
     begin
       Result := 0;

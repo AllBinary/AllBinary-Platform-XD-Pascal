@@ -84,7 +84,7 @@ begin
   WaypointPathRunnableBase__uset_runningP(this, l_isRunning);
   Result := 0;
 end;
-function WaypointPathRunnableBase__m_setThread_1__pO(this: Integer; p_thread: Integer): Integer;
+function WaypointPathRunnableBase__m_setThread_1__pO__xThread(this: Integer; p_thread: Integer): Integer;
 var
   l_thread: Integer;
 begin
@@ -92,7 +92,7 @@ begin
   l_thread := p_thread;
   Result := 0;
 end;
-function WaypointPathRunnableBase__m_setTargetLayer_1__pO(this: Integer; p_waypointLayer: Integer): Integer;
+function WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface(this: Integer; p_waypointLayer: Integer): Integer;
 var
   l_waypointLayer: Integer;
 begin
@@ -136,7 +136,7 @@ begin
   Result := WaypointPathRunnableBase__uget_targetPathFindingLayer(this);
   Exit;
 end;
-function WaypointPathRunnableBase__m_setUnitLayer_1__pO(this: Integer; p_unitLayer: Integer): Integer;
+function WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface(this: Integer; p_unitLayer: Integer): Integer;
 var
   l_unitLayer: Integer;
 begin

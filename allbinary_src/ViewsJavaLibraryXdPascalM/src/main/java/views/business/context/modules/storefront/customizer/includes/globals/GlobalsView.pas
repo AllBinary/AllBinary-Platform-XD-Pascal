@@ -64,7 +64,7 @@ end;
 function GlobalsView__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, GlobalsView__uget_globalsValidation(this));
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, GlobalsView__uget_globalsValidation(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -72,16 +72,22 @@ begin
   end;
   Result := 0;
 end;
-function GlobalsView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function GlobalsView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
+  jreturn_N71913: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_document := p_document;
   while True do
   begin
-    Result := jm_toXmlNode_1__hO(GlobalsView__uget_globalsValidation(this), l_document);
+    jreturn_N71913 := jm_toXmlNode_1__hO__xDocument(GlobalsView__uget_globalsValidation(this), l_document);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71913;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -113,6 +119,7 @@ begin
 end;
 function GlobalsView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N72199: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -123,7 +130,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N72199 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72199;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -57,7 +57,7 @@ begin
   end;
   Result := this;
 end;
-function ImageServlet__m_processRequest_2__pOO(this: Integer; p_request: Integer; p_response: Integer): Integer;
+function ImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse(this: Integer; p_request: Integer; p_response: Integer): Integer;
 var
   l_request: Integer;
   l_response: Integer;
@@ -67,7 +67,7 @@ var
   l_outputStream: Integer;
   l_byteArray: Integer;
   l_e: Integer;
-  jsave_N71279: Integer;
+  jsave_N71570: Integer;
 begin
   Result := 0;
   l_request := p_request;
@@ -75,7 +75,7 @@ begin
   l_inputStream := 0;
   while True do
   begin
-    jm_init_1__hO(BlisketServletUtil__s_getInstance_0(), l_request);
+    jm_init_1__hO__xHttpServletRequest(BlisketServletUtil__s_getInstance_0(), l_request);
     if (jexc <> 0) then
     begin
       Break;
@@ -90,7 +90,7 @@ begin
     begin
       Break;
     end;
-    l_inputStream := jm_getFileLocal_1__hO(CloudStreamUtil__s_getInstance_0(), l_file);
+    l_inputStream := jm_getFileLocal_1__hO__xAbFile(CloudStreamUtil__s_getInstance_0(), l_file);
     if (jexc <> 0) then
     begin
       Break;
@@ -100,7 +100,7 @@ begin
     begin
       Break;
     end;
-    l_byteArray := jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_outputStream, jr_newArray(16384));
+    l_byteArray := jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_outputStream, jr_newArray(16384));
     if (jexc <> 0) then
     begin
       Break;
@@ -110,7 +110,7 @@ begin
     begin
       Break;
     end;
-    jm_write_1__hA(jm_getOutputStream_0(l_response), l_byteArray);
+    jm_write_1__hA__xbyteA(jm_getOutputStream_0(l_response), l_byteArray);
     if (jexc <> 0) then
     begin
       Break;
@@ -131,7 +131,7 @@ begin
       end;
     end;
   end;
-  jsave_N71279 := jexc;
+  jsave_N71570 := jexc;
   jexc := 0;
   jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response));
   if (jexc <> 0) then
@@ -139,7 +139,7 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream) = 0) then
+  if (jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream) = 0) then
   begin
     jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND());
     if (jexc <> 0) then
@@ -150,7 +150,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N71279;
+    jexc := jsave_N71570;
   end;
   if (jexc <> 0) then
   begin
@@ -159,7 +159,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageServlet__m_doGet_2__pOO(this: Integer; p_request: Integer; p_response: Integer): Integer;
+function ImageServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse(this: Integer; p_request: Integer; p_response: Integer): Integer;
 var
   l_request: Integer;
   l_response: Integer;
@@ -167,7 +167,7 @@ begin
   Result := 0;
   l_request := p_request;
   l_response := p_response;
-  jm_processRequest_2__hOO(this, l_request, l_response);
+  jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -175,7 +175,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageServlet__m_doPost_2__pOO(this: Integer; p_request: Integer; p_response: Integer): Integer;
+function ImageServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse(this: Integer; p_request: Integer; p_response: Integer): Integer;
 var
   l_request: Integer;
   l_response: Integer;
@@ -183,7 +183,7 @@ begin
   Result := 0;
   l_request := p_request;
   l_response := p_response;
-  jm_processRequest_2__hOO(this, l_request, l_response);
+  jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response);
   if (jexc <> 0) then
   begin
     Result := 0;

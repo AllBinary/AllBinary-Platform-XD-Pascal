@@ -61,7 +61,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setBufferedImages_1__hA(this, jr_newArray(2));
+  jm_setBufferedImages_1__hA__xBufferedImageA(this, jr_newArray(2));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -139,13 +139,13 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this), jr_concat(jr_str(jls_67346dcc279a8dfa), jm_toString_1__hO(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this)));
+    jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this), jr_concat(jr_str(jls_67346dcc279a8dfa), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this), jr_concat(jr_str(jls_7b874c4cf36924b6), jm_toString_1__hO(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this)));
+    jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this), jr_concat(jr_str(jls_7b874c4cf36924b6), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -179,13 +179,13 @@ begin
   Result := ImageComparisonSearch__uget_matchingPercent(this);
   Exit;
 end;
-function ImageComparisonSearch__m_add_1__pO(this: Integer; p_pixel: Integer): Integer;
+function ImageComparisonSearch__m_add_1__pO__xPixelDelta(this: Integer; p_pixel: Integer): Integer;
 var
   l_pixel: Integer;
 begin
   Result := 0;
   l_pixel := p_pixel;
-  jm_add_1__hO(ImageComparisonSearch__uget_nonMatchingPixelVector(this), l_pixel);
+  jm_add_1__hO__xPixelDelta(ImageComparisonSearch__uget_nonMatchingPixelVector(this), l_pixel);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -211,7 +211,7 @@ begin
   Result := ImageComparisonSearch__uget_bufferedImages(this);
   Exit;
 end;
-function ImageComparisonSearch__m_setBufferedImages_1__pA(this: Integer; p_bufferedImages: Integer): Integer;
+function ImageComparisonSearch__m_setBufferedImages_1__pA__xBufferedImageA(this: Integer; p_bufferedImages: Integer): Integer;
 var
   l_bufferedImages: Integer;
 begin

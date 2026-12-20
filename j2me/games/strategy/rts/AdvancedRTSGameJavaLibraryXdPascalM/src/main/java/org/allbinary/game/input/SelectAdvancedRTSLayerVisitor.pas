@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function SelectAdvancedRTSLayerVisitor__m_visit_1__pO(this: Integer; p_anyType: Integer): Integer;
+function SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
   l_selectedLayer: Integer;
@@ -60,7 +60,7 @@ var
   l_currentRTSLayer: Integer;
   l_unitLayer: Integer;
   l_index: Integer;
-  jfirst_N78922: Boolean;
+  jfirst_N78945: Boolean;
 begin
   Result := 0;
   l_anyType := p_anyType;
@@ -83,14 +83,14 @@ begin
     l_currentRTSLayer := 0;
     l_unitLayer := 0;
     l_index := (jm_size_0(l_list) - 1);
-    jfirst_N78922 := True;
+    jfirst_N78945 := True;
     while True do
     begin
-      if (not jfirst_N78922) then
+      if (not jfirst_N78945) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N78922 := False;
+      jfirst_N78945 := False;
       if (not (l_index >= 0)) then
       begin
         Break;

@@ -302,7 +302,7 @@ begin
     Exit;
   end;
   StoreFront__initFields(this);
-  jm_getFormData_1__hU(this, jm_toHashMap_0(RequestParams__new_1(l_request)));
+  jm_getFormData_1__hU__xHashMap(this, jm_toHashMap_0(RequestParams__new_1(l_request)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -317,7 +317,7 @@ begin
       Exit;
     end;
   end;
-  jm_setContextConfigurationInterface_1__hU(this, jm_getInstance_1__hS(ContextConfigurationInterfaceFactory__s_getInstance_0(), jr_str(jls_e3afed0047b08059)));
+  jm_setContextConfigurationInterface_1__hU__xContextConfigurationInterface(this, jm_getInstance_1__hS(ContextConfigurationInterfaceFactory__s_getInstance_0(), jr_str(jls_e3afed0047b08059)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -355,7 +355,7 @@ begin
     Exit;
   end;
   StoreFront__initFields(this);
-  jm_getFormData_1__hO(this, l_hashMap);
+  jm_getFormData_1__hO__xHashMap(this, l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -375,7 +375,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setContextConfigurationInterface_1__hU(this, jm_getInstance_1__hO(ContextConfigurationInterfaceFactory__s_getInstance_0(), l_document));
+    jm_setContextConfigurationInterface_1__hU__xContextConfigurationInterface(this, jm_getInstance_1__hO__xDocument(ContextConfigurationInterfaceFactory__s_getInstance_0(), l_document));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -417,7 +417,7 @@ begin
   end;
   Result := 0;
 end;
-function StoreFront__m_createPath_2__pSO(this: Integer; p_key: Integer; p_hashMap: Integer): Integer;
+function StoreFront__m_createPath_2__pSO__xString_HashMap(this: Integer; p_key: Integer; p_hashMap: Integer): Integer;
 var
   l_key: Integer;
   l_hashMap: Integer;
@@ -425,10 +425,10 @@ begin
   Result := 0;
   l_key := p_key;
   l_hashMap := p_hashMap;
-  Result := AbPath__new_2(jm_create_3__hSSO(this, StoreFront__uget_EMPTY_STRING(this), l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+  Result := AbPath__new_2(jm_create_3__hSSO__xString_String_HashMap(this, StoreFront__uget_EMPTY_STRING(this), l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
   Exit;
 end;
-function StoreFront__m_createPath_3__pSSO(this: Integer; p_append: Integer; p_key: Integer; p_hashMap: Integer): Integer;
+function StoreFront__m_createPath_3__pSSO__xString_String_HashMap(this: Integer; p_append: Integer; p_key: Integer; p_hashMap: Integer): Integer;
 var
   l_append: Integer;
   l_key: Integer;
@@ -438,10 +438,10 @@ begin
   l_append := p_append;
   l_key := p_key;
   l_hashMap := p_hashMap;
-  Result := AbPath__new_2(jm_create_3__hSSO(this, l_append, l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+  Result := AbPath__new_2(jm_create_3__hSSO__xString_String_HashMap(this, l_append, l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
   Exit;
 end;
-function StoreFront__m_get_2__pSO(this: Integer; p_key: Integer; p_hashMap: Integer): Integer;
+function StoreFront__m_get_2__pSO__xString_HashMap(this: Integer; p_key: Integer; p_hashMap: Integer): Integer;
 var
   l_key: Integer;
   l_hashMap: Integer;
@@ -449,10 +449,10 @@ begin
   Result := 0;
   l_key := p_key;
   l_hashMap := p_hashMap;
-  Result := jm_create_3__hSSO(this, StoreFront__uget_EMPTY_STRING(this), l_key, l_hashMap);
+  Result := jm_create_3__hSSO__xString_String_HashMap(this, StoreFront__uget_EMPTY_STRING(this), l_key, l_hashMap);
   Exit;
 end;
-function StoreFront__m_create_3__pSSO(this: Integer; p_append: Integer; p_key: Integer; p_hashMap: Integer): Integer;
+function StoreFront__m_create_3__pSSO__xString_String_HashMap(this: Integer; p_append: Integer; p_key: Integer; p_hashMap: Integer): Integer;
 var
   l_append: Integer;
   l_key: Integer;
@@ -489,7 +489,7 @@ begin
   end;
   Result := 0;
 end;
-function StoreFront__m_getFormData_1__pO(this: Integer; p_storeHashMap: Integer): Integer;
+function StoreFront__m_getFormData_1__pO__xHashMap(this: Integer; p_storeHashMap: Integer): Integer;
 var
   l_storeHashMap: Integer;
   l_storeFrontData: Integer;
@@ -520,7 +520,7 @@ begin
     Result := 0;
     Exit;
   end;
-  StoreFront__uset_homeHostNamePath(this, jm_createPath_2__hSO(this, jgetf_HOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap));
+  StoreFront__uset_homeHostNamePath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_HOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -532,7 +532,7 @@ begin
     Result := 0;
     Exit;
   end;
-  StoreFront__uset_hostNamePath(this, jm_createPath_2__hSO(this, jgetf_HOSTNAMEPATH(l_storeFrontData), l_storeHashMap));
+  StoreFront__uset_hostNamePath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_HOSTNAMEPATH(l_storeFrontData), l_storeHashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -544,7 +544,7 @@ begin
     Result := 0;
     Exit;
   end;
-  StoreFront__uset_testHomeHostNamePath(this, jm_createPath_2__hSO(this, jgetf_TESTHOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap));
+  StoreFront__uset_testHomeHostNamePath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_TESTHOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -556,25 +556,25 @@ begin
     Result := 0;
     Exit;
   end;
-  StoreFront__uset_testHostNamePath(this, jm_createPath_2__hSO(this, jgetf_TESTHOSTNAMEPATH(l_storeFrontData), l_storeHashMap));
+  StoreFront__uset_testHostNamePath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_TESTHOSTNAMEPATH(l_storeFrontData), l_storeHashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  StoreFront__uset_imagePath(this, jm_createPath_3__hSSO(this, StoreFront__sget_RESOURCES(), jgetf_IMAGEPATH(l_storeFrontData), l_storeHashMap));
+  StoreFront__uset_imagePath(this, jm_createPath_3__hSSO__xString_String_HashMap(this, StoreFront__sget_RESOURCES(), jgetf_IMAGEPATH(l_storeFrontData), l_storeHashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  StoreFront__uset_staticPath(this, jm_createPath_3__hSSO(this, jr_concat(jr_str(jls_666b55c4082e2318), jgetf_SEPARATOR(AbPathData__s_getInstance_0())), jgetf_STATICPATH(l_storeFrontData), l_storeHashMap));
+  StoreFront__uset_staticPath(this, jm_createPath_3__hSSO__xString_String_HashMap(this, jr_concat(jr_str(jls_666b55c4082e2318), jgetf_SEPARATOR(AbPathData__s_getInstance_0())), jgetf_STATICPATH(l_storeFrontData), l_storeHashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  StoreFront__uset_categoryPath(this, jm_createPath_3__hSSO(this, StoreFront__sget_RESOURCES(), jgetf_CATEGORYPATH(l_storeFrontData), l_storeHashMap));
+  StoreFront__uset_categoryPath(this, jm_createPath_3__hSSO__xString_String_HashMap(this, StoreFront__sget_RESOURCES(), jgetf_CATEGORYPATH(l_storeFrontData), l_storeHashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -610,7 +610,7 @@ begin
     Result := 0;
     Exit;
   end;
-  StoreFront__uset_ftpPath(this, jm_createPath_2__hSO(this, jgetf_FTPPATH(l_storeFrontData), l_storeHashMap));
+  StoreFront__uset_ftpPath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_FTPPATH(l_storeFrontData), l_storeHashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -634,7 +634,7 @@ begin
     Result := 0;
     Exit;
   end;
-  StoreFront__uset_testFtpPath(this, jm_createPath_2__hSO(this, jgetf_TESTFTPPATH(l_storeFrontData), l_storeHashMap));
+  StoreFront__uset_testFtpPath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_TESTFTPPATH(l_storeFrontData), l_storeHashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -909,6 +909,7 @@ function StoreFront__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringValidationUtil: Integer;
   l_stringBuffer: Integer;
+  jreturn_N89710: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -924,7 +925,7 @@ begin
     begin
       Break;
     end;
-    jm_append_1(l_stringBuffer, jr_strOf(jm_nameValidationInfo_0(this)));
+    jm_append_1__hO(l_stringBuffer, jm_nameValidationInfo_0(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -1171,7 +1172,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N89710 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N89710;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -1393,6 +1399,7 @@ function StoreFront__m_getSubStores_0(this: Integer): Integer;
 var
   l_tokenizer: Integer;
   l_subStoreVector: Integer;
+  jreturn_N91481: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -1403,12 +1410,17 @@ begin
     begin
       Break;
     end;
-    l_subStoreVector := jm_getTokensFromString_2__hSO(l_tokenizer, StoreFront__uget_subStores(this), BasicArrayListD__new_0());
+    l_subStoreVector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, StoreFront__uget_subStores(this), BasicArrayListD__new_0());
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_subStoreVector;
+    jreturn_N91481 := l_subStoreVector;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N91481;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -1809,17 +1821,17 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jm_create_1__hO(StoreFront__uget_directory(this), l_storeAbPath) = 0) then
+  if (jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), l_storeAbPath) = 0) then
   begin
     Result := 0;
     Exit;
   end;
-  if (jm_create_1__hO(StoreFront__uget_directory(this), AbPath__new_2((l_storeAbPath + jm_getCategoryPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) = 0) then
+  if (jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), AbPath__new_2((l_storeAbPath + jm_getCategoryPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) = 0) then
   begin
     Result := 0;
     Exit;
   end;
-  if (jm_create_1__hO(StoreFront__uget_directory(this), AbPath__new_2((l_storeAbPath + jm_getStaticPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) = 0) then
+  if (jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), AbPath__new_2((l_storeAbPath + jm_getStaticPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) = 0) then
   begin
     Result := 0;
     Exit;
@@ -1952,7 +1964,7 @@ begin
     end;
     if (l_current = 0) then
     begin
-      if (jm_create_1__hO(StoreFront__uget_directory(this), l_toDirectoryAbPath) = 0) then
+      if (jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), l_toDirectoryAbPath) = 0) then
       begin
         jthrow(Exception__new_1(jr_concat(jr_str(jls_5a32956493f87ed7), jm_toString_0(l_toDirectoryAbPath))));
         if (jexc <> 0) then
@@ -1965,7 +1977,7 @@ begin
     l_installTotal := jidiv(((l_total * 93)), 100);
     if (l_current < l_viewTotal) then
     begin
-      l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_fromSpecialDirectoryAbPath);
+      l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromSpecialDirectoryAbPath);
       if (jexc <> 0) then
       begin
         Break;
@@ -1975,7 +1987,7 @@ begin
         l_halfViewTotal := jidiv(l_viewTotal, 2);
         if (l_current < l_halfViewTotal) then
         begin
-          jm_installViews_4__hOOII(this, l_fromSpecialDirectoryAbPath, l_toDirectoryAbPath, l_current, l_halfViewTotal);
+          jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this, l_fromSpecialDirectoryAbPath, l_toDirectoryAbPath, l_current, l_halfViewTotal);
           if (jexc <> 0) then
           begin
             Break;
@@ -1983,7 +1995,7 @@ begin
         end
         else if (l_current < l_viewTotal) then
         begin
-          jm_installViews_4__hOOII(this, l_fromDirectoryAbPath, l_toDirectoryAbPath, (l_current - l_halfViewTotal), (l_viewTotal - l_halfViewTotal));
+          jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this, l_fromDirectoryAbPath, l_toDirectoryAbPath, (l_current - l_halfViewTotal), (l_viewTotal - l_halfViewTotal));
           if (jexc <> 0) then
           begin
             Break;
@@ -1992,7 +2004,7 @@ begin
       end
       else
       begin
-        jm_installViews_4__hOOII(this, l_fromDirectoryAbPath, l_toDirectoryAbPath, l_current, l_viewTotal);
+        jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this, l_fromDirectoryAbPath, l_toDirectoryAbPath, l_current, l_viewTotal);
         if (jexc <> 0) then
         begin
           Break;
@@ -2001,7 +2013,7 @@ begin
     end
     else if (l_current < l_installTotal) then
     begin
-      jm_installResources_3__hOII(this, l_fromDirectoryAbPath, (l_current - l_viewTotal), (l_installTotal - l_viewTotal));
+      jm_installResources_3__hOII__xAbPath_int_int(this, l_fromDirectoryAbPath, (l_current - l_viewTotal), (l_installTotal - l_viewTotal));
       if (jexc <> 0) then
       begin
         Break;
@@ -2009,7 +2021,7 @@ begin
     end
     else
     begin
-      jm_installMedia_3__hOII(this, l_fromDirectoryAbPath, (l_current - l_installTotal), (l_total - l_installTotal));
+      jm_installMedia_3__hOII__xAbPath_int_int(this, l_fromDirectoryAbPath, (l_current - l_installTotal), (l_total - l_installTotal));
       if (jexc <> 0) then
       begin
         Break;
@@ -2044,7 +2056,7 @@ begin
   end;
   Result := 0;
 end;
-function StoreFront__m_installViews_4__pOOII(this: Integer; p_fromDirectoryAbPath: Integer; p_toDirectoryAbPath: Integer; p_current: Integer; p_total: Integer): Integer;
+function StoreFront__m_installViews_4__pOOII__xAbPath_AbPath_int_int(this: Integer; p_fromDirectoryAbPath: Integer; p_toDirectoryAbPath: Integer; p_current: Integer; p_total: Integer): Integer;
 var
   l_fromDirectoryAbPath: Integer;
   l_toDirectoryAbPath: Integer;
@@ -2056,7 +2068,7 @@ begin
   l_toDirectoryAbPath := p_toDirectoryAbPath;
   l_current := p_current;
   l_total := p_total;
-  jm_copyDirectoryPortion_6__hOOZZII(FileUtil__s_getInstance_0(), l_fromDirectoryAbPath, l_toDirectoryAbPath, 1, 0, l_current, l_total);
+  jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int(FileUtil__s_getInstance_0(), l_fromDirectoryAbPath, l_toDirectoryAbPath, 1, 0, l_current, l_total);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2064,7 +2076,7 @@ begin
   end;
   Result := 0;
 end;
-function StoreFront__m_installResources_3__pOII(this: Integer; p_fromDirectoryAbPath: Integer; p_current: Integer; p_total: Integer): Integer;
+function StoreFront__m_installResources_3__pOII__xAbPath_int_int(this: Integer; p_fromDirectoryAbPath: Integer; p_current: Integer; p_total: Integer): Integer;
 var
   l_fromDirectoryAbPath: Integer;
   l_current: Integer;
@@ -2125,7 +2137,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getCurrentHomeHostNamePath_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getCurrentHomeHostNamePath_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2137,7 +2149,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getCategoryPath_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getCategoryPath_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2149,7 +2161,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_copyDirectoryPortion_6__hOOZZII(FileUtil__s_getInstance_0(), l_installCategoryAbPath, l_categoryAbPath, 1, 0, l_current, l_total);
+  jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int(FileUtil__s_getInstance_0(), l_installCategoryAbPath, l_categoryAbPath, 1, 0, l_current, l_total);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2157,7 +2169,7 @@ begin
   end;
   Result := 0;
 end;
-function StoreFront__m_installMedia_3__pOII(this: Integer; p_fromDirectoryAbPath: Integer; p_current: Integer; p_total: Integer): Integer;
+function StoreFront__m_installMedia_3__pOII__xAbPath_int_int(this: Integer; p_fromDirectoryAbPath: Integer; p_current: Integer; p_total: Integer): Integer;
 var
   l_fromDirectoryAbPath: Integer;
   l_current: Integer;
@@ -2218,7 +2230,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_copyDirectoryPortion_6__hOOZZII(FileUtil__s_getInstance_0(), l_viewStoreImagesDirectoryAbPath, l_storeAbPath, 1, 0, l_current, l_total);
+  jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int(FileUtil__s_getInstance_0(), l_viewStoreImagesDirectoryAbPath, l_storeAbPath, 1, 0, l_current, l_total);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2633,7 +2645,7 @@ begin
   Result := StoreFront__uget_contextConfigurationInterface(this);
   Exit;
 end;
-function StoreFront__m_setContextConfigurationInterface_1__pO(this: Integer; p_contextConfigurationInterface: Integer): Integer;
+function StoreFront__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface(this: Integer; p_contextConfigurationInterface: Integer): Integer;
 var
   l_contextConfigurationInterface: Integer;
 begin

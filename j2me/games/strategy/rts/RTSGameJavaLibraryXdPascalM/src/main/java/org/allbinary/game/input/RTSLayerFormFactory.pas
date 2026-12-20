@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function RTSLayerFormFactory__m_getInstance_1__pO(this: Integer; p_rtsLayer: Integer): Integer;
+function RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer(this: Integer; p_rtsLayer: Integer): Integer;
 var
   l_rtsLayer: Integer;
 begin

@@ -50,7 +50,7 @@ var
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67539: Boolean;
+  jfirst_N68310: Boolean;
 begin
   Result := 0;
   DomNodeListHelper__clinit();
@@ -68,19 +68,19 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67539 := True;
+  jfirst_N68310 := True;
   while True do
   begin
-    if (not jfirst_N67539) then
+    if (not jfirst_N68310) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67539 := False;
+    jfirst_N68310 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
-    jm_add_1__hS(l_vector, DomNodeHelper__s_getTextNodeValue_1__hU(jm_item_1__hI(l_nodeList, l_index)));
+    jm_add_1__hS(l_vector, DomNodeHelper__s_getTextNodeValue_1__hU__xNode(jm_item_1__hI(l_nodeList, l_index)));
     if (jexc <> 0) then
     begin
       Break;

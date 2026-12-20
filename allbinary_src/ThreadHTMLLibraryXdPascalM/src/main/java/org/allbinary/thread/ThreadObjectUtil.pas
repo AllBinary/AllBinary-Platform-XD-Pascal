@@ -73,7 +73,7 @@ begin
   Result := ThreadObjectUtil__sget_instance();
   Exit;
 end;
-function ThreadObjectUtil__m_notifyObject_1__pO(this: Integer; p_anyType: Integer): Integer;
+function ThreadObjectUtil__m_notifyObject_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -81,7 +81,7 @@ begin
   l_anyType := p_anyType;
   Result := 0;
 end;
-function ThreadObjectUtil__m_waitObject_1__pO(this: Integer; p_anyType: Integer): Integer;
+function ThreadObjectUtil__m_waitObject_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -89,7 +89,7 @@ begin
   l_anyType := p_anyType;
   Result := 0;
 end;
-function ThreadObjectUtil__m_waitObjectFor_2__pOL(this: Integer; p_anyType: Integer; p_delay: Integer): Integer;
+function ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long(this: Integer; p_anyType: Integer; p_delay: Integer): Integer;
 var
   l_anyType: Integer;
   l_delay: Integer;
@@ -99,7 +99,7 @@ begin
   l_delay := p_delay;
   Result := 0;
 end;
-function ThreadObjectUtil__m_processThread_1__pO(this: Integer; p_runnable: Integer): Integer;
+function ThreadObjectUtil__m_processThread_1__pO__xRunnable(this: Integer; p_runnable: Integer): Integer;
 var
   l_runnable: Integer;
 begin

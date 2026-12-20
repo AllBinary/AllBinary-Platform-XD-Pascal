@@ -50,6 +50,7 @@ var
   l_storeName: Integer;
   l_logUtil: Integer;
   l_storeFronts: Integer;
+  jreturn_N72710: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -69,7 +70,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_getStoreFrontInterface_1__hS(l_storeFronts, l_storeName);
+    jreturn_N72710 := jm_getStoreFrontInterface_1__hS(l_storeFronts, l_storeName);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72710;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

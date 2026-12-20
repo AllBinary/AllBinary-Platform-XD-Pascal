@@ -101,7 +101,7 @@ begin
   end;
   Result := this;
 end;
-function SelectionTool__m_setColor_1__pO(this: Integer; p_color: Integer): Integer;
+function SelectionTool__m_setColor_1__pO__xColor(this: Integer; p_color: Integer): Integer;
 var
   l_color: Integer;
 begin
@@ -121,7 +121,7 @@ begin
   Result := 0;
   Exit;
 end;
-function SelectionTool__m_setPointsInterface_1__pO(this: Integer; p_points: Integer): Integer;
+function SelectionTool__m_setPointsInterface_1__pO__xPoints(this: Integer; p_points: Integer): Integer;
 var
   l_points: Integer;
 begin
@@ -151,7 +151,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function SelectionTool__m_setFulcrumPoint_1__pO(this: Integer; p_point: Integer): Integer;
+function SelectionTool__m_setFulcrumPoint_1__pO__xGPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
 begin
@@ -217,7 +217,7 @@ var
   l_graphicItemArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77172: Boolean;
+  jfirst_N82378: Boolean;
   l_item: Integer;
 begin
   Result := 0;
@@ -259,14 +259,14 @@ begin
   end;
   l_size := jr_alen(l_graphicItemArray);
   l_index := 0;
-  jfirst_N77172 := True;
+  jfirst_N82378 := True;
   while True do
   begin
-    if (not jfirst_N77172) then
+    if (not jfirst_N82378) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77172 := False;
+    jfirst_N82378 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -373,7 +373,7 @@ begin
   Result := l_yRect;
   Exit;
 end;
-function SelectionTool__m_paint_5__pOOOII(this: Integer; p_g: Integer; p_canvasAngle: Integer; p_dimension: Integer; p_x: Integer; p_y: Integer): Integer;
+function SelectionTool__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int(this: Integer; p_g: Integer; p_canvasAngle: Integer; p_dimension: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_g: Integer;
   l_canvasAngle: Integer;
@@ -429,7 +429,7 @@ begin
   end;
   Result := 0;
 end;
-function SelectionTool__m_toDom_1__pO(this: Integer; p_canvasDom: Integer): Integer;
+function SelectionTool__m_toDom_1__pO__xCanvasDom(this: Integer; p_canvasDom: Integer): Integer;
 var
   l_canvasDom: Integer;
 begin
@@ -444,7 +444,7 @@ begin
   Result := 0;
   Exit;
 end;
-function SelectionTool__m_addPoint_1__pO(this: Integer; p_point: Integer): Integer;
+function SelectionTool__m_addPoint_1__pO__xGPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
 begin
@@ -465,7 +465,7 @@ begin
   Result := SelectionTool__sget_NAME();
   Exit;
 end;
-function SelectionTool__m_mouseClicked_3__pOII(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
+function SelectionTool__m_mouseClicked_3__pOII__xMouseEvent_int_int(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
 var
   l_mouseEvent: Integer;
   l_xPixelsPerCell: Integer;
@@ -477,7 +477,7 @@ begin
   l_yPixelsPerCell := p_yPixelsPerCell;
   Result := 0;
 end;
-function SelectionTool__m_mouseMoved_3__pOII(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
+function SelectionTool__m_mouseMoved_3__pOII__xMouseEvent_int_int(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
 var
   l_mouseEvent: Integer;
   l_xPixelsPerCell: Integer;
@@ -489,7 +489,7 @@ begin
   l_yPixelsPerCell := p_yPixelsPerCell;
   Result := 0;
 end;
-function SelectionTool__m_mouseEntered_1__pO(this: Integer; p_mouseEvent: Integer): Integer;
+function SelectionTool__m_mouseEntered_1__pO__xMouseEvent(this: Integer; p_mouseEvent: Integer): Integer;
 var
   l_mouseEvent: Integer;
 begin
@@ -497,7 +497,7 @@ begin
   l_mouseEvent := p_mouseEvent;
   Result := 0;
 end;
-function SelectionTool__m_mouseExited_1__pO(this: Integer; p_mouseEvent: Integer): Integer;
+function SelectionTool__m_mouseExited_1__pO__xMouseEvent(this: Integer; p_mouseEvent: Integer): Integer;
 var
   l_mouseEvent: Integer;
 begin
@@ -505,7 +505,7 @@ begin
   l_mouseEvent := p_mouseEvent;
   Result := 0;
 end;
-function SelectionTool__m_mousePressed_3__pOII(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
+function SelectionTool__m_mousePressed_3__pOII__xMouseEvent_int_int(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
 var
   l_mouseEvent: Integer;
   l_xPixelsPerCell: Integer;
@@ -530,7 +530,7 @@ begin
   SelectionTool__uset_endPoint(this, SelectionTool__uget_startPoint(this));
   Result := 0;
 end;
-function SelectionTool__m_mouseReleased_3__pOII(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
+function SelectionTool__m_mouseReleased_3__pOII__xMouseEvent_int_int(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
 var
   l_mouseEvent: Integer;
   l_xPixelsPerCell: Integer;
@@ -561,7 +561,7 @@ begin
   end;
   Result := 0;
 end;
-function SelectionTool__m_mouseDragged_3__pOII(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
+function SelectionTool__m_mouseDragged_3__pOII__xMouseEvent_int_int(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
 var
   l_mouseEvent: Integer;
   l_xPixelsPerCell: Integer;
@@ -579,7 +579,7 @@ begin
   end;
   Result := 0;
 end;
-function SelectionTool__m_keyPressed_1__pO(this: Integer; p_keyEvent: Integer): Integer;
+function SelectionTool__m_keyPressed_1__pO__xAwtKeyEvent(this: Integer; p_keyEvent: Integer): Integer;
 var
   l_keyEvent: Integer;
 begin
@@ -591,7 +591,7 @@ begin
   end;
   Result := 0;
 end;
-function SelectionTool__m_keyReleased_1__pO(this: Integer; p_keyEvent: Integer): Integer;
+function SelectionTool__m_keyReleased_1__pO__xAwtKeyEvent(this: Integer; p_keyEvent: Integer): Integer;
 var
   l_keyEvent: Integer;
 begin
@@ -603,7 +603,7 @@ begin
   end;
   Result := 0;
 end;
-function SelectionTool__m_keyTyped_1__pO(this: Integer; p_keyEvent: Integer): Integer;
+function SelectionTool__m_keyTyped_1__pO__xAwtKeyEvent(this: Integer; p_keyEvent: Integer): Integer;
 var
   l_keyEvent: Integer;
 begin

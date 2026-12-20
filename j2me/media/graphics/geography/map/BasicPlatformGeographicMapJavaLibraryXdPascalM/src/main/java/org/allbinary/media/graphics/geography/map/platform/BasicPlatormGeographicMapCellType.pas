@@ -34,7 +34,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hU(l_types, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_type));
+  jm_add_1__hU__xInteger(l_types, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_type));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -139,7 +139,7 @@ begin
   end;
   Result := this;
 end;
-function BasicPlatormGeographicMapCellType__m_isType_1__pO(this: Integer; p_type: Integer): Integer;
+function BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType(this: Integer; p_type: Integer): Integer;
 var
   l_type: Integer;
 begin

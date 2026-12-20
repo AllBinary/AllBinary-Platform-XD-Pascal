@@ -82,11 +82,12 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function PaymentGatewayView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function PaymentGatewayView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_hashMap: Integer;
   l_paymentGatewayNode: Integer;
+  jreturn_N73126: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -111,12 +112,17 @@ begin
     begin
       Break;
     end;
-    l_paymentGatewayNode := ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap);
+    l_paymentGatewayNode := ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_paymentGatewayNode;
+    jreturn_N73126 := l_paymentGatewayNode;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73126;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

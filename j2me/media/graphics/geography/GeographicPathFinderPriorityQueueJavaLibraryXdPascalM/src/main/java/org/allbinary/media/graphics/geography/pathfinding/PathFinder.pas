@@ -87,7 +87,7 @@ begin
   end;
   Result := this;
 end;
-function PathFinder__m_init_1__pO(this: Integer; p_geographicMapInterface: Integer): Integer;
+function PathFinder__m_init_1__pO__xBasicGeographicMap(this: Integer; p_geographicMapInterface: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_tiledLayer: Integer;
@@ -96,9 +96,9 @@ var
   l_sizeX: Integer;
   l_sizeY: Integer;
   l_column: Integer;
-  jfirst_N71817: Boolean;
+  jfirst_N72703: Boolean;
   l_row: Integer;
-  jfirst_N71825: Boolean;
+  jfirst_N72711: Boolean;
   l_geographicMapCellType: Integer;
   l_raceTrackGeographicMapCellType: Integer;
 begin
@@ -132,32 +132,32 @@ begin
     Exit;
   end;
   l_column := 0;
-  jfirst_N71817 := True;
+  jfirst_N72703 := True;
   while True do
   begin
-    if (not jfirst_N71817) then
+    if (not jfirst_N72703) then
     begin
       l_column := (l_column + 1);
     end;
-    jfirst_N71817 := False;
+    jfirst_N72703 := False;
     if (not (l_column < l_sizeX)) then
     begin
       Break;
     end;
     l_row := 0;
-    jfirst_N71825 := True;
+    jfirst_N72711 := True;
     while True do
     begin
-      if (not jfirst_N71825) then
+      if (not jfirst_N72711) then
       begin
         l_row := (l_row + 1);
       end;
-      jfirst_N71825 := False;
+      jfirst_N72711 := False;
       if (not (l_row < l_sizeY)) then
       begin
         Break;
       end;
-      l_geographicMapCellType := jm_getCellTypeAt_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row));
+      l_geographicMapCellType := jm_getCellTypeAt_1__hU__xGeographicMapCellPosition(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row));
       if (jexc <> 0) then
       begin
         Break;
@@ -186,11 +186,12 @@ begin
   end;
   Result := 0;
 end;
-function PathFinder__m_searchTotalPath_3__pOOI(this: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer; p_totalPaths: Integer): Integer;
+function PathFinder__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int(this: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer; p_totalPaths: Integer): Integer;
 var
   l_startPathFindingNodeList: Integer;
   l_endPathFindingNodeList: Integer;
   l_totalPaths: Integer;
+  jreturn_N73263: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -200,7 +201,12 @@ begin
   l_totalPaths := p_totalPaths;
   while True do
   begin
-    Result := jm_search_2__hOO__xPathFindingNode_PathFindingNode(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0));
+    jreturn_N73263 := jm_search_2__hOO__xPathFindingNode_PathFindingNode(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73263;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -229,7 +235,7 @@ begin
   end;
   Result := 0;
 end;
-function PathFinder__m_searchTotalPathN_4__pOOIO(this: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer; p_totalPaths: Integer; p_multipassState: Integer): Integer;
+function PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(this: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer; p_totalPaths: Integer; p_multipassState: Integer): Integer;
 var
   l_startPathFindingNodeList: Integer;
   l_endPathFindingNodeList: Integer;
@@ -262,7 +268,7 @@ begin
   Result := jm_getImmutableInstance_0(PathFinder__uget_basicArrayListUtil(this));
   Exit;
 end;
-function PathFinder__m_search_2__pOO(this: Integer; p_startPathFindingNode: Integer; p_endPathFindingNode: Integer): Integer;
+function PathFinder__m_search_2__pOO__xPathFindingNode_PathFindingNode(this: Integer; p_startPathFindingNode: Integer; p_endPathFindingNode: Integer): Integer;
 var
   l_startPathFindingNode: Integer;
   l_endPathFindingNode: Integer;
@@ -293,7 +299,7 @@ begin
   Result := l_pathList;
   Exit;
 end;
-function PathFinder__m_searchStart_3__pOOO(this: Integer; p_startPathFindingNode: Integer; p_endPathFindingNode: Integer; p_multipassState: Integer): Integer;
+function PathFinder__m_searchStart_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState(this: Integer; p_startPathFindingNode: Integer; p_endPathFindingNode: Integer; p_multipassState: Integer): Integer;
 var
   l_startPathFindingNode: Integer;
   l_endPathFindingNode: Integer;
@@ -311,7 +317,7 @@ begin
   end;
   Result := 0;
 end;
-function PathFinder__m_searchN_3__pOOO(this: Integer; p_startPathFindingNode: Integer; p_endPathFindingNode: Integer; p_multipassState: Integer): Integer;
+function PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState(this: Integer; p_startPathFindingNode: Integer; p_endPathFindingNode: Integer; p_multipassState: Integer): Integer;
 var
   l_startPathFindingNode: Integer;
   l_endPathFindingNode: Integer;
@@ -351,7 +357,7 @@ begin
   Result := l_pathList;
   Exit;
 end;
-function PathFinder__m_findPath_2__pOO(this: Integer; p_start: Integer; p_target: Integer): Integer;
+function PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this: Integer; p_start: Integer; p_target: Integer): Integer;
 var
   l_start: Integer;
   l_target: Integer;
@@ -362,21 +368,21 @@ var
   l_sizeX: Integer;
   l_sizeY: Integer;
   l_column: Integer;
-  jfirst_N74381: Boolean;
+  jfirst_N75267: Boolean;
   l_row: Integer;
-  jfirst_N74389: Boolean;
+  jfirst_N75275: Boolean;
   l_startNode: Integer;
   l_geographicMapInterface: Integer;
   l_basicGeographicMapCellPositionFactory: Integer;
   l_allBinaryTiledLayer: Integer;
   l_targetNode: Integer;
   l_current: Integer;
-  jfirst_N75163: Boolean;
+  jfirst_N76049: Boolean;
   l_neighbor: Integer;
   l_neighborInfo: Integer;
   l_calculatedCost: Integer;
-  jfirst_N75390: Boolean;
-  jfirst_N75398: Boolean;
+  jfirst_N76276: Boolean;
+  jfirst_N76284: Boolean;
 begin
   Result := 0;
   l_start := p_start;
@@ -415,27 +421,27 @@ begin
     Exit;
   end;
   l_column := 0;
-  jfirst_N74381 := True;
+  jfirst_N75267 := True;
   while True do
   begin
-    if (not jfirst_N74381) then
+    if (not jfirst_N75267) then
     begin
       l_column := (l_column + 1);
     end;
-    jfirst_N74381 := False;
+    jfirst_N75267 := False;
     if (not (l_column < l_sizeX)) then
     begin
       Break;
     end;
     l_row := 0;
-    jfirst_N74389 := True;
+    jfirst_N75275 := True;
     while True do
     begin
-      if (not jfirst_N74389) then
+      if (not jfirst_N75275) then
       begin
         l_row := (l_row + 1);
       end;
-      jfirst_N74389 := False;
+      jfirst_N75275 := False;
       if (not (l_row < l_sizeY)) then
       begin
         Break;
@@ -495,14 +501,14 @@ begin
     Exit;
   end;
   l_current := 0;
-  jfirst_N75163 := True;
+  jfirst_N76049 := True;
   while True do
   begin
-    if ((not jfirst_N75163) and (not (jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this)) = 0))) then
+    if ((not jfirst_N76049) and (not (jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this)) = 0))) then
     begin
       Break;
     end;
-    jfirst_N75163 := False;
+    jfirst_N76049 := False;
     l_current := jm_poll_0(PathFinder__uget_openPriorityQueue(this));
     if (jexc <> 0) then
     begin
@@ -522,32 +528,32 @@ begin
     l_neighborInfo := 0;
     l_calculatedCost := 0;
     l_column := (jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) - 1);
-    jfirst_N75390 := True;
+    jfirst_N76276 := True;
     while True do
     begin
-      if (not jfirst_N75390) then
+      if (not jfirst_N76276) then
       begin
         l_column := (l_column + 1);
       end;
-      jfirst_N75390 := False;
+      jfirst_N76276 := False;
       if (not (l_column < (jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) + 2))) then
       begin
         Break;
       end;
       l_row := (jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) - 1);
-      jfirst_N75398 := True;
+      jfirst_N76284 := True;
       while True do
       begin
-        if (not jfirst_N75398) then
+        if (not jfirst_N76284) then
         begin
           l_row := (l_row + 1);
         end;
-        jfirst_N75398 := False;
+        jfirst_N76284 := False;
         if (not (l_row < (jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) + 2))) then
         begin
           Break;
         end;
-        if (((((l_column > 0) and (l_row > 0)) and (l_column < jm_getColumns_0(l_allBinaryTiledLayer))) and (l_row < jm_getRows_0(l_allBinaryTiledLayer))) and (jm_isOnMap_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row)) <> 0)) then
+        if (((((l_column > 0) and (l_row > 0)) and (l_column < jm_getColumns_0(l_allBinaryTiledLayer))) and (l_row < jm_getRows_0(l_allBinaryTiledLayer))) and (jm_isOnMap_1__hU__xGeographicMapCellPosition(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row)) <> 0)) then
         begin
           l_neighbor := jr_aget(jr_aget(PathFinder__uget_costArray(this), l_column), l_row);
           if (jexc <> 0) then
@@ -601,7 +607,7 @@ begin
   end;
   Result := 0;
 end;
-function PathFinder__m_findPathStart_3__pOOO(this: Integer; p_start: Integer; p_target: Integer; p_multipassState: Integer): Integer;
+function PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState(this: Integer; p_start: Integer; p_target: Integer; p_multipassState: Integer): Integer;
 var
   l_start: Integer;
   l_target: Integer;
@@ -613,9 +619,9 @@ var
   l_sizeX: Integer;
   l_sizeY: Integer;
   l_column: Integer;
-  jfirst_N76756: Boolean;
+  jfirst_N77642: Boolean;
   l_row: Integer;
-  jfirst_N76764: Boolean;
+  jfirst_N77650: Boolean;
   l_startNode: Integer;
 begin
   Result := 0;
@@ -656,27 +662,27 @@ begin
     Exit;
   end;
   l_column := 0;
-  jfirst_N76756 := True;
+  jfirst_N77642 := True;
   while True do
   begin
-    if (not jfirst_N76756) then
+    if (not jfirst_N77642) then
     begin
       l_column := (l_column + 1);
     end;
-    jfirst_N76756 := False;
+    jfirst_N77642 := False;
     if (not (l_column < l_sizeX)) then
     begin
       Break;
     end;
     l_row := 0;
-    jfirst_N76764 := True;
+    jfirst_N77650 := True;
     while True do
     begin
-      if (not jfirst_N76764) then
+      if (not jfirst_N77650) then
       begin
         l_row := (l_row + 1);
       end;
-      jfirst_N76764 := False;
+      jfirst_N77650 := False;
       if (not (l_row < l_sizeY)) then
       begin
         Break;
@@ -719,7 +725,7 @@ begin
   jsetf_step(l_multipassState, (jgetf_step(l_multipassState) + 1));
   Result := 0;
 end;
-function PathFinder__m_findPathEnd_3__pOOO(this: Integer; p_start: Integer; p_target: Integer; p_multipassState: Integer): Integer;
+function PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState(this: Integer; p_start: Integer; p_target: Integer; p_multipassState: Integer): Integer;
 var
   l_start: Integer;
   l_target: Integer;
@@ -730,14 +736,14 @@ var
   l_targetNode: Integer;
   l_current: Integer;
   l_total: Integer;
-  jfirst_N77709: Boolean;
+  jfirst_N78595: Boolean;
   l_neighbor: Integer;
   l_neighborInfo: Integer;
   l_calculatedCost: Integer;
   l_column: Integer;
-  jfirst_N77936: Boolean;
+  jfirst_N78822: Boolean;
   l_row: Integer;
-  jfirst_N77944: Boolean;
+  jfirst_N78830: Boolean;
 begin
   Result := 0;
   l_start := p_start;
@@ -764,14 +770,14 @@ begin
   end;
   l_current := 0;
   l_total := 0;
-  jfirst_N77709 := True;
+  jfirst_N78595 := True;
   while True do
   begin
-    if ((not jfirst_N77709) and (not (jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this)) = 0))) then
+    if ((not jfirst_N78595) and (not (jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this)) = 0))) then
     begin
       Break;
     end;
-    jfirst_N77709 := False;
+    jfirst_N78595 := False;
     l_current := jm_poll_0(PathFinder__uget_openPriorityQueue(this));
     if (jexc <> 0) then
     begin
@@ -791,32 +797,32 @@ begin
     l_neighborInfo := 0;
     l_calculatedCost := 0;
     l_column := (jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) - 1);
-    jfirst_N77936 := True;
+    jfirst_N78822 := True;
     while True do
     begin
-      if (not jfirst_N77936) then
+      if (not jfirst_N78822) then
       begin
         l_column := (l_column + 1);
       end;
-      jfirst_N77936 := False;
+      jfirst_N78822 := False;
       if (not (l_column < (jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) + 2))) then
       begin
         Break;
       end;
       l_row := (jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) - 1);
-      jfirst_N77944 := True;
+      jfirst_N78830 := True;
       while True do
       begin
-        if (not jfirst_N77944) then
+        if (not jfirst_N78830) then
         begin
           l_row := (l_row + 1);
         end;
-        jfirst_N77944 := False;
+        jfirst_N78830 := False;
         if (not (l_row < (jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) + 2))) then
         begin
           Break;
         end;
-        if (((((l_column > 0) and (l_row > 0)) and (l_column < jm_getColumns_0(l_allBinaryTiledLayer))) and (l_row < jm_getRows_0(l_allBinaryTiledLayer))) and (jm_isOnMap_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row)) <> 0)) then
+        if (((((l_column > 0) and (l_row > 0)) and (l_column < jm_getColumns_0(l_allBinaryTiledLayer))) and (l_row < jm_getRows_0(l_allBinaryTiledLayer))) and (jm_isOnMap_1__hU__xGeographicMapCellPosition(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row)) <> 0)) then
         begin
           l_neighbor := jr_aget(jr_aget(PathFinder__uget_costArray(this), l_column), l_row);
           if (jexc <> 0) then
@@ -876,7 +882,7 @@ begin
   end;
   Result := 0;
 end;
-function PathFinder__m_extractPath_2__pOO(this: Integer; p_start: Integer; p_current: Integer): Integer;
+function PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost(this: Integer; p_start: Integer; p_current: Integer): Integer;
 var
   l_start: Integer;
   l_current: Integer;

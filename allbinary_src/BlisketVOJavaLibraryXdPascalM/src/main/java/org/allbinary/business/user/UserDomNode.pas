@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function UserDomNode__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function UserDomNode__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_EMPTY_STRING: Integer;
@@ -88,7 +88,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, UserData__sget_NAME(), l_hashMap);
+  Result := ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, UserData__sget_NAME(), l_hashMap);
   Exit;
 end;
 function UserDomNode__m_toXmlDoc_0(this: Integer): Integer;

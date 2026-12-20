@@ -67,6 +67,7 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N71572: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -78,7 +79,7 @@ begin
     begin
       Break;
     end;
-    l_helperClass := jr_classNameOf(l_anyType);
+    l_helperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -93,7 +94,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N71572 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71572;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -133,6 +139,7 @@ begin
 end;
 function OrderHistoryTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N72200: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -157,7 +164,7 @@ begin
         begin
           Break;
         end;
-        jm_print_1(jm_getOut_0(OrderHistoryTag__uget_pageContext(this)), jr_strOf(jm_setOrderStatus_0(this)));
+        jm_print_1__hO(jm_getOut_0(OrderHistoryTag__uget_pageContext(this)), jm_setOrderStatus_0(this));
         if (jexc <> 0) then
         begin
           Break;
@@ -174,7 +181,12 @@ begin
           Break;
         end;
       end;
-      Result := StoreValidationTransformTag__m_doStartTag_0(this);
+      jreturn_N72200 := StoreValidationTransformTag__m_doStartTag_0(this);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72200;
       Exit;
     end;
     jthrow(Exception__new_1(jr_str(jls_9dc8fcc0780ca77c)));

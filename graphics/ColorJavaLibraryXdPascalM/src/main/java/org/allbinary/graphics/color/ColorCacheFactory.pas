@@ -46,7 +46,7 @@ begin
   l_STATIC_BLOCK := jr_str(jls_8573e08734022cd1);
   while True do
   begin
-    jm_putF_3__hSUS(l_logUtil, jgetf_START(l_commonStrings), jr_str(jls_488ded7b3ab44e54), l_STATIC_BLOCK);
+    jm_putF_3__hSUS__xString_Class_String(l_logUtil, jgetf_START(l_commonStrings), jr_classObject(jcid_ColorCacheFactory), l_STATIC_BLOCK);
     if (jexc <> 0) then
     begin
       Break;
@@ -56,7 +56,7 @@ begin
     begin
       Break;
     end;
-    jm_putF_3__hSUS(l_logUtil, jgetf_END(l_commonStrings), jr_str(jls_488ded7b3ab44e54), l_STATIC_BLOCK);
+    jm_putF_3__hSUS__xString_Class_String(l_logUtil, jgetf_END(l_commonStrings), jr_classObject(jcid_ColorCacheFactory), l_STATIC_BLOCK);
     if (jexc <> 0) then
     begin
       Break;
@@ -67,7 +67,7 @@ begin
   begin
     l_e := jexc;
     jexc := 0;
-    jm_put_4__hSUSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jls_488ded7b3ab44e54), l_STATIC_BLOCK, l_e);
+    jm_put_4__hSUSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_classObject(jcid_ColorCacheFactory), l_STATIC_BLOCK, l_e);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -120,6 +120,5 @@ begin
   Result := ColorCacheFactory__sget_cacheInterface();
   Exit;
 end;
-// jstr jls_488ded7b3ab44e54 "ColorCacheFactory"
 // jstr jls_8573e08734022cd1 "Static Block"
 

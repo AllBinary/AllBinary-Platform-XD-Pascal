@@ -70,7 +70,7 @@ begin
   end;
   Result := this;
 end;
-function OrderItemsEntity__m_insert_2__pSO(this: Integer; p_userName: Integer; p_order: Integer): Integer;
+function OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface(this: Integer; p_userName: Integer; p_order: Integer): Integer;
 var
   l_userName: Integer;
   l_order: Integer;
@@ -83,7 +83,7 @@ var
   l_itemsArray: Integer;
   l_itemsSize: Integer;
   l_i: Integer;
-  jfirst_N79454: Boolean;
+  jfirst_N80606: Boolean;
   l_item: Integer;
   l_itemInterface: Integer;
   l_e: Integer;
@@ -131,14 +131,14 @@ begin
     end;
     l_itemsSize := jr_alen(l_itemsArray);
     l_i := 0;
-    jfirst_N79454 := True;
+    jfirst_N80606 := True;
     while True do
     begin
-      if (not jfirst_N79454) then
+      if (not jfirst_N80606) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N79454 := False;
+      jfirst_N80606 := False;
       if (not (l_i < l_itemsSize)) then
       begin
         Break;
@@ -243,7 +243,7 @@ begin
       begin
         Break;
       end;
-      jm_add_1__hU(l_vector, jm_getType_0(l_itemInterface));
+      jm_add_1__hU__xString(l_vector, jm_getType_0(l_itemInterface));
       if (jexc <> 0) then
       begin
         Break;
@@ -373,7 +373,7 @@ begin
       begin
         Break;
       end;
-      jm_insert_1__hO(this, l_vector);
+      jm_insert_1__hO__xBasicArrayList(this, l_vector);
       if (jexc <> 0) then
       begin
         Break;
@@ -454,7 +454,7 @@ begin
     begin
       Break;
     end;
-    AbSqlBean__m_updateWhere_2__hOO(this, l_whereHashMap, l_updateHashMap);
+    AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this, l_whereHashMap, l_updateHashMap);
     if (jexc <> 0) then
     begin
       Break;
@@ -488,8 +488,10 @@ var
   l_itemStatusVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N82294: Boolean;
+  jfirst_N83446: Boolean;
   l_status: Integer;
+  jreturn_N83572: Integer;
+  jreturn_N83649: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -507,14 +509,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N82294 := True;
+    jfirst_N83446 := True;
     while True do
     begin
-      if (not jfirst_N82294) then
+      if (not jfirst_N83446) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N82294 := False;
+      jfirst_N83446 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -526,7 +528,12 @@ begin
       end;
       if (jm_compareTo_1__hS(l_status, OrderHistoryData__sget_SHIPPED()) <> 0) then
       begin
-        Result := 0;
+        jreturn_N83572 := 0;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N83572;
         Exit;
       end;
     end;
@@ -534,7 +541,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N83649 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N83649;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -571,9 +583,11 @@ var
   l_itemsArray: Integer;
   l_itemsSize: Integer;
   l_i: Integer;
-  jfirst_N83165: Boolean;
+  jfirst_N84317: Boolean;
   l_itemHashMap: Integer;
   l_item: Integer;
+  jreturn_N84911: Integer;
+  jreturn_N84158: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -595,7 +609,7 @@ begin
     begin
       Break;
     end;
-    l_items := AbSqlBean__m_getRows_1__hO(this, l_keyValues);
+    l_items := AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keyValues);
     if (jexc <> 0) then
     begin
       Break;
@@ -619,14 +633,14 @@ begin
       end;
       l_itemsSize := jr_alen(l_itemsArray);
       l_i := 0;
-      jfirst_N83165 := True;
+      jfirst_N84317 := True;
       while True do
       begin
-        if (not jfirst_N83165) then
+        if (not jfirst_N84317) then
         begin
           l_i := (l_i + 1);
         end;
-        jfirst_N83165 := False;
+        jfirst_N84317 := False;
         if (not (l_i < l_itemsSize)) then
         begin
           Break;
@@ -681,7 +695,7 @@ begin
         begin
           Break;
         end;
-        jm_addItem_1__hO(l_basketReview, l_item);
+        jm_addItem_1__hO__xItem(l_basketReview, l_item);
         if (jexc <> 0) then
         begin
           Break;
@@ -691,12 +705,22 @@ begin
       begin
         Break;
       end;
-      Result := l_basketReview;
+      jreturn_N84911 := l_basketReview;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N84911;
       Exit;
     end
     else
     begin
-      Result := 0;
+      jreturn_N84158 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N84158;
       Exit;
     end;
     Break;
@@ -1309,13 +1333,13 @@ begin
   Result := AbSqlBean__m_dropTable_0(this);
   Exit;
 end;
-function OrderItemsEntity__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function OrderItemsEntity__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
 begin
   Result := 0;
   l_values := p_values;
-  AbSqlBean__m_insert_1__hO(this, l_values);
+  AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
   if (jexc <> 0) then
   begin
     Result := 0;

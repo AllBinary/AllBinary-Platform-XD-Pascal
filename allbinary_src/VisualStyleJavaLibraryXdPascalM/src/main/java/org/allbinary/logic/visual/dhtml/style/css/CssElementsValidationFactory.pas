@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function CssElementsValidationFactory__s_getInstance_1__pO(p_cssElementStyleNodeList: Integer): Integer;
+function CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList(p_cssElementStyleNodeList: Integer): Integer;
 var
   l_cssElementStyleNodeList: Integer;
   l_styles: Integer;
@@ -53,7 +53,7 @@ var
   l_cssElementStyleNode: Integer;
   l_cssValidationInterface: Integer;
   l_index: Integer;
-  jfirst_N68173: Boolean;
+  jfirst_N70118: Boolean;
 begin
   Result := 0;
   CssElementsValidationFactory__clinit();
@@ -73,14 +73,14 @@ begin
   l_cssElementStyleNode := 0;
   l_cssValidationInterface := 0;
   l_index := 0;
-  jfirst_N68173 := True;
+  jfirst_N70118 := True;
   while True do
   begin
-    if (not jfirst_N68173) then
+    if (not jfirst_N70118) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68173 := False;
+    jfirst_N70118 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -90,12 +90,12 @@ begin
     begin
       Break;
     end;
-    l_cssValidationInterface := CssElementValidationFactory__s_getInstance_1__hO(l_cssElementStyleNode);
+    l_cssValidationInterface := CssElementValidationFactory__s_getInstance_1__hO__xNode(l_cssElementStyleNode);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hO(l_styles, l_cssValidationInterface);
+    jm_add_1__hO__xValidationInterface(l_styles, l_cssValidationInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -109,7 +109,7 @@ begin
   Result := l_styles;
   Exit;
 end;
-function CssElementsValidationFactory__s_getInstance_1__pO(p_hashMap: Integer): Integer;
+function CssElementsValidationFactory__s_getInstance_1__pO__xHashMap(p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
   l_styles: Integer;

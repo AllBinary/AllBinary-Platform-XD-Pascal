@@ -66,7 +66,7 @@ begin
   Result := InventoryItemViewParentTagHelper__sget_instance();
   Exit;
 end;
-function InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO(this: Integer; p_inventoryTag: Integer): Integer;
+function InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO__xHelperTag(this: Integer; p_inventoryTag: Integer): Integer;
 var
   l_inventoryTag: Integer;
   l_validationViewHelper: Integer;
@@ -77,7 +77,7 @@ begin
   l_inventoryTag := p_inventoryTag;
   if (l_inventoryTag <> 0) then
   begin
-    jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag));
+    jm_checkForValidationViewHelper_1__hU__xAny(this, jm_getHelper_0(l_inventoryTag));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -115,7 +115,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag)));
+      jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(jm_getHelper_0(l_inventoryTag))));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -142,7 +142,7 @@ begin
   end;
   Result := 0;
 end;
-function InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO(this: Integer; p_inventoryTag: Integer): Integer;
+function InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO__xHelperTag(this: Integer; p_inventoryTag: Integer): Integer;
 var
   l_inventoryTag: Integer;
   l_validationViewHelper: Integer;
@@ -153,7 +153,7 @@ begin
   l_inventoryTag := p_inventoryTag;
   if (l_inventoryTag <> 0) then
   begin
-    jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag));
+    jm_checkForValidationViewHelper_1__hU__xAny(this, jm_getHelper_0(l_inventoryTag));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -191,7 +191,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag)));
+      jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(jm_getHelper_0(l_inventoryTag))));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -218,7 +218,7 @@ begin
   end;
   Result := 0;
 end;
-function InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO(this: Integer; p_inventoryTag: Integer): Integer;
+function InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO__xHelperTag(this: Integer; p_inventoryTag: Integer): Integer;
 var
   l_inventoryTag: Integer;
   l_validationViewHelper: Integer;
@@ -229,7 +229,7 @@ begin
   l_inventoryTag := p_inventoryTag;
   if (l_inventoryTag <> 0) then
   begin
-    jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag));
+    jm_checkForValidationViewHelper_1__hU__xAny(this, jm_getHelper_0(l_inventoryTag));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -267,7 +267,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag)));
+      jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(jm_getHelper_0(l_inventoryTag))));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -294,7 +294,7 @@ begin
   end;
   Result := 0;
 end;
-function InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO(this: Integer; p_helperObject: Integer): Integer;
+function InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO__xAny(this: Integer; p_helperObject: Integer): Integer;
 var
   l_helperObject: Integer;
   l_stringBuffer: Integer;
@@ -327,7 +327,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_helperObject));
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(l_helperObject)));
     if (jexc <> 0) then
     begin
       Result := 0;

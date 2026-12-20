@@ -91,6 +91,8 @@ var
   l_algorithm: Integer;
   l_keyData: Integer;
   l_tsUtil: Integer;
+  jreturn_N67155: Integer;
+  jreturn_N67120: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -106,12 +108,22 @@ begin
     end;
     if (jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(this)) = 0) then
     begin
-      Result := DESKeySpec__new_1(l_keyData);
+      jreturn_N67155 := DESKeySpec__new_1(l_keyData);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N67155;
       Exit;
     end
     else if (jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(this)) = 0) then
     begin
-      Result := DESedeKeySpec__new_1(l_keyData);
+      jreturn_N67120 := DESedeKeySpec__new_1(l_keyData);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N67120;
       Exit;
     end
     else

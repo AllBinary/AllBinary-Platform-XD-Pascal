@@ -75,6 +75,7 @@ var
   l_anyType: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N72255: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -86,7 +87,7 @@ begin
     begin
       Break;
     end;
-    l_method := jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str(jls_3bc464cc90217596), 0);
+    l_method := jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str(jls_3bc464cc90217596), 0);
     if (jexc <> 0) then
     begin
       Break;
@@ -96,7 +97,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N72255 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72255;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -139,6 +145,7 @@ var
   l_anyType: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N72757: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -150,7 +157,7 @@ begin
     begin
       Break;
     end;
-    l_method := jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str(jls_7fff571d51405dba), 0);
+    l_method := jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str(jls_7fff571d51405dba), 0);
     if (jexc <> 0) then
     begin
       Break;
@@ -160,7 +167,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N72757 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72757;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -200,6 +212,7 @@ begin
 end;
 function StoreFrontTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N73392: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -219,7 +232,7 @@ begin
       end;
       if (jm_compareTo_1__hS(StoreFrontTag__uget_command(this), GLOBALS2__sget_GETCURRENTLOCATION()) = 0) then
       begin
-        jm_print_1(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jr_strOf(jm_getCurrentLocation_0(this)));
+        jm_print_1__hO(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jm_getCurrentLocation_0(this));
         if (jexc <> 0) then
         begin
           Break;
@@ -227,14 +240,19 @@ begin
       end
       else if (jm_compareTo_1__hS(StoreFrontTag__uget_command(this), GLOBALS2__sget_GETCURRENTHOMELOCATION()) = 0) then
       begin
-        jm_print_1(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jr_strOf(jm_getCurrentHomeLocation_0(this)));
+        jm_print_1__hO(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jm_getCurrentHomeLocation_0(this));
         if (jexc <> 0) then
         begin
           Break;
         end;
       end;
     end;
-    Result := StoreFrontTag__uget_SKIP_BODY(this);
+    jreturn_N73392 := StoreFrontTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73392;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

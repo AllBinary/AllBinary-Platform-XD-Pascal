@@ -120,12 +120,18 @@ begin
 end;
 function AbFileItem__m_getString_0(this: Integer): Integer;
 var
+  jreturn_N72532: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jm_getString_1__hA(FileItemUtil__s_getInstance_0(), AbFileItem__uget_byteArray(this));
+    jreturn_N72532 := jm_getString_1__hA(FileItemUtil__s_getInstance_0(), AbFileItem__uget_byteArray(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72532;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -151,7 +157,7 @@ begin
   end;
   Result := 0;
 end;
-function AbFileItem__m_write_1__pO(this: Integer; p_file: Integer): Integer;
+function AbFileItem__m_write_1__pO__xFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
 begin
@@ -165,7 +171,7 @@ begin
   end;
   Result := 0;
 end;
-function AbFileItem__m_write_1__pO(this: Integer; p_file: Integer): Integer;
+function AbFileItem__m_write_1__pO__xAbFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
 begin
@@ -250,7 +256,7 @@ begin
   end;
   Result := 0;
 end;
-function AbFileItem__m_setHeaders_1__pO(this: Integer; p_fih: Integer): Integer;
+function AbFileItem__m_setHeaders_1__pO__xFileItemHeaders(this: Integer; p_fih: Integer): Integer;
 var
   l_fih: Integer;
 begin

@@ -77,7 +77,7 @@ begin
   end;
   Result := this;
 end;
-function UnitItemArrayFactory__m_createFlagItem_2__pOO(this: Integer; p_flagResources: Integer; p_layerInterfaceFactoryInterface: Integer): Integer;
+function UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface(this: Integer; p_flagResources: Integer; p_layerInterfaceFactoryInterface: Integer): Integer;
 var
   l_flagResources: Integer;
   l_layerInterfaceFactoryInterface: Integer;
@@ -106,7 +106,7 @@ begin
   Result := jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface);
   Exit;
 end;
-function UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(this: Integer; p_flagResources: Integer; p_name: Integer; p_layerInterfaceFactoryInterface: Integer): Integer;
+function UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this: Integer; p_flagResources: Integer; p_name: Integer; p_layerInterfaceFactoryInterface: Integer): Integer;
 var
   l_flagResources: Integer;
   l_name: Integer;
@@ -165,23 +165,23 @@ begin
   Result := UnitItemArrayFactory__uget_resources(this);
   Exit;
 end;
-function UnitItemArrayFactory__m_indexOf_1__pO(this: Integer; p_basicGameResources: Integer): Integer;
+function UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources(this: Integer; p_basicGameResources: Integer): Integer;
 var
   l_basicGameResources: Integer;
   l_index: Integer;
-  jfirst_N78920: Boolean;
+  jfirst_N79056: Boolean;
 begin
   Result := 0;
   l_basicGameResources := p_basicGameResources;
   l_index := (jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1);
-  jfirst_N78920 := True;
+  jfirst_N79056 := True;
   while True do
   begin
-    if (not jfirst_N78920) then
+    if (not jfirst_N79056) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N78920 := False;
+    jfirst_N79056 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

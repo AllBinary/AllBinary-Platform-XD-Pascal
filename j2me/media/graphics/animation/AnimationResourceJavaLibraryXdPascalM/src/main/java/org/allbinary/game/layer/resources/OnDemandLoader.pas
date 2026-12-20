@@ -113,7 +113,7 @@ var
   l_portion: Integer;
   l_onDemandResources: Integer;
   l_onDemandIndex: Integer;
-  jfirst_N70597: Boolean;
+  jfirst_N70827: Boolean;
 begin
   Result := 0;
   l_imageCache := p_imageCache;
@@ -122,10 +122,10 @@ begin
   l_portion := 120;
   l_onDemandResources := 0;
   l_onDemandIndex := jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this));
-  jfirst_N70597 := True;
+  jfirst_N70827 := True;
   while True do
   begin
-    jfirst_N70597 := False;
+    jfirst_N70827 := False;
     l_onDemandIndex := l_onDemandIndex - 1;
     if (not (l_onDemandIndex >= 0)) then
     begin
@@ -164,7 +164,7 @@ var
   l_onDemandArray: Integer;
   l_onDemandResources: Integer;
   l_onDemandIndex: Integer;
-  jfirst_N71221: Boolean;
+  jfirst_N71451: Boolean;
 begin
   Result := 0;
   l_layerPlacementInterfaceBasicArrayListFactoryInterface := p_layerPlacementInterfaceBasicArrayListFactoryInterface;
@@ -193,10 +193,10 @@ begin
   end;
   l_onDemandResources := 0;
   l_onDemandIndex := jr_alen(l_onDemandArray);
-  jfirst_N71221 := True;
+  jfirst_N71451 := True;
   while True do
   begin
-    jfirst_N71221 := False;
+    jfirst_N71451 := False;
     l_onDemandIndex := l_onDemandIndex - 1;
     if (not (l_onDemandIndex >= 0)) then
     begin

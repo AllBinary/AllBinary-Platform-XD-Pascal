@@ -35,13 +35,13 @@ begin
     Exit;
   end;
   OrderItemsTag__initFields(this);
-  jm_setTagHelperFactory_1__hO(this, OrderItemsHelperFactory__new_0());
+  jm_setTagHelperFactory_1__hO__xOrderItemsHelperFactory(this, OrderItemsHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTagRequestHelperFactory_1__hO(this, OrderItemsRequestHelperFactory__new_0());
+  jm_setTagRequestHelperFactory_1__hO__xOrderItemsRequestHelperFactory(this, OrderItemsRequestHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -79,10 +79,12 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N71262: Integer;
   jt_0: Integer;
   l_methodParams: Integer;
   jt_1: Integer;
   l_methodArgs: Integer;
+  jreturn_N71078: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -96,7 +98,7 @@ begin
     end;
     if (OrderItemsTag__uget_status(this) = 0) then
     begin
-      l_helperClass := jr_classNameOf(l_anyType);
+      l_helperClass := Object__m_getClass_0(l_anyType);
       if (jexc <> 0) then
       begin
         Break;
@@ -111,24 +113,29 @@ begin
       begin
         Break;
       end;
-      Result := l_result;
+      jreturn_N71262 := l_result;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71262;
       Exit;
     end
     else
     begin
-      l_helperClass := jr_classNameOf(l_anyType);
+      l_helperClass := Object__m_getClass_0(l_anyType);
       if (jexc <> 0) then
       begin
         Break;
       end;
       jt_0 := jr_newArray(1);
-      jr_aput(jt_0, 0, jr_classNameOf(OrderItemsTag__uget_status(this)));
+      jr_aput(jt_0, 0, Object__m_getClass_0(OrderItemsTag__uget_status(this)));
       l_methodParams := jt_0;
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_method := jm_getMethod_2__hSA(l_helperClass, jr_str(jls_0359d97688bdb5be), l_methodParams);
+      l_method := jm_getMethod_2__hSA__xString_ClassA(l_helperClass, jr_str(jls_0359d97688bdb5be), l_methodParams);
       if (jexc <> 0) then
       begin
         Break;
@@ -136,12 +143,17 @@ begin
       jt_1 := jr_newArray(1);
       jr_aput(jt_1, 0, OrderItemsTag__uget_status(this));
       l_methodArgs := jt_1;
-      l_result := jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs);
+      l_result := jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := l_result;
+      jreturn_N71078 := l_result;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71078;
       Exit;
     end;
     Break;
@@ -183,6 +195,8 @@ begin
 end;
 function OrderItemsTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N71735: Integer;
+  jreturn_N71811: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -199,7 +213,7 @@ begin
         end;
         if (jm_compareTo_1__hS(jm_getCommand_0(this), OrderHistoryData__sget_SETSTATUS()) = 0) then
         begin
-          jm_print_1(jm_getOut_0(OrderItemsTag__uget_pageContext(this)), jr_strOf(jm_setOrderStatus_0(this)));
+          jm_print_1__hO(jm_getOut_0(OrderItemsTag__uget_pageContext(this)), jm_setOrderStatus_0(this));
           if (jexc <> 0) then
           begin
             Break;
@@ -207,12 +221,22 @@ begin
         end
         else
         begin
-          Result := TableTag__m_doStartTag_0(this);
+          jreturn_N71735 := TableTag__m_doStartTag_0(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N71735;
           Exit;
         end;
       end;
     end;
-    Result := OrderItemsTag__uget_SKIP_BODY(this);
+    jreturn_N71811 := OrderItemsTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71811;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

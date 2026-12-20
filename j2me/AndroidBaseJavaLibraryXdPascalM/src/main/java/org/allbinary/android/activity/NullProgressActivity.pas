@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function NullProgressActivity__m_runOnUiThread_1__pO(this: Integer; p_action: Integer): Integer;
+function NullProgressActivity__m_runOnUiThread_1__pO__xRunnable(this: Integer; p_action: Integer): Integer;
 var
   l_action: Integer;
 begin

@@ -103,7 +103,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_hashMap := AbSqlBean__m_getRow_1__hO(this, l_keysAndValues);
+  l_hashMap := AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keysAndValues);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -127,7 +127,7 @@ begin
   Result := Long__s_parseLong_1__hS(l_value);
   Exit;
 end;
-function IdGeneratorEntity__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function IdGeneratorEntity__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
   l_e: Integer;
@@ -136,7 +136,7 @@ begin
   l_values := p_values;
   while True do
   begin
-    AbSqlBean__m_insert_1__hO(this, l_values);
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -205,7 +205,7 @@ begin
   end;
   Result := 0;
 end;
-function IdGeneratorEntity__m_update_2__pSO(this: Integer; p_name: Integer; p_value: Integer): Integer;
+function IdGeneratorEntity__m_update_2__pSO__xString_Long(this: Integer; p_name: Integer; p_value: Integer): Integer;
 var
   l_name: Integer;
   l_value: Integer;
@@ -232,7 +232,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_update_1__hO(this, l_map);
+  jm_update_1__hO__xHashMap(this, l_map);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -240,13 +240,13 @@ begin
   end;
   Result := 0;
 end;
-function IdGeneratorEntity__m_update_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function IdGeneratorEntity__m_update_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
 begin
   Result := 0;
   l_hashMap := p_hashMap;
-  AbSqlBean__m_updateWhere_3__hSOO(this, IdGeneratorEntity__uget_NAME(this), jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this)), l_hashMap);
+  AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, IdGeneratorEntity__uget_NAME(this), jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this)), l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;

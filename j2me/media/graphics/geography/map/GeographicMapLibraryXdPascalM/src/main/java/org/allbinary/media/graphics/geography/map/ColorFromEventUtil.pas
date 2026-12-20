@@ -79,7 +79,7 @@ begin
   Result := ColorFromEventUtil__sget_instance();
   Exit;
 end;
-function ColorFromEventUtil__m_getForegroundColor_1__pO(this: Integer; p_gameCanvasInterface: Integer): Integer;
+function ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas(this: Integer; p_gameCanvasInterface: Integer): Integer;
 var
   l_gameCanvasInterface: Integer;
   l_color: Integer;

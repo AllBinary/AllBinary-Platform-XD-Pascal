@@ -241,7 +241,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior2__m_processTick_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function UnitWaypointBehavior2__m_processTick_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
 begin
@@ -341,7 +341,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior2__m_onEnemyMovement_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function UnitWaypointBehavior2__m_onEnemyMovement_1__pO__xAdvancedRTSGameLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_anotherTargetDistance: Integer;
@@ -374,7 +374,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior2__m_processPossibleTarget_2__pOI(this: Integer; p_layerInterface: Integer; p_anotherTargetDistance: Integer): Integer;
+function UnitWaypointBehavior2__m_processPossibleTarget_2__pOI__xAdvancedRTSGameLayer_int(this: Integer; p_layerInterface: Integer; p_anotherTargetDistance: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_anotherTargetDistance: Integer;
@@ -468,7 +468,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior2__m_setTarget_2__pOI(this: Integer; p_layerInterface: Integer; p_anotherTargetDistance: Integer): Integer;
+function UnitWaypointBehavior2__m_setTarget_2__pOI__xAdvancedRTSGameLayer_int(this: Integer; p_layerInterface: Integer; p_anotherTargetDistance: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_anotherTargetDistance: Integer;
@@ -617,7 +617,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO(this: Integer; p_geographicMapCellPositionBasicArrayList: Integer): Integer;
+function UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList(this: Integer; p_geographicMapCellPositionBasicArrayList: Integer): Integer;
 var
   l_geographicMapCellPositionBasicArrayList: Integer;
 begin
@@ -829,7 +829,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
   l_unitLayer: Integer;
@@ -901,7 +901,7 @@ end;
 function UnitWaypointBehavior2__m_processTargetList_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N88514: Boolean;
+  jfirst_N88537: Boolean;
   l_layerInterface: Integer;
 begin
   Result := 0;
@@ -912,14 +912,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(jm_getPossibleTargetList_0(this)) - 1);
-  jfirst_N88514 := True;
+  jfirst_N88537 := True;
   while True do
   begin
-    if (not jfirst_N88514) then
+    if (not jfirst_N88537) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N88514 := False;
+    jfirst_N88537 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -1140,7 +1140,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior2__m_setWaypointPath_1__pO(this: Integer; p_waypointLayer: Integer): Integer;
+function UnitWaypointBehavior2__m_setWaypointPath_1__pO__xAdvancedRTSGameLayer(this: Integer; p_waypointLayer: Integer): Integer;
 var
   l_waypointLayer: Integer;
   l_MAX: Integer;
@@ -1192,7 +1192,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior2__m_runWaypointPathTask_1__pO(this: Integer; p_waypointLayer: Integer): Integer;
+function UnitWaypointBehavior2__m_runWaypointPathTask_1__pO__xAdvancedRTSGameLayer(this: Integer; p_waypointLayer: Integer): Integer;
 var
   l_waypointLayer: Integer;
 begin
@@ -1239,7 +1239,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior2__m_removeWaypoint_2__pOS(this: Integer; p_waypointLayer: Integer; p_reason: Integer): Integer;
+function UnitWaypointBehavior2__m_removeWaypoint_2__pOS__xRTSLayer_String(this: Integer; p_waypointLayer: Integer; p_reason: Integer): Integer;
 var
   l_waypointLayer: Integer;
   l_reason: Integer;
@@ -1293,7 +1293,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCurrentTargetLayerInterface_1__hU(this, CollidableDestroyableDamageableLayer__s_getNullInstance_0());
+  jm_setCurrentTargetLayerInterface_1__hU__xCollidableDestroyableDamageableLayer(this, CollidableDestroyableDamageableLayer__s_getNullInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1324,7 +1324,7 @@ function UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0(this: Integ
 var
   l_list: Integer;
   l_index: Integer;
-  jfirst_N91934: Boolean;
+  jfirst_N91957: Boolean;
   l_layerInterface: Integer;
 begin
   Result := 0;
@@ -1335,14 +1335,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N91934 := True;
+  jfirst_N91957 := True;
   while True do
   begin
-    if (not jfirst_N91934) then
+    if (not jfirst_N91957) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N91934 := False;
+    jfirst_N91957 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -1366,7 +1366,7 @@ begin
   Result := 1;
   Exit;
 end;
-function UnitWaypointBehavior2__m_isCloseRange_2__pOI(this: Integer; p_layerInterface: Integer; p_targetDistance: Integer): Integer;
+function UnitWaypointBehavior2__m_isCloseRange_2__pOI__xAdvancedRTSGameLayer_int(this: Integer; p_layerInterface: Integer; p_targetDistance: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_targetDistance: Integer;
@@ -1377,7 +1377,7 @@ begin
   Result := Ord((l_targetDistance < (UnitWaypointBehavior2__uget_closeRange(this) + jm_getHalfHeight_0(l_layerInterface))));
   Exit;
 end;
-function UnitWaypointBehavior2__m_isInSensorRange_2__pOI(this: Integer; p_layerInterface: Integer; p_targetDistance: Integer): Integer;
+function UnitWaypointBehavior2__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int(this: Integer; p_layerInterface: Integer; p_targetDistance: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_targetDistance: Integer;
@@ -1447,7 +1447,7 @@ begin
   Result := jm_toString_0(l_stringBuffer);
   Exit;
 end;
-function UnitWaypointBehavior2__m_addWaypointFromUser_1__pO(this: Integer; p_advancedRTSGameLayer: Integer): Integer;
+function UnitWaypointBehavior2__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer(this: Integer; p_advancedRTSGameLayer: Integer): Integer;
 var
   l_advancedRTSGameLayer: Integer;
 begin
@@ -1488,7 +1488,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior2__m_addBuildingChase_2__pOO(this: Integer; p_allbinaryLayer: Integer; p_cellPosition: Integer): Integer;
+function UnitWaypointBehavior2__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this: Integer; p_allbinaryLayer: Integer; p_cellPosition: Integer): Integer;
 var
   l_allbinaryLayer: Integer;
   l_cellPosition: Integer;
@@ -1522,7 +1522,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior2__m_buildingChase_2__pOO(this: Integer; p_allbinaryLayer: Integer; p_cellPosition: Integer): Integer;
+function UnitWaypointBehavior2__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this: Integer; p_allbinaryLayer: Integer; p_cellPosition: Integer): Integer;
 var
   l_allbinaryLayer: Integer;
   l_cellPosition: Integer;
@@ -1587,13 +1587,16 @@ begin
   end;
   Result := this;
 end;
-function BuildingSteeringVisitor__m_visit_1__pO(this: Integer; p_anyType: Integer): Integer;
+function BuildingSteeringVisitor__m_visit_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
   l_logUtil: Integer;
   l_allbinaryLayer: Integer;
   l_cellPosition: Integer;
   l_clear: Integer;
+  jreturn_N93669: Integer;
+  jreturn_N93700: Integer;
+  jreturn_N93731: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -1636,13 +1639,28 @@ begin
         begin
           Break;
         end;
-        Result := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+        jreturn_N93669 := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N93669;
         Exit;
       end;
-      Result := jgetf_FALSE(BooleanFactory__s_getInstance_0());
+      jreturn_N93700 := jgetf_FALSE(BooleanFactory__s_getInstance_0());
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N93700;
       Exit;
     end;
-    Result := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    jreturn_N93731 := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N93731;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

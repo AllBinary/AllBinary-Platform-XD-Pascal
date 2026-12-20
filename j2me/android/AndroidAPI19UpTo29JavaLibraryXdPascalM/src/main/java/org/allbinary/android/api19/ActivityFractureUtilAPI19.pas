@@ -66,7 +66,7 @@ begin
   Result := ActivityFractureUtilAPI19__sget_instance19();
   Exit;
 end;
-function ActivityFractureUtilAPI19__m_setFullScreen_1__pO(this: Integer; p_activity: Integer): Integer;
+function ActivityFractureUtilAPI19__m_setFullScreen_1__pO__xActivity(this: Integer; p_activity: Integer): Integer;
 var
   l_activity: Integer;
   l_decorView: Integer;

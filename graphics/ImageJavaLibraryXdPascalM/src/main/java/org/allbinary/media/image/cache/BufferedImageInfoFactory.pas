@@ -118,7 +118,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_put_2__hSO(BufferedImageInfoFactory__sget_hashMap(), l_key, l_bufferedImageInfo);
+    jm_put_2__hSO__xString_BufferedImageInfo(BufferedImageInfoFactory__sget_hashMap(), l_key, l_bufferedImageInfo);
     if (jexc <> 0) then
     begin
       Result := 0;

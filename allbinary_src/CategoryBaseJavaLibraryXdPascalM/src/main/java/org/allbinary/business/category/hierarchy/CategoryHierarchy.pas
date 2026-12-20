@@ -35,13 +35,13 @@ begin
   end;
   CategoryHierarchy__initFields(this);
   CategoryHierarchy__uset_level(this, 0);
-  jm_setRoot_1__hO(this, l_rootCategoryInterface);
+  jm_setRoot_1__hO__xCategoryInterface(this, l_rootCategoryInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setParent_1__hO(this, l_parentCategoryInterface);
+  jm_setParent_1__hO__xCategoryInterface(this, l_parentCategoryInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -82,13 +82,13 @@ begin
   end;
   CategoryHierarchy__initFields(this);
   CategoryHierarchy__uset_level(this, l_level);
-  jm_setRoot_1__hO(this, l_rootCategoryInterface);
+  jm_setRoot_1__hO__xCategoryInterface(this, l_rootCategoryInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setParent_1__hO(this, l_parentCategoryInterface);
+  jm_setParent_1__hO__xCategoryInterface(this, l_parentCategoryInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -129,7 +129,7 @@ begin
     Exit;
   end;
   CategoryHierarchy__initFields(this);
-  l_levelString := jm_getNonNull_1__hO(StringUtil__s_getInstance_0(), jm_get_1__hS(l_categoryPropertiesHashMap, jgetf_LEVEL(CategoryData__s_getInstance_0())));
+  l_levelString := jm_getNonNull_1__hO__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(l_categoryPropertiesHashMap, jgetf_LEVEL(CategoryData__s_getInstance_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -141,13 +141,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setRoot_1__hO(this, l_rootCategoryInterface);
+  jm_setRoot_1__hO__xCategoryInterface(this, l_rootCategoryInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setParent_1__hO(this, l_parentCategoryInterface);
+  jm_setParent_1__hO__xCategoryInterface(this, l_parentCategoryInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -191,7 +191,7 @@ begin
   CategoryHierarchy__uset_level(this, l_level);
   Result := 0;
 end;
-function CategoryHierarchy__m_setParent_1__pO(this: Integer; p_categoryInterface: Integer): Integer;
+function CategoryHierarchy__m_setParent_1__pO__xCategoryInterface(this: Integer; p_categoryInterface: Integer): Integer;
 var
   l_categoryInterface: Integer;
 begin
@@ -200,7 +200,7 @@ begin
   CategoryHierarchy__uset_parentCategoryInterface(this, l_categoryInterface);
   Result := 0;
 end;
-function CategoryHierarchy__m_setRoot_1__pO(this: Integer; p_categoryInterface: Integer): Integer;
+function CategoryHierarchy__m_setRoot_1__pO__xCategoryInterface(this: Integer; p_categoryInterface: Integer): Integer;
 var
   l_categoryInterface: Integer;
 begin

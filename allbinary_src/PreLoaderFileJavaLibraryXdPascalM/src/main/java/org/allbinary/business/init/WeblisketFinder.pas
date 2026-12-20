@@ -104,6 +104,7 @@ end;
 function WeblisketFinder__m_findAll_1__pS(this: Integer; p_path: Integer): Integer;
 var
   l_path: Integer;
+  jreturn_N70616: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -115,7 +116,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_search_2__hSU(WeblisketFinder__uget_subDirectory(this), WeblisketFinder__sget_KEY(), AbFile__s_createAbFile_1__hS(l_path));
+    jreturn_N70616 := jm_search_2__hSU__xString_AbFile(WeblisketFinder__uget_subDirectory(this), WeblisketFinder__sget_KEY(), AbFile__s_createAbFile_1__hS(l_path));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70616;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -147,11 +153,13 @@ begin
   end;
   Result := 0;
 end;
-function WeblisketFinder__m_getInstallationPath_1__pO(this: Integer; p_file: Integer): Integer;
+function WeblisketFinder__m_getInstallationPath_1__pO__xAbFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
   l_filePath: Integer;
   l_end: Integer;
+  jreturn_N71092: Integer;
+  jreturn_N71102: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -170,10 +178,20 @@ begin
     end;
     if (l_end < 0) then
     begin
-      Result := 0;
+      jreturn_N71092 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71092;
       Exit;
     end;
-    Result := jm_substring_2__hII(l_filePath, 0, l_end);
+    jreturn_N71102 := jm_substring_2__hII(l_filePath, 0, l_end);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71102;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

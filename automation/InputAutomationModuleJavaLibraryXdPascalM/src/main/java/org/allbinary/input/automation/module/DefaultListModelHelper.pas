@@ -62,7 +62,7 @@ function DefaultListModelHelper__m_initDefaultModelList_0(this: Integer): Intege
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67593: Boolean;
+  jfirst_N68584: Boolean;
   l_moduleName: Integer;
 begin
   Result := 0;
@@ -79,14 +79,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67593 := True;
+  jfirst_N68584 := True;
   while True do
   begin
-    if (not jfirst_N67593) then
+    if (not jfirst_N68584) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67593 := False;
+    jfirst_N68584 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

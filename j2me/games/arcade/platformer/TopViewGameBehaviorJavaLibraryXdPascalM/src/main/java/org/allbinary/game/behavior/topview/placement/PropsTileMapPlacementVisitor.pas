@@ -57,7 +57,7 @@ begin
   end;
   Result := this;
 end;
-function PropsTileMapPlacementVisitor__m_visit_2__pOA(this: Integer; p_lastMap: Integer; p_mapData: Integer): Integer;
+function PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(this: Integer; p_lastMap: Integer; p_mapData: Integer): Integer;
 var
   l_lastMap: Integer;
   l_mapData: Integer;
@@ -67,9 +67,9 @@ var
   l_size: Integer;
   l_size2: Integer;
   l_index: Integer;
-  jfirst_N70340: Boolean;
+  jfirst_N70375: Boolean;
   l_index2: Integer;
-  jfirst_N70348: Boolean;
+  jfirst_N70383: Boolean;
   l_randomInt: Integer;
 begin
   Result := 0;
@@ -96,27 +96,27 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70340 := True;
+  jfirst_N70375 := True;
   while True do
   begin
-    if (not jfirst_N70340) then
+    if (not jfirst_N70375) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70340 := False;
+    jfirst_N70375 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N70348 := True;
+    jfirst_N70383 := True;
     while True do
     begin
-      if (not jfirst_N70348) then
+      if (not jfirst_N70383) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N70348 := False;
+      jfirst_N70383 := False;
       if (not (l_index2 < l_size2)) then
       begin
         Break;
@@ -126,7 +126,7 @@ begin
       end
       else
       begin
-        jm_visit2_4__hAAII(this, l_mapArray, l_mapData, l_index, l_index2);
+        jm_visit2_4__hAAII__xintAA_intAA_int_int(this, l_mapArray, l_mapData, l_index, l_index2);
         if (jexc <> 0) then
         begin
           Break;
@@ -255,7 +255,7 @@ begin
   end;
   Result := 0;
 end;
-function PropsTileMapPlacementVisitor__m_visit2_4__pAAII(this: Integer; p_mapArray: Integer; p_mapData: Integer; p_index: Integer; p_index2: Integer): Integer;
+function PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int(this: Integer; p_mapArray: Integer; p_mapData: Integer; p_index: Integer; p_index2: Integer): Integer;
 var
   l_mapArray: Integer;
   l_mapData: Integer;
@@ -266,11 +266,11 @@ var
   l_countY: Integer;
   l_index3: Integer;
   l_index4: Integer;
-  jfirst_N71962: Boolean;
+  jfirst_N71997: Boolean;
   l_index5: Integer;
-  jfirst_N72182: Boolean;
+  jfirst_N72217: Boolean;
   l_index6: Integer;
-  jfirst_N72190: Boolean;
+  jfirst_N72225: Boolean;
   l_x: Integer;
   l_y: Integer;
 begin
@@ -289,14 +289,14 @@ begin
   l_countY := 0;
   l_index3 := (l_index - 1);
   l_index4 := (l_index2 - 1);
-  jfirst_N71962 := True;
+  jfirst_N71997 := True;
   while True do
   begin
-    if (not jfirst_N71962) then
+    if (not jfirst_N71997) then
     begin
       l_index4 := (l_index4 - 1);
     end;
-    jfirst_N71962 := False;
+    jfirst_N71997 := False;
     if (not (l_index4 > 0)) then
     begin
       Break;
@@ -312,27 +312,27 @@ begin
       if ((l_countX > 10) and (l_countY > 10)) then
       begin
         l_index5 := (l_index3 + 1);
-        jfirst_N72182 := True;
+        jfirst_N72217 := True;
         while True do
         begin
-          if (not jfirst_N72182) then
+          if (not jfirst_N72217) then
           begin
             l_index5 := (l_index5 + 1);
           end;
-          jfirst_N72182 := False;
+          jfirst_N72217 := False;
           if (not (l_index5 < (l_index - 1))) then
           begin
             Break;
           end;
           l_index6 := (l_index4 + 1);
-          jfirst_N72190 := True;
+          jfirst_N72225 := True;
           while True do
           begin
-            if (not jfirst_N72190) then
+            if (not jfirst_N72225) then
             begin
               l_index6 := (l_index6 + 1);
             end;
-            jfirst_N72190 := False;
+            jfirst_N72225 := False;
             if (not (l_index6 < (l_index2 - 1))) then
             begin
               Break;

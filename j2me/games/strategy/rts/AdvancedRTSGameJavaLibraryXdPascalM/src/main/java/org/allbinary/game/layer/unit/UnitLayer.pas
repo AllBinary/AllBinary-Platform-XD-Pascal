@@ -351,7 +351,7 @@ begin
   end;
   Result := this;
 end;
-function UnitLayer__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function UnitLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
 begin
@@ -371,7 +371,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitLayer__m_updateWaypointBehavior_1__pO(this: Integer; p_geographicMapInterface: Integer): Integer;
+function UnitLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(this: Integer; p_geographicMapInterface: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_hashtable: Integer;
@@ -451,7 +451,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitLayer__m_construct_1__pO(this: Integer; p_rtsPlayerLayerInterface: Integer): Integer;
+function UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this: Integer; p_rtsPlayerLayerInterface: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
 begin
@@ -493,7 +493,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLastPathGeographicMapCellPosition_1__hU(jm_getUnitWaypointBehavior_0(this), jm_getCurrentPathGeographicMapCellPosition_0(jm_getUnitWaypointBehavior_0(this)));
+  jm_setLastPathGeographicMapCellPosition_1__hU__xGeographicMapCellPosition(jm_getUnitWaypointBehavior_0(this), jm_getCurrentPathGeographicMapCellPosition_0(jm_getUnitWaypointBehavior_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -517,9 +517,9 @@ var
   l_firstColumn: Integer;
   l_firstRow: Integer;
   l_index: Integer;
-  jfirst_N105285: Boolean;
+  jfirst_N106926: Boolean;
   l_index2: Integer;
-  jfirst_N105293: Boolean;
+  jfirst_N106934: Boolean;
   l_geographicMapCellPosition: Integer;
 begin
   Result := 0;
@@ -612,27 +612,27 @@ begin
       l_firstRow := 0;
     end;
     l_index := (l_lastColumn - 1);
-    jfirst_N105285 := True;
+    jfirst_N106926 := True;
     while True do
     begin
-      if (not jfirst_N105285) then
+      if (not jfirst_N106926) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N105285 := False;
+      jfirst_N106926 := False;
       if (not (l_index >= l_firstColumn)) then
       begin
         Break;
       end;
       l_index2 := (l_lastRow - 1);
-      jfirst_N105293 := True;
+      jfirst_N106934 := True;
       while True do
       begin
-        if (not jfirst_N105293) then
+        if (not jfirst_N106934) then
         begin
           l_index2 := (l_index2 - 1);
         end;
-        jfirst_N105293 := False;
+        jfirst_N106934 := False;
         if (not (l_index2 >= l_firstRow)) then
         begin
           Break;
@@ -749,14 +749,14 @@ begin
   end;
   Result := 0;
 end;
-function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this: Integer; p_pathsList: Integer): Integer;
+function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(this: Integer; p_pathsList: Integer): Integer;
 var
   l_pathsList: Integer;
   l_closestIndex: Integer;
   l_shortestDistance: Integer;
   l_currentDistance: Integer;
   l_index: Integer;
-  jfirst_N106319: Boolean;
+  jfirst_N107960: Boolean;
   l_geographicMapCellPositionBasicArrayList: Integer;
   l_geographicMapCellPosition: Integer;
 begin
@@ -772,14 +772,14 @@ begin
   l_shortestDistance := Integer__sget_MAX_VALUE();
   l_currentDistance := Integer__sget_MAX_VALUE();
   l_index := (jm_size_0(l_pathsList) - 1);
-  jfirst_N106319 := True;
+  jfirst_N107960 := True;
   while True do
   begin
-    if (not jfirst_N106319) then
+    if (not jfirst_N107960) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N106319 := False;
+    jfirst_N107960 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -833,7 +833,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitLayer__m_init_2__pOO(this: Integer; p_geographicMapCellHistory: Integer; p_geographicMapCellPositionBasicArrayList: Integer): Integer;
+function UnitLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(this: Integer; p_geographicMapCellHistory: Integer; p_geographicMapCellPositionBasicArrayList: Integer): Integer;
 var
   l_geographicMapCellHistory: Integer;
   l_geographicMapCellPositionBasicArrayList: Integer;
@@ -849,7 +849,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitLayer__m_onMovement_1__pO(this: Integer; p_trackingEvent: Integer): Integer;
+function UnitLayer__m_onMovement_1__pO__xTrackingEvent(this: Integer; p_trackingEvent: Integer): Integer;
 var
   l_trackingEvent: Integer;
   l_layerInterface: Integer;
@@ -897,7 +897,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitLayer__m_onMovementFound_1__pO(this: Integer; p_trackingEvent: Integer): Integer;
+function UnitLayer__m_onMovementFound_1__pO__xTrackingEvent(this: Integer; p_trackingEvent: Integer): Integer;
 var
   l_trackingEvent: Integer;
   l_layerInterface: Integer;
@@ -973,7 +973,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitLayer__m_processBuiltTick_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_currentFrame: Integer;
@@ -1027,7 +1027,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0());
+      jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0());
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -1076,7 +1076,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitLayer__m_teleportTo_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function UnitLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
   l_point: Integer;
@@ -1131,7 +1131,7 @@ begin
   Result := l_geographicMapCellPosition;
   Exit;
 end;
-function UnitLayer__m_fire_2__pOO(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
+function UnitLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: Integer; p_layerManager: Integer; p_gameKeyEvent: Integer): Integer;
 var
   l_layerManager: Integer;
   l_gameKeyEvent: Integer;
@@ -1296,13 +1296,13 @@ begin
   end;
   Result := 0;
 end;
-function UnitLayer__m_processInput_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N110784: Boolean;
+  jfirst_N112425: Boolean;
   l_anyType: Integer;
   l_key: Integer;
 begin
@@ -1321,14 +1321,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N110784 := True;
+  jfirst_N112425 := True;
   while True do
   begin
-    if (not jfirst_N110784) then
+    if (not jfirst_N112425) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N110784 := False;
+    jfirst_N112425 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -1374,7 +1374,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitLayer__m_accelerate_1__pO(this: Integer; p_accelerate: Integer): Integer;
+function UnitLayer__m_accelerate_1__pO__xBasicDecimal(this: Integer; p_accelerate: Integer): Integer;
 var
   l_accelerate: Integer;
 begin
@@ -1388,7 +1388,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitLayer__m_fireAll_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function UnitLayer__m_fireAll_1__pO__xAllBinaryLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
   l_angleInfo: Integer;
@@ -1409,7 +1409,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hUU(UnitLayer__uget_hashtable(this), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 1), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), jm_getValue_0(jm_getAt_1__hI(AngleFactory__s_getInstance_0(), l_angle))));
+  jm_put_2__hUU__xInteger_Integer(UnitLayer__uget_hashtable(this), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 1), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), jm_getValue_0(jm_getAt_1__hI(AngleFactory__s_getInstance_0(), l_angle))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1471,7 +1471,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_friction_2__hUI(jm_getVehicleFrictionProperties_0(jm_getVehicleProperties_0(this)), jm_getVelocityProperties_0(jm_getVehicleProperties_0(this)), jm_getTireFrictionNominator_0(l_vehicleFrictionProperties));
+  jm_friction_2__hUI__xVelocityProperties_int(jm_getVehicleFrictionProperties_0(jm_getVehicleProperties_0(this)), jm_getVelocityProperties_0(jm_getVehicleProperties_0(this)), jm_getTireFrictionNominator_0(l_vehicleFrictionProperties));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1739,7 +1739,7 @@ begin
           Result := 0;
           Exit;
         end;
-        jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT()));
+        jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT()));
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -1754,7 +1754,7 @@ begin
           Result := 0;
           Exit;
         end;
-        jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT()));
+        jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT()));
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -1855,7 +1855,7 @@ var
   l_targetAngle: Integer;
   l_list: Integer;
   l_index: Integer;
-  jfirst_N115749: Boolean;
+  jfirst_N117390: Boolean;
   l_steeringVisitor: Integer;
   l_anyType: Integer;
 begin
@@ -1872,14 +1872,14 @@ begin
   if (jm_size_0(l_list) > 0) then
   begin
     l_index := (jm_size_0(l_list) - 1);
-    jfirst_N115749 := True;
+    jfirst_N117390 := True;
     while True do
     begin
-      if (not jfirst_N115749) then
+      if (not jfirst_N117390) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N115749 := False;
+      jfirst_N117390 := False;
       if (not (l_index >= 0)) then
       begin
         Break;
@@ -1954,7 +1954,7 @@ begin
         Exit;
       end;
     end;
-    jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_UP()));
+    jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_UP()));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -1981,7 +1981,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI(l_gameKeyEventFactory, this, Canvas__sget_KEY_NUM0()));
+    jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI(l_gameKeyEventFactory, this, Canvas__sget_KEY_NUM0()));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -2052,7 +2052,7 @@ begin
       begin
         Break;
       end;
-      l_cellPosition := jm_getCellPositionWithDrop_1__hU(DropCellPositionHistory__s_getInstance_0(), UnitLayer__s_getPartialpositionlist_0());
+      l_cellPosition := jm_getCellPositionWithDrop_1__hU__xBasicArrayList(DropCellPositionHistory__s_getInstance_0(), UnitLayer__s_getPartialpositionlist_0());
       if (jexc <> 0) then
       begin
         Break;
@@ -2175,7 +2175,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitLayer__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function UnitLayer__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_viewPosition: Integer;
@@ -2261,7 +2261,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitLayer__m_onBuildingEvent_1__pO(this: Integer; p_event: Integer): Integer;
+function UnitLayer__m_onBuildingEvent_1__pO__xRTSLayerEvent(this: Integer; p_event: Integer): Integer;
 var
   l_event: Integer;
   l_buildingLayer: Integer;
@@ -2377,7 +2377,7 @@ begin
       end;
       if (l_damage > 10) then
       begin
-        jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0());
+        jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0());
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -2481,7 +2481,7 @@ begin
   UnitLayer__uset_resourceLoad(this, (UnitLayer__uget_resourceLoad(this) + l_resource));
   Result := 0;
 end;
-function UnitLayer__m_handleCost_1__pO(this: Integer; p_ownerLayer: Integer): Integer;
+function UnitLayer__m_handleCost_1__pO__xPathFindingLayerInterface(this: Integer; p_ownerLayer: Integer): Integer;
 var
   l_ownerLayer: Integer;
 begin

@@ -67,7 +67,7 @@ begin
   Result := JTreeInterfaceFactory__sget_instance();
   Exit;
 end;
-function JTreeInterfaceFactory__m_set_1__pO(this: Integer; p_jTreeInterface: Integer): Integer;
+function JTreeInterfaceFactory__m_set_1__pO__xJTreeInterface(this: Integer; p_jTreeInterface: Integer): Integer;
 var
   l_jTreeInterface: Integer;
 begin

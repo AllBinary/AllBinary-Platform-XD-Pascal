@@ -53,7 +53,7 @@ begin
       Exit;
     end;
   end;
-  jm_setTransformDocumentInterface_1__hU(this, TransformStoreDocumentFactory__s_getInstance_2__hUU(jm_getPageContext_0(this), jm_getWeblisketSession_0(this)));
+  jm_setTransformDocumentInterface_1__hU__xTransformDocumentInterface(this, TransformStoreDocumentFactory__s_getInstance_2__hUU(jm_getPageContext_0(this), jm_getWeblisketSession_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -80,6 +80,7 @@ function HttpStoreComponentView__m_view_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N70851: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -108,7 +109,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N70851 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70851;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

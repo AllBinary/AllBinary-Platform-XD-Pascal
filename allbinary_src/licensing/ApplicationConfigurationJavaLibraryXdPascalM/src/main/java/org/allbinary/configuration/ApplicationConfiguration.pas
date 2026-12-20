@@ -294,7 +294,7 @@ var
   l_fileOutputStream: Integer;
   l_dataOutputStream: Integer;
   l_e: Integer;
-  jsave_N73076: Integer;
+  jsave_N73406: Integer;
 begin
   Result := 0;
   l_closeable := NullCloseable__sget_NULL_CLOSEABLE();
@@ -387,7 +387,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N73076 := jexc;
+  jsave_N73406 := jexc;
   jexc := 0;
   jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable);
   if (jexc <> 0) then
@@ -397,7 +397,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N73076;
+    jexc := jsave_N73406;
   end;
   if (jexc <> 0) then
   begin
@@ -406,7 +406,7 @@ begin
   end;
   Result := 0;
 end;
-function ApplicationConfiguration__m_update_1__pO(this: Integer; p_gameFeature: Integer): Integer;
+function ApplicationConfiguration__m_update_1__pO__xFeature(this: Integer; p_gameFeature: Integer): Integer;
 var
   l_gameFeature: Integer;
   l_features: Integer;

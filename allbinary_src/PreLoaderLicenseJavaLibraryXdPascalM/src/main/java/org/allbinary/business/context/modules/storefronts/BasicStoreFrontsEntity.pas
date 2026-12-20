@@ -84,7 +84,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_storeHashMap := InitSql__m_getRow_1__hO(this, l_keysAndValues);
+  l_storeHashMap := InitSql__m_getRow_1__hO__xHashMap(this, l_keysAndValues);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -99,7 +99,7 @@ begin
   end;
   Result := this;
 end;
-function BaseMusicService__m_onBind_1__pO(this: Integer; p_intent: Integer): Integer;
+function BaseMusicService__m_onBind_1__pO__xIntent(this: Integer; p_intent: Integer): Integer;
 var
   l_intent: Integer;
 begin
@@ -232,7 +232,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseMusicService__m_onStart_2__pOI(this: Integer; p_intent: Integer; p_startid: Integer): Integer;
+function BaseMusicService__m_onStart_2__pOI__xIntent_int(this: Integer; p_intent: Integer; p_startid: Integer): Integer;
 var
   l_intent: Integer;
   l_startid: Integer;
@@ -240,7 +240,7 @@ begin
   Result := 0;
   l_intent := p_intent;
   l_startid := p_startid;
-  jm_onStartCommandIntent_1__hO(this, l_intent);
+  jm_onStartCommandIntent_1__hO__xIntent(this, l_intent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -254,7 +254,7 @@ begin
   end;
   Result := 0;
 end;
-function BaseMusicService__m_onStartCommand_3__pOII(this: Integer; p_intent: Integer; p_flags: Integer; p_startId: Integer): Integer;
+function BaseMusicService__m_onStartCommand_3__pOII__xIntent_int_int(this: Integer; p_intent: Integer; p_flags: Integer; p_startId: Integer): Integer;
 var
   l_intent: Integer;
   l_flags: Integer;
@@ -264,7 +264,7 @@ begin
   l_intent := p_intent;
   l_flags := p_flags;
   l_startId := p_startId;
-  jm_onStartCommandIntent_1__hO(this, l_intent);
+  jm_onStartCommandIntent_1__hO__xIntent(this, l_intent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -273,7 +273,7 @@ begin
   Result := Service__sget_START_STICKY();
   Exit;
 end;
-function BaseMusicService__m_onStartCommandIntent_1__pO(this: Integer; p_intent: Integer): Integer;
+function BaseMusicService__m_onStartCommandIntent_1__pO__xIntent(this: Integer; p_intent: Integer): Integer;
 var
   l_intent: Integer;
   l_musicStrings: Integer;
@@ -410,7 +410,7 @@ begin
   end;
   Result := 0;
 end;
-// jclass MusicRunnable extends Service
+// jclass MusicRunnable extends ARunnable
 // jfield MusicRunnable baseMusicService player intent
 // jouter MusicRunnable BaseMusicService
 var MusicRunnable__sinit: Integer = 0;
@@ -423,7 +423,7 @@ begin
     Exit;
   end;
   MusicRunnable__sinit := 1;
-  Service__clinit();
+  ARunnable__clinit();
   Result := 0;
 end;
 function MusicRunnable__initFields(this: Integer): Integer;
@@ -431,7 +431,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function BaseMusicService__init_3(this: Integer; p_baseMusicService: Integer; p_player: Integer; p_intent: Integer): Integer;
+function MusicRunnable__init_3(this: Integer; p_baseMusicService: Integer; p_player: Integer; p_intent: Integer): Integer;
 var
   l_baseMusicService: Integer;
   l_player: Integer;
@@ -441,26 +441,26 @@ begin
   l_baseMusicService := p_baseMusicService;
   l_player := p_player;
   l_intent := p_intent;
-  Service__init_0(this);
+  ARunnable__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  BaseMusicService__initFields(this);
-  BaseMusicService__uset_baseMusicService(this, l_baseMusicService);
-  BaseMusicService__uset_player(this, l_player);
-  BaseMusicService__uset_intent(this, l_intent);
+  MusicRunnable__initFields(this);
+  MusicRunnable__uset_baseMusicService(this, l_baseMusicService);
+  MusicRunnable__uset_player(this, l_player);
+  MusicRunnable__uset_intent(this, l_intent);
   Result := 0;
 end;
-function BaseMusicService__new_3(p_baseMusicService: Integer; p_player: Integer; p_intent: Integer): Integer;
+function MusicRunnable__new_3(p_baseMusicService: Integer; p_player: Integer; p_intent: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  BaseMusicService__clinit();
-  this := jnew(jcid_BaseMusicService, jsize_BaseMusicService);
-  BaseMusicService__init_3(this, p_baseMusicService, p_player, p_intent);
+  MusicRunnable__clinit();
+  this := jnew(jcid_MusicRunnable, jsize_MusicRunnable);
+  MusicRunnable__init_3(this, p_baseMusicService, p_player, p_intent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -468,7 +468,7 @@ begin
   end;
   Result := this;
 end;
-function BaseMusicService__m_run_0(this: Integer): Integer;
+function MusicRunnable__m_run_0(this: Integer): Integer;
 var
   l_logUtil: Integer;
   l_commonStrings: Integer;
@@ -496,9 +496,9 @@ begin
   end;
   while True do
   begin
-    while (jm_isPlaying_0(BaseMusicService__uget_player(this)) <> 0) do
+    while (jm_isPlaying_0(MusicRunnable__uget_player(this)) <> 0) do
     begin
-      jm_putF_3__hSOS(l_logUtil, jgetf_WAITING_FOR_MUSIC_TO_END(BaseMusicService__uget_baseMusicService(this)), this, jgetf_ON_START_COMMAND(l_commonStateStrings));
+      jm_putF_3__hSOS(l_logUtil, jgetf_WAITING_FOR_MUSIC_TO_END(MusicRunnable__uget_baseMusicService(this)), this, jgetf_ON_START_COMMAND(l_commonStateStrings));
       if (jexc <> 0) then
       begin
         Break;
@@ -513,7 +513,7 @@ begin
     begin
       Break;
     end;
-    jm_onStartCommandIntent_1__hO(BaseMusicService__uget_baseMusicService(this), BaseMusicService__uget_intent(this));
+    jm_onStartCommandIntent_1__hO(MusicRunnable__uget_baseMusicService(this), MusicRunnable__uget_intent(this));
     if (jexc <> 0) then
     begin
       Break;

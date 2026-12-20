@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this: Integer; p_geographicMapInterface: Integer; p_graphArray: Integer): Integer;
+function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(this: Integer; p_geographicMapInterface: Integer; p_graphArray: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_graphArray: Integer;
@@ -101,7 +101,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray);
+  jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray);
   if (jexc <> 0) then
   begin
     Result := 0;

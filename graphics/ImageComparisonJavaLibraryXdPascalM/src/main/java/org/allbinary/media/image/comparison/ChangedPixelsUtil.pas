@@ -128,11 +128,11 @@ var
   l_bufferedImageInfo: Integer;
   l_poolInterface: Integer;
   l_index: Integer;
-  jfirst_N68472: Boolean;
+  jfirst_N69389: Boolean;
   l_bufferedImageCacheable: Integer;
   l_vector: Integer;
   l_size: Integer;
-  jfirst_N68912: Boolean;
+  jfirst_N69829: Boolean;
   l_pixelDelta: Integer;
 begin
   Result := 0;
@@ -164,19 +164,19 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68472 := True;
+  jfirst_N69389 := True;
   while True do
   begin
-    if (not jfirst_N68472) then
+    if (not jfirst_N69389) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68472 := False;
+    jfirst_N69389 := False;
     if (not (l_index < jr_alen(l_bufferedImageCacheables))) then
     begin
       Break;
     end;
-    l_bufferedImageCacheable := jm_remove_1__hO(l_poolInterface, l_bufferedImageInfo);
+    l_bufferedImageCacheable := jm_remove_1__hO__xBufferedImageInfo(l_poolInterface, l_bufferedImageInfo);
     if (jexc <> 0) then
     begin
       Break;
@@ -210,14 +210,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68912 := True;
+  jfirst_N69829 := True;
   while True do
   begin
-    if (not jfirst_N68912) then
+    if (not jfirst_N69829) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68912 := False;
+    jfirst_N69829 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

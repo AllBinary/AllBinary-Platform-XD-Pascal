@@ -52,7 +52,7 @@ var
   l_size: Integer;
   l_imageArray: Integer;
   l_index: Integer;
-  jfirst_N69558: Boolean;
+  jfirst_N71269: Boolean;
 begin
   Result := 0;
   IndexedAnimationToImageArrayUtil__clinit();
@@ -72,14 +72,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69558 := True;
+  jfirst_N71269 := True;
   while True do
   begin
-    if (not jfirst_N69558) then
+    if (not jfirst_N71269) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69558 := False;
+    jfirst_N71269 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

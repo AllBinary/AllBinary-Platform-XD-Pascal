@@ -64,13 +64,13 @@ begin
   end;
   Result := this;
 end;
-function SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO(this: Integer; p_imageComparisonResultsEvent: Integer): Integer;
+function SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent(this: Integer; p_imageComparisonResultsEvent: Integer): Integer;
 var
   l_imageComparisonResultsEvent: Integer;
 begin
   Result := 0;
   l_imageComparisonResultsEvent := p_imageComparisonResultsEvent;
-  jm_add_1__hO(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent);
+  jm_add_1__hO__xImageComparisonResultsEvent(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -84,13 +84,13 @@ begin
   end;
   Result := 0;
 end;
-function SaveImageComparisonWorker__m_onEvent_1__pO(this: Integer; p_allBinaryEventObject: Integer): Integer;
+function SaveImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_allBinaryEventObject: Integer): Integer;
 var
   l_allBinaryEventObject: Integer;
 begin
   Result := 0;
   l_allBinaryEventObject := p_allBinaryEventObject;
-  jm_onImageComparisonResultsEvent_1__hO(this, l_allBinaryEventObject);
+  jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent(this, l_allBinaryEventObject);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -158,12 +158,12 @@ begin
     begin
       Break;
     end;
-    jm_save_2__hOU(ComparisonImageInputOutput__new_0(), l_imageComparisonInfo, jm_getFrameTwo_0(l_imageComparisonInfo));
+    jm_save_2__hOU__xImageComparisonResult_Long(ComparisonImageInputOutput__new_0(), l_imageComparisonInfo, jm_getFrameTwo_0(l_imageComparisonInfo));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_remove_1__hO(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), l_imageComparisonInfo);
+    jm_remove_1__hO__xImageComparisonResult(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), l_imageComparisonInfo);
     if (jexc <> 0) then
     begin
       Break;

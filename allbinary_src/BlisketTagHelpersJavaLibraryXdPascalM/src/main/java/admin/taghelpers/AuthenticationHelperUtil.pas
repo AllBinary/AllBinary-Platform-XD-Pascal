@@ -73,7 +73,7 @@ begin
   Result := AuthenticationHelperUtil__sget_instance();
   Exit;
 end;
-function AuthenticationHelperUtil__m_isAuthorized_2__pOS(this: Integer; p_authenticationHelper: Integer; p_filePath: Integer): Integer;
+function AuthenticationHelperUtil__m_isAuthorized_2__pOS__xAuthenticationHelper_String(this: Integer; p_authenticationHelper: Integer; p_filePath: Integer): Integer;
 var
   l_authenticationHelper: Integer;
   l_filePath: Integer;
@@ -132,7 +132,7 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jm_contains_1__hO(l_userRoles, l_basicUserRole) <> 0) then
+  if (jm_contains_1__hO__xBasicUserRole(l_userRoles, l_basicUserRole) <> 0) then
   begin
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin

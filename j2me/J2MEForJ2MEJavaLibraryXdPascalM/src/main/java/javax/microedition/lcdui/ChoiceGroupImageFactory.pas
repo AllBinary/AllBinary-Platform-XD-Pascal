@@ -672,7 +672,7 @@ begin
   Result := ChoiceGroupImageFactory__uget_imageArray(this);
   Exit;
 end;
-function ChoiceGroupImageFactory__m_init_1__pA(this: Integer; p_imageArray: Integer): Integer;
+function ChoiceGroupImageFactory__m_init_1__pA__xImageA(this: Integer; p_imageArray: Integer): Integer;
 var
   l_imageArray: Integer;
 begin

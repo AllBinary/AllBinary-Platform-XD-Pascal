@@ -121,12 +121,12 @@ begin
   end;
   Result := 0;
 end;
-function FrameLog__m_addActions_1__pO(this: Integer; p_vectorOfStrings: Integer): Integer;
+function FrameLog__m_addActions_1__pO__xBasicArrayList(this: Integer; p_vectorOfStrings: Integer): Integer;
 var
   l_vectorOfStrings: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67990: Boolean;
+  jfirst_N68436: Boolean;
 begin
   Result := 0;
   l_vectorOfStrings := p_vectorOfStrings;
@@ -137,19 +137,19 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67990 := True;
+  jfirst_N68436 := True;
   while True do
   begin
-    if (not jfirst_N67990) then
+    if (not jfirst_N68436) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67990 := False;
+    jfirst_N68436 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
-    jm_addAction_1__hO(this, jm_get_1__hI(l_vectorOfStrings, l_index));
+    jm_addAction_1__hO__xString(this, jm_get_1__hI(l_vectorOfStrings, l_index));
     if (jexc <> 0) then
     begin
       Break;
@@ -231,7 +231,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__u_getFrame_0(this))));
+  jm_write_1__hU__xbyteA(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__u_getFrame_0(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -249,7 +249,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_infoStringBuffer(this))));
+  jm_write_1__hU__xbyteA(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_infoStringBuffer(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -267,7 +267,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_actionsStringBuffer(this))));
+  jm_write_1__hU__xbyteA(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_actionsStringBuffer(this))));
   if (jexc <> 0) then
   begin
     Result := 0;

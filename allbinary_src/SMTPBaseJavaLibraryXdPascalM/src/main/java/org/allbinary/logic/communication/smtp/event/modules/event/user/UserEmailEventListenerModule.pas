@@ -56,7 +56,7 @@ begin
   end;
   Result := this;
 end;
-function UserEmailEventListenerModule__m_onEmailSendFailure_1__pO(this: Integer; p_emailEvent: Integer): Integer;
+function UserEmailEventListenerModule__m_onEmailSendFailure_1__pO__xEmailEvent(this: Integer; p_emailEvent: Integer): Integer;
 var
   l_emailEvent: Integer;
   l_to: Integer;
@@ -76,7 +76,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_offer_1__hO(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email));
+  jm_offer_1__hO__xEmailInterface(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -84,7 +84,7 @@ begin
   end;
   Result := 0;
 end;
-function UserEmailEventListenerModule__m_onEmailSendRequest_1__pO(this: Integer; p_emailEvent: Integer): Integer;
+function UserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent(this: Integer; p_emailEvent: Integer): Integer;
 var
   l_emailEvent: Integer;
   l_to: Integer;
@@ -113,7 +113,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_offer_1__hO(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email));
+  jm_offer_1__hO__xEmailInterface(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email));
   if (jexc <> 0) then
   begin
     Result := 0;

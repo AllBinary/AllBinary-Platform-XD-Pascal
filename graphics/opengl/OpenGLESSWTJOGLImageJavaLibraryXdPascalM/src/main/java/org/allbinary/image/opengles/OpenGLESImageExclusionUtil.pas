@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(this: Integer; p_image: Integer): Integer;
+function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
   l_imageName: Integer;
@@ -88,7 +88,7 @@ var
   l_size: Integer;
   l_name: Integer;
   l_index: Integer;
-  jfirst_N70735: Boolean;
+  jfirst_N70770: Boolean;
 begin
   Result := 0;
   l_image := p_image;
@@ -119,14 +119,14 @@ begin
     end;
     l_name := 0;
     l_index := 0;
-    jfirst_N70735 := True;
+    jfirst_N70770 := True;
     while True do
     begin
-      if (not jfirst_N70735) then
+      if (not jfirst_N70770) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70735 := False;
+      jfirst_N70770 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

@@ -42,19 +42,19 @@ begin
     Result := 0;
     Exit;
   end;
-  l_server := DomNodeHelper__s_getTextNodeValue_2__hSO(EmailServerConfigurationData__sget_SERVER(), l_childNodeList);
+  l_server := DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(EmailServerConfigurationData__sget_SERVER(), l_childNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_accountName := DomNodeHelper__s_getTextNodeValue_2__hSO(EmailServerConfigurationData__sget_ACCOUNT(), l_childNodeList);
+  l_accountName := DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(EmailServerConfigurationData__sget_ACCOUNT(), l_childNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_password := DomNodeHelper__s_getTextNodeValue_2__hSO(EmailServerConfigurationData__sget_PASSWORD(), l_childNodeList);
+  l_password := DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(EmailServerConfigurationData__sget_PASSWORD(), l_childNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -120,7 +120,7 @@ begin
   Result := EmailServerConfigurationView__uget_emailServerConfigurationInterface(this);
   Exit;
 end;
-function EmailServerConfigurationView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function EmailServerConfigurationView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_emailConfigurationMapping: Integer;
@@ -141,7 +141,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_node := ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, EmailServerConfigurationData__sget_NAME(), l_hashMap);
+  l_node := ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, EmailServerConfigurationData__sget_NAME(), l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;

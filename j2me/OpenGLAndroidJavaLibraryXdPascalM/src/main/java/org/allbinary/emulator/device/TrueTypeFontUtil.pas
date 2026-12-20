@@ -114,7 +114,7 @@ begin
     begin
       Break;
     end;
-    l_path := jr_concat(jr_strOf(jm_getAbsolutePath_0(l_file)), jgetf_FONT_ATLAS(CanvasStrings__s_getInstance_0()));
+    l_path := jr_concat(jm_getAbsolutePath_0(l_file), jgetf_FONT_ATLAS(CanvasStrings__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -165,7 +165,7 @@ begin
   end;
   Result := 0;
 end;
-function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: Integer; p_gl: Integer; p_filename: Integer; p_cellSize: Integer; p_basicColor: Integer): Integer;
+function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(this: Integer; p_gl: Integer; p_filename: Integer; p_cellSize: Integer; p_basicColor: Integer): Integer;
 var
   l_gl: Integer;
   l_filename: Integer;
@@ -187,7 +187,7 @@ var
   l_x: Integer;
   l_y: Integer;
   l_index: Integer;
-  jfirst_N84472: Boolean;
+  jfirst_N85143: Boolean;
   l_image: Integer;
 begin
   Result := 0;
@@ -228,7 +228,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setTypeface_1__hO(l_paint, l_typeface);
+    jm_setTypeface_1__hO__xTypeface(l_paint, l_typeface);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -262,14 +262,14 @@ begin
     l_x := 0;
     l_y := 0;
     l_index := 0;
-    jfirst_N84472 := True;
+    jfirst_N85143 := True;
     while True do
     begin
-      if (not jfirst_N84472) then
+      if (not jfirst_N85143) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N84472 := False;
+      jfirst_N85143 := False;
       if (not (l_index < TrueTypeFontUtil__uget_size(this))) then
       begin
         Break;
@@ -348,13 +348,13 @@ begin
       Result := 0;
       Exit;
     end;
-    l_image := AndroidImmutableImage__s_create_1__hO(l_bitmap);
+    l_image := AndroidImmutableImage__s_create_1__hO__xBitmap(l_bitmap);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
+    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -378,7 +378,7 @@ var
   l_paint: Integer;
   l_bounds: Integer;
   l_index: Integer;
-  jfirst_N86100: Boolean;
+  jfirst_N86771: Boolean;
 begin
   Result := 0;
   l_filename := p_filename;
@@ -390,7 +390,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setTypeface_1__hO(l_paint, l_typeface);
+  jm_setTypeface_1__hO__xTypeface(l_paint, l_typeface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -415,14 +415,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N86100 := True;
+  jfirst_N86771 := True;
   while True do
   begin
-    if (not jfirst_N86100) then
+    if (not jfirst_N86771) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N86100 := False;
+    jfirst_N86771 := False;
     if (not (l_index < TrueTypeFontUtil__uget_size(this))) then
     begin
       Break;

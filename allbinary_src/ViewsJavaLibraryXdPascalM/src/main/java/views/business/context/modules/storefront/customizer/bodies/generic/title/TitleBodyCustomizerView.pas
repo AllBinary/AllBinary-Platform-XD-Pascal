@@ -73,13 +73,13 @@ end;
 function TitleBodyCustomizerView__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, TitleBodyCustomizerView__uget_titleBody(this));
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, TitleBodyCustomizerView__uget_titleBody(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_addDomNodeInterface_1__hO(this, this);
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -87,7 +87,7 @@ begin
   end;
   Result := 0;
 end;
-function TitleBodyCustomizerView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function TitleBodyCustomizerView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_pageName: Integer;
@@ -104,13 +104,14 @@ begin
   begin
     l_pageName := TitleBodyCustomizerView__sget_NAME();
   end;
-  Result := ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(PageData__s_getInstance_0()), l_pageName);
+  Result := ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(PageData__s_getInstance_0()), l_pageName);
   Exit;
 end;
 function TitleBodyCustomizerView__m_view_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N73446: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -126,7 +127,12 @@ begin
     begin
       Break;
     end;
-    Result := StringEscapeUtils__s_unescapeHtml3_1__hS(l_result);
+    jreturn_N73446 := StringEscapeUtils__s_unescapeHtml3_1__hS(l_result);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73446;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

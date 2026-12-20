@@ -66,7 +66,7 @@ begin
   Result := OpenGLESImageTranslate__sget_instance();
   Exit;
 end;
-function OpenGLESImageTranslate__m_translate_4__pOODD(this: Integer; p_gl: Integer; p_openGLESImage: Integer; p_x: Integer; p_y: Integer): Integer;
+function OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float(this: Integer; p_gl: Integer; p_openGLESImage: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_gl: Integer;
   l_openGLESImage: Integer;
@@ -78,7 +78,7 @@ begin
   l_openGLESImage := p_openGLESImage;
   l_x := p_x;
   l_y := p_y;
-  jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y);
+  jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -86,7 +86,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLESImageTranslate__m_translate2_2__pOO(this: Integer; p_gl: Integer; p_openGLESImage: Integer): Integer;
+function OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage(this: Integer; p_gl: Integer; p_openGLESImage: Integer): Integer;
 var
   l_gl: Integer;
   l_openGLESImage: Integer;

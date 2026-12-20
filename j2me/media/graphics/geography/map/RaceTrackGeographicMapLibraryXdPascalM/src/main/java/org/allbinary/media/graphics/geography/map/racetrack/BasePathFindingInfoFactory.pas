@@ -51,7 +51,7 @@ begin
   end;
   Result := this;
 end;
-function BasePathFindingInfoFactory__m_init_3__pOOA(this: Integer; p_geographicMapInterface: Integer; p_pathFindingInfo: Integer; p_mapArray: Integer): Integer;
+function BasePathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(this: Integer; p_geographicMapInterface: Integer; p_pathFindingInfo: Integer; p_mapArray: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_pathFindingInfo: Integer;
@@ -69,7 +69,7 @@ begin
   end;
   Result := 0;
 end;
-function BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO(this: Integer; p_pathFindingInfo: Integer; p_startGeographicMapCellPosition: Integer): Integer;
+function BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO__xPathFindingInfo_GeographicMapCellPosition(this: Integer; p_pathFindingInfo: Integer; p_startGeographicMapCellPosition: Integer): Integer;
 var
   l_pathFindingInfo: Integer;
   l_startGeographicMapCellPosition: Integer;
@@ -85,7 +85,7 @@ begin
   end;
   Result := 0;
 end;
-function BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO(this: Integer; p_pathFindingInfo: Integer; p_endGeographicMapCellPosition: Integer): Integer;
+function BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO__xPathFindingInfo_GeographicMapCellPosition(this: Integer; p_pathFindingInfo: Integer; p_endGeographicMapCellPosition: Integer): Integer;
 var
   l_pathFindingInfo: Integer;
   l_endGeographicMapCellPosition: Integer;
@@ -101,7 +101,7 @@ begin
   end;
   Result := 0;
 end;
-function BasePathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this: Integer; p_geographicMapInterface: Integer; p_graphArray: Integer): Integer;
+function BasePathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(this: Integer; p_geographicMapInterface: Integer; p_graphArray: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_graphArray: Integer;
@@ -197,7 +197,7 @@ begin
   end;
   Result := this;
 end;
-function RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(this: Integer; p_tiledLayer: Integer; p_cellPosition: Integer): Integer;
+function RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition(this: Integer; p_tiledLayer: Integer; p_cellPosition: Integer): Integer;
 var
   l_tiledLayer: Integer;
   l_cellPosition: Integer;
@@ -274,7 +274,7 @@ begin
     begin
       Break;
     end;
-    if (jm_isPath_1__hU(l_raceTrackGeographicMapCellTypeFactory, jm_get_1__hI(l_geographicMapCellTypeFactory, l_geographicCellType)) <> 0) then
+    if (jm_isPath_1__hU__xGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory, jm_get_1__hI(l_geographicMapCellTypeFactory, l_geographicCellType)) <> 0) then
     begin
       jm_track_1__hO__xGeographicMapCellPosition(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_cellPosition);
       if (jexc <> 0) then

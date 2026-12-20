@@ -77,7 +77,7 @@ begin
   Result := jgetf_WHITE(BasicColorFactory__s_getInstance_0());
   Exit;
 end;
-function ABStringComponent__m_setForegroundBasicColor_1__pO(this: Integer; p_foregroundBasicColor: Integer): Integer;
+function ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor(this: Integer; p_foregroundBasicColor: Integer): Integer;
 var
   l_foregroundBasicColor: Integer;
 begin

@@ -125,7 +125,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setWaypointPathsList_1__hU(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+  jm_setWaypointPathsList_1__hU__xBasicArrayList(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -164,7 +164,7 @@ begin
   UnitWaypointBehavior__uset_longWeaponRange(this, jidiv(l_weaponRange, 2));
   Result := 0;
 end;
-function UnitWaypointBehavior__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function UnitWaypointBehavior__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -178,7 +178,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior__m_onWaypointEvent_1__pO(this: Integer; p_event: Integer): Integer;
+function UnitWaypointBehavior__m_onWaypointEvent_1__pO__xRTSLayerEvent(this: Integer; p_event: Integer): Integer;
 var
   l_event: Integer;
   l_advancedRTSGameLayer: Integer;
@@ -217,7 +217,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior__m_addWaypointFromUser_1__pO(this: Integer; p_advancedRTSGameLayer: Integer): Integer;
+function UnitWaypointBehavior__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer(this: Integer; p_advancedRTSGameLayer: Integer): Integer;
 var
   l_advancedRTSGameLayer: Integer;
 begin
@@ -225,7 +225,7 @@ begin
   l_advancedRTSGameLayer := p_advancedRTSGameLayer;
   Result := 0;
 end;
-function UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO(this: Integer; p_advancedRTSGameLayer: Integer): Integer;
+function UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO__xAdvancedRTSGameLayer(this: Integer; p_advancedRTSGameLayer: Integer): Integer;
 var
   l_advancedRTSGameLayer: Integer;
 begin
@@ -272,7 +272,7 @@ begin
   Result := 0;
   Exit;
 end;
-function UnitWaypointBehavior__m_insertWaypoint_2__pIO(this: Integer; p_index: Integer; p_rtsLayer: Integer): Integer;
+function UnitWaypointBehavior__m_insertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer(this: Integer; p_index: Integer; p_rtsLayer: Integer): Integer;
 var
   l_index: Integer;
   l_rtsLayer: Integer;
@@ -344,7 +344,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO(this: Integer; p_pathsList: Integer): Integer;
+function UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO__xBasicArrayList(this: Integer; p_pathsList: Integer): Integer;
 var
   l_pathsList: Integer;
   l_size: Integer;
@@ -381,7 +381,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO(this: Integer; p_geographicMapCellPositionBasicArrayList: Integer): Integer;
+function UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList(this: Integer; p_geographicMapCellPositionBasicArrayList: Integer): Integer;
 var
   l_geographicMapCellPositionBasicArrayList: Integer;
 begin
@@ -423,7 +423,7 @@ begin
   end;
   Result := 0;
 end;
-function UnitWaypointBehavior__m_canInsertWaypoint_2__pIO(this: Integer; p_index: Integer; p_rtsLayer: Integer): Integer;
+function UnitWaypointBehavior__m_canInsertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer(this: Integer; p_index: Integer; p_rtsLayer: Integer): Integer;
 var
   l_index: Integer;
   l_rtsLayer: Integer;
@@ -445,7 +445,7 @@ begin
   Result := 0;
   Exit;
 end;
-function UnitWaypointBehavior__m_addBuildingChase_2__pOO(this: Integer; p_allbinaryLayer: Integer; p_cellPosition: Integer): Integer;
+function UnitWaypointBehavior__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this: Integer; p_allbinaryLayer: Integer; p_cellPosition: Integer): Integer;
 var
   l_allbinaryLayer: Integer;
   l_cellPosition: Integer;
@@ -455,7 +455,7 @@ begin
   l_cellPosition := p_cellPosition;
   Result := 0;
 end;
-function UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO(this: Integer; p_buildingLayer: Integer): Integer;
+function UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO__xBuildingLayer(this: Integer; p_buildingLayer: Integer): Integer;
 var
   l_buildingLayer: Integer;
   l_geographicMapCellPosition: Integer;
@@ -640,7 +640,7 @@ begin
   UnitWaypointBehavior__uset_movingFromStopped(this, l_movingFromStopped);
   Result := 0;
 end;
-function UnitWaypointBehavior__m_setWaypointPathsList_1__pO(this: Integer; p_waypointPathsList: Integer): Integer;
+function UnitWaypointBehavior__m_setWaypointPathsList_1__pO__xBasicArrayList(this: Integer; p_waypointPathsList: Integer): Integer;
 var
   l_waypointPathsList: Integer;
 begin
@@ -682,7 +682,7 @@ begin
   Result := UnitWaypointBehavior__uget_possibleTargetList(this);
   Exit;
 end;
-function UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO(this: Integer; p_lastPathGeographicMapCellPosition: Integer): Integer;
+function UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: Integer; p_lastPathGeographicMapCellPosition: Integer): Integer;
 var
   l_lastPathGeographicMapCellPosition: Integer;
 begin
@@ -697,7 +697,7 @@ begin
   Result := UnitWaypointBehavior__uget_lastPathGeographicMapCellPosition(this);
   Exit;
 end;
-function UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO(this: Integer; p_currentPathGeographicMapCellPosition: Integer): Integer;
+function UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: Integer; p_currentPathGeographicMapCellPosition: Integer): Integer;
 var
   l_currentPathGeographicMapCellPosition: Integer;
 begin
@@ -712,7 +712,7 @@ begin
   Result := UnitWaypointBehavior__uget_currentPathGeographicMapCellPosition(this);
   Exit;
 end;
-function UnitWaypointBehavior__m_setSensorAction_1__pO(this: Integer; p_sensorAction: Integer): Integer;
+function UnitWaypointBehavior__m_setSensorAction_1__pO__xSensorAction(this: Integer; p_sensorAction: Integer): Integer;
 var
   l_sensorAction: Integer;
 begin
@@ -727,7 +727,7 @@ begin
   Result := UnitWaypointBehavior__uget_sensorAction(this);
   Exit;
 end;
-function UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO(this: Integer; p_currentTargetLayerInterface: Integer): Integer;
+function UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO__xCollidableDestroyableDamageableLayer(this: Integer; p_currentTargetLayerInterface: Integer): Integer;
 var
   l_currentTargetLayerInterface: Integer;
 begin

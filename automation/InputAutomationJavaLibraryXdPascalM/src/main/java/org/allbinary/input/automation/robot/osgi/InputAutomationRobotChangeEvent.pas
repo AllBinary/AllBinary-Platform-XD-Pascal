@@ -32,7 +32,7 @@ begin
     Exit;
   end;
   InputAutomationRobotChangeEvent__initFields(this);
-  jm_setInputAutomationRobotInterfaceWrapper_1__hO(this, l_inputAutomationRobotInterfaceWrapper);
+  jm_setInputAutomationRobotInterfaceWrapper_1__hO__xInputAutomationRobotInterfaceWrapper(this, l_inputAutomationRobotInterfaceWrapper);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -61,7 +61,7 @@ begin
   Result := InputAutomationRobotChangeEvent__uget_inputAutomationRobotInterfaceWrapper(this);
   Exit;
 end;
-function InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO(this: Integer; p_inputAutomationRobotInterfaceWrapper: Integer): Integer;
+function InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO__xInputAutomationRobotInterfaceWrapper(this: Integer; p_inputAutomationRobotInterfaceWrapper: Integer): Integer;
 var
   l_inputAutomationRobotInterfaceWrapper: Integer;
 begin

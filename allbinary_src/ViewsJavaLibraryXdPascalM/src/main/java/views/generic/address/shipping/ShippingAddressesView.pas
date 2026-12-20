@@ -74,21 +74,22 @@ begin
   Result := ShippingAddressesView__uget_request(this);
   Exit;
 end;
-function ShippingAddressesView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ShippingAddressesView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_billingAddressesNode: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71362: Boolean;
+  jfirst_N72490: Boolean;
   l_streetAddress: Integer;
+  jreturn_N72788: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_document := p_document;
   while True do
   begin
-    l_billingAddressesNode := jm_createElement_1__hS(l_document, ShippingAddressData__sget_MULTIPLE());
+    l_billingAddressesNode := jm_createElement_1__hU(l_document, ShippingAddressData__sget_MULTIPLE());
     if (jexc <> 0) then
     begin
       Break;
@@ -99,14 +100,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N71362 := True;
+    jfirst_N72490 := True;
     while True do
     begin
-      if (not jfirst_N71362) then
+      if (not jfirst_N72490) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71362 := False;
+      jfirst_N72490 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -116,7 +117,7 @@ begin
       begin
         Break;
       end;
-      jm_appendChild_1__hU(l_billingAddressesNode, jm_toXmlNode_1__hO(l_streetAddress, l_document));
+      jm_appendChild_1__hU__xNode(l_billingAddressesNode, jm_toXmlNode_1__hO__xDocument(l_streetAddress, l_document));
       if (jexc <> 0) then
       begin
         Break;
@@ -126,12 +127,17 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_billingAddressesNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, StreetAddressData__sget_NUMBEROFADDRESSES(), jm_toString_0(Integer__new_1(jm_size_0(ShippingAddressesView__uget_streetAddressList(this))))));
+    jm_appendChild_1__hU__xNode(l_billingAddressesNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, StreetAddressData__sget_NUMBEROFADDRESSES(), jm_toString_0(Integer__new_1(jm_size_0(ShippingAddressesView__uget_streetAddressList(this))))));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_billingAddressesNode;
+    jreturn_N72788 := l_billingAddressesNode;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72788;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -164,7 +170,7 @@ end;
 function ShippingAddressesView__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, this);
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -174,6 +180,7 @@ begin
 end;
 function ShippingAddressesView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N73110: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -184,7 +191,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N73110 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73110;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -69,7 +69,7 @@ begin
   TableSearchRequest__uset_keywords(this, l_value);
   Result := 0;
 end;
-function TableSearchRequest__m_setParams_1__pO(this: Integer; p_searchParams: Integer): Integer;
+function TableSearchRequest__m_setParams_1__pO__xSearchParams(this: Integer; p_searchParams: Integer): Integer;
 var
   l_searchParams: Integer;
 begin
@@ -143,7 +143,7 @@ begin
   Result := TableSearchRequest__uget_contentType(this);
   Exit;
 end;
-function TableSearchRequest__m_getFileBaseNameNode_1__pO(this: Integer; p_document: Integer): Integer;
+function TableSearchRequest__m_getFileBaseNameNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

@@ -75,6 +75,7 @@ function Password__m_isValid_0(this: Integer): Integer;
 var
   l_commonStrings: Integer;
   l_valid: Integer;
+  jreturn_N72095: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -107,7 +108,12 @@ begin
       end;
       l_valid := 0;
     end;
-    Result := l_valid;
+    jreturn_N72095 := l_valid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72095;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -190,7 +196,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hU(l_vector, jm_encrypt_1__hS(SuperCrypt__new_1(l_random), Password__uget_password(this)));
+  jm_add_1__hU__xString(l_vector, jm_encrypt_1__hS(SuperCrypt__new_1(l_random), Password__uget_password(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -237,7 +243,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, UserData__sget_PASSWORD(), jm_encrypt_1__hS(SuperCrypt__new_1(l_random), Password__uget_password(this)));
+  jm_put_2__hSU__xString_String(l_values, UserData__sget_PASSWORD(), jm_encrypt_1__hS(SuperCrypt__new_1(l_random), Password__uget_password(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

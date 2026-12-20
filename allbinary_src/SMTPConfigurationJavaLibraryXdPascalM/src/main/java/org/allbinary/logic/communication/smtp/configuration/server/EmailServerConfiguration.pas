@@ -104,19 +104,19 @@ begin
       Exit;
     end;
   end;
-  jm_setAccountName_1__hO(this, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_ACCOUNT()));
+  jm_setAccountName_1__hO__xString(this, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_ACCOUNT()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setPassword_1__hO(this, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_PASSWORD()));
+  jm_setPassword_1__hO__xString(this, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_PASSWORD()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setSmtpServer_1__hO(this, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_SERVER()));
+  jm_setSmtpServer_1__hO__xString(this, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_SERVER()));
   if (jexc <> 0) then
   begin
     Result := 0;

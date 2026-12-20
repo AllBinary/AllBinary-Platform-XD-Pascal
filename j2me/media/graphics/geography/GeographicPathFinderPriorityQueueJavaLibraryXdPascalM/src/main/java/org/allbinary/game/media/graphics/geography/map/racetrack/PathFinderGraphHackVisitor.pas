@@ -54,7 +54,7 @@ begin
   end;
   Result := this;
 end;
-function PathFinderGraphHackVisitor__m_visit_3__pOOO(this: Integer; p_graph: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer): Integer;
+function PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList(this: Integer; p_graph: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer): Integer;
 var
   l_graph: Integer;
   l_startPathFindingNodeList: Integer;
@@ -84,7 +84,7 @@ begin
   end;
   Result := 0;
 end;
-function PathFinderGraphHackVisitor__m_fixStart_2__pOO(this: Integer; p_graph: Integer; p_startPathFindingNodeList: Integer): Integer;
+function PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList(this: Integer; p_graph: Integer; p_startPathFindingNodeList: Integer): Integer;
 var
   l_graph: Integer;
   l_startPathFindingNodeList: Integer;
@@ -94,7 +94,7 @@ begin
   l_startPathFindingNodeList := p_startPathFindingNodeList;
   Result := 0;
 end;
-function PathFinderGraphHackVisitor__m_fixEnd_2__pOO(this: Integer; p_graph: Integer; p_endPathFindingNodeList: Integer): Integer;
+function PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList(this: Integer; p_graph: Integer; p_endPathFindingNodeList: Integer): Integer;
 var
   l_graph: Integer;
   l_endPathFindingNodeList: Integer;
@@ -104,7 +104,7 @@ begin
   l_endPathFindingNodeList := p_endPathFindingNodeList;
   Result := 0;
 end;
-function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO(this: Integer; p_graph: Integer): Integer;
+function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny(this: Integer; p_graph: Integer): Integer;
 var
   l_graph: Integer;
 begin
@@ -112,7 +112,7 @@ begin
   l_graph := p_graph;
   Result := 0;
 end;
-function PathFinderGraphHackVisitor__m_fixPath_3__pOOO(this: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer; p_pathList: Integer): Integer;
+function PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(this: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer; p_pathList: Integer): Integer;
 var
   l_startPathFindingNodeList: Integer;
   l_endPathFindingNodeList: Integer;
@@ -124,7 +124,7 @@ begin
   l_pathList := p_pathList;
   Result := 0;
 end;
-function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO(this: Integer; p_pathList: Integer): Integer;
+function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList(this: Integer; p_pathList: Integer): Integer;
 var
   l_pathList: Integer;
 begin
@@ -132,7 +132,7 @@ begin
   l_pathList := p_pathList;
   Result := 0;
 end;
-function PathFinderGraphHackVisitor__m_isValid_1__pO(this: Integer; p_graphPath: Integer): Integer;
+function PathFinderGraphHackVisitor__m_isValid_1__pO__xAny(this: Integer; p_graphPath: Integer): Integer;
 var
   l_graphPath: Integer;
 begin

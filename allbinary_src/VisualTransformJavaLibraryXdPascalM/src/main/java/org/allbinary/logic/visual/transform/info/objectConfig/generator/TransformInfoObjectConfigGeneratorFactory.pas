@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO(this: Integer; p_transformInfoInterface: Integer): Integer;
+function TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO__xTransformInfoInterface(this: Integer; p_transformInfoInterface: Integer): Integer;
 var
   l_transformInfoInterface: Integer;
   l_type: Integer;
@@ -108,7 +108,7 @@ begin
     Result := BasicGenerator__new_0();
     Exit;
   end
-  else if (jm_compareTo_1__hU(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) = 0) then
+  else if (jm_compareTo_1__hS(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) = 0) then
   begin
     Result := StoreFileGenerator__new_1(l_transformInfoInterface);
     Exit;

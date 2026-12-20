@@ -73,13 +73,13 @@ begin
   begin
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_put_4__hSSSO(l_logUtil, jr_str(jls_b5a43fe5556da4db), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_10e3f31f80f97bcc), l_e);
+      jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(jls_b5a43fe5556da4db), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_10e3f31f80f97bcc), l_e);
       if (jexc <> 0) then
       begin
         Break;
       end;
     end;
-    AbResponseHandler__s_sendRedirect_2__hOS(l_pageContext, jgetf_ERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
+    AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext, jgetf_ERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -92,7 +92,7 @@ begin
     jexc := 0;
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_put_4__hSSSO(l_logUtil, jr_str(jls_a91e5583b0849bcf), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_4ce10d549f05c93b), l_e);
+      jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(jls_a91e5583b0849bcf), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_4ce10d549f05c93b), l_e);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -134,13 +134,13 @@ begin
   begin
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_put_4__hSSSO(l_logUtil, jr_str(jls_b5a43fe5556da4db), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_10e3f31f80f97bcc), l_e);
+      jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(jls_b5a43fe5556da4db), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_10e3f31f80f97bcc), l_e);
       if (jexc <> 0) then
       begin
         Break;
       end;
     end;
-    AbResponseHandler__s_sendRedirect_2__hOS(l_pageContext, jgetf_ERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
+    AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext, jgetf_ERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -153,7 +153,7 @@ begin
     jexc := 0;
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_put_4__hSSSO(l_logUtil, jr_str(jls_a91e5583b0849bcf), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_4ce10d549f05c93b), l_e);
+      jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(jls_a91e5583b0849bcf), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_4ce10d549f05c93b), l_e);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -195,13 +195,13 @@ begin
   begin
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_put_4__hSSSO(l_logUtil, jr_str(jls_9b82c07c93360815), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_73bdd5c9e201de55), l_e);
+      jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(jls_9b82c07c93360815), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_73bdd5c9e201de55), l_e);
       if (jexc <> 0) then
       begin
         Break;
       end;
     end;
-    AbResponseHandler__s_sendRedirect_2__hOS(l_pageContext, jgetf_LICENSEERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
+    AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext, jgetf_LICENSEERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -214,7 +214,7 @@ begin
     jexc := 0;
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_put_4__hSSSO(l_logUtil, jr_str(jls_a91e5583b0849bcf), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_59cb2a4ce7233029), l_e);
+      jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(jls_a91e5583b0849bcf), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_59cb2a4ce7233029), l_e);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -256,13 +256,13 @@ begin
   begin
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_put_4__hSSSO(l_logUtil, jr_str(jls_9b82c07c93360815), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_8f76b4765488bdbd), l_e);
+      jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(jls_9b82c07c93360815), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_8f76b4765488bdbd), l_e);
       if (jexc <> 0) then
       begin
         Break;
       end;
     end;
-    AbResponseHandler__s_sendRedirect_2__hOS(l_pageContext, jgetf_LICENSEERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
+    AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext, jgetf_LICENSEERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -275,7 +275,7 @@ begin
     jexc := 0;
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_put_4__hSSSO(l_logUtil, jr_str(jls_a91e5583b0849bcf), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_6b5fb215528645ee), l_e);
+      jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(jls_a91e5583b0849bcf), jr_str(jls_afe0fb4dff88e8ee), jr_str(jls_6b5fb215528645ee), l_e);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -340,7 +340,7 @@ begin
   begin
     while True do
     begin
-      jm_forward_2__hOO(l_requestDispatcher, l_request, l_response);
+      jm_forward_2__hOO__xHttpServletRequest_HttpServletResponse(l_requestDispatcher, l_request, l_response);
       if (jexc <> 0) then
       begin
         Break;

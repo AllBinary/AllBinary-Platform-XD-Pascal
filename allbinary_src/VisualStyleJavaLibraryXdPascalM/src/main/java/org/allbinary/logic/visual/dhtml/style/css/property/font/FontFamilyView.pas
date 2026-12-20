@@ -21,7 +21,7 @@ end;
 function FontFamilyView__init_0(this: Integer): Integer;
 begin
   Result := 0;
-  CssPropertyView__init_1(this, CssProperty__new_1(jgetf_VALUE(FontFamilyData__s_getInstance_0())));
+  CssPropertyView__init_c_1(this, CssProperty__new_1(jgetf_VALUE(FontFamilyData__s_getInstance_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -51,7 +51,7 @@ var
 begin
   Result := 0;
   l_node := p_node;
-  CssPropertyView__init_1(this, CssProperty__new_1(l_node));
+  CssPropertyView__init_c_1(this, CssProperty__new_b_1(l_node));
   if (jexc <> 0) then
   begin
     Result := 0;

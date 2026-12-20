@@ -65,13 +65,13 @@ begin
       Exit;
     end;
   end;
-  jm_setTransformInfoInterface_1__hO(this, l_transformInfoInterface);
+  jm_setTransformInfoInterface_1__hO__xTransformInfoInterface(this, l_transformInfoInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTransformDocumentInterface_1__hU(this, TransformDocumentFactory__s_getInstance_0());
+  jm_setTransformDocumentInterface_1__hU__xTransformDocumentInterface(this, TransformDocumentFactory__s_getInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -106,7 +106,7 @@ begin
   Result := CustomUriTransformView__uget_transformInfoInterface(this);
   Exit;
 end;
-function CustomUriTransformView__m_setTransformInfoInterface_1__pO(this: Integer; p_transformInfoInterface: Integer): Integer;
+function CustomUriTransformView__m_setTransformInfoInterface_1__pO__xTransformInfoInterface(this: Integer; p_transformInfoInterface: Integer): Integer;
 var
   l_transformInfoInterface: Integer;
 begin
@@ -121,7 +121,7 @@ begin
   Result := CustomUriTransformView__uget_transformDocumentInterface(this);
   Exit;
 end;
-function CustomUriTransformView__m_setTransformDocumentInterface_1__pO(this: Integer; p_transformDocumentInterface: Integer): Integer;
+function CustomUriTransformView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(this: Integer; p_transformDocumentInterface: Integer): Integer;
 var
   l_transformDocumentInterface: Integer;
 begin
@@ -156,7 +156,7 @@ begin
   end;
   if (l_dataNode <> 0) then
   begin
-    jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode);
+    jm_appendChild_1__hO__xNode(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -170,6 +170,7 @@ function CustomUriTransformView__m_view_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N73331: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -185,7 +186,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N73331 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73331;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -51,7 +51,7 @@ begin
   end;
   Result := this;
 end;
-function CapturedImageInputOutput__m_save_1__pO(this: Integer; p_frame: Integer): Integer;
+function CapturedImageInputOutput__m_save_1__pO__xLong(this: Integer; p_frame: Integer): Integer;
 var
   l_frame: Integer;
   l_commonStrings: Integer;
@@ -65,7 +65,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_capturedBufferedImageCacheable := (jm_get_1__hO((CapturedBufferedImagesCacheSingleton__s_getInstance_0()), l_frame));
+  l_capturedBufferedImageCacheable := (jm_get_1__hO__xLong((CapturedBufferedImagesCacheSingleton__s_getInstance_0()), l_frame));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -77,7 +77,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_save_2__hUO(this, jm_getBufferedImage_0(l_capturedBufferedImageCacheable), l_frame);
+  jm_save_2__hUO__xBufferedImage_Long(this, jm_getBufferedImage_0(l_capturedBufferedImageCacheable), l_frame);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -85,7 +85,7 @@ begin
   end;
   Result := 0;
 end;
-function CapturedImageInputOutput__m_save_2__pOO(this: Integer; p_bufferedImage: Integer; p_frame: Integer): Integer;
+function CapturedImageInputOutput__m_save_2__pOO__xBufferedImage_Long(this: Integer; p_bufferedImage: Integer; p_frame: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_frame: Integer;
@@ -140,7 +140,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putF_3__hSOS(CapturedImageInputOutput__uget_logUtil(this), (jr_concat(jr_concat(jr_str(jls_8ffc14745d1c6980), l_filePath), jm_toString_1__hO(l_imageUtil, l_bufferedImage))), this, jgetf_SAVE(l_commonStrings));
+  jm_putF_3__hSOS(CapturedImageInputOutput__uget_logUtil(this), (jr_concat(jr_concat(jr_str(jls_8ffc14745d1c6980), l_filePath), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage))), this, jgetf_SAVE(l_commonStrings));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -152,7 +152,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil, l_filePath, l_bufferedImage);
+  jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, l_filePath, l_bufferedImage);
   if (jexc <> 0) then
   begin
     Result := 0;

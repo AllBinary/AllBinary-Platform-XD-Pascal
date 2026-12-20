@@ -158,15 +158,15 @@ end;
 function Advertisements__m_stopAllPage_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N67133: Boolean;
+  jfirst_N67521: Boolean;
   l_advertisementProcessorInterface: Integer;
 begin
   Result := 0;
   l_index := jm_size_0(Advertisements__uget_pageList(this));
-  jfirst_N67133 := True;
+  jfirst_N67521 := True;
   while True do
   begin
-    jfirst_N67133 := False;
+    jfirst_N67521 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -210,15 +210,15 @@ end;
 function Advertisements__m_startAll_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N67447: Boolean;
+  jfirst_N67835: Boolean;
   l_advertisementProcessorInterface: Integer;
 begin
   Result := 0;
   l_index := jm_size_0(Advertisements__uget_bannerList(this));
-  jfirst_N67447 := True;
+  jfirst_N67835 := True;
   while True do
   begin
-    jfirst_N67447 := False;
+    jfirst_N67835 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -245,15 +245,15 @@ end;
 function Advertisements__m_stopAllBanner_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N67636: Boolean;
+  jfirst_N68024: Boolean;
   l_advertisementProcessorInterface: Integer;
 begin
   Result := 0;
   l_index := jm_size_0(Advertisements__uget_bannerList(this));
-  jfirst_N67636 := True;
+  jfirst_N68024 := True;
   while True do
   begin
-    jfirst_N67636 := False;
+    jfirst_N68024 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

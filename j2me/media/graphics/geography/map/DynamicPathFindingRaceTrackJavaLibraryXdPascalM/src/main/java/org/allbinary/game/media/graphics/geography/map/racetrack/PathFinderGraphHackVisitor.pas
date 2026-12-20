@@ -61,7 +61,7 @@ begin
   end;
   Result := this;
 end;
-function PathFinderGraphHackVisitor__m_visit_3__pOOO(this: Integer; p_graph: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer): Integer;
+function PathFinderGraphHackVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList(this: Integer; p_graph: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer): Integer;
 var
   l_graph: Integer;
   l_startPathFindingNodeList: Integer;
@@ -71,19 +71,19 @@ begin
   l_graph := p_graph;
   l_startPathFindingNodeList := p_startPathFindingNodeList;
   l_endPathFindingNodeList := p_endPathFindingNodeList;
-  jm_fixStart_2__hOO(this, l_graph, l_startPathFindingNodeList);
+  jm_fixStart_2__hOO__xSimpleWeightedGraph_BasicArrayList(this, l_graph, l_startPathFindingNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_fixEnd_2__hOO(this, l_graph, l_endPathFindingNodeList);
+  jm_fixEnd_2__hOO__xSimpleWeightedGraph_BasicArrayList(this, l_graph, l_endPathFindingNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_fixOverPassEdges_1__hO(this, l_graph);
+  jm_fixOverPassEdges_1__hO__xSimpleWeightedGraph(this, l_graph);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -91,14 +91,14 @@ begin
   end;
   Result := 0;
 end;
-function PathFinderGraphHackVisitor__m_fixStart_2__pOO(this: Integer; p_graph: Integer; p_startPathFindingNodeList: Integer): Integer;
+function PathFinderGraphHackVisitor__m_fixStart_2__pOO__xSimpleWeightedGraph_BasicArrayList(this: Integer; p_graph: Integer; p_startPathFindingNodeList: Integer): Integer;
 var
   l_graph: Integer;
   l_startPathFindingNodeList: Integer;
   l_geographicMapCellPositionFactory: Integer;
   l_tiledLayer: Integer;
   l_index: Integer;
-  jfirst_N71733: Boolean;
+  jfirst_N72942: Boolean;
   l_startPathFindingNode: Integer;
   l_geographicMapCellPosition: Integer;
   l_column: Integer;
@@ -122,14 +122,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(l_startPathFindingNodeList) - 1);
-  jfirst_N71733 := True;
+  jfirst_N72942 := True;
   while True do
   begin
-    if (not jfirst_N71733) then
+    if (not jfirst_N72942) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N71733 := False;
+    jfirst_N72942 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -158,7 +158,7 @@ begin
       begin
         Break;
       end;
-      jm_removeEdge_2__hOO(l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor);
+      jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor);
       if (jexc <> 0) then
       begin
         Break;
@@ -172,14 +172,14 @@ begin
   end;
   Result := 0;
 end;
-function PathFinderGraphHackVisitor__m_fixEnd_2__pOO(this: Integer; p_graph: Integer; p_endPathFindingNodeList: Integer): Integer;
+function PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xSimpleWeightedGraph_BasicArrayList(this: Integer; p_graph: Integer; p_endPathFindingNodeList: Integer): Integer;
 var
   l_graph: Integer;
   l_endPathFindingNodeList: Integer;
   l_geographicMapCellPositionFactory: Integer;
   l_tiledLayer: Integer;
   l_index: Integer;
-  jfirst_N72390: Boolean;
+  jfirst_N73599: Boolean;
   l_endPathFindingNode: Integer;
   l_geographicMapCellPosition: Integer;
   l_column: Integer;
@@ -203,14 +203,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(l_endPathFindingNodeList) - 1);
-  jfirst_N72390 := True;
+  jfirst_N73599 := True;
   while True do
   begin
-    if (not jfirst_N72390) then
+    if (not jfirst_N73599) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N72390 := False;
+    jfirst_N73599 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -221,7 +221,7 @@ begin
       Break;
     end;
     l_geographicMapCellPosition := jgetf_geographicMapCellPosition(l_endPathFindingNode);
-    jm_addVertex_1__hO(l_graph, l_geographicMapCellPosition);
+    jm_addVertex_1__hO__xGeographicMapCellPosition(l_graph, l_geographicMapCellPosition);
     if (jexc <> 0) then
     begin
       Break;
@@ -244,7 +244,7 @@ begin
       begin
         Break;
       end;
-      jm_addEdge_2__hOO(l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor);
+      jm_addEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor);
       if (jexc <> 0) then
       begin
         Break;
@@ -258,14 +258,14 @@ begin
   end;
   Result := 0;
 end;
-function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO(this: Integer; p_graph: Integer): Integer;
+function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xSimpleWeightedGraph(this: Integer; p_graph: Integer): Integer;
 var
   l_graph: Integer;
   l_geographicMapCellPositionFactory: Integer;
   l_raceTrackGeographicMap: Integer;
   l_CellPositionArray: Integer;
   l_index: Integer;
-  jfirst_N73138: Boolean;
+  jfirst_N74347: Boolean;
   l_overPassGeographicMapCellPosition: Integer;
   l_underPassGeographicMapCellPosition: Integer;
   l_rightUnderPassGeographicMapCellPosition: Integer;
@@ -287,14 +287,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(l_CellPositionArray) - 1);
-  jfirst_N73138 := True;
+  jfirst_N74347 := True;
   while True do
   begin
-    if (not jfirst_N73138) then
+    if (not jfirst_N74347) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N73138 := False;
+    jfirst_N74347 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -324,27 +324,27 @@ begin
     begin
       Break;
     end;
-    jm_removeEdge_2__hOO(l_graph, l_underPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition);
+    jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph, l_underPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_removeEdge_2__hOO(l_graph, l_underPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition);
+    jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph, l_underPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_addVertex_1__hO(l_graph, l_overPassGeographicMapCellPosition);
+    jm_addVertex_1__hO__xCellPosition(l_graph, l_overPassGeographicMapCellPosition);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_addEdge_2__hOO(l_graph, l_overPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition);
+    jm_addEdge_2__hOO__xCellPosition_GeographicMapCellPosition(l_graph, l_overPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_addEdge_2__hOO(l_graph, l_overPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition);
+    jm_addEdge_2__hOO__xCellPosition_GeographicMapCellPosition(l_graph, l_overPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition);
     if (jexc <> 0) then
     begin
       Break;
@@ -357,13 +357,13 @@ begin
   end;
   Result := 0;
 end;
-function PathFinderGraphHackVisitor__m_fixPath_3__pOOO(this: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer; p_pathList: Integer): Integer;
+function PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(this: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer; p_pathList: Integer): Integer;
 var
   l_startPathFindingNodeList: Integer;
   l_endPathFindingNodeList: Integer;
   l_pathList: Integer;
   l_index: Integer;
-  jfirst_N73882: Boolean;
+  jfirst_N75091: Boolean;
   l_endPathFindingNode: Integer;
   l_startPathFindingNode: Integer;
 begin
@@ -372,14 +372,14 @@ begin
   l_endPathFindingNodeList := p_endPathFindingNodeList;
   l_pathList := p_pathList;
   l_index := (jm_size_0(l_startPathFindingNodeList) - 1);
-  jfirst_N73882 := True;
+  jfirst_N75091 := True;
   while True do
   begin
-    if (not jfirst_N73882) then
+    if (not jfirst_N75091) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N73882 := False;
+    jfirst_N75091 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -416,7 +416,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_removeOverPassEdges_1__hO(this, l_pathList);
+  jm_removeOverPassEdges_1__hO__xBasicArrayList(this, l_pathList);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -424,14 +424,14 @@ begin
   end;
   Result := 0;
 end;
-function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO(this: Integer; p_pathList: Integer): Integer;
+function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList(this: Integer; p_pathList: Integer): Integer;
 var
   l_pathList: Integer;
   l_geographicMapCellPositionFactory: Integer;
   l_raceTrackGeographicMap: Integer;
   l_CellPositionArray: Integer;
   l_index: Integer;
-  jfirst_N74583: Boolean;
+  jfirst_N75792: Boolean;
   l_overPassGeographicMapCellPosition: Integer;
   l_underPassGeographicMapCellPosition: Integer;
   l_indexOf: Integer;
@@ -452,14 +452,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(l_CellPositionArray) - 1);
-  jfirst_N74583 := True;
+  jfirst_N75792 := True;
   while True do
   begin
-    if (not jfirst_N74583) then
+    if (not jfirst_N75792) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N74583 := False;
+    jfirst_N75792 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -474,14 +474,14 @@ begin
     begin
       Break;
     end;
-    l_indexOf := jm_indexOf_1__hO(l_pathList, l_overPassGeographicMapCellPosition);
+    l_indexOf := jm_indexOf_1__hO__xCellPosition(l_pathList, l_overPassGeographicMapCellPosition);
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (l_indexOf <> ($FFFFFFFF)) then
     begin
-      jm_set_2__hIO(l_pathList, l_indexOf, l_underPassGeographicMapCellPosition);
+      jm_set_2__hIO__xint_GeographicMapCellPosition(l_pathList, l_indexOf, l_underPassGeographicMapCellPosition);
       if (jexc <> 0) then
       begin
         Break;
@@ -495,7 +495,7 @@ begin
   end;
   Result := 0;
 end;
-function PathFinderGraphHackVisitor__m_isValid_1__pO(this: Integer; p_graphPath: Integer): Integer;
+function PathFinderGraphHackVisitor__m_isValid_1__pO__xGraphPath(this: Integer; p_graphPath: Integer): Integer;
 var
   l_graphPath: Integer;
 begin

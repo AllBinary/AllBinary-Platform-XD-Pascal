@@ -66,6 +66,7 @@ end;
 function BasicGroupItemsHelper__m_create_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N73007: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -85,7 +86,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N73007 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73007;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -115,6 +121,7 @@ end;
 function BasicGroupItemsHelper__m_drop_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N73433: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -134,7 +141,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N73433 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73433;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -166,6 +178,7 @@ var
   l_success: Integer;
   l_basicGroupItemsEntity: Integer;
   l_result: Integer;
+  jreturn_N73976: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -191,7 +204,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N73976 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73976;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -222,6 +240,7 @@ function BasicGroupItemsHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N74444: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -229,7 +248,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_af662664efcc2c53);
-    l_result := jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getBasicGroupItemsEntityInstance_0(BasicGroupItemsEntityFactory__s_getInstance_0()));
+    l_result := jm_backupTable_1__hU__xBasicGroupItemsEntity(AbSqlTableUtil__s_getInstance_0(), jm_getBasicGroupItemsEntityInstance_0(BasicGroupItemsEntityFactory__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -242,7 +261,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N74444 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74444;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

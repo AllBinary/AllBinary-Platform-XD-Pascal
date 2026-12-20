@@ -64,7 +64,7 @@ begin
   end;
   Result := this;
 end;
-function SearchRequest__m_setStoreFront_1__pO(this: Integer; p_storeFront: Integer): Integer;
+function SearchRequest__m_setStoreFront_1__pO__xStoreFrontInterface(this: Integer; p_storeFront: Integer): Integer;
 var
   l_storeFront: Integer;
 begin
@@ -73,7 +73,7 @@ begin
   SearchRequest__uset_storeFront(this, l_storeFront);
   Result := 0;
 end;
-function SearchRequest__m_setParams_1__pO(this: Integer; p_searchParams: Integer): Integer;
+function SearchRequest__m_setParams_1__pO__xSearchParams(this: Integer; p_searchParams: Integer): Integer;
 var
   l_searchParams: Integer;
 begin
@@ -139,7 +139,7 @@ begin
   Result := SearchRequest__uget_contentType(this);
   Exit;
 end;
-function SearchRequest__m_getFileBaseNameNode_1__pO(this: Integer; p_document: Integer): Integer;
+function SearchRequest__m_getFileBaseNameNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

@@ -83,6 +83,7 @@ function PartnerIdentifierFileUtil__m_get_0(this: Integer): Integer;
 var
   l_resourceUtil: Integer;
   l_partnerString: Integer;
+  jreturn_N68785: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -99,7 +100,12 @@ begin
     begin
       Break;
     end;
-    Result := l_partnerString;
+    jreturn_N68785 := l_partnerString;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68785;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

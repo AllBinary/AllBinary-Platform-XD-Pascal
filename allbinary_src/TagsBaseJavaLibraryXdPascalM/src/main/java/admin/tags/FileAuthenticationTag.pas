@@ -88,7 +88,7 @@ begin
   FileAuthenticationTag__uset_newPassword(this, l_value);
   Result := 0;
 end;
-function FileAuthenticationTag__m_setRoles_1__pO(this: Integer; p_values: Integer): Integer;
+function FileAuthenticationTag__m_setRoles_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
 begin
@@ -97,7 +97,7 @@ begin
   FileAuthenticationTag__uset_roles(this, l_values);
   Result := 0;
 end;
-function FileAuthenticationTag__m_makeSessionValid_2__pOS(this: Integer; p_storedRole: Integer; p_userName: Integer): Integer;
+function FileAuthenticationTag__m_makeSessionValid_2__pOS__xBasicUserRole_String(this: Integer; p_storedRole: Integer; p_userName: Integer): Integer;
 var
   l_storedRole: Integer;
   l_userName: Integer;
@@ -111,7 +111,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setRole_1__hO(FileAuthenticationTag__uget_weblisketSession(this), l_storedRole);
+  jm_setRole_1__hO__xBasicUserRole(FileAuthenticationTag__uget_weblisketSession(this), l_storedRole);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -177,7 +177,7 @@ begin
   Result := 0;
   if ((FileAuthenticationTag__uget_attemptsInteger(this) <> 0) and (jm_intValue_0(FileAuthenticationTag__uget_attemptsInteger(this)) > 0)) then
   begin
-    jm_setAttempts_1__hO(FileAuthenticationTag__uget_weblisketSession(this), Integer__new_1((jm_intValue_0(FileAuthenticationTag__uget_attemptsInteger(this)) + 1)));
+    jm_setAttempts_1__hO__xInteger(FileAuthenticationTag__uget_weblisketSession(this), Integer__new_1((jm_intValue_0(FileAuthenticationTag__uget_attemptsInteger(this)) + 1)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -186,7 +186,7 @@ begin
   end
   else
   begin
-    jm_setAttempts_1__hO(FileAuthenticationTag__uget_weblisketSession(this), Integer__new_1(1));
+    jm_setAttempts_1__hO__xInteger(FileAuthenticationTag__uget_weblisketSession(this), Integer__new_1(1));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -201,7 +201,10 @@ var
   l_password: Integer;
   l_newPassword: Integer;
   l_newReenteredPassword: Integer;
+  jreturn_N73017: Integer;
   l_installerInfo: Integer;
+  jreturn_N73229: Integer;
+  jreturn_N73240: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -229,7 +232,12 @@ begin
     end;
     if (jm_compareTo_1__hS(l_newPassword, l_newReenteredPassword) <> 0) then
     begin
-      Result := 0;
+      jreturn_N73017 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73017;
       Exit;
     end;
     l_installerInfo := InstallerInfo__new_0();
@@ -259,10 +267,20 @@ begin
       begin
         Break;
       end;
-      Result := 1;
+      jreturn_N73229 := 1;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73229;
       Exit;
     end;
-    Result := 0;
+    jreturn_N73240 := 0;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73240;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -301,6 +319,7 @@ begin
 end;
 function FileAuthenticationTag__m_invalidateSession_0(this: Integer): Integer;
 var
+  jreturn_N73520: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -311,7 +330,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_intValue_0(Integer__new_1(TagSupport__sget_EVAL_BODY_INCLUDE()));
+    jreturn_N73520 := jm_intValue_0(Integer__new_1(TagSupport__sget_EVAL_BODY_INCLUDE()));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73520;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -344,6 +368,8 @@ var
   l_calendar: Integer;
   l_timeFirst: Integer;
   l_stringBuffer: Integer;
+  jreturn_N74438: Integer;
+  jreturn_N74472: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -416,7 +442,12 @@ begin
             Break;
           end;
         end;
-        Result := jm_booleanValue_0(1);
+        jreturn_N74438 := jm_booleanValue_0(Boolean__sget_TRUE());
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N74438;
         Exit;
       end;
     end
@@ -431,7 +462,12 @@ begin
         end;
       end;
     end;
-    Result := jm_booleanValue_0(jm_isRarelyUsedSession_0(this));
+    jreturn_N74472 := jm_booleanValue_0(jm_isRarelyUsedSession_0(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74472;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -568,6 +604,7 @@ begin
 end;
 function FileAuthenticationTag__m_isRoleValid_0(this: Integer): Integer;
 var
+  jreturn_N75489: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -578,7 +615,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(1);
+    jreturn_N75489 := jm_booleanValue_0(Boolean__sget_TRUE());
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75489;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -607,6 +649,7 @@ end;
 function FileAuthenticationTag__m_validRole_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N75796: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -623,7 +666,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N75796 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75796;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -653,6 +701,7 @@ end;
 function FileAuthenticationTag__m_invalidRole_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N76187: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -679,7 +728,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N76187 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76187;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -710,8 +764,11 @@ function FileAuthenticationTag__m_isAuthenticationSessionValid_0(this: Integer):
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N76196: Boolean;
+  jfirst_N76554: Boolean;
   l_mustBeOfRole: Integer;
+  jreturn_N76693: Integer;
+  jreturn_N76790: Integer;
+  jreturn_N76821: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -725,14 +782,14 @@ begin
         Break;
       end;
       l_index := 0;
-      jfirst_N76196 := True;
+      jfirst_N76554 := True;
       while True do
       begin
-        if (not jfirst_N76196) then
+        if (not jfirst_N76554) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N76196 := False;
+        jfirst_N76554 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
@@ -742,9 +799,14 @@ begin
         begin
           Break;
         end;
-        if ((FileAuthenticationTag__uget_sessionUserName(this) <> 0) and (jm_equals_1__hO(FileAuthenticationTag__uget_role(this), l_mustBeOfRole) <> 0)) then
+        if ((FileAuthenticationTag__uget_sessionUserName(this) <> 0) and (jm_equals_1__hO__xBasicUserRole(FileAuthenticationTag__uget_role(this), l_mustBeOfRole) <> 0)) then
         begin
-          Result := jm_booleanValue_0(1);
+          jreturn_N76693 := jm_booleanValue_0(Boolean__sget_TRUE());
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N76693;
           Exit;
         end;
       end;
@@ -752,10 +814,20 @@ begin
       begin
         Break;
       end;
-      Result := jm_booleanValue_0(0);
+      jreturn_N76790 := jm_booleanValue_0(Boolean__sget_FALSE());
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N76790;
       Exit;
     end;
-    Result := jm_booleanValue_0(0);
+    jreturn_N76821 := jm_booleanValue_0(Boolean__sget_FALSE());
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76821;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -785,6 +857,9 @@ function FileAuthenticationTag__m_processIfNewLogin_0(this: Integer): Integer;
 var
   l_login: Integer;
   l_installerInfo: Integer;
+  jreturn_N77673: Integer;
+  jreturn_N77719: Integer;
+  jreturn_N77765: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -816,12 +891,17 @@ begin
       end;
       if (jm_compareTo_1__hS(l_login, GLOBALS2__sget_LOGINSUCCESS()) = 0) then
       begin
-        jm_setAttempts_1__hO(FileAuthenticationTag__uget_weblisketSession(this), Integer__new_1(0));
+        jm_setAttempts_1__hO__xInteger(FileAuthenticationTag__uget_weblisketSession(this), Integer__new_1(0));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        Result := jm_booleanValue_0(1);
+        jreturn_N77673 := jm_booleanValue_0(Boolean__sget_TRUE());
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N77673;
         Exit;
       end;
       jm_nextAttempt_0(this);
@@ -829,7 +909,12 @@ begin
       begin
         Break;
       end;
-      Result := jm_booleanValue_0(0);
+      jreturn_N77719 := jm_booleanValue_0(Boolean__sget_FALSE());
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N77719;
       Exit;
     end;
     jm_nextAttempt_0(this);
@@ -837,7 +922,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(0);
+    jreturn_N77765 := jm_booleanValue_0(Boolean__sget_FALSE());
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77765;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -865,6 +955,8 @@ begin
 end;
 function FileAuthenticationTag__m_processInvalidation_0(this: Integer): Integer;
 var
+  jreturn_N78067: Integer;
+  jreturn_N78153: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -877,7 +969,12 @@ begin
       begin
         Break;
       end;
-      Result := jm_booleanValue_0(1);
+      jreturn_N78067 := jm_booleanValue_0(Boolean__sget_TRUE());
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N78067;
       Exit;
     end;
     jm_setTimeout_1__hS(FileAuthenticationTag__uget_weblisketSession(this), jgetf_TRUE_STRING(BooleanFactory__s_getInstance_0()));
@@ -885,7 +982,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(0);
+    jreturn_N78153 := jm_booleanValue_0(Boolean__sget_FALSE());
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78153;
     Exit;
     Break;
   end;
@@ -915,7 +1017,23 @@ end;
 function FileAuthenticationTag__m_doStartTag_0(this: Integer): Integer;
 var
   l_stringUtil: Integer;
+  jreturn_N81622: Integer;
+  jreturn_N81568: Integer;
+  jreturn_N81372: Integer;
+  jreturn_N79301: Integer;
+  jreturn_N79274: Integer;
+  jreturn_N79032: Integer;
+  jreturn_N79005: Integer;
+  jreturn_N79737: Integer;
+  jreturn_N79710: Integer;
+  jreturn_N80773: Integer;
+  jreturn_N80754: Integer;
+  jreturn_N80524: Integer;
+  jreturn_N80505: Integer;
   l_stringBuffer: Integer;
+  jreturn_N81224: Integer;
+  jreturn_N81197: Integer;
+  jreturn_N81647: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -968,7 +1086,12 @@ begin
           begin
             Break;
           end;
-          Result := FileAuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
+          jreturn_N81622 := FileAuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N81622;
           Exit;
         end
         else
@@ -978,7 +1101,12 @@ begin
           begin
             Break;
           end;
-          Result := FileAuthenticationTag__uget_SKIP_BODY(this);
+          jreturn_N81568 := FileAuthenticationTag__uget_SKIP_BODY(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N81568;
           Exit;
         end;
       end
@@ -992,7 +1120,12 @@ begin
             Break;
           end;
         end;
-        Result := jm_invalidateSession_0(this);
+        jreturn_N81372 := jm_invalidateSession_0(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N81372;
         Exit;
       end
       else
@@ -1016,12 +1149,22 @@ begin
             end;
             if (jm_compareTo_1__hS(FileAuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) = 0) then
             begin
-              Result := TagSupport__sget_SKIP_BODY();
+              jreturn_N79301 := TagSupport__sget_SKIP_BODY();
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N79301;
               Exit;
             end
             else
             begin
-              Result := TagSupport__sget_EVAL_BODY_INCLUDE();
+              jreturn_N79274 := TagSupport__sget_EVAL_BODY_INCLUDE();
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N79274;
               Exit;
             end;
           end
@@ -1037,12 +1180,22 @@ begin
             end;
             if (jm_compareTo_1__hS(FileAuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) = 0) then
             begin
-              Result := TagSupport__sget_SKIP_BODY();
+              jreturn_N79032 := TagSupport__sget_SKIP_BODY();
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N79032;
               Exit;
             end
             else
             begin
-              Result := TagSupport__sget_EVAL_BODY_INCLUDE();
+              jreturn_N79005 := TagSupport__sget_EVAL_BODY_INCLUDE();
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N79005;
               Exit;
             end;
           end;
@@ -1059,12 +1212,22 @@ begin
           end;
           if (jm_compareTo_1__hS(FileAuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) = 0) then
           begin
-            Result := TagSupport__sget_EVAL_BODY_INCLUDE();
+            jreturn_N79737 := TagSupport__sget_EVAL_BODY_INCLUDE();
+            if (jexc <> 0) then
+            begin
+              Break;
+            end;
+            Result := jreturn_N79737;
             Exit;
           end
           else
           begin
-            Result := TagSupport__sget_SKIP_BODY();
+            jreturn_N79710 := TagSupport__sget_SKIP_BODY();
+            if (jexc <> 0) then
+            begin
+              Break;
+            end;
+            Result := jreturn_N79710;
             Exit;
           end;
         end;
@@ -1088,19 +1251,29 @@ begin
                 Break;
               end;
             end;
-            jm_print_1(jm_getOut_0(FileAuthenticationTag__uget_pageContext(this)), jr_strOf(FileAuthenticationTag__u_validRole_0(this)));
+            jm_print_1__hO(jm_getOut_0(FileAuthenticationTag__uget_pageContext(this)), FileAuthenticationTag__u_validRole_0(this));
             if (jexc <> 0) then
             begin
               Break;
             end;
             if (jm_compareTo_1__hS(FileAuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) = 0) then
             begin
-              Result := FileAuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
+              jreturn_N80773 := FileAuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N80773;
               Exit;
             end
             else
             begin
-              Result := FileAuthenticationTag__uget_SKIP_BODY(this);
+              jreturn_N80754 := FileAuthenticationTag__uget_SKIP_BODY(this);
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N80754;
               Exit;
             end;
           end
@@ -1114,19 +1287,29 @@ begin
                 Break;
               end;
             end;
-            jm_print_1(jm_getOut_0(FileAuthenticationTag__uget_pageContext(this)), jr_strOf(FileAuthenticationTag__u_invalidRole_0(this)));
+            jm_print_1__hO(jm_getOut_0(FileAuthenticationTag__uget_pageContext(this)), FileAuthenticationTag__u_invalidRole_0(this));
             if (jexc <> 0) then
             begin
               Break;
             end;
             if (jm_compareTo_1__hS(FileAuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) = 0) then
             begin
-              Result := FileAuthenticationTag__uget_SKIP_BODY(this);
+              jreturn_N80524 := FileAuthenticationTag__uget_SKIP_BODY(this);
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N80524;
               Exit;
             end
             else
             begin
-              Result := FileAuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
+              jreturn_N80505 := FileAuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N80505;
               Exit;
             end;
           end;
@@ -1195,17 +1378,32 @@ begin
         end;
         if (jm_compareTo_1__hS(FileAuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) = 0) then
         begin
-          Result := TagSupport__sget_SKIP_BODY();
+          jreturn_N81224 := TagSupport__sget_SKIP_BODY();
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N81224;
           Exit;
         end
         else
         begin
-          Result := TagSupport__sget_EVAL_BODY_INCLUDE();
+          jreturn_N81197 := TagSupport__sget_EVAL_BODY_INCLUDE();
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N81197;
           Exit;
         end;
       end;
     end;
-    Result := FileAuthenticationTag__uget_SKIP_BODY(this);
+    jreturn_N81647 := FileAuthenticationTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N81647;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

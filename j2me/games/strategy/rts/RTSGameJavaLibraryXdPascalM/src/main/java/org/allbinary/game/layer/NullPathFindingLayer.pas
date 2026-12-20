@@ -114,7 +114,7 @@ begin
   end;
   Result := 0;
 end;
-function NullPathFindingLayer__m_handleCost_1__pO(this: Integer; p_ownerLayer: Integer): Integer;
+function NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface(this: Integer; p_ownerLayer: Integer): Integer;
 var
   l_ownerLayer: Integer;
 begin
@@ -150,7 +150,7 @@ begin
   end;
   Result := 0;
 end;
-function NullPathFindingLayer__m_setTarget_1__pO(this: Integer; p_targetGameLayer: Integer): Integer;
+function NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface(this: Integer; p_targetGameLayer: Integer): Integer;
 var
   l_targetGameLayer: Integer;
 begin
@@ -164,7 +164,7 @@ begin
   end;
   Result := 0;
 end;
-function NullPathFindingLayer__m_init_2__pOO(this: Integer; p_geographicMapCellHistory: Integer; p_geographicMapCellPositionBasicArrayList: Integer): Integer;
+function NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(this: Integer; p_geographicMapCellHistory: Integer; p_geographicMapCellPositionBasicArrayList: Integer): Integer;
 var
   l_geographicMapCellHistory: Integer;
   l_geographicMapCellPositionBasicArrayList: Integer;
@@ -180,7 +180,7 @@ begin
   end;
   Result := 0;
 end;
-function NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
 begin
@@ -194,7 +194,7 @@ begin
   end;
   Result := 0;
 end;
-function NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO(this: Integer; p_pathsList: Integer): Integer;
+function NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(this: Integer; p_pathsList: Integer): Integer;
 var
   l_pathsList: Integer;
 begin
@@ -208,7 +208,7 @@ begin
   end;
   Result := 0;
 end;
-function NullPathFindingLayer__m_teleportTo_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
 begin
@@ -310,7 +310,7 @@ begin
   end;
   Result := 0;
 end;
-function NullPathFindingLayer__m_buildingChase_2__pOO(this: Integer; p_allbinaryLayer: Integer; p_cellPosition: Integer): Integer;
+function NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this: Integer; p_allbinaryLayer: Integer; p_cellPosition: Integer): Integer;
 var
   l_allbinaryLayer: Integer;
   l_cellPosition: Integer;

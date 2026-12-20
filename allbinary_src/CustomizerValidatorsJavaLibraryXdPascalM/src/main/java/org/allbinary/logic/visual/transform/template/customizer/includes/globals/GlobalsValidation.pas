@@ -100,13 +100,19 @@ end;
 function GlobalsValidation__m_isValid_0(this: Integer): Integer;
 var
   l_valid: Integer;
+  jreturn_N71849: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
     l_valid := 1;
-    Result := l_valid;
+    jreturn_N71849 := l_valid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71849;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -135,6 +141,7 @@ end;
 function GlobalsValidation__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N72122: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -145,7 +152,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N72122 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72122;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -177,7 +189,7 @@ begin
   Result := 0;
   Exit;
 end;
-function GlobalsValidation__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function GlobalsValidation__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -186,7 +198,7 @@ begin
   Result := 0;
   Exit;
 end;
-function GlobalsValidation__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function GlobalsValidation__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -199,7 +211,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(StoreFrontView__new_1(GlobalsValidation__uget_storeFrontInterface(this)), l_document));
+  jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(StoreFrontView__new_1(GlobalsValidation__uget_storeFrontInterface(this)), l_document));
   if (jexc <> 0) then
   begin
     Result := 0;

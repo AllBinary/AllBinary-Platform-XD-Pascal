@@ -92,7 +92,7 @@ begin
   end;
   Result := this;
 end;
-function ProductListing__m_getHashSet_1__pO(this: Integer; p_storeFront: Integer): Integer;
+function ProductListing__m_getHashSet_1__pO__xStoreFrontInterface(this: Integer; p_storeFront: Integer): Integer;
 var
   l_storeFront: Integer;
   l_inventoryColumnUtil: Integer;
@@ -100,7 +100,7 @@ var
   l_subStoreVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79390: Boolean;
+  jfirst_N80902: Boolean;
   l_subStore: Integer;
   l_substoreKeywords: Integer;
   l_uniqueTokens: Integer;
@@ -133,14 +133,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N79390 := True;
+  jfirst_N80902 := True;
   while True do
   begin
-    if (not jfirst_N79390) then
+    if (not jfirst_N80902) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79390 := False;
+    jfirst_N80902 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -155,7 +155,7 @@ begin
     begin
       Break;
     end;
-    jm_addAllList_1__hO(l_keywords, l_substoreKeywords);
+    jm_addAllList_1__hO__xBasicArrayList(l_keywords, l_substoreKeywords);
     if (jexc <> 0) then
     begin
       Break;
@@ -172,7 +172,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_keywordHashSet := jm_getWhithoutDashesAndSkipNumberOnlyTokens_1__hO(l_uniqueTokens, l_keywords);
+  l_keywordHashSet := jm_getWhithoutDashesAndSkipNumberOnlyTokens_1__hO__xBasicArrayList(l_uniqueTokens, l_keywords);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -223,7 +223,7 @@ begin
   end;
   if (jm_exists_0(l_newFile) <> 0) then
   begin
-    l_idOutData := jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_newFile);
+    l_idOutData := jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_newFile);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -241,7 +241,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_idOutData);
+    jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_idOutData);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -268,7 +268,7 @@ begin
   end;
   Result := 0;
 end;
-function ProductListing__m_create_4__pSOOO(this: Integer; p_keywordData: Integer; p_keywordFilenameHashMap: Integer; p_vector: Integer; p_staticPath: Integer): Integer;
+function ProductListing__m_create_4__pSOOO__xString_HashMap_BasicArrayList_AbPath(this: Integer; p_keywordData: Integer; p_keywordFilenameHashMap: Integer; p_vector: Integer; p_staticPath: Integer): Integer;
 var
   l_keywordData: Integer;
   l_keywordFilenameHashMap: Integer;
@@ -282,7 +282,7 @@ var
   l_inventorySearchUtil: Integer;
   l_productListingPages: Integer;
   l_index: Integer;
-  jfirst_N81118: Boolean;
+  jfirst_N82630: Boolean;
   l_indexStr: Integer;
   l_file: Integer;
 begin
@@ -333,7 +333,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setParams_1__hO(ProductListing__uget_searchRequest(this), l_searchParams);
+  jm_setParams_1__hO__xSearchParams(ProductListing__uget_searchRequest(this), l_searchParams);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -357,21 +357,21 @@ begin
     Result := 0;
     Exit;
   end;
-  l_productListingPages := jm_search_3__hOOO(l_inventorySearchUtil, l_abeClientInformation, ProductListing__uget_searchRequest(this), l_vector);
+  l_productListingPages := jm_search_3__hOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList(l_inventorySearchUtil, l_abeClientInformation, ProductListing__uget_searchRequest(this), l_vector);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
   l_index := 0;
-  jfirst_N81118 := True;
+  jfirst_N82630 := True;
   while True do
   begin
-    if (not jfirst_N81118) then
+    if (not jfirst_N82630) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81118 := False;
+    jfirst_N82630 := False;
     if (not (l_index < jr_alen(l_productListingPages))) then
     begin
       Break;
@@ -441,7 +441,7 @@ begin
     begin
       Break;
     end;
-    if (jm_create_1__hO(ProductListing__uget_directory(this), l_staticPath) = 0) then
+    if (jm_create_1__hO__xAbPath(ProductListing__uget_directory(this), l_staticPath) = 0) then
     begin
       jthrow(Exception__new_1(jr_concat(jr_str(jls_b76fded0ce9d0431), jr_strOf(l_staticPath))));
       if (jexc <> 0) then
@@ -462,7 +462,7 @@ begin
   end;
   Result := 0;
 end;
-function ProductListing__m_addStaticPageInfoToDatabase_2__pOO(this: Integer; p_storeFront: Integer; p_keywordFilenameHashMap: Integer): Integer;
+function ProductListing__m_addStaticPageInfoToDatabase_2__pOO__xStoreFrontInterface_HashMap(this: Integer; p_storeFront: Integer; p_keywordFilenameHashMap: Integer): Integer;
 var
   l_storeFront: Integer;
   l_keywordFilenameHashMap: Integer;
@@ -470,7 +470,7 @@ var
   l_keywordArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N82201: Boolean;
+  jfirst_N83713: Boolean;
   l_insertVector: Integer;
   l_keywordData: Integer;
   l_fileName: Integer;
@@ -492,14 +492,14 @@ begin
   end;
   l_size := jr_alen(l_keywordArray);
   l_index := 0;
-  jfirst_N82201 := True;
+  jfirst_N83713 := True;
   while True do
   begin
-    if (not jfirst_N82201) then
+    if (not jfirst_N83713) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N82201 := False;
+    jfirst_N83713 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -534,7 +534,7 @@ begin
     begin
       Break;
     end;
-    jm_insert_1__hO(ProductListing__uget_staticPages(this), l_insertVector);
+    jm_insert_1__hO__xBasicArrayList(ProductListing__uget_staticPages(this), l_insertVector);
     if (jexc <> 0) then
     begin
       Break;
@@ -556,11 +556,13 @@ var
   l_keywordArray: Integer;
   l_size: Integer;
   l_keywordFilenameHashMap: Integer;
+  jreturn_N85001: Integer;
   l_inventorySearchUtil: Integer;
   l_vector: Integer;
   l_index: Integer;
-  jfirst_N83626: Boolean;
+  jfirst_N85138: Boolean;
   l_keywordData: Integer;
+  jreturn_N85600: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -609,7 +611,7 @@ begin
         Break;
       end;
     end;
-    l_keywordHashSet := jm_getHashSet_1__hO(this, l_storeFront);
+    l_keywordHashSet := jm_getHashSet_1__hO__xStoreFrontInterface(this, l_storeFront);
     if (jexc <> 0) then
     begin
       Break;
@@ -647,7 +649,12 @@ begin
       begin
         Break;
       end;
-      Result := jm_toString_0(l_stringBuffer);
+      jreturn_N85001 := jm_toString_0(l_stringBuffer);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N85001;
       Exit;
     end;
     l_inventorySearchUtil := InventorySearchUtil__s_getInstance_0();
@@ -661,14 +668,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N83626 := True;
+    jfirst_N85138 := True;
     while True do
     begin
-      if (not jfirst_N83626) then
+      if (not jfirst_N85138) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N83626 := False;
+      jfirst_N85138 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -680,7 +687,7 @@ begin
       end;
       if (jm_length_0(l_keywordData) > 1) then
       begin
-        jm_create_4__hSOOO(this, l_keywordData, l_keywordFilenameHashMap, l_vector, l_staticPath);
+        jm_create_4__hSOOO__xString_HashMap_BasicArrayList_AbPath(this, l_keywordData, l_keywordFilenameHashMap, l_vector, l_staticPath);
         if (jexc <> 0) then
         begin
           Break;
@@ -691,7 +698,7 @@ begin
     begin
       Break;
     end;
-    jm_addStaticPageInfoToDatabase_2__hOO(this, l_storeFront, l_keywordFilenameHashMap);
+    jm_addStaticPageInfoToDatabase_2__hOO__xStoreFrontInterface_HashMap(this, l_storeFront, l_keywordFilenameHashMap);
     if (jexc <> 0) then
     begin
       Break;
@@ -726,7 +733,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N85600 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N85600;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -754,7 +766,9 @@ var
   l_storeFrontVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N84425: Boolean;
+  jfirst_N85937: Boolean;
+  jreturn_N85778: Integer;
+  jreturn_N86349: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -770,12 +784,12 @@ begin
     begin
       if (jm_compareTo_1__hS(l_storeName, GLOBALS2__sget_GENERATEALLSTORES()) <> 0) then
       begin
-        jm_setStoreFront_1__hU(ProductListing__uget_searchRequest(this), jm_getStoreFrontInterface_1__hS(ProductListing__uget_storeFronts(this), l_storeName));
+        jm_setStoreFront_1__hU__xStoreFront(ProductListing__uget_searchRequest(this), jm_getStoreFrontInterface_1__hS(ProductListing__uget_storeFronts(this), l_storeName));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_append_1(l_stringBuffer, jr_strOf(jm_generateAll_0(this)));
+        jm_append_1__hO(l_stringBuffer, jm_generateAll_0(this));
         if (jexc <> 0) then
         begin
           Break;
@@ -799,14 +813,14 @@ begin
           Break;
         end;
         l_index := 0;
-        jfirst_N84425 := True;
+        jfirst_N85937 := True;
         while True do
         begin
-          if (not jfirst_N84425) then
+          if (not jfirst_N85937) then
           begin
             l_index := (l_index + 1);
           end;
-          jfirst_N84425 := False;
+          jfirst_N85937 := False;
           if (not (l_index < l_size)) then
           begin
             Break;
@@ -816,12 +830,12 @@ begin
           begin
             Break;
           end;
-          jm_setStoreFront_1__hU(ProductListing__uget_searchRequest(this), jm_getStoreFrontInterface_1__hS(ProductListing__uget_storeFronts(this), l_storeName));
+          jm_setStoreFront_1__hU__xStoreFront(ProductListing__uget_searchRequest(this), jm_getStoreFrontInterface_1__hS(ProductListing__uget_storeFronts(this), l_storeName));
           if (jexc <> 0) then
           begin
             Break;
           end;
-          jm_append_1(l_stringBuffer, jr_strOf(jm_generateAll_0(this)));
+          jm_append_1__hO(l_stringBuffer, jm_generateAll_0(this));
           if (jexc <> 0) then
           begin
             Break;
@@ -840,7 +854,12 @@ begin
     end
     else
     begin
-      Result := jr_str(jls_9cbe2e7b61caa990);
+      jreturn_N85778 := jr_str(jls_9cbe2e7b61caa990);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N85778;
       Exit;
     end;
     jm_append_1__hS(l_stringBuffer, jr_str(jls_459314b26e83f530));
@@ -848,7 +867,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N86349 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N86349;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -301,6 +301,7 @@ var
   l_success: Integer;
   l_orderHashMap: Integer;
   l_whereHashMap: Integer;
+  jreturn_N77564: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -498,7 +499,7 @@ begin
     begin
       Break;
     end;
-    jm_update_2__hOO(OrderHistoryEntityFactory__s_getInstance_0(), l_whereHashMap, l_orderHashMap);
+    jm_update_2__hOO__xHashMap_HashMap(OrderHistoryEntityFactory__s_getInstance_0(), l_whereHashMap, l_orderHashMap);
     if (jexc <> 0) then
     begin
       Break;
@@ -511,7 +512,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N77564 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77564;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

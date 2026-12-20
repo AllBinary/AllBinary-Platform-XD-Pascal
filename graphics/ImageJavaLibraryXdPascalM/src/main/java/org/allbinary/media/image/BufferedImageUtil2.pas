@@ -73,7 +73,7 @@ begin
   Result := BufferedImageUtil2__sget_instance();
   Exit;
 end;
-function BufferedImageUtil2__m_createSpriteImage_1__pA(this: Integer; p_bufferedImageArray: Integer): Integer;
+function BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA(this: Integer; p_bufferedImageArray: Integer): Integer;
 var
   l_bufferedImageArray: Integer;
   l_columns: Integer;
@@ -84,7 +84,7 @@ var
   l_columnIndex: Integer;
   l_rowIndex: Integer;
   l_index: Integer;
-  jfirst_N68820: Boolean;
+  jfirst_N69202: Boolean;
 begin
   Result := 0;
   l_bufferedImageArray := p_bufferedImageArray;
@@ -100,7 +100,7 @@ begin
   begin
     l_rows := (l_rows + 1);
   end;
-  l_bufferedImage := jm_create_2__hUU(BufferedImageUtil2__uget_imageUtil(this), (jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, 0), 0) * l_columns), (jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, 0), 0) * l_rows));
+  l_bufferedImage := jm_create_2__hII(BufferedImageUtil2__uget_imageUtil(this), (jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, 0), 0) * l_columns), (jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, 0), 0) * l_rows));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -115,14 +115,14 @@ begin
   l_columnIndex := 0;
   l_rowIndex := 0;
   l_index := 0;
-  jfirst_N68820 := True;
+  jfirst_N69202 := True;
   while True do
   begin
-    if (not jfirst_N68820) then
+    if (not jfirst_N69202) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68820 := False;
+    jfirst_N69202 := False;
     if (not (l_index < jr_alen(l_bufferedImageArray))) then
     begin
       Break;
@@ -132,7 +132,7 @@ begin
       l_rowIndex := (l_rowIndex + 1);
       l_columnIndex := 0;
     end;
-    jm_drawImage_6__hOUUUUN(l_g, jr_aget(l_bufferedImageArray, l_index), (jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, l_index), 0) * l_columnIndex), (jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, l_index), 0) * l_rowIndex), jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), 0);
+    jm_drawImage_6__hOIIIIN(l_g, jr_aget(l_bufferedImageArray, l_index), (jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, l_index), 0) * l_columnIndex), (jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, l_index), 0) * l_rowIndex), jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), 0);
     if (jexc <> 0) then
     begin
       Break;

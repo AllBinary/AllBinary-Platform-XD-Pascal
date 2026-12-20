@@ -180,7 +180,7 @@ begin
   Result := 0;
   Exit;
 end;
-function BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO(this: Integer; p_cellType: Integer): Integer;
+function BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this: Integer; p_cellType: Integer): Integer;
 var
   l_cellType: Integer;
 begin

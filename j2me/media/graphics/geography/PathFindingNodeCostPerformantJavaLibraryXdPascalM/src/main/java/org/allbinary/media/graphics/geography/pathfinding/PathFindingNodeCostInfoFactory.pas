@@ -48,7 +48,7 @@ begin
   end;
   Result := this;
 end;
-function PathFindingNodeCostInfoFactory__m_create_5__pOOOLL(this: Integer; p_geographicMapInterface: Integer; p_goingToGeographicMapCellPosition: Integer; p_geographicMapCellPosition: Integer; p_costFromStart: Integer; p_costToEnd: Integer): Integer;
+function PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long(this: Integer; p_geographicMapInterface: Integer; p_goingToGeographicMapCellPosition: Integer; p_geographicMapCellPosition: Integer; p_costFromStart: Integer; p_costToEnd: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_goingToGeographicMapCellPosition: Integer;
@@ -64,7 +64,7 @@ begin
   l_costToEnd := p_costToEnd;
   Result := 0;
 end;
-function PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(this: Integer; p_geographicMapInterface: Integer; p_comingFromGeographicMapCellPosition: Integer; p_geographicMapCellPosition: Integer): Integer;
+function PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition(this: Integer; p_geographicMapInterface: Integer; p_comingFromGeographicMapCellPosition: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_comingFromGeographicMapCellPosition: Integer;

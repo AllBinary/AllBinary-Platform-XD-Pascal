@@ -106,7 +106,7 @@ begin
   end;
   Result := this;
 end;
-function UserEntity__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function UserEntity__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
   l_e: Integer;
@@ -115,7 +115,7 @@ begin
   l_values := p_values;
   while True do
   begin
-    AbSqlBean__m_insert_1__hO(this, l_values);
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -157,7 +157,7 @@ begin
   Result := jm_getUsersWithRole_1__hU(this, jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0()));
   Exit;
 end;
-function UserEntity__m_getStoreManagers_1__pO(this: Integer; p_storeFrontInterface: Integer): Integer;
+function UserEntity__m_getStoreManagers_1__pO__xStoreFrontInterface(this: Integer; p_storeFrontInterface: Integer): Integer;
 var
   l_storeFrontInterface: Integer;
   l_keysAndValues: Integer;
@@ -165,7 +165,7 @@ var
   l_usersHashMapVector: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N79182: Boolean;
+  jfirst_N79960: Boolean;
   l_userHashMap: Integer;
 begin
   Result := 0;
@@ -194,7 +194,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_usersHashMapVector := AbSqlBean__m_getRows_1__hO(this, l_keysAndValues);
+  l_usersHashMapVector := AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -207,14 +207,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N79182 := True;
+  jfirst_N79960 := True;
   while True do
   begin
-    if (not jfirst_N79182) then
+    if (not jfirst_N79960) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N79182 := False;
+    jfirst_N79960 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -226,7 +226,7 @@ begin
     end;
     if (l_userHashMap <> 0) then
     begin
-      jm_add_1__hO(l_usersVector, User__new_1(l_userHashMap));
+      jm_add_1__hO__xUser(l_usersVector, User__new_b_1(l_userHashMap));
       if (jexc <> 0) then
       begin
         Break;
@@ -247,7 +247,7 @@ begin
   Result := jm_getUsersWithRole_1__hU(this, jgetf_CUSTOMER(UserRoleFactory__s_getInstance_0()));
   Exit;
 end;
-function UserEntity__m_getUsersWithRole_1__pO(this: Integer; p_userRole: Integer): Integer;
+function UserEntity__m_getUsersWithRole_1__pO__xUserRole(this: Integer; p_userRole: Integer): Integer;
 var
   l_userRole: Integer;
   l_keysAndValues: Integer;
@@ -255,7 +255,7 @@ var
   l_usersHashMapVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79792: Boolean;
+  jfirst_N80570: Boolean;
   l_userHashMap: Integer;
 begin
   Result := 0;
@@ -278,7 +278,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_usersHashMapVector := AbSqlBean__m_getRows_1__hO(this, l_keysAndValues);
+  l_usersHashMapVector := AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -291,14 +291,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N79792 := True;
+  jfirst_N80570 := True;
   while True do
   begin
-    if (not jfirst_N79792) then
+    if (not jfirst_N80570) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79792 := False;
+    jfirst_N80570 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -310,7 +310,7 @@ begin
     end;
     if (l_userHashMap <> 0) then
     begin
-      jm_add_1__hO(l_usersVector, User__new_1(l_userHashMap));
+      jm_add_1__hO__xUser(l_usersVector, User__new_b_1(l_userHashMap));
       if (jexc <> 0) then
       begin
         Break;
@@ -325,7 +325,7 @@ begin
   Result := l_usersVector;
   Exit;
 end;
-function UserEntity__m_getUsers_1__pO(this: Integer; p_storeFrontInterface: Integer): Integer;
+function UserEntity__m_getUsers_1__pO__xStoreFrontInterface(this: Integer; p_storeFrontInterface: Integer): Integer;
 var
   l_storeFrontInterface: Integer;
   l_keysAndValues: Integer;
@@ -333,7 +333,7 @@ var
   l_usersHashMapVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N80319: Boolean;
+  jfirst_N81097: Boolean;
   l_userHashMap: Integer;
 begin
   Result := 0;
@@ -356,7 +356,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_usersHashMapVector := AbSqlBean__m_getRows_1__hO(this, l_keysAndValues);
+  l_usersHashMapVector := AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -369,14 +369,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N80319 := True;
+  jfirst_N81097 := True;
   while True do
   begin
-    if (not jfirst_N80319) then
+    if (not jfirst_N81097) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80319 := False;
+    jfirst_N81097 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -388,7 +388,7 @@ begin
     end;
     if (l_userHashMap <> 0) then
     begin
-      jm_add_1__hO(l_usersVector, User__new_1(l_userHashMap));
+      jm_add_1__hO__xUser(l_usersVector, User__new_b_1(l_userHashMap));
       if (jexc <> 0) then
       begin
         Break;
@@ -423,7 +423,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_userHashMap := AbSqlBean__m_getRow_1__hO(this, l_row);
+  l_userHashMap := AbSqlBean__m_getRow_1__hO__xHashMap(this, l_row);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -431,7 +431,7 @@ begin
   end;
   if (l_userHashMap <> 0) then
   begin
-    Result := CreateUserFactory__s_getInstance_1__hO(l_userHashMap);
+    Result := CreateUserFactory__s_getInstance_1__hO__xHashMap(l_userHashMap);
     Exit;
   end
   else
@@ -495,7 +495,10 @@ var
   l_isUserNameAndPasswordCorrect: Integer;
   l_result: Integer;
   l_encryption: Integer;
+  jreturn_N82432: Integer;
   l_stringBuffer: Integer;
+  jreturn_N83389: Integer;
+  jreturn_N83017: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -516,7 +519,7 @@ begin
     end;
     if ((l_encryption <> 0) and (jm_compareTo_1__hS(l_encryption, jgetf_EMPTY_STRING(UserEntity__uget_stringUtil(this))) <> 0)) then
     begin
-      l_isUserNameAndPasswordCorrect := jm_compareTo_1__hU(l_result, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password));
+      l_isUserNameAndPasswordCorrect := jm_compareTo_1__hU__xString(l_result, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password));
       if (jexc <> 0) then
       begin
         Break;
@@ -532,7 +535,12 @@ begin
           Break;
         end;
       end;
-      Result := GLOBALS2__sget_LOGINFAILED();
+      jreturn_N82432 := GLOBALS2__sget_LOGINFAILED();
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N82432;
       Exit;
     end;
     if (l_isUserNameAndPasswordCorrect = 0) then
@@ -580,7 +588,12 @@ begin
           Break;
         end;
       end;
-      Result := GLOBALS2__sget_LOGINSUCCESS();
+      jreturn_N83389 := GLOBALS2__sget_LOGINSUCCESS();
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N83389;
       Exit;
     end
     else
@@ -607,7 +620,7 @@ begin
         begin
           Break;
         end;
-        jm_append_1__hU(l_stringBuffer, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password));
+        jm_append_1__hU__xString(l_stringBuffer, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password));
         if (jexc <> 0) then
         begin
           Break;
@@ -633,7 +646,12 @@ begin
           Break;
         end;
       end;
-      Result := GLOBALS2__sget_LOGINFAILED();
+      jreturn_N83017 := GLOBALS2__sget_LOGINFAILED();
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N83017;
       Exit;
     end;
     Break;
@@ -661,7 +679,7 @@ begin
   end;
   Result := 0;
 end;
-function UserEntity__m_update_2__pSO(this: Integer; p_userName: Integer; p_updatedValues: Integer): Integer;
+function UserEntity__m_update_2__pSO__xString_HashMap(this: Integer; p_userName: Integer; p_updatedValues: Integer): Integer;
 var
   l_userName: Integer;
   l_updatedValues: Integer;
@@ -669,7 +687,7 @@ begin
   Result := 0;
   l_userName := p_userName;
   l_updatedValues := p_updatedValues;
-  AbSqlBean__m_updateWhere_3__hSSO(this, UserData__sget_USERNAME(), l_userName, l_updatedValues);
+  AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this, UserData__sget_USERNAME(), l_userName, l_updatedValues);
   if (jexc <> 0) then
   begin
     Result := 0;

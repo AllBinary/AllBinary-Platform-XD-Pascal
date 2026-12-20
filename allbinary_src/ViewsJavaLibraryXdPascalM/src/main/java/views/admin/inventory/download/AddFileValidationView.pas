@@ -94,21 +94,28 @@ end;
 function AddFileValidationView__m_isValid_0(this: Integer): Integer;
 var
   l_command: Integer;
+  jreturn_N80421: Integer;
   l_inventoryEntity: Integer;
   l_e: Integer;
+  jreturn_N80850: Integer;
+  jreturn_N81050: Integer;
   l_storeFrontInterface: Integer;
   l_fullCategory: Integer;
   l_categoryFile: Integer;
+  jreturn_N81487: Integer;
   l_downloadableFileObject: Integer;
   l_fileItem: Integer;
   l_fileName: Integer;
   l_size: Integer;
+  jreturn_N81992: Integer;
   l_licenseFileObject: Integer;
   l_extraFilesObject: Integer;
   l_hashMap: Integer;
   l_licenseObject: Integer;
   l_fileObject: Integer;
   l_downloadableItemValidation: Integer;
+  jreturn_N83677: Integer;
+  jreturn_N83700: Integer;
 begin
   Result := 0;
   while True do
@@ -128,7 +135,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N80421 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N80421;
       Exit;
     end;
     while True do
@@ -172,7 +184,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N80850 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N80850;
       Exit;
     end;
     if (jm_isValid_0(BasicItemValidation__new_1(AddFileValidationView__uget_itemInterface(this))) = 0) then
@@ -185,7 +202,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N81050 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N81050;
       Exit;
     end;
     l_storeFrontInterface := StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this)));
@@ -213,7 +235,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N81487 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N81487;
       Exit;
     end;
     l_downloadableFileObject := jm_get_1__hU(jm_getRequestHashMap_0(this), DownloadItemData__sget_FILE());
@@ -221,7 +248,7 @@ begin
     begin
       Break;
     end;
-    if (jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_downloadableFileObject) <> 0) then
+    if (jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_downloadableFileObject) <> 0) then
     begin
       l_fileItem := l_downloadableFileObject;
       l_fileName := jm_getName_0(l_fileItem);
@@ -234,19 +261,24 @@ begin
       begin
         Break;
       end;
-      HttpFileUploadUtil__s_log_1__hO(l_fileItem);
+      HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem);
       if (jexc <> 0) then
       begin
         Break;
       end;
       if (jm_isValid_2__hSL(this, l_fileName, l_size) = 0) then
       begin
-        Result := 0;
+        jreturn_N81992 := 0;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N81992;
         Exit;
       end
       else
       begin
-        jm_processFile_1__hO(this, l_fileItem);
+        jm_processFile_1__hO__xFileItem(this, l_fileItem);
         if (jexc <> 0) then
         begin
           Break;
@@ -271,7 +303,7 @@ begin
     begin
       Break;
     end;
-    if (jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_licenseFileObject) <> 0) then
+    if (jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_licenseFileObject) <> 0) then
     begin
       l_fileItem := l_licenseFileObject;
       l_fileName := jm_getName_0(l_fileItem);
@@ -284,7 +316,7 @@ begin
       begin
         Break;
       end;
-      HttpFileUploadUtil__s_log_1__hO(l_fileItem);
+      HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem);
       if (jexc <> 0) then
       begin
         Break;
@@ -294,7 +326,7 @@ begin
       end
       else
       begin
-        jm_processFile_1__hO(this, l_fileItem);
+        jm_processFile_1__hO__xFileItem(this, l_fileItem);
         if (jexc <> 0) then
         begin
           Break;
@@ -314,7 +346,7 @@ begin
     begin
       Break;
     end;
-    if (jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_extraFilesObject) <> 0) then
+    if (jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_extraFilesObject) <> 0) then
     begin
       l_fileItem := l_extraFilesObject;
       l_fileName := jm_getName_0(l_fileItem);
@@ -327,7 +359,7 @@ begin
       begin
         Break;
       end;
-      HttpFileUploadUtil__s_log_1__hO(l_fileItem);
+      HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem);
       if (jexc <> 0) then
       begin
         Break;
@@ -337,12 +369,12 @@ begin
       end
       else
       begin
-        jm_processFile_1__hO(this, l_fileItem);
+        jm_processFile_1__hO__xFileItem(this, l_fileItem);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_unzip_1__hO(this, l_fileItem);
+        jm_unzip_1__hO__xFileItem(this, l_fileItem);
         if (jexc <> 0) then
         begin
           Break;
@@ -409,7 +441,7 @@ begin
         Break;
       end;
     end;
-    AddFileValidationView__uset_downloadableItem(this, DownloadableItem__new_1(l_hashMap));
+    AddFileValidationView__uset_downloadableItem(this, DownloadableItem__new_b_1(l_hashMap));
     if (jexc <> 0) then
     begin
       Break;
@@ -429,10 +461,20 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N83677 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N83677;
       Exit;
     end;
-    Result := 1;
+    jreturn_N83700 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N83700;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -464,7 +506,7 @@ begin
   Result := 0;
   Exit;
 end;
-function AddFileValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function AddFileValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -477,7 +519,9 @@ function AddFileValidationView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_command: Integer;
+  jreturn_N84281: Integer;
   l_ITEM_NOT_FOUND: Integer;
+  jreturn_N84484: Integer;
   l_basicItemValidation: Integer;
   l_storeFrontInterface: Integer;
   l_fullCategory: Integer;
@@ -490,6 +534,7 @@ var
   l_extraFilesObject: Integer;
   l_downloadableItemValidation: Integer;
   l_log: Integer;
+  jreturn_N86453: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -507,7 +552,12 @@ begin
     end;
     if ((jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_command) <> 0) or ((jm_compareTo_1__hS(l_command, AddFileValidationView__sget_ADDPRODUCT()) <> 0) and (jm_compareTo_1__hS(l_command, AddFileValidationView__uget_ADDANOTHERDOWNLOADABLE(this)) <> 0))) then
     begin
-      Result := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+      jreturn_N84281 := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N84281;
       Exit;
     end;
     if (AddFileValidationView__uget_itemInterface(this) = 0) then
@@ -521,7 +571,12 @@ begin
           Break;
         end;
       end;
-      Result := l_ITEM_NOT_FOUND;
+      jreturn_N84484 := l_ITEM_NOT_FOUND;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N84484;
       Exit;
     end;
     l_basicItemValidation := BasicItemValidation__new_1(AddFileValidationView__uget_itemInterface(this));
@@ -531,7 +586,7 @@ begin
     end;
     if (jm_isValid_0(l_basicItemValidation) = 0) then
     begin
-      jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(l_basicItemValidation));
+      jm_append_1__hU__xString(l_stringBuffer, jm_validationInfo_0(l_basicItemValidation));
       if (jexc <> 0) then
       begin
         Break;
@@ -593,7 +648,7 @@ begin
     begin
       Break;
     end;
-    if (jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_downloadableFileObject) <> 0) then
+    if (jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_downloadableFileObject) <> 0) then
     begin
       l_fileItem := l_downloadableFileObject;
       l_fileName := jm_getName_0(l_fileItem);
@@ -606,7 +661,7 @@ begin
       begin
         Break;
       end;
-      jm_validationInfo_3__hOSL(this, l_stringBuffer, l_fileName, l_size);
+      jm_validationInfo_3__hOSL__xStringMaker_String_long(this, l_stringBuffer, l_fileName, l_size);
       if (jexc <> 0) then
       begin
         Break;
@@ -630,7 +685,7 @@ begin
     begin
       Break;
     end;
-    if (jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_licenseFileObject) <> 0) then
+    if (jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_licenseFileObject) <> 0) then
     begin
       l_fileItem := l_licenseFileObject;
       l_fileName := jm_getName_0(l_fileItem);
@@ -643,7 +698,7 @@ begin
       begin
         Break;
       end;
-      jm_validationInfo_3__hOSL(this, l_stringBuffer, l_fileName, l_size);
+      jm_validationInfo_3__hOSL__xStringMaker_String_long(this, l_stringBuffer, l_fileName, l_size);
       if (jexc <> 0) then
       begin
         Break;
@@ -657,7 +712,7 @@ begin
     begin
       Break;
     end;
-    if (jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_extraFilesObject) <> 0) then
+    if (jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_extraFilesObject) <> 0) then
     begin
       l_fileItem := l_extraFilesObject;
       l_fileName := jm_getName_0(l_fileItem);
@@ -670,7 +725,7 @@ begin
       begin
         Break;
       end;
-      jm_validationInfo_3__hOSL(this, l_stringBuffer, l_fileName, l_size);
+      jm_validationInfo_3__hOSL__xStringMaker_String_long(this, l_stringBuffer, l_fileName, l_size);
       if (jexc <> 0) then
       begin
         Break;
@@ -713,7 +768,12 @@ begin
         end;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N86453 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N86453;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -887,7 +947,7 @@ begin
   Result := 1;
   Exit;
 end;
-function AddFileValidationView__m_validationInfo_3__pOSL(this: Integer; p_stringBuffer: Integer; p_fileName: Integer; p_size: Integer): Integer;
+function AddFileValidationView__m_validationInfo_3__pOSL__xStringMaker_String_long(this: Integer; p_stringBuffer: Integer; p_fileName: Integer; p_size: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_fileName: Integer;

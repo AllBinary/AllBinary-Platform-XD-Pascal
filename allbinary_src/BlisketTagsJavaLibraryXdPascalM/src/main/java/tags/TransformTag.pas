@@ -103,17 +103,23 @@ end;
 function TransformTag__m_view_0(this: Integer): Integer;
 var
   l_result: Integer;
+  jreturn_N69336: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_result := jm_invoke_2__hUN(jm_getMethod_2__hSN(jr_classNameOf(jm_getHelper_0(this)), jr_str(jls_1bda80f2be4d3658), 0), jm_getHelper_0(this), 0);
+    l_result := jm_invoke_2__hUN(jm_getMethod_2__hSN(Object__m_getClass_0(jm_getHelper_0(this)), jr_str(jls_1bda80f2be4d3658), 0), jm_getHelper_0(this), 0);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N69336 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69336;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -146,6 +152,7 @@ end;
 function TransformTag__m_doStartTag_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N70152: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -197,7 +204,7 @@ begin
     begin
       Break;
     end;
-    jm_print_1(jm_getOut_0(TransformTag__uget_pageContext(this)), jr_strOf(jm_view_0(this)));
+    jm_print_1__hO(jm_getOut_0(TransformTag__uget_pageContext(this)), jm_view_0(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -210,7 +217,12 @@ begin
         Break;
       end;
     end;
-    Result := TransformTag__uget_SKIP_BODY(this);
+    jreturn_N70152 := TransformTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70152;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

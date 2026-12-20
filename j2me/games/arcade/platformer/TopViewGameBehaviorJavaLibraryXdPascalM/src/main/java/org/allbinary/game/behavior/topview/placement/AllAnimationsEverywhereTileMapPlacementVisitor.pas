@@ -44,16 +44,16 @@ begin
   end;
   Result := this;
 end;
-function AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(this: Integer; p_lastMap: Integer; p_mapData: Integer): Integer;
+function AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(this: Integer; p_lastMap: Integer; p_mapData: Integer): Integer;
 var
   l_lastMap: Integer;
   l_mapData: Integer;
   l_size: Integer;
   l_size2: Integer;
   l_index: Integer;
-  jfirst_N67621: Boolean;
+  jfirst_N67656: Boolean;
   l_index2: Integer;
-  jfirst_N67629: Boolean;
+  jfirst_N67664: Boolean;
 begin
   Result := 0;
   l_lastMap := p_lastMap;
@@ -66,27 +66,27 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67621 := True;
+  jfirst_N67656 := True;
   while True do
   begin
-    if (not jfirst_N67621) then
+    if (not jfirst_N67656) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67621 := False;
+    jfirst_N67656 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N67629 := True;
+    jfirst_N67664 := True;
     while True do
     begin
-      if (not jfirst_N67629) then
+      if (not jfirst_N67664) then
       begin
         l_index2 := (l_index2 + 7);
       end;
-      jfirst_N67629 := False;
+      jfirst_N67664 := False;
       if (not (l_index2 < l_size2)) then
       begin
         Break;

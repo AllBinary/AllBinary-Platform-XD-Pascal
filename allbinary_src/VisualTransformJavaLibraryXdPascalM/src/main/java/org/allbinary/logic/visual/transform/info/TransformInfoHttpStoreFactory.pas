@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function TransformInfoHttpStoreFactory__m_getInstance_3__pOOO(this: Integer; p_databaseHashMap: Integer; p_propertiesHashMap: Integer; p_pageContext: Integer): Integer;
+function TransformInfoHttpStoreFactory__m_getInstance_3__pOOO__xHashMap_HashMap_PageContext(this: Integer; p_databaseHashMap: Integer; p_propertiesHashMap: Integer; p_pageContext: Integer): Integer;
 var
   l_databaseHashMap: Integer;
   l_propertiesHashMap: Integer;

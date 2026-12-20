@@ -99,7 +99,7 @@ var
   l_colorBufferList: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73483: Boolean;
+  jfirst_N73518: Boolean;
 begin
   Result := 0;
   l_colorBufferList := jm_getColor4BufferList_0(jm_getVertices_0(HealthBarThreedAnimation__uget_rectangle(this)));
@@ -115,10 +115,10 @@ begin
     Exit;
   end;
   l_index := l_size;
-  jfirst_N73483 := True;
+  jfirst_N73518 := True;
   while True do
   begin
-    jfirst_N73483 := False;
+    jfirst_N73518 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -151,8 +151,8 @@ var
   l_width5: Integer;
   l_height5: Integer;
   l_index: Integer;
-  jfirst_N74046: Boolean;
-  jfirst_N74054: Boolean;
+  jfirst_N74081: Boolean;
+  jfirst_N74089: Boolean;
   jt_0: Integer;
   jt_1: Integer;
 begin
@@ -175,27 +175,27 @@ begin
   l_height5 := jd((jf(jl2d(l_height)) / jf(1073741824)));
   l_index := 0;
   l_row := 0;
-  jfirst_N74046 := True;
+  jfirst_N74081 := True;
   while True do
   begin
-    if (not jfirst_N74046) then
+    if (not jfirst_N74081) then
     begin
       l_row := (l_row + 1);
     end;
-    jfirst_N74046 := False;
+    jfirst_N74081 := False;
     if (not (l_row <= l_segsH)) then
     begin
       Break;
     end;
     l_col := 0;
-    jfirst_N74054 := True;
+    jfirst_N74089 := True;
     while True do
     begin
-      if (not jfirst_N74054) then
+      if (not jfirst_N74089) then
       begin
         l_col := (l_col + 1);
       end;
-      jfirst_N74054 := False;
+      jfirst_N74089 := False;
       if (not (l_col <= l_segsW)) then
       begin
         Break;
@@ -247,7 +247,7 @@ begin
   end;
   Result := 0;
 end;
-function HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;

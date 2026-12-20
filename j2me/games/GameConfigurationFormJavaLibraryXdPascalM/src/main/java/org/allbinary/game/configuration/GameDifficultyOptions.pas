@@ -243,7 +243,7 @@ var
   l_size: Integer;
   l_anyType: Integer;
   l_index: Integer;
-  jfirst_N82669: Boolean;
+  jfirst_N80201: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -265,14 +265,14 @@ begin
   end;
   l_anyType := 0;
   l_index := 0;
-  jfirst_N82669 := True;
+  jfirst_N80201 := True;
   while True do
   begin
-    if (not jfirst_N82669) then
+    if (not jfirst_N80201) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N82669 := False;
+    jfirst_N80201 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

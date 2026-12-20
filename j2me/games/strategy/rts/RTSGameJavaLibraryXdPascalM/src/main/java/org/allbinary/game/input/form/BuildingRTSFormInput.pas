@@ -126,7 +126,7 @@ begin
   end;
   Result := this;
 end;
-function BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
   l_geographicMapCompositeInterface: Integer;
@@ -147,55 +147,55 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_buildOnPathGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(BuildingRTSFormInput__uget_buildOnPathGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_spotTakenGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(BuildingRTSFormInput__uget_spotTakenGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_selectBuildSpotGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(BuildingRTSFormInput__uget_selectBuildSpotGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_roadCollisionGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(BuildingRTSFormInput__uget_roadCollisionGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_noMoneyGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(BuildingRTSFormInput__uget_noMoneyGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_buildingCollisionGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(BuildingRTSFormInput__uget_buildingCollisionGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_structureToCloseCollisionGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(BuildingRTSFormInput__uget_structureToCloseCollisionGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_buildingGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(BuildingRTSFormInput__uget_buildingGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(BuildingRTSFormInput__uget_mapEdgeGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(BuildingRTSFormInput__uget_mapEdgeGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -203,7 +203,7 @@ begin
   end;
   Result := 0;
 end;
-function BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_itemIndex: Integer): Integer;
+function BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_itemIndex: Integer): Integer;
 var
   l_associatedRtsLayer: Integer;
   l_rtsPlayerLayerInterface: Integer;
@@ -237,7 +237,7 @@ begin
   Result := jm_isCellPositionWithDrop_1__hU(BuildingRTSFormInput__uget_dropCellPositionHistory(this), jm_getSelectedGeographicCellPosition_0(this));
   Exit;
 end;
-function BuildingRTSFormInput__m_isDemoLocked_1__pO(this: Integer; p_item: Integer): Integer;
+function BuildingRTSFormInput__m_isDemoLocked_1__pO__xABCustomItem(this: Integer; p_item: Integer): Integer;
 var
   l_item: Integer;
   l_factoryItem: Integer;
@@ -264,7 +264,7 @@ begin
   end;
   Result := 0;
 end;
-function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_itemIndex: Integer): Integer;
+function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_itemIndex: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
   l_layerManager: Integer;
@@ -315,13 +315,13 @@ begin
   end;
   if (jm_isDemoLocked_1__hO__xABCustomItem(this, l_item) <> 0) then
   begin
-    jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_fireWithColor_1__hU(LockedFeatureNotificationUtil__s_getInstance_0(), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+    jm_fireWithColor_1__hU__xBasicColor(LockedFeatureNotificationUtil__s_getInstance_0(), jm_getForegroundBasicColor_0(l_geographicMapInterface));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -405,7 +405,7 @@ begin
       end
       else
       begin
-        jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
+        jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -424,7 +424,7 @@ begin
     end
     else
     begin
-      jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
+      jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -443,7 +443,7 @@ begin
   end
   else
   begin
-    jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -461,7 +461,7 @@ begin
   end;
   Result := 0;
 end;
-function BuildingRTSFormInput__m_attemptBuild_4__pOOOI(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_layerInterface: Integer; p_itemIndex: Integer): Integer;
+function BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_layerInterface: Integer; p_itemIndex: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
   l_layerManager: Integer;
@@ -471,7 +471,7 @@ var
   l_occupyList: Integer;
   l_geographicMapCellType: Integer;
   l_index: Integer;
-  jfirst_N92558: Boolean;
+  jfirst_N93353: Boolean;
   l_geographicMapCompositeInterface: Integer;
   l_geographicMapInterface: Integer;
   l_raceTrackGeographicMapCellTypeFactory: Integer;
@@ -504,14 +504,14 @@ begin
   end;
   l_geographicMapCellType := 0;
   l_index := (jm_size_0(l_occupyList) - 1);
-  jfirst_N92558 := True;
+  jfirst_N93353 := True;
   while True do
   begin
-    if (not jfirst_N92558) then
+    if (not jfirst_N93353) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N92558 := False;
+    jfirst_N93353 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -534,7 +534,7 @@ begin
     end;
     if (jm_isPath_1__hO__xGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType) <> 0) then
     begin
-      jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
+      jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
       if (jexc <> 0) then
       begin
         Break;
@@ -647,7 +647,7 @@ begin
   end
   else
   begin
-    jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -667,7 +667,7 @@ begin
   end;
   Result := 0;
 end;
-function BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerInterface: Integer): Integer;
+function BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerInterface: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
   l_layerInterface: Integer;
@@ -686,7 +686,7 @@ begin
   end;
   if (jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(BuildingRTSFormInput__uget_dropCellPositionHistory(this), l_occupyList) <> 0) then
   begin
-    jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -704,9 +704,9 @@ begin
     Result := 0;
     Exit;
   end;
-  if ((BuildingRTSFormInput__uget_isUnitProducer(this) <> 0) and (jm_anyCellPositionWithDrop_1__hU(BuildingRTSFormInput__uget_dropCellPositionHistory(this), jm_getSurroundingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)) <> 0)) then
+  if ((BuildingRTSFormInput__uget_isUnitProducer(this) <> 0) and (jm_anyCellPositionWithDrop_1__hU__xBasicArrayList(BuildingRTSFormInput__uget_dropCellPositionHistory(this), jm_getSurroundingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)) <> 0)) then
   begin
-    jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -728,7 +728,7 @@ begin
   begin
     if (jm_isSurroundingCellsOffMap_1__hO__xRTSLayer(this, l_layerInterface) <> 0) then
     begin
-      jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
+      jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -750,7 +750,7 @@ begin
   Result := 1;
   Exit;
 end;
-function BuildingRTSFormInput__m_add_3__pOOO(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_layerInterface: Integer): Integer;
+function BuildingRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_layerInterface: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
   l_layerManager: Integer;
@@ -788,13 +788,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_layerManager, jr_strOf(l_layerInterface));
+  jm_append_1__hO__xRTSLayer(l_layerManager, l_layerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hU(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0());
+  jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -811,7 +811,7 @@ begin
   end;
   Result := 0;
 end;
-function BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO__xRTSLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_geographicMapCellPositionArea: Integer;

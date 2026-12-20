@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function TenderType__m_isEqual_1__pO(this: Integer; p_tenderType: Integer): Integer;
+function TenderType__m_isEqual_1__pO__xTenderType(this: Integer; p_tenderType: Integer): Integer;
 var
   l_tenderType: Integer;
 begin

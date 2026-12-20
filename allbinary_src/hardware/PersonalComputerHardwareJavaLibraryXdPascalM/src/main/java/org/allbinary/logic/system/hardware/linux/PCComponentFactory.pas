@@ -84,6 +84,15 @@ function PCComponentFactory__m_getInstance_2__pSS(this: Integer; p_component: In
 var
   l_component: Integer;
   l_componentData: Integer;
+  jreturn_N72212: Integer;
+  jreturn_N72165: Integer;
+  jreturn_N72118: Integer;
+  jreturn_N72071: Integer;
+  jreturn_N72024: Integer;
+  jreturn_N71977: Integer;
+  jreturn_N71930: Integer;
+  jreturn_N71883: Integer;
+  jreturn_N72257: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -96,46 +105,91 @@ begin
     begin
       if (jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_ETHERNET(PCComponentFactory__uget_componentFactory(this)))) = 0) then
       begin
-        Result := Ethernet__new_1(l_componentData);
+        jreturn_N72212 := Ethernet__new_1(l_componentData);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72212;
         Exit;
       end
       else if (jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_BRIDGE(PCComponentFactory__uget_componentFactory(this)))) = 0) then
       begin
-        Result := Bridge__new_1(l_componentData);
+        jreturn_N72165 := Bridge__new_1(l_componentData);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72165;
         Exit;
       end
       else if (jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_IDE(PCComponentFactory__uget_componentFactory(this)))) = 0) then
       begin
-        Result := HardDriveController__new_1(l_componentData);
+        jreturn_N72118 := HardDriveController__new_1(l_componentData);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72118;
         Exit;
       end
       else if (jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_MULTIMEDIA(PCComponentFactory__uget_componentFactory(this)))) = 0) then
       begin
-        Result := Media__new_1(l_componentData);
+        jreturn_N72071 := Media__new_1(l_componentData);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72071;
         Exit;
       end
       else if (jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_SCSI(PCComponentFactory__uget_componentFactory(this)))) = 0) then
       begin
-        Result := HardDriveController__new_1(l_componentData);
+        jreturn_N72024 := HardDriveController__new_1(l_componentData);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72024;
         Exit;
       end
       else if (jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_USB(PCComponentFactory__uget_componentFactory(this)))) = 0) then
       begin
-        Result := Usb__new_1(l_componentData);
+        jreturn_N71977 := Usb__new_1(l_componentData);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N71977;
         Exit;
       end
       else if (jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_VGA(PCComponentFactory__uget_componentFactory(this)))) = 0) then
       begin
-        Result := Video__new_1(l_componentData);
+        jreturn_N71930 := Video__new_1(l_componentData);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N71930;
         Exit;
       end
       else if (jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_PCI(PCComponentFactory__uget_componentFactory(this)))) = 0) then
       begin
-        Result := PCI__new_1(l_componentData);
+        jreturn_N71883 := PCI__new_1(l_componentData);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N71883;
         Exit;
       end;
     end;
-    Result := Unknown__new_1(l_componentData);
+    jreturn_N72257 := Unknown__new_1(l_componentData);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72257;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

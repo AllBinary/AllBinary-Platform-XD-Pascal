@@ -73,7 +73,7 @@ begin
   Result := RaceTrackGeographicMap__uget_customMapGenerator(this);
   Exit;
 end;
-function RaceTrackGeographicMap__m_isValid_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
   l_customMapArray: Integer;

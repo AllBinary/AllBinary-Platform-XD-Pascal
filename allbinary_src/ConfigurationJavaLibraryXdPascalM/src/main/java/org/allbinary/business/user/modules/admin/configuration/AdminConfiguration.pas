@@ -89,7 +89,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_getFormData_1__hU(this, jm_toHashMap_0(RequestParams__new_1(l_request)));
+  jm_getFormData_1__hU__xHashMap(this, jm_toHashMap_0(RequestParams__new_1(l_request)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -131,7 +131,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_getFormData_1__hO(this, l_storeHashMap);
+  jm_getFormData_1__hO__xHashMap(this, l_storeHashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -154,7 +154,7 @@ begin
   end;
   Result := this;
 end;
-function AdminConfiguration__m_getFormData_1__pO(this: Integer; p_storeHashMap: Integer): Integer;
+function AdminConfiguration__m_getFormData_1__pO__xHashMap(this: Integer; p_storeHashMap: Integer): Integer;
 var
   l_storeHashMap: Integer;
 begin
@@ -166,7 +166,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setContextConfigurationInterface_1__hO(this, ContextConfiguration__new_1(l_storeHashMap));
+  jm_setContextConfigurationInterface_1__hO__xContextConfigurationInterface(this, ContextConfiguration__new_1(l_storeHashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -192,7 +192,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_write_2__hUU(l_cryptFileWriter, ContextConfigurationPathUtil__s_getAbPath_1__hS(AdminConfigurationData__sget_CONTEXTNAME()), jm_toXmlDoc_0(l_contextConfigurationDomDocumentMapping));
+  jm_write_2__hUU__xAbPath_Document(l_cryptFileWriter, ContextConfigurationPathUtil__s_getAbPath_1__hS(AdminConfigurationData__sget_CONTEXTNAME()), jm_toXmlDoc_0(l_contextConfigurationDomDocumentMapping));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -206,7 +206,7 @@ begin
   Result := AdminConfiguration__uget_contextConfigurationInterface(this);
   Exit;
 end;
-function AdminConfiguration__m_setContextConfigurationInterface_1__pO(this: Integer; p_contextConfigurationInterface: Integer): Integer;
+function AdminConfiguration__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface(this: Integer; p_contextConfigurationInterface: Integer): Integer;
 var
   l_contextConfigurationInterface: Integer;
 begin

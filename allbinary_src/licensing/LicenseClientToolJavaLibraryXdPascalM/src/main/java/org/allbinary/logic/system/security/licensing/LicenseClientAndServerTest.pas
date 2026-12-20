@@ -35,7 +35,7 @@ function LicenseClientAndServerTest__init_1(this: Integer; p_options: Integer): 
 var
   l_options: Integer;
   l_index: Integer;
-  jfirst_N69582: Boolean;
+  jfirst_N70232: Boolean;
   l_file: Integer;
   l_reader: Integer;
   l_lineNumberReader: Integer;
@@ -56,14 +56,14 @@ begin
     Exit;
   end;
   l_index := 1;
-  jfirst_N69582 := True;
+  jfirst_N70232 := True;
   while True do
   begin
-    if (not jfirst_N69582) then
+    if (not jfirst_N70232) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69582 := False;
+    jfirst_N70232 := False;
     if (not (l_index < jr_alen(l_options))) then
     begin
       Break;
@@ -101,7 +101,7 @@ begin
     end;
     while (jm_ready_0(l_lineNumberReader) <> 0) do
     begin
-      jm_add_1__hU(LicenseClientAndServerTest__uget_vector(this), jm_readLine_0(l_lineNumberReader));
+      jm_add_1__hS(LicenseClientAndServerTest__uget_vector(this), jm_readLine_0(l_lineNumberReader));
       if (jexc <> 0) then
       begin
         Break;
@@ -140,7 +140,7 @@ var
   l_RESULT: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70331: Boolean;
+  jfirst_N70981: Boolean;
   l_serverName: Integer;
   l_licenseInitInfo: Integer;
   l_abeClientInformation: Integer;
@@ -172,14 +172,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N70331 := True;
+    jfirst_N70981 := True;
     while True do
     begin
-      if (not jfirst_N70331) then
+      if (not jfirst_N70981) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70331 := False;
+      jfirst_N70981 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -206,7 +206,7 @@ begin
         begin
           Break;
         end;
-        jm_write_1__hO(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo);
+        jm_write_1__hO__xLicenseInitInfo(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo);
         if (jexc <> 0) then
         begin
           Break;

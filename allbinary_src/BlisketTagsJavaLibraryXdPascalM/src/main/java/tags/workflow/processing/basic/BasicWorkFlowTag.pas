@@ -63,6 +63,7 @@ begin
 end;
 function BasicWorkFlowTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N68890: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -81,7 +82,12 @@ begin
     begin
       Break;
     end;
-    Result := StoreWorkFlowTag__m_doStartTag_0(this);
+    jreturn_N68890 := StoreWorkFlowTag__m_doStartTag_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68890;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -51,7 +51,7 @@ begin
   Result := 0;
   ImageIOUtil__clinit();
   l_file := p_file;
-  Result := ImageIO__s_read_1__hU(AbFileNativeUtil__s_get_1__hO(l_file));
+  Result := ImageIO__s_read_1__hU__xFile(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file));
   Exit;
 end;
 function ImageIOUtil__s_write_3__pOSO(p_renderedImage: Integer; p_name: Integer; p_file: Integer): Integer;
@@ -65,7 +65,7 @@ begin
   l_renderedImage := p_renderedImage;
   l_name := p_name;
   l_file := p_file;
-  Result := ImageIO__s_write_3__hOSU(l_renderedImage, l_name, AbFileNativeUtil__s_get_1__hO(l_file));
+  Result := ImageIO__s_write_3__hOSU__xRenderedImage_String_File(l_renderedImage, l_name, AbFileNativeUtil__s_get_1__hO__xAbFile(l_file));
   Exit;
 end;
 

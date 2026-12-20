@@ -97,19 +97,19 @@ begin
   Result := BasicEmailQueue__sget_basicEmailQueue();
   Exit;
 end;
-function BasicEmailQueue__m_offer_1__pO(this: Integer; p_emailInterface: Integer): Integer;
+function BasicEmailQueue__m_offer_1__pO__xEmailInterface(this: Integer; p_emailInterface: Integer): Integer;
 var
   l_emailInterface: Integer;
 begin
   Result := 0;
   l_emailInterface := p_emailInterface;
-  jm_offer_1__hO(this, l_emailInterface);
+  jm_offer_1__hO__xAny(this, l_emailInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_post_1__hO(this, l_emailInterface);
+  jm_post_1__hO__xEmailInterface(this, l_emailInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -118,13 +118,13 @@ begin
   Result := 1;
   Exit;
 end;
-function BasicEmailQueue__m_remove_1__pO(this: Integer; p_emailInterface: Integer): Integer;
+function BasicEmailQueue__m_remove_1__pO__xEmailInterface(this: Integer; p_emailInterface: Integer): Integer;
 var
   l_emailInterface: Integer;
 begin
   Result := 0;
   l_emailInterface := p_emailInterface;
-  jm_remove_1__hO(this, l_emailInterface);
+  jm_remove_1__hO__xAny(this, l_emailInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -138,15 +138,15 @@ begin
   Result := 0;
   Exit;
 end;
-function BasicEmailQueue__m_post_1__pO(this: Integer; p_emailInterface: Integer): Integer;
+function BasicEmailQueue__m_post_1__pO__xEmailInterface(this: Integer; p_emailInterface: Integer): Integer;
 var
   l_emailInterface: Integer;
 begin
   Result := 0;
   l_emailInterface := p_emailInterface;
-  if (jm_send_1__hO(this, l_emailInterface) <> 0) then
+  if (jm_send_1__hO__xEmailInterface(this, l_emailInterface) <> 0) then
   begin
-    jm_remove_1__hO(this, l_emailInterface);
+    jm_remove_1__hO__xEmailInterface(this, l_emailInterface);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -165,7 +165,7 @@ function BasicEmailQueue__m_processAllUnsent_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69105: Boolean;
+  jfirst_N69207: Boolean;
   l_emailInterface: Integer;
 begin
   Result := 0;
@@ -176,14 +176,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69105 := True;
+  jfirst_N69207 := True;
   while True do
   begin
-    if (not jfirst_N69105) then
+    if (not jfirst_N69207) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69105 := False;
+    jfirst_N69207 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -193,9 +193,9 @@ begin
     begin
       Break;
     end;
-    if (jm_send_1__hO(this, l_emailInterface) <> 0) then
+    if (jm_send_1__hO__xEmailInterface(this, l_emailInterface) <> 0) then
     begin
-      jm_remove_1__hO(this, l_emailInterface);
+      jm_remove_1__hO__xEmailInterface(this, l_emailInterface);
       if (jexc <> 0) then
       begin
         Break;
@@ -214,9 +214,10 @@ begin
   end;
   Result := 0;
 end;
-function BasicEmailQueue__m_send_1__pO(this: Integer; p_emailInterface: Integer): Integer;
+function BasicEmailQueue__m_send_1__pO__xEmailInterface(this: Integer; p_emailInterface: Integer): Integer;
 var
   l_emailInterface: Integer;
+  jreturn_N69756: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -231,7 +232,7 @@ begin
         Break;
       end;
     end;
-    Transport__s_send_1__hU(jm_getMimeMessage_0(l_emailInterface));
+    Transport__s_send_1__hU__xMimeMessage(jm_getMimeMessage_0(l_emailInterface));
     if (jexc <> 0) then
     begin
       Break;
@@ -244,7 +245,12 @@ begin
         Break;
       end;
     end;
-    Result := 1;
+    jreturn_N69756 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69756;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

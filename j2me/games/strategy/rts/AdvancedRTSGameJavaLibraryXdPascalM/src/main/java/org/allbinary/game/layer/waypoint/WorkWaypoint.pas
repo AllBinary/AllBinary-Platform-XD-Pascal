@@ -63,7 +63,7 @@ begin
   end;
   Result := this;
 end;
-function WorkWaypoint__m_visit_1__pO(this: Integer; p_unitLayer: Integer): Integer;
+function WorkWaypoint__m_visit_1__pO__xUnitLayer(this: Integer; p_unitLayer: Integer): Integer;
 var
   l_unitLayer: Integer;
   l_size: Integer;
@@ -72,7 +72,7 @@ var
   l_geologicalGeographicMapCellPosition: Integer;
   l_geologicalResource: Integer;
   l_index: Integer;
-  jfirst_N79331: Boolean;
+  jfirst_N79354: Boolean;
   l_maxResourceLoad: Integer;
   l_waypointInfoHudPaintable: Integer;
   l_unitWaypointBehavior: Integer;
@@ -103,10 +103,10 @@ begin
     l_geologicalGeographicMapCellPosition := 0;
     l_geologicalResource := 0;
     l_index := jm_size_0(l_occupyList);
-    jfirst_N79331 := True;
+    jfirst_N79354 := True;
     while True do
     begin
-      jfirst_N79331 := False;
+      jfirst_N79354 := False;
       l_index := l_index - 1;
       if (not (l_index >= 0)) then
       begin
@@ -130,7 +130,7 @@ begin
         begin
           Break;
         end;
-        jm_removeAt_1(l_geologicalResource, l_maxResourceLoad);
+        jm_remove_1__hI(l_geologicalResource, l_maxResourceLoad);
         if (jexc <> 0) then
         begin
           Break;

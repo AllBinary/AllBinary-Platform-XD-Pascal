@@ -309,7 +309,7 @@ var
   l_gameConfigurationCentral: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N80561: Boolean;
+  jfirst_N81066: Boolean;
   l_item: Integer;
   l_gauge: Integer;
   l_name: Integer;
@@ -369,14 +369,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N80561 := True;
+    jfirst_N81066 := True;
     while True do
     begin
-      if (not jfirst_N80561) then
+      if (not jfirst_N81066) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N80561 := False;
+      jfirst_N81066 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

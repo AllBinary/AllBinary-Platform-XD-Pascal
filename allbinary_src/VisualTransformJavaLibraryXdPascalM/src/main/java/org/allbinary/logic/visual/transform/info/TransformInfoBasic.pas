@@ -66,7 +66,7 @@ begin
   Result := jgetf_NOT_IMPLEMENTED(TransformInfoBasic__uget_commonStrings(this));
   Exit;
 end;
-function TransformInfoBasic__m_override_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function TransformInfoBasic__m_override_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
 begin
@@ -98,7 +98,7 @@ begin
   Result := 0;
   Exit;
 end;
-function TransformInfoBasic__m_setObjectConfigInterface_1__pO(this: Integer; p_transformInfoObjectConfigInterface: Integer): Integer;
+function TransformInfoBasic__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface(this: Integer; p_transformInfoObjectConfigInterface: Integer): Integer;
 var
   l_transformInfoObjectConfigInterface: Integer;
 begin
@@ -171,7 +171,7 @@ begin
   l_value := p_value;
   Result := 0;
 end;
-function TransformInfoBasic__m_setObject_1__pO(this: Integer; p_anyType: Integer): Integer;
+function TransformInfoBasic__m_setObject_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin

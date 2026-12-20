@@ -107,8 +107,8 @@ function CommandCurrentSelectionForm__m_initAnimations_0(this: Integer): Integer
 var
   l_nullAnimation: Integer;
   l_index: Integer;
-  jfirst_N79020: Boolean;
-  jfirst_N79134: Boolean;
+  jfirst_N75460: Boolean;
+  jfirst_N75574: Boolean;
 begin
   Result := 0;
   l_nullAnimation := jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
@@ -118,10 +118,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this));
-  jfirst_N79020 := True;
+  jfirst_N75460 := True;
   while True do
   begin
-    jfirst_N79020 := False;
+    jfirst_N75460 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -139,10 +139,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this));
-  jfirst_N79134 := True;
+  jfirst_N75574 := True;
   while True do
   begin
-    jfirst_N79134 := False;
+    jfirst_N75574 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -165,15 +165,15 @@ function CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(this: Integ
 var
   l_items: Integer;
   l_index: Integer;
-  jfirst_N79273: Boolean;
+  jfirst_N75713: Boolean;
 begin
   Result := 0;
   l_items := p_items;
   l_index := jr_alen(l_items);
-  jfirst_N79273 := True;
+  jfirst_N75713 := True;
   while True do
   begin
-    jfirst_N79273 := False;
+    jfirst_N75713 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -277,16 +277,16 @@ var
   l_graphics: Integer;
   l_items: Integer;
   l_index: Integer;
-  jfirst_N80458: Boolean;
+  jfirst_N76898: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
   l_items := p_items;
   l_index := jr_alen(l_items);
-  jfirst_N80458 := True;
+  jfirst_N76898 := True;
   while True do
   begin
-    jfirst_N80458 := False;
+    jfirst_N76898 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

@@ -66,7 +66,7 @@ begin
   Result := ModifierBaseProcessor__sget_instance();
   Exit;
 end;
-function ModifierBaseProcessor__m_updateColor_5__pOOOIO(this: Integer; p_imageModifierUtil: Integer; p_originalImage: Integer; p_imageToShow: Integer; p_index: Integer; p_basicColor: Integer): Integer;
+function ModifierBaseProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor(this: Integer; p_imageModifierUtil: Integer; p_originalImage: Integer; p_imageToShow: Integer; p_index: Integer; p_basicColor: Integer): Integer;
 var
   l_imageModifierUtil: Integer;
   l_originalImage: Integer;
@@ -82,7 +82,7 @@ begin
   l_basicColor := p_basicColor;
   Result := 0;
 end;
-function ModifierBaseProcessor__m_updateAlpha_5__pOOOII(this: Integer; p_imageModifierUtil: Integer; p_originalImage: Integer; p_imageToShow: Integer; p_index: Integer; p_alpha: Integer): Integer;
+function ModifierBaseProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int(this: Integer; p_imageModifierUtil: Integer; p_originalImage: Integer; p_imageToShow: Integer; p_index: Integer; p_alpha: Integer): Integer;
 var
   l_imageModifierUtil: Integer;
   l_originalImage: Integer;

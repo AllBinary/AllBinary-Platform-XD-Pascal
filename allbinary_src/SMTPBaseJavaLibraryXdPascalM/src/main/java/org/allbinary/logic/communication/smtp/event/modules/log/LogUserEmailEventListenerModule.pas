@@ -52,7 +52,7 @@ begin
   end;
   Result := this;
 end;
-function LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO(this: Integer; p_userEmailInfoEvent: Integer): Integer;
+function LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent(this: Integer; p_userEmailInfoEvent: Integer): Integer;
 var
   l_userEmailInfoEvent: Integer;
   l_message: Integer;

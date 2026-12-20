@@ -142,18 +142,19 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_readAsString_2__hSA(this, l_fileName, l_bytes);
+  Result := jm_readAsString_2__hSA__xString_byteA(this, l_fileName, l_bytes);
   Exit;
 end;
-function AbFileSystem__m_readAsString_2__pSA(this: Integer; p_fileName: Integer; p_bytes: Integer): Integer;
+function AbFileSystem__m_readAsString_2__pSA__xString_byteA(this: Integer; p_fileName: Integer; p_bytes: Integer): Integer;
 var
   l_fileName: Integer;
   l_bytes: Integer;
   l_closeable: Integer;
   l_idFile: Integer;
   l_size: Integer;
+  jreturn_N70906: Integer;
   l_e: Integer;
-  jsave_N70261: Integer;
+  jsave_N70701: Integer;
 begin
   Result := 0;
   l_fileName := p_fileName;
@@ -172,14 +173,19 @@ begin
       Break;
     end;
     l_closeable := l_idFile;
-    l_size := jm_read_1__hA(l_idFile, l_bytes);
+    l_size := jm_read_1__hA__xbyteA(l_idFile, l_bytes);
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (l_size > 0) then
     begin
-      Result := jr_newString3(l_bytes, 0, l_size);
+      jreturn_N70906 := jr_newString3(l_bytes, 0, l_size);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N70906;
       Exit;
     end;
     Break;
@@ -195,9 +201,9 @@ begin
       Exit;
     end;
   end;
-  jsave_N70261 := jexc;
+  jsave_N70701 := jexc;
   jexc := 0;
-  jm_close_1__hO(this, l_closeable);
+  jm_close_1__hO__xAny(this, l_closeable);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -205,7 +211,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N70261;
+    jexc := jsave_N70701;
   end;
   if (jexc <> 0) then
   begin
@@ -215,10 +221,11 @@ begin
   Result := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
   Exit;
 end;
-function AbFileSystem__m_close_1__pO(this: Integer; p_closeable: Integer): Integer;
+function AbFileSystem__m_close_1__pO__xAny(this: Integer; p_closeable: Integer): Integer;
 var
   l_closeable: Integer;
   l_inputStream: Integer;
+  jreturn_N71273: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -234,7 +241,12 @@ begin
         Break;
       end;
     end;
-    Result := 1;
+    jreturn_N71273 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71273;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

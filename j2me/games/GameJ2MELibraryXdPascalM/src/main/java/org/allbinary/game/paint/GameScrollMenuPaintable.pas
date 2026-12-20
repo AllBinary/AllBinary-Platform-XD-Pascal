@@ -97,7 +97,7 @@ var
   l_item: Integer;
   l_stringComponent: Integer;
   l_index: Integer;
-  jfirst_N77439: Boolean;
+  jfirst_N74618: Boolean;
 begin
   Result := 0;
   l_basicColor := p_basicColor;
@@ -134,14 +134,14 @@ begin
   l_item := 0;
   l_stringComponent := 0;
   l_index := (jm_size_0(l_scrollSelectionForm) - 1);
-  jfirst_N77439 := True;
+  jfirst_N74618 := True;
   while True do
   begin
-    if (not jfirst_N77439) then
+    if (not jfirst_N74618) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N77439 := False;
+    jfirst_N74618 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

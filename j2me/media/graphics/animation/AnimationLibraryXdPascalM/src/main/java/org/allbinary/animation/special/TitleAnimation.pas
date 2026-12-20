@@ -207,19 +207,19 @@ function TitleAnimation__m_setFrame_1__pI(this: Integer; p_frame: Integer): Inte
 var
   l_frame: Integer;
   l_index: Integer;
-  jfirst_N71349: Boolean;
+  jfirst_N71363: Boolean;
 begin
   Result := 0;
   l_frame := p_frame;
   l_index := 0;
-  jfirst_N71349 := True;
+  jfirst_N71363 := True;
   while True do
   begin
-    if (not jfirst_N71349) then
+    if (not jfirst_N71363) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71349 := False;
+    jfirst_N71363 := False;
     if (not (l_index < TitleAnimation__uget_sizeP(this))) then
     begin
       Break;
@@ -276,18 +276,18 @@ end;
 function TitleAnimation__m_previousFrame_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N71741: Boolean;
+  jfirst_N71755: Boolean;
 begin
   Result := 0;
   l_index := 0;
-  jfirst_N71741 := True;
+  jfirst_N71755 := True;
   while True do
   begin
-    if (not jfirst_N71741) then
+    if (not jfirst_N71755) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71741 := False;
+    jfirst_N71755 := False;
     if (not (l_index < TitleAnimation__uget_sizeP(this))) then
     begin
       Break;
@@ -340,7 +340,7 @@ var
   l_deltaX: Integer;
   l_deltaY: Integer;
   l_index: Integer;
-  jfirst_N72324: Boolean;
+  jfirst_N72338: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -359,14 +359,14 @@ begin
   l_deltaX := 0;
   l_deltaY := 0;
   l_index := 0;
-  jfirst_N72324 := True;
+  jfirst_N72338 := True;
   while True do
   begin
-    if (not jfirst_N72324) then
+    if (not jfirst_N72338) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72324 := False;
+    jfirst_N72338 := False;
     if (not (l_index < TitleAnimation__uget_sizeP(this))) then
     begin
       Break;

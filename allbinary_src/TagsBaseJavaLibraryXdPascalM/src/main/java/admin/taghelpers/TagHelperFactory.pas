@@ -51,7 +51,7 @@ begin
   end;
   Result := this;
 end;
-function TagHelperFactory__m_getInstance_2__pOO(this: Integer; p_hashMap: Integer; p_pageContext: Integer): Integer;
+function TagHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(this: Integer; p_hashMap: Integer; p_pageContext: Integer): Integer;
 var
   l_hashMap: Integer;
   l_pageContext: Integer;

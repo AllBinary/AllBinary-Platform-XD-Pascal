@@ -55,13 +55,13 @@ begin
   end;
   Result := this;
 end;
-function GatewayView__m_getFormData_1__pO(this: Integer; p_request: Integer): Integer;
+function GatewayView__m_getFormData_1__pO__xHttpServletRequest(this: Integer; p_request: Integer): Integer;
 var
   l_request: Integer;
 begin
   Result := 0;
   l_request := p_request;
-  PaymentGatewayViewAbstract__m_getFormData_1__hO(this, l_request);
+  PaymentGatewayViewAbstract__m_getFormData_1__hO__xHttpServletRequest(this, l_request);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -81,17 +81,23 @@ end;
 function GatewayView__m_view_0(this: Integer): Integer;
 var
   l_paymentGatewayInterface: Integer;
+  jreturn_N71691: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_paymentGatewayInterface := jm_getPaymentGatewayInterface_2__hSU(PaymentGatewayEntityFactory__s_getInstance_0(), jm_getStoreName_0(jm_getPaymentGatewayPrimaryKey_0(this)), jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), jm_getName_0(jm_getPaymentGatewayPrimaryKey_0(this))));
+    l_paymentGatewayInterface := jm_getPaymentGatewayInterface_2__hSU__xString_BasicPaymentType(PaymentGatewayEntityFactory__s_getInstance_0(), jm_getStoreName_0(jm_getPaymentGatewayPrimaryKey_0(this)), jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), jm_getName_0(jm_getPaymentGatewayPrimaryKey_0(this))));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jm_view_0(PaymentGatewayComponent__new_2(jm_getTransformInfoInterface_0(this), l_paymentGatewayInterface));
+    jreturn_N71691 := jm_view_0(PaymentGatewayComponent__new_2(jm_getTransformInfoInterface_0(this), l_paymentGatewayInterface));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71691;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

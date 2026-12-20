@@ -96,7 +96,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_nameSpaceWithPropertiesVector := jm_getTokensFromString_2__hSO(l_sepTokenizer, l_packages, BasicArrayListD__new_0());
+  l_nameSpaceWithPropertiesVector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_sepTokenizer, l_packages, BasicArrayListD__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -146,7 +146,7 @@ begin
     begin
       Break;
     end;
-    l_nameSpaceAndPropertiesVector := jm_getTokensFromString_2__hSO(l_nameSpaceAndPropertiesTokenizer, l_nameSpaceWithProperties, l_list);
+    l_nameSpaceAndPropertiesVector := jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_nameSpaceAndPropertiesTokenizer, l_nameSpaceWithProperties, l_list);
     if (jexc <> 0) then
     begin
       Break;
@@ -191,7 +191,7 @@ begin
         begin
           Break;
         end;
-        jm_put_2__hSO(NameSpaceRequestParam__uget_nameSpacePropertiesHashMap(this), jr_strOfLong(l_packageIndex), l_packagePropertiesHashMap);
+        jm_put_2__hSO__xString_HashMap(NameSpaceRequestParam__uget_nameSpacePropertiesHashMap(this), jr_strOfLong(l_packageIndex), l_packagePropertiesHashMap);
         if (jexc <> 0) then
         begin
           Break;
@@ -329,7 +329,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_propertyVector := jm_getTokensFromString_2__hSO(l_propertiesTokenizer, l_properties, BasicArrayListD__new_0());
+  l_propertyVector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_propertiesTokenizer, l_properties, BasicArrayListD__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -366,7 +366,7 @@ begin
     begin
       Break;
     end;
-    l_propertyNameValueVector := jm_getTokensFromString_2__hSO(l_propertyTokenizer, l_property, l_list);
+    l_propertyNameValueVector := jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_propertyTokenizer, l_property, l_list);
     if (jexc <> 0) then
     begin
       Break;

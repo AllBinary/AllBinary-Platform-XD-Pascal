@@ -129,7 +129,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addThemes_1__hO(this, l_node);
+  jm_addThemes_1__hO__xNode(this, l_node);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -180,7 +180,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addThemes_1__hO(this, l_node);
+  jm_addThemes_1__hO__xNode(this, l_node);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -209,13 +209,13 @@ begin
   Result := StoreThemeCategory__uget_transformInfoInterface(this);
   Exit;
 end;
-function StoreThemeCategory__m_addThemes_1__pO(this: Integer; p_node: Integer): Integer;
+function StoreThemeCategory__m_addThemes_1__pO__xNode(this: Integer; p_node: Integer): Integer;
 var
   l_node: Integer;
   l_themesNode: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N71278: Boolean;
+  jfirst_N73245: Boolean;
   l_themeNode: Integer;
 begin
   Result := 0;
@@ -233,14 +233,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71278 := True;
+  jfirst_N73245 := True;
   while True do
   begin
-    if (not jfirst_N71278) then
+    if (not jfirst_N73245) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71278 := False;
+    jfirst_N73245 := False;
     if (not (l_index < jm_getLength_0(l_nodeList))) then
     begin
       Break;
@@ -252,7 +252,7 @@ begin
     end;
     if (jm_compareTo_1__hS(jm_getNodeName_0(l_themeNode), jgetf_NAME(ThemeData__s_getInstance_0())) = 0) then
     begin
-      jm_add_1__hO(StoreThemeCategory__uget_themeVector(this), ThemeValidation__new_2(this, l_themeNode));
+      jm_add_1__hO__xThemeValidation(StoreThemeCategory__uget_themeVector(this), ThemeValidation__new_b_2(this, l_themeNode));
       if (jexc <> 0) then
       begin
         Break;
@@ -266,13 +266,13 @@ begin
   end;
   Result := 0;
 end;
-function StoreThemeCategory__m_addTheme_1__pO(this: Integer; p_themeValidation: Integer): Integer;
+function StoreThemeCategory__m_addTheme_1__pO__xThemeValidation(this: Integer; p_themeValidation: Integer): Integer;
 var
   l_themeValidation: Integer;
 begin
   Result := 0;
   l_themeValidation := p_themeValidation;
-  jm_add_1__hO(StoreThemeCategory__uget_themeVector(this), l_themeValidation);
+  jm_add_1__hO__xThemeValidation(StoreThemeCategory__uget_themeVector(this), l_themeValidation);
   if (jexc <> 0) then
   begin
     Result := 0;

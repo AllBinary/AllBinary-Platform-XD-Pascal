@@ -59,6 +59,8 @@ begin
 end;
 function InitHelper__m_drop_0(this: Integer): Integer;
 var
+  jreturn_N71456: Integer;
+  jreturn_N71448: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -67,12 +69,22 @@ begin
   begin
     if (jm_dropTable_0(InitInfoEntity__new_0()) <> 0) then
     begin
-      Result := jr_str(jls_332d61c22ee80910);
+      jreturn_N71456 := jr_str(jls_332d61c22ee80910);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71456;
       Exit;
     end
     else
     begin
-      Result := jr_str(jls_e82a919f7e0cbe7f);
+      jreturn_N71448 := jr_str(jls_e82a919f7e0cbe7f);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71448;
       Exit;
     end;
     Break;
@@ -103,13 +115,19 @@ begin
 end;
 function InitHelper__m_create_0(this: Integer): Integer;
 var
+  jreturn_N71717: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jm_createTable_0(InitInfoEntity__new_0());
+    jreturn_N71717 := jm_createTable_0(InitInfoEntity__new_0());
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71717;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -139,6 +157,7 @@ end;
 function InitHelper__m_view_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N72116: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -154,7 +173,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N72116 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72116;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -185,6 +209,7 @@ function InitHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N72534: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -201,7 +226,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N72534 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72534;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -232,6 +262,7 @@ function InitHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N72952: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -248,7 +279,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N72952 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72952;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

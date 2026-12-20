@@ -453,6 +453,7 @@ function BasicStoreFront__m_getSubStores_0(this: Integer): Integer;
 var
   l_tokenizer: Integer;
   l_subStoreVector: Integer;
+  jreturn_N74288: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -463,12 +464,17 @@ begin
     begin
       Break;
     end;
-    l_subStoreVector := jm_getTokensFromString_2__hSO(l_tokenizer, BasicStoreFront__uget_subStores(this), BasicArrayListD__new_0());
+    l_subStoreVector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, BasicStoreFront__uget_subStores(this), BasicArrayListD__new_0());
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_subStoreVector;
+    jreturn_N74288 := l_subStoreVector;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74288;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

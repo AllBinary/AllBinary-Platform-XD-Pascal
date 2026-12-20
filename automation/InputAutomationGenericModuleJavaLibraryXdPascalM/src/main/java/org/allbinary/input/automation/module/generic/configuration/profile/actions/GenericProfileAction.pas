@@ -49,7 +49,7 @@ begin
   end;
   if (l_actionNameNode <> 0) then
   begin
-    GenericProfileAction__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_actionNameNode));
+    GenericProfileAction__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_actionNameNode));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -65,7 +65,7 @@ begin
       Exit;
     end;
   end;
-  jm_setGenericProfileActionScript_1__hO(this, GenericProfileActionScript__new_2(GenericProfileAction__uget_genericProfileActionJPanel(this), l_node));
+  jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript(this, GenericProfileActionScript__new_2(GenericProfileAction__uget_genericProfileActionJPanel(this), l_node));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -102,7 +102,7 @@ begin
   end;
   GenericProfileAction__initFields(this);
   GenericProfileAction__uset_name(this, l_name);
-  jm_setGenericProfileActionScript_1__hO(this, GenericProfileActionScript__new_1(GenericProfileAction__uget_genericProfileActionJPanel(this)));
+  jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript(this, GenericProfileActionScript__new_1(GenericProfileAction__uget_genericProfileActionJPanel(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -166,7 +166,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function GenericProfileAction__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function GenericProfileAction__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -179,7 +179,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(GenericProfileAction__u_getGenericProfileActionScript_0(this), l_document));
+  jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(GenericProfileAction__u_getGenericProfileActionScript_0(this), l_document));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -194,7 +194,7 @@ begin
   Result := GenericProfileAction__uget_genericProfileActionScript(this);
   Exit;
 end;
-function GenericProfileAction__m_setGenericProfileActionScript_1__pO(this: Integer; p_genericProfileActionScript: Integer): Integer;
+function GenericProfileAction__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript(this: Integer; p_genericProfileActionScript: Integer): Integer;
 var
   l_genericProfileActionScript: Integer;
 begin

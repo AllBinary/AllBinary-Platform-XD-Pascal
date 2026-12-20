@@ -61,7 +61,7 @@ begin
   end;
   Result := this;
 end;
-function CollidableUnitBehavior__m_collideNone_2__pOO(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
+function CollidableUnitBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collidableInterfaceCompositeInterface: Integer;
@@ -88,7 +88,7 @@ begin
   end;
   Result := 0;
 end;
-function CollidableUnitBehavior__m_steer_2__pOO(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
+function CollidableUnitBehavior__m_steer_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collidableInterfaceCompositeInterface: Integer;
@@ -128,7 +128,7 @@ begin
   end
   else if ((l_angle >= 90) or (l_angle <= 270)) then
   begin
-    jm_add_1__hU(jm_getGameKeyEventList_0(l_ownerUnitLayer), jm_getInstanceForKey_2__hOU(GameKeyEventFactory__s_getInstance_0(), l_ownerUnitLayer, Canvas__sget_RIGHT()));
+    jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(l_ownerUnitLayer), jm_getInstanceForKey_2__hOU(GameKeyEventFactory__s_getInstance_0(), l_ownerUnitLayer, Canvas__sget_RIGHT()));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -145,7 +145,7 @@ begin
   end;
   Result := 0;
 end;
-function CollidableUnitBehavior__m_chase_2__pOO(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
+function CollidableUnitBehavior__m_chase_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collidableInterfaceCompositeInterface: Integer;
@@ -187,7 +187,7 @@ begin
   end;
   Result := 0;
 end;
-function CollidableUnitBehavior__m_collideUnit_2__pOO(this: Integer; p_ownerLayer: Integer; p_unitLayer: Integer): Integer;
+function CollidableUnitBehavior__m_collideUnit_2__pOO__xCollidableCompositeLayer_UnitLayer(this: Integer; p_ownerLayer: Integer; p_unitLayer: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_unitLayer: Integer;
@@ -463,13 +463,16 @@ begin
   end;
   Result := this;
 end;
-function SimpleSteeringVisitor__m_visit_1__pO(this: Integer; p_anyType: Integer): Integer;
+function SimpleSteeringVisitor__m_visit_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
   l_logUtil: Integer;
   l_ownerLayer: Integer;
   l_allbinaryLayer: Integer;
   l_clear: Integer;
+  jreturn_N87306: Integer;
+  jreturn_N87337: Integer;
+  jreturn_N87368: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -503,13 +506,28 @@ begin
         begin
           Break;
         end;
-        Result := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+        jreturn_N87306 := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N87306;
         Exit;
       end;
-      Result := jgetf_TRUE(BooleanFactory__s_getInstance_0());
+      jreturn_N87337 := jgetf_TRUE(BooleanFactory__s_getInstance_0());
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N87337;
       Exit;
     end;
-    Result := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    jreturn_N87368 := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N87368;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -68,7 +68,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_userEmailEventsConfigurationNode := DomSearchHelper__s_getNodeNoThrow_2__hSO(UserEmailEventsConfigurationData__sget_NAME(), l_childNodeList);
+  l_userEmailEventsConfigurationNode := DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList(UserEmailEventsConfigurationData__sget_NAME(), l_childNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -80,7 +80,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setUserEmailEventsConfigurationInterface_1__hU(UserEmailConfigurationView__uget_userEmailConfigurationInterface(this), jm_getUserEmailEventsConfigurationInterface_0(l_userEmailEventsConfigurationView));
+  jm_setUserEmailEventsConfigurationInterface_1__hU__xUserEmailEventsConfigurationInterface(UserEmailConfigurationView__uget_userEmailConfigurationInterface(this), jm_getUserEmailEventsConfigurationInterface_0(l_userEmailEventsConfigurationView));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -140,7 +140,7 @@ begin
   Result := UserEmailConfigurationView__uget_userEmailConfigurationInterface(this);
   Exit;
 end;
-function UserEmailConfigurationView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function UserEmailConfigurationView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_emailConfigurationMapping: Integer;
@@ -164,7 +164,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_node := ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, UserEmailConfigurationData__sget_NAME(), l_hashMap);
+  l_node := ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, UserEmailConfigurationData__sget_NAME(), l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -182,13 +182,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_userEmailEventsConfigurationView := UserEmailEventsConfigurationView__new_1(l_userEmailEventsConfigurationInterface);
+  l_userEmailEventsConfigurationView := UserEmailEventsConfigurationView__new_b_1(l_userEmailEventsConfigurationInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_userEmailEventsConfigurationView, l_document));
+  jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailEventsConfigurationView, l_document));
   if (jexc <> 0) then
   begin
     Result := 0;

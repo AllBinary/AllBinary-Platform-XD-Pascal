@@ -118,6 +118,7 @@ function PlayerQueue__m_process_0(this: Integer): Integer;
 var
   l_sound: Integer;
   l_played: Integer;
+  jreturn_N68334: Integer;
   l_e: Integer;
   l_resource: Integer;
 begin
@@ -160,7 +161,12 @@ begin
       end;
       l_played := 1;
     end;
-    Result := l_played;
+    jreturn_N68334 := l_played;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68334;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

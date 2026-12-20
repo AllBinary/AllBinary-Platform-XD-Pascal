@@ -54,7 +54,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_itemView := jm_getInventoryItemView_1__hO(InventoryItemViewParentTagHelper__s_getInstance_0(), l_inventoryTag);
+  l_itemView := jm_getInventoryItemView_1__hO__xHelperTag(InventoryItemViewParentTagHelper__s_getInstance_0(), l_inventoryTag);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -88,6 +88,7 @@ var
   l_dataMappingInterface: Integer;
   l_values: Integer;
   l_success: Integer;
+  jreturn_N72974: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -104,7 +105,7 @@ begin
     begin
       Break;
     end;
-    jm_insert_1__hO(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), l_values);
+    jm_insert_1__hO__xBasicArrayList(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -118,7 +119,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N72974 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72974;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -151,6 +157,7 @@ var
   l_id: Integer;
   l_stringBuffer: Integer;
   l_success: Integer;
+  jreturn_N73750: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -215,7 +222,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N73750 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73750;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -245,6 +257,7 @@ end;
 function InventoryRequestHelper__m_update_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N74183: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -270,7 +283,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N74183 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74183;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -155,7 +155,7 @@ begin
   end;
   Result := this;
 end;
-function MusicManager__m_nextSong_3__pOII(this: Integer; p_nextSongSound: Integer; p_leftVolume: Integer; p_rightVolume: Integer): Integer;
+function MusicManager__m_nextSong_3__pOII__xSound_int_int(this: Integer; p_nextSongSound: Integer; p_leftVolume: Integer; p_rightVolume: Integer): Integer;
 var
   l_nextSongSound: Integer;
   l_leftVolume: Integer;
@@ -230,16 +230,16 @@ end;
 function MusicManager__m_show_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N71307: Boolean;
+  jfirst_N72818: Boolean;
   l_sound: Integer;
   l_duration: Integer;
 begin
   Result := 0;
   l_index := jm_size_0(MusicManager__uget_songList(this));
-  jfirst_N71307 := True;
+  jfirst_N72818 := True;
   while True do
   begin
-    jfirst_N71307 := False;
+    jfirst_N72818 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -405,7 +405,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_startService_1__hO(l_activity, l_musicPauseIntent);
+  jm_startService_1__hO__xIntent(l_activity, l_musicPauseIntent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -444,7 +444,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_startService_1__hO(l_activity, l_musicResumeIntent);
+    jm_startService_1__hO__xIntent(l_activity, l_musicResumeIntent);
     if (jexc <> 0) then
     begin
       Result := 0;

@@ -143,7 +143,7 @@ begin
   Result := Advertisement__uget_listPrice(this);
   Exit;
 end;
-function Advertisement__m_setListPrice_1__pO(this: Integer; p_listPrice: Integer): Integer;
+function Advertisement__m_setListPrice_1__pO__xMoney(this: Integer; p_listPrice: Integer): Integer;
 var
   l_listPrice: Integer;
 begin
@@ -158,7 +158,7 @@ begin
   Result := Advertisement__uget_ourPrice(this);
   Exit;
 end;
-function Advertisement__m_setOurPrice_1__pO(this: Integer; p_ourPrice: Integer): Integer;
+function Advertisement__m_setOurPrice_1__pO__xMoney(this: Integer; p_ourPrice: Integer): Integer;
 var
   l_ourPrice: Integer;
 begin
@@ -188,7 +188,7 @@ begin
   Result := Advertisement__uget_image(this);
   Exit;
 end;
-function Advertisement__m_setImage_1__pO(this: Integer; p_image: Integer): Integer;
+function Advertisement__m_setImage_1__pO__xAdvertisementImageInterface(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
 begin
@@ -203,7 +203,7 @@ begin
   Result := Advertisement__uget_product(this);
   Exit;
 end;
-function Advertisement__m_setProduct_1__pO(this: Integer; p_product: Integer): Integer;
+function Advertisement__m_setProduct_1__pO__xAdvertisementProductInterface(this: Integer; p_product: Integer): Integer;
 var
   l_product: Integer;
 begin
@@ -218,7 +218,7 @@ begin
   Result := Advertisement__uget_thumbnail(this);
   Exit;
 end;
-function Advertisement__m_setThumbnail_1__pO(this: Integer; p_thumbnail: Integer): Integer;
+function Advertisement__m_setThumbnail_1__pO__xAdvertisementThumbnailInterface(this: Integer; p_thumbnail: Integer): Integer;
 var
   l_thumbnail: Integer;
 begin

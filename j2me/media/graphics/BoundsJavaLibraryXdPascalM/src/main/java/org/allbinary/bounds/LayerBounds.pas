@@ -62,7 +62,7 @@ begin
   Result := LayerBounds__uget_rectangle(this);
   Exit;
 end;
-function LayerBounds__m_visit_1__pO(this: Integer; p_boundsVisitorInterface: Integer): Integer;
+function LayerBounds__m_visit_1__pO__xBoundsVisitorInterface(this: Integer; p_boundsVisitorInterface: Integer): Integer;
 var
   l_boundsVisitorInterface: Integer;
 begin
@@ -70,7 +70,7 @@ begin
   l_boundsVisitorInterface := p_boundsVisitorInterface;
   Result := 0;
 end;
-function LayerBounds__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -84,7 +84,7 @@ begin
   end;
   Result := 0;
 end;
-function LayerBounds__m_onBoundsChangeEvent_1__pO(this: Integer; p_boundsChangeEvent: Integer): Integer;
+function LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent(this: Integer; p_boundsChangeEvent: Integer): Integer;
 var
   l_boundsChangeEvent: Integer;
 begin

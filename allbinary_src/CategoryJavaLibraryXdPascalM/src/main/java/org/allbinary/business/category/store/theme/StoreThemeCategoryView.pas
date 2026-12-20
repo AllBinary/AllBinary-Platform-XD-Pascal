@@ -48,7 +48,7 @@ begin
   end;
   Result := this;
 end;
-function StoreThemeCategoryView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -56,12 +56,12 @@ var
   l_themeValidationArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68743: Boolean;
+  jfirst_N71525: Boolean;
   l_themeValidation: Integer;
 begin
   Result := 0;
   l_document := p_document;
-  l_node := CategoryView__m_toXmlNode_1__hO(this, l_document);
+  l_node := CategoryView__m_toXmlNode_1__hO__xDocument(this, l_document);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -79,7 +79,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Arrays__s_sort_2__hAO(l_themeValidationArray, ThemeComparator__new_0());
+  Arrays__s_sort_2__hAO__xThemeValidationA_ThemeComparator(l_themeValidationArray, ThemeComparator__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -87,14 +87,14 @@ begin
   end;
   l_size := jr_alen(l_themeValidationArray);
   l_index := 0;
-  jfirst_N68743 := True;
+  jfirst_N71525 := True;
   while True do
   begin
-    if (not jfirst_N68743) then
+    if (not jfirst_N71525) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68743 := False;
+    jfirst_N71525 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -104,7 +104,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_themeValidation, l_document));
+    jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_themeValidation, l_document));
     if (jexc <> 0) then
     begin
       Break;

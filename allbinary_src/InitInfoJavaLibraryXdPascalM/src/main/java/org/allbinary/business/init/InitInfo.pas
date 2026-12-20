@@ -187,7 +187,7 @@ begin
   end;
   Result := 0;
 end;
-function InitInfo__m_set_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function InitInfo__m_set_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
   l_e: Integer;
@@ -332,6 +332,7 @@ begin
 end;
 function InitInfo__m_isTesting_0(this: Integer): Integer;
 var
+  jreturn_N74248: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -342,7 +343,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_getFromString_1__hS(BooleanUtil__s_getInstance_0(), InitInfo__uget_testing(this));
+    jreturn_N74248 := jm_getFromString_1__hS(BooleanUtil__s_getInstance_0(), InitInfo__uget_testing(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74248;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -431,7 +437,7 @@ begin
   InitInfo__uset_testing(this, l_value);
   Result := 0;
 end;
-function InitInfo__m_setTestHtmlPath_1__pO(this: Integer; p_value: Integer): Integer;
+function InitInfo__m_setTestHtmlPath_1__pO__xAbPath(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin
@@ -440,7 +446,7 @@ begin
   InitInfo__uset_testHtmlPath(this, l_value);
   Result := 0;
 end;
-function InitInfo__m_setMainPath_1__pO(this: Integer; p_value: Integer): Integer;
+function InitInfo__m_setMainPath_1__pO__xAbPath(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin
@@ -449,7 +455,7 @@ begin
   InitInfo__uset_mainPath(this, l_value);
   Result := 0;
 end;
-function InitInfo__m_isMainPathValid_1__pO(this: Integer; p_abPath: Integer): Integer;
+function InitInfo__m_isMainPathValid_1__pO__xAbPath(this: Integer; p_abPath: Integer): Integer;
 var
   l_abPath: Integer;
 begin
@@ -458,7 +464,7 @@ begin
   Result := 1;
   Exit;
 end;
-function InitInfo__m_isTestHtmlPathValid_1__pO(this: Integer; p_abPath: Integer): Integer;
+function InitInfo__m_isTestHtmlPathValid_1__pO__xAbPath(this: Integer; p_abPath: Integer): Integer;
 var
   l_abPath: Integer;
 begin

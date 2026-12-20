@@ -48,7 +48,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_name := DomNodeHelper__s_getTextNodeValue_2__hSO(UserEmailEventConfigurationData__sget_NAME(), l_childNodeList);
+  l_name := DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(UserEmailEventConfigurationData__sget_NAME(), l_childNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -60,7 +60,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_eventListenerClassPath := DomNodeHelper__s_getTextNodeValue_2__hSO(UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH(), l_childNodeList);
+  l_eventListenerClassPath := DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH(), l_childNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -72,7 +72,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setUserEmailEventConfigurationInterface_1__hO(this, UserEmailEventConfiguration__new_1(l_hashMap));
+  jm_setUserEmailEventConfigurationInterface_1__hO__xUserEmailEventConfigurationInterface(this, UserEmailEventConfiguration__new_1(l_hashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -108,7 +108,7 @@ begin
     Exit;
   end;
   UserEmailEventConfigurationView__initFields(this);
-  jm_setUserEmailEventConfigurationInterface_1__hO(this, l_userEmailEventConfigurationInterface);
+  jm_setUserEmailEventConfigurationInterface_1__hO__xUserEmailEventConfigurationInterface(this, l_userEmailEventConfigurationInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -131,7 +131,7 @@ begin
   end;
   Result := this;
 end;
-function UserEmailEventConfigurationView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function UserEmailEventConfigurationView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_userEmailEventConfigurationMapping: Integer;
@@ -152,7 +152,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_node := ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, UserEmailEventConfigurationData__sget_NAME(), l_hashMap);
+  l_node := ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, UserEmailEventConfigurationData__sget_NAME(), l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -167,7 +167,7 @@ begin
   Result := UserEmailEventConfigurationView__uget_userEmailEventConfigurationInterface(this);
   Exit;
 end;
-function UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO(this: Integer; p_userEmailEventConfigurationInterface: Integer): Integer;
+function UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO__xUserEmailEventConfigurationInterface(this: Integer; p_userEmailEventConfigurationInterface: Integer): Integer;
 var
   l_userEmailEventConfigurationInterface: Integer;
 begin

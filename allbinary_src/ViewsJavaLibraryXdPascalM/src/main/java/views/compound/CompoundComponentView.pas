@@ -59,6 +59,7 @@ function CompoundComponentView__m_view_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N70274: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -74,7 +75,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N70274 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70274;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

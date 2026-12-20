@@ -28,7 +28,7 @@ begin
     Exit;
   end;
   NoMotionRectangleConstraints__initFields(this);
-  jm_setMinDimension_1__hO(this, Dimension__new_2(0, 0));
+  jm_setMinDimension_1__hO__xDimension(this, Dimension__new_2(0, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -40,7 +40,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setMaxDimension_1__hO(this, Dimension__new_2(Integer__sget_MAX_VALUE(), Integer__sget_MAX_VALUE()));
+  jm_setMaxDimension_1__hO__xDimension(this, Dimension__new_2(Integer__sget_MAX_VALUE(), Integer__sget_MAX_VALUE()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -69,7 +69,7 @@ begin
   end;
   Result := this;
 end;
-function NoMotionRectangleConstraints__m_isValid_3__pOOO(this: Integer; p_frame: Integer; p_bufferedImage: Integer; p_rectangle: Integer): Integer;
+function NoMotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle(this: Integer; p_frame: Integer; p_bufferedImage: Integer; p_rectangle: Integer): Integer;
 var
   l_frame: Integer;
   l_bufferedImage: Integer;

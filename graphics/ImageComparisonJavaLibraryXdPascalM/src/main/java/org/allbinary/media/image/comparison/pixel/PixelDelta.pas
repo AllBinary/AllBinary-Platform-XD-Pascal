@@ -34,13 +34,13 @@ begin
     Exit;
   end;
   PixelDelta__initFields(this);
-  jm_setPoint_1__hO(this, l_point);
+  jm_setPoint_1__hO__xGPoint(this, l_point);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setColorDelta_1__hO(this, l_colorDelta);
+  jm_setColorDelta_1__hO__xColorDelta(this, l_colorDelta);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -84,7 +84,7 @@ begin
   PixelDelta__clinit();
   l_point := p_point;
   l_colorDelta := p_colorDelta;
-  Result := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(StringMaker__new_0(), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_point)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_toString_0(jm_getKey_0(l_colorDelta))));
+  Result := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(StringMaker__new_0(), jm_hashCode_1__hO__xGPoint(TsUtil__s_getInstance_0(), l_point)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_toString_0(jm_getKey_0(l_colorDelta))));
   Exit;
 end;
 function PixelDelta__m_getPoint_0(this: Integer): Integer;
@@ -93,7 +93,7 @@ begin
   Result := PixelDelta__uget_point(this);
   Exit;
 end;
-function PixelDelta__m_setPoint_1__pO(this: Integer; p_point: Integer): Integer;
+function PixelDelta__m_setPoint_1__pO__xGPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
 begin
@@ -108,7 +108,7 @@ begin
   Result := PixelDelta__uget_colorDelta(this);
   Exit;
 end;
-function PixelDelta__m_setColorDelta_1__pO(this: Integer; p_colorDelta: Integer): Integer;
+function PixelDelta__m_setColorDelta_1__pO__xColorDelta(this: Integer; p_colorDelta: Integer): Integer;
 var
   l_colorDelta: Integer;
 begin

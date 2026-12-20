@@ -44,12 +44,12 @@ begin
   end;
   Result := this;
 end;
-function RaceTracksPathPrinter__m_printPath_1__pO(this: Integer; p_list: Integer): Integer;
+function RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67053: Boolean;
+  jfirst_N67196: Boolean;
   l_anyType: Integer;
 begin
   Result := 0;
@@ -61,14 +61,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67053 := True;
+  jfirst_N67196 := True;
   while True do
   begin
-    if (not jfirst_N67053) then
+    if (not jfirst_N67196) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67053 := False;
+    jfirst_N67196 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -91,12 +91,12 @@ begin
   end;
   Result := 0;
 end;
-function RaceTracksPathPrinter__m_printPaths_1__pO(this: Integer; p_list: Integer): Integer;
+function RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67383: Boolean;
+  jfirst_N67526: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -107,14 +107,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67383 := True;
+  jfirst_N67526 := True;
   while True do
   begin
-    if (not jfirst_N67383) then
+    if (not jfirst_N67526) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67383 := False;
+    jfirst_N67526 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

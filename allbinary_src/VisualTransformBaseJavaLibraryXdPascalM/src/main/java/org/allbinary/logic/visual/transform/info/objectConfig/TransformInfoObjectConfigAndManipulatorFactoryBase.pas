@@ -51,7 +51,7 @@ begin
   end;
   Result := this;
 end;
-function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer; p_objectConfigFileAbPath: Integer): Integer;
+function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer; p_objectConfigFileAbPath: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_transformInfoInterface: Integer;
@@ -69,7 +69,7 @@ begin
   end;
   Result := 0;
 end;
-function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer): Integer;
+function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_transformInfoInterface: Integer;
@@ -85,7 +85,7 @@ begin
   end;
   Result := 0;
 end;
-function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer; p_document: Integer): Integer;
+function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer; p_document: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_transformInfoInterface: Integer;

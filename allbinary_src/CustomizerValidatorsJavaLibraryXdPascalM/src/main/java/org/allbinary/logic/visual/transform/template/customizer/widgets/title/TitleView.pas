@@ -101,7 +101,7 @@ begin
     Result := 0;
     Exit;
   end;
-  TitleView__uset_title(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode));
+  TitleView__uset_title(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -159,7 +159,7 @@ begin
       Exit;
     end;
   end;
-  jm_getFormData_1__hO(this, l_hashMap);
+  jm_getFormData_1__hO__xHashMap(this, l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -188,7 +188,7 @@ begin
   Result := TitleView__uget_title(this);
   Exit;
 end;
-function TitleView__m_getFormData_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function TitleView__m_getFormData_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
 begin
@@ -226,7 +226,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function TitleView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function TitleView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_hashMap: Integer;
@@ -248,7 +248,7 @@ begin
       Exit;
     end;
   end;
-  Result := ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(TitleData__s_getInstance_0()), l_hashMap);
+  Result := ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(TitleData__s_getInstance_0()), l_hashMap);
   Exit;
 end;
 // jstr jls_157fb64ba46fec50 "Consructor()"

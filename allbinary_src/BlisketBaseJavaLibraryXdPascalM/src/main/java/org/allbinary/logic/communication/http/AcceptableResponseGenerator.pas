@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function AcceptableResponseGenerator__m_get_1__pO(this: Integer; p_httpServletRequest: Integer): Integer;
+function AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest(this: Integer; p_httpServletRequest: Integer): Integer;
 var
   l_httpServletRequest: Integer;
   l_commonStrings: Integer;
@@ -84,6 +84,7 @@ var
   l_size: Integer;
   l_index: Integer;
   jfirst_N68742: Boolean;
+  jreturn_N69057: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -139,7 +140,7 @@ begin
         begin
           Break;
         end;
-        if (jm_compareTo_1__hU(l_acceptable, jm_get_1__hI(l_acceptableResponseUtil, l_index)) = 0) then
+        if (jm_compareTo_1__hU__xString(l_acceptable, jm_get_1__hI(l_acceptableResponseUtil, l_index)) = 0) then
         begin
           l_result := jm_getTagName_1__hI(l_acceptableResponseUtil, l_index);
           if (jexc <> 0) then
@@ -161,7 +162,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N69057 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69057;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

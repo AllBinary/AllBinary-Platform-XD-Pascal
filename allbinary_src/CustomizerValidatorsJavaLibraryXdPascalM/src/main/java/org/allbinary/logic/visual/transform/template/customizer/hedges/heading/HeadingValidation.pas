@@ -140,7 +140,7 @@ begin
     Exit;
   end;
   HeadingValidation__initFields(this);
-  jm_getFormData_1__hO(this, l_hashMap);
+  jm_getFormData_1__hO__xHashMap(this, l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -163,19 +163,19 @@ begin
   end;
   Result := this;
 end;
-function HeadingValidation__m_getFormData_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function HeadingValidation__m_getFormData_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
 begin
   Result := 0;
   l_hashMap := p_hashMap;
-  HeadingValidation__uset_title(this, TitleValidation__new_1(l_hashMap));
+  HeadingValidation__uset_title(this, TitleValidation__new_b_1(l_hashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  HeadingValidation__uset_logo(this, LogoValidation__new_1(l_hashMap));
+  HeadingValidation__uset_logo(this, LogoValidation__new_b_1(l_hashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -188,6 +188,7 @@ var
   l_valid: Integer;
   l_titleValid: Integer;
   l_logoValid: Integer;
+  jreturn_N73136: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -232,7 +233,12 @@ begin
         Break;
       end;
     end;
-    Result := l_valid;
+    jreturn_N73136 := l_valid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73136;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -264,6 +270,7 @@ var
   l_titleValid: Integer;
   l_logoValid: Integer;
   l_stringBuffer: Integer;
+  jreturn_N73832: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -297,7 +304,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N73832 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73832;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -329,7 +341,7 @@ begin
   Result := 0;
   Exit;
 end;
-function HeadingValidation__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function HeadingValidation__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -338,7 +350,7 @@ begin
   Result := 0;
   Exit;
 end;
-function HeadingValidation__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function HeadingValidation__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -351,13 +363,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(HeadingValidation__uget_logo(this), l_document));
+  jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(HeadingValidation__uget_logo(this), l_document));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(HeadingValidation__uget_title(this), l_document));
+  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(HeadingValidation__uget_title(this), l_document));
   if (jexc <> 0) then
   begin
     Result := 0;

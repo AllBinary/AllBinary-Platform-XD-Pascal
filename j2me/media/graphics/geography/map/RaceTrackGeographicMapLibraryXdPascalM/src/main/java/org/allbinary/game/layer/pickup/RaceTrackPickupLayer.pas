@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function RaceTrackPickupLayer__m_setTiledLayer_1__pO(this: Integer; p_tiledLayer: Integer): Integer;
+function RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer(this: Integer; p_tiledLayer: Integer): Integer;
 var
   l_tiledLayer: Integer;
   l_viewPosition: Integer;

@@ -60,7 +60,7 @@ begin
   end;
   Result := this;
 end;
-function UserConfigurationInterfaceFactory__s_getInstance_1__pO(p_document: Integer): Integer;
+function UserConfigurationInterfaceFactory__s_getInstance_1__pO__xDocument(p_document: Integer): Integer;
 var
   l_document: Integer;
   l_configurationNode: Integer;
@@ -77,7 +77,7 @@ begin
   Result := jm_getUserConfigurationInterface_0(UserConfigurationView__new_1(l_configurationNode));
   Exit;
 end;
-function UserConfigurationInterfaceFactory__s_getInstance_1__pO(p_userRole: Integer): Integer;
+function UserConfigurationInterfaceFactory__s_getInstance_1__pO__xUserRole(p_userRole: Integer): Integer;
 var
   l_userRole: Integer;
   l_abPath: Integer;
@@ -93,7 +93,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_documentString := jm_get_1__hO(CryptFileReader__new_2(UserConfigurationData__sget_UNCRYPTED_EXTENSION(), UserConfigurationData__sget_ENCRYPTED_EXTENSION()), l_abPath);
+  l_documentString := jm_get_1__hO__xAbPath(CryptFileReader__new_2(UserConfigurationData__sget_UNCRYPTED_EXTENSION(), UserConfigurationData__sget_ENCRYPTED_EXTENSION()), l_abPath);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -105,7 +105,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := UserConfigurationInterfaceFactory__s_getInstance_1__hO(l_document);
+  Result := UserConfigurationInterfaceFactory__s_getInstance_1__hO__xDocument(l_document);
   Exit;
 end;
 function UserConfigurationInterfaceFactory__s_getInstance_0: Integer;

@@ -62,7 +62,7 @@ begin
   end;
   Result := this;
 end;
-function DownloadableItemView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function DownloadableItemView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_hashMap: Integer;
@@ -86,7 +86,7 @@ var
   l_nameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72093: Boolean;
+  jfirst_N74598: Boolean;
   l_name: Integer;
   l_value: Integer;
 begin
@@ -197,37 +197,37 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_YEARS(), Integer__s_valueOf_1__hI((l_yearDelta - l_year)));
+  jm_put_2__hSU__xString_Integer(l_hashMap, DownloadItemData__sget_VALID_TIME_YEARS(), Integer__s_valueOf_1__hI((l_yearDelta - l_year)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_MONTHS(), Integer__s_valueOf_1__hI((l_monthDelta - l_month)));
+  jm_put_2__hSU__xString_Integer(l_hashMap, DownloadItemData__sget_VALID_TIME_MONTHS(), Integer__s_valueOf_1__hI((l_monthDelta - l_month)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_DAYS(), Integer__s_valueOf_1__hI((l_dayDelta - l_day)));
+  jm_put_2__hSU__xString_Integer(l_hashMap, DownloadItemData__sget_VALID_TIME_DAYS(), Integer__s_valueOf_1__hI((l_dayDelta - l_day)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_HOURS(), Integer__s_valueOf_1__hI((l_hourDelta - l_hour)));
+  jm_put_2__hSU__xString_Integer(l_hashMap, DownloadItemData__sget_VALID_TIME_HOURS(), Integer__s_valueOf_1__hI((l_hourDelta - l_hour)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_MINUTES(), Integer__s_valueOf_1__hI((l_minuteDelta - l_minute)));
+  jm_put_2__hSU__xString_Integer(l_hashMap, DownloadItemData__sget_VALID_TIME_MINUTES(), Integer__s_valueOf_1__hI((l_minuteDelta - l_minute)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_SECONDS(), Integer__s_valueOf_1__hI((l_secondDelta - l_second)));
+  jm_put_2__hSU__xString_Integer(l_hashMap, DownloadItemData__sget_VALID_TIME_SECONDS(), Integer__s_valueOf_1__hI((l_secondDelta - l_second)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -259,14 +259,14 @@ begin
   end;
   l_size := jr_alen(l_nameArray);
   l_index := 0;
-  jfirst_N72093 := True;
+  jfirst_N74598 := True;
   while True do
   begin
-    if (not jfirst_N72093) then
+    if (not jfirst_N74598) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72093 := False;
+    jfirst_N74598 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -286,7 +286,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
     if (jexc <> 0) then
     begin
       Break;

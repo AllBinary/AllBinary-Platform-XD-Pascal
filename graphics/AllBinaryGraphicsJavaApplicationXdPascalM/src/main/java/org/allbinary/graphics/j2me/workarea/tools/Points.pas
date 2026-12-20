@@ -69,13 +69,13 @@ begin
   Result := Points__uget_pointVector(this);
   Exit;
 end;
-function Points__m_addPoints_1__pO(this: Integer; p_vector: Integer): Integer;
+function Points__m_addPoints_1__pO__xBasicArrayList(this: Integer; p_vector: Integer): Integer;
 var
   l_vector: Integer;
 begin
   Result := 0;
   l_vector := p_vector;
-  jm_addAll2_1__hO(Points__uget_pointVector(this), l_vector);
+  jm_addAll2_1__hO__xBasicArrayList(Points__uget_pointVector(this), l_vector);
   if (jexc <> 0) then
   begin
     Result := 0;

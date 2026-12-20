@@ -101,7 +101,7 @@ var
   l_increment: Integer;
   l_next: Integer;
   l_index: Integer;
-  jfirst_N75883: Boolean;
+  jfirst_N74377: Boolean;
 begin
   Result := 0;
   l_allbinaryLayerManager := p_allbinaryLayerManager;
@@ -142,14 +142,14 @@ begin
   l_increment := jidiv(l_reducedWidth, ((StraightMultiProjectileWeaponPart__uget_total(this) - 1)));
   l_next := (0 - l_halfWidth);
   l_index := 0;
-  jfirst_N75883 := True;
+  jfirst_N74377 := True;
   while True do
   begin
-    if (not jfirst_N75883) then
+    if (not jfirst_N74377) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75883 := False;
+    jfirst_N74377 := False;
     if (not (l_index < StraightMultiProjectileWeaponPart__uget_total(this))) then
     begin
       Break;

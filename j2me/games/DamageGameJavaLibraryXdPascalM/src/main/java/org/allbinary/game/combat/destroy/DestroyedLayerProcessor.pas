@@ -89,7 +89,7 @@ var
   l_destroyedEvent: Integer;
   l_layerInterface: Integer;
   l_index: Integer;
-  jfirst_N75570: Boolean;
+  jfirst_N74077: Boolean;
   l_layerInterfaceCanBeNull: Integer;
   l_commonStrings: Integer;
 begin
@@ -122,14 +122,14 @@ begin
   l_destroyedEvent := 0;
   l_layerInterface := 0;
   l_index := 0;
-  jfirst_N75570 := True;
+  jfirst_N74077 := True;
   while True do
   begin
-    if (not jfirst_N75570) then
+    if (not jfirst_N74077) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75570 := False;
+    jfirst_N74077 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

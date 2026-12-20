@@ -228,7 +228,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glColorPointer_4__pIIIO(this: Integer; p_size: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
+function NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer(this: Integer; p_size: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
 var
   l_size: Integer;
   l_type: Integer;
@@ -243,7 +243,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(this: Integer; p_target: Integer; p_level: Integer; p_internalformat: Integer; p_width: Integer; p_height: Integer; p_border: Integer; p_imageSize: Integer; p_data: Integer): Integer;
+function NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer(this: Integer; p_target: Integer; p_level: Integer; p_internalformat: Integer; p_width: Integer; p_height: Integer; p_border: Integer; p_imageSize: Integer; p_data: Integer): Integer;
 var
   l_target: Integer;
   l_level: Integer;
@@ -266,7 +266,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO(this: Integer; p_target: Integer; p_level: Integer; p_xoffset: Integer; p_yoffset: Integer; p_width: Integer; p_height: Integer; p_format: Integer; p_imageSize: Integer; p_data: Integer): Integer;
+function NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this: Integer; p_target: Integer; p_level: Integer; p_xoffset: Integer; p_yoffset: Integer; p_width: Integer; p_height: Integer; p_format: Integer; p_imageSize: Integer; p_data: Integer): Integer;
 var
   l_target: Integer;
   l_level: Integer;
@@ -346,7 +346,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glDeleteTextures_3__pIAI(this: Integer; p_n: Integer; p_textures: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int(this: Integer; p_n: Integer; p_textures: Integer; p_offset: Integer): Integer;
 var
   l_n: Integer;
   l_textures: Integer;
@@ -359,7 +359,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glDeleteTextures_2__pIO(this: Integer; p_n: Integer; p_textures: Integer): Integer;
+function NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer(this: Integer; p_n: Integer; p_textures: Integer): Integer;
 var
   l_n: Integer;
   l_textures: Integer;
@@ -440,7 +440,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glDrawElements_4__pIIIO(this: Integer; p_mode: Integer; p_count: Integer; p_type: Integer; p_indices: Integer): Integer;
+function NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer(this: Integer; p_mode: Integer; p_count: Integer; p_type: Integer; p_indices: Integer): Integer;
 var
   l_mode: Integer;
   l_count: Integer;
@@ -496,7 +496,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glFogfv_3__pIAI(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glFogfv_3__pIAI__xint_floatA_int(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -509,7 +509,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glFogfv_2__pIO(this: Integer; p_pname: Integer; p_params: Integer): Integer;
+function NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer(this: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -530,7 +530,7 @@ begin
   l_param := p_param;
   Result := 0;
 end;
-function NullGL10__m_glFogxv_3__pIAI(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glFogxv_3__pIAI__xint_intA_int(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -542,7 +542,7 @@ begin
   l_offset := p_offset;
   Result := 0;
 end;
-function NullGL10__m_glFogxv_2__pIO(this: Integer; p_pname: Integer; p_params: Integer): Integer;
+function NullGL10__m_glFogxv_2__pIO__xint_IntBuffer(this: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -598,7 +598,7 @@ begin
   l_zFar := p_zFar;
   Result := 0;
 end;
-function NullGL10__m_glGenTextures_3__pIAI(this: Integer; p_n: Integer; p_textures: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glGenTextures_3__pIAI__xint_intA_int(this: Integer; p_n: Integer; p_textures: Integer; p_offset: Integer): Integer;
 var
   l_n: Integer;
   l_textures: Integer;
@@ -611,7 +611,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glGenTextures_2__pIO(this: Integer; p_n: Integer; p_textures: Integer): Integer;
+function NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer(this: Integer; p_n: Integer; p_textures: Integer): Integer;
 var
   l_n: Integer;
   l_textures: Integer;
@@ -628,7 +628,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glGetIntegerv_3__pIAI(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -641,7 +641,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glGetIntegerv_2__pIO(this: Integer; p_pname: Integer; p_params: Integer): Integer;
+function NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer(this: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -683,7 +683,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glLightModelfv_3__pIAI(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -696,7 +696,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glLightModelfv_2__pIO(this: Integer; p_pname: Integer; p_params: Integer): Integer;
+function NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer(this: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -717,7 +717,7 @@ begin
   l_param := p_param;
   Result := 0;
 end;
-function NullGL10__m_glLightModelxv_3__pIAI(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glLightModelxv_3__pIAI__xint_intA_int(this: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -729,7 +729,7 @@ begin
   l_offset := p_offset;
   Result := 0;
 end;
-function NullGL10__m_glLightModelxv_2__pIO(this: Integer; p_pname: Integer; p_params: Integer): Integer;
+function NullGL10__m_glLightModelxv_2__pIO__xint_IntBuffer(this: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_pname: Integer;
   l_params: Integer;
@@ -752,7 +752,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glLightfv_4__pIIAI(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_light: Integer;
   l_pname: Integer;
@@ -767,7 +767,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glLightfv_3__pIIO(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer): Integer;
+function NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_light: Integer;
   l_pname: Integer;
@@ -792,7 +792,7 @@ begin
   l_param := p_param;
   Result := 0;
 end;
-function NullGL10__m_glLightxv_4__pIIAI(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glLightxv_4__pIIAI__xint_int_intA_int(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_light: Integer;
   l_pname: Integer;
@@ -806,7 +806,7 @@ begin
   l_offset := p_offset;
   Result := 0;
 end;
-function NullGL10__m_glLightxv_3__pIIO(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer): Integer;
+function NullGL10__m_glLightxv_3__pIIO__xint_int_IntBuffer(this: Integer; p_light: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_light: Integer;
   l_pname: Integer;
@@ -841,7 +841,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glLoadMatrixf_2__pAI(this: Integer; p_m: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int(this: Integer; p_m: Integer; p_offset: Integer): Integer;
 var
   l_m: Integer;
   l_offset: Integer;
@@ -852,7 +852,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glLoadMatrixf_1__pO(this: Integer; p_m: Integer): Integer;
+function NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer(this: Integer; p_m: Integer): Integer;
 var
   l_m: Integer;
 begin
@@ -861,7 +861,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glLoadMatrixx_2__pAI(this: Integer; p_m: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glLoadMatrixx_2__pAI__xintA_int(this: Integer; p_m: Integer; p_offset: Integer): Integer;
 var
   l_m: Integer;
   l_offset: Integer;
@@ -871,7 +871,7 @@ begin
   l_offset := p_offset;
   Result := 0;
 end;
-function NullGL10__m_glLoadMatrixx_1__pO(this: Integer; p_m: Integer): Integer;
+function NullGL10__m_glLoadMatrixx_1__pO__xIntBuffer(this: Integer; p_m: Integer): Integer;
 var
   l_m: Integer;
 begin
@@ -901,7 +901,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glMaterialfv_4__pIIAI(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_face: Integer;
   l_pname: Integer;
@@ -916,7 +916,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glMaterialfv_3__pIIO(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer): Integer;
+function NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_face: Integer;
   l_pname: Integer;
@@ -941,7 +941,7 @@ begin
   l_param := p_param;
   Result := 0;
 end;
-function NullGL10__m_glMaterialxv_4__pIIAI(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glMaterialxv_4__pIIAI__xint_int_intA_int(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_face: Integer;
   l_pname: Integer;
@@ -955,7 +955,7 @@ begin
   l_offset := p_offset;
   Result := 0;
 end;
-function NullGL10__m_glMaterialxv_3__pIIO(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer): Integer;
+function NullGL10__m_glMaterialxv_3__pIIO__xint_int_IntBuffer(this: Integer; p_face: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_face: Integer;
   l_pname: Integer;
@@ -976,7 +976,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glMultMatrixf_2__pAI(this: Integer; p_m: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int(this: Integer; p_m: Integer; p_offset: Integer): Integer;
 var
   l_m: Integer;
   l_offset: Integer;
@@ -987,7 +987,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glMultMatrixf_1__pO(this: Integer; p_m: Integer): Integer;
+function NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer(this: Integer; p_m: Integer): Integer;
 var
   l_m: Integer;
 begin
@@ -996,7 +996,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glMultMatrixx_2__pAI(this: Integer; p_m: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glMultMatrixx_2__pAI__xintA_int(this: Integer; p_m: Integer; p_offset: Integer): Integer;
 var
   l_m: Integer;
   l_offset: Integer;
@@ -1006,7 +1006,7 @@ begin
   l_offset := p_offset;
   Result := 0;
 end;
-function NullGL10__m_glMultMatrixx_1__pO(this: Integer; p_m: Integer): Integer;
+function NullGL10__m_glMultMatrixx_1__pO__xIntBuffer(this: Integer; p_m: Integer): Integer;
 var
   l_m: Integer;
 begin
@@ -1072,7 +1072,7 @@ begin
   l_nz := p_nz;
   Result := 0;
 end;
-function NullGL10__m_glNormalPointer_3__pIIO(this: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
+function NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer(this: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
 var
   l_type: Integer;
   l_stride: Integer;
@@ -1183,7 +1183,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glReadPixels_7__pIIIIIIO(this: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer; p_format: Integer; p_type: Integer; p_pixels: Integer): Integer;
+function NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer(this: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer; p_format: Integer; p_type: Integer; p_pixels: Integer): Integer;
 var
   l_x: Integer;
   l_y: Integer;
@@ -1340,7 +1340,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glTexCoordPointer_4__pIIIO(this: Integer; p_size: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
+function NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer(this: Integer; p_size: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
 var
   l_size: Integer;
   l_type: Integer;
@@ -1368,7 +1368,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glTexEnvfv_4__pIIAI(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -1383,7 +1383,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullGL10__m_glTexEnvfv_3__pIIO(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
+function NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -1408,7 +1408,7 @@ begin
   l_param := p_param;
   Result := 0;
 end;
-function NullGL10__m_glTexEnvxv_4__pIIAI(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
+function NullGL10__m_glTexEnvxv_4__pIIAI__xint_int_intA_int(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer; p_offset: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -1422,7 +1422,7 @@ begin
   l_offset := p_offset;
   Result := 0;
 end;
-function NullGL10__m_glTexEnvxv_3__pIIO(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
+function NullGL10__m_glTexEnvxv_3__pIIO__xint_int_IntBuffer(this: Integer; p_target: Integer; p_pname: Integer; p_params: Integer): Integer;
 var
   l_target: Integer;
   l_pname: Integer;
@@ -1434,7 +1434,7 @@ begin
   l_params := p_params;
   Result := 0;
 end;
-function NullGL10__m_glTexImage2D_9__pIIIIIIIIO(this: Integer; p_target: Integer; p_level: Integer; p_internalformat: Integer; p_width: Integer; p_height: Integer; p_border: Integer; p_format: Integer; p_type: Integer; p_pixels: Integer): Integer;
+function NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this: Integer; p_target: Integer; p_level: Integer; p_internalformat: Integer; p_width: Integer; p_height: Integer; p_border: Integer; p_format: Integer; p_type: Integer; p_pixels: Integer): Integer;
 var
   l_target: Integer;
   l_level: Integer;
@@ -1484,7 +1484,7 @@ begin
   l_param := p_param;
   Result := 0;
 end;
-function NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO(this: Integer; p_target: Integer; p_level: Integer; p_xoffset: Integer; p_yoffset: Integer; p_width: Integer; p_height: Integer; p_format: Integer; p_type: Integer; p_pixels: Integer): Integer;
+function NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this: Integer; p_target: Integer; p_level: Integer; p_xoffset: Integer; p_yoffset: Integer; p_width: Integer; p_height: Integer; p_format: Integer; p_type: Integer; p_pixels: Integer): Integer;
 var
   l_target: Integer;
   l_level: Integer;
@@ -1534,7 +1534,7 @@ begin
   l_z := p_z;
   Result := 0;
 end;
-function NullGL10__m_glVertexPointer_4__pIIIO(this: Integer; p_size: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
+function NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer(this: Integer; p_size: Integer; p_type: Integer; p_stride: Integer; p_pointer: Integer): Integer;
 var
   l_size: Integer;
   l_type: Integer;

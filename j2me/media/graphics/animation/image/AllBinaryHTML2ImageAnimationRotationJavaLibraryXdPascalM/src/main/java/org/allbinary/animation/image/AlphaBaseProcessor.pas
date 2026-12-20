@@ -66,7 +66,7 @@ begin
   Result := AlphaBaseProcessor__sget_instance();
   Exit;
 end;
-function AlphaBaseProcessor__m_setAlpha_4__pOOOI(this: Integer; p_imageModifierUtil: Integer; p_originalImage: Integer; p_imageToShow: Integer; p_alpha: Integer): Integer;
+function AlphaBaseProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int(this: Integer; p_imageModifierUtil: Integer; p_originalImage: Integer; p_imageToShow: Integer; p_alpha: Integer): Integer;
 var
   l_imageModifierUtil: Integer;
   l_originalImage: Integer;

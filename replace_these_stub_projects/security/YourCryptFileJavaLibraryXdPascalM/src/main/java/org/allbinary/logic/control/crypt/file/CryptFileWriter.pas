@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function CryptFileWriter__m_write_2__pOO(this: Integer; p_fileAbPath: Integer; p_document: Integer): Integer;
+function CryptFileWriter__m_write_2__pOO__xAbPath_Document(this: Integer; p_fileAbPath: Integer; p_document: Integer): Integer;
 var
   l_fileAbPath: Integer;
   l_document: Integer;

@@ -75,7 +75,7 @@ begin
   end;
   Result := this;
 end;
-function BasketRequestHelperFactory__m_getInstance_2__pOO(this: Integer; p_hashMap: Integer; p_pageContext: Integer): Integer;
+function BasketRequestHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(this: Integer; p_hashMap: Integer; p_pageContext: Integer): Integer;
 var
   l_hashMap: Integer;
   l_pageContext: Integer;
@@ -83,7 +83,7 @@ begin
   Result := 0;
   l_hashMap := p_hashMap;
   l_pageContext := p_pageContext;
-  Result := HelperFactory__s_getInstance_4__hSSOO(BasketRequestHelperFactory__uget_FACTORYNAME(this), BasketRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+  Result := HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(BasketRequestHelperFactory__uget_FACTORYNAME(this), BasketRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
   Exit;
 end;
 // jstr jls_1b632831d74b8930 "BasketRequestHelperFactory"

@@ -116,6 +116,7 @@ end;
 function ShippingAddressHelper__m_drop_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N75015: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -135,7 +136,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N75015 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75015;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -165,6 +171,7 @@ end;
 function ShippingAddressHelper__m_create_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N75451: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -184,7 +191,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N75451 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75451;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -215,6 +227,7 @@ function ShippingAddressHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N75949: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -222,7 +235,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_6f3446d8579a0665);
-    l_result := jm_restoreTable_2__hOO(AbSqlTableUtil__s_getInstance_0(), ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), ShippingAddressHelper__uget_portion(this));
+    l_result := jm_restoreTable_2__hOO__xShippingAddressesEntity_Portion(AbSqlTableUtil__s_getInstance_0(), ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), ShippingAddressHelper__uget_portion(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -235,7 +248,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N75949 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75949;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -266,6 +284,7 @@ function ShippingAddressHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N76439: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -273,7 +292,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_af662664efcc2c53);
-    l_result := jm_backupTable_1__hO(AbSqlTableUtil__s_getInstance_0(), ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    l_result := jm_backupTable_1__hO__xShippingAddressesEntity(AbSqlTableUtil__s_getInstance_0(), ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
     if (jexc <> 0) then
     begin
       Break;
@@ -286,7 +305,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N76439 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76439;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -316,6 +340,7 @@ end;
 function ShippingAddressHelper__m_insert_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N76894: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -336,7 +361,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N76894 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76894;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -366,6 +396,7 @@ end;
 function ShippingAddressHelper__m_update_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N77345: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -386,7 +417,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N77345 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77345;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -416,6 +452,8 @@ end;
 function ShippingAddressHelper__m_setToBillingAddress_0(this: Integer): Integer;
 var
   l_streetAddress: Integer;
+  jreturn_N77699: Integer;
+  jreturn_N77786: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -429,7 +467,7 @@ begin
     end;
     if (l_streetAddress <> 0) then
     begin
-      jm_add_1__hO(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), l_streetAddress);
+      jm_add_1__hO__xStreetAddress(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), l_streetAddress);
       if (jexc <> 0) then
       begin
         Break;
@@ -437,10 +475,20 @@ begin
     end
     else
     begin
-      Result := jr_str(jls_8418bed2079a78bd);
+      jreturn_N77699 := jr_str(jls_8418bed2079a78bd);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N77699;
       Exit;
     end;
-    Result := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    jreturn_N77786 := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77786;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -470,6 +518,7 @@ end;
 function ShippingAddressHelper__m_delete_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N78280: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -477,7 +526,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_d171803a6d9088ff);
-    jm_remove_1__hO(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), Integer__new_1(jm_getId_0(ShippingAddressHelper__uget_streetAddress(this))));
+    jm_remove_1__hO__xInteger(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), Integer__new_1(jm_getId_0(ShippingAddressHelper__uget_streetAddress(this))));
     if (jexc <> 0) then
     begin
       Break;
@@ -490,7 +539,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N78280 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78280;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -520,6 +574,7 @@ end;
 function ShippingAddressHelper__m_set_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N78743: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -540,7 +595,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N78743 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78743;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

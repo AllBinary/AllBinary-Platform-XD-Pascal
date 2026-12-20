@@ -64,7 +64,7 @@ begin
   Result := ImageAnalysisResults__uget_imageColorRangeResults(this);
   Exit;
 end;
-function ImageAnalysisResults__m_setImageColorRangeResults_1__pO(this: Integer; p_imageColorRangeResults: Integer): Integer;
+function ImageAnalysisResults__m_setImageColorRangeResults_1__pO__xImageColorRangeResults(this: Integer; p_imageColorRangeResults: Integer): Integer;
 var
   l_imageColorRangeResults: Integer;
 begin
@@ -94,7 +94,7 @@ begin
   Result := ImageAnalysisResults__uget_imageColorResults(this);
   Exit;
 end;
-function ImageAnalysisResults__m_setImageColorResults_1__pO(this: Integer; p_imageColorResults: Integer): Integer;
+function ImageAnalysisResults__m_setImageColorResults_1__pO__xImageColorResults(this: Integer; p_imageColorResults: Integer): Integer;
 var
   l_imageColorResults: Integer;
 begin

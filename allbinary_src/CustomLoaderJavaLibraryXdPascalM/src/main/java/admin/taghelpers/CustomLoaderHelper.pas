@@ -92,12 +92,18 @@ begin
 end;
 function CustomLoaderHelper__m_getWebappPath_0(this: Integer): Integer;
 var
+  jreturn_N69144: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := URLGLOBALS__s_getWebappPath_0();
+    jreturn_N69144 := URLGLOBALS__s_getWebappPath_0();
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69144;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -134,7 +140,7 @@ begin
     begin
       Break;
     end;
-    URLGLOBALS__s_init_1__hO(l_urlGlobals);
+    URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals);
     if (jexc <> 0) then
     begin
       Break;

@@ -99,7 +99,7 @@ begin
   Result := Driver__uget_turnSpeed(this);
   Exit;
 end;
-function Driver__m_setTurnSpeed_1__pO(this: Integer; p_turnSpeed: Integer): Integer;
+function Driver__m_setTurnSpeed_1__pO__xInteger(this: Integer; p_turnSpeed: Integer): Integer;
 var
   l_turnSpeed: Integer;
 begin
@@ -114,7 +114,7 @@ begin
   Result := Driver__uget_trackPathSelectionSkill(this);
   Exit;
 end;
-function Driver__m_setTrackPathSelectionSkill_1__pO(this: Integer; p_trackPathSelectionSkill: Integer): Integer;
+function Driver__m_setTrackPathSelectionSkill_1__pO__xInteger(this: Integer; p_trackPathSelectionSkill: Integer): Integer;
 var
   l_trackPathSelectionSkill: Integer;
 begin
@@ -129,7 +129,7 @@ begin
   Result := Driver__uget_aggression(this);
   Exit;
 end;
-function Driver__m_setAggression_1__pO(this: Integer; p_aggression: Integer): Integer;
+function Driver__m_setAggression_1__pO__xAggression(this: Integer; p_aggression: Integer): Integer;
 var
   l_aggression: Integer;
 begin

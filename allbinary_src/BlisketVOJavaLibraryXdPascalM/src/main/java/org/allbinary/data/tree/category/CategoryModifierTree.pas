@@ -76,7 +76,7 @@ begin
   end;
   Result := this;
 end;
-function CategoryModifierTree__m_insert_2__pOO(this: Integer; p_parentCategoryInterface: Integer; p_newChildCategoryInterface: Integer): Integer;
+function CategoryModifierTree__m_insert_2__pOO__xCategoryInterface_CategoryInterface(this: Integer; p_parentCategoryInterface: Integer; p_newChildCategoryInterface: Integer): Integer;
 var
   l_parentCategoryInterface: Integer;
   l_newChildCategoryInterface: Integer;
@@ -98,7 +98,7 @@ begin
     end;
     if (jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface)) <> 0) then
     begin
-      jm_addChild_1__hO(l_parentCategoryInterface, l_newChildCategoryInterface);
+      jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_newChildCategoryInterface);
       if (jexc <> 0) then
       begin
         Break;
@@ -108,7 +108,7 @@ begin
       begin
         Break;
       end;
-      jm_create_1__hO(CategoryModifierTree__uget_directory(this), l_directoryToBeCreatedAbPath);
+      jm_create_1__hO__xAbPath(CategoryModifierTree__uget_directory(this), l_directoryToBeCreatedAbPath);
       if (jexc <> 0) then
       begin
         Break;
@@ -121,12 +121,12 @@ begin
           Break;
         end;
       end;
-      jm_save_1__hO(this, l_parentCategoryInterface);
+      jm_save_1__hO__xCategoryInterface(this, l_parentCategoryInterface);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_save_1__hO(this, l_newChildCategoryInterface);
+      jm_save_1__hO__xCategoryInterface(this, l_newChildCategoryInterface);
       if (jexc <> 0) then
       begin
         Break;
@@ -163,7 +163,7 @@ begin
   end;
   Result := 0;
 end;
-function CategoryModifierTree__m_delete_2__pOO(this: Integer; p_parentCategoryInterface: Integer; p_existingChildCategoryInterface: Integer): Integer;
+function CategoryModifierTree__m_delete_2__pOO__xCategoryInterface_CategoryInterface(this: Integer; p_parentCategoryInterface: Integer; p_existingChildCategoryInterface: Integer): Integer;
 var
   l_parentCategoryInterface: Integer;
   l_existingChildCategoryInterface: Integer;
@@ -177,7 +177,7 @@ begin
   begin
     if (jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface)) <> 0) then
     begin
-      jm_addChild_1__hO(l_parentCategoryInterface, l_existingChildCategoryInterface);
+      jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_existingChildCategoryInterface);
       if (jexc <> 0) then
       begin
         Break;
@@ -187,22 +187,22 @@ begin
       begin
         Break;
       end;
-      jm_delete_1__hO(this, l_existingChildCategoryInterface);
+      jm_delete_1__hO__xCategoryInterface(this, l_existingChildCategoryInterface);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_removeChild_1__hO(l_parentCategoryInterface, l_existingChildCategoryInterface);
+      jm_removeChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_existingChildCategoryInterface);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_save_1__hO(this, l_parentCategoryInterface);
+      jm_save_1__hO__xCategoryInterface(this, l_parentCategoryInterface);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_remove_1__hO(CategoryModifierTree__uget_directory(this), l_directoryToBeDeletedAbPath);
+      jm_remove_1__hO__xAbPath(CategoryModifierTree__uget_directory(this), l_directoryToBeDeletedAbPath);
       if (jexc <> 0) then
       begin
         Break;

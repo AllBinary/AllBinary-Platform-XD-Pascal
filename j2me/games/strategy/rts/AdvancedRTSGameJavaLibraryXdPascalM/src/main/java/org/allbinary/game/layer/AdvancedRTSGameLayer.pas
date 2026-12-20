@@ -138,7 +138,7 @@ begin
   end;
   Result := this;
 end;
-function AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO(this: Integer; p_geographicMapInterface: Integer): Integer;
+function AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(this: Integer; p_geographicMapInterface: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
 begin
@@ -158,7 +158,7 @@ begin
   end;
   Result := 0;
 end;
-function AdvancedRTSGameLayer__m_initVisibility_1__pO(this: Integer; p_rtsPlayerLayerInterface: Integer): Integer;
+function AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface(this: Integer; p_rtsPlayerLayerInterface: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
   l_advancedRTSPlayerLayerInterface: Integer;
@@ -186,7 +186,7 @@ begin
   end;
   Result := 0;
 end;
-function AdvancedRTSGameLayer__m_construct_1__pO(this: Integer; p_rtsPlayerLayerInterface: Integer): Integer;
+function AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this: Integer; p_rtsPlayerLayerInterface: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
 begin
@@ -204,7 +204,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addListenerInterface_1__hU(BuildingEventHandler__s_getInstance_0(), jm_getWaypoint_0(jm_getWaypointBehavior_0(this)));
+  jm_addListenerInterface_1__hU__xWaypointBase(BuildingEventHandler__s_getInstance_0(), jm_getWaypoint_0(jm_getWaypointBehavior_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -226,7 +226,7 @@ begin
   end;
   if (jm_isDestroyed_0(this) <> 0) then
   begin
-    jm_removeListener_1__hU(BuildingEventHandler__s_getInstance_0(), jm_getWaypoint_0(jm_getWaypointBehavior_0(this)));
+    jm_removeListener_1__hU__xWaypointBase(BuildingEventHandler__s_getInstance_0(), jm_getWaypoint_0(jm_getWaypointBehavior_0(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -244,7 +244,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_destroyAndClear_1__hU(RTSLayerUtil__s_getInstance_0(), jm_getOwnedWaypointList_0(jm_getWaypointBehavior_0(this)));
+    jm_destroyAndClear_1__hU__xBasicArrayList(RTSLayerUtil__s_getInstance_0(), jm_getOwnedWaypointList_0(jm_getWaypointBehavior_0(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -259,7 +259,7 @@ begin
   Result := AdvancedRTSGameLayer__uget_parentLayer(this);
   Exit;
 end;
-function AdvancedRTSGameLayer__m_setParentLayer_1__pO(this: Integer; p_parentLayer: Integer): Integer;
+function AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface(this: Integer; p_parentLayer: Integer): Integer;
 var
   l_parentLayer: Integer;
 begin
@@ -274,7 +274,7 @@ begin
   Result := AdvancedRTSGameLayer__uget_waypointBehaviorBase(this);
   Exit;
 end;
-function AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO(this: Integer; p_unitWaypointHelper: Integer): Integer;
+function AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase(this: Integer; p_unitWaypointHelper: Integer): Integer;
 var
   l_unitWaypointHelper: Integer;
 begin
@@ -329,7 +329,7 @@ begin
   Result := 0;
   Exit;
 end;
-function AdvancedRTSGameLayer__m_buildingChase_2__pOO(this: Integer; p_allbinaryLayer: Integer; p_cellPosition: Integer): Integer;
+function AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this: Integer; p_allbinaryLayer: Integer; p_cellPosition: Integer): Integer;
 var
   l_allbinaryLayer: Integer;
   l_cellPosition: Integer;
@@ -388,7 +388,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT()));
+      jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT()));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -408,7 +408,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT()));
+      jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT()));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -437,7 +437,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT()));
+      jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT()));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -457,7 +457,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT()));
+      jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT()));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -486,7 +486,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT()));
+      jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT()));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -506,7 +506,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT()));
+      jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT()));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -535,7 +535,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT()));
+      jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT()));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -555,7 +555,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT()));
+      jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT()));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -657,7 +657,7 @@ begin
   end;
   Result := 0;
 end;
-function AdvancedRTSGameLayer__m_onDestroyed_1__pO(this: Integer; p_destroyedEvent: Integer): Integer;
+function AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent(this: Integer; p_destroyedEvent: Integer): Integer;
 var
   l_destroyedEvent: Integer;
   l_layerInterface: Integer;

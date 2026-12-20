@@ -96,7 +96,7 @@ begin
           l_i := 0;
           while True do
           begin
-            l_i := jm_read_3__hAII(l_jis, l_cache, l_offset, (jr_alen(l_cache) - l_offset));
+            l_i := jm_read_3__hAII__xbyteA_int_int(l_jis, l_cache, l_offset, (jr_alen(l_cache) - l_offset));
             if not ((l_i) <> ($FFFFFFFF)) then Break;
             l_offset := (l_offset + l_i);
             if (l_offset >= jr_alen(l_cache)) then

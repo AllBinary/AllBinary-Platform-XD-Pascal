@@ -142,25 +142,25 @@ begin
     Result := 0;
     Exit;
   end;
-  Order__m_setUserComments_1__hO(this, jm_getUserComments_0(l_orderHistory));
+  Order__m_setUserComments_1__hO__xString(this, jm_getUserComments_0(l_orderHistory));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Order__m_setUserCancelComments_1__hO(this, jm_getUserCancelComments_0(l_orderHistory));
+  Order__m_setUserCancelComments_1__hO__xString(this, jm_getUserCancelComments_0(l_orderHistory));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Order__m_setStoreComments_1__hO(this, jm_getStoreComments_0(l_orderHistory));
+  Order__m_setStoreComments_1__hO__xString(this, jm_getStoreComments_0(l_orderHistory));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Order__m_setStoreCancelComments_1__hO(this, jm_getStoreCancelComments_0(l_orderHistory));
+  Order__m_setStoreCancelComments_1__hO__xString(this, jm_getStoreCancelComments_0(l_orderHistory));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -252,49 +252,49 @@ begin
     Result := 0;
     Exit;
   end;
-  OrderHistory__uset_subTotal(this, Money__new_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_SUBTOTAL())));
+  OrderHistory__uset_subTotal(this, Money__new_b_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_SUBTOTAL())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  OrderHistory__uset_total(this, Money__new_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_TOTAL())));
+  OrderHistory__uset_total(this, Money__new_b_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_TOTAL())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  OrderHistory__uset_shippingCost(this, Money__new_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_SHIPPINGCOST())));
+  OrderHistory__uset_shippingCost(this, Money__new_b_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_SHIPPINGCOST())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  OrderHistory__uset_taxes(this, Money__new_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_TAX())));
+  OrderHistory__uset_taxes(this, Money__new_b_1(jm_get_1__hS(l_orderHistoryHashMap, OrderHistoryData__sget_TAX())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Order__m_setUserComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCOMMENT()));
+  Order__m_setUserComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCOMMENT()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Order__m_setUserCancelComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCANCELCOMMENT()));
+  Order__m_setUserCancelComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCANCELCOMMENT()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Order__m_setStoreComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECOMMENT()));
+  Order__m_setStoreComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECOMMENT()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Order__m_setStoreCancelComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECANCELCOMMENT()));
+  Order__m_setStoreCancelComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECANCELCOMMENT()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -326,7 +326,7 @@ begin
   OrderHistory__uset_userName(this, l_value);
   Result := 0;
 end;
-function OrderHistory__m_setDefaultShippingAddress_1__pO(this: Integer; p_shippingAddress: Integer): Integer;
+function OrderHistory__m_setDefaultShippingAddress_1__pO__xStreetAddress(this: Integer; p_shippingAddress: Integer): Integer;
 var
   l_shippingAddress: Integer;
 begin
@@ -335,7 +335,7 @@ begin
   OrderHistory__uset_shippingAddress(this, l_shippingAddress);
   Result := 0;
 end;
-function OrderHistory__m_setBillingAddress_1__pO(this: Integer; p_billingAddress: Integer): Integer;
+function OrderHistory__m_setBillingAddress_1__pO__xStreetAddress(this: Integer; p_billingAddress: Integer): Integer;
 var
   l_billingAddress: Integer;
 begin
@@ -344,7 +344,7 @@ begin
   OrderHistory__uset_billingAddress(this, l_billingAddress);
   Result := 0;
 end;
-function OrderHistory__m_setPaymentInfo_1__pO(this: Integer; p_payment: Integer): Integer;
+function OrderHistory__m_setPaymentInfo_1__pO__xPayment(this: Integer; p_payment: Integer): Integer;
 var
   l_payment: Integer;
 begin
@@ -398,7 +398,7 @@ begin
   OrderHistory__uset_status(this, l_value);
   Result := 0;
 end;
-function OrderHistory__m_setSubTotal_1__pO(this: Integer; p_value: Integer): Integer;
+function OrderHistory__m_setSubTotal_1__pO__xMoney(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin
@@ -407,7 +407,7 @@ begin
   OrderHistory__uset_subTotal(this, l_value);
   Result := 0;
 end;
-function OrderHistory__m_setShippingCost_1__pO(this: Integer; p_value: Integer): Integer;
+function OrderHistory__m_setShippingCost_1__pO__xMoney(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin
@@ -416,7 +416,7 @@ begin
   OrderHistory__uset_shippingCost(this, l_value);
   Result := 0;
 end;
-function OrderHistory__m_setTaxes_1__pO(this: Integer; p_value: Integer): Integer;
+function OrderHistory__m_setTaxes_1__pO__xMoney(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin
@@ -425,7 +425,7 @@ begin
   OrderHistory__uset_taxes(this, l_value);
   Result := 0;
 end;
-function OrderHistory__m_setTotal_1__pO(this: Integer; p_value: Integer): Integer;
+function OrderHistory__m_setTotal_1__pO__xMoney(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin
@@ -610,7 +610,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function OrderHistory__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function OrderHistory__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_hashMap: Integer;
@@ -621,7 +621,7 @@ var
   l_billingAddressNode: Integer;
   l_shippingAddressNode: Integer;
   l_i: Integer;
-  jfirst_N77759: Boolean;
+  jfirst_N80274: Boolean;
   l_name: Integer;
   l_value: Integer;
 begin
@@ -652,7 +652,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, Order__m_toXmlNode_1__hO(this, l_document));
+  jm_appendChild_1__hU(l_node, Order__m_toXmlNode_1__hO__xDocument(this, l_document));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -664,7 +664,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_billingAddressNode, jm_toXmlNode_1__hO(OrderHistory__uget_billingAddress(this), l_document));
+  jm_appendChild_1__hU__xNode(l_billingAddressNode, jm_toXmlNode_1__hO__xDocument(OrderHistory__uget_billingAddress(this), l_document));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -676,39 +676,39 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO(OrderHistory__uget_shippingAddress(this), l_document));
+  jm_appendChild_1__hU__xNode(l_shippingAddressNode, jm_toXmlNode_1__hO__xDocument(OrderHistory__uget_shippingAddress(this), l_document));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_node, l_billingAddressNode);
+  jm_appendChild_1__hO__xNode(l_node, l_billingAddressNode);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_node, l_shippingAddressNode);
+  jm_appendChild_1__hO__xNode(l_node, l_shippingAddressNode);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(OrderHistory__uget_payment(this), l_document));
+  jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(OrderHistory__uget_payment(this), l_document));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
   l_i := 0;
-  jfirst_N77759 := True;
+  jfirst_N80274 := True;
   while True do
   begin
-    if (not jfirst_N77759) then
+    if (not jfirst_N80274) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N77759 := False;
+    jfirst_N80274 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -728,7 +728,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
     if (jexc <> 0) then
     begin
       Break;

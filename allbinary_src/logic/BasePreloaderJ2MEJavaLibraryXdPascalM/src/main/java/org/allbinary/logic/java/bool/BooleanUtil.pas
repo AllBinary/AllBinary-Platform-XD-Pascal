@@ -161,7 +161,7 @@ var
   l_stringMaker: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68009: Boolean;
+  jfirst_N67537: Boolean;
 begin
   Result := 0;
   l_booleanArray := p_booleanArray;
@@ -173,14 +173,14 @@ begin
   end;
   l_size := jr_alen(l_booleanArray);
   l_index := 0;
-  jfirst_N68009 := True;
+  jfirst_N67537 := True;
   while True do
   begin
-    if (not jfirst_N68009) then
+    if (not jfirst_N67537) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68009 := False;
+    jfirst_N67537 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

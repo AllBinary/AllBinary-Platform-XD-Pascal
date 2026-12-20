@@ -32,13 +32,13 @@ begin
     Exit;
   end;
   MotionRectangle__initFields(this);
-  jm_setRectangle_1__hO(this, l_rectangle);
+  jm_setRectangle_1__hO__xRectangle(this, l_rectangle);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setPixelDeltaVector_1__hO(this, BasicArrayListD__new_0());
+  jm_setPixelDeltaVector_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -67,7 +67,7 @@ begin
   Result := MotionRectangle__uget_rectangle(this);
   Exit;
 end;
-function MotionRectangle__m_setRectangle_1__pO(this: Integer; p_rectangle: Integer): Integer;
+function MotionRectangle__m_setRectangle_1__pO__xRectangle(this: Integer; p_rectangle: Integer): Integer;
 var
   l_rectangle: Integer;
 begin
@@ -82,7 +82,7 @@ begin
   Result := MotionRectangle__uget_pixelDeltaVector(this);
   Exit;
 end;
-function MotionRectangle__m_setPixelDeltaVector_1__pO(this: Integer; p_pixelDeltaVector: Integer): Integer;
+function MotionRectangle__m_setPixelDeltaVector_1__pO__xBasicArrayList(this: Integer; p_pixelDeltaVector: Integer): Integer;
 var
   l_pixelDeltaVector: Integer;
 begin
@@ -102,7 +102,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setPixelDeltaVector_1__hO(l_motionRectangle, jm_clone_0(jm_getPixelDeltaVector_0(this)));
+  jm_setPixelDeltaVector_1__hO__xBasicArrayList(l_motionRectangle, jm_clone_0(jm_getPixelDeltaVector_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

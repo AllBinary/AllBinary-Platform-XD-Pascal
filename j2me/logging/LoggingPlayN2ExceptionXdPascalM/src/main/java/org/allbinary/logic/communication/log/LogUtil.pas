@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function LogUtil__m_putL_1__pO(this: Integer; p_log: Integer): Integer;
+function LogUtil__m_putL_1__pO__xLog(this: Integer; p_log: Integer): Integer;
 var
   l_log: Integer;
   l_specialMessage: Integer;
@@ -119,7 +119,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception);
+  jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -127,7 +127,7 @@ begin
   end;
   Result := 0;
 end;
-function LogUtil__m_putF_3__pSOS(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer): Integer;
+function LogUtil__m_putF_3__pSOS__xString_Any_String(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer): Integer;
 var
   l_specialMessage: Integer;
   l_anyType: Integer;
@@ -140,7 +140,7 @@ begin
   l_specialMessage := p_specialMessage;
   l_anyType := p_anyType;
   l_functionName := p_functionName;
-  l_className := PreLogUtil__s_getClassName_1__hO(l_anyType);
+  l_className := PreLogUtil__s_getClassName_1__hO__xAny(l_anyType);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -207,7 +207,7 @@ begin
   end;
   Result := 0;
 end;
-function LogUtil__m_put_4__pSOSO(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer; p_exception: Integer): Integer;
+function LogUtil__m_put_4__pSOSO__xString_Any_String_Any(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer; p_exception: Integer): Integer;
 var
   l_specialMessage: Integer;
   l_anyType: Integer;
@@ -222,7 +222,7 @@ begin
   l_anyType := p_anyType;
   l_functionName := p_functionName;
   l_exception := p_exception;
-  l_className := PreLogUtil__s_getClassName_1__hO(l_anyType);
+  l_className := PreLogUtil__s_getClassName_1__hO__xAny(l_anyType);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -237,7 +237,7 @@ begin
       Exit;
     end;
   end;
-  l_message := jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
+  l_message := jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -251,7 +251,7 @@ begin
   end;
   if (l_exception <> 0) then
   begin
-    jm_error_2__hSO(jm_log_0(l_playN), jr_concat(LogUtil__uget_LOG_SUCCESS(this), l_message), l_exception);
+    jm_error_2__hSO__xString_Throwable(jm_log_0(l_playN), jr_concat(LogUtil__uget_LOG_SUCCESS(this), l_message), l_exception);
     if (jexc <> 0) then
     begin
       Result := 0;

@@ -95,7 +95,7 @@ var
   l_aChar: Integer;
   l_offsetXArray: Integer;
   l_index: Integer;
-  jfirst_N69135: Boolean;
+  jfirst_N69189: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -148,14 +148,14 @@ begin
     Exit;
   end;
   l_index := (l_size - 1);
-  jfirst_N69135 := True;
+  jfirst_N69189 := True;
   while True do
   begin
-    if (not jfirst_N69135) then
+    if (not jfirst_N69189) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N69135 := False;
+    jfirst_N69189 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -192,7 +192,7 @@ var
   l_size: Integer;
   l_aChar: Integer;
   l_index: Integer;
-  jfirst_N69527: Boolean;
+  jfirst_N69581: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -208,14 +208,14 @@ begin
   end;
   l_aChar := 0;
   l_index := (l_size - 1);
-  jfirst_N69527 := True;
+  jfirst_N69581 := True;
   while True do
   begin
-    if (not jfirst_N69527) then
+    if (not jfirst_N69581) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N69527 := False;
+    jfirst_N69581 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -298,7 +298,7 @@ var
   l_y: Integer;
   l_extraLines: Integer;
   l_index: Integer;
-  jfirst_N70471: Boolean;
+  jfirst_N70525: Boolean;
   l_string: Integer;
   l_width: Integer;
   l_minTotalLines: Integer;
@@ -324,14 +324,14 @@ begin
   l_y := p_y;
   l_extraLines := 0;
   l_index := 0;
-  jfirst_N70471 := True;
+  jfirst_N70525 := True;
   while True do
   begin
-    if (not jfirst_N70471) then
+    if (not jfirst_N70525) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70471 := False;
+    jfirst_N70525 := False;
     if (not (l_index < jr_alen(l_stringArray))) then
     begin
       Break;

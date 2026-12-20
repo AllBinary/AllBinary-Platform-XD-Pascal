@@ -81,7 +81,7 @@ var
 begin
   Result := 0;
   l_hashMap := p_hashMap;
-  CssStyleValidation__init_1(this, l_hashMap);
+  CssStyleValidation__init_b_1(this, l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -123,7 +123,7 @@ begin
   Result := 0;
   Exit;
 end;
-function EditCssStyleValidation__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function EditCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -132,14 +132,14 @@ begin
   Result := 0;
   Exit;
 end;
-function EditCssStyleValidation__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function EditCssStyleValidation__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
   l_styleNode: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N68596: Boolean;
+  jfirst_N70371: Boolean;
   l_styleDomNodeInterface: Integer;
 begin
   Result := 0;
@@ -156,13 +156,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_node, l_styleNode);
+  jm_appendChild_1__hO__xNode(l_node, l_styleNode);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO(ColorsView__new_0(), l_document));
+  jm_appendChild_1__hU__xNode(l_styleNode, jm_toXmlNode_1__hO__xDocument(ColorsView__new_0(), l_document));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -175,14 +175,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N68596 := True;
+  jfirst_N70371 := True;
   while True do
   begin
-    if (not jfirst_N68596) then
+    if (not jfirst_N70371) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N68596 := False;
+    jfirst_N70371 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -192,7 +192,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO(l_styleDomNodeInterface, l_document));
+    jm_appendChild_1__hU__xNode(l_styleNode, jm_toXmlNode_1__hO__xDocument(l_styleDomNodeInterface, l_document));
     if (jexc <> 0) then
     begin
       Break;

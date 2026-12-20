@@ -178,7 +178,7 @@ begin
   InterfaceUtil__clinit();
   l_clazz := p_clazz;
   l_anyType := p_anyType;
-  l_classes := jm_getInterfaces_0(jr_classNameOf(l_anyType));
+  l_classes := jm_getInterfaces_0(Object__m_getClass_0(l_anyType));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -223,7 +223,7 @@ begin
   InterfaceUtil__clinit();
   l_className := p_className;
   l_anyType := p_anyType;
-  l_classes := jm_getInterfaces_0(jr_classNameOf(l_anyType));
+  l_classes := jm_getInterfaces_0(Object__m_getClass_0(l_anyType));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -275,7 +275,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_classes := jm_getInterfaces_0(jr_classNameOf(l_anyType));
+  l_classes := jm_getInterfaces_0(Object__m_getClass_0(l_anyType));
   if (jexc <> 0) then
   begin
     Result := 0;

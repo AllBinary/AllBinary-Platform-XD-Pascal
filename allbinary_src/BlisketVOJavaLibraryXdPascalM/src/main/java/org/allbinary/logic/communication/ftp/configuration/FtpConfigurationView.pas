@@ -37,7 +37,7 @@ begin
     Exit;
   end;
   FtpConfigurationView__initFields(this);
-  jm_setFtpConfigurationInterface_1__hO(this, FtpConfiguration__new_0());
+  jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface(this, FtpConfiguration__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -49,7 +49,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_server := DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_SERVER(), l_chileNodeList);
+  l_server := DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_SERVER(), l_chileNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -61,7 +61,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_userName := DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_USERNAME(), l_chileNodeList);
+  l_userName := DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_USERNAME(), l_chileNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -73,7 +73,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_password := DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_PASSWORD(), l_chileNodeList);
+  l_password := DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_PASSWORD(), l_chileNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -85,7 +85,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_path := DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_PATH(), l_chileNodeList);
+  l_path := DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_PATH(), l_chileNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -127,7 +127,7 @@ begin
     Exit;
   end;
   FtpConfigurationView__initFields(this);
-  jm_setFtpConfigurationInterface_1__hO(this, l_ftpConfigurationInterface);
+  jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface(this, l_ftpConfigurationInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -150,7 +150,7 @@ begin
   end;
   Result := this;
 end;
-function FtpConfigurationView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function FtpConfigurationView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_ftpConfigurationMapping: Integer;
@@ -171,7 +171,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_node := ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, FtpConfigurationData__sget_NAME(), l_hashMap);
+  l_node := ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, FtpConfigurationData__sget_NAME(), l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -186,7 +186,7 @@ begin
   Result := FtpConfigurationView__uget_ftpConfigurationInterface(this);
   Exit;
 end;
-function FtpConfigurationView__m_setFtpConfigurationInterface_1__pO(this: Integer; p_ftpConfigurationInterface: Integer): Integer;
+function FtpConfigurationView__m_setFtpConfigurationInterface_1__pO__xFtpConfigurationInterface(this: Integer; p_ftpConfigurationInterface: Integer): Integer;
 var
   l_ftpConfigurationInterface: Integer;
 begin

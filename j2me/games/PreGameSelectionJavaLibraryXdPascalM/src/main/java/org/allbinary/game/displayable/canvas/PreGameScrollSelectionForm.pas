@@ -56,7 +56,7 @@ begin
   end;
   Result := this;
 end;
-function PreGameScrollSelectionForm__m_init_1__pO(this: Integer; p_rectangle: Integer): Integer;
+function PreGameScrollSelectionForm__m_init_1__pO__xRectangle(this: Integer; p_rectangle: Integer): Integer;
 var
   l_rectangle: Integer;
 begin

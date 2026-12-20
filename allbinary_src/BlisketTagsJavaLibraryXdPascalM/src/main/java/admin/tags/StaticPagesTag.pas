@@ -35,13 +35,13 @@ begin
     Exit;
   end;
   StaticPagesTag__initFields(this);
-  jm_setTagHelperFactory_1__hO(this, StaticPagesHelperFactory__new_0());
+  jm_setTagHelperFactory_1__hO__xStaticPagesHelperFactory(this, StaticPagesHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTagRequestHelperFactory_1__hO(this, StaticPagesRequestHelperFactory__new_0());
+  jm_setTagRequestHelperFactory_1__hO__xStaticPagesRequestHelperFactory(this, StaticPagesRequestHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -79,6 +79,7 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N70988: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -90,7 +91,7 @@ begin
     begin
       Break;
     end;
-    l_helperClass := jr_classNameOf(l_anyType);
+    l_helperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -105,7 +106,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N70988 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70988;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -149,6 +155,7 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N71525: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -160,7 +167,7 @@ begin
     begin
       Break;
     end;
-    l_helperClass := jr_classNameOf(l_anyType);
+    l_helperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -175,7 +182,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N71525 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71525;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -216,6 +228,8 @@ end;
 function StaticPagesTag__m_doStartTag_0(this: Integer): Integer;
 var
   l_output: Integer;
+  jreturn_N71976: Integer;
+  jreturn_N72378: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -264,12 +278,22 @@ begin
         end
         else
         begin
-          Result := TableTag__m_doStartTag_0(this);
+          jreturn_N71976 := TableTag__m_doStartTag_0(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N71976;
           Exit;
         end;
       end;
     end;
-    Result := StaticPagesTag__uget_SKIP_BODY(this);
+    jreturn_N72378 := StaticPagesTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72378;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

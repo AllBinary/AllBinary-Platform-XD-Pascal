@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function FrictionProperties__m_friction_2__pOI(this: Integer; p_velocityProperties: Integer; p_nominator: Integer): Integer;
+function FrictionProperties__m_friction_2__pOI__xVelocityProperties_int(this: Integer; p_velocityProperties: Integer; p_nominator: Integer): Integer;
 var
   l_velocityProperties: Integer;
   l_nominator: Integer;

@@ -83,7 +83,7 @@ begin
   Result := WaypointBase__uget_sound(this);
   Exit;
 end;
-function WaypointBase__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
 begin
@@ -98,7 +98,7 @@ begin
   Result := WaypointBase__uget_connectedWaypointList(this);
   Exit;
 end;
-function WaypointBase__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -112,7 +112,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointBase__m_getPathFindingInfo_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
 begin
@@ -126,7 +126,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointBase__m_getPathsList_3__pOOO(this: Integer; p_geographicMapCellPosition: Integer; p_pathFindingInfo: Integer; p_multipassState: Integer): Integer;
+function WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState(this: Integer; p_geographicMapCellPosition: Integer; p_pathFindingInfo: Integer; p_multipassState: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
   l_pathFindingInfo: Integer;
@@ -144,7 +144,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointBase__m_getPathsListRunnable_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
 begin
@@ -158,7 +158,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointBase__m_getPathsListFromCacheOnly_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
 begin
@@ -172,7 +172,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointBase__m_visit_1__pO(this: Integer; p_unitLayer: Integer): Integer;
+function WaypointBase__m_visit_1__pO__xPathFindingLayerInterface(this: Integer; p_unitLayer: Integer): Integer;
 var
   l_unitLayer: Integer;
 begin

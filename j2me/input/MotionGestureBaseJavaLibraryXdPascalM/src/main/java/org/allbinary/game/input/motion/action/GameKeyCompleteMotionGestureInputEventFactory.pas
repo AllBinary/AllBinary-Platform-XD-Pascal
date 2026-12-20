@@ -96,7 +96,7 @@ end;
 function GameKeyCompleteMotionGestureInputEventFactory__m_updateAll_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N67547: Boolean;
+  jfirst_N68532: Boolean;
   l_gameKeyCompleteMotionGestureInputEvent: Integer;
 begin
   Result := 0;
@@ -107,14 +107,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this)) - 1);
-  jfirst_N67547 := True;
+  jfirst_N68532 := True;
   while True do
   begin
-    if (not jfirst_N67547) then
+    if (not jfirst_N68532) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67547 := False;
+    jfirst_N68532 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

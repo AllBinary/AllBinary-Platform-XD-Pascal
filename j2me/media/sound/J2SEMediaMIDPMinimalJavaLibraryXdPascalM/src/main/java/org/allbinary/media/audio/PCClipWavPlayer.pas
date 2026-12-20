@@ -337,7 +337,7 @@ var
   l_event: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N85264: Boolean;
+  jfirst_N86614: Boolean;
   l_listener: Integer;
 begin
   Result := 0;
@@ -351,14 +351,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N85264 := True;
+    jfirst_N86614 := True;
     while True do
     begin
-      if (not jfirst_N85264) then
+      if (not jfirst_N86614) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N85264 := False;
+      jfirst_N86614 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

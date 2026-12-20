@@ -35,13 +35,13 @@ begin
     Exit;
   end;
   StoreFrontsTag__initFields(this);
-  jm_setTagHelperFactory_1__hO(this, StoreFrontsHelperFactory__new_0());
+  jm_setTagHelperFactory_1__hO__xStoreFrontsHelperFactory(this, StoreFrontsHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTagRequestHelperFactory_1__hO(this, StoreFrontsRequestHelperFactory__new_0());
+  jm_setTagRequestHelperFactory_1__hO__xStoreFrontsRequestHelperFactory(this, StoreFrontsRequestHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -69,6 +69,7 @@ var
   l_anyType: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N70495: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -80,7 +81,7 @@ begin
     begin
       Break;
     end;
-    l_method := jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str(jls_169c6c7b692c1097), 0);
+    l_method := jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str(jls_169c6c7b692c1097), 0);
     if (jexc <> 0) then
     begin
       Break;
@@ -90,7 +91,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N70495 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70495;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -133,6 +139,7 @@ var
   l_anyType: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N70993: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -144,7 +151,7 @@ begin
     begin
       Break;
     end;
-    l_method := jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str(jls_19ad89bc3e3c9d7e), 0);
+    l_method := jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str(jls_19ad89bc3e3c9d7e), 0);
     if (jexc <> 0) then
     begin
       Break;
@@ -154,7 +161,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N70993 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70993;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -197,6 +209,7 @@ var
   l_anyType: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N71491: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -208,7 +221,7 @@ begin
     begin
       Break;
     end;
-    l_method := jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str(jls_e08dad5125e5e990), 0);
+    l_method := jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str(jls_e08dad5125e5e990), 0);
     if (jexc <> 0) then
     begin
       Break;
@@ -218,7 +231,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N71491 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71491;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -259,6 +277,9 @@ end;
 function StoreFrontsTag__m_doStartTag_0(this: Integer): Integer;
 var
   l_storeFrontData: Integer;
+  jreturn_N72213: Integer;
+  jreturn_N72035: Integer;
+  jreturn_N72317: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -275,7 +296,7 @@ begin
         end;
         if (jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_SELECT(l_storeFrontData)) = 0) then
         begin
-          jm_print_1(jm_getOut_0(StoreFrontsTag__uget_pageContext(this)), jr_strOf(jm_generateSelect_0(this)));
+          jm_print_1__hO(jm_getOut_0(StoreFrontsTag__uget_pageContext(this)), jm_generateSelect_0(this));
           if (jexc <> 0) then
           begin
             Break;
@@ -295,7 +316,12 @@ begin
           end;
           if (jm_intValue_0(jm_getCurrent_0(this)) = jm_intValue_0(jm_getTotal_0(this))) then
           begin
-            Result := TagSupport__sget_EVAL_BODY_INCLUDE();
+            jreturn_N72213 := TagSupport__sget_EVAL_BODY_INCLUDE();
+            if (jexc <> 0) then
+            begin
+              Break;
+            end;
+            Result := jreturn_N72213;
             Exit;
           end;
           jm_install_0(this);
@@ -314,12 +340,22 @@ begin
         end
         else
         begin
-          Result := TableTag__m_doStartTag_0(this);
+          jreturn_N72035 := TableTag__m_doStartTag_0(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N72035;
           Exit;
         end;
       end;
     end;
-    Result := StoreFrontsTag__uget_SKIP_BODY(this);
+    jreturn_N72317 := StoreFrontsTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72317;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

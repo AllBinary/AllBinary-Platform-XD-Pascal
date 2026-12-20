@@ -64,7 +64,7 @@ begin
   end;
   Result := this;
 end;
-function BaseGameInputMotionEventProcessor__m_process_1__pO(this: Integer; p_motionEvent: Integer): Integer;
+function BaseGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent(this: Integer; p_motionEvent: Integer): Integer;
 var
   l_motionEvent: Integer;
 begin

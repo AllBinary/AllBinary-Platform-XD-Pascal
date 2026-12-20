@@ -93,7 +93,7 @@ begin
   Result := BasicEmailInfo__uget_emailServerConfigurationInterface(this);
   Exit;
 end;
-function BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO(this: Integer; p_emailServerConfigurationInterface: Integer): Integer;
+function BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface(this: Integer; p_emailServerConfigurationInterface: Integer): Integer;
 var
   l_emailServerConfigurationInterface: Integer;
 begin
@@ -131,7 +131,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getSubject_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getSubject_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -143,7 +143,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getTextBody_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getTextBody_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;

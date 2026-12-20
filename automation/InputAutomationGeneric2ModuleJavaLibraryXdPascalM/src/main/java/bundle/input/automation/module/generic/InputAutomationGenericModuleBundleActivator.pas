@@ -62,7 +62,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setServiceFactory_1__hO(this, l_inputAutomationGenericModuleServiceFactory);
+  jm_setServiceFactory_1__hO__xInputAutomationGenericModuleServiceFactory(this, l_inputAutomationGenericModuleServiceFactory);
   if (jexc <> 0) then
   begin
     Result := 0;

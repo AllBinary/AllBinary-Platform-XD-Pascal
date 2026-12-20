@@ -46,7 +46,7 @@ var
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70828: Boolean;
+  jfirst_N75998: Boolean;
   l_genericProfileDataWorkerType: Integer;
 begin
   Result := 0;
@@ -67,31 +67,31 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCaptureWorker_1__hU(this, GenericProfileCaptureWorkerFactory__s_getInstance_1__hO(l_genericProfile));
+  jm_setCaptureWorker_1__hU__xCaptureWorkerInterface(this, GenericProfileCaptureWorkerFactory__s_getInstance_1__hO__xGenericProfile(l_genericProfile));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setInputAutomationActionInterface_1__hO(this, l_inputAutomationActionInterface);
+  jm_setInputAutomationActionInterface_1__hO__xInputAutomationActionInterface(this, l_inputAutomationActionInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setImageComparisonWorker_1__hO(this, ImageComparisonWorker__new_1(l_imageComparatorConstraintsInterface));
+  jm_setImageComparisonWorker_1__hO__xImageComparisonWorker(this, ImageComparisonWorker__new_1(l_imageComparatorConstraintsInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setMotionRectanglesWorker_1__hO(this, MotionRectanglesWorker__new_1(l_motionRectangleConstraintsInterface));
+  jm_setMotionRectanglesWorker_1__hO__xMotionRectanglesWorker(this, MotionRectanglesWorker__new_1(l_motionRectangleConstraintsInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setGenericProfile_1__hO(this, l_genericProfile);
+  jm_setGenericProfile_1__hO__xGenericProfile(this, l_genericProfile);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -110,14 +110,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70828 := True;
+  jfirst_N75998 := True;
   while True do
   begin
-    if (not jfirst_N70828) then
+    if (not jfirst_N75998) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70828 := False;
+    jfirst_N75998 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -180,7 +180,7 @@ var
   l_actionNameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72095: Boolean;
+  jfirst_N77265: Boolean;
   l_actionNameString: Integer;
   l_genericProfileAction: Integer;
   l_genericProfileActionScript: Integer;
@@ -219,7 +219,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setFrame_1__hO(this, jr_aget(l_keyArray, (jr_alen(l_keyArray) - 1)));
+    jm_setFrame_1__hO__xLong(this, jr_aget(l_keyArray, (jr_alen(l_keyArray) - 1)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -259,14 +259,14 @@ begin
       end;
       l_size := jr_alen(l_actionNameArray);
       l_index := 0;
-      jfirst_N72095 := True;
+      jfirst_N77265 := True;
       while True do
       begin
-        if (not jfirst_N72095) then
+        if (not jfirst_N77265) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N72095 := False;
+        jfirst_N77265 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
@@ -355,7 +355,7 @@ begin
   Result := GenericInputAutomationWorker__uget_genericProfile(this);
   Exit;
 end;
-function GenericInputAutomationWorker__m_setGenericProfile_1__pO(this: Integer; p_genericProfile: Integer): Integer;
+function GenericInputAutomationWorker__m_setGenericProfile_1__pO__xGenericProfile(this: Integer; p_genericProfile: Integer): Integer;
 var
   l_genericProfile: Integer;
 begin
@@ -370,7 +370,7 @@ begin
   Result := GenericInputAutomationWorker__uget_frame(this);
   Exit;
 end;
-function GenericInputAutomationWorker__m_setFrame_1__pO(this: Integer; p_frame: Integer): Integer;
+function GenericInputAutomationWorker__m_setFrame_1__pO__xLong(this: Integer; p_frame: Integer): Integer;
 var
   l_frame: Integer;
 begin

@@ -66,7 +66,7 @@ begin
   Result := FullScreenUtil__sget_instance();
   Exit;
 end;
-function FullScreenUtil__m_initOnRun_2__pOO(this: Integer; p_fullScreenInterface: Integer; p_commandListener: Integer): Integer;
+function FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener(this: Integer; p_fullScreenInterface: Integer; p_commandListener: Integer): Integer;
 var
   l_fullScreenInterface: Integer;
   l_commandListener: Integer;
@@ -76,7 +76,7 @@ begin
   l_commandListener := p_commandListener;
   Result := 0;
 end;
-function FullScreenUtil__m_init_1__pO(this: Integer; p_fullScreenInterface: Integer): Integer;
+function FullScreenUtil__m_init_1__pO__xCanvas(this: Integer; p_fullScreenInterface: Integer): Integer;
 var
   l_fullScreenInterface: Integer;
 begin
@@ -93,7 +93,7 @@ begin
   Result := 0;
   Exit;
 end;
-function FullScreenUtil__m_isScreenChangeCanvas_1__pO(this: Integer; p_fullScreenInterface: Integer): Integer;
+function FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas(this: Integer; p_fullScreenInterface: Integer): Integer;
 var
   l_fullScreenInterface: Integer;
 begin

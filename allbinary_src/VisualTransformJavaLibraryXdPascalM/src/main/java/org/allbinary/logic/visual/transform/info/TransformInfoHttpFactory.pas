@@ -52,6 +52,8 @@ var
   l_logUtil: Integer;
   l_weblisketSession: Integer;
   l_storeFrontInterface: Integer;
+  jreturn_N72695: Integer;
+  jreturn_N72504: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -81,7 +83,12 @@ begin
       end;
       if (l_storeFrontInterface <> 0) then
       begin
-        Result := TransformInfoHttpStore__new_3(l_storeFrontInterface, l_propertiesHashMap, l_pageContext);
+        jreturn_N72695 := TransformInfoHttpStore__new_b_3(l_storeFrontInterface, l_propertiesHashMap, l_pageContext);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72695;
         Exit;
       end
       else
@@ -95,7 +102,12 @@ begin
     end
     else
     begin
-      Result := TransformInfoHttpContext__new_2(l_propertiesHashMap, l_pageContext);
+      jreturn_N72504 := TransformInfoHttpContext__new_2(l_propertiesHashMap, l_pageContext);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72504;
       Exit;
     end;
     Break;

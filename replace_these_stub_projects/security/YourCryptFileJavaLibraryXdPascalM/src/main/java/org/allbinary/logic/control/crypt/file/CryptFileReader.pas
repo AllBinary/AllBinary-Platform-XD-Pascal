@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function CryptFileReader__m_get_1__pO(this: Integer; p_fileAbPath: Integer): Integer;
+function CryptFileReader__m_get_1__pO__xAbPath(this: Integer; p_fileAbPath: Integer): Integer;
 var
   l_fileAbPath: Integer;
 begin
@@ -59,7 +59,7 @@ begin
   Result := 0;
   Exit;
 end;
-function CryptFileReader__m_getInputStream_1__pO(this: Integer; p_fileAbPath: Integer): Integer;
+function CryptFileReader__m_getInputStream_1__pO__xAbPath(this: Integer; p_fileAbPath: Integer): Integer;
 var
   l_fileAbPath: Integer;
 begin

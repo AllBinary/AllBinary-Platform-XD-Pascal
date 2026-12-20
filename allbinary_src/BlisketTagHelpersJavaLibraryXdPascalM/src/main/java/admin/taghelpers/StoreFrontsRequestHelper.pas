@@ -109,6 +109,7 @@ function StoreFrontsRequestHelper__m_update_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_hashMapData: Integer;
+  jreturn_N74835: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -121,7 +122,7 @@ begin
     begin
       Break;
     end;
-    jm_update_1__hO(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), l_hashMapData);
+    jm_update_1__hO__xHashMap(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), l_hashMapData);
     if (jexc <> 0) then
     begin
       Break;
@@ -134,7 +135,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N74835 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74835;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -331,6 +337,7 @@ function StoreFrontsRequestHelper__m_install_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_success: Integer;
+  jreturn_N76679: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -380,7 +387,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N76679 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76679;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -411,6 +423,7 @@ function StoreFrontsRequestHelper__m_insert_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_values: Integer;
+  jreturn_N77159: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -423,7 +436,7 @@ begin
     begin
       Break;
     end;
-    jm_insert_1__hO(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), l_values);
+    jm_insert_1__hO__xBasicArrayList(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -436,7 +449,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N77159 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77159;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -466,6 +484,7 @@ end;
 function StoreFrontsRequestHelper__m_delete_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N77596: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -486,7 +505,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N77596 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77596;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

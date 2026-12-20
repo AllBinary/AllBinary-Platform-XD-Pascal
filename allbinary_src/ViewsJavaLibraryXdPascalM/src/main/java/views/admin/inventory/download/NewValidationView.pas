@@ -62,12 +62,18 @@ begin
 end;
 function NewValidationView__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N71690: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := 1;
+    jreturn_N71690 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71690;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -85,7 +91,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NewValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function NewValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

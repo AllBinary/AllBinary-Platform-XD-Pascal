@@ -95,7 +95,7 @@ begin
   Result := PathFindingInfo__uget_pathFinder(this);
   Exit;
 end;
-function PathFindingInfo__m_addStartPathFindingNode_1__pO(this: Integer; p_startPathFindingNode: Integer): Integer;
+function PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode(this: Integer; p_startPathFindingNode: Integer): Integer;
 var
   l_startPathFindingNode: Integer;
 begin
@@ -109,7 +109,7 @@ begin
   end;
   Result := 0;
 end;
-function PathFindingInfo__m_addEndPathFindingNode_1__pO(this: Integer; p_endPathFindingNode: Integer): Integer;
+function PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode(this: Integer; p_endPathFindingNode: Integer): Integer;
 var
   l_endPathFindingNode: Integer;
 begin
@@ -123,7 +123,7 @@ begin
   end;
   Result := 0;
 end;
-function PathFindingInfo__m_setPathFinder_1__pO(this: Integer; p_pathFinder: Integer): Integer;
+function PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase(this: Integer; p_pathFinder: Integer): Integer;
 var
   l_pathFinder: Integer;
 begin

@@ -108,6 +108,7 @@ function QuoteRequestHelper__m_insert_0(this: Integer): Integer;
 var
   l_values: Integer;
   l_success: Integer;
+  jreturn_N73066: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -119,7 +120,7 @@ begin
     begin
       Break;
     end;
-    jm_insert_1__hO(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), l_values);
+    jm_insert_1__hO__xBasicArrayList(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -133,7 +134,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N73066 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73066;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -164,6 +170,7 @@ function QuoteRequestHelper__m_update_0(this: Integer): Integer;
 var
   l_values: Integer;
   l_success: Integer;
+  jreturn_N73561: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -175,7 +182,7 @@ begin
     begin
       Break;
     end;
-    jm_update_2__hSO(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), jm_getUserName_0(QuoteRequestHelper__uget_quoteRequest(this)), l_values);
+    jm_update_2__hSO__xString_HashMap(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), jm_getUserName_0(QuoteRequestHelper__uget_quoteRequest(this)), l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -189,7 +196,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N73561 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73561;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function ImageScaleUtil__m_createImage2_7__pOODDDDZ(this: Integer; p_imageCache: Integer; p_originalImage: Integer; p_scaleNominatorX: Integer; p_scaleDenominatorX: Integer; p_scaleNominatorY: Integer; p_scaleDenominatorY: Integer; p_cached: Integer): Integer;
+function ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean(this: Integer; p_imageCache: Integer; p_originalImage: Integer; p_scaleNominatorX: Integer; p_scaleDenominatorX: Integer; p_scaleNominatorY: Integer; p_scaleDenominatorY: Integer; p_cached: Integer): Integer;
 var
   l_imageCache: Integer;
   l_originalImage: Integer;
@@ -85,10 +85,10 @@ begin
   l_scaleNominatorY := p_scaleNominatorY;
   l_scaleDenominatorY := p_scaleDenominatorY;
   l_cached := p_cached;
-  Result := jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
+  Result := jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
   Exit;
 end;
-function ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this: Integer; p_imageCache: Integer; p_originalImage: Integer; p_scaleNominatorX: Integer; p_scaleDenominatorX: Integer; p_scaleNominatorY: Integer; p_scaleDenominatorY: Integer; p_cached: Integer; p_mutable: Integer): Integer;
+function ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this: Integer; p_imageCache: Integer; p_originalImage: Integer; p_scaleNominatorX: Integer; p_scaleDenominatorX: Integer; p_scaleNominatorY: Integer; p_scaleDenominatorY: Integer; p_cached: Integer; p_mutable: Integer): Integer;
 var
   l_imageCache: Integer;
   l_originalImage: Integer;
@@ -112,10 +112,10 @@ begin
   l_mutable := p_mutable;
   l_scaleX := jd((jf(l_scaleNominatorX) / jf(l_scaleDenominatorX)));
   l_scaleY := jd((jf(l_scaleNominatorY) / jf(l_scaleDenominatorY)));
-  Result := jm_createImage_5__hOODDZ(this, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached);
+  Result := jm_createImage_5__hOODDZ__xImageCache_Image_float_float_boolean(this, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached);
   Exit;
 end;
-function ImageScaleUtil__m_createImage_5__pOODDZ(this: Integer; p_imageCache: Integer; p_originalImage: Integer; p_scaleX: Integer; p_scaleY: Integer; p_cached: Integer): Integer;
+function ImageScaleUtil__m_createImage_5__pOODDZ__xImageCache_Image_float_float_boolean(this: Integer; p_imageCache: Integer; p_originalImage: Integer; p_scaleX: Integer; p_scaleY: Integer; p_cached: Integer): Integer;
 var
   l_imageCache: Integer;
   l_originalImage: Integer;
@@ -129,10 +129,10 @@ begin
   l_scaleX := p_scaleX;
   l_scaleY := p_scaleY;
   l_cached := p_cached;
-  Result := jm_createImageInternal_3__hODD(this, l_originalImage, l_scaleX, l_scaleY);
+  Result := jm_createImageInternal_3__hODD__xImage_float_float(this, l_originalImage, l_scaleX, l_scaleY);
   Exit;
 end;
-function ImageScaleUtil__m_createImageInternal_3__pODD(this: Integer; p_originalImage: Integer; p_scaleX: Integer; p_scaleY: Integer): Integer;
+function ImageScaleUtil__m_createImageInternal_3__pODD__xImage_float_float(this: Integer; p_originalImage: Integer; p_scaleX: Integer; p_scaleY: Integer): Integer;
 var
   l_originalImage: Integer;
   l_scaleX: Integer;
@@ -184,7 +184,7 @@ begin
       Result := 0;
       Exit;
     end;
-    l_canvasSurface := jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage);
+    l_canvasSurface := jm_getCanvasSurface_1__hO__xCanvasImage(l_htmlImage, l_canvasImage);
     if (jexc <> 0) then
     begin
       Result := 0;

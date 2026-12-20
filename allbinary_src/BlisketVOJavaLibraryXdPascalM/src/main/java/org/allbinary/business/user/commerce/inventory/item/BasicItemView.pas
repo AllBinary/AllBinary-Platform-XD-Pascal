@@ -71,7 +71,7 @@ begin
   end;
   Result := this;
 end;
-function BasicItemView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function BasicItemView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_hashMap: Integer;
@@ -82,12 +82,12 @@ var
   l_nameArray: Integer;
   l_size2: Integer;
   l_index: Integer;
-  jfirst_N70931: Boolean;
+  jfirst_N73094: Boolean;
   l_name: Integer;
   l_value: Integer;
   l_totalNode: Integer;
   l_size: Integer;
-  jfirst_N71420: Boolean;
+  jfirst_N73583: Boolean;
   l_domNodeInterface: Integer;
   l_customNode: Integer;
 begin
@@ -146,14 +146,14 @@ begin
   end;
   l_size2 := jr_alen(l_nameArray);
   l_index := 0;
-  jfirst_N70931 := True;
+  jfirst_N73094 := True;
   while True do
   begin
-    if (not jfirst_N70931) then
+    if (not jfirst_N73094) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70931 := False;
+    jfirst_N73094 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;
@@ -173,7 +173,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
     if (jexc <> 0) then
     begin
       Break;
@@ -184,13 +184,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_totalNode := ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_TOTAL(BasicItemView__uget_basicItemData(this)), jm_toString_0(jm_getTotal_0(BasicItemView__uget_itemInterface(this))));
+  l_totalNode := ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_TOTAL(BasicItemView__uget_basicItemData(this)), jm_toString_0(jm_getTotal_0(BasicItemView__uget_itemInterface(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_node, l_totalNode);
+  jm_appendChild_1__hO__xNode(l_node, l_totalNode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -203,14 +203,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71420 := True;
+  jfirst_N73583 := True;
   while True do
   begin
-    if (not jfirst_N71420) then
+    if (not jfirst_N73583) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71420 := False;
+    jfirst_N73583 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -220,12 +220,12 @@ begin
     begin
       Break;
     end;
-    l_customNode := jm_toXmlNode_1__hO(l_domNodeInterface, l_document);
+    l_customNode := jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hO(l_node, l_customNode);
+    jm_appendChild_1__hO__xNode(l_node, l_customNode);
     if (jexc <> 0) then
     begin
       Break;

@@ -70,7 +70,7 @@ begin
   end;
   Result := this;
 end;
-function BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO(this: Integer; p_file: Integer): Integer;
+function BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO__xAbFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
   l_outputStream: Integer;
@@ -79,7 +79,7 @@ var
   l_decrypted: Integer;
   l_e: Integer;
   l_stringBuffer: Integer;
-  jsave_N73428: Integer;
+  jsave_N73881: Integer;
 begin
   Result := 0;
   l_file := p_file;
@@ -92,12 +92,12 @@ begin
     begin
       Break;
     end;
-    l_inputStream := AbFileInputStream__s_createFromAbFile_1__hO(l_file);
+    l_inputStream := AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_outputStream := jm_get_3__hOOA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384));
+    l_outputStream := jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384));
     if (jexc <> 0) then
     begin
       Break;
@@ -107,7 +107,7 @@ begin
     begin
       Break;
     end;
-    l_decrypted := jm_decrypt_1__hU(l_abCrypt, jm_toByteArray_0(l_outputStream));
+    l_decrypted := jm_decrypt_1__hU__xbyteA(l_abCrypt, jm_toByteArray_0(l_outputStream));
     if (jexc <> 0) then
     begin
       Break;
@@ -120,12 +120,12 @@ begin
         Break;
       end;
     end;
-    jm_setInputStream_1__hO(this, ByteArrayInputStream__new_1(l_decrypted));
+    jm_setInputStream_1__hO__xInputStream(this, ByteArrayInputStream__new_1(l_decrypted));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_setURIResolver_1__hO(this, BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())));
+    jm_setURIResolver_1__hO__xURIResolver(this, BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())));
     if (jexc <> 0) then
     begin
       Break;
@@ -182,15 +182,15 @@ begin
       Exit;
     end;
   end;
-  jsave_N73428 := jexc;
+  jsave_N73881 := jexc;
   jexc := 0;
-  jm_close_1__hO(BasicTransformer__uget_streamUtil(this), l_outputStream);
+  jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this), l_outputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_close_1__hO(BasicTransformer__uget_streamUtil(this), l_inputStream);
+  jm_close_1__hO__xAbFileInputStream(BasicTransformer__uget_streamUtil(this), l_inputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -198,7 +198,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N73428;
+    jexc := jsave_N73881;
   end;
   if (jexc <> 0) then
   begin
@@ -214,7 +214,7 @@ var
   l_abCrypt: Integer;
   l_decrypted: Integer;
   l_e: Integer;
-  jsave_N74571: Integer;
+  jsave_N75024: Integer;
 begin
   Result := 0;
   l_outputStream := 0;
@@ -231,7 +231,7 @@ begin
     begin
       Break;
     end;
-    l_outputStream := jm_get_3__hOOA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384));
+    l_outputStream := jm_get_3__hOOA__xByteArrayInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384));
     if (jexc <> 0) then
     begin
       Break;
@@ -241,7 +241,7 @@ begin
     begin
       Break;
     end;
-    l_decrypted := jm_decrypt_1__hU(l_abCrypt, jm_toByteArray_0(l_outputStream));
+    l_decrypted := jm_decrypt_1__hU__xbyteA(l_abCrypt, jm_toByteArray_0(l_outputStream));
     if (jexc <> 0) then
     begin
       Break;
@@ -254,12 +254,12 @@ begin
         Break;
       end;
     end;
-    jm_setInputStream_1__hO(this, ByteArrayInputStream__new_1(l_decrypted));
+    jm_setInputStream_1__hO__xInputStream(this, ByteArrayInputStream__new_1(l_decrypted));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_setURIResolver_1__hO(this, BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())));
+    jm_setURIResolver_1__hO__xURIResolver(this, BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())));
     if (jexc <> 0) then
     begin
       Break;
@@ -286,15 +286,15 @@ begin
       Exit;
     end;
   end;
-  jsave_N74571 := jexc;
+  jsave_N75024 := jexc;
   jexc := 0;
-  jm_close_1__hO(BasicTransformer__uget_streamUtil(this), l_outputStream);
+  jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this), l_outputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_close_1__hO(BasicTransformer__uget_streamUtil(this), l_inputStream);
+  jm_close_1__hO__xByteArrayInputStream(BasicTransformer__uget_streamUtil(this), l_inputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -302,7 +302,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N74571;
+    jexc := jsave_N75024;
   end;
   if (jexc <> 0) then
   begin
@@ -323,7 +323,7 @@ var
   l_encFile: Integer;
   l_file: Integer;
   l_e: Integer;
-  jsave_N75535: Integer;
+  jsave_N75988: Integer;
 begin
   Result := 0;
   l_inputStream := 0;
@@ -438,7 +438,7 @@ begin
         end;
         if (jm_isFile_0(l_encFile) <> 0) then
         begin
-          jm_setEncryptedTemplateFileAsInputStream_1__hO(this, l_encFile);
+          jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile(this, l_encFile);
           if (jexc <> 0) then
           begin
             Break;
@@ -471,7 +471,7 @@ begin
           end;
           if (jm_isFile_0(l_file) <> 0) then
           begin
-            l_inputStream := AbFileInputStream__s_createFromAbFile_1__hO(l_file);
+            l_inputStream := AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
             if (jexc <> 0) then
             begin
               Break;
@@ -481,7 +481,7 @@ begin
             begin
               Break;
             end;
-            l_outputStream := jm_get_3__hOOA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384));
+            l_outputStream := jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384));
             if (jexc <> 0) then
             begin
               Break;
@@ -494,12 +494,12 @@ begin
                 Break;
               end;
             end;
-            jm_setInputStream_1__hO(this, ByteArrayInputStream__new_1(jm_toByteArray_0(l_outputStream)));
+            jm_setInputStream_1__hO__xInputStream(this, ByteArrayInputStream__new_1(jm_toByteArray_0(l_outputStream)));
             if (jexc <> 0) then
             begin
               Break;
             end;
-            jm_setURIResolver_1__hO(this, BasicUriResolver__new_1(jgetf_UNCRYPTED_EXTENSION(l_transformInfoTemplateData)));
+            jm_setURIResolver_1__hO__xURIResolver(this, BasicUriResolver__new_1(jgetf_UNCRYPTED_EXTENSION(l_transformInfoTemplateData)));
             if (jexc <> 0) then
             begin
               Break;
@@ -538,7 +538,7 @@ begin
         end;
         if (jm_isFile_0(l_file) <> 0) then
         begin
-          jm_setEncryptedTemplateFileAsInputStream_1__hO(this, l_file);
+          jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile(this, l_file);
           if (jexc <> 0) then
           begin
             Break;
@@ -584,15 +584,15 @@ begin
       Exit;
     end;
   end;
-  jsave_N75535 := jexc;
+  jsave_N75988 := jexc;
   jexc := 0;
-  jm_close_1__hO(BasicTransformer__uget_streamUtil(this), l_outputStream);
+  jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this), l_outputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_close_1__hO(BasicTransformer__uget_streamUtil(this), l_inputStream);
+  jm_close_1__hO__xAbFileInputStream(BasicTransformer__uget_streamUtil(this), l_inputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -600,7 +600,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N75535;
+    jexc := jsave_N75988;
   end;
   if (jexc <> 0) then
   begin

@@ -60,13 +60,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setBundleContext_1__hO(this, l_bundleContext);
+  jm_setBundleContext_1__hO__xBundleContext(this, l_bundleContext);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setOsgiServiceVisitorInterface_1__hO(this, l_osgiServiceVisitorInterface);
+  jm_setOsgiServiceVisitorInterface_1__hO__xOSGIServiceVisitorInterface(this, l_osgiServiceVisitorInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -95,7 +95,7 @@ var
   l_size: Integer;
   l_osgiServiceInterface: Integer;
   l_index: Integer;
-  jfirst_N68744: Boolean;
+  jfirst_N68759: Boolean;
 begin
   Result := 0;
   jm_putF_3__hSOS(InputAutomationServiceConsumer__uget_logUtil(this), jgetf_START(InputAutomationServiceConsumer__uget_commonStrings(this)), this, jgetf_PROCESS(InputAutomationServiceConsumer__uget_commonStrings(this)));
@@ -124,14 +124,14 @@ begin
   end;
   l_osgiServiceInterface := 0;
   l_index := 0;
-  jfirst_N68744 := True;
+  jfirst_N68759 := True;
   while True do
   begin
-    if (not jfirst_N68744) then
+    if (not jfirst_N68759) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68744 := False;
+    jfirst_N68759 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -141,7 +141,7 @@ begin
     begin
       Break;
     end;
-    if (jm_visit_1__hO(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this), l_osgiServiceInterface) = 0) then
+    if (jm_visit_1__hO__xOSGIServiceInterface(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this), l_osgiServiceInterface) = 0) then
     begin
       jthrow(Exception__new_1(jr_concat(jr_str(jls_2192f23a60cfb3d4), jr_strOf(l_osgiServiceInterface))));
       if (jexc <> 0) then
@@ -169,7 +169,7 @@ begin
   Result := InputAutomationServiceConsumer__uget_bundleContext(this);
   Exit;
 end;
-function InputAutomationServiceConsumer__m_setBundleContext_1__pO(this: Integer; p_aBundleContext: Integer): Integer;
+function InputAutomationServiceConsumer__m_setBundleContext_1__pO__xBundleContext(this: Integer; p_aBundleContext: Integer): Integer;
 var
   l_aBundleContext: Integer;
 begin
@@ -199,7 +199,7 @@ begin
   Result := InputAutomationServiceConsumer__uget_osgiServiceVisitorInterface(this);
   Exit;
 end;
-function InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO(this: Integer; p_osgiServiceVisitorInterface: Integer): Integer;
+function InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO__xOSGIServiceVisitorInterface(this: Integer; p_osgiServiceVisitorInterface: Integer): Integer;
 var
   l_osgiServiceVisitorInterface: Integer;
 begin

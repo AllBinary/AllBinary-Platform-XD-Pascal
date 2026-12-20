@@ -77,6 +77,8 @@ var
   l_text: Integer;
   l_idFile: Integer;
   l_idOutData: Integer;
+  jreturn_N69726: Integer;
+  jreturn_N69741: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -118,10 +120,20 @@ begin
       begin
         Break;
       end;
-      Result := 1;
+      jreturn_N69726 := 1;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N69726;
       Exit;
     end;
-    Result := 0;
+    jreturn_N69741 := 0;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69741;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -158,6 +170,8 @@ var
   l_text: Integer;
   l_idFile: Integer;
   l_idOutData: Integer;
+  jreturn_N70566: Integer;
+  jreturn_N70581: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -205,10 +219,20 @@ begin
       begin
         Break;
       end;
-      Result := 1;
+      jreturn_N70566 := 1;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N70566;
       Exit;
     end;
-    Result := 0;
+    jreturn_N70581 := 0;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70581;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

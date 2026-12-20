@@ -169,7 +169,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function ApplicationConfiguration__m_update_1__pO(this: Integer; p_gameFeature: Integer): Integer;
+function ApplicationConfiguration__m_update_1__pO__xFeature(this: Integer; p_gameFeature: Integer): Integer;
 var
   l_gameFeature: Integer;
   l_features: Integer;

@@ -154,6 +154,7 @@ function WeakCrypt__m_encrypt_1__pS(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
   l_crypted: Integer;
+  jreturn_N67684: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -165,7 +166,12 @@ begin
     begin
       Break;
     end;
-    Result := DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted);
+    jreturn_N67684 := DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N67684;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -192,6 +198,7 @@ function WeakCrypt__m_decrypt_1__pS(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
   l_decrypted: Integer;
+  jreturn_N67977: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -203,7 +210,12 @@ begin
     begin
       Break;
     end;
-    Result := jr_newString1(l_decrypted);
+    jreturn_N67977 := jr_newString1(l_decrypted);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N67977;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

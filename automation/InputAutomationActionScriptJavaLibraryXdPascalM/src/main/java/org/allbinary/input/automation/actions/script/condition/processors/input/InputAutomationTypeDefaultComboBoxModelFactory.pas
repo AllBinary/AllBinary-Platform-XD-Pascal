@@ -52,7 +52,7 @@ var
   l_nameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67200: Boolean;
+  jfirst_N67862: Boolean;
 begin
   Result := 0;
   InputAutomationTypeDefaultComboBoxModelFactory__clinit();
@@ -76,19 +76,19 @@ begin
   end;
   l_size := jr_alen(l_nameArray);
   l_index := 0;
-  jfirst_N67200 := True;
+  jfirst_N67862 := True;
   while True do
   begin
-    if (not jfirst_N67200) then
+    if (not jfirst_N67862) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67200 := False;
+    jfirst_N67862 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
-    jm_addElement_1__hO(l_defaultComboBoxModel, jr_aget(l_nameArray, l_index));
+    jm_addElement_1__hO__xString(l_defaultComboBoxModel, jr_aget(l_nameArray, l_index));
     if (jexc <> 0) then
     begin
       Break;

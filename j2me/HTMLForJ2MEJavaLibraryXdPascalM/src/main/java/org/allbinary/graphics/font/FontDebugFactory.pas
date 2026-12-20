@@ -66,7 +66,7 @@ begin
   Result := FontDebugFactory__sget_instance();
   Exit;
 end;
-function FontDebugFactory__m_setFont_2__pOO(this: Integer; p_font: Integer; p_graphics: Integer): Integer;
+function FontDebugFactory__m_setFont_2__pOO__xFont_Graphics(this: Integer; p_font: Integer; p_graphics: Integer): Integer;
 var
   l_font: Integer;
   l_graphics: Integer;
@@ -74,7 +74,7 @@ begin
   Result := 0;
   l_font := p_font;
   l_graphics := p_graphics;
-  jm_setFont_1__hO(l_graphics, l_font);
+  jm_setFont_1__hO__xFont(l_graphics, l_font);
   if (jexc <> 0) then
   begin
     Result := 0;

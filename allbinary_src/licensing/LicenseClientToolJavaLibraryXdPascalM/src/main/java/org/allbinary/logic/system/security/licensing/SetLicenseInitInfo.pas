@@ -44,7 +44,7 @@ function SetLicenseInitInfo__init_1(this: Integer; p_options: Integer): Integer;
 var
   l_options: Integer;
   l_index: Integer;
-  jfirst_N68804: Boolean;
+  jfirst_N71154: Boolean;
 begin
   Result := 0;
   l_options := p_options;
@@ -62,14 +62,14 @@ begin
     Exit;
   end;
   l_index := 1;
-  jfirst_N68804 := True;
+  jfirst_N71154 := True;
   while True do
   begin
-    if (not jfirst_N68804) then
+    if (not jfirst_N71154) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68804 := False;
+    jfirst_N71154 := False;
     if (not (l_index < jr_alen(l_options))) then
     begin
       Break;
@@ -125,7 +125,7 @@ begin
   end;
   Result := 0;
 end;
-function SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO(this: Integer; p_licenceServerVector: Integer): Integer;
+function SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList(this: Integer; p_licenceServerVector: Integer): Integer;
 var
   l_licenceServerVector: Integer;
   l_licenseInitInfo: Integer;
@@ -178,7 +178,7 @@ begin
     end;
     while (jm_ready_0(l_lineNumberReader) <> 0) do
     begin
-      jm_addServer_1__hU(l_licenseInitInfo, jm_readLine_0(l_lineNumberReader));
+      jm_addServer_1__hS(l_licenseInitInfo, jm_readLine_0(l_lineNumberReader));
       if (jexc <> 0) then
       begin
         Break;
@@ -188,7 +188,7 @@ begin
     begin
       Break;
     end;
-    jm_write_1__hO(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo);
+    jm_write_1__hO__xLicenseInitInfo(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo);
     if (jexc <> 0) then
     begin
       Break;
@@ -238,7 +238,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_createNewLicenseInitInfo_1__hO(l_initInfo, BasicArrayListD__new_0());
+  jm_createNewLicenseInitInfo_1__hO__xBasicArrayListD(l_initInfo, BasicArrayListD__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;

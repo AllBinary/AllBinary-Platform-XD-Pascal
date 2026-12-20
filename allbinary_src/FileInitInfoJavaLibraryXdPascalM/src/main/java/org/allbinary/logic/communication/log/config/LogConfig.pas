@@ -85,7 +85,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_isEnabledString := DomNodeHelper__s_getTextNodeValue_1__hO(l_enabledValueNode);
+  l_isEnabledString := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_enabledValueNode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -109,7 +109,7 @@ begin
     Result := 0;
     Exit;
   end;
-  LogConfig__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_nameValueNode));
+  LogConfig__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameValueNode));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -121,7 +121,7 @@ begin
     Result := 0;
     Exit;
   end;
-  LogConfig__uset_description(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode));
+  LogConfig__uset_description(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -133,7 +133,7 @@ begin
     Result := 0;
     Exit;
   end;
-  LogConfig__uset_fileName(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_fileValueNode));
+  LogConfig__uset_fileName(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_fileValueNode));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -253,7 +253,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getFileName_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getFileName_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -265,7 +265,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_document := DomDocumentHelper__s_create_1__hO(AbFileLocalInputStream__new_1(l_file));
+  l_document := DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(AbFileLocalInputStream__new_1(l_file));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -283,7 +283,7 @@ var
   l_logConfigTypeNodeVector: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N73083: Boolean;
+  jfirst_N74639: Boolean;
   l_node: Integer;
   l_logType: Integer;
 begin
@@ -325,14 +325,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N73083 := True;
+  jfirst_N74639 := True;
   while True do
   begin
-    if (not jfirst_N73083) then
+    if (not jfirst_N74639) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N73083 := False;
+    jfirst_N74639 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -342,12 +342,12 @@ begin
     begin
       Break;
     end;
-    l_logType := LogConfigTypes__s_getInstance_1__hO(l_node);
+    l_logType := LogConfigTypes__s_getInstance_1__hO__xNode(l_node);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hO(l_logKeyVector, l_logType);
+    jm_add_1__hO__xLogConfigType(l_logKeyVector, l_logType);
     if (jexc <> 0) then
     begin
       Break;

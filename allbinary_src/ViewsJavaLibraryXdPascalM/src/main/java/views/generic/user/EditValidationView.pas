@@ -57,6 +57,10 @@ begin
 end;
 function EditValidationView__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N73460: Integer;
+  jreturn_N73690: Integer;
+  jreturn_N73875: Integer;
+  jreturn_N73898: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -72,7 +76,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N73460 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73460;
       Exit;
     end;
     EditValidationView__uset_user(this, jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(jm_getWeblisketSession_0(this))));
@@ -90,7 +99,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N73690 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73690;
       Exit;
     end;
     if (jm_isValid_0(EditValidationView__uget_user(this)) = 0) then
@@ -103,10 +117,20 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N73875 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73875;
       Exit;
     end;
-    Result := 1;
+    jreturn_N73898 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73898;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -135,6 +159,7 @@ end;
 function EditValidationView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N74753: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -193,7 +218,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N74753 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74753;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -225,7 +255,7 @@ begin
   Result := 0;
   Exit;
 end;
-function EditValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function EditValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

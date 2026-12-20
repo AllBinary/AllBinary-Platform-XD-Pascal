@@ -1,3 +1,4 @@
+// jbinary EclipseDisplay org.eclipse.swt.widgets.Display
 // jpackage org.eclipse.swt.widgets
 // jclass EclipseDisplay extends Object
 var EclipseDisplay__sinit: Integer = 0;

@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function ImageRotationUtil__m_rotateImage_3__pOOI(this: Integer; p_originalImage: Integer; p_image: Integer; p_totalAngle: Integer): Integer;
+function ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(this: Integer; p_originalImage: Integer; p_image: Integer; p_totalAngle: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -118,7 +118,7 @@ begin
         Exit;
       end;
     end;
-    jm_rotateImage_3__hOOI(ImageRotationUtil__uget_imageJ2SERotationUtil(this), l_originalAwtImage, l_newBufferedImage, l_totalAngle);
+    jm_rotateImage_3__hOOI__xImage_BufferedImage_int(ImageRotationUtil__uget_imageJ2SERotationUtil(this), l_originalAwtImage, l_newBufferedImage, l_totalAngle);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -136,7 +136,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageRotationUtil__m_createRotatedImage_2__pOI(this: Integer; p_originalImage: Integer; p_rotationInDegrees: Integer): Integer;
+function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this: Integer; p_originalImage: Integer; p_rotationInDegrees: Integer): Integer;
 var
   l_originalImage: Integer;
   l_rotationInDegrees: Integer;
@@ -186,7 +186,7 @@ begin
       Result := 0;
       Exit;
     end;
-    l_bufferedImage := jm_createRotatedImage_3__hOOI(ImageRotationUtil__uget_imageJ2SERotationUtil(this), l_originalAwtImage, l_newBufferedImage, l_rotationInDegrees);
+    l_bufferedImage := jm_createRotatedImage_3__hOOI__xImage_BufferedImage_int(ImageRotationUtil__uget_imageJ2SERotationUtil(this), l_originalAwtImage, l_newBufferedImage, l_rotationInDegrees);
     if (jexc <> 0) then
     begin
       Result := 0;

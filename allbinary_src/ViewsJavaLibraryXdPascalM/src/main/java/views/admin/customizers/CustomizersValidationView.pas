@@ -57,6 +57,8 @@ begin
 end;
 function CustomizersValidationView__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N71286: Integer;
+  jreturn_N71261: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -64,12 +66,22 @@ begin
   begin
     if (jm_size_0(CustomizersValidationView__uget_customizersVector(this)) > 0) then
     begin
-      Result := 1;
+      jreturn_N71286 := 1;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71286;
       Exit;
     end
     else
     begin
-      Result := 0;
+      jreturn_N71261 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71261;
       Exit;
     end;
     Break;
@@ -99,12 +111,18 @@ begin
 end;
 function CustomizersValidationView__m_validationInfo_0(this: Integer): Integer;
 var
+  jreturn_N71523: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jr_str(jls_eeb5bb8d3210e05b);
+    jreturn_N71523 := jr_str(jls_eeb5bb8d3210e05b);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71523;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -136,7 +154,7 @@ begin
   Result := 0;
   Exit;
 end;
-function CustomizersValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function CustomizersValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

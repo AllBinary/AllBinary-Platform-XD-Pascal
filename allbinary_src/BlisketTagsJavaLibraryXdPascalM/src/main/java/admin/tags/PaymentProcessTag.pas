@@ -58,6 +58,7 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N70915: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -68,7 +69,7 @@ begin
     begin
       Break;
     end;
-    l_helperClass := jr_classNameOf(l_anyType);
+    l_helperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -83,7 +84,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N70915 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70915;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -135,6 +141,8 @@ begin
 end;
 function PaymentProcessTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N71641: Integer;
+  jreturn_N71626: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -149,12 +157,22 @@ begin
       end;
       if (jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) = 0) then
       begin
-        Result := PaymentProcessTag__uget_SKIP_BODY(this);
+        jreturn_N71641 := PaymentProcessTag__uget_SKIP_BODY(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N71641;
         Exit;
       end
       else
       begin
-        Result := PaymentProcessTag__uget_EVAL_BODY_INCLUDE(this);
+        jreturn_N71626 := PaymentProcessTag__uget_EVAL_BODY_INCLUDE(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N71626;
         Exit;
       end;
     end

@@ -36,7 +36,7 @@ begin
   l_databaseHashMap := p_databaseHashMap;
   l_propertiesHashMap := p_propertiesHashMap;
   l_pageContext := p_pageContext;
-  TransformInfoHttp__init_3(this, l_databaseHashMap, l_propertiesHashMap, l_pageContext);
+  TransformInfoHttp__init_c_3(this, l_databaseHashMap, l_propertiesHashMap, l_pageContext);
   if (jexc <> 0) then
   begin
     Result := 0;

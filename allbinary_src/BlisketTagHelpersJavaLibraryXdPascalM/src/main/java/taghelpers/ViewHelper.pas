@@ -89,13 +89,19 @@ begin
 end;
 function ViewHelper__m_view_0(this: Integer): Integer;
 var
+  jreturn_N72515: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jm_view_0(ViewHelper__uget_componentInterface(this));
+    jreturn_N72515 := jm_view_0(ViewHelper__uget_componentInterface(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72515;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -105,7 +111,7 @@ begin
     l_error := jr_str(jls_a3c6cbcb1f60cf15);
     if (ViewHelper__uget_componentInterface(this) <> 0) then
     begin
-      l_error := jr_concat(l_error, jr_classNameOf(ViewHelper__uget_componentInterface(this)));
+      l_error := jr_concat(l_error, jm_getName_0(Object__m_getClass_0(ViewHelper__uget_componentInterface(this))));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -161,7 +167,7 @@ begin
     l_error := jr_str(jls_a3c6cbcb1f60cf15);
     if (ViewHelper__uget_componentInterface(this) <> 0) then
     begin
-      l_error := jr_concat(l_error, jr_classNameOf(ViewHelper__uget_componentInterface(this)));
+      l_error := jr_concat(l_error, jm_getName_0(Object__m_getClass_0(ViewHelper__uget_componentInterface(this))));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -213,7 +219,7 @@ begin
   Result := 0;
   Exit;
 end;
-function ViewHelper__m_setTransformDocumentInterface_1__pO(this: Integer; p_viewDocumentInterface: Integer): Integer;
+function ViewHelper__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(this: Integer; p_viewDocumentInterface: Integer): Integer;
 var
   l_viewDocumentInterface: Integer;
 begin

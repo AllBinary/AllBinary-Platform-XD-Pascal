@@ -55,7 +55,7 @@ begin
     Exit;
   end;
   ConstrainedMotionRectangles__initFields(this);
-  jm_setMotionRectangleConstraintsInterface_1__hO(this, l_motionRectangleConstraintsInterface);
+  jm_setMotionRectangleConstraintsInterface_1__hO__xMotionRectangleConstraintsInterface(this, l_motionRectangleConstraintsInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -78,7 +78,7 @@ begin
   end;
   Result := this;
 end;
-function ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO(this: Integer; p_motionRectangles: Integer): Integer;
+function ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRectangles(this: Integer; p_motionRectangles: Integer): Integer;
 var
   l_motionRectangles: Integer;
   l_bufferedImageArray: Integer;
@@ -87,7 +87,7 @@ var
   l_vector2: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69578: Boolean;
+  jfirst_N71536: Boolean;
   l_motionRectangle: Integer;
   l_rectangle: Integer;
   l_isTooSmall: Integer;
@@ -134,14 +134,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69578 := True;
+  jfirst_N71536 := True;
   while True do
   begin
-    if (not jfirst_N69578) then
+    if (not jfirst_N71536) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69578 := False;
+    jfirst_N71536 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -156,7 +156,7 @@ begin
     begin
       Break;
     end;
-    l_isTooSmall := jm_isTooSmall_1__hO(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle);
+    l_isTooSmall := jm_isTooSmall_1__hO__xRectangle(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle);
     if (jexc <> 0) then
     begin
       Break;
@@ -165,7 +165,7 @@ begin
     begin
       Continue;
     end;
-    l_isAreaTooSmall := jm_isAreaTooSmall_1__hO(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle);
+    l_isAreaTooSmall := jm_isAreaTooSmall_1__hO__xRectangle(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle);
     if (jexc <> 0) then
     begin
       Break;
@@ -174,7 +174,7 @@ begin
     begin
       Continue;
     end;
-    l_isTooBig := jm_isTooBig_1__hO(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle);
+    l_isTooBig := jm_isTooBig_1__hO__xRectangle(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle);
     if (jexc <> 0) then
     begin
       Break;
@@ -194,7 +194,7 @@ begin
     end;
     if ((((l_isTooSmall = 0) and (l_isAreaTooSmall = 0)) and (l_isTooBig = 0)) and (l_isValid <> 0)) then
     begin
-      jm_add_1__hO(l_vector, l_motionRectangle);
+      jm_add_1__hO__xMotionRectangle(l_vector, l_motionRectangle);
       if (jexc <> 0) then
       begin
         Break;
@@ -206,7 +206,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setVector_1__hO(this, l_vector);
+  jm_setVector_1__hO__xBasicArrayList(this, l_vector);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -220,7 +220,7 @@ begin
   Result := ConstrainedMotionRectangles__uget_motionRectangleConstraintsInterface(this);
   Exit;
 end;
-function ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO(this: Integer; p_motionRectangleConstraintsInterface: Integer): Integer;
+function ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO__xMotionRectangleConstraintsInterface(this: Integer; p_motionRectangleConstraintsInterface: Integer): Integer;
 var
   l_motionRectangleConstraintsInterface: Integer;
 begin

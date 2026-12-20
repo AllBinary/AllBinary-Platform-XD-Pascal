@@ -39,7 +39,7 @@ var
   l_currentPoints: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68418: Boolean;
+  jfirst_N69151: Boolean;
 begin
   Result := 0;
   VectorAnimation__clinit();
@@ -54,14 +54,14 @@ begin
   end;
   l_size := jr_alen(l_currentPoints2);
   l_index := 0;
-  jfirst_N68418 := True;
+  jfirst_N69151 := True;
   while True do
   begin
-    if (not jfirst_N68418) then
+    if (not jfirst_N69151) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68418 := False;
+    jfirst_N69151 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

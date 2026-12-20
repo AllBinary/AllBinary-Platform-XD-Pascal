@@ -61,13 +61,13 @@ begin
     Result := 0;
     Exit;
   end;
-  ColorChooser__u_setLayout_1__hO(this, BorderLayout__new_0());
+  ColorChooser__u_setLayout_1__hO__xBorderLayout(this, BorderLayout__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  ColorChooser__u_add_2__hOU(this, ColorChooser__uget_jColorChooser1(this), BorderLayout__sget_CENTER());
+  ColorChooser__u_add_2__hOS(this, ColorChooser__uget_jColorChooser1(this), BorderLayout__sget_CENTER());
   if (jexc <> 0) then
   begin
     Result := 0;

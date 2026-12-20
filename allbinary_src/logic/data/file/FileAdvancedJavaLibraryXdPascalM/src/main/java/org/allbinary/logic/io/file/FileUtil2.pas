@@ -86,7 +86,7 @@ begin
   end;
   Result := this;
 end;
-function FileUtil2__m_loadFileAsList_3__pOIA(this: Integer; p_file: Integer; p_max: Integer; p_byteArray1: Integer): Integer;
+function FileUtil2__m_loadFileAsList_3__pOIA__xAbFile_int_byteA(this: Integer; p_file: Integer; p_max: Integer; p_byteArray1: Integer): Integer;
 var
   l_file: Integer;
   l_max: Integer;
@@ -101,7 +101,7 @@ begin
   l_inputStream := 0;
   while True do
   begin
-    l_inputStream := AbFileInputStream__s_createFromAbFile_1__hO(l_file);
+    l_inputStream := AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
     if (jexc <> 0) then
     begin
       Break;
@@ -124,7 +124,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_loadFileAsList_3__hOIA(SimpleFileUtil__s_getInstance_0(), l_inputStream, l_max, l_byteArray1);
+  Result := jm_loadFileAsList_3__hOIA__xAbFileInputStream_int_byteA(SimpleFileUtil__s_getInstance_0(), l_inputStream, l_max, l_byteArray1);
   Exit;
 end;
 

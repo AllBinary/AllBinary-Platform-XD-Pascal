@@ -44,13 +44,13 @@ begin
   end;
   Result := this;
 end;
-function ABStack__m_push_1__pO(this: Integer; p_item: Integer): Integer;
+function ABStack__m_push_1__pO__xE(this: Integer; p_item: Integer): Integer;
 var
   l_item: Integer;
 begin
   Result := 0;
   l_item := p_item;
-  Result := Stack__m_push_1__hO(this, l_item);
+  Result := Stack__m_push_1__hO__xE(this, l_item);
   Exit;
 end;
 function ABStack__m_pop_0(this: Integer): Integer;
@@ -71,22 +71,22 @@ begin
   Result := Stack__m_empty_0(this);
   Exit;
 end;
-function ABStack__m_search_1__pO(this: Integer; p_obj: Integer): Integer;
+function ABStack__m_search_1__pO__xAny(this: Integer; p_obj: Integer): Integer;
 var
   l_obj: Integer;
 begin
   Result := 0;
   l_obj := p_obj;
-  Result := Stack__m_search_1__hO(this, l_obj);
+  Result := Stack__m_search_1__hO__xAny(this, l_obj);
   Exit;
 end;
-function ABStack__m_removeElement_1__pO(this: Integer; p_obj: Integer): Integer;
+function ABStack__m_removeElement_1__pO__xAny(this: Integer; p_obj: Integer): Integer;
 var
   l_obj: Integer;
 begin
   Result := 0;
   l_obj := p_obj;
-  Result := Stack__m_removeElement_1__hO(this, l_obj);
+  Result := Stack__m_removeElement_1__hO__xAny(this, l_obj);
   Exit;
 end;
 

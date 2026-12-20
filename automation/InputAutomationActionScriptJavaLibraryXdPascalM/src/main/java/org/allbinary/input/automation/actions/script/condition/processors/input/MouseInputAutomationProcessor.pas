@@ -81,7 +81,7 @@ begin
   end;
   if ((jgetf_x(jm_getPoint_0(l_mouseActionScriptInputInterface)) <> ($FFFFFFFF)) and (jgetf_y(jm_getPoint_0(l_mouseActionScriptInputInterface)) <> ($FFFFFFFF))) then
   begin
-    jm_mouseMove_1__hU(l_inputRobotInterface, jm_getPoint_0(l_mouseActionScriptInputInterface));
+    jm_mouseMove_1__hU__xPoint(l_inputRobotInterface, jm_getPoint_0(l_mouseActionScriptInputInterface));
     if (jexc <> 0) then
     begin
       Result := 0;

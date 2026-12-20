@@ -133,7 +133,7 @@ begin
   end;
   Result := this;
 end;
-function EmailInfo__m_init_3__pOSS(this: Integer; p_basicEmailInfo: Integer; p_htmlAttachment: Integer; p_contentBase: Integer): Integer;
+function EmailInfo__m_init_3__pOSS__xBasicEmailInfo_String_String(this: Integer; p_basicEmailInfo: Integer; p_htmlAttachment: Integer; p_contentBase: Integer): Integer;
 var
   l_basicEmailInfo: Integer;
   l_htmlAttachment: Integer;

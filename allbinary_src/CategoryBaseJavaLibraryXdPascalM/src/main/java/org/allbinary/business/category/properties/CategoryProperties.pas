@@ -84,7 +84,7 @@ begin
     Exit;
   end;
   CategoryProperties__initFields(this);
-  CategoryProperties__uset_category(this, CategoryUtil__s_getNameFromNode_1__hO(l_node));
+  CategoryProperties__uset_category(this, CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -167,7 +167,7 @@ begin
   Result := CategoryProperties__uget_category(this);
   Exit;
 end;
-function CategoryProperties__m_getPath_1__pO(this: Integer; p_categoryHierarchyInterface: Integer): Integer;
+function CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface(this: Integer; p_categoryHierarchyInterface: Integer): Integer;
 var
   l_categoryHierarchyInterface: Integer;
   l_abPathData: Integer;
@@ -177,7 +177,7 @@ var
   l_depthIndex: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72457: Boolean;
+  jfirst_N74402: Boolean;
 begin
   Result := 0;
   l_categoryHierarchyInterface := p_categoryHierarchyInterface;
@@ -266,7 +266,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(jm_append_1__hS(l_pathStringBuffer, jgetf_SEPARATOR(l_abPathData)), jr_strOf(jm_getValue_0(this)));
+  jm_append_1__hO(jm_append_1__hS(l_pathStringBuffer, jgetf_SEPARATOR(l_abPathData)), jm_getValue_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -279,19 +279,19 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72457 := True;
+  jfirst_N74402 := True;
   while True do
   begin
-    if (not jfirst_N72457) then
+    if (not jfirst_N74402) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72457 := False;
+    jfirst_N74402 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
-    jm_append_1(l_pathStringBuffer, jr_strOf(jm_get_1__hI(l_list, l_index)));
+    jm_append_1__hO__xString(l_pathStringBuffer, jm_get_1__hI(l_list, l_index));
     if (jexc <> 0) then
     begin
       Break;
@@ -405,7 +405,7 @@ begin
   Result := 0;
   Exit;
 end;
-function CategoryProperties__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function CategoryProperties__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

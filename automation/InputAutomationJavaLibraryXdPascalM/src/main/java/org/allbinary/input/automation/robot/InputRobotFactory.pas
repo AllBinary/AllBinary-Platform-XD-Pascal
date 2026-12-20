@@ -65,7 +65,7 @@ var
   l_screens: Integer;
   l_inputRobotInterface: Integer;
   l_i: Integer;
-  jfirst_N70404: Boolean;
+  jfirst_N71617: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -90,14 +90,14 @@ begin
     end;
     l_inputRobotInterface := 0;
     l_i := 0;
-    jfirst_N70404 := True;
+    jfirst_N71617 := True;
     while True do
     begin
-      if (not jfirst_N70404) then
+      if (not jfirst_N71617) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N70404 := False;
+      jfirst_N71617 := False;
       if (not (l_i < jr_alen(l_screens))) then
       begin
         Break;
@@ -112,7 +112,7 @@ begin
       begin
         Break;
       end;
-      jm_put_2__hSO(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface);
+      jm_put_2__hSO__xString_InputRobotInterface(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface);
       if (jexc <> 0) then
       begin
         Break;
@@ -162,7 +162,7 @@ begin
   end;
   Result := this;
 end;
-function InputRobotFactory__m_addListener_1__pO(this: Integer; p_helpSetListenerInterface: Integer): Integer;
+function InputRobotFactory__m_addListener_1__pO__xHelpSetListener(this: Integer; p_helpSetListenerInterface: Integer): Integer;
 var
   l_helpSetListenerInterface: Integer;
 begin
@@ -171,7 +171,7 @@ begin
   InputRobotFactory__uset_helpSetListenerInterface(this, l_helpSetListenerInterface);
   Result := 0;
 end;
-function InputRobotFactory__m_add_1__pO(this: Integer; p_inputRobotInterface: Integer): Integer;
+function InputRobotFactory__m_add_1__pO__xInputRobotInterface(this: Integer; p_inputRobotInterface: Integer): Integer;
 var
   l_inputRobotInterface: Integer;
   l_helpSet: Integer;
@@ -185,7 +185,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSO(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface);
+  jm_put_2__hSO__xString_InputRobotInterface(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -201,7 +201,7 @@ begin
   begin
     if (l_helpSet <> 0) then
     begin
-      if (JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet) = 0) then
+      if (JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet(l_helpSet) = 0) then
       begin
         l_helpSetEvent := HelpSetEvent__new_3(this, l_helpSet, HelpSetEvent__sget_HELPSET_ADDED());
         if (jexc <> 0) then
@@ -209,7 +209,7 @@ begin
           Result := 0;
           Exit;
         end;
-        jm_helpSetAdded_1__hO(InputRobotFactory__uget_helpSetListenerInterface(this), l_helpSetEvent);
+        jm_helpSetAdded_1__hO__xHelpSetEvent(InputRobotFactory__uget_helpSetListenerInterface(this), l_helpSetEvent);
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -244,7 +244,7 @@ var
   l_nameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71653: Boolean;
+  jfirst_N72866: Boolean;
   l_inputRobotInterface: Integer;
 begin
   Result := 0;
@@ -268,24 +268,24 @@ begin
   end;
   l_size := jr_alen(l_nameArray);
   l_index := 0;
-  jfirst_N71653 := True;
+  jfirst_N72866 := True;
   while True do
   begin
-    if (not jfirst_N71653) then
+    if (not jfirst_N72866) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71653 := False;
+    jfirst_N72866 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
-    l_inputRobotInterface := jm_get_1__hO(InputRobotFactory__s_getInstance_0(), jr_aget(l_nameArray, l_index));
+    l_inputRobotInterface := jm_get_1__hO__xString(InputRobotFactory__s_getInstance_0(), jr_aget(l_nameArray, l_index));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    InputRobotFactory__s_loadLibrary_1__hO(l_inputRobotInterface);
+    InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface(l_inputRobotInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -327,7 +327,7 @@ begin
   end;
   while (jm_hasNext_0(l_iterator) <> 0) do
   begin
-    InputRobotFactory__s_loadLibrary_1__hO(jm_next_0(l_iterator));
+    InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface(jm_next_0(l_iterator));
     if (jexc <> 0) then
     begin
       Break;
@@ -355,7 +355,7 @@ begin
     Result := 0;
     Exit;
   end;
-  if (InterfaceUtil__s_isImplemented_2__hUO(jr_str(jls_14f8c8701acdb216), l_inputRobotInterface) <> 0) then
+  if (InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_classObject(jcid_SecuredNativeLibraryInterface), l_inputRobotInterface) <> 0) then
   begin
     jm_putF_3__hSSS(l_logUtil, jr_concat(jr_str(jls_1fa956c2aee1195c), jm_getName_0(l_inputRobotInterface)), jr_str(jls_6aed8d8d9d2c25c3), jr_str(jls_42a0f8df4896b1f4));
     if (jexc <> 0) then
@@ -380,7 +380,7 @@ var
   l_inputRobotArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72668: Boolean;
+  jfirst_N73881: Boolean;
   l_securedNativeLibraryInterface: Integer;
 begin
   Result := 0;
@@ -405,24 +405,24 @@ begin
   end;
   l_size := jr_alen(l_inputRobotArray);
   l_index := 0;
-  jfirst_N72668 := True;
+  jfirst_N73881 := True;
   while True do
   begin
-    if (not jfirst_N72668) then
+    if (not jfirst_N73881) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72668 := False;
+    jfirst_N73881 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
-    l_inputRobotInterface := jm_get_1__hO(this, jr_aget(l_inputRobotArray, l_index));
+    l_inputRobotInterface := jm_get_1__hO__xString(this, jr_aget(l_inputRobotArray, l_index));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    if (InterfaceUtil__s_isImplemented_2__hUO(jr_str(jls_14f8c8701acdb216), l_inputRobotInterface) <> 0) then
+    if (InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_classObject(jcid_SecuredNativeLibraryInterface), l_inputRobotInterface) <> 0) then
     begin
       jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str(jls_778a18ed90388c80), jm_getName_0(l_inputRobotInterface)), this, jr_str(jls_4f678461e5c35f4d));
       if (jexc <> 0) then
@@ -467,7 +467,6 @@ begin
 end;
 // jstr jls_02e155309da013ff "Null HelpSet For: "
 // jstr jls_03972cfb49ccc87c "Number Of Robots: "
-// jstr jls_14f8c8701acdb216 "SecuredNativeLibraryInterface"
 // jstr jls_1fa956c2aee1195c "Loading Library: "
 // jstr jls_34ec78fcc91ffb1e "add"
 // jstr jls_39c7afe44316e09f "Adding Robot: "

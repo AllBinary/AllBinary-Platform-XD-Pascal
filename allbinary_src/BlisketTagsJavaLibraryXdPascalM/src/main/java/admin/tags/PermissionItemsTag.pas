@@ -28,13 +28,13 @@ begin
     Exit;
   end;
   PermissionItemsTag__initFields(this);
-  jm_setTagHelperFactory_1__hO(this, PermissionItemsHelperFactory__new_0());
+  jm_setTagHelperFactory_1__hO__xPermissionItemsHelperFactory(this, PermissionItemsHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTagRequestHelperFactory_1__hO(this, PermissionItemsRequestHelperFactory__new_0());
+  jm_setTagRequestHelperFactory_1__hO__xPermissionItemsRequestHelperFactory(this, PermissionItemsRequestHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;

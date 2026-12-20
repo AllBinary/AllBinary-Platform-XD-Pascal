@@ -95,7 +95,7 @@ begin
   end;
   Result := this;
 end;
-function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO(this: Integer; p_file: Integer): Integer;
+function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO__xAbFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
 begin
@@ -108,7 +108,7 @@ begin
   end;
   if ((DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this) = 0) or (jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this)) >= 0)) then
   begin
-    Result := IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO(this, l_file);
+    Result := IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile(this, l_file);
     Exit;
   end
   else
@@ -118,7 +118,7 @@ begin
   end;
   Result := 0;
 end;
-function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS(this: Integer; p_file: Integer; p_fileNameString: Integer): Integer;
+function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS__xAbFile_String(this: Integer; p_file: Integer; p_fileNameString: Integer): Integer;
 var
   l_file: Integer;
   l_fileNameString: Integer;
@@ -133,13 +133,13 @@ begin
     Result := 0;
     Exit;
   end;
-  if (IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS(this, l_file, l_fileNameString) <> 0) then
+  if (IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS__xAbFile_String(this, l_file, l_fileNameString) <> 0) then
   begin
     if ((Ord((((jm_contains_1__hS(l_filePath, jgetf_APPLICATION(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) <> 0) or (jm_contains_1__hS(l_filePath, jgetf_APP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) <> 0)) or (jm_contains_1__hS(l_filePath, jgetf_HTML_TEMP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) <> 0)))) = 0) then
     begin
       if ((Ord(((jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_WINDOWS(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) <> 0) or (jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_UNIX(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) <> 0)))) = 0) then
       begin
-        if (jm_isTracked_1__hO(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper(this), l_file) <> 0) then
+        if (jm_isTracked_1__hO__xAbFile(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper(this), l_file) <> 0) then
         begin
           Result := 1;
           Exit;
@@ -189,7 +189,7 @@ begin
     Exit;
   end;
   l_filePath := jr_str(jls_b1c4ac2862e55784);
-  l_result := jm_visit_1__hU(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_list), AbFile__s_createAbFileFromRawPath_1__hS(l_filePath));
+  l_result := jm_visit_1__hU__xAbFile(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_list), AbFile__s_createAbFileFromRawPath_1__hS(l_filePath));
   if (jexc <> 0) then
   begin
     Result := 0;

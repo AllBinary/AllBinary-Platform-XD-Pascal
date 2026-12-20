@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function EmailEventHandlerUtil__m_getEventHandler_3__pOOO(this: Integer; p_abeClientInformation: Integer; p_userEmailEventNameData: Integer; p_userVector: Integer): Integer;
+function EmailEventHandlerUtil__m_getEventHandler_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList(this: Integer; p_abeClientInformation: Integer; p_userEmailEventNameData: Integer; p_userVector: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_userEmailEventNameData: Integer;
@@ -83,7 +83,7 @@ var
   l_userEmailEventHandler: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71244: Boolean;
+  jfirst_N72001: Boolean;
   l_userInterface: Integer;
   l_vector: Integer;
 begin
@@ -130,7 +130,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addListener_1__hO(l_userEmailEventHandler, LogUserEmailEventListenerModule__new_0());
+  jm_addListener_1__hO__xLogUserEmailEventListenerModule(l_userEmailEventHandler, LogUserEmailEventListenerModule__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -143,14 +143,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71244 := True;
+  jfirst_N72001 := True;
   while True do
   begin
-    if (not jfirst_N71244) then
+    if (not jfirst_N72001) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71244 := False;
+    jfirst_N72001 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -160,12 +160,12 @@ begin
     begin
       Break;
     end;
-    l_vector := EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO(l_abeClientInformation, l_userEmailEventNameData, l_userInterface);
+    l_vector := EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(l_abeClientInformation, l_userEmailEventNameData, l_userInterface);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_addListener_1__hO(l_userEmailEventHandler, l_vector);
+    jm_addListener_1__hO__xBasicArrayList(l_userEmailEventHandler, l_vector);
     if (jexc <> 0) then
     begin
       Break;
@@ -213,7 +213,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_userEmailEventListenerInterface := jm_getEventListener_3__hOOO(l_userEmailEventsConfigurationInterface, l_abeClientInformation, l_userEmailEventNameData, l_userInterface);
+  l_userEmailEventListenerInterface := jm_getEventListener_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(l_userEmailEventsConfigurationInterface, l_abeClientInformation, l_userEmailEventNameData, l_userInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -225,7 +225,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(l_vector, l_userEmailEventListenerInterface);
+  jm_add_1__hO__xUserEmailEventListenerInterface(l_vector, l_userEmailEventListenerInterface);
   if (jexc <> 0) then
   begin
     Result := 0;

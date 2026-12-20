@@ -91,7 +91,7 @@ begin
   Result := AppRendererShaderUpdaterFactory__uget_shaderOpenGLProcessorArray(this);
   Exit;
 end;
-function AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO(this: Integer; p_object3d: Integer): Integer;
+function AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO__xAny(this: Integer; p_object3d: Integer): Integer;
 var
   l_object3d: Integer;
 begin

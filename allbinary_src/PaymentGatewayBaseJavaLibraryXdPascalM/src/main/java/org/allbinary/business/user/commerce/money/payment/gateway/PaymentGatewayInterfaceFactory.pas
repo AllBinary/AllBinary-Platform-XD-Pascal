@@ -52,10 +52,11 @@ begin
   end;
   Result := this;
 end;
-function PaymentGatewayInterfaceFactory__m_getInstance_1__pO(this: Integer; p_httpServletRequest: Integer): Integer;
+function PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHttpServletRequest(this: Integer; p_httpServletRequest: Integer): Integer;
 var
   l_httpServletRequest: Integer;
   l_commonStrings: Integer;
+  jreturn_N71443: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -76,7 +77,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_getInstance_1__hU(this, jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest)));
+    jreturn_N71443 := jm_getInstance_1__hU__xHashMap(this, jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest)));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71443;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -106,7 +112,7 @@ begin
   end;
   Result := 0;
 end;
-function PaymentGatewayInterfaceFactory__m_getInstance_1__pO(this: Integer; p_paymentType: Integer): Integer;
+function PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xBasicPaymentType(this: Integer; p_paymentType: Integer): Integer;
 var
   l_paymentType: Integer;
   l_hashMap: Integer;
@@ -125,16 +131,17 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_getInstance_1__hO(this, l_hashMap);
+  Result := jm_getInstance_1__hO__xHashMap(this, l_hashMap);
   Exit;
 end;
-function PaymentGatewayInterfaceFactory__m_getInstance_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
   l_commonStrings: Integer;
   l_gatewayName: Integer;
   l_paymentType: Integer;
   l_paymentGatewayInterfaceFactoryInterface: Integer;
+  jreturn_N72318: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -170,7 +177,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_getInstance_1__hO(l_paymentGatewayInterfaceFactoryInterface, l_hashMap);
+    jreturn_N72318 := jm_getInstance_1__hO__xHashMap(l_paymentGatewayInterfaceFactoryInterface, l_hashMap);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72318;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

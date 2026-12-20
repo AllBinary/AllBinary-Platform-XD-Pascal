@@ -104,7 +104,7 @@ begin
   end;
   Result := this;
 end;
-function AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
 begin
@@ -112,7 +112,7 @@ begin
   l_abeClientInformation := p_abeClientInformation;
   if (AbeLicenseInterfaceFactory__u_isTimeToGetKey_0(this) <> 0) then
   begin
-    Result := jm_get_1__hO(this, l_abeClientInformation);
+    Result := jm_get_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
     Exit;
   end
   else
@@ -122,10 +122,11 @@ begin
   end;
   Result := 0;
 end;
-function AbeLicenseInterfaceFactory__m_get_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function AbeLicenseInterfaceFactory__m_get_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_licenseClient: Integer;
+  jreturn_N70093: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -147,7 +148,7 @@ begin
     begin
       Break;
     end;
-    AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, jm_get_1__hO(l_licenseClient, l_abeClientInformation));
+    AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, jm_get_1__hO__xAbeClientInformationInterface(l_licenseClient, l_abeClientInformation));
     if (jexc <> 0) then
     begin
       Break;
@@ -160,7 +161,12 @@ begin
         Break;
       end;
     end;
-    Result := AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this);
+    jreturn_N70093 := AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70093;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_IOException))) then
@@ -190,7 +196,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jthrow(LicensingException__new_1(jr_concat(jr_str(jls_391af6927ed7bf39), jr_classNameOf(this))));
+    jthrow(LicensingException__new_1(jr_concat(jr_str(jls_391af6927ed7bf39), jm_getName_0(Object__m_getClass_0(this)))));
     if (jexc <> 0) then
     begin
       Result := 0;

@@ -66,7 +66,7 @@ begin
   Result := OpenGLESImageTranslate__sget_instance();
   Exit;
 end;
-function OpenGLESImageTranslate__m_translate_4__pOODD(this: Integer; p_gl: Integer; p_openGLESImage: Integer; p_x: Integer; p_y: Integer): Integer;
+function OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float(this: Integer; p_gl: Integer; p_openGLESImage: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_gl: Integer;
   l_openGLESImage: Integer;
@@ -80,7 +80,7 @@ begin
   l_y := p_y;
   Result := 0;
 end;
-function OpenGLESImageTranslate__m_translate2_2__pOO(this: Integer; p_gl: Integer; p_openGLESImage: Integer): Integer;
+function OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage(this: Integer; p_gl: Integer; p_openGLESImage: Integer): Integer;
 var
   l_gl: Integer;
   l_openGLESImage: Integer;

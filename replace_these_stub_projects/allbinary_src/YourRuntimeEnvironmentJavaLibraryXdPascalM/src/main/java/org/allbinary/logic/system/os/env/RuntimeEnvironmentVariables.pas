@@ -96,6 +96,7 @@ var
   l_index: Integer;
   l_key: Integer;
   l_value: Integer;
+  jreturn_N73557: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -197,7 +198,12 @@ begin
     begin
       Break;
     end;
-    Result := l_environmentVariables;
+    jreturn_N73557 := l_environmentVariables;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73557;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -225,12 +231,18 @@ begin
 end;
 function RuntimeEnvironmentVariables__m_getTempDir_0(this: Integer): Integer;
 var
+  jreturn_N73779: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := System__s_getProperty_1__hS(jr_str(jls_72fe8961e9cad6df));
+    jreturn_N73779 := System__s_getProperty_1__hS(jr_str(jls_72fe8961e9cad6df));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73779;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -258,12 +270,18 @@ begin
 end;
 function RuntimeEnvironmentVariables__m_getLibraryPath_0(this: Integer): Integer;
 var
+  jreturn_N74016: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := System__s_getProperty_1__hS(jr_str(jls_23d614263166ca48));
+    jreturn_N74016 := System__s_getProperty_1__hS(jr_str(jls_23d614263166ca48));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74016;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -291,12 +309,18 @@ begin
 end;
 function RuntimeEnvironmentVariables__m_getClassPath_0(this: Integer): Integer;
 var
+  jreturn_N74253: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := System__s_getProperty_1__hS(jr_str(jls_64cf13a666c09982));
+    jreturn_N74253 := System__s_getProperty_1__hS(jr_str(jls_64cf13a666c09982));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74253;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -367,12 +391,18 @@ begin
 end;
 function RuntimeEnvironmentVariables__m_getUserHome_0(this: Integer): Integer;
 var
+  jreturn_N74808: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := System__s_getProperty_1__hS(jr_str(jls_0b46720a14b051e3));
+    jreturn_N74808 := System__s_getProperty_1__hS(jr_str(jls_0b46720a14b051e3));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74808;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -400,12 +430,18 @@ begin
 end;
 function RuntimeEnvironmentVariables__m_getUserDir_0(this: Integer): Integer;
 var
+  jreturn_N75045: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := System__s_getProperty_1__hS(jr_str(jls_7048547f254b8054));
+    jreturn_N75045 := System__s_getProperty_1__hS(jr_str(jls_7048547f254b8054));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75045;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -93,9 +93,9 @@ var
   l_commonStrings: Integer;
   l_stringBuffer: Integer;
   l_column: Integer;
-  jfirst_N67260: Boolean;
+  jfirst_N68153: Boolean;
   l_row: Integer;
-  jfirst_N67268: Boolean;
+  jfirst_N68161: Boolean;
 begin
   Result := 0;
   l_columns := p_columns;
@@ -151,27 +151,27 @@ begin
   CellPositionFactory__uset_columns(this, l_columns);
   CellPositionFactory__uset_rows(this, l_rows);
   l_column := 0;
-  jfirst_N67260 := True;
+  jfirst_N68153 := True;
   while True do
   begin
-    if (not jfirst_N67260) then
+    if (not jfirst_N68153) then
     begin
       l_column := (l_column + 1);
     end;
-    jfirst_N67260 := False;
+    jfirst_N68153 := False;
     if (not (l_column < l_columns)) then
     begin
       Break;
     end;
     l_row := 0;
-    jfirst_N67268 := True;
+    jfirst_N68161 := True;
     while True do
     begin
-      if (not jfirst_N67268) then
+      if (not jfirst_N68161) then
       begin
         l_row := (l_row + 1);
       end;
-      jfirst_N67268 := False;
+      jfirst_N68161 := False;
       if (not (l_row < l_rows)) then
       begin
         Break;
@@ -198,6 +198,7 @@ function CellPositionFactory__m_getInstanceColRow_2__pII(this: Integer; p_i_colu
 var
   l_i_column: Integer;
   l_i_row: Integer;
+  jreturn_N68405: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -206,7 +207,12 @@ begin
   l_i_row := p_i_row;
   while True do
   begin
-    Result := jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row);
+    jreturn_N68405 := jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68405;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

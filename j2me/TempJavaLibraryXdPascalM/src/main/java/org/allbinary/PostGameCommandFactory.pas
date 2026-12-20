@@ -71,7 +71,7 @@ begin
   end;
   Result := 0;
 end;
-function PostGameCommandFactory__m_addCommands_1__pO(this: Integer; p_canvas: Integer): Integer;
+function PostGameCommandFactory__m_addCommands_1__pO__xCanvas(this: Integer; p_canvas: Integer): Integer;
 var
   l_canvas: Integer;
 begin

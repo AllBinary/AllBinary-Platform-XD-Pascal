@@ -73,22 +73,22 @@ begin
   Result := InitInfo2__sget_instance();
   Exit;
 end;
-function InitInfo2__m_isTestHtmlPathValid_1__pO(this: Integer; p_value: Integer): Integer;
+function InitInfo2__m_isTestHtmlPathValid_1__pO__xAbPath(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin
   Result := 0;
   l_value := p_value;
-  Result := jm_create_1__hO(InitInfo2__uget_directory(this), l_value);
+  Result := jm_create_1__hO__xAbPath(InitInfo2__uget_directory(this), l_value);
   Exit;
 end;
-function InitInfo2__m_isMainPathValid_1__pO(this: Integer; p_value: Integer): Integer;
+function InitInfo2__m_isMainPathValid_1__pO__xAbPath(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin
   Result := 0;
   l_value := p_value;
-  Result := jm_create_1__hO(InitInfo2__uget_directory(this), l_value);
+  Result := jm_create_1__hO__xAbPath(InitInfo2__uget_directory(this), l_value);
   Exit;
 end;
 

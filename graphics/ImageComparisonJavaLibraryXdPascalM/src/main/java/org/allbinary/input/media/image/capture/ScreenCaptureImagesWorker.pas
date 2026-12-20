@@ -99,7 +99,7 @@ begin
   ScreenCaptureImagesWorker__uset_running(this, l_running);
   Result := 0;
 end;
-function ScreenCaptureImagesWorker__m_setThread_1__pO(this: Integer; p_thread: Integer): Integer;
+function ScreenCaptureImagesWorker__m_setThread_1__pO__xThread(this: Integer; p_thread: Integer): Integer;
 var
   l_thread: Integer;
 begin
@@ -151,7 +151,7 @@ begin
         Break;
       end;
       ScreenCaptureImagesWorker__sset_index((ScreenCaptureImagesWorker__sget_index() + 1));
-      jm_add_1__hO(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame));
+      jm_add_1__hO__xBufferedImageFrameCacheable(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame));
       if (jexc <> 0) then
       begin
         Break;
@@ -161,7 +161,7 @@ begin
       begin
         Break;
       end;
-      ScreenCaptureImagesWorker__u_fireEvent_1__hO(this, l_capturedImageEvent);
+      ScreenCaptureImagesWorker__u_fireEvent_1__hO__xCapturedImageWorkerResultsEvent(this, l_capturedImageEvent);
       if (jexc <> 0) then
       begin
         Break;

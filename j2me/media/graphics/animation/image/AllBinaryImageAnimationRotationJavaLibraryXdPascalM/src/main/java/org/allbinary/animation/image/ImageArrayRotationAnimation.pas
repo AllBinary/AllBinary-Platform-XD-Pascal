@@ -52,7 +52,7 @@ begin
     Exit;
   end;
   ImageArrayRotationAnimation__initFields(this);
-  jm_initImageArray_3__hAOI(this, l_imageArray, l_angleInfo, l_totalAngle);
+  jm_initImageArray_3__hAOI__xImageA_AngleInfo_int(this, l_imageArray, l_angleInfo, l_totalAngle);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -75,7 +75,7 @@ begin
   end;
   Result := this;
 end;
-function ImageArrayRotationAnimation__m_initImageArray_3__pAOI(this: Integer; p_imageArray: Integer; p_angleInfo: Integer; p_totalAngle: Integer): Integer;
+function ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int(this: Integer; p_imageArray: Integer; p_angleInfo: Integer; p_totalAngle: Integer): Integer;
 var
   l_imageArray: Integer;
   l_angleInfo: Integer;
@@ -108,13 +108,13 @@ begin
   end;
   Result := 0;
 end;
-function ImageArrayRotationAnimation__m_setImageArray_1__pA(this: Integer; p_imageArray: Integer): Integer;
+function ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA(this: Integer; p_imageArray: Integer): Integer;
 var
   l_imageArray: Integer;
 begin
   Result := 0;
   l_imageArray := p_imageArray;
-  ImageArrayBaseRotationAnimation__m_setImageArray_1__hA(this, l_imageArray);
+  ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA(this, l_imageArray);
   if (jexc <> 0) then
   begin
     Result := 0;

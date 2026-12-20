@@ -71,7 +71,7 @@ begin
   Result := BasicTerrainInfo__uget_angle(this);
   Exit;
 end;
-function BasicTerrainInfo__m_setAngle_1__pO(this: Integer; p_angle: Integer): Integer;
+function BasicTerrainInfo__m_setAngle_1__pO__xAngle(this: Integer; p_angle: Integer): Integer;
 var
   l_angle: Integer;
 begin

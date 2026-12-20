@@ -54,15 +54,15 @@ function PaintableLayerComposite__m_paint_1__pO__xGraphics(this: Integer; p_grap
 var
   l_graphics: Integer;
   l_index: Integer;
-  jfirst_N66746: Boolean;
+  jfirst_N67620: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
   l_index := jr_alen(PaintableLayerComposite__uget_paintableArray(this));
-  jfirst_N66746 := True;
+  jfirst_N67620 := True;
   while True do
   begin
-    jfirst_N66746 := False;
+    jfirst_N67620 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -86,16 +86,16 @@ var
   l_graphics: Integer;
   l_paintableInterface: Integer;
   l_index: Integer;
-  jfirst_N66956: Boolean;
+  jfirst_N67830: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
   l_paintableInterface := 0;
   l_index := jr_alen(PaintableLayerComposite__uget_paintableArray(this));
-  jfirst_N66956 := True;
+  jfirst_N67830 := True;
   while True do
   begin
-    jfirst_N66956 := False;
+    jfirst_N67830 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

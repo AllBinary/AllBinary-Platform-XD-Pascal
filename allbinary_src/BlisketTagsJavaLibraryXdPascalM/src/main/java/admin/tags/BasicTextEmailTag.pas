@@ -75,6 +75,7 @@ var
   l_propertiesHashMap: Integer;
   l_anyType: Integer;
   l_method: Integer;
+  jreturn_N71657: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -101,7 +102,7 @@ begin
     begin
       Break;
     end;
-    l_method := jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str(jls_2541d938b0a58946), 0);
+    l_method := jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str(jls_2541d938b0a58946), 0);
     if (jexc <> 0) then
     begin
       Break;
@@ -111,7 +112,12 @@ begin
     begin
       Break;
     end;
-    Result := jr_str(jls_54d0d6b217ae79f3);
+    jreturn_N71657 := jr_str(jls_54d0d6b217ae79f3);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71657;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -140,17 +146,23 @@ begin
 end;
 function BasicTextEmailTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N71947: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    jm_print_1(jm_getOut_0(BasicTextEmailTag__uget_pageContext(this)), jr_strOf(jm_send_0(this)));
+    jm_print_1__hO(jm_getOut_0(BasicTextEmailTag__uget_pageContext(this)), jm_send_0(this));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := BasicTextEmailTag__uget_SKIP_BODY(this);
+    jreturn_N71947 := BasicTextEmailTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71947;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

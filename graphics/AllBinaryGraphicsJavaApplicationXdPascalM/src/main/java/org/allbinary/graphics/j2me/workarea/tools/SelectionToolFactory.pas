@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function SelectionToolFactory__m_getInstance_1__pO(this: Integer; p_canvasJPanel: Integer): Integer;
+function SelectionToolFactory__m_getInstance_1__pO__xCanvasJPanel(this: Integer; p_canvasJPanel: Integer): Integer;
 var
   l_canvasJPanel: Integer;
 begin

@@ -79,7 +79,7 @@ begin
   Result := WaypointRunnableSelectedLogHelper__sget_instanceC();
   Exit;
 end;
-function WaypointRunnableSelectedLogHelper__m_start_1__pO(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
+function WaypointRunnableSelectedLogHelper__m_start_1__pO__xPathFindingLayerInterface(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
 var
   l_pathFindingLayerInterface: Integer;
 begin
@@ -93,7 +93,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointRunnableSelectedLogHelper__m_end_1__pO(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
+function WaypointRunnableSelectedLogHelper__m_end_1__pO__xPathFindingLayerInterface(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
 var
   l_pathFindingLayerInterface: Integer;
 begin

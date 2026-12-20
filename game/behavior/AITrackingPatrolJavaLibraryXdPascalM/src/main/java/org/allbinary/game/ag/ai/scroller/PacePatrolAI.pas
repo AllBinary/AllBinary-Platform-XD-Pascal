@@ -71,7 +71,7 @@ begin
   end;
   Result := this;
 end;
-function PacePatrolAI__m_processAI_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_direction: Integer;
@@ -160,7 +160,7 @@ var
   l_directionCompositeInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79276: Boolean;
+  jfirst_N79449: Boolean;
   l_x: Integer;
   l_y: Integer;
   l_yDistance: Integer;
@@ -192,14 +192,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N79276 := True;
+  jfirst_N79449 := True;
   while True do
   begin
-    if (not jfirst_N79276) then
+    if (not jfirst_N79449) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79276 := False;
+    jfirst_N79449 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -277,7 +277,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function PacePatrolAI__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -291,7 +291,7 @@ begin
   end;
   Result := 0;
 end;
-function PacePatrolAI__m_onMovement_1__pO(this: Integer; p_trackingEvent: Integer): Integer;
+function PacePatrolAI__m_onMovement_1__pO__xTrackingEvent(this: Integer; p_trackingEvent: Integer): Integer;
 var
   l_trackingEvent: Integer;
 begin

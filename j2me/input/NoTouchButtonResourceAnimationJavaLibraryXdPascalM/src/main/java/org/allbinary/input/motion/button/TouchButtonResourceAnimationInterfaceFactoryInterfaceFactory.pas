@@ -61,7 +61,7 @@ var
 begin
   Result := 0;
   l_level := p_level;
-  jm_initImageCache_2__hUI(this, ImageCacheFactory__s_getInstance_0(), l_level);
+  jm_initImageCache_2__hUI__xImageCache_int(this, ImageCacheFactory__s_getInstance_0(), l_level);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -69,7 +69,7 @@ begin
   end;
   Result := 0;
 end;
-function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this: Integer; p_imageCache: Integer; p_level: Integer): Integer;
+function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(this: Integer; p_imageCache: Integer; p_level: Integer): Integer;
 var
   l_imageCache: Integer;
   l_level: Integer;

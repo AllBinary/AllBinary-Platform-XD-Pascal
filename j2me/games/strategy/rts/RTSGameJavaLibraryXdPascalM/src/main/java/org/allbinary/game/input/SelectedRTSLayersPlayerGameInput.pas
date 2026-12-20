@@ -133,7 +133,7 @@ begin
   end;
   Result := this;
 end;
-function SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
   l_geographicMapCompositeInterface: Integer;
@@ -148,19 +148,19 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(SelectedRTSLayersPlayerGameInput__uget_upgradeGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(SelectedRTSLayersPlayerGameInput__uget_upgradeGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(SelectedRTSLayersPlayerGameInput__uget_noMoneyGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(SelectedRTSLayersPlayerGameInput__uget_noMoneyGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(SelectedRTSLayersPlayerGameInput__uget_downgradeGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(SelectedRTSLayersPlayerGameInput__uget_downgradeGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -168,7 +168,7 @@ begin
   end;
   Result := 0;
 end;
-function SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO(this: Integer; p_rtsLayer: Integer): Integer;
+function SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer(this: Integer; p_rtsLayer: Integer): Integer;
 var
   l_rtsLayer: Integer;
 begin
@@ -190,7 +190,7 @@ function SelectedRTSLayersPlayerGameInput__m_upgrade_0(this: Integer): Integer;
 var
   l_anyChanged: Integer;
   l_index: Integer;
-  jfirst_N90781: Boolean;
+  jfirst_N90890: Boolean;
   l_rtsLayer: Integer;
   l_capital: Integer;
   l_upgradeCost: Integer;
@@ -199,14 +199,14 @@ begin
   Result := 0;
   l_anyChanged := 0;
   l_index := (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1);
-  jfirst_N90781 := True;
+  jfirst_N90890 := True;
   while True do
   begin
-    if (not jfirst_N90781) then
+    if (not jfirst_N90890) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N90781 := False;
+    jfirst_N90890 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -231,7 +231,7 @@ begin
       if (l_upgradeCost <= jm_getTotalMoney_0(l_capital)) then
       begin
         l_anyChanged := 1;
-        jm_add_1__hU(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this), UpgradeSound__s_getInstance_0());
+        jm_add_1__hU__xSound(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this), UpgradeSound__s_getInstance_0());
         if (jexc <> 0) then
         begin
           Break;
@@ -257,7 +257,7 @@ begin
       end
       else
       begin
-        jm_add_1__hU(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this), ErrorSound__s_getInstance_0());
+        jm_add_1__hU__xSound(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this), ErrorSound__s_getInstance_0());
         if (jexc <> 0) then
         begin
           Break;
@@ -299,7 +299,7 @@ function SelectedRTSLayersPlayerGameInput__m_downgrade_0(this: Integer): Integer
 var
   l_anyChanged: Integer;
   l_index: Integer;
-  jfirst_N91596: Boolean;
+  jfirst_N91705: Boolean;
   l_rtsLayer: Integer;
   l_downgradeCost: Integer;
   l_capital: Integer;
@@ -308,10 +308,10 @@ begin
   Result := 0;
   l_anyChanged := 0;
   l_index := jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this));
-  jfirst_N91596 := True;
+  jfirst_N91705 := True;
   while True do
   begin
-    jfirst_N91596 := False;
+    jfirst_N91705 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -325,7 +325,7 @@ begin
     if (jm_isDowngradeable_0(l_rtsLayer) <> 0) then
     begin
       l_anyChanged := 1;
-      jm_add_1__hU(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this), DowngradeSound__s_getInstance_0());
+      jm_add_1__hU__xSound(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this), DowngradeSound__s_getInstance_0());
       if (jexc <> 0) then
       begin
         Break;
@@ -422,13 +422,13 @@ begin
   end;
   Result := 0;
 end;
-function SelectedRTSLayersPlayerGameInput__m_processInput_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
   l_size: Integer;
   l_key: Integer;
   l_index: Integer;
-  jfirst_N92598: Boolean;
+  jfirst_N92707: Boolean;
   l_gameKeyEvent: Integer;
   l_e: Integer;
 begin
@@ -443,14 +443,14 @@ begin
     end;
     l_key := 0;
     l_index := 0;
-    jfirst_N92598 := True;
+    jfirst_N92707 := True;
     while True do
     begin
-      if (not jfirst_N92598) then
+      if (not jfirst_N92707) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N92598 := False;
+      jfirst_N92707 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -517,7 +517,7 @@ begin
   Result := SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this);
   Exit;
 end;
-function SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(this: Integer; p_selectedLayer: Integer): Integer;
+function SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer(this: Integer; p_selectedLayer: Integer): Integer;
 var
   l_selectedLayer: Integer;
 begin
@@ -559,7 +559,7 @@ begin
   SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(this, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this));
   Result := 0;
 end;
-function SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(this: Integer; p_selectedLayer: Integer): Integer;
+function SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer(this: Integer; p_selectedLayer: Integer): Integer;
 var
   l_selectedLayer: Integer;
   l_stringBuffer: Integer;
@@ -666,7 +666,7 @@ function SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this: Intege
 var
   l_stringBuffer: Integer;
   l_index: Integer;
-  jfirst_N94374: Boolean;
+  jfirst_N94483: Boolean;
   l_rtsLayer: Integer;
 begin
   Result := 0;
@@ -695,14 +695,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1);
-  jfirst_N94374 := True;
+  jfirst_N94483 := True;
   while True do
   begin
-    if (not jfirst_N94374) then
+    if (not jfirst_N94483) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N94374 := False;
+    jfirst_N94483 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -729,7 +729,7 @@ function SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this: Inte
 var
   l_stringBuffer: Integer;
   l_index: Integer;
-  jfirst_N94746: Boolean;
+  jfirst_N94855: Boolean;
   l_rtsLayer: Integer;
 begin
   Result := 0;
@@ -758,14 +758,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1);
-  jfirst_N94746 := True;
+  jfirst_N94855 := True;
   while True do
   begin
-    if (not jfirst_N94746) then
+    if (not jfirst_N94855) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N94746 := False;
+    jfirst_N94855 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -797,19 +797,19 @@ end;
 function SelectedRTSLayersPlayerGameInput__m_deselectAll_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N94977: Boolean;
+  jfirst_N95086: Boolean;
   l_rtsLayer: Integer;
 begin
   Result := 0;
   l_index := (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1);
-  jfirst_N94977 := True;
+  jfirst_N95086 := True;
   while True do
   begin
-    if (not jfirst_N94977) then
+    if (not jfirst_N95086) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N94977 := False;
+    jfirst_N95086 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

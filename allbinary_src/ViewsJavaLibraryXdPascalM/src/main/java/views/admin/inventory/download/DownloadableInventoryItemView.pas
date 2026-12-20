@@ -135,7 +135,7 @@ end;
 function DownloadableInventoryItemView__m_getFormData_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_setRequestHashMap_1__hU(this, jm_toHashMap_0(MultipartRequestParams__new_1(DownloadableInventoryItemView__uget_request(this))));
+  jm_setRequestHashMap_1__hU__xHashMap(this, jm_toHashMap_0(MultipartRequestParams__new_1(DownloadableInventoryItemView__uget_request(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -162,14 +162,14 @@ begin
   end;
   if (DownloadableInventoryItemView__uget_downloadableItem(this) <> 0) then
   begin
-    jm_add_1__hO(l_vector, DownloadableItemView__new_1(DownloadableInventoryItemView__uget_downloadableItem(this)));
+    jm_add_1__hO__xDownloadableItemView(l_vector, DownloadableItemView__new_1(DownloadableInventoryItemView__uget_downloadableItem(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
   end;
-  jm_addDomNodeInterface_1__hO(this, BasicItemView__new_2(DownloadableInventoryItemView__uget_itemInterface(this), l_vector));
+  jm_addDomNodeInterface_1__hO__xBasicItemView(this, BasicItemView__new_2(DownloadableInventoryItemView__uget_itemInterface(this), l_vector));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -179,6 +179,7 @@ begin
 end;
 function DownloadableInventoryItemView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N78092: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -189,7 +190,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N78092 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78092;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -219,7 +225,7 @@ begin
   end;
   Result := 0;
 end;
-function DownloadableInventoryItemView__m_processFile_1__pO(this: Integer; p_fileItem: Integer): Integer;
+function DownloadableInventoryItemView__m_processFile_1__pO__xFileItem(this: Integer; p_fileItem: Integer): Integer;
 var
   l_fileItem: Integer;
   l_fileName: Integer;
@@ -303,7 +309,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_write_2__hOO(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(l_byteArray), l_file);
+  jm_write_2__hOO__xByteArrayInputStream_AbFile(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(l_byteArray), l_file);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -311,7 +317,7 @@ begin
   end;
   Result := 0;
 end;
-function DownloadableInventoryItemView__m_unzip_1__pO(this: Integer; p_fileItem: Integer): Integer;
+function DownloadableInventoryItemView__m_unzip_1__pO__xFileItem(this: Integer; p_fileItem: Integer): Integer;
 var
   l_fileItem: Integer;
   l_fileName: Integer;
@@ -369,7 +375,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_unzip_3__hSOS(ZipFileUtil__s_getInstance_0(), l_fullPath, l_file, l_fileName);
+  jm_unzip_3__hSOS__xString_AbFile_String(ZipFileUtil__s_getInstance_0(), l_fullPath, l_file, l_fileName);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -453,7 +459,7 @@ begin
   Result := jm_toString_0(l_stringBuffer);
   Exit;
 end;
-function DownloadableInventoryItemView__m_setRequestHashMap_1__pO(this: Integer; p_requestHashMap: Integer): Integer;
+function DownloadableInventoryItemView__m_setRequestHashMap_1__pO__xHashMap(this: Integer; p_requestHashMap: Integer): Integer;
 var
   l_requestHashMap: Integer;
 begin

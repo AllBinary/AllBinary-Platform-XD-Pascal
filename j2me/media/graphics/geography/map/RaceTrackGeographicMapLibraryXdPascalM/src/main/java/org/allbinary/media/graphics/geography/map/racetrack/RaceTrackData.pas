@@ -128,7 +128,7 @@ begin
   end;
   Result := this;
 end;
-function RaceTrackData__m_setMapArray_1__pA(this: Integer; p_mapArray: Integer): Integer;
+function RaceTrackData__m_setMapArray_1__pA__xintAA(this: Integer; p_mapArray: Integer): Integer;
 var
   l_mapArray: Integer;
 begin
@@ -143,7 +143,7 @@ begin
   Result := RaceTrackData__uget_mapArray(this);
   Exit;
 end;
-function RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA(this: Integer; p_cellTypeIdToGeographicMapCellTypeArray: Integer): Integer;
+function RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA(this: Integer; p_cellTypeIdToGeographicMapCellTypeArray: Integer): Integer;
 var
   l_cellTypeIdToGeographicMapCellTypeArray: Integer;
 begin
@@ -194,7 +194,7 @@ begin
   Result := RaceTrackData__uget_overPassGeographicMapCellPositionArray(this);
   Exit;
 end;
-function RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA(this: Integer; p_overPassGeographicMapCellPositionArray: Integer): Integer;
+function RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA(this: Integer; p_overPassGeographicMapCellPositionArray: Integer): Integer;
 var
   l_overPassGeographicMapCellPositionArray: Integer;
 begin
@@ -209,7 +209,7 @@ begin
   Result := RaceTrackData__uget_tileSetImage(this);
   Exit;
 end;
-function RaceTrackData__m_setTileSetImage_1__pO(this: Integer; p_tileSetImage: Integer): Integer;
+function RaceTrackData__m_setTileSetImage_1__pO__xImage(this: Integer; p_tileSetImage: Integer): Integer;
 var
   l_tileSetImage: Integer;
 begin
@@ -224,7 +224,7 @@ begin
   Result := RaceTrackData__uget_miniTileSetImage(this);
   Exit;
 end;
-function RaceTrackData__m_setMiniTileSetImage_1__pO(this: Integer; p_miniTileSetImage: Integer): Integer;
+function RaceTrackData__m_setMiniTileSetImage_1__pO__xImage(this: Integer; p_miniTileSetImage: Integer): Integer;
 var
   l_miniTileSetImage: Integer;
 begin
@@ -263,7 +263,7 @@ begin
   RaceTrackData__uset_miniCellHeight(this, l_miniCellHeight);
   Result := 0;
 end;
-function RaceTrackData__m_setId_1__pO(this: Integer; p_id: Integer): Integer;
+function RaceTrackData__m_setId_1__pO__xInteger(this: Integer; p_id: Integer): Integer;
 var
   l_id: Integer;
 begin

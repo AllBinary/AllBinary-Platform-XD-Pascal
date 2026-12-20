@@ -192,13 +192,13 @@ begin
       end;
       if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
       begin
-        jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this), XmlDocumentHelper__s_toString_1__hO(l_document), this, jr_str(jls_6a25fe0f72f30206));
+        jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this), XmlDocumentHelper__s_toString_1__hO__xDocument(l_document), this, jr_str(jls_6a25fe0f72f30206));
         if (jexc <> 0) then
         begin
           Break;
         end;
       end;
-      jm_setCategoryLoader_1__hO(this, l_requestNode);
+      jm_setCategoryLoader_1__hO__xNode(this, l_requestNode);
       if (jexc <> 0) then
       begin
         Break;
@@ -213,7 +213,7 @@ begin
       begin
         Break;
       end;
-      CategoryRequestHelper__uset_categoryInterface(this, jm_getRootInstanceFromNode_1__hO(StoreCategoryFactory__new_1(CategoryRequestHelper__uget_transformInfoInterface(this)), l_categoryNode));
+      CategoryRequestHelper__uset_categoryInterface(this, jm_getRootInstanceFromNode_1__hO__xNode(StoreCategoryFactory__new_1(CategoryRequestHelper__uget_transformInfoInterface(this)), l_categoryNode));
       if (jexc <> 0) then
       begin
         Break;
@@ -251,7 +251,7 @@ begin
             Break;
           end;
         end;
-        CategoryRequestHelper__uset_childCategoryInterface(this, jm_getInstance_1__hO(StoreCategoryFactory__new_1(CategoryRequestHelper__uget_transformInfoInterface(this)), l_childCategoryNode));
+        CategoryRequestHelper__uset_childCategoryInterface(this, jm_getInstance_1__hO__xNode(StoreCategoryFactory__new_1(CategoryRequestHelper__uget_transformInfoInterface(this)), l_childCategoryNode));
         if (jexc <> 0) then
         begin
           Break;
@@ -298,7 +298,7 @@ begin
   end;
   Result := 0;
 end;
-function CategoryRequestHelper__m_setCategoryLoader_1__pO(this: Integer; p_requestNode: Integer): Integer;
+function CategoryRequestHelper__m_setCategoryLoader_1__pO__xNode(this: Integer; p_requestNode: Integer): Integer;
 var
   l_requestNode: Integer;
   l_storeNameNode: Integer;
@@ -316,7 +316,7 @@ begin
   end;
   if (l_storeNameNode <> 0) then
   begin
-    l_storeName := DomNodeHelper__s_getTextNodeValue_1__hO(l_storeNameNode);
+    l_storeName := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_storeNameNode);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -351,7 +351,7 @@ begin
         Result := 0;
         Exit;
       end;
-      CategoryRequestHelper__uset_categoryLoaderInterface(this, CategoryLoaderFactory__s_getInstance_1__hO(l_storeCategoryFactory));
+      CategoryRequestHelper__uset_categoryLoaderInterface(this, CategoryLoaderFactory__s_getInstance_1__hO__xStoreCategoryFactory(l_storeCategoryFactory));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -373,6 +373,7 @@ end;
 function CategoryRequestHelper__m_insert_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N78697: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -401,7 +402,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N78697 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78697;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -431,8 +437,10 @@ end;
 function CategoryRequestHelper__m_delete_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N79293: Integer;
   l_e: Integer;
   l_error: Integer;
+  jreturn_N79502: Integer;
   l_e2: Integer;
 begin
   Result := 0;
@@ -464,7 +472,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N79293 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79293;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -486,7 +499,12 @@ begin
           Break;
         end;
       end;
-      Result := l_error;
+      jreturn_N79502 := l_error;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N79502;
       Exit;
     end;
     if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -523,6 +541,7 @@ function CategoryRequestHelper__m_viewCategory_0(this: Integer): Integer;
 var
   l_document: Integer;
   l_xmlString: Integer;
+  jreturn_N79991: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -534,7 +553,7 @@ begin
     begin
       Break;
     end;
-    l_xmlString := XmlDocumentHelper__s_toString_1__hO(l_document);
+    l_xmlString := XmlDocumentHelper__s_toString_1__hO__xDocument(l_document);
     if (jexc <> 0) then
     begin
       Break;
@@ -547,7 +566,12 @@ begin
         Break;
       end;
     end;
-    Result := l_xmlString;
+    jreturn_N79991 := l_xmlString;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79991;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -577,6 +601,7 @@ end;
 function CategoryRequestHelper__m_viewCategories_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N80398: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -596,7 +621,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N80398 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N80398;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -626,6 +656,7 @@ end;
 function CategoryRequestHelper__m_update_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N80785: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -641,7 +672,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N80785 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N80785;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -73,7 +73,7 @@ begin
   Result := BuildingPropertiesFactory__sget_instance();
   Exit;
 end;
-function BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO(this: Integer; p_buildingLayer: Integer): Integer;
+function BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer(this: Integer; p_buildingLayer: Integer): Integer;
 var
   l_buildingLayer: Integer;
 begin
@@ -82,7 +82,7 @@ begin
   Result := (jidiv(10000, jm_getMaxLevel_0(l_buildingLayer)) + jirem(10000, jm_getMaxLevel_0(l_buildingLayer)));
   Exit;
 end;
-function BuildingPropertiesFactory__m_getDamageFloaters_1__pO(this: Integer; p_buildingLayer: Integer): Integer;
+function BuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer(this: Integer; p_buildingLayer: Integer): Integer;
 var
   l_buildingLayer: Integer;
   l_damageFloaters: Integer;
@@ -117,7 +117,7 @@ begin
   Result := l_damageFloaters;
   Exit;
 end;
-function BuildingPropertiesFactory__m_getHealthBar_1__pO(this: Integer; p_buildingLayer: Integer): Integer;
+function BuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer(this: Integer; p_buildingLayer: Integer): Integer;
 var
   l_buildingLayer: Integer;
   l_healthBar: Integer;
@@ -148,7 +148,7 @@ begin
   Result := jm_createHashtable_0(StdUtil__s_getInstance_0());
   Exit;
 end;
-function BuildingPropertiesFactory__m_getTrackingEvent_1__pO(this: Integer; p_buildingLayer: Integer): Integer;
+function BuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer(this: Integer; p_buildingLayer: Integer): Integer;
 var
   l_buildingLayer: Integer;
 begin

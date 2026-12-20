@@ -251,7 +251,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageCache__m_addListener_1__pO(this: Integer; p_renderer: Integer): Integer;
+function ImageCache__m_addListener_1__pO__xAny(this: Integer; p_renderer: Integer): Integer;
 var
   l_renderer: Integer;
 begin
@@ -339,9 +339,9 @@ begin
           Result := 0;
           Exit;
         end;
-        if (jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation) <> 0) then
+        if (jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation) <> 0) then
         begin
-          jm_remove_1__hO(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation);
+          jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation);
           if (jexc <> 0) then
           begin
             Result := 0;
@@ -358,9 +358,9 @@ begin
         Result := 0;
         Exit;
       end;
-      if (jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation) <> 0) then
+      if (jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation) <> 0) then
       begin
-        jm_remove_1__hO(ImageCache__uget_loadSoonList(this), l_lazyImageRotationAnimation);
+        jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadSoonList(this), l_lazyImageRotationAnimation);
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -377,9 +377,9 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation) <> 0) then
+  if (jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation) <> 0) then
   begin
-    jm_remove_1__hO(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation);
+    jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -387,7 +387,7 @@ begin
     end;
     if (jgetf_layoutIndex(l_lazyImageRotationAnimation) <> 0) then
     begin
-      l_list := jm_getAssociated_1__hO(this, l_lazyImageRotationAnimation);
+      l_list := jm_getAssociated_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -401,7 +401,7 @@ begin
       end;
       if (l_size > 0) then
       begin
-        jm_addAllList_1__hO(ImageCache__uget_loadSoonList(this), l_list);
+        jm_addAllList_1__hO__xBasicArrayList(ImageCache__uget_loadSoonList(this), l_list);
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -516,7 +516,7 @@ begin
     end;
     if (l_lazyImageRotationAnimation <> 0) then
     begin
-      jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation);
+      jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation);
       if (jexc <> 0) then
       begin
         Break;
@@ -530,7 +530,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageCache__m_loadImageForLazyAnimation_1__pO(this: Integer; p_lazyImageRotationAnimation: Integer): Integer;
+function ImageCache__m_loadImageForLazyAnimation_1__pO__xLazyImageRotationAnimation(this: Integer; p_lazyImageRotationAnimation: Integer): Integer;
 var
   l_lazyImageRotationAnimation: Integer;
   l_image: Integer;
@@ -543,7 +543,7 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jm_loadImage_1__hO(this, l_image) <> 0) then
+  if (jm_loadImage_1__hO__xImage(this, l_image) <> 0) then
   begin
     jm_setRealAnimation_0(l_lazyImageRotationAnimation);
     if (jexc <> 0) then
@@ -574,7 +574,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_loadImage_1__hO(this, l_image);
+  jm_loadImage_1__hO__xImage(this, l_image);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -582,7 +582,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageCache__m_loadImage_1__pO(this: Integer; p_image: Integer): Integer;
+function ImageCache__m_loadImage_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
   l_key: Integer;
@@ -625,7 +625,7 @@ begin
       end;
       if (jm_isReady_0(l_image2) <> 0) then
       begin
-        jm_init_2__hOO(this, l_image, l_image2);
+        jm_init_2__hOO__xImage_Image(this, l_image, l_image2);
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -636,7 +636,7 @@ begin
       end
       else
       begin
-        jm_setImage_1__hU(l_image, jm_getImage_0(l_image2));
+        jm_setImage_1__hU__xAny(l_image, jm_getImage_0(l_image2));
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -648,7 +648,7 @@ begin
   Result := 0;
   Exit;
 end;
-function ImageCache__m_init_2__pOO(this: Integer; p_image: Integer; p_image2: Integer): Integer;
+function ImageCache__m_init_2__pOO__xImage_Image(this: Integer; p_image: Integer; p_image2: Integer): Integer;
 var
   l_image: Integer;
   l_image2: Integer;
@@ -656,7 +656,7 @@ begin
   Result := 0;
   l_image := p_image;
   l_image2 := p_image2;
-  jm_init_1__hU(l_image, jm_getImage_0(l_image2));
+  jm_init_1__hU__xAny(l_image, jm_getImage_0(l_image2));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -678,7 +678,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_image := jm_createImageFromInputStream_1__hO(ImageFactory__s_getInstance_0(), l_inputStream);
+  l_image := jm_createImageFromInputStream_1__hO__xInputStream(ImageFactory__s_getInstance_0(), l_inputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -755,7 +755,7 @@ begin
         end;
         ImageCache__uset_nextIndex(this, (ImageCache__uget_nextIndex(this) + 1));
       end;
-      jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image);
+      jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -766,7 +766,7 @@ begin
   Result := l_image;
   Exit;
 end;
-function ImageCache__m_getWithKey_1__pO(this: Integer; p_key: Integer): Integer;
+function ImageCache__m_getWithKey_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
   l_image: Integer;
@@ -775,7 +775,7 @@ var
 begin
   Result := 0;
   l_key := p_key;
-  l_image := jm_getImage_1__hO(this, l_key);
+  l_image := jm_getImage_1__hO__xAny(this, l_key);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -786,7 +786,7 @@ begin
     l_inputStream := 0;
     while True do
     begin
-      l_image := jm_createImageFromInputStream_2__hOO(this, l_key, l_inputStream);
+      l_image := jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_inputStream);
       if (jexc <> 0) then
       begin
         Break;
@@ -803,7 +803,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_8f93719c01c8bab8)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_inputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)));
+      jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_8f93719c01c8bab8)), jm_toString_1__hO__xInputStream(StringUtil__s_getInstance_0(), l_inputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -833,7 +833,7 @@ begin
         Result := 0;
         Exit;
       end;
-      l_image := jm_createImageFromInputStream_2__hOO(this, l_key, l_inputStream);
+      l_image := jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_inputStream);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -845,7 +845,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_put_2__hOO(ImageCache__uget_hashtable(this), l_key, l_image);
+    jm_put_2__hOO__xAny_Image(ImageCache__uget_hashtable(this), l_key, l_image);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -855,14 +855,14 @@ begin
   Result := l_image;
   Exit;
 end;
-function ImageCache__m_getIndex_1__pO(this: Integer; p_key: Integer): Integer;
+function ImageCache__m_getIndex_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
   l_gdResources: Integer;
   l_resourceStringArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N99331: Boolean;
+  jfirst_N99571: Boolean;
 begin
   Result := 0;
   l_key := p_key;
@@ -875,14 +875,14 @@ begin
   l_resourceStringArray := jgetf_resourceStringArray(l_gdResources);
   l_size := jr_alen(l_resourceStringArray);
   l_index := 0;
-  jfirst_N99331 := True;
+  jfirst_N99571 := True;
   while True do
   begin
-    if (not jfirst_N99331) then
+    if (not jfirst_N99571) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N99331 := False;
+    jfirst_N99571 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -898,7 +898,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_7f09477b7a02e6f5)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)));
+  jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_7f09477b7a02e6f5)), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -912,7 +912,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageCache__m_createImageFromInputStream_2__pOO(this: Integer; p_key: Integer; p_inputStream: Integer): Integer;
+function ImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream(this: Integer; p_key: Integer; p_inputStream: Integer): Integer;
 var
   l_key: Integer;
   l_inputStream: Integer;
@@ -920,7 +920,7 @@ var
   l_resourceStringArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N99803: Boolean;
+  jfirst_N100043: Boolean;
   l_width: Integer;
   l_height: Integer;
   l_image: Integer;
@@ -937,21 +937,21 @@ begin
   l_resourceStringArray := jgetf_requiredResourcesBeforeLoadingArray(l_gdLazyResources);
   l_size := jr_alen(l_resourceStringArray);
   l_index := 0;
-  jfirst_N99803 := True;
+  jfirst_N100043 := True;
   while True do
   begin
-    if (not jfirst_N99803) then
+    if (not jfirst_N100043) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N99803 := False;
+    jfirst_N100043 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
     if (l_key = jr_aget(l_resourceStringArray, l_index)) then
     begin
-      Result := jm_creatImage_1__hO(this, l_key);
+      Result := jm_creatImage_1__hO__xString(this, l_key);
       Exit;
     end;
   end;
@@ -966,7 +966,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_index := jm_getIndex_1__hO(this, l_key);
+  l_index := jm_getIndex_1__hO__xAny(this, l_key);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -984,13 +984,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_image := jm_createImageLater_3__hOII(this, l_key, l_width, l_height);
+  l_image := jm_createImageLater_3__hOII__xString_int_int(this, l_key, l_width, l_height);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(ImageCache__uget_loadList(this), l_image);
+  jm_add_1__hO__xImage(ImageCache__uget_loadList(this), l_image);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1012,16 +1012,16 @@ begin
   Result := Image__s_createImageLater_3__hSII(l_key, l_width, l_height);
   Exit;
 end;
-function ImageCache__m_getAssociated_1__pO(this: Integer; p_lazyImageRotationAnimation: Integer): Integer;
+function ImageCache__m_getAssociated_1__pO__xLazyImageRotationAnimation(this: Integer; p_lazyImageRotationAnimation: Integer): Integer;
 var
   l_lazyImageRotationAnimation: Integer;
   l_list: Integer;
   l_lazyImageRotationAnimation2: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N100697: Boolean;
+  jfirst_N100937: Boolean;
   l_size2: Integer;
-  jfirst_N100955: Boolean;
+  jfirst_N101195: Boolean;
 begin
   Result := 0;
   l_lazyImageRotationAnimation := p_lazyImageRotationAnimation;
@@ -1039,14 +1039,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N100697 := True;
+  jfirst_N100937 := True;
   while True do
   begin
-    if (not jfirst_N100697) then
+    if (not jfirst_N100937) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N100697 := False;
+    jfirst_N100937 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -1058,7 +1058,7 @@ begin
     end;
     if (jgetf_instanceId(l_lazyImageRotationAnimation2) = jgetf_instanceId(l_lazyImageRotationAnimation)) then
     begin
-      jm_add_1__hO(l_list, l_lazyImageRotationAnimation2);
+      jm_add_1__hO__xLazyImageRotationAnimation(l_list, l_lazyImageRotationAnimation2);
       if (jexc <> 0) then
       begin
         Break;
@@ -1077,19 +1077,19 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N100955 := True;
+  jfirst_N101195 := True;
   while True do
   begin
-    if (not jfirst_N100955) then
+    if (not jfirst_N101195) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N100955 := False;
+    jfirst_N101195 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;
     end;
-    jm_remove_1__hU(ImageCache__uget_loadAfterList(this), jm_get_1__hI(l_list, l_index));
+    jm_remove_1__hU__xAny(ImageCache__uget_loadAfterList(this), jm_get_1__hI(l_list, l_index));
     if (jexc <> 0) then
     begin
       Break;
@@ -1103,13 +1103,13 @@ begin
   Result := l_list;
   Exit;
 end;
-function ImageCache__m_add_1__pO(this: Integer; p_lazyImageRotationAnimation: Integer): Integer;
+function ImageCache__m_add_1__pO__xLazyImageRotationAnimation(this: Integer; p_lazyImageRotationAnimation: Integer): Integer;
 var
   l_lazyImageRotationAnimation: Integer;
 begin
   Result := 0;
   l_lazyImageRotationAnimation := p_lazyImageRotationAnimation;
-  jm_add_1__hO(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation);
+  jm_add_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1117,24 +1117,24 @@ begin
   end;
   Result := 0;
 end;
-function ImageCache__m_insertFirst_1__pO(this: Integer; p_lazyImageRotationAnimation: Integer): Integer;
+function ImageCache__m_insertFirst_1__pO__xLazyImageRotationAnimation(this: Integer; p_lazyImageRotationAnimation: Integer): Integer;
 var
   l_lazyImageRotationAnimation: Integer;
 begin
   Result := 0;
   l_lazyImageRotationAnimation := p_lazyImageRotationAnimation;
-  if (jm_contains_1__hO(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation) <> 0) then
+  if (jm_contains_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation) <> 0) then
   begin
   end
   else
   begin
-    jm_add_1__hO(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation);
+    jm_add_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_remove_1__hO(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation);
+    jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -1181,7 +1181,7 @@ begin
   Result := 1;
   Exit;
 end;
-// jclass NotHTMLProcessor extends ImageCacheBase
+// jclass NotHTMLProcessor extends Processor
 // jfield NotHTMLProcessor jouter
 // jouter NotHTMLProcessor ImageCache
 var NotHTMLProcessor__sinit: Integer = 0;
@@ -1194,7 +1194,7 @@ begin
     Exit;
   end;
   NotHTMLProcessor__sinit := 1;
-  ImageCacheBase__clinit();
+  Processor__clinit();
   Result := 0;
 end;
 function NotHTMLProcessor__initFields(this: Integer): Integer;
@@ -1206,7 +1206,7 @@ function NotHTMLProcessor__init_1(this: Integer; p_jouter: Integer): Integer;
 begin
   Result := 0;
   NotHTMLProcessor__uset_jouter(this, p_jouter);
-  ImageCacheBase__init_0(this);
+  Processor__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1229,10 +1229,10 @@ begin
   end;
   Result := this;
 end;
-function ImageCache__m_process_0(this: Integer): Integer;
+function NotHTMLProcessor__m_process_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_runTask_0(ImageCache__uget_concurrentImageLoadingProcessor(this));
+  jm_runTask_0(NotHTMLProcessor__uget_concurrentImageLoadingProcessor(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1240,7 +1240,7 @@ begin
   end;
   Result := 0;
 end;
-// jclass NotHTMLEndProcessor extends ImageCacheBase
+// jclass NotHTMLEndProcessor extends Processor
 // jfield NotHTMLEndProcessor jouter
 // jouter NotHTMLEndProcessor ImageCache
 var NotHTMLEndProcessor__sinit: Integer = 0;
@@ -1253,7 +1253,7 @@ begin
     Exit;
   end;
   NotHTMLEndProcessor__sinit := 1;
-  ImageCacheBase__clinit();
+  Processor__clinit();
   Result := 0;
 end;
 function NotHTMLEndProcessor__initFields(this: Integer): Integer;
@@ -1265,7 +1265,7 @@ function NotHTMLEndProcessor__init_1(this: Integer; p_jouter: Integer): Integer;
 begin
   Result := 0;
   NotHTMLEndProcessor__uset_jouter(this, p_jouter);
-  ImageCacheBase__init_0(this);
+  Processor__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1288,7 +1288,7 @@ begin
   end;
   Result := this;
 end;
-function ImageCache__m_process_0(this: Integer): Integer;
+function NotHTMLEndProcessor__m_process_0(this: Integer): Integer;
 var
   l_progressCanvas: Integer;
 begin
@@ -1307,7 +1307,7 @@ begin
   end;
   Result := 0;
 end;
-// jclass HTMLEndProcessor extends ImageCacheBase
+// jclass HTMLEndProcessor extends Processor
 // jfield HTMLEndProcessor jouter
 // jouter HTMLEndProcessor ImageCache
 var HTMLEndProcessor__sinit: Integer = 0;
@@ -1320,7 +1320,7 @@ begin
     Exit;
   end;
   HTMLEndProcessor__sinit := 1;
-  ImageCacheBase__clinit();
+  Processor__clinit();
   Result := 0;
 end;
 function HTMLEndProcessor__initFields(this: Integer): Integer;
@@ -1332,7 +1332,7 @@ function HTMLEndProcessor__init_1(this: Integer; p_jouter: Integer): Integer;
 begin
   Result := 0;
   HTMLEndProcessor__uset_jouter(this, p_jouter);
-  ImageCacheBase__init_0(this);
+  Processor__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1355,13 +1355,13 @@ begin
   end;
   Result := this;
 end;
-function ImageCache__m_process_0(this: Integer): Integer;
+function HTMLEndProcessor__m_process_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_progressCanvas: Integer;
 begin
   Result := 0;
-  l_size := jgetf_currentLayoutRequiredTotal(ImageCache__uget_gdResources(this));
+  l_size := jgetf_currentLayoutRequiredTotal(HTMLEndProcessor__uget_gdResources(this));
   if (l_size = 0) then
   begin
     l_progressCanvas := ProgressCanvasFactory__s_getInstance_0();
@@ -1377,7 +1377,7 @@ begin
       Exit;
     end;
   end
-  else if (ImageCache__uget_totalLoaded(this) > jidiv(l_size, 12)) then
+  else if (HTMLEndProcessor__uget_totalLoaded(this) > jidiv(l_size, 12)) then
   begin
     l_progressCanvas := ProgressCanvasFactory__s_getInstance_0();
     if (jexc <> 0) then
@@ -1391,7 +1391,7 @@ begin
       Result := 0;
       Exit;
     end;
-    ImageCache__uset_endProcessor(this, NotHTMLEndProcessor__new_1(this));
+    HTMLEndProcessor__uset_endProcessor(this, NotHTMLEndProcessor__new_1(this));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -1400,7 +1400,7 @@ begin
   end;
   Result := 0;
 end;
-// jclass FirstProcessor extends ImageCacheBase
+// jclass FirstProcessor extends Processor
 // jfield FirstProcessor jouter
 // jouter FirstProcessor ImageCache
 var FirstProcessor__sinit: Integer = 0;
@@ -1413,7 +1413,7 @@ begin
     Exit;
   end;
   FirstProcessor__sinit := 1;
-  ImageCacheBase__clinit();
+  Processor__clinit();
   Result := 0;
 end;
 function FirstProcessor__initFields(this: Integer): Integer;
@@ -1425,7 +1425,7 @@ function FirstProcessor__init_1(this: Integer; p_jouter: Integer): Integer;
 begin
   Result := 0;
   FirstProcessor__uset_jouter(this, p_jouter);
-  ImageCacheBase__init_0(this);
+  Processor__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1448,10 +1448,10 @@ begin
   end;
   Result := this;
 end;
-function ImageCache__m_process_0(this: Integer): Integer;
+function FirstProcessor__m_process_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_firstProcess_0(this);
+  jm_firstProcess_0(FirstProcessor__uget_jouter(this));
   if (jexc <> 0) then
   begin
     Result := 0;

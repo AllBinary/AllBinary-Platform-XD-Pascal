@@ -46,7 +46,7 @@ var
   l_actionNode: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N70228: Boolean;
+  jfirst_N76251: Boolean;
   l_childNode: Integer;
   l_booleanString: Integer;
 begin
@@ -74,14 +74,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N70228 := True;
+    jfirst_N76251 := True;
     while True do
     begin
-      if (not jfirst_N70228) then
+      if (not jfirst_N76251) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70228 := False;
+      jfirst_N76251 := False;
       if (not (l_index < jm_getLength_0(l_nodeList))) then
       begin
         Break;
@@ -93,7 +93,7 @@ begin
       end;
       if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), AlwaysActionScriptConditionData__sget_IS_ON()) = 0) then
       begin
-        l_booleanString := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_booleanString := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
@@ -247,20 +247,20 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function AlwaysActionScriptCondition__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function AlwaysActionScriptCondition__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
 begin
   Result := 0;
   l_document := p_document;
-  l_node := BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this, l_document);
+  l_node := BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this, l_document);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, AlwaysActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)));
+  jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, AlwaysActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -269,7 +269,7 @@ begin
   Result := l_node;
   Exit;
 end;
-function AlwaysActionScriptCondition__m_shouldProcess_1__pO(this: Integer; p_frame: Integer): Integer;
+function AlwaysActionScriptCondition__m_shouldProcess_1__pO__xLong(this: Integer; p_frame: Integer): Integer;
 var
   l_frame: Integer;
 begin
@@ -277,7 +277,7 @@ begin
   l_frame := p_frame;
   if (jm_isIsOn_0(this) <> 0) then
   begin
-    Result := BasicProfileActionScriptCondition__m_shouldProcess_1__hO(this, l_frame);
+    Result := BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong(this, l_frame);
     Exit;
   end;
   Result := 0;

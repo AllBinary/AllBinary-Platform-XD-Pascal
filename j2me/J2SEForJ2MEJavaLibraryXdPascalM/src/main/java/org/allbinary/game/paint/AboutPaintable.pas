@@ -119,9 +119,9 @@ var
   l_font: Integer;
   l_infoSize: Integer;
   l_index: Integer;
-  jfirst_N70327: Boolean;
+  jfirst_N70391: Boolean;
   l_size: Integer;
-  jfirst_N70537: Boolean;
+  jfirst_N70601: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -145,14 +145,14 @@ begin
   end;
   l_infoSize := jr_alen(AboutPaintable__uget_info(this));
   l_index := 0;
-  jfirst_N70327 := True;
+  jfirst_N70391 := True;
   while True do
   begin
-    if (not jfirst_N70327) then
+    if (not jfirst_N70391) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70327 := False;
+    jfirst_N70391 := False;
     if (not (l_index < l_infoSize)) then
     begin
       Break;
@@ -170,14 +170,14 @@ begin
   end;
   l_size := jr_alen(AboutPaintable__uget_developers(this));
   l_index := 0;
-  jfirst_N70537 := True;
+  jfirst_N70601 := True;
   while True do
   begin
-    if (not jfirst_N70537) then
+    if (not jfirst_N70601) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70537 := False;
+    jfirst_N70601 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -213,9 +213,9 @@ var
   l_halfWidth: Integer;
   l_infoSize: Integer;
   l_index: Integer;
-  jfirst_N71068: Boolean;
+  jfirst_N71132: Boolean;
   l_size: Integer;
-  jfirst_N71321: Boolean;
+  jfirst_N71385: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -239,14 +239,14 @@ begin
   end;
   l_infoSize := jr_alen(AboutPaintable__uget_info(this));
   l_index := 0;
-  jfirst_N71068 := True;
+  jfirst_N71132 := True;
   while True do
   begin
-    if (not jfirst_N71068) then
+    if (not jfirst_N71132) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71068 := False;
+    jfirst_N71132 := False;
     if (not (l_index < l_infoSize)) then
     begin
       Break;
@@ -264,14 +264,14 @@ begin
   end;
   l_size := jr_alen(AboutPaintable__uget_developers(this));
   l_index := 0;
-  jfirst_N71321 := True;
+  jfirst_N71385 := True;
   while True do
   begin
-    if (not jfirst_N71321) then
+    if (not jfirst_N71385) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71321 := False;
+    jfirst_N71385 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

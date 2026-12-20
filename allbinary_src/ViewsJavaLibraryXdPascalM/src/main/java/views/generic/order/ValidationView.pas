@@ -58,7 +58,11 @@ end;
 function ValidationView__m_isValid_0(this: Integer): Integer;
 var
   l_valid: Integer;
+  jreturn_N75801: Integer;
+  jreturn_N75579: Integer;
   l_orderItems: Integer;
+  jreturn_N75771: Integer;
+  jreturn_N75824: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -67,7 +71,12 @@ begin
     l_valid := 1;
     if (jm_isIdValid_0(ValidationView__uget_order(this)) = 0) then
     begin
-      Result := 0;
+      jreturn_N75801 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N75801;
       Exit;
     end
     else
@@ -79,7 +88,12 @@ begin
       end;
       if ((ValidationView__uget_orderHistory(this) = 0) or (jm_isValid_0(ValidationView__uget_orderHistory(this)) = 0)) then
       begin
-        Result := 0;
+        jreturn_N75579 := 0;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N75579;
         Exit;
       end;
       l_orderItems := OrderItemsEntity__new_0();
@@ -94,11 +108,21 @@ begin
       end;
       if ((ValidationView__uget_basketReview(this) = 0) or (jm_isValid_0(ValidationView__uget_basketReview(this)) = 0)) then
       begin
-        Result := 0;
+        jreturn_N75771 := 0;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N75771;
         Exit;
       end;
     end;
-    Result := l_valid;
+    jreturn_N75824 := l_valid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75824;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -128,6 +152,7 @@ function ValidationView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_orderItems: Integer;
+  jreturn_N76788: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -218,7 +243,12 @@ begin
         end;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N76788 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76788;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -250,7 +280,7 @@ begin
   Result := 0;
   Exit;
 end;
-function ValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

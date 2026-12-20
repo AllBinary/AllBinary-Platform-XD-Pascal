@@ -71,7 +71,7 @@ begin
     Result := 0;
     Exit;
   end;
-  InsertHeaderValidationView__uset_heading(this, HeadingValidation__new_1(l_multipartRequestHashMap));
+  InsertHeaderValidationView__uset_heading(this, HeadingValidation__new_b_1(l_multipartRequestHashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -103,6 +103,7 @@ end;
 function InsertHeaderValidationView__m_isValid_0(this: Integer): Integer;
 var
   l_isValid: Integer;
+  jreturn_N74758: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -129,7 +130,12 @@ begin
         Break;
       end;
     end;
-    Result := l_isValid;
+    jreturn_N74758 := l_isValid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74758;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -158,6 +164,7 @@ end;
 function InsertHeaderValidationView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N75065: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -173,7 +180,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N75065 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75065;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -205,7 +217,7 @@ begin
   Result := 0;
   Exit;
 end;
-function InsertHeaderValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function InsertHeaderValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function ClassUtil__s_viewAll_2__pOS(p_anyType: Integer; p_lineBreak: Integer): Integer;
+function ClassUtil__s_viewAll_2__pOS__xAny_String(p_anyType: Integer; p_lineBreak: Integer): Integer;
 var
   l_anyType: Integer;
   l_lineBreak: Integer;
@@ -56,7 +56,7 @@ begin
   l_lineBreak := p_lineBreak;
   if (l_anyType <> 0) then
   begin
-    Result := ClassUtil__s_viewAll_2__hUS(jr_classNameOf(l_anyType), l_lineBreak);
+    Result := ClassUtil__s_viewAll_2__hUS__xClass_String(Object__m_getClass_0(l_anyType), l_lineBreak);
     Exit;
   end
   else
@@ -66,7 +66,7 @@ begin
   end;
   Result := 0;
 end;
-function ClassUtil__s_viewAll_2__pOS(p_myClass: Integer; p_lineBreak: Integer): Integer;
+function ClassUtil__s_viewAll_2__pOS__xClass_String(p_myClass: Integer; p_lineBreak: Integer): Integer;
 var
   l_myClass: Integer;
   l_lineBreak: Integer;
@@ -187,7 +187,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1__hU(l_stringBuffer, InterfaceUtil__s_viewAll_2__hOS(l_myClass, l_lineBreak));
+    jm_append_1__hU__xString(l_stringBuffer, InterfaceUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -199,7 +199,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1__hU(l_stringBuffer, ConstructorUtil__s_viewAll_2__hOS(l_myClass, l_lineBreak));
+    jm_append_1__hU__xString(l_stringBuffer, ConstructorUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -211,7 +211,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1__hU(l_stringBuffer, MethodUtil__s_viewAll_2__hOS(l_myClass, l_lineBreak));
+    jm_append_1__hU__xString(l_stringBuffer, MethodUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak));
     if (jexc <> 0) then
     begin
       Result := 0;

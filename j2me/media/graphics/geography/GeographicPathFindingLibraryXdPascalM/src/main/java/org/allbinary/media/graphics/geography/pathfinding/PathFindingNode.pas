@@ -85,7 +85,7 @@ begin
   Result := PathFindingNode__uget_parent(this);
   Exit;
 end;
-function PathFindingNode__m_setGeographicMapCellPositionP_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
 begin
@@ -106,7 +106,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jr_classNameOf(this));
+  jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

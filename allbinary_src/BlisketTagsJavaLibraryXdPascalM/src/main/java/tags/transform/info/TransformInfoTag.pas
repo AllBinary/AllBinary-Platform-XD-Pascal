@@ -270,12 +270,18 @@ begin
 end;
 function TransformInfoTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N71298: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := ModifyTag__m_doStartTag_0(this);
+    jreturn_N71298 := ModifyTag__m_doStartTag_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71298;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

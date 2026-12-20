@@ -74,14 +74,14 @@ begin
   end;
   Result := this;
 end;
-function FileLockUtil__m_getAll_2__pOZ(this: Integer; p_vector: Integer; p_isReturnOnFailure: Integer): Integer;
+function FileLockUtil__m_getAll_2__pOZ__xBasicArrayList_boolean(this: Integer; p_vector: Integer; p_isReturnOnFailure: Integer): Integer;
 var
   l_vector: Integer;
   l_isReturnOnFailure: Integer;
   l_fileLockVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69532: Boolean;
+  jfirst_N70831: Boolean;
   l_file: Integer;
   l_fileLock: Integer;
 begin
@@ -101,14 +101,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69532 := True;
+  jfirst_N70831 := True;
   while True do
   begin
-    if (not jfirst_N69532) then
+    if (not jfirst_N70831) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69532 := False;
+    jfirst_N70831 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -118,7 +118,7 @@ begin
     begin
       Break;
     end;
-    l_fileLock := jm_getLock_1__hO(this, l_file);
+    l_fileLock := jm_getLock_1__hO__xAbFile(this, l_file);
     if (jexc <> 0) then
     begin
       Break;
@@ -130,7 +130,7 @@ begin
       begin
         Break;
       end;
-      jm_add_1__hO(l_fileLockVector, l_fileLock);
+      jm_add_1__hO__xFileLock(l_fileLockVector, l_fileLock);
       if (jexc <> 0) then
       begin
         Break;
@@ -161,23 +161,23 @@ begin
   Result := l_fileLockVector;
   Exit;
 end;
-function FileLockUtil__m_getAllPossible_1__pO(this: Integer; p_vector: Integer): Integer;
+function FileLockUtil__m_getAllPossible_1__pO__xBasicArrayList(this: Integer; p_vector: Integer): Integer;
 var
   l_vector: Integer;
 begin
   Result := 0;
   l_vector := p_vector;
-  Result := jm_getAll_2__hOZ(this, l_vector, 0);
+  Result := jm_getAll_2__hOZ__xBasicArrayList_boolean(this, l_vector, 0);
   Exit;
 end;
-function FileLockUtil__m_getAllOrNone_1__pO(this: Integer; p_vector: Integer): Integer;
+function FileLockUtil__m_getAllOrNone_1__pO__xBasicArrayList(this: Integer; p_vector: Integer): Integer;
 var
   l_vector: Integer;
   l_fileLockVector: Integer;
 begin
   Result := 0;
   l_vector := p_vector;
-  l_fileLockVector := jm_getAll_2__hOZ(this, l_vector, 1);
+  l_fileLockVector := jm_getAll_2__hOZ__xBasicArrayList_boolean(this, l_vector, 1);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -195,17 +195,23 @@ begin
   end;
   Result := 0;
 end;
-function FileLockUtil__m_getLock_1__pO(this: Integer; p_file: Integer): Integer;
+function FileLockUtil__m_getLock_1__pO__xAbFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
+  jreturn_N71668: Integer;
   l_e: Integer;
-  jsave_N70358: Integer;
+  jsave_N71657: Integer;
 begin
   Result := 0;
   l_file := p_file;
   while True do
   begin
-    Result := jm_getLock_1__hU(this, AbFileOutputStream__s_createFromAbFileAppend_2__hOZ(l_file, 1));
+    jreturn_N71668 := jm_getLock_1__hU__xAbFileOutputStream(this, AbFileOutputStream__s_createFromAbFileAppend_2__hOZ__xAbFile_boolean(l_file, 1));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71668;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -221,11 +227,11 @@ begin
     Result := 0;
     Exit;
   end;
-  jsave_N70358 := jexc;
+  jsave_N71657 := jexc;
   jexc := 0;
   if (jexc = 0) then
   begin
-    jexc := jsave_N70358;
+    jexc := jsave_N71657;
   end;
   if (jexc <> 0) then
   begin
@@ -234,23 +240,29 @@ begin
   end;
   Result := 0;
 end;
-function FileLockUtil__m_getLock_1__pO(this: Integer; p_fileOutputStream: Integer): Integer;
+function FileLockUtil__m_getLock_1__pO__xAbFileOutputStream(this: Integer; p_fileOutputStream: Integer): Integer;
 var
   l_fileOutputStream: Integer;
   l_fileLock: Integer;
+  jreturn_N72012: Integer;
   l_e: Integer;
-  jsave_N70565: Integer;
+  jsave_N71864: Integer;
 begin
   Result := 0;
   l_fileOutputStream := p_fileOutputStream;
   while True do
   begin
-    l_fileLock := jm_getLock_1__hU(this, jm_getChannel_0(l_fileOutputStream));
+    l_fileLock := jm_getLock_1__hU__xFileChannel(this, jm_getChannel_0(l_fileOutputStream));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_fileLock;
+    jreturn_N72012 := l_fileLock;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72012;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -266,7 +278,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jsave_N70565 := jexc;
+  jsave_N71864 := jexc;
   jexc := 0;
   jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_str(jls_d87a5ee7ecd73f4b), this, jr_str(jls_878709c3889d33dc));
   if (jexc <> 0) then
@@ -274,7 +286,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream);
+  jm_close_1__hO__xAbFileOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -282,7 +294,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N70565;
+    jexc := jsave_N71864;
   end;
   if (jexc <> 0) then
   begin
@@ -291,12 +303,13 @@ begin
   end;
   Result := 0;
 end;
-function FileLockUtil__m_getLock_1__pO(this: Integer; p_fileChannel: Integer): Integer;
+function FileLockUtil__m_getLock_1__pO__xFileChannel(this: Integer; p_fileChannel: Integer): Integer;
 var
   l_fileChannel: Integer;
   l_fileLock: Integer;
+  jreturn_N72286: Integer;
   l_e: Integer;
-  jsave_N70872: Integer;
+  jsave_N72171: Integer;
 begin
   Result := 0;
   l_fileChannel := p_fileChannel;
@@ -307,7 +320,12 @@ begin
     begin
       Break;
     end;
-    Result := l_fileLock;
+    jreturn_N72286 := l_fileLock;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72286;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -323,7 +341,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jsave_N70872 := jexc;
+  jsave_N72171 := jexc;
   jexc := 0;
   jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_str(jls_96ccddd403faa93a), this, jr_str(jls_878709c3889d33dc));
   if (jexc <> 0) then
@@ -339,7 +357,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N70872;
+    jexc := jsave_N72171;
   end;
   if (jexc <> 0) then
   begin

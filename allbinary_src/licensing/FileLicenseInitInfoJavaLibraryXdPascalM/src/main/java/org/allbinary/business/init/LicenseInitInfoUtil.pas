@@ -112,7 +112,7 @@ begin
   LicenseInitInfoUtil__uset_filePath(this, l_filePath);
   Result := 0;
 end;
-function LicenseInitInfoUtil__m_write_1__pO(this: Integer; p_initData: Integer): Integer;
+function LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo(this: Integer; p_initData: Integer): Integer;
 var
   l_initData: Integer;
   l_tsUtil: Integer;
@@ -121,7 +121,7 @@ var
   l_numberOfLicenseServers: Integer;
   l_licenseServerCrypted: Integer;
   l_index: Integer;
-  jfirst_N71528: Boolean;
+  jfirst_N72039: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -147,12 +147,12 @@ begin
     begin
       Break;
     end;
-    l_licenseIdCrypted := jm_getByteArray_1__hU(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(1), jm_getLicenseId_0(l_initData)));
+    l_licenseIdCrypted := jm_getByteArray_1__hU__xString(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(1), jm_getLicenseId_0(l_initData)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_licenseIdCrypted));
+    jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_licenseIdCrypted));
     if (jexc <> 0) then
     begin
       Break;
@@ -169,24 +169,24 @@ begin
     end;
     l_licenseServerCrypted := 0;
     l_index := 0;
-    jfirst_N71528 := True;
+    jfirst_N72039 := True;
     while True do
     begin
-      if (not jfirst_N71528) then
+      if (not jfirst_N72039) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71528 := False;
+      jfirst_N72039 := False;
       if (not (l_index < l_numberOfLicenseServers)) then
       begin
         Break;
       end;
-      l_licenseServerCrypted := jm_getByteArray_1__hU(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(3), jm_getServer_1__hI(l_initData, l_index)));
+      l_licenseServerCrypted := jm_getByteArray_1__hU__xString(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(3), jm_getServer_1__hI(l_initData, l_index)));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_licenseServerCrypted));
+      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_licenseServerCrypted));
       if (jexc <> 0) then
       begin
         Break;
@@ -248,7 +248,8 @@ var
   l_NEXT_FILE: Integer;
   l_licenseServerDecoded: Integer;
   l_index: Integer;
-  jfirst_N72911: Boolean;
+  jfirst_N73422: Boolean;
+  jreturn_N73738: Integer;
   l_e: Integer;
   l_e2: Integer;
 begin
@@ -303,7 +304,7 @@ begin
       begin
         Break;
       end;
-      jm_setLicenseId_1__hU(l_initInfo, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_licenseIdDecoded));
+      jm_setLicenseId_1__hU__xString(l_initInfo, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_licenseIdDecoded));
       if (jexc <> 0) then
       begin
         Break;
@@ -320,14 +321,14 @@ begin
       end;
       l_licenseServerDecoded := 0;
       l_index := 0;
-      jfirst_N72911 := True;
+      jfirst_N73422 := True;
       while True do
       begin
-        if (not jfirst_N72911) then
+        if (not jfirst_N73422) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N72911 := False;
+        jfirst_N73422 := False;
         if (not (l_index < l_numberOfLicenseServers)) then
         begin
           Break;
@@ -342,7 +343,7 @@ begin
         begin
           Break;
         end;
-        jm_setServer_2__hUI(l_initInfo, jm_decrypt_1__hS(WeakCrypt__new_1(3), l_licenseServerDecoded), l_index);
+        jm_setServer_2__hUI__xString_int(l_initInfo, jm_decrypt_1__hS(WeakCrypt__new_1(3), l_licenseServerDecoded), l_index);
         if (jexc <> 0) then
         begin
           Break;
@@ -357,7 +358,12 @@ begin
       begin
         Break;
       end;
-      Result := l_initInfo;
+      jreturn_N73738 := l_initInfo;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73738;
       Exit;
     end
     else

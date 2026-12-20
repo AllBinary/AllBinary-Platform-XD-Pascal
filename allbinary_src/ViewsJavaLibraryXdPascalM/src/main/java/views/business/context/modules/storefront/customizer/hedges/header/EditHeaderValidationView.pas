@@ -58,6 +58,7 @@ end;
 function EditHeaderValidationView__m_isValid_0(this: Integer): Integer;
 var
   l_isValid: Integer;
+  jreturn_N71883: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -73,7 +74,12 @@ begin
     begin
       Break;
     end;
-    Result := l_isValid;
+    jreturn_N71883 := l_isValid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71883;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -102,6 +108,7 @@ end;
 function EditHeaderValidationView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N72190: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -117,7 +124,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N72190 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72190;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -149,7 +161,7 @@ begin
   Result := 0;
   Exit;
 end;
-function EditHeaderValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function EditHeaderValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

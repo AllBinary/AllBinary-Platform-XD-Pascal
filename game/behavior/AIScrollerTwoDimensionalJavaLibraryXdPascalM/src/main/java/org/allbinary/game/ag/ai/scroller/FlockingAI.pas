@@ -66,7 +66,7 @@ begin
   end;
   Result := this;
 end;
-function FlockingAI__m_processAI_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_maxDistance: Integer;
@@ -77,7 +77,7 @@ var
   l_allBinaryLayer: Integer;
   l_ownerLayerInterface: Integer;
   l_index: Integer;
-  jfirst_N80771: Boolean;
+  jfirst_N80944: Boolean;
   l_distance: Integer;
 begin
   Result := 0;
@@ -105,14 +105,14 @@ begin
   l_allBinaryLayer := 0;
   l_ownerLayerInterface := 0;
   l_index := 0;
-  jfirst_N80771 := True;
+  jfirst_N80944 := True;
   while True do
   begin
-    if (not jfirst_N80771) then
+    if (not jfirst_N80944) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80771 := False;
+    jfirst_N80944 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -195,7 +195,7 @@ begin
   end;
   Result := 0;
 end;
-function FlockingAI__m_getXYDistance_1__pO(this: Integer; p_allBinaryLayer: Integer): Integer;
+function FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer(this: Integer; p_allBinaryLayer: Integer): Integer;
 var
   l_allBinaryLayer: Integer;
   l_ownerLayerInterface: Integer;

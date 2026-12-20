@@ -82,7 +82,7 @@ var
   l_allBinaryObjectFactoryInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N66415: Boolean;
+  jfirst_N66710: Boolean;
 begin
   Result := 0;
   l_allBinaryObjectFactoryInterface := p_allBinaryObjectFactoryInterface;
@@ -99,14 +99,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N66415 := True;
+  jfirst_N66710 := True;
   while True do
   begin
-    if (not jfirst_N66415) then
+    if (not jfirst_N66710) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66415 := False;
+    jfirst_N66710 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

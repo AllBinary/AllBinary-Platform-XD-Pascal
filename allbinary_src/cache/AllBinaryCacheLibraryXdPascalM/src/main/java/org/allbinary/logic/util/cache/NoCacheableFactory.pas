@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function NoCacheableFactory__m_getInstance_1__pO(this: Integer; p_key: Integer): Integer;
+function NoCacheableFactory__m_getInstance_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
 begin

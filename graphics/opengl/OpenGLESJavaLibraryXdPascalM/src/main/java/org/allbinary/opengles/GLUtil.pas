@@ -280,7 +280,7 @@ var
   l_cosA: Integer;
   l_sinA: Integer;
   l_i: Integer;
-  jfirst_N69412: Boolean;
+  jfirst_N68788: Boolean;
   l_u: Integer;
   l_v: Integer;
   l_du: Integer;
@@ -312,14 +312,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N69412 := True;
+  jfirst_N68788 := True;
   while True do
   begin
-    if (not jfirst_N69412) then
+    if (not jfirst_N68788) then
     begin
       l_i := (l_i + 2);
     end;
-    jfirst_N69412 := False;
+    jfirst_N68788 := False;
     if (not (l_i < jr_alen(l_uvs))) then
     begin
       Break;

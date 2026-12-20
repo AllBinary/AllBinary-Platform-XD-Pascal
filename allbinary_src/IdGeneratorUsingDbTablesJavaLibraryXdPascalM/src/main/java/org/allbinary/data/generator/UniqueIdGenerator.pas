@@ -99,7 +99,7 @@ begin
     begin
       Break;
     end;
-    jm_insert_1__hO(UniqueIdGenerator__uget_idGeneratorEntity(this), l_vector);
+    jm_insert_1__hO__xBasicArrayList(UniqueIdGenerator__uget_idGeneratorEntity(this), l_vector);
     if (jexc <> 0) then
     begin
       Break;
@@ -148,6 +148,7 @@ function UniqueIdGenerator__m_getNext_0(this: Integer): Integer;
 var
   l_idLong: Integer;
   l_newValue: Integer;
+  jreturn_N74702: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -164,12 +165,17 @@ begin
     begin
       Break;
     end;
-    jm_update_2__hSO(UniqueIdGenerator__uget_idGeneratorEntity(this), UniqueIdGenerator__uget_name(this), l_newValue);
+    jm_update_2__hSO__xString_Long(UniqueIdGenerator__uget_idGeneratorEntity(this), UniqueIdGenerator__uget_name(this), l_newValue);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jm_toString_0(l_idLong);
+    jreturn_N74702 := jm_toString_0(l_idLong);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74702;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

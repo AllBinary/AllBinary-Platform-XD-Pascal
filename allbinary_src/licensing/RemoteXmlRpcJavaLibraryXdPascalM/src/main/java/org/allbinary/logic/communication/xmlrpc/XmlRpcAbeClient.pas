@@ -223,7 +223,7 @@ begin
   end;
   Result := this;
 end;
-function XmlRpcAbeClient__m_get_1__pO(this: Integer; p_anyType: Integer): Integer;
+function XmlRpcAbeClient__m_get_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -238,7 +238,7 @@ begin
   Result := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
   Exit;
 end;
-function XmlRpcAbeClient__m_tryAnother_1__pO(this: Integer; p_anyType: Integer): Integer;
+function XmlRpcAbeClient__m_tryAnother_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -264,7 +264,7 @@ begin
   end;
   if ((XmlRpcAbeClient__u_getServer_0(this) <> XmlRpcAbeClient__u_getStart_0(this)) and (XmlRpcAbeClient__u_isIsDone_0(this) = 0)) then
   begin
-    Result := jm_get_1__hO(this, l_anyType);
+    Result := jm_get_1__hO__xAny(this, l_anyType);
     Exit;
   end
   else
@@ -296,7 +296,7 @@ begin
   Result := XmlRpcAbeClient__uget_client(this);
   Exit;
 end;
-function XmlRpcAbeClient__m_setClient_1__pO(this: Integer; p_client: Integer): Integer;
+function XmlRpcAbeClient__m_setClient_1__pO__xXmlRpcClient(this: Integer; p_client: Integer): Integer;
 var
   l_client: Integer;
 begin

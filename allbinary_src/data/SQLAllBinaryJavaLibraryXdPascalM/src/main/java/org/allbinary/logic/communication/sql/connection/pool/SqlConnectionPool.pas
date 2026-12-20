@@ -153,7 +153,7 @@ var
   l_stringBuffer: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N74146: Boolean;
+  jfirst_N75156: Boolean;
   l_sqlConnection: Integer;
 begin
   Result := 0;
@@ -265,14 +265,14 @@ begin
         Exit;
       end;
       l_i := 0;
-      jfirst_N74146 := True;
+      jfirst_N75156 := True;
       while True do
       begin
-        if (not jfirst_N74146) then
+        if (not jfirst_N75156) then
         begin
           l_i := (l_i + 1);
         end;
-        jfirst_N74146 := False;
+        jfirst_N75156 := False;
         if (not (l_i < l_size)) then
         begin
           Break;
@@ -284,12 +284,12 @@ begin
         end;
         if (jm_isClosed_0(l_sqlConnection) = 0) then
         begin
-          jm_remove_1__hO(l_connectionVector, l_sqlConnection);
+          jm_remove_1__hO__xConnection(l_connectionVector, l_sqlConnection);
           if (jexc <> 0) then
           begin
             Break;
           end;
-          jm_put_2__hSO(SqlConnectionPool__uget_connectionHashMap(this), l_url, l_connectionVector);
+          jm_put_2__hSO__xString_BasicArrayList(SqlConnectionPool__uget_connectionHashMap(this), l_url, l_connectionVector);
           if (jexc <> 0) then
           begin
             Break;
@@ -379,7 +379,7 @@ begin
   Result := DriverManager__s_getConnection_1__hS(l_url);
   Exit;
 end;
-function SqlConnectionPool__m_add_2__pSO(this: Integer; p_url: Integer; p_sqlConnection: Integer): Integer;
+function SqlConnectionPool__m_add_2__pSO__xString_Connection(this: Integer; p_url: Integer; p_sqlConnection: Integer): Integer;
 var
   l_url: Integer;
   l_sqlConnection: Integer;
@@ -406,7 +406,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_add_1__hO(l_connectionVector, l_sqlConnection);
+      jm_add_1__hO__xConnection(l_connectionVector, l_sqlConnection);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -430,13 +430,13 @@ begin
           Exit;
         end;
       end;
-      jm_add_1__hO(l_connectionVector, l_sqlConnection);
+      jm_add_1__hO__xConnection(l_connectionVector, l_sqlConnection);
       if (jexc <> 0) then
       begin
         Result := 0;
         Exit;
       end;
-      jm_put_2__hSO(SqlConnectionPool__uget_connectionHashMap(this), l_url, l_connectionVector);
+      jm_put_2__hSO__xString_BasicArrayList(SqlConnectionPool__uget_connectionHashMap(this), l_url, l_connectionVector);
       if (jexc <> 0) then
       begin
         Result := 0;

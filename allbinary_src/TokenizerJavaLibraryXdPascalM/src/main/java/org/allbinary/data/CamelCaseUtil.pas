@@ -83,7 +83,7 @@ var
   l_size: Integer;
   l_word: Integer;
   l_i: Integer;
-  jfirst_N69692: Boolean;
+  jfirst_N69277: Boolean;
   jt_0: Integer;
 begin
   Result := 0;
@@ -127,14 +127,14 @@ begin
   end;
   l_word := 0;
   l_i := 0;
-  jfirst_N69692 := True;
+  jfirst_N69277 := True;
   while True do
   begin
-    if (not jfirst_N69692) then
+    if (not jfirst_N69277) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N69692 := False;
+    jfirst_N69277 := False;
     if (not (l_i < l_size)) then
     begin
       Break;

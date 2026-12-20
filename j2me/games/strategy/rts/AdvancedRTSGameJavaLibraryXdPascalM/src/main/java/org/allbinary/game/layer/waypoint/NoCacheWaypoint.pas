@@ -52,7 +52,7 @@ begin
   end;
   Result := this;
 end;
-function NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
 begin
@@ -71,7 +71,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
 begin
@@ -80,7 +80,7 @@ begin
   Result := jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
   Exit;
 end;
-function NoCacheWaypoint__m_getPathsListRunnable_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
 begin
@@ -89,13 +89,13 @@ begin
   Result := jm_createPaths_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition);
   Exit;
 end;
-function NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this: Integer; p_startGeographicMapCellPosition: Integer): Integer;
+function NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: Integer; p_startGeographicMapCellPosition: Integer): Integer;
 var
   l_startGeographicMapCellPosition: Integer;
   l_endList: Integer;
   l_endGeographicMapCellPosition: Integer;
   l_index: Integer;
-  jfirst_N79718: Boolean;
+  jfirst_N79741: Boolean;
 begin
   Result := 0;
   l_startGeographicMapCellPosition := p_startGeographicMapCellPosition;
@@ -114,14 +114,14 @@ begin
   if (l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) then
   begin
     l_index := (jm_size_0(l_endList) - 1);
-    jfirst_N79718 := True;
+    jfirst_N79741 := True;
     while True do
     begin
-      if (not jfirst_N79718) then
+      if (not jfirst_N79741) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N79718 := False;
+      jfirst_N79741 := False;
       if (not (l_index >= 0)) then
       begin
         Break;
@@ -145,7 +145,7 @@ begin
   Result := l_endGeographicMapCellPosition;
   Exit;
 end;
-function NoCacheWaypoint__m_createPaths_1__pO(this: Integer; p_startGeographicMapCellPosition: Integer): Integer;
+function NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition(this: Integer; p_startGeographicMapCellPosition: Integer): Integer;
 var
   l_startGeographicMapCellPosition: Integer;
   l_endGeographicMapCellPosition: Integer;
@@ -232,7 +232,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_pathFindingInfo := jm_getInstancePathFindingInfo_2__hOA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray);
+  l_pathFindingInfo := jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -256,7 +256,7 @@ begin
   Result := l_list;
   Exit;
 end;
-function NoCacheWaypoint__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function NoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -270,7 +270,7 @@ begin
   end;
   Result := 0;
 end;
-function NoCacheWaypoint__m_onBuildingEvent_1__pO(this: Integer; p_event: Integer): Integer;
+function NoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent(this: Integer; p_event: Integer): Integer;
 var
   l_event: Integer;
 begin
@@ -289,7 +289,7 @@ begin
   end;
   Result := 0;
 end;
-function NoCacheWaypoint__m_visit_1__pO(this: Integer; p_unitLayer: Integer): Integer;
+function NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface(this: Integer; p_unitLayer: Integer): Integer;
 var
   l_unitLayer: Integer;
   l_size: Integer;

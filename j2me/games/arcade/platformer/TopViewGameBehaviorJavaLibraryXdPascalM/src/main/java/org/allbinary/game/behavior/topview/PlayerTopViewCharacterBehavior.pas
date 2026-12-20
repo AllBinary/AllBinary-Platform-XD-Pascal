@@ -51,7 +51,7 @@ begin
   end;
   Result := this;
 end;
-function PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(this: Integer; p_layer: Integer; p_direction: Integer; p_x: Integer; p_y: Integer; p_geographicMapInterfaceArray: Integer; p_geographicMapCellPosition: Integer): Integer;
+function PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition(this: Integer; p_layer: Integer; p_direction: Integer; p_x: Integer; p_y: Integer; p_geographicMapInterfaceArray: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_layer: Integer;
   l_direction: Integer;
@@ -67,7 +67,7 @@ begin
   l_y := p_y;
   l_geographicMapInterfaceArray := p_geographicMapInterfaceArray;
   l_geographicMapCellPosition := p_geographicMapCellPosition;
-  jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO__xAllBinaryLayer(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer));
+  jm_fireEvent_1__hU__xTrackingEvent(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO__xAllBinaryLayer(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -75,7 +75,7 @@ begin
   end;
   Result := 0;
 end;
-function PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII(this: Integer; p_layer: Integer; p_geographicMapInterfaceArray: Integer; p_x: Integer; p_y: Integer): Integer;
+function PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int(this: Integer; p_layer: Integer; p_geographicMapInterfaceArray: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_layer: Integer;
   l_geographicMapInterfaceArray: Integer;
@@ -94,7 +94,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setPosition_3__hAII(l_basicGeographicMapUtil, l_geographicMapInterfaceArray, l_x, l_y);
+  jm_setPosition_3__hAII__xBasicGeographicMapA_int_int(l_basicGeographicMapUtil, l_geographicMapInterfaceArray, l_x, l_y);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -102,7 +102,7 @@ begin
   end;
   Result := 0;
 end;
-function PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII(this: Integer; p_layer: Integer; p_ax: Integer; p_ay: Integer): Integer;
+function PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII__xAllBinaryLayer_int_int(this: Integer; p_layer: Integer; p_ax: Integer; p_ay: Integer): Integer;
 var
   l_layer: Integer;
   l_ax: Integer;
@@ -114,7 +114,7 @@ begin
   l_ay := p_ay;
   Result := 0;
 end;
-function PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII(this: Integer; p_terrainTiledLayer: Integer; p_x: Integer; p_y: Integer): Integer;
+function PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII__xAllBinaryTiledLayer_int_int(this: Integer; p_terrainTiledLayer: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_terrainTiledLayer: Integer;
   l_x: Integer;

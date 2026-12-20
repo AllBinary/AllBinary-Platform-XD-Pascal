@@ -112,9 +112,9 @@ var
   l_nullUtil: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67359: Boolean;
+  jfirst_N68434: Boolean;
   l_index2: Integer;
-  jfirst_N67367: Boolean;
+  jfirst_N68442: Boolean;
 begin
   Result := 0;
   l_nullUtil := NullUtil__s_getInstance_0();
@@ -130,20 +130,20 @@ begin
     Exit;
   end;
   l_index := GameKeyEventFactory__uget_MAX_SOURCES(this);
-  jfirst_N67359 := True;
+  jfirst_N68434 := True;
   while True do
   begin
-    jfirst_N67359 := False;
+    jfirst_N68434 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
       Break;
     end;
     l_index2 := l_size;
-    jfirst_N67367 := True;
+    jfirst_N68442 := True;
     while True do
     begin
-      jfirst_N67367 := False;
+      jfirst_N68442 := False;
       l_index2 := l_index2 - 1;
       if (not (l_index2 >= 0)) then
       begin

@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(this: Integer; p_paintableForm: Integer): Integer;
+function PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(this: Integer; p_paintableForm: Integer): Integer;
 var
   l_paintableForm: Integer;
 begin

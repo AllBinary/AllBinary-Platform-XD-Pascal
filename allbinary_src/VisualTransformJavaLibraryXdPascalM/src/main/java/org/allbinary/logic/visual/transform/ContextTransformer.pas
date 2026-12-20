@@ -33,7 +33,7 @@ begin
     Exit;
   end;
   ContextTransformer__initFields(this);
-  jm_setURIResolver_1__hO(this, ContextUriResolver__new_1(jm_getURIResolver_0(this)));
+  jm_setURIResolver_1__hO__xURIResolver(this, ContextUriResolver__new_1(jm_getURIResolver_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

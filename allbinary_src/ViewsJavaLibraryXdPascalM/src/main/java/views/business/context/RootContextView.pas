@@ -68,6 +68,7 @@ function RootContextView__m_view_0(this: Integer): Integer;
 var
   l_viewName: Integer;
   l_componentInterface: Integer;
+  jreturn_N71239: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -91,7 +92,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_view_0(l_componentInterface);
+    jreturn_N71239 := jm_view_0(l_componentInterface);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71239;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -127,6 +133,7 @@ var
   l_componentsVector: Integer;
   l_transformInfoInterface: Integer;
   l_viewName: Integer;
+  jreturn_N72028: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -184,7 +191,12 @@ begin
         Break;
       end;
     end;
-    Result := l_viewName;
+    jreturn_N72028 := l_viewName;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72028;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

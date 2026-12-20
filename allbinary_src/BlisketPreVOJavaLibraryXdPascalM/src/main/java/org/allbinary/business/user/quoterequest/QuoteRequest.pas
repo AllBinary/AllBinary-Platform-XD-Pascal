@@ -65,31 +65,31 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setProjectInfo_1__hO(this, jm_getParameter_1__hS(l_request, jgetf_PROJECT_INFO(l_quoteRequestData)));
+  jm_setProjectInfo_1__hO__xString(this, jm_getParameter_1__hS(l_request, jgetf_PROJECT_INFO(l_quoteRequestData)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setUserComments_1__hO(this, jm_getParameter_1__hS(l_request, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData)));
+  jm_setUserComments_1__hO__xString(this, jm_getParameter_1__hS(l_request, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBudget_1__hO(this, jm_getParameter_1__hS(l_request, jgetf_BUDGET(l_quoteRequestData)));
+  jm_setBudget_1__hO__xString(this, jm_getParameter_1__hS(l_request, jgetf_BUDGET(l_quoteRequestData)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTimeFrame_1__hO(this, jm_getParameter_1__hS(l_request, jgetf_TIMEFRAME(l_quoteRequestData)));
+  jm_setTimeFrame_1__hO__xString(this, jm_getParameter_1__hS(l_request, jgetf_TIMEFRAME(l_quoteRequestData)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setComments_1__hO(this, jm_getParameter_1__hS(l_request, jgetf_COMMENTS(l_quoteRequestData)));
+  jm_setComments_1__hO__xString(this, jm_getParameter_1__hS(l_request, jgetf_COMMENTS(l_quoteRequestData)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -147,37 +147,37 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setUserName_1__hO(this, jm_get_1__hS(l_hashMap, UserData__sget_USERNAME()));
+  jm_setUserName_1__hO__xString(this, jm_get_1__hS(l_hashMap, UserData__sget_USERNAME()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setProjectInfo_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_PROJECT_INFO(l_quoteRequestData)));
+  jm_setProjectInfo_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_PROJECT_INFO(l_quoteRequestData)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setUserComments_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData)));
+  jm_setUserComments_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setBudget_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_BUDGET(l_quoteRequestData)));
+  jm_setBudget_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_BUDGET(l_quoteRequestData)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTimeFrame_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_TIMEFRAME(l_quoteRequestData)));
+  jm_setTimeFrame_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_TIMEFRAME(l_quoteRequestData)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setComments_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_COMMENTS(l_quoteRequestData)));
+  jm_setComments_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_COMMENTS(l_quoteRequestData)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -212,6 +212,7 @@ end;
 function QuoteRequest__m_isValid_0(this: Integer): Integer;
 var
   l_valid: Integer;
+  jreturn_N75539: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -242,7 +243,12 @@ begin
     begin
       l_valid := 0;
     end;
-    Result := l_valid;
+    jreturn_N75539 := l_valid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75539;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -271,6 +277,7 @@ end;
 function QuoteRequest__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N76752: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -329,7 +336,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N76752 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76752;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

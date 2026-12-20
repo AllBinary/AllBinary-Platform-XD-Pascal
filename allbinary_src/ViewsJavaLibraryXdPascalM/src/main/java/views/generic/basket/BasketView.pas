@@ -61,7 +61,7 @@ begin
   end;
   Result := this;
 end;
-function BasketView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function BasketView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_inventoryEntity: Integer;
@@ -73,7 +73,7 @@ var
   l_productArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N75319: Boolean;
+  jfirst_N77482: Boolean;
   l_product: Integer;
   l_itemInterface: Integer;
   l_basicItemView: Integer;
@@ -87,6 +87,7 @@ var
   l_totalWeightTextNode: Integer;
   l_subTotalNode: Integer;
   l_subTotalTextNode: Integer;
+  jreturn_N78887: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -126,14 +127,14 @@ begin
     end;
     l_size := jr_alen(l_productArray);
     l_index := 0;
-    jfirst_N75319 := True;
+    jfirst_N77482 := True;
     while True do
     begin
-      if (not jfirst_N75319) then
+      if (not jfirst_N77482) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N75319 := False;
+      jfirst_N77482 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -155,7 +156,7 @@ begin
         begin
           Break;
         end;
-        l_node := jm_toXmlNode_1__hO(l_basicItemView, l_document);
+        l_node := jm_toXmlNode_1__hO__xDocument(l_basicItemView, l_document);
         if (jexc <> 0) then
         begin
           Break;
@@ -165,7 +166,7 @@ begin
         begin
           Break;
         end;
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, BasketData__sget_ITEMTOTALINBASKET(), l_numberInBasket));
+        jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, BasketData__sget_ITEMTOTALINBASKET(), l_numberInBasket));
         if (jexc <> 0) then
         begin
           Break;
@@ -185,12 +186,12 @@ begin
         begin
           Break;
         end;
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, BasketData__sget_ITEMTOTAL(), jm_toString_0(l_itemTotal)));
+        jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, BasketData__sget_ITEMTOTAL(), jm_toString_0(l_itemTotal)));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_appendChild_1__hO(l_basketNode, l_node);
+        jm_appendChild_1__hO__xNode(l_basketNode, l_node);
         if (jexc <> 0) then
         begin
           Break;
@@ -220,7 +221,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hO(l_totalNumberNode, l_totalNumberTextNode);
+    jm_appendChild_1__hO__xNode(l_totalNumberNode, l_totalNumberTextNode);
     if (jexc <> 0) then
     begin
       Break;
@@ -235,7 +236,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hO(l_totalWeightNode, l_totalWeightTextNode);
+    jm_appendChild_1__hO__xNode(l_totalWeightNode, l_totalWeightTextNode);
     if (jexc <> 0) then
     begin
       Break;
@@ -250,27 +251,32 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hO(l_subTotalNode, l_subTotalTextNode);
+    jm_appendChild_1__hO__xNode(l_subTotalNode, l_subTotalTextNode);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hO(l_basketNode, l_totalNumberNode);
+    jm_appendChild_1__hO__xNode(l_basketNode, l_totalNumberNode);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hO(l_basketNode, l_totalWeightNode);
+    jm_appendChild_1__hO__xNode(l_basketNode, l_totalWeightNode);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hO(l_basketNode, l_subTotalNode);
+    jm_appendChild_1__hO__xNode(l_basketNode, l_subTotalNode);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_basketNode;
+    jreturn_N78887 := l_basketNode;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78887;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -303,7 +309,7 @@ end;
 function BasketView__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, this);
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -313,6 +319,7 @@ begin
 end;
 function BasketView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N79209: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -323,7 +330,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N79209 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79209;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

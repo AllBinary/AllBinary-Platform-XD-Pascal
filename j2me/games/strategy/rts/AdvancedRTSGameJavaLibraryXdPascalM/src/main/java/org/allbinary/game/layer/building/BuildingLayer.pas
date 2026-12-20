@@ -177,7 +177,7 @@ begin
   end;
   Result := this;
 end;
-function BuildingLayer__m_initVisibility_1__pO(this: Integer; p_rtsPlayerLayerInterface: Integer): Integer;
+function BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface(this: Integer; p_rtsPlayerLayerInterface: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
   l_advancedRTSPlayerLayerInterface: Integer;
@@ -207,7 +207,7 @@ begin
   end;
   Result := 0;
 end;
-function BuildingLayer__m_construct_1__pO(this: Integer; p_rtsPlayerLayerInterface: Integer): Integer;
+function BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this: Integer; p_rtsPlayerLayerInterface: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
 begin
@@ -227,7 +227,7 @@ begin
   end;
   Result := 0;
 end;
-function BuildingLayer__m_onMovement_1__pO(this: Integer; p_trackingEvent: Integer): Integer;
+function BuildingLayer__m_onMovement_1__pO__xTrackingEvent(this: Integer; p_trackingEvent: Integer): Integer;
 var
   l_trackingEvent: Integer;
   l_layerInterface: Integer;
@@ -270,7 +270,7 @@ begin
   end;
   Result := 0;
 end;
-function BuildingLayer__m_processBuiltTick_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_currentFrame: Integer;
@@ -333,7 +333,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0());
+      jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0());
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -550,9 +550,9 @@ var
   l_surroundGeographicMapCellPosition: Integer;
   l_list: Integer;
   l_index2: Integer;
-  jfirst_N90315: Boolean;
+  jfirst_N91613: Boolean;
   l_index: Integer;
-  jfirst_N90408: Boolean;
+  jfirst_N91706: Boolean;
 begin
   Result := 0;
   l_occupyList := jm_getOccupyingGeographicMapCellPositionList_0(BuildingLayer__uget_geographicMapCellPositionAreaBase(this));
@@ -584,14 +584,14 @@ begin
   l_surroundGeographicMapCellPosition := 0;
   l_list := 0;
   l_index2 := (jm_size_0(l_occupyList) - 1);
-  jfirst_N90315 := True;
+  jfirst_N91613 := True;
   while True do
   begin
-    if (not jfirst_N90315) then
+    if (not jfirst_N91613) then
     begin
       l_index2 := (l_index2 - 1);
     end;
-    jfirst_N90315 := False;
+    jfirst_N91613 := False;
     if (not (l_index2 >= 0)) then
     begin
       Break;
@@ -607,14 +607,14 @@ begin
       Break;
     end;
     l_index := (jm_size_0(l_surroundList) - 1);
-    jfirst_N90408 := True;
+    jfirst_N91706 := True;
     while True do
     begin
-      if (not jfirst_N90408) then
+      if (not jfirst_N91706) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N90408 := False;
+      jfirst_N91706 := False;
       if (not (l_index >= 0)) then
       begin
         Break;
@@ -660,7 +660,7 @@ begin
   end;
   Result := 0;
 end;
-function BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
   l_pathsList: Integer;
@@ -688,7 +688,7 @@ begin
   Result := 0;
   Exit;
 end;
-function BuildingLayer__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function BuildingLayer__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -869,7 +869,7 @@ begin
       end;
       if (l_damage > 10) then
       begin
-        jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0());
+        jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0());
         if (jexc <> 0) then
         begin
           Result := 0;

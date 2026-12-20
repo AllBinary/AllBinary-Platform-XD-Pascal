@@ -61,7 +61,7 @@ begin
   Result := TwoDimensionalConstraint__uget_widthSizeConstraintInterface(this);
   Exit;
 end;
-function TwoDimensionalConstraint__m_setHeight_1__pO(this: Integer; p_heightSizeConstraintInterface: Integer): Integer;
+function TwoDimensionalConstraint__m_setHeight_1__pO__xSizeConstraintInterface(this: Integer; p_heightSizeConstraintInterface: Integer): Integer;
 var
   l_heightSizeConstraintInterface: Integer;
 begin
@@ -70,7 +70,7 @@ begin
   TwoDimensionalConstraint__uset_heightSizeConstraintInterface(this, l_heightSizeConstraintInterface);
   Result := 0;
 end;
-function TwoDimensionalConstraint__m_setWidth_1__pO(this: Integer; p_widthSizeConstraintInterface: Integer): Integer;
+function TwoDimensionalConstraint__m_setWidth_1__pO__xSizeConstraintInterface(this: Integer; p_widthSizeConstraintInterface: Integer): Integer;
 var
   l_widthSizeConstraintInterface: Integer;
 begin

@@ -126,13 +126,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+  l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_document := DomDocumentHelper__s_create_1__hO(AbFileLocalInputStream__new_1(l_file));
+  l_document := DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(AbFileLocalInputStream__new_1(l_file));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -178,7 +178,7 @@ var
   l_logConfigNodeVector: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N71818: Boolean;
+  jfirst_N73374: Boolean;
   l_node: Integer;
   l_logConfigInfo: Integer;
   l_e: Integer;
@@ -218,14 +218,14 @@ begin
       Break;
     end;
     l_i := 0;
-    jfirst_N71818 := True;
+    jfirst_N73374 := True;
     while True do
     begin
-      if (not jfirst_N71818) then
+      if (not jfirst_N73374) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N71818 := False;
+      jfirst_N73374 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -240,7 +240,7 @@ begin
       begin
         Break;
       end;
-      jm_add_1__hO(LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo);
+      jm_add_1__hO__xLogConfig(LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo);
       if (jexc <> 0) then
       begin
         Break;
@@ -307,12 +307,18 @@ begin
 end;
 function LoggingInitInfo__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N73973: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := 1;
+    jreturn_N73973 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73973;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -352,7 +358,7 @@ var
   l_allLogTypeVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72777: Boolean;
+  jfirst_N74333: Boolean;
   l_logConfigInfo: Integer;
   l_logTypeVector: Integer;
 begin
@@ -377,14 +383,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72777 := True;
+  jfirst_N74333 := True;
   while True do
   begin
-    if (not jfirst_N72777) then
+    if (not jfirst_N74333) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72777 := False;
+    jfirst_N74333 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -401,7 +407,7 @@ begin
     end;
     if (jm_isEnabled_0(l_logConfigInfo) <> 0) then
     begin
-      jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector);
+      jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector);
       if (jexc <> 0) then
       begin
         Break;
@@ -421,7 +427,7 @@ var
   l_allLogTypeVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73211: Boolean;
+  jfirst_N74767: Boolean;
   l_logConfigInfo: Integer;
   l_logTypeVector: Integer;
 begin
@@ -446,14 +452,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N73211 := True;
+  jfirst_N74767 := True;
   while True do
   begin
-    if (not jfirst_N73211) then
+    if (not jfirst_N74767) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73211 := False;
+    jfirst_N74767 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -470,7 +476,7 @@ begin
     end;
     if (jm_isEnabled_0(l_logConfigInfo) <> 0) then
     begin
-      jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector);
+      jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector);
       if (jexc <> 0) then
       begin
         Break;
@@ -494,6 +500,7 @@ end;
 function LoggingInitInfo__m_toString_0(this: Integer): Integer;
 var
   l_document: Integer;
+  jreturn_N75211: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -504,7 +511,12 @@ begin
     begin
       Break;
     end;
-    Result := XmlDocumentHelper__s_toString_1__hO(l_document);
+    jreturn_N75211 := XmlDocumentHelper__s_toString_1__hO__xDocument(l_document);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75211;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

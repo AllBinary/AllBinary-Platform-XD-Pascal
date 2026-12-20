@@ -64,7 +64,7 @@ begin
   l_keyCode := p_keyCode;
   Result := 0;
 end;
-function ABTextItem__m_paintUnselected_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function ABTextItem__m_paintUnselected_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -100,7 +100,7 @@ begin
   Result := CustomCustomItem__m_getLabel_0(this);
   Exit;
 end;
-function ABTextItem__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function ABTextItem__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;

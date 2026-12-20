@@ -56,7 +56,7 @@ begin
   end;
   Result := this;
 end;
-function IntPermutationVisitor__m_visit_1__pO(this: Integer; p_anyType: Integer): Integer;
+function IntPermutationVisitor__m_visit_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -77,7 +77,7 @@ begin
   Result := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
   Exit;
 end;
-function IntPermutationVisitor__m_print_1__pA(this: Integer; p_data: Integer): Integer;
+function IntPermutationVisitor__m_print_1__pA__xintA(this: Integer; p_data: Integer): Integer;
 var
   l_data: Integer;
   l_stringBuilder: Integer;
@@ -90,7 +90,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_print_2__hAO(this, l_data, l_stringBuilder);
+  jm_print_2__hAO__xintA_StringMaker(this, l_data, l_stringBuilder);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -98,14 +98,14 @@ begin
   end;
   Result := 0;
 end;
-function IntPermutationVisitor__m_print_2__pAO(this: Integer; p_data: Integer; p_stringBuilder: Integer): Integer;
+function IntPermutationVisitor__m_print_2__pAO__xintA_StringMaker(this: Integer; p_data: Integer; p_stringBuilder: Integer): Integer;
 var
   l_data: Integer;
   l_stringBuilder: Integer;
   l_commonSeps: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N67422: Boolean;
+  jfirst_N67565: Boolean;
 begin
   Result := 0;
   l_data := p_data;
@@ -118,14 +118,14 @@ begin
   end;
   l_size := jr_alen(l_data);
   l_i := 0;
-  jfirst_N67422 := True;
+  jfirst_N67565 := True;
   while True do
   begin
-    if (not jfirst_N67422) then
+    if (not jfirst_N67565) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N67422 := False;
+    jfirst_N67565 := False;
     if (not (l_i < l_size)) then
     begin
       Break;

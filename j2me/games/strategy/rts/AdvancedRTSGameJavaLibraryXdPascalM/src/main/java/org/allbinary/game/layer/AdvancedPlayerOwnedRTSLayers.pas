@@ -93,7 +93,7 @@ begin
   end;
   Result := this;
 end;
-function AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO(this: Integer; p_rtsLayer: Integer): Integer;
+function AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer(this: Integer; p_rtsLayer: Integer): Integer;
 var
   l_rtsLayer: Integer;
 begin
@@ -113,7 +113,7 @@ begin
   end;
   Result := 0;
 end;
-function AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO(this: Integer; p_rtsLayer: Integer): Integer;
+function AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer(this: Integer; p_rtsLayer: Integer): Integer;
 var
   l_rtsLayer: Integer;
 begin
@@ -133,7 +133,7 @@ begin
   end;
   Result := 0;
 end;
-function AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO(this: Integer; p_rtsLayer: Integer): Integer;
+function AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer(this: Integer; p_rtsLayer: Integer): Integer;
 var
   l_rtsLayer: Integer;
 begin
@@ -159,7 +159,7 @@ begin
   end;
   Result := 0;
 end;
-function AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO(this: Integer; p_rtsLayer: Integer): Integer;
+function AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer(this: Integer; p_rtsLayer: Integer): Integer;
 var
   l_rtsLayer: Integer;
 begin
@@ -185,7 +185,7 @@ begin
   end;
   Result := 0;
 end;
-function AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO(this: Integer; p_rtsLayer: Integer): Integer;
+function AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer(this: Integer; p_rtsLayer: Integer): Integer;
 var
   l_rtsLayer: Integer;
 begin
@@ -211,7 +211,7 @@ begin
   end;
   Result := 0;
 end;
-function AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO(this: Integer; p_rtsLayer: Integer): Integer;
+function AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer(this: Integer; p_rtsLayer: Integer): Integer;
 var
   l_rtsLayer: Integer;
 begin
@@ -237,7 +237,7 @@ begin
   end;
   Result := 0;
 end;
-function AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO(this: Integer; p_rtsLayer: Integer): Integer;
+function AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer(this: Integer; p_rtsLayer: Integer): Integer;
 var
   l_rtsLayer: Integer;
 begin
@@ -263,7 +263,7 @@ begin
   end;
   Result := 0;
 end;
-function AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO(this: Integer; p_gameLayer: Integer): Integer;
+function AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer(this: Integer; p_gameLayer: Integer): Integer;
 var
   l_gameLayer: Integer;
 begin
@@ -283,7 +283,7 @@ begin
   end;
   Result := 0;
 end;
-function AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO(this: Integer; p_gameLayer: Integer): Integer;
+function AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer(this: Integer; p_gameLayer: Integer): Integer;
 var
   l_gameLayer: Integer;
 begin
@@ -351,7 +351,7 @@ begin
   Result := ((((jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_baseList(this)) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this))) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_houseList(this))) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_labList(this))) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_factoryList(this)));
   Exit;
 end;
-function AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin

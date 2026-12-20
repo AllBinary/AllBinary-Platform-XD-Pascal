@@ -35,13 +35,13 @@ begin
     Exit;
   end;
   QuoteRequestTag__initFields(this);
-  jm_setTagHelperFactory_1__hO(this, QuoteHelperFactory__new_0());
+  jm_setTagHelperFactory_1__hO__xQuoteHelperFactory(this, QuoteHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTagRequestHelperFactory_1__hO(this, QuoteRequestHelperFactory__new_0());
+  jm_setTagRequestHelperFactory_1__hO__xQuoteRequestHelperFactory(this, QuoteRequestHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -79,6 +79,7 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N70901: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -90,7 +91,7 @@ begin
     begin
       Break;
     end;
-    l_helperClass := jr_classNameOf(l_anyType);
+    l_helperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -105,7 +106,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N70901 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70901;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -145,6 +151,9 @@ begin
 end;
 function QuoteRequestTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N71369: Integer;
+  jreturn_N71332: Integer;
+  jreturn_N71390: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -164,16 +173,31 @@ begin
         begin
           Break;
         end;
-        Result := QuoteRequestTag__uget_EVAL_BODY_INCLUDE(this);
+        jreturn_N71369 := QuoteRequestTag__uget_EVAL_BODY_INCLUDE(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N71369;
         Exit;
       end
       else
       begin
-        Result := TableTag__m_doStartTag_0(this);
+        jreturn_N71332 := TableTag__m_doStartTag_0(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N71332;
         Exit;
       end;
     end;
-    Result := QuoteRequestTag__uget_SKIP_BODY(this);
+    jreturn_N71390 := QuoteRequestTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71390;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

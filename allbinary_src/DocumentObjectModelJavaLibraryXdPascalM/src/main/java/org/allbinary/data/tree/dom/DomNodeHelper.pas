@@ -51,7 +51,7 @@ var
   l_node: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N67243: Boolean;
+  jfirst_N68393: Boolean;
 begin
   Result := 0;
   DomNodeHelper__clinit();
@@ -71,14 +71,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N67243 := True;
+    jfirst_N68393 := True;
     while True do
     begin
-      if (not jfirst_N67243) then
+      if (not jfirst_N68393) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N67243 := False;
+      jfirst_N68393 := False;
       if (not (l_index < jm_getLength_0(l_nodeList))) then
       begin
         Break;
@@ -138,13 +138,13 @@ begin
   DomNodeHelper__clinit();
   l_nodeName := p_nodeName;
   l_nodeList := p_nodeList;
-  l_node := DomSearchHelper__s_getNode_2__hSO(l_nodeName, l_nodeList);
+  l_node := DomSearchHelper__s_getNode_2__hSO__xString_NodeList(l_nodeName, l_nodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Result := DomNodeHelper__s_getTextNodeValue_1__hO(l_node);
+  Result := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node);
   Exit;
 end;
 function DomNodeHelper__s_getTextNodesValue_1__pO(p_node: Integer): Integer;
@@ -153,7 +153,7 @@ var
   l_stringBuffer: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N67917: Boolean;
+  jfirst_N69067: Boolean;
   l_nodeTextNode: Integer;
 begin
   Result := 0;
@@ -172,14 +172,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67917 := True;
+  jfirst_N69067 := True;
   while True do
   begin
-    if (not jfirst_N67917) then
+    if (not jfirst_N69067) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67917 := False;
+    jfirst_N69067 := False;
     if (not (l_index < jm_getLength_0(l_nodeList))) then
     begin
       Break;

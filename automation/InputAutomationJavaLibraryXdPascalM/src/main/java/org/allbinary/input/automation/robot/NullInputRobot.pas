@@ -100,7 +100,7 @@ begin
   Result := PointFactory__s_getInstance_2__hII(0, 0);
   Exit;
 end;
-function NullInputRobot__m_keyPress_1__pO(this: Integer; p_keycode: Integer): Integer;
+function NullInputRobot__m_keyPress_1__pO__xInteger(this: Integer; p_keycode: Integer): Integer;
 var
   l_keycode: Integer;
 begin
@@ -114,7 +114,7 @@ begin
   end;
   Result := 0;
 end;
-function NullInputRobot__m_keyRelease_1__pO(this: Integer; p_keycode: Integer): Integer;
+function NullInputRobot__m_keyRelease_1__pO__xInteger(this: Integer; p_keycode: Integer): Integer;
 var
   l_keycode: Integer;
 begin
@@ -128,7 +128,7 @@ begin
   end;
   Result := 0;
 end;
-function NullInputRobot__m_mouseMove_2__pOO(this: Integer; p_x: Integer; p_y: Integer): Integer;
+function NullInputRobot__m_mouseMove_2__pOO__xInteger_Integer(this: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_x: Integer;
   l_y: Integer;
@@ -144,7 +144,7 @@ begin
   end;
   Result := 0;
 end;
-function NullInputRobot__m_mousePress_1__pO(this: Integer; p_buttons: Integer): Integer;
+function NullInputRobot__m_mousePress_1__pO__xInteger(this: Integer; p_buttons: Integer): Integer;
 var
   l_buttons: Integer;
 begin
@@ -158,7 +158,7 @@ begin
   end;
   Result := 0;
 end;
-function NullInputRobot__m_mouseRelease_1__pO(this: Integer; p_buttons: Integer): Integer;
+function NullInputRobot__m_mouseRelease_1__pO__xInteger(this: Integer; p_buttons: Integer): Integer;
 var
   l_buttons: Integer;
 begin
@@ -172,7 +172,7 @@ begin
   end;
   Result := 0;
 end;
-function NullInputRobot__m_createScreenCapture_1__pO(this: Integer; p_screenRect: Integer): Integer;
+function NullInputRobot__m_createScreenCapture_1__pO__xRectangle(this: Integer; p_screenRect: Integer): Integer;
 var
   l_screenRect: Integer;
 begin
@@ -181,7 +181,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullInputRobot__m_delay_1__pO(this: Integer; p_ms: Integer): Integer;
+function NullInputRobot__m_delay_1__pO__xInteger(this: Integer; p_ms: Integer): Integer;
 var
   l_ms: Integer;
 begin
@@ -195,7 +195,7 @@ begin
   Result := ($FFFFFFFF);
   Exit;
 end;
-function NullInputRobot__m_getPixelColor_2__pOO(this: Integer; p_x: Integer; p_y: Integer): Integer;
+function NullInputRobot__m_getPixelColor_2__pOO__xInteger_Integer(this: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_x: Integer;
   l_y: Integer;
@@ -212,7 +212,7 @@ begin
   Result := 0;
   Exit;
 end;
-function NullInputRobot__m_mouseWheel_1__pO(this: Integer; p_wheelAmt: Integer): Integer;
+function NullInputRobot__m_mouseWheel_1__pO__xInteger(this: Integer; p_wheelAmt: Integer): Integer;
 var
   l_wheelAmt: Integer;
 begin
@@ -220,7 +220,7 @@ begin
   l_wheelAmt := p_wheelAmt;
   Result := 0;
 end;
-function NullInputRobot__m_setAutoDelay_1__pO(this: Integer; p_ms: Integer): Integer;
+function NullInputRobot__m_setAutoDelay_1__pO__xInteger(this: Integer; p_ms: Integer): Integer;
 var
   l_ms: Integer;
 begin
@@ -247,13 +247,13 @@ begin
   Result := 0;
   Result := 0;
 end;
-function NullInputRobot__m_mouseMove_1__pO(this: Integer; p_point: Integer): Integer;
+function NullInputRobot__m_mouseMove_1__pO__xPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
 begin
   Result := 0;
   l_point := p_point;
-  AbstractInputRobot__m_mouseMove_1__hO(this, l_point);
+  AbstractInputRobot__m_mouseMove_1__hO__xPoint(this, l_point);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -261,13 +261,13 @@ begin
   end;
   Result := 0;
 end;
-function NullInputRobot__m_mouseMoveToTarget_1__pO(this: Integer; p_rectangle: Integer): Integer;
+function NullInputRobot__m_mouseMoveToTarget_1__pO__xRectangle(this: Integer; p_rectangle: Integer): Integer;
 var
   l_rectangle: Integer;
 begin
   Result := 0;
   l_rectangle := p_rectangle;
-  AbstractInputRobot__m_mouseMoveToTarget_1__hO(this, l_rectangle);
+  AbstractInputRobot__m_mouseMoveToTarget_1__hO__xRectangle(this, l_rectangle);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -275,7 +275,7 @@ begin
   end;
   Result := 0;
 end;
-function NullInputRobot__m_mouseMoveToTarget_3__pOOO(this: Integer; p_rectangle: Integer; p_x: Integer; p_y: Integer): Integer;
+function NullInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer(this: Integer; p_rectangle: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_rectangle: Integer;
   l_x: Integer;
@@ -285,7 +285,7 @@ begin
   l_rectangle := p_rectangle;
   l_x := p_x;
   l_y := p_y;
-  AbstractInputRobot__m_mouseMoveToTarget_3__hOOO(this, l_rectangle, l_x, l_y);
+  AbstractInputRobot__m_mouseMoveToTarget_3__hOOO__xRectangle_Integer_Integer(this, l_rectangle, l_x, l_y);
   if (jexc <> 0) then
   begin
     Result := 0;

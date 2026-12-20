@@ -79,6 +79,7 @@ var
   l_factory: Integer;
   l_builder: Integer;
   l_document: Integer;
+  jreturn_N71476: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -99,7 +100,12 @@ begin
     begin
       Break;
     end;
-    Result := l_document;
+    jreturn_N71476 := l_document;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71476;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -116,12 +122,13 @@ begin
   end;
   Result := 0;
 end;
-function DomHelper__m_createDocument_1__pO(this: Integer; p_xmlFile: Integer): Integer;
+function DomHelper__m_createDocument_1__pO__xFile(this: Integer; p_xmlFile: Integer): Integer;
 var
   l_xmlFile: Integer;
   l_factory: Integer;
   l_builder: Integer;
   l_document: Integer;
+  jreturn_N71707: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -138,12 +145,17 @@ begin
     begin
       Break;
     end;
-    l_document := jm_parse_1__hO(l_builder, l_xmlFile);
+    l_document := jm_parse_1__hO__xFile(l_builder, l_xmlFile);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_document;
+    jreturn_N71707 := l_document;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71707;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -164,7 +176,7 @@ begin
   end;
   Result := 0;
 end;
-function DomHelper__m_toString_1__pO(this: Integer; p_document: Integer): Integer;
+function DomHelper__m_toString_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_domSource: Integer;
@@ -172,6 +184,7 @@ var
   l_streamResult: Integer;
   l_copyTransformerFactory: Integer;
   l_copyTransformer: Integer;
+  jreturn_N72098: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -203,12 +216,17 @@ begin
     begin
       Break;
     end;
-    jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult);
+    jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jm_toString_0(l_byteArrayOutputStream);
+    jreturn_N72098 := jm_toString_0(l_byteArrayOutputStream);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72098;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -229,7 +247,7 @@ begin
   end;
   Result := 0;
 end;
-function DomHelper__m_save_2__pOO(this: Integer; p_file: Integer; p_document: Integer): Integer;
+function DomHelper__m_save_2__pOO__xFile_Document(this: Integer; p_file: Integer; p_document: Integer): Integer;
 var
   l_file: Integer;
   l_document: Integer;
@@ -269,7 +287,7 @@ begin
     begin
       Break;
     end;
-    jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult);
+    jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult);
     if (jexc <> 0) then
     begin
       Break;
@@ -294,13 +312,13 @@ begin
   end;
   Result := 0;
 end;
-function DomHelper__m_getChildNodeList_2__pSO(this: Integer; p_nodeName: Integer; p_nodeList: Integer): Integer;
+function DomHelper__m_getChildNodeList_2__pSO__xString_NodeList(this: Integer; p_nodeName: Integer; p_nodeList: Integer): Integer;
 var
   l_nodeName: Integer;
   l_nodeList: Integer;
   l_numberOfNodes: Integer;
   l_index: Integer;
-  jfirst_N70216: Boolean;
+  jfirst_N72636: Boolean;
   l_node: Integer;
 begin
   Result := 0;
@@ -313,14 +331,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70216 := True;
+  jfirst_N72636 := True;
   while True do
   begin
-    if (not jfirst_N70216) then
+    if (not jfirst_N72636) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70216 := False;
+    jfirst_N72636 := False;
     if (not (l_index < l_numberOfNodes)) then
     begin
       Break;
@@ -349,7 +367,7 @@ begin
   end;
   Result := 0;
 end;
-function DomHelper__m_getChildrenWithoutTextNodes_2__pSO(this: Integer; p_nodeName: Integer; p_nodeList: Integer): Integer;
+function DomHelper__m_getChildrenWithoutTextNodes_2__pSO__xString_NodeList(this: Integer; p_nodeName: Integer; p_nodeList: Integer): Integer;
 var
   l_nodeName: Integer;
   l_nodeList: Integer;
@@ -357,7 +375,7 @@ var
   l_childNodeList: Integer;
   l_numberOfChildren: Integer;
   l_index: Integer;
-  jfirst_N70668: Boolean;
+  jfirst_N73088: Boolean;
   l_node: Integer;
 begin
   Result := 0;
@@ -369,7 +387,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_childNodeList := jm_getChildNodeList_2__hSO(this, l_nodeName, l_nodeList);
+  l_childNodeList := jm_getChildNodeList_2__hSO__xString_NodeList(this, l_nodeName, l_nodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -382,14 +400,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70668 := True;
+  jfirst_N73088 := True;
   while True do
   begin
-    if (not jfirst_N70668) then
+    if (not jfirst_N73088) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70668 := False;
+    jfirst_N73088 := False;
     if (not (l_index < l_numberOfChildren)) then
     begin
       Break;
@@ -401,7 +419,7 @@ begin
     end;
     if (jm_getNodeType_0(l_node) <> Node__sget_TEXT_NODE()) then
     begin
-      jm_add_1__hO(l_list, l_node);
+      jm_add_1__hO__xNode(l_list, l_node);
       if (jexc <> 0) then
       begin
         Break;
@@ -416,13 +434,13 @@ begin
   Result := l_list;
   Exit;
 end;
-function DomHelper__m_getWithoutTextNodes_1__pO(this: Integer; p_nodeList: Integer): Integer;
+function DomHelper__m_getWithoutTextNodes_1__pO__xNodeList(this: Integer; p_nodeList: Integer): Integer;
 var
   l_nodeList: Integer;
   l_list: Integer;
   l_numberOfChildren: Integer;
   l_index: Integer;
-  jfirst_N71043: Boolean;
+  jfirst_N73463: Boolean;
   l_node: Integer;
 begin
   Result := 0;
@@ -440,14 +458,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71043 := True;
+  jfirst_N73463 := True;
   while True do
   begin
-    if (not jfirst_N71043) then
+    if (not jfirst_N73463) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71043 := False;
+    jfirst_N73463 := False;
     if (not (l_index < l_numberOfChildren)) then
     begin
       Break;
@@ -459,7 +477,7 @@ begin
     end;
     if (jm_getNodeType_0(l_node) <> Node__sget_TEXT_NODE()) then
     begin
-      jm_add_1__hO(l_list, l_node);
+      jm_add_1__hO__xNode(l_list, l_node);
       if (jexc <> 0) then
       begin
         Break;
@@ -474,13 +492,13 @@ begin
   Result := l_list;
   Exit;
 end;
-function DomHelper__m_searchNodeList_2__pSO(this: Integer; p_nodeName: Integer; p_nodeList: Integer): Integer;
+function DomHelper__m_searchNodeList_2__pSO__xString_NodeList(this: Integer; p_nodeName: Integer; p_nodeList: Integer): Integer;
 var
   l_nodeName: Integer;
   l_nodeList: Integer;
   l_numberOfNodes: Integer;
   l_index: Integer;
-  jfirst_N71362: Boolean;
+  jfirst_N73782: Boolean;
   l_node: Integer;
 begin
   Result := 0;
@@ -493,14 +511,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71362 := True;
+  jfirst_N73782 := True;
   while True do
   begin
-    if (not jfirst_N71362) then
+    if (not jfirst_N73782) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71362 := False;
+    jfirst_N73782 := False;
     if (not (l_index < l_numberOfNodes)) then
     begin
       Break;
@@ -534,13 +552,13 @@ begin
   end;
   Result := 0;
 end;
-function DomHelper__m_searchNodeList_2__pSO(this: Integer; p_nodeName: Integer; p_nodeList: Integer): Integer;
+function DomHelper__m_searchNodeList_2__pSO__xString_BasicArrayList(this: Integer; p_nodeName: Integer; p_nodeList: Integer): Integer;
 var
   l_nodeName: Integer;
   l_nodeList: Integer;
   l_numberOfNodes: Integer;
   l_index: Integer;
-  jfirst_N71768: Boolean;
+  jfirst_N74188: Boolean;
   l_node: Integer;
 begin
   Result := 0;
@@ -553,14 +571,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71768 := True;
+  jfirst_N74188 := True;
   while True do
   begin
-    if (not jfirst_N71768) then
+    if (not jfirst_N74188) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71768 := False;
+    jfirst_N74188 := False;
     if (not (l_index < l_numberOfNodes)) then
     begin
       Break;

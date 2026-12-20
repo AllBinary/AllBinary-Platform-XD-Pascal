@@ -74,7 +74,7 @@ begin
       Break;
     end;
     WorkAreaJPanel__uset_name(this, l_name);
-    jm_initMyComponents_1__hO(this, l_dimension);
+    jm_initMyComponents_1__hO__xDimension(this, l_dimension);
     if (jexc <> 0) then
     begin
       Break;
@@ -89,7 +89,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel);
+    jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel);
     if (jexc <> 0) then
     begin
       Break;
@@ -100,7 +100,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel);
+    jm_add_1__hO__xComponent(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel);
     if (jexc <> 0) then
     begin
       Break;
@@ -147,7 +147,7 @@ var
   l_canvasNodeList: Integer;
   l_numberOfFrames: Integer;
   l_index: Integer;
-  jfirst_N75398: Boolean;
+  jfirst_N81164: Boolean;
   l_node: Integer;
   l_canvasJPanel: Integer;
   l_e: Integer;
@@ -174,7 +174,7 @@ begin
     begin
       Break;
     end;
-    jm_initMyComponents_1__hO(this, l_dimension);
+    jm_initMyComponents_1__hO__xDimension(this, l_dimension);
     if (jexc <> 0) then
     begin
       Break;
@@ -190,14 +190,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N75398 := True;
+    jfirst_N81164 := True;
     while True do
     begin
-      if (not jfirst_N75398) then
+      if (not jfirst_N81164) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N75398 := False;
+      jfirst_N81164 := False;
       if (not (l_index < l_numberOfFrames)) then
       begin
         Break;
@@ -212,7 +212,7 @@ begin
       begin
         Break;
       end;
-      jm_add_1__hO(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel);
+      jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel);
       if (jexc <> 0) then
       begin
         Break;
@@ -223,7 +223,7 @@ begin
       Break;
     end;
     WorkAreaJPanel__uset_selectedFrame(this, 0);
-    jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), jm_getCurrentFrame_0(this));
+    jm_add_1__hO__xComponent(WorkAreaJPanel__uget_canvasHolderJPanel(this), jm_getCurrentFrame_0(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -277,7 +277,7 @@ begin
   end;
   Result := this;
 end;
-function WorkAreaJPanel__m_initMyComponents_1__pO(this: Integer; p_dimension: Integer): Integer;
+function WorkAreaJPanel__m_initMyComponents_1__pO__xDimension(this: Integer; p_dimension: Integer): Integer;
 var
   l_dimension: Integer;
   l_gridBagLayout: Integer;
@@ -298,19 +298,19 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setSize_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_dimension);
+  jm_setSize_1__hO__xDimension(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_dimension);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), GridLayout__new_2(1, 1));
+  jm_setLayout_1__hO__xGridLayout(WorkAreaJPanel__uget_canvasHolderJPanel(this), GridLayout__new_2(1, 1));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setSize_1__hO(this, l_dimension);
+  jm_setSize_1__hO__xDimension(this, l_dimension);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -334,7 +334,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(WorkAreaJPanel__uget_innerJPanel(this), l_gridBagLayout);
+  jm_setLayout_1__hO__xGridBagLayout(WorkAreaJPanel__uget_innerJPanel(this), l_gridBagLayout);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -352,13 +352,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setConstraints_2__hOO(l_gridBagLayout, l_toolJPanel, l_gridBagConstraints);
+  jm_setConstraints_2__hOO__xToolJPanel_GridBagConstraints(l_gridBagLayout, l_toolJPanel, l_gridBagConstraints);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(WorkAreaJPanel__uget_innerJPanel(this), l_toolJPanel);
+  jm_add_1__hO__xToolJPanel(WorkAreaJPanel__uget_innerJPanel(this), l_toolJPanel);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -374,8 +374,8 @@ begin
   jsetf_gridy(l_gridBagConstraints, 0);
   jsetf_gridwidth(l_gridBagConstraints, 6);
   jsetf_fill(l_gridBagConstraints, GridBagConstraints__sget_BOTH());
-  jsetf_weightx(l_gridBagConstraints, 1);
-  jsetf_weighty(l_gridBagConstraints, 1);
+  jsetf_weightx(l_gridBagConstraints, 1065353216);
+  jsetf_weighty(l_gridBagConstraints, 1065353216);
   jm_setConstraints_2__hOO(l_gridBagLayout, WorkAreaJPanel__uget_canvasHolderJPanel(this), l_gridBagConstraints);
   if (jexc <> 0) then
   begin
@@ -418,7 +418,7 @@ begin
     Result := 0;
     Exit;
   end;
-  MyCanvasEventService__s_addListener_1__hO(this);
+  MyCanvasEventService__s_addListener_1__hO__xMyCanvasEventListener(this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -431,7 +431,7 @@ var
   l_canvasJPanelHashMap: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77447: Boolean;
+  jfirst_N83213: Boolean;
   l_canvasJPanel: Integer;
 begin
   Result := 0;
@@ -448,14 +448,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N77447 := True;
+  jfirst_N83213 := True;
   while True do
   begin
-    if (not jfirst_N77447) then
+    if (not jfirst_N83213) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77447 := False;
+    jfirst_N83213 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -465,7 +465,7 @@ begin
     begin
       Break;
     end;
-    jm_put_2__hUO(l_canvasJPanelHashMap, jm_getTreeNode_0(l_canvasJPanel), Integer__new_1(l_index));
+    jm_put_2__hUO__xMutableTreeNode_Integer(l_canvasJPanelHashMap, jm_getTreeNode_0(l_canvasJPanel), Integer__new_1(l_index));
     if (jexc <> 0) then
     begin
       Break;
@@ -526,7 +526,7 @@ end;
 function WorkAreaJPanel__m_enableCanvas_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), jm_getCurrentFrame_0(this));
+  jm_add_1__hO__xComponent(WorkAreaJPanel__uget_canvasHolderJPanel(this), jm_getCurrentFrame_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -581,7 +581,7 @@ var
   l_factor: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N78385: Boolean;
+  jfirst_N84151: Boolean;
   l_canvasJPanel: Integer;
 begin
   Result := 0;
@@ -593,14 +593,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N78385 := True;
+  jfirst_N84151 := True;
   while True do
   begin
-    if (not jfirst_N78385) then
+    if (not jfirst_N84151) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N78385 := False;
+    jfirst_N84151 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -629,7 +629,7 @@ begin
   Result := jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), WorkAreaJPanel__uget_selectedFrame(this));
   Exit;
 end;
-function WorkAreaJPanel__m_initDuplicate_1__pO(this: Integer; p_newCanvasJPanel: Integer): Integer;
+function WorkAreaJPanel__m_initDuplicate_1__pO__xCanvasJPanel(this: Integer; p_newCanvasJPanel: Integer): Integer;
 var
   l_newCanvasJPanel: Integer;
 begin
@@ -637,7 +637,7 @@ begin
   l_newCanvasJPanel := p_newCanvasJPanel;
   if (l_newCanvasJPanel <> 0) then
   begin
-    jm_add_1__hO(WorkAreaJPanel__uget_canvasJPanelList(this), l_newCanvasJPanel);
+    jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasJPanelList(this), l_newCanvasJPanel);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -652,7 +652,7 @@ begin
   end;
   Result := 0;
 end;
-function WorkAreaJPanel__m_duplicate_1__pO(this: Integer; p_treeNode: Integer): Integer;
+function WorkAreaJPanel__m_duplicate_1__pO__xMutableTreeNode(this: Integer; p_treeNode: Integer): Integer;
 var
   l_treeNode: Integer;
   l_canvasJPanelHashMap: Integer;
@@ -667,9 +667,9 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jm_containsKey_1__hO(l_canvasJPanelHashMap, l_treeNode) <> 0) then
+  if (jm_containsKey_1__hO__xMutableTreeNode(l_canvasJPanelHashMap, l_treeNode) <> 0) then
   begin
-    l_frameInteger := jm_get_1__hO(l_canvasJPanelHashMap, l_treeNode);
+    l_frameInteger := jm_get_1__hO__xMutableTreeNode(l_canvasJPanelHashMap, l_treeNode);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -681,7 +681,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_initDuplicate_1__hU(this, jm_duplicate_0(l_canvasJPanel));
+    jm_initDuplicate_1__hU__xCanvasJPanel(this, jm_duplicate_0(l_canvasJPanel));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -696,7 +696,7 @@ var
   l_totalAngle: Integer;
   l_incrementAngle: Integer;
   l_index: Integer;
-  jfirst_N79237: Boolean;
+  jfirst_N85003: Boolean;
   l_canvasJPanel: Integer;
   l_newCanvasJPanel: Integer;
 begin
@@ -705,14 +705,14 @@ begin
   l_totalAngle := p_totalAngle;
   l_incrementAngle := (jidiv(l_totalAngle, l_increments));
   l_index := 1;
-  jfirst_N79237 := True;
+  jfirst_N85003 := True;
   while True do
   begin
-    if (not jfirst_N79237) then
+    if (not jfirst_N85003) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79237 := False;
+    jfirst_N85003 := False;
     if (not (l_index < l_increments)) then
     begin
       Break;
@@ -732,7 +732,7 @@ begin
     begin
       Break;
     end;
-    jm_initDuplicate_1__hO(this, l_newCanvasJPanel);
+    jm_initDuplicate_1__hO__xCanvasJPanel(this, l_newCanvasJPanel);
     if (jexc <> 0) then
     begin
       Break;
@@ -769,7 +769,7 @@ var
   l_numberOfFrames: Integer;
   l_explodeType: Integer;
   l_index: Integer;
-  jfirst_N79638: Boolean;
+  jfirst_N85404: Boolean;
   l_canvasJPanel: Integer;
   l_newCanvasJPanel: Integer;
 begin
@@ -777,14 +777,14 @@ begin
   l_numberOfFrames := p_numberOfFrames;
   l_explodeType := p_explodeType;
   l_index := 1;
-  jfirst_N79638 := True;
+  jfirst_N85404 := True;
   while True do
   begin
-    if (not jfirst_N79638) then
+    if (not jfirst_N85404) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79638 := False;
+    jfirst_N85404 := False;
     if (not (l_index < l_numberOfFrames)) then
     begin
       Break;
@@ -804,7 +804,7 @@ begin
     begin
       Break;
     end;
-    jm_initDuplicate_1__hO(this, l_newCanvasJPanel);
+    jm_initDuplicate_1__hO__xCanvasJPanel(this, l_newCanvasJPanel);
     if (jexc <> 0) then
     begin
       Break;
@@ -841,7 +841,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_initDuplicate_1__hO(this, l_newCanvasJPanel);
+  jm_initDuplicate_1__hO__xCanvasJPanel(this, l_newCanvasJPanel);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -872,7 +872,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel);
+      jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -901,7 +901,7 @@ begin
   end;
   Result := 0;
 end;
-function WorkAreaJPanel__m_select_1__pO(this: Integer; p_treeNode: Integer): Integer;
+function WorkAreaJPanel__m_select_1__pO__xMutableTreeNode(this: Integer; p_treeNode: Integer): Integer;
 var
   l_treeNode: Integer;
   l_canvasJPanelHashMap: Integer;
@@ -915,7 +915,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_frameInteger := jm_get_1__hO(l_canvasJPanelHashMap, l_treeNode);
+  l_frameInteger := jm_get_1__hO__xMutableTreeNode(l_canvasJPanelHashMap, l_treeNode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -947,7 +947,7 @@ var
   l_framesNode: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N81123: Boolean;
+  jfirst_N86889: Boolean;
   l_canvasJPanel: Integer;
 begin
   Result := 0;
@@ -975,7 +975,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_nameNode, l_nameTextNode);
+  jm_appendChild_1__hO__xNode(l_nameNode, l_nameTextNode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -994,14 +994,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N81123 := True;
+  jfirst_N86889 := True;
   while True do
   begin
-    if (not jfirst_N81123) then
+    if (not jfirst_N86889) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81123 := False;
+    jfirst_N86889 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -1011,7 +1011,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_framesNode, jm_toDom_0(l_canvasJPanel));
+    jm_appendChild_1__hU__xNode(l_framesNode, jm_toDom_0(l_canvasJPanel));
     if (jexc <> 0) then
     begin
       Break;
@@ -1022,19 +1022,19 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_workAreaNode, l_nameNode);
+  jm_appendChild_1__hO__xNode(l_workAreaNode, l_nameNode);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_workAreaNode, l_framesNode);
+  jm_appendChild_1__hO__xNode(l_workAreaNode, l_framesNode);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(WorkAreaJPanel__sget_document(), l_workAreaNode);
+  jm_appendChild_1__hO__xNode(WorkAreaJPanel__sget_document(), l_workAreaNode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1052,13 +1052,13 @@ begin
     Result := 0;
     Exit;
   end;
-  WorkAreaJPanel__u_setLayout_1__hO(this, GridLayout__new_2(1, 1));
+  WorkAreaJPanel__u_setLayout_1__hO__xGridLayout(this, GridLayout__new_2(1, 1));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_addKeyListener_1__hO(WorkAreaJPanel__uget_innerJPanel(this), WorkAreaJPanel_1__new_1(this));
+  jm_addKeyListener_1__hO__xKeyAdapter(WorkAreaJPanel__uget_innerJPanel(this), WorkAreaJPanel_1__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1072,7 +1072,7 @@ begin
   end;
   Result := 0;
 end;
-function WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO(this: Integer; p_evt: Integer): Integer;
+function WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO__xAwtKeyEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1086,7 +1086,7 @@ begin
   end;
   Result := 0;
 end;
-function WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO__xAwtKeyEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1100,7 +1100,7 @@ begin
   end;
   Result := 0;
 end;
-function WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO(this: Integer; p_evt: Integer): Integer;
+function WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO__xAwtKeyEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1114,13 +1114,13 @@ begin
   end;
   Result := 0;
 end;
-function WorkAreaJPanel__m_keyPressed_1__pO(this: Integer; p_keyEvent: Integer): Integer;
+function WorkAreaJPanel__m_keyPressed_1__pO__xAwtKeyEvent(this: Integer; p_keyEvent: Integer): Integer;
 var
   l_keyEvent: Integer;
 begin
   Result := 0;
   l_keyEvent := p_keyEvent;
-  jm_keyPressed_1__hO(jm_getCurrentFrame_0(this), l_keyEvent);
+  jm_keyPressed_1__hO__xAwtKeyEvent(jm_getCurrentFrame_0(this), l_keyEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1128,7 +1128,7 @@ begin
   end;
   Result := 0;
 end;
-function WorkAreaJPanel__m_keyReleased_1__pO(this: Integer; p_keyEvent: Integer): Integer;
+function WorkAreaJPanel__m_keyReleased_1__pO__xAwtKeyEvent(this: Integer; p_keyEvent: Integer): Integer;
 var
   l_keyEvent: Integer;
 begin
@@ -1136,7 +1136,7 @@ begin
   l_keyEvent := p_keyEvent;
   Result := 0;
 end;
-function WorkAreaJPanel__m_keyTyped_1__pO(this: Integer; p_keyEvent: Integer): Integer;
+function WorkAreaJPanel__m_keyTyped_1__pO__xAwtKeyEvent(this: Integer; p_keyEvent: Integer): Integer;
 var
   l_keyEvent: Integer;
 begin
@@ -1144,7 +1144,7 @@ begin
   l_keyEvent := p_keyEvent;
   Result := 0;
 end;
-function WorkAreaJPanel__m_delete_1__pO(this: Integer; p_evt: Integer): Integer;
+function WorkAreaJPanel__m_delete_1__pO__xMyCanvasEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_canvasJPanelHashMap: Integer;
@@ -1158,7 +1158,7 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jm_containsKey_1__hU(l_canvasJPanelHashMap, jm_getTreeNode_0(l_evt)) <> 0) then
+  if (jm_containsKey_1__hU__xMutableTreeNode(l_canvasJPanelHashMap, jm_getTreeNode_0(l_evt)) <> 0) then
   begin
     jm_removeAll_0(WorkAreaJPanel__uget_canvasHolderJPanel(this));
     if (jexc <> 0) then
@@ -1166,13 +1166,13 @@ begin
       Result := 0;
       Exit;
     end;
-    l_frameInt := jm_get_1__hU(l_canvasJPanelHashMap, jm_getTreeNode_0(l_evt));
+    l_frameInt := jm_get_1__hU__xMutableTreeNode(l_canvasJPanelHashMap, jm_getTreeNode_0(l_evt));
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_removeAt_1(WorkAreaJPanel__uget_canvasJPanelList(this), jm_intValue_0(l_frameInt));
+    jm_remove_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), jm_intValue_0(l_frameInt));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -1187,13 +1187,13 @@ begin
   end;
   Result := 0;
 end;
-function WorkAreaJPanel__m_duplicate_1__pO(this: Integer; p_evt: Integer): Integer;
+function WorkAreaJPanel__m_duplicate_1__pO__xMyCanvasEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  jm_duplicate_1__hU(this, jm_getTreeNode_0(l_evt));
+  jm_duplicate_1__hU__xMutableTreeNode(this, jm_getTreeNode_0(l_evt));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1201,13 +1201,13 @@ begin
   end;
   Result := 0;
 end;
-function WorkAreaJPanel__m_select_1__pO(this: Integer; p_evt: Integer): Integer;
+function WorkAreaJPanel__m_select_1__pO__xMyCanvasEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  jm_select_1__hU(this, jm_getTreeNode_0(l_evt));
+  jm_select_1__hU__xMutableTreeNode(this, jm_getTreeNode_0(l_evt));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1221,7 +1221,7 @@ begin
   end;
   Result := 0;
 end;
-function WorkAreaJPanel__m_rotate_1__pO(this: Integer; p_evt: Integer): Integer;
+function WorkAreaJPanel__m_rotate_1__pO__xMyCanvasEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_canvasJPanelHashMap: Integer;
@@ -1243,7 +1243,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_frameInt := jm_get_1__hU(l_canvasJPanelHashMap, jm_getTreeNode_0(l_evt));
+  l_frameInt := jm_get_1__hU__xMutableTreeNode(l_canvasJPanelHashMap, jm_getTreeNode_0(l_evt));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1278,7 +1278,7 @@ begin
   end;
   Result := 0;
 end;
-function WorkAreaJPanel__m_explode_1__pO(this: Integer; p_evt: Integer): Integer;
+function WorkAreaJPanel__m_explode_1__pO__xMyCanvasEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1292,7 +1292,7 @@ begin
   end;
   Result := 0;
 end;
-function WorkAreaJPanel__m_autoExplode_1__pO(this: Integer; p_evt: Integer): Integer;
+function WorkAreaJPanel__m_autoExplode_1__pO__xMyCanvasEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1325,7 +1325,7 @@ begin
   end;
   Result := 0;
 end;
-function WorkAreaJPanel__m_center_1__pO(this: Integer; p_evt: Integer): Integer;
+function WorkAreaJPanel__m_center_1__pO__xMyCanvasEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1343,7 +1343,7 @@ function WorkAreaJPanel__m_run_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N83661: Boolean;
+  jfirst_N89427: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -1359,14 +1359,14 @@ begin
           Break;
         end;
         l_index := 0;
-        jfirst_N83661 := True;
+        jfirst_N89427 := True;
         while True do
         begin
-          if (not jfirst_N83661) then
+          if (not jfirst_N89427) then
           begin
             l_index := (l_index + 1);
           end;
-          jfirst_N83661 := False;
+          jfirst_N89427 := False;
           if (not (l_index < l_size)) then
           begin
             Break;
@@ -1457,13 +1457,13 @@ begin
   end;
   Result := this;
 end;
-function WorkAreaJPanel_1__m_keyTyped_1__pO(this: Integer; p_evt: Integer): Integer;
+function WorkAreaJPanel_1__m_keyTyped_1__pO__xAwtKeyEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU(this, l_evt);
+  WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU__xAwtKeyEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1471,13 +1471,13 @@ begin
   end;
   Result := 0;
 end;
-function WorkAreaJPanel_1__m_keyPressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function WorkAreaJPanel_1__m_keyPressed_1__pO__xAwtKeyEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU(this, l_evt);
+  WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU__xAwtKeyEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1485,13 +1485,13 @@ begin
   end;
   Result := 0;
 end;
-function WorkAreaJPanel_1__m_keyReleased_1__pO(this: Integer; p_evt: Integer): Integer;
+function WorkAreaJPanel_1__m_keyReleased_1__pO__xAwtKeyEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU(this, l_evt);
+  WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU__xAwtKeyEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;

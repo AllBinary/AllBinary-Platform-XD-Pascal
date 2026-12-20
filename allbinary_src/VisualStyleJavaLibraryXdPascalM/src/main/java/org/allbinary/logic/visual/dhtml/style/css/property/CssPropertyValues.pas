@@ -65,14 +65,14 @@ var
   l_cssPropertyNodeVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70629: Boolean;
+  jfirst_N72574: Boolean;
   l_cssPropertyValueNode: Integer;
   l_valueNode: Integer;
   l_propertyValue: Integer;
   l_indexNode: Integer;
   l_indexValue: Integer;
   l_size2: Integer;
-  jfirst_N71238: Boolean;
+  jfirst_N73183: Boolean;
   l_indexInt: Integer;
 begin
   Result := 0;
@@ -118,14 +118,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70629 := True;
+  jfirst_N72574 := True;
   while True do
   begin
-    if (not jfirst_N70629) then
+    if (not jfirst_N72574) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70629 := False;
+    jfirst_N72574 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -140,7 +140,7 @@ begin
     begin
       Break;
     end;
-    l_propertyValue := DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode);
+    l_propertyValue := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode);
     if (jexc <> 0) then
     begin
       Break;
@@ -158,7 +158,7 @@ begin
     begin
       Break;
     end;
-    l_indexValue := DomNodeHelper__s_getTextNodeValue_1__hO(l_indexNode);
+    l_indexValue := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_indexNode);
     if (jexc <> 0) then
     begin
       Break;
@@ -181,14 +181,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71238 := True;
+  jfirst_N73183 := True;
   while True do
   begin
-    if (not jfirst_N71238) then
+    if (not jfirst_N73183) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71238 := False;
+    jfirst_N73183 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;
@@ -239,7 +239,7 @@ var
   l_stringBuffer: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71776: Boolean;
+  jfirst_N73721: Boolean;
   l_value: Integer;
 begin
   Result := 0;
@@ -274,14 +274,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71776 := True;
+  jfirst_N73721 := True;
   while True do
   begin
-    if (not jfirst_N71776) then
+    if (not jfirst_N73721) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71776 := False;
+    jfirst_N73721 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -331,7 +331,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function CssPropertyValues__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function CssPropertyValues__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_hashMap: Integer;
@@ -353,7 +353,7 @@ begin
       Exit;
     end;
   end;
-  Result := ModDomHelper__s_createNameValueIndexNodes_4__hOUSO(l_document, jgetf_VALUES(CssPropertyData__s_getInstance_0()), jgetf_NAME(CssPropertyValueData__s_getInstance_0()), CssPropertyValues__uget_propertyValueVector(this));
+  Result := ModDomHelper__s_createNameValueIndexNodes_4__hOSSO(l_document, jgetf_VALUES(CssPropertyData__s_getInstance_0()), jgetf_NAME(CssPropertyValueData__s_getInstance_0()), CssPropertyValues__uget_propertyValueVector(this));
   Exit;
 end;
 // jstr jls_22e5e39834359c16 "toXmlNode()"

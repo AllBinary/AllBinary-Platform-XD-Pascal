@@ -80,13 +80,14 @@ begin
   end;
   Result := this;
 end;
-function PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO(this: Integer; p_transformInfoInterface: Integer): Integer;
+function PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO__xTransformInfoInterface(this: Integer; p_transformInfoInterface: Integer): Integer;
 var
   l_transformInfoInterface: Integer;
   l_httpTransformInfoInterface: Integer;
   l_pageContext: Integer;
   l_httpServletRequest: Integer;
   l_command: Integer;
+  jreturn_N77752: Integer;
   l_propertiesHashMap: Integer;
   l_weblisketSession: Integer;
   l_storeFrontInterface: Integer;
@@ -96,6 +97,7 @@ var
   l_orderReview: Integer;
   l_orderPaymentInfo: Integer;
   l_paymentTransactionInterface: Integer;
+  jreturn_N77733: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -120,7 +122,12 @@ begin
     end;
     if ((l_command <> 0) and (jm_compareTo_1__hS(l_command, GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) = 0)) then
     begin
-      Result := jm_generateFromTestData_1__hO(this, l_transformInfoInterface);
+      jreturn_N77752 := jm_generateFromTestData_1__hO__xTransformInfoInterface(this, l_transformInfoInterface);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N77752;
       Exit;
     end
     else
@@ -175,7 +182,7 @@ begin
       begin
         Break;
       end;
-      jm_setPaymentInfo_1__hO(l_orderReview, l_orderPaymentInfo);
+      jm_setPaymentInfo_1__hO__xPayment(l_orderReview, l_orderPaymentInfo);
       if (jexc <> 0) then
       begin
         Break;
@@ -188,12 +195,17 @@ begin
           Break;
         end;
       end;
-      l_paymentTransactionInterface := jm_getInstance_1__hO(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview);
+      l_paymentTransactionInterface := jm_getInstance_1__hO__xOrderHistory(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := l_paymentTransactionInterface;
+      jreturn_N77733 := l_paymentTransactionInterface;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N77733;
       Exit;
     end;
     Break;
@@ -225,7 +237,7 @@ begin
   end;
   Result := 0;
 end;
-function PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO(this: Integer; p_transformInfoInterface: Integer): Integer;
+function PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO__xTransformInfoInterface(this: Integer; p_transformInfoInterface: Integer): Integer;
 var
   l_transformInfoInterface: Integer;
   l_httpTransformInfoInterface: Integer;
@@ -256,6 +268,7 @@ var
   l_email: Integer;
   l_amount: Integer;
   l_paymentTransactionInterface: Integer;
+  jreturn_N80427: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -503,12 +516,12 @@ begin
       begin
         Break;
       end;
-      jm_setTotal_1__hO(l_orderReview, Money__new_1(l_amount));
+      jm_setTotal_1__hO__xMoney(l_orderReview, Money__new_b_1(l_amount));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_setBillingAddress_1__hO(l_orderReview, l_streetAddress);
+      jm_setBillingAddress_1__hO__xStreetAddress(l_orderReview, l_streetAddress);
       if (jexc <> 0) then
       begin
         Break;
@@ -522,17 +535,22 @@ begin
         Break;
       end;
     end;
-    jm_setPaymentInfo_1__hO(l_orderReview, l_payment);
+    jm_setPaymentInfo_1__hO__xPayment(l_orderReview, l_payment);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_paymentTransactionInterface := jm_getInstance_1__hO(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview);
+    l_paymentTransactionInterface := jm_getInstance_1__hO__xOrderHistory(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_paymentTransactionInterface;
+    jreturn_N80427 := l_paymentTransactionInterface;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N80427;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

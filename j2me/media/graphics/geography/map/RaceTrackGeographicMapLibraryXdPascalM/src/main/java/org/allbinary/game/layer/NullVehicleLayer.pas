@@ -362,7 +362,7 @@ begin
   end;
   Result := 0;
 end;
-function NullVehicleLayer__m_setRotationAnimationInterface_1__pO(this: Integer; p_animationInterface: Integer): Integer;
+function NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation(this: Integer; p_animationInterface: Integer): Integer;
 var
   l_animationInterface: Integer;
 begin
@@ -442,7 +442,7 @@ begin
   end;
   Result := 0;
 end;
-function NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA(this: Integer; p_geographicMapCellHistory: Integer): Integer;
+function NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA(this: Integer; p_geographicMapCellHistory: Integer): Integer;
 var
   l_geographicMapCellHistory: Integer;
 begin
@@ -456,7 +456,7 @@ begin
   end;
   Result := 0;
 end;
-function NullVehicleLayer__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function NullVehicleLayer__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -464,7 +464,7 @@ begin
   l_graphics := p_graphics;
   Result := 0;
 end;
-function NullVehicleLayer__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function NullVehicleLayer__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

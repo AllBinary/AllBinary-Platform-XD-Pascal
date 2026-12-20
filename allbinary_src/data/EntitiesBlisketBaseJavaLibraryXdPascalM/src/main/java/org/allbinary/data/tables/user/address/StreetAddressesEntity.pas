@@ -83,7 +83,7 @@ begin
   end;
   Result := this;
 end;
-function StreetAddressesEntity__m_remove_1__pO(this: Integer; p_index: Integer): Integer;
+function StreetAddressesEntity__m_remove_1__pO__xInteger(this: Integer; p_index: Integer): Integer;
 var
   l_index: Integer;
   l_whereHashMap: Integer;
@@ -103,12 +103,12 @@ begin
     begin
       Break;
     end;
-    jm_put_2__hSO(l_whereHashMap, StreetAddressData__sget_ID(), jm_toString_0(l_index));
+    jm_put_2__hSO__xString_String(l_whereHashMap, StreetAddressData__sget_ID(), jm_toString_0(l_index));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    AbSqlBean__m_deleteWhere_1__hO(this, l_whereHashMap);
+    AbSqlBean__m_deleteWhere_1__hO__xHashMap(this, l_whereHashMap);
     if (jexc <> 0) then
     begin
       Break;
@@ -144,13 +144,13 @@ begin
   end;
   Result := 0;
 end;
-function StreetAddressesEntity__m_add_1__pO(this: Integer; p_address: Integer): Integer;
+function StreetAddressesEntity__m_add_1__pO__xStreetAddress(this: Integer; p_address: Integer): Integer;
 var
   l_address: Integer;
 begin
   Result := 0;
   l_address := p_address;
-  jm_add_2__hOS(this, l_address, jgetf_INTEGER_MAX_VALUE_STRING(TableDataFactory__s_getInstance_0()));
+  jm_add_2__hOS__xStreetAddress_String(this, l_address, jgetf_INTEGER_MAX_VALUE_STRING(TableDataFactory__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -158,7 +158,7 @@ begin
   end;
   Result := 0;
 end;
-function StreetAddressesEntity__m_add_2__pOS(this: Integer; p_address: Integer; p_index: Integer): Integer;
+function StreetAddressesEntity__m_add_2__pOS__xStreetAddress_String(this: Integer; p_address: Integer; p_index: Integer): Integer;
 var
   l_address: Integer;
   l_index: Integer;
@@ -237,7 +237,7 @@ begin
     begin
       Break;
     end;
-    AbSqlBean__m_insert_1__hO(this, l_values);
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -278,7 +278,7 @@ begin
   end;
   Result := 0;
 end;
-function StreetAddressesEntity__m_update_1__pO(this: Integer; p_address: Integer): Integer;
+function StreetAddressesEntity__m_update_1__pO__xStreetAddress(this: Integer; p_address: Integer): Integer;
 var
   l_address: Integer;
   l_addressHashMap: Integer;
@@ -309,7 +309,7 @@ begin
     begin
       Break;
     end;
-    AbSqlBean__m_updateWhere_2__hOO(this, l_whereKeyValuePairs, l_addressHashMap);
+    AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this, l_whereKeyValuePairs, l_addressHashMap);
     if (jexc <> 0) then
     begin
       Break;
@@ -363,9 +363,10 @@ var
   l_addressList: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N76792: Boolean;
+  jfirst_N77912: Boolean;
   l_addressHashMap: Integer;
   l_streetAddress: Integer;
+  jreturn_N78160: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -386,7 +387,7 @@ begin
     begin
       Break;
     end;
-    l_addressList := AbSqlBean__m_getRows_1__hO(this, l_keyAndValue);
+    l_addressList := AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keyAndValue);
     if (jexc <> 0) then
     begin
       Break;
@@ -397,14 +398,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N76792 := True;
+    jfirst_N77912 := True;
     while True do
     begin
-      if (not jfirst_N76792) then
+      if (not jfirst_N77912) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N76792 := False;
+      jfirst_N77912 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -414,14 +415,14 @@ begin
       begin
         Break;
       end;
-      l_streetAddress := StreetAddress__new_1(l_addressHashMap);
+      l_streetAddress := StreetAddress__new_d_1(l_addressHashMap);
       if (jexc <> 0) then
       begin
         Break;
       end;
       if (l_streetAddress <> 0) then
       begin
-        jm_add_1__hO(l_streetAddressVector, l_streetAddress);
+        jm_add_1__hO__xStreetAddress(l_streetAddressVector, l_streetAddress);
         if (jexc <> 0) then
         begin
           Break;
@@ -432,7 +433,12 @@ begin
     begin
       Break;
     end;
-    Result := l_streetAddressVector;
+    jreturn_N78160 := l_streetAddressVector;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78160;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -458,11 +464,13 @@ begin
   end;
   Result := 0;
 end;
-function StreetAddressesEntity__m_get_1__pO(this: Integer; p_index: Integer): Integer;
+function StreetAddressesEntity__m_get_1__pO__xInteger(this: Integer; p_index: Integer): Integer;
 var
   l_index: Integer;
   l_keyAndValue: Integer;
   l_addressHashMap: Integer;
+  jreturn_N78639: Integer;
+  jreturn_N78625: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -484,19 +492,29 @@ begin
     begin
       Break;
     end;
-    l_addressHashMap := AbSqlBean__m_getRow_1__hO(this, l_keyAndValue);
+    l_addressHashMap := AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keyAndValue);
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (l_addressHashMap <> 0) then
     begin
-      Result := StreetAddress__new_1(l_addressHashMap);
+      jreturn_N78639 := StreetAddress__new_d_1(l_addressHashMap);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N78639;
       Exit;
     end
     else
     begin
-      Result := 0;
+      jreturn_N78625 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N78625;
       Exit;
     end;
     Break;
@@ -529,6 +547,8 @@ var
   l_addressHashMap: Integer;
   l_updateKeyAndValue: Integer;
   l_streetAddress: Integer;
+  jreturn_N79452: Integer;
+  jreturn_N79274: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -554,14 +574,14 @@ begin
     begin
       Break;
     end;
-    l_addressHashMap := AbSqlBean__m_getRow_1__hO(this, l_updateKeyAndValue);
+    l_addressHashMap := AbSqlBean__m_getRow_1__hO__xHashMap(this, l_updateKeyAndValue);
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (l_addressHashMap <> 0) then
     begin
-      l_streetAddress := StreetAddress__new_1(l_addressHashMap);
+      l_streetAddress := StreetAddress__new_d_1(l_addressHashMap);
       if (jexc <> 0) then
       begin
         Break;
@@ -574,7 +594,12 @@ begin
           Break;
         end;
       end;
-      Result := l_streetAddress;
+      jreturn_N79452 := l_streetAddress;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N79452;
       Exit;
     end
     else
@@ -587,7 +612,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N79274 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N79274;
       Exit;
     end;
     Break;
@@ -659,7 +689,7 @@ begin
       begin
         Break;
       end;
-      AbSqlBean__m_updateWhere_2__hOO(this, l_whereKeyAndValue, l_updateKeyAndValue);
+      AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this, l_whereKeyAndValue, l_updateKeyAndValue);
       if (jexc <> 0) then
       begin
         Break;
@@ -675,7 +705,7 @@ begin
     begin
       Break;
     end;
-    AbSqlBean__m_updateWhere_2__hOO(this, l_whereKeyAndValue, l_updateKeyAndValue);
+    AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this, l_whereKeyAndValue, l_updateKeyAndValue);
     if (jexc <> 0) then
     begin
       Break;

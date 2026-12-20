@@ -34,7 +34,7 @@ begin
     Exit;
   end;
   ImageComparisonResultFrameCacheable__initFields(this);
-  jm_setImageComparisonResult_1__hO(this, l_imageComparisonResult);
+  jm_setImageComparisonResult_1__hO__xImageComparisonResult(this, l_imageComparisonResult);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -70,7 +70,7 @@ begin
   Result := ImageComparisonResultFrameCacheable__uget_frame(this);
   Exit;
 end;
-function ImageComparisonResultFrameCacheable__m_setFrame_1__pO(this: Integer; p_frame: Integer): Integer;
+function ImageComparisonResultFrameCacheable__m_setFrame_1__pO__xLong(this: Integer; p_frame: Integer): Integer;
 var
   l_frame: Integer;
 begin
@@ -85,7 +85,7 @@ begin
   Result := ImageComparisonResultFrameCacheable__uget_imageComparisonResult(this);
   Exit;
 end;
-function ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO(this: Integer; p_imageComparisonResult: Integer): Integer;
+function ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO__xImageComparisonResult(this: Integer; p_imageComparisonResult: Integer): Integer;
 var
   l_imageComparisonResult: Integer;
 begin
@@ -105,7 +105,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jr_classNameOf(this));
+  jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

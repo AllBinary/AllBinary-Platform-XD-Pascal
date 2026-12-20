@@ -86,7 +86,7 @@ begin
   end;
   Result := this;
 end;
-function ImageScaleUtil__m_createImage2_7__pOODDDDZ(this: Integer; p_imageCache: Integer; p_originalImage: Integer; p_scaleNominatorX: Integer; p_scaleDenominatorX: Integer; p_scaleNominatorY: Integer; p_scaleDenominatorY: Integer; p_cached: Integer): Integer;
+function ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean(this: Integer; p_imageCache: Integer; p_originalImage: Integer; p_scaleNominatorX: Integer; p_scaleDenominatorX: Integer; p_scaleNominatorY: Integer; p_scaleDenominatorY: Integer; p_cached: Integer): Integer;
 var
   l_imageCache: Integer;
   l_originalImage: Integer;
@@ -104,10 +104,10 @@ begin
   l_scaleNominatorY := p_scaleNominatorY;
   l_scaleDenominatorY := p_scaleDenominatorY;
   l_cached := p_cached;
-  Result := jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
+  Result := jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
   Exit;
 end;
-function ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this: Integer; p_imageCache: Integer; p_originalImage: Integer; p_scaleNominatorX: Integer; p_scaleDenominatorX: Integer; p_scaleNominatorY: Integer; p_scaleDenominatorY: Integer; p_cached: Integer; p_mutable: Integer): Integer;
+function ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this: Integer; p_imageCache: Integer; p_originalImage: Integer; p_scaleNominatorX: Integer; p_scaleDenominatorX: Integer; p_scaleNominatorY: Integer; p_scaleDenominatorY: Integer; p_cached: Integer; p_mutable: Integer): Integer;
 var
   l_imageCache: Integer;
   l_originalImage: Integer;
@@ -149,7 +149,7 @@ begin
   l_image := 0;
   if (l_cached <> 0) then
   begin
-    l_image := jm_get_3__hSII(l_imageCache, jr_classNameOf(this), jr_d2i((jd((jf(jl2d(l_width)) * jf(l_scaleX))))), jr_d2i((jd((jf(jl2d(l_height)) * jf(l_scaleY))))));
+    l_image := jm_get_3__hSII(l_imageCache, jm_getName_0(Object__m_getClass_0(this)), jr_d2i((jd((jf(jl2d(l_width)) * jf(l_scaleX))))), jr_d2i((jd((jf(jl2d(l_height)) * jf(l_scaleY))))));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -165,7 +165,7 @@ begin
       Exit;
     end;
   end;
-  jm_scale_5__hOODDZ(this, l_originalImage, l_image, l_scaleX, l_scaleY, 1);
+  jm_scale_5__hOODDZ__xImage_Image_float_float_boolean(this, l_originalImage, l_image, l_scaleX, l_scaleY, 1);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -174,7 +174,7 @@ begin
   Result := l_image;
   Exit;
 end;
-function ImageScaleUtil__m_scale2_8__pOAAIDDDD(this: Integer; p_originalImage: Integer; p_originalImageArray: Integer; p_ximageToShowArray: Integer; p_unused: Integer; p_scaleX: Integer; p_scaleY: Integer; p_maxScaleX: Integer; p_maxScaleY: Integer): Integer;
+function ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(this: Integer; p_originalImage: Integer; p_originalImageArray: Integer; p_ximageToShowArray: Integer; p_unused: Integer; p_scaleX: Integer; p_scaleY: Integer; p_maxScaleX: Integer; p_maxScaleY: Integer): Integer;
 var
   l_originalImage: Integer;
   l_originalImageArray: Integer;
@@ -211,7 +211,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageScaleUtil__m_scale_5__pOODDZ(this: Integer; p_originalImage: Integer; p_newMaxSizeImage: Integer; p_scaleX: Integer; p_scaleY: Integer; p_clear: Integer): Integer;
+function ImageScaleUtil__m_scale_5__pOODDZ__xImage_Image_float_float_boolean(this: Integer; p_originalImage: Integer; p_newMaxSizeImage: Integer; p_scaleX: Integer; p_scaleY: Integer; p_clear: Integer): Integer;
 var
   l_originalImage: Integer;
   l_newMaxSizeImage: Integer;
@@ -229,13 +229,13 @@ begin
   l_scaleX := p_scaleX;
   l_scaleY := p_scaleY;
   l_clear := p_clear;
-  l_bufferedImage := jm_getBufferedImage_1__hO(ImageScaleUtil__uget_imageUtil(this), l_originalImage);
+  l_bufferedImage := jm_getBufferedImage_1__hO__xImage(ImageScaleUtil__uget_imageUtil(this), l_originalImage);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_newBufferedImage := jm_getBufferedImage_1__hO(ImageScaleUtil__uget_imageUtil(this), l_newMaxSizeImage);
+  l_newBufferedImage := jm_getBufferedImage_1__hO__xImage(ImageScaleUtil__uget_imageUtil(this), l_newMaxSizeImage);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -268,7 +268,7 @@ begin
       Exit;
     end;
   end;
-  jm_drawRenderedImage_2__hOO(l_g, l_bufferedImage, l_at);
+  jm_drawRenderedImage_2__hOO__xBufferedImage_AffineTransform(l_g, l_bufferedImage, l_at);
   if (jexc <> 0) then
   begin
     Result := 0;

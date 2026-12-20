@@ -73,7 +73,7 @@ begin
   end;
   Result := this;
 end;
-function PaymentGatewayEntity__m_add_1__pO(this: Integer; p_paymentGatewayInterface: Integer): Integer;
+function PaymentGatewayEntity__m_add_1__pO__xPaymentGatewayInterface(this: Integer; p_paymentGatewayInterface: Integer): Integer;
 var
   l_paymentGatewayInterface: Integer;
   l_vector: Integer;
@@ -103,7 +103,7 @@ begin
     begin
       Break;
     end;
-    jm_addAllList_1__hU(l_vector, jm_toVector_0(PaymentGatewayEncryptedMapping__new_1(l_paymentGatewayInterface)));
+    jm_addAllList_1__hU__xBasicArrayList(l_vector, jm_toVector_0(PaymentGatewayEncryptedMapping__new_1(l_paymentGatewayInterface)));
     if (jexc <> 0) then
     begin
       Break;
@@ -128,7 +128,7 @@ begin
     begin
       Break;
     end;
-    AbSqlBean__m_insert_1__hO(this, l_vector);
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_vector);
     if (jexc <> 0) then
     begin
       Break;
@@ -164,7 +164,7 @@ begin
   end;
   Result := 0;
 end;
-function PaymentGatewayEntity__m_update_1__pO(this: Integer; p_paymentGatewayInterface: Integer): Integer;
+function PaymentGatewayEntity__m_update_1__pO__xPaymentGatewayInterface(this: Integer; p_paymentGatewayInterface: Integer): Integer;
 var
   l_paymentGatewayInterface: Integer;
   l_calendar: Integer;
@@ -220,7 +220,7 @@ begin
     begin
       Break;
     end;
-    AbSqlBean__m_updateWhere_2__hOO(this, l_whereKeyValuePairs, l_updateHashMap);
+    AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this, l_whereKeyValuePairs, l_updateHashMap);
     if (jexc <> 0) then
     begin
       Break;
@@ -256,7 +256,7 @@ begin
   end;
   Result := 0;
 end;
-function PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO(this: Integer; p_storeName: Integer; p_paymentType: Integer): Integer;
+function PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentType(this: Integer; p_storeName: Integer; p_paymentType: Integer): Integer;
 var
   l_storeName: Integer;
   l_paymentType: Integer;
@@ -275,6 +275,8 @@ var
   l_special9: Integer;
   l_superCrypt: Integer;
   l_paymentGatewayInterface: Integer;
+  jreturn_N81114: Integer;
+  jreturn_N79126: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -302,7 +304,7 @@ begin
     begin
       Break;
     end;
-    l_paymentGatewayHashMap := AbSqlBean__m_getRow_1__hO(this, l_whereKeyAndValue);
+    l_paymentGatewayHashMap := AbSqlBean__m_getRow_1__hO__xHashMap(this, l_whereKeyAndValue);
     if (jexc <> 0) then
     begin
       Break;
@@ -369,62 +371,62 @@ begin
       begin
         Break;
       end;
-      jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_USERNAME()), jm_decrypt_1__hS(l_superCrypt, l_userName));
+      jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_USERNAME()), jm_decrypt_1__hS(l_superCrypt, l_userName));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_PASSWORD()), jm_decrypt_1__hS(l_superCrypt, l_password));
+      jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_PASSWORD()), jm_decrypt_1__hS(l_superCrypt, l_password));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL1()), jm_decrypt_1__hS(l_superCrypt, l_special1));
+      jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL1()), jm_decrypt_1__hS(l_superCrypt, l_special1));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL2()), jm_decrypt_1__hS(l_superCrypt, l_special2));
+      jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL2()), jm_decrypt_1__hS(l_superCrypt, l_special2));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL3()), jm_decrypt_1__hS(l_superCrypt, l_special3));
+      jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL3()), jm_decrypt_1__hS(l_superCrypt, l_special3));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL4()), jm_decrypt_1__hS(l_superCrypt, l_special4));
+      jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL4()), jm_decrypt_1__hS(l_superCrypt, l_special4));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL5()), jm_decrypt_1__hS(l_superCrypt, l_special5));
+      jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL5()), jm_decrypt_1__hS(l_superCrypt, l_special5));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL6()), jm_decrypt_1__hS(l_superCrypt, l_special6));
+      jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL6()), jm_decrypt_1__hS(l_superCrypt, l_special6));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL7()), jm_decrypt_1__hS(l_superCrypt, l_special7));
+      jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL7()), jm_decrypt_1__hS(l_superCrypt, l_special7));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL8()), jm_decrypt_1__hS(l_superCrypt, l_special8));
+      jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL8()), jm_decrypt_1__hS(l_superCrypt, l_special8));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL9()), jm_decrypt_1__hS(l_superCrypt, l_special9));
+      jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL9()), jm_decrypt_1__hS(l_superCrypt, l_special9));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_paymentGatewayInterface := jm_getInstance_1__hO(PaymentGatewayInterfaceFactory__new_0(), l_paymentGatewayHashMap);
+      l_paymentGatewayInterface := jm_getInstance_1__hO__xHashMap(PaymentGatewayInterfaceFactory__new_0(), l_paymentGatewayHashMap);
       if (jexc <> 0) then
       begin
         Break;
@@ -437,12 +439,22 @@ begin
           Break;
         end;
       end;
-      Result := l_paymentGatewayInterface;
+      jreturn_N81114 := l_paymentGatewayInterface;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N81114;
       Exit;
     end
     else
     begin
-      Result := jm_getInstance_1__hO(PaymentGatewayInterfaceFactory__new_0(), l_paymentType);
+      jreturn_N79126 := jm_getInstance_1__hO__xBasicPaymentType(PaymentGatewayInterfaceFactory__new_0(), l_paymentType);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N79126;
       Exit;
     end;
     Break;
@@ -477,9 +489,11 @@ var
   l_paymentGatewayVector: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N80618: Boolean;
+  jfirst_N81636: Boolean;
   l_paymentTypeString: Integer;
   l_paymentType: Integer;
+  jreturn_N81983: Integer;
+  jreturn_N81535: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -509,14 +523,14 @@ begin
         Break;
       end;
       l_i := 0;
-      jfirst_N80618 := True;
+      jfirst_N81636 := True;
       while True do
       begin
-        if (not jfirst_N80618) then
+        if (not jfirst_N81636) then
         begin
           l_i := (l_i + 1);
         end;
-        jfirst_N80618 := False;
+        jfirst_N81636 := False;
         if (not (l_i < l_size)) then
         begin
           Break;
@@ -531,7 +545,7 @@ begin
         begin
           Break;
         end;
-        jm_add_1__hO(l_paymentGatewayVector, l_paymentType);
+        jm_add_1__hO__xBasicPaymentType(l_paymentGatewayVector, l_paymentType);
         if (jexc <> 0) then
         begin
           Break;
@@ -549,12 +563,22 @@ begin
           Break;
         end;
       end;
-      Result := l_paymentGatewayVector;
+      jreturn_N81983 := l_paymentGatewayVector;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N81983;
       Exit;
     end
     else
     begin
-      Result := BasicArrayListD__new_0();
+      jreturn_N81535 := BasicArrayListD__new_0();
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N81535;
       Exit;
     end;
     Break;
@@ -582,7 +606,7 @@ begin
   end;
   Result := 0;
 end;
-function PaymentGatewayEntity__m_remove_2__pSO(this: Integer; p_storeName: Integer; p_paymentType: Integer): Integer;
+function PaymentGatewayEntity__m_remove_2__pSO__xString_BasicPaymentType(this: Integer; p_storeName: Integer; p_paymentType: Integer): Integer;
 var
   l_storeName: Integer;
   l_paymentType: Integer;
@@ -609,7 +633,7 @@ begin
     begin
       Break;
     end;
-    AbSqlBean__m_deleteWhere_1__hO(this, l_whereHashMap);
+    AbSqlBean__m_deleteWhere_1__hO__xHashMap(this, l_whereHashMap);
     if (jexc <> 0) then
     begin
       Break;
@@ -698,7 +722,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hU(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0()));
+  jm_append_1__hS(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;

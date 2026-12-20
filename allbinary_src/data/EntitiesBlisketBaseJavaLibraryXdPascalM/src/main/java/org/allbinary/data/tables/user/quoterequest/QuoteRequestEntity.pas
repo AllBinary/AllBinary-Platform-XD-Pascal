@@ -64,7 +64,7 @@ begin
   end;
   Result := this;
 end;
-function QuoteRequestEntity__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function QuoteRequestEntity__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
   l_e: Integer;
@@ -73,7 +73,7 @@ begin
   l_values := p_values;
   while True do
   begin
-    AbSqlBean__m_insert_1__hO(this, l_values);
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -137,7 +137,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_quoteRequestHashMap := AbSqlBean__m_getRow_1__hO(this, l_row);
+  l_quoteRequestHashMap := AbSqlBean__m_getRow_1__hO__xHashMap(this, l_row);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -378,7 +378,7 @@ begin
   Result := l_result;
   Exit;
 end;
-function QuoteRequestEntity__m_update_2__pSO(this: Integer; p_userName: Integer; p_updatedValues: Integer): Integer;
+function QuoteRequestEntity__m_update_2__pSO__xString_HashMap(this: Integer; p_userName: Integer; p_updatedValues: Integer): Integer;
 var
   l_userName: Integer;
   l_updatedValues: Integer;
@@ -386,7 +386,7 @@ begin
   Result := 0;
   l_userName := p_userName;
   l_updatedValues := p_updatedValues;
-  AbSqlBean__m_updateWhere_3__hSSO(this, UserData__sget_USERNAME(), l_userName, l_updatedValues);
+  AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this, UserData__sget_USERNAME(), l_userName, l_updatedValues);
   if (jexc <> 0) then
   begin
     Result := 0;

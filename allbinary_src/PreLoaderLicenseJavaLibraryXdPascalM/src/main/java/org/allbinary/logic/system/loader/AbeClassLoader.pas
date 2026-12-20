@@ -137,8 +137,10 @@ var
   l_logBuffer: Integer;
   l_myClass: Integer;
   l_normalClass: Integer;
+  jreturn_N72447: Integer;
   l_e: Integer;
   l_classBytes: Integer;
+  jreturn_N73218: Integer;
 begin
   Result := 0;
   l_name := p_name;
@@ -169,7 +171,12 @@ begin
         end;
         if (l_normalClass <> 0) then
         begin
-          Result := l_normalClass;
+          jreturn_N72447 := l_normalClass;
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N72447;
           Exit;
         end;
         Break;
@@ -178,7 +185,7 @@ begin
       begin
         l_e := jexc;
         jexc := 0;
-        jm_add_1__hU(l_logBuffer, LogFactory__s_getInstance_4__hSOSU(jr_concat(jr_concat(jr_concat(jr_str(jls_0a0860b8163a2c72), l_name), jr_str(jls_e8ce9245bd0ca00d)), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this), l_e));
+        jm_add_1__hU__xLog(l_logBuffer, LogFactory__s_getInstance_4__hSOSU(jr_concat(jr_concat(jr_concat(jr_str(jls_0a0860b8163a2c72), l_name), jr_str(jls_e8ce9245bd0ca00d)), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this), l_e));
         if (jexc <> 0) then
         begin
           Break;
@@ -188,7 +195,7 @@ begin
       begin
         l_e := jexc;
         jexc := 0;
-        jm_add_1__hU(l_logBuffer, LogFactory__s_getInstance_4__hSOSU(jr_concat(jr_concat(jr_concat(jr_str(jls_0a0860b8163a2c72), l_name), jr_str(jls_e8ce9245bd0ca00d)), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this), l_e));
+        jm_add_1__hU__xLog(l_logBuffer, LogFactory__s_getInstance_4__hSOSU(jr_concat(jr_concat(jr_concat(jr_str(jls_0a0860b8163a2c72), l_name), jr_str(jls_e8ce9245bd0ca00d)), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this), l_e));
         if (jexc <> 0) then
         begin
           Break;
@@ -198,7 +205,7 @@ begin
       begin
         l_e := jexc;
         jexc := 0;
-        jm_add_1__hU(l_logBuffer, LogFactory__s_getInstanceF_3__hSOS(jr_concat(jr_concat(jr_concat(jr_str(jls_0c916680df3c8ed0), l_name), jr_str(jls_e8ce9245bd0ca00d)), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this)));
+        jm_add_1__hU__xLog(l_logBuffer, LogFactory__s_getInstanceF_3__hSOS(jr_concat(jr_concat(jr_concat(jr_str(jls_0c916680df3c8ed0), l_name), jr_str(jls_e8ce9245bd0ca00d)), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this)));
         if (jexc <> 0) then
         begin
           Break;
@@ -221,7 +228,7 @@ begin
           Break;
         end;
       end;
-      l_myClass := AbeClassLoader__u_defineClass_4__hSAII(this, l_name, l_classBytes, 0, jr_alen(l_classBytes));
+      l_myClass := AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int(this, l_name, l_classBytes, 0, jr_alen(l_classBytes));
       if (jexc <> 0) then
       begin
         Break;
@@ -234,7 +241,7 @@ begin
           Break;
         end;
       end;
-      jm_put_2__hSO(AbeClassLoader__sget_classes(), l_name, l_myClass);
+      jm_put_2__hSO__xString_Class(AbeClassLoader__sget_classes(), l_name, l_myClass);
       if (jexc <> 0) then
       begin
         Break;
@@ -242,18 +249,23 @@ begin
     end
     else
     begin
-      jm_add_1__hU(l_logBuffer, LogFactory__s_getInstanceF_3__hSOS(jr_concat(jr_concat(jr_concat(jr_str(jls_12b5239265414a25), l_name), jr_str(jls_e8ce9245bd0ca00d)), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this)));
+      jm_add_1__hU__xLog(l_logBuffer, LogFactory__s_getInstanceF_3__hSOS(jr_concat(jr_concat(jr_concat(jr_str(jls_12b5239265414a25), l_name), jr_str(jls_e8ce9245bd0ca00d)), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this)));
       if (jexc <> 0) then
       begin
         Break;
       end;
     end;
-    AbeClassLoader__u_resolveClass_1__hO(this, l_myClass);
+    AbeClassLoader__u_resolveClass_1__hO__xClass(this, l_myClass);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_myClass;
+    jreturn_N73218 := l_myClass;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73218;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -291,6 +303,7 @@ var
   l_in: Integer;
   l_cname: Integer;
   l_decrypted: Integer;
+  jreturn_N73832: Integer;
   l_e: Integer;
   l_loadedWith: Integer;
 begin
@@ -315,12 +328,17 @@ begin
     begin
       Break;
     end;
-    l_decrypted := jm_decrypt_2__hOS(AbeClassLoader__uget_abCryptUtil(this), l_in, AbeClassLoader__uget_key(this));
+    l_decrypted := jm_decrypt_2__hOS__xFileInputStream_String(AbeClassLoader__uget_abCryptUtil(this), l_in, AbeClassLoader__uget_key(this));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_decrypted;
+    jreturn_N73832 := l_decrypted;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73832;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_IOException))) then
@@ -336,7 +354,7 @@ begin
         Exit;
       end;
     end;
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_in);
+    jm_close_1__hO__xFileInputStream(StreamUtil__s_getInstance_0(), l_in);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -388,8 +406,10 @@ var
   l_loadedWith: Integer;
   l_myClass: Integer;
   l_normalClass: Integer;
+  jreturn_N74948: Integer;
   l_e: Integer;
   l_classBytes: Integer;
+  jreturn_N75834: Integer;
 begin
   Result := 0;
   l_name := p_name;
@@ -414,7 +434,12 @@ begin
         end;
         if (l_normalClass <> 0) then
         begin
-          Result := l_normalClass;
+          jreturn_N74948 := l_normalClass;
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N74948;
           Exit;
         end;
         Break;
@@ -476,7 +501,7 @@ begin
           Break;
         end;
       end;
-      l_myClass := AbeClassLoader__u_defineClass_4__hSAII(this, l_name, l_classBytes, 0, jr_alen(l_classBytes));
+      l_myClass := AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int(this, l_name, l_classBytes, 0, jr_alen(l_classBytes));
       if (jexc <> 0) then
       begin
         Break;
@@ -489,7 +514,7 @@ begin
           Break;
         end;
       end;
-      jm_put_2__hSO(AbeClassLoader__sget_classes(), l_name, l_myClass);
+      jm_put_2__hSO__xString_Class(AbeClassLoader__sget_classes(), l_name, l_myClass);
       if (jexc <> 0) then
       begin
         Break;
@@ -506,12 +531,17 @@ begin
         end;
       end;
     end;
-    AbeClassLoader__u_resolveClass_1__hO(this, l_myClass);
+    AbeClassLoader__u_resolveClass_1__hO__xClass(this, l_myClass);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_myClass;
+    jreturn_N75834 := l_myClass;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75834;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

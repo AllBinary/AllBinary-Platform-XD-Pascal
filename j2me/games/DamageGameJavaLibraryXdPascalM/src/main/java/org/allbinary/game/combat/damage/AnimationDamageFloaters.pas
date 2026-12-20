@@ -32,7 +32,7 @@ var
   l_dx: Integer;
   l_dy: Integer;
   l_index: Integer;
-  jfirst_N72870: Boolean;
+  jfirst_N71443: Boolean;
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
@@ -48,19 +48,19 @@ begin
   AnimationDamageFloaters__initFields(this);
   AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray);
   l_index := (jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1);
-  jfirst_N72870 := True;
+  jfirst_N71443 := True;
   while True do
   begin
-    if (not jfirst_N72870) then
+    if (not jfirst_N71443) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N72870 := False;
+    jfirst_N71443 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
     end;
-    jm_setFrame_1__hU(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), (jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1));
+    jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), (jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1));
     if (jexc <> 0) then
     begin
       Break;
@@ -131,7 +131,7 @@ var
   l_x: Integer;
   l_y: Integer;
   l_index: Integer;
-  jfirst_N73598: Boolean;
+  jfirst_N72171: Boolean;
   l_animationInterface: Integer;
   l_delta: Integer;
   l_e: Integer;
@@ -158,14 +158,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N73598 := True;
+    jfirst_N72171 := True;
     while True do
     begin
-      if (not jfirst_N73598) then
+      if (not jfirst_N72171) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N73598 := False;
+      jfirst_N72171 := False;
       if (not (l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)))) then
       begin
         Break;

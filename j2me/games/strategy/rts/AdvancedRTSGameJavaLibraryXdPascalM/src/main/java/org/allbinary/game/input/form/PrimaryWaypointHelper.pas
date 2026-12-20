@@ -80,7 +80,7 @@ begin
   Result := PrimaryWaypointHelper__uget_waypointLayer(this);
   Exit;
 end;
-function PrimaryWaypointHelper__m_setWaypointLayer_1__pO(this: Integer; p_waypointLayer: Integer): Integer;
+function PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer(this: Integer; p_waypointLayer: Integer): Integer;
 var
   l_waypointLayer: Integer;
 begin

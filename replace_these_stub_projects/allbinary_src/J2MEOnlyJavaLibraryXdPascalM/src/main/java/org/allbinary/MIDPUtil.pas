@@ -77,7 +77,7 @@ begin
   Result := Image__s_createImageWH_2(l_width, l_height);
   Exit;
 end;
-function MIDPUtil__m_createImageFromByteArray_3__pAII(this: Integer; p_imageData: Integer; p_imageOffset: Integer; p_imageLength: Integer): Integer;
+function MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int(this: Integer; p_imageData: Integer; p_imageOffset: Integer; p_imageLength: Integer): Integer;
 var
   l_imageData: Integer;
   l_imageOffset: Integer;
@@ -90,7 +90,7 @@ begin
   Result := Image__s_createImageFromByteArray_3(l_imageData, l_imageOffset, l_imageLength);
   Exit;
 end;
-function MIDPUtil__m_createImageFromInputStream_1__pO(this: Integer; p_inputStream: Integer): Integer;
+function MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream(this: Integer; p_inputStream: Integer): Integer;
 var
   l_inputStream: Integer;
 begin
@@ -99,7 +99,7 @@ begin
   Result := Image__s_createImageFromInputStream_1(l_inputStream);
   Exit;
 end;
-function MIDPUtil__m_createPlayerFromInputStream_2__pOS(this: Integer; p_inputStream: Integer; p_type: Integer): Integer;
+function MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String(this: Integer; p_inputStream: Integer; p_type: Integer): Integer;
 var
   l_inputStream: Integer;
   l_type: Integer;
@@ -110,7 +110,7 @@ begin
   Result := Manager__s_createPlayerFromInputStream_2(l_inputStream, l_type);
   Exit;
 end;
-function MIDPUtil__m_appendItem_2__pOO(this: Integer; p_form: Integer; p_item: Integer): Integer;
+function MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem(this: Integer; p_form: Integer; p_item: Integer): Integer;
 var
   l_form: Integer;
   l_item: Integer;

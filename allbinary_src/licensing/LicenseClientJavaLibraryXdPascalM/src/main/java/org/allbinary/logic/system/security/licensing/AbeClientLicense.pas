@@ -27,7 +27,7 @@ var
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69126: Boolean;
+  jfirst_N69845: Boolean;
   l_stringUtil: Integer;
   l_licenseTypeString: Integer;
 begin
@@ -62,7 +62,7 @@ begin
   begin
     if jisa(jclass(l_keyValue), jcid_String) then
     begin
-      jm_put_2__hSO(AbeClientLicense__uget_hashtable(this), jgetf_KEY(l_abeClientInformationData), l_keyValue);
+      jm_put_2__hSO__xString_Any(AbeClientLicense__uget_hashtable(this), jgetf_KEY(l_abeClientInformationData), l_keyValue);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -95,19 +95,19 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69126 := True;
+  jfirst_N69845 := True;
   while True do
   begin
-    if (not jfirst_N69126) then
+    if (not jfirst_N69845) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69126 := False;
+    jfirst_N69845 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
-    jm_add_1__hU(AbeClientLicense__uget_servers(this), jm_get_1__hI(l_vector, l_index));
+    jm_add_1__hU__xAny(AbeClientLicense__uget_servers(this), jm_get_1__hI(l_vector, l_index));
     if (jexc <> 0) then
     begin
       Break;
@@ -124,13 +124,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setSpecial_1__hS(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_SPECIAL(l_abeClientInformationData))));
+  jm_setSpecial_1__hS(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_SPECIAL(l_abeClientInformationData))));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_licenseTypeString := jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData)));
+  l_licenseTypeString := jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -238,7 +238,7 @@ var
   l_serverVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70742: Boolean;
+  jfirst_N71461: Boolean;
   l_nextServerString: Integer;
 begin
   Result := 0;
@@ -255,7 +255,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getLicenseId_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getLicenseId_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -316,14 +316,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70742 := True;
+  jfirst_N71461 := True;
   while True do
   begin
-    if (not jfirst_N70742) then
+    if (not jfirst_N71461) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70742 := False;
+    jfirst_N71461 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

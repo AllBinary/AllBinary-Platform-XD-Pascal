@@ -79,13 +79,13 @@ begin
   SaveCapturedImageWorker__uset_running(this, l_running);
   Result := 0;
 end;
-function SaveCapturedImageWorker__m_onCaptureEvent_1__pO(this: Integer; p_capturedImageEvent: Integer): Integer;
+function SaveCapturedImageWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent(this: Integer; p_capturedImageEvent: Integer): Integer;
 var
   l_capturedImageEvent: Integer;
 begin
   Result := 0;
   l_capturedImageEvent := p_capturedImageEvent;
-  jm_add_1__hO(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageEvent);
+  jm_add_1__hO__xCapturedImageWorkerResultsEvent(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -99,13 +99,13 @@ begin
   end;
   Result := 0;
 end;
-function SaveCapturedImageWorker__m_onEvent_1__pO(this: Integer; p_allBinaryEventObject: Integer): Integer;
+function SaveCapturedImageWorker__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_allBinaryEventObject: Integer): Integer;
 var
   l_allBinaryEventObject: Integer;
 begin
   Result := 0;
   l_allBinaryEventObject := p_allBinaryEventObject;
-  jm_onCaptureEvent_1__hO(this, l_allBinaryEventObject);
+  jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent(this, l_allBinaryEventObject);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -153,12 +153,12 @@ begin
     begin
       Break;
     end;
-    jm_save_2__hOU(CapturedImageInputOutput__new_0(), l_screenBufferedImage, jm_getFrame_0(l_capturedImageWorkerResultsEvent));
+    jm_save_2__hOU__xBufferedImage_Long(CapturedImageInputOutput__new_0(), l_screenBufferedImage, jm_getFrame_0(l_capturedImageWorkerResultsEvent));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_remove_1__hO(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageWorkerResultsEvent);
+    jm_remove_1__hO__xCapturedImageWorkerResultsEvent(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageWorkerResultsEvent);
     if (jexc <> 0) then
     begin
       Break;

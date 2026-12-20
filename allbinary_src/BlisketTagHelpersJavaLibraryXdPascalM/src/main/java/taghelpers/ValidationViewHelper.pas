@@ -74,6 +74,7 @@ begin
 end;
 function ValidationViewHelper__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N71523: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -87,7 +88,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_isValid_0(ValidationViewHelper__uget_viewInterface(this));
+    jreturn_N71523 := jm_isValid_0(ValidationViewHelper__uget_viewInterface(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71523;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -115,12 +121,18 @@ begin
 end;
 function ValidationViewHelper__m_validationInfo_0(this: Integer): Integer;
 var
+  jreturn_N71779: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jm_validationInfo_0(ValidationViewHelper__uget_viewInterface(this));
+    jreturn_N71779 := jm_validationInfo_0(ValidationViewHelper__uget_viewInterface(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71779;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -148,12 +160,18 @@ begin
 end;
 function ValidationViewHelper__m_toValidationInfoDoc_0(this: Integer): Integer;
 var
+  jreturn_N72008: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jm_toValidationInfoDoc_0(ValidationViewHelper__uget_viewInterface(this));
+    jreturn_N72008 := jm_toValidationInfoDoc_0(ValidationViewHelper__uget_viewInterface(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72008;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -179,16 +197,22 @@ begin
   end;
   Result := 0;
 end;
-function ValidationViewHelper__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ValidationViewHelper__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
+  jreturn_N72236: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_document := p_document;
   while True do
   begin
-    Result := jm_toValidationInfoNode_1__hO(ValidationViewHelper__uget_viewInterface(this), l_document);
+    jreturn_N72236 := jm_toValidationInfoNode_1__hO__xDocument(ValidationViewHelper__uget_viewInterface(this), l_document);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72236;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

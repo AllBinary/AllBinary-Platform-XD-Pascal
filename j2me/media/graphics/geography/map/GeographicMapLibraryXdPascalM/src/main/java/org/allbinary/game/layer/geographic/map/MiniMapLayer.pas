@@ -110,7 +110,7 @@ begin
   end;
   Result := 0;
 end;
-function MiniMapLayer__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function MiniMapLayer__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -124,7 +124,7 @@ begin
   end;
   Result := 0;
 end;
-function MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO(this: Integer; p_geographicMapCellPositionEvent: Integer): Integer;
+function MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent(this: Integer; p_geographicMapCellPositionEvent: Integer): Integer;
 var
   l_geographicMapCellPositionEvent: Integer;
   l_colorCompositeInterface: Integer;
@@ -167,7 +167,7 @@ begin
   end;
   Result := 0;
 end;
-function MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(this: Integer; p_geographicMapCellPositionEvent: Integer): Integer;
+function MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent(this: Integer; p_geographicMapCellPositionEvent: Integer): Integer;
 var
   l_geographicMapCellPositionEvent: Integer;
   l_colorCompositeInterface: Integer;
@@ -175,7 +175,7 @@ var
   l_size: Integer;
   l_nextColorCompositeInterface: Integer;
   l_index: Integer;
-  jfirst_N73839: Boolean;
+  jfirst_N73874: Boolean;
   l_geographicMapCellPosition: Integer;
   l_point: Integer;
   l_basicColor: Integer;
@@ -197,14 +197,14 @@ begin
   end;
   l_nextColorCompositeInterface := 0;
   l_index := 0;
-  jfirst_N73839 := True;
+  jfirst_N73874 := True;
   while True do
   begin
-    if (not jfirst_N73839) then
+    if (not jfirst_N73874) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73839 := False;
+    jfirst_N73874 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -225,7 +225,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_geographicMapCellPosition := jm_getInstance_1__hU(MiniMapLayer__uget_geographicMapCellPositionFactory(this), jm_getGeographicMapCellPosition_0(l_geographicMapCellPositionEvent));
+  l_geographicMapCellPosition := jm_getInstance_1__hU__xGeographicMapCellPosition(MiniMapLayer__uget_geographicMapCellPositionFactory(this), jm_getGeographicMapCellPosition_0(l_geographicMapCellPositionEvent));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -281,7 +281,7 @@ begin
   end;
   Result := 0;
 end;
-function MiniMapLayer__m_paintDots_1__pO(this: Integer; p_graphics: Integer): Integer;
+function MiniMapLayer__m_paintDots_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_localPositionList: Integer;
@@ -290,7 +290,7 @@ var
   l_point: Integer;
   l_basicColor: Integer;
   l_index: Integer;
-  jfirst_N74695: Boolean;
+  jfirst_N74730: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -305,10 +305,10 @@ begin
   l_point := 0;
   l_basicColor := 0;
   l_index := l_length;
-  jfirst_N74695 := True;
+  jfirst_N74730 := True;
   while True do
   begin
-    jfirst_N74695 := False;
+    jfirst_N74730 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -347,7 +347,7 @@ begin
   end;
   Result := 0;
 end;
-function MiniMapLayer__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function MiniMapLayer__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

@@ -73,7 +73,7 @@ begin
   end;
   Result := this;
 end;
-function GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -106,7 +106,7 @@ var
   l_list: Integer;
   l_total: Integer;
   l_index: Integer;
-  jfirst_N77123: Boolean;
+  jfirst_N77146: Boolean;
   l_geographicMapCellPosition: Integer;
 begin
   Result := 0;
@@ -125,10 +125,10 @@ begin
   end;
   l_total := 0;
   l_index := jm_size_0(l_list);
-  jfirst_N77123 := True;
+  jfirst_N77146 := True;
   while True do
   begin
-    jfirst_N77123 := False;
+    jfirst_N77146 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -158,7 +158,7 @@ begin
   end;
   Result := 0;
 end;
-function GeologicalResourceInfoHudPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

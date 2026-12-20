@@ -66,14 +66,14 @@ begin
   Result := HttpFilePermissionsUtil__sget_instance();
   Exit;
 end;
-function HttpFilePermissionsUtil__m_create_1__pO(this: Integer; p_path: Integer): Integer;
+function HttpFilePermissionsUtil__m_create_1__pO__xAbPath(this: Integer; p_path: Integer): Integer;
 var
   l_path: Integer;
   l_file: Integer;
 begin
   Result := 0;
   l_path := p_path;
-  l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_path);
+  l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path);
   if (jexc <> 0) then
   begin
     Result := 0;

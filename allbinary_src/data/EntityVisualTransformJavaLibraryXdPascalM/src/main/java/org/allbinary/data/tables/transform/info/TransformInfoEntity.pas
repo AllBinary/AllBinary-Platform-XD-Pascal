@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function TransformInfoEntity__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function TransformInfoEntity__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
   l_e: Integer;
@@ -89,7 +89,7 @@ begin
   l_values := p_values;
   while True do
   begin
-    AbSqlBean__m_insert_1__hO(this, l_values);
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -170,7 +170,7 @@ begin
   end;
   Result := 0;
 end;
-function TransformInfoEntity__m_get_3__pSOO(this: Integer; p_name: Integer; p_propertiesHashMap: Integer; p_pageContext: Integer): Integer;
+function TransformInfoEntity__m_get_3__pSOO__xString_HashMap_PageContext(this: Integer; p_name: Integer; p_propertiesHashMap: Integer; p_pageContext: Integer): Integer;
 var
   l_name: Integer;
   l_propertiesHashMap: Integer;
@@ -204,7 +204,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_hashMap := AbSqlBean__m_getRow_1__hO(this, l_keysAndValues);
+  l_hashMap := AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keysAndValues);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -221,7 +221,7 @@ begin
     if (l_anyType <> 0) then
     begin
       l_string := l_anyType;
-      jm_put_2__hSO(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData), jr_newString1(Encoder__s_decode_1__hS(l_string)));
+      jm_put_2__hSO__xString_String(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData), jr_newString1(Encoder__s_decode_1__hS(l_string)));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -237,14 +237,14 @@ begin
     if (l_objectData <> 0) then
     begin
       l_string := l_objectData;
-      jm_put_2__hSO(l_hashMap, jgetf_DATA(l_transformInfoData), jr_newString1(Encoder__s_decode_1__hS(l_string)));
+      jm_put_2__hSO__xString_String(l_hashMap, jgetf_DATA(l_transformInfoData), jr_newString1(Encoder__s_decode_1__hS(l_string)));
       if (jexc <> 0) then
       begin
         Result := 0;
         Exit;
       end;
     end;
-    Result := jm_getInstance_3__hOOO(TransformInfoEntity__uget_transformInfoFactoryInterface(this), l_hashMap, l_propertiesHashMap, l_pageContext);
+    Result := jm_getInstance_3__hOOO__xHashMap_HashMap_PageContext(TransformInfoEntity__uget_transformInfoFactoryInterface(this), l_hashMap, l_propertiesHashMap, l_pageContext);
     Exit;
   end
   else
@@ -261,7 +261,7 @@ var
   l_objectConfigColumnVector: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N76768: Boolean;
+  jfirst_N77546: Boolean;
   l_objectConfigString: Integer;
 begin
   Result := 0;
@@ -285,14 +285,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N76768 := True;
+  jfirst_N77546 := True;
   while True do
   begin
-    if (not jfirst_N76768) then
+    if (not jfirst_N77546) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N76768 := False;
+    jfirst_N77546 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -307,7 +307,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hU(l_objectConfigVector, jm_getInstance_3__hOOU(TransformInfoEntity__uget_transformInfoObjectConfigAndManipulatorFactoryInterface(this), TransformInfoEntity__uget_abeClientInformation(this), this, DomDocumentHelper__s_create_1__hS(l_objectConfigString)));
+    jm_add_1__hU__xTransformInfoObjectConfigInterface(l_objectConfigVector, jm_getInstance_3__hOOU(TransformInfoEntity__uget_transformInfoObjectConfigAndManipulatorFactoryInterface(this), TransformInfoEntity__uget_abeClientInformation(this), this, DomDocumentHelper__s_create_1__hS(l_objectConfigString)));
     if (jexc <> 0) then
     begin
       Break;
@@ -328,7 +328,7 @@ var
   l_columnVector: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N77317: Boolean;
+  jfirst_N78095: Boolean;
   l_viewNameString: Integer;
 begin
   Result := 0;
@@ -352,14 +352,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N77317 := True;
+  jfirst_N78095 := True;
   while True do
   begin
-    if (not jfirst_N77317) then
+    if (not jfirst_N78095) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N77317 := False;
+    jfirst_N78095 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -584,13 +584,13 @@ begin
   Result := AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
   Exit;
 end;
-function TransformInfoEntity__m_update_1__pO(this: Integer; p_updatedValues: Integer): Integer;
+function TransformInfoEntity__m_update_1__pO__xHashMap(this: Integer; p_updatedValues: Integer): Integer;
 var
   l_updatedValues: Integer;
 begin
   Result := 0;
   l_updatedValues := p_updatedValues;
-  AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(TransformInfoData__s_getInstance_0())), l_updatedValues);
+  AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(TransformInfoData__s_getInstance_0())), l_updatedValues);
   if (jexc <> 0) then
   begin
     Result := 0;

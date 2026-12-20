@@ -46,7 +46,7 @@ var
   l_actionNode: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N70923: Boolean;
+  jfirst_N76791: Boolean;
   l_childNode: Integer;
   l_buttons: Integer;
   l_mouseXNode: Integer;
@@ -93,14 +93,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N70923 := True;
+    jfirst_N76791 := True;
     while True do
     begin
-      if (not jfirst_N70923) then
+      if (not jfirst_N76791) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70923 := False;
+      jfirst_N76791 := False;
       if (not (l_index < jm_getLength_0(l_nodeList))) then
       begin
         Break;
@@ -112,7 +112,7 @@ begin
       end;
       if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_BUTTONS()) = 0) then
       begin
-        l_buttons := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_buttons := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
@@ -130,7 +130,7 @@ begin
         begin
           Break;
         end;
-        l_mouseXString := DomNodeHelper__s_getTextNodeValue_1__hO(l_mouseXNode);
+        l_mouseXString := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_mouseXNode);
         if (jexc <> 0) then
         begin
           Break;
@@ -145,7 +145,7 @@ begin
         begin
           Break;
         end;
-        l_mouseYString := DomNodeHelper__s_getTextNodeValue_1__hO(l_mouseYNode);
+        l_mouseYString := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_mouseYNode);
         if (jexc <> 0) then
         begin
           Break;
@@ -160,7 +160,7 @@ begin
         begin
           Break;
         end;
-        jm_setPoint_1__hO(this, l_newPoint);
+        jm_setPoint_1__hO__xPoint(this, l_newPoint);
         if (jexc <> 0) then
         begin
           Break;
@@ -264,7 +264,7 @@ begin
   end;
   Result := this;
 end;
-function MouseActionScriptInput__m_setPoint_1__pO(this: Integer; p_point: Integer): Integer;
+function MouseActionScriptInput__m_setPoint_1__pO__xPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
 begin
@@ -331,7 +331,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function MouseActionScriptInput__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function MouseActionScriptInput__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -340,7 +340,7 @@ var
 begin
   Result := 0;
   l_document := p_document;
-  l_node := BasicProfileActionScriptInput__m_toXmlNode_1__hO(this, l_document);
+  l_node := BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument(this, l_document);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -352,7 +352,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_node, l_mouseNode);
+  jm_appendChild_1__hO__xNode(l_node, l_mouseNode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -376,7 +376,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap));
+  jm_appendChild_1__hU__xNode(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -385,7 +385,7 @@ begin
   Result := l_node;
   Exit;
 end;
-function MouseActionScriptInput__m_process_1__pO(this: Integer; p_frame: Integer): Integer;
+function MouseActionScriptInput__m_process_1__pO__xLong(this: Integer; p_frame: Integer): Integer;
 var
   l_frame: Integer;
 begin

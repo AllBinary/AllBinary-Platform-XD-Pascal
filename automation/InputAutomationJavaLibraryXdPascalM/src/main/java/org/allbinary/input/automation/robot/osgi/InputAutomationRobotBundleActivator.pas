@@ -75,13 +75,13 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationRobotBundleActivator__m_registerAsService_1__pO(this: Integer; p_bundleContext: Integer): Integer;
+function InputAutomationRobotBundleActivator__m_registerAsService_1__pO__xBundleContext(this: Integer; p_bundleContext: Integer): Integer;
 var
   l_bundleContext: Integer;
 begin
   Result := 0;
   l_bundleContext := p_bundleContext;
-  OSGIActivatorUtil__s_registerAsService_3__hOOS(l_bundleContext, InputAutomationRobotBundleActivator__u_getServiceFactory_0(this), jm_getName_0(jr_str(jls_9c820c5dbeeba962)));
+  OSGIActivatorUtil__s_registerAsService_3__hOOS(l_bundleContext, InputAutomationRobotBundleActivator__u_getServiceFactory_0(this), jm_getName_0(jr_classObject(jcid_InputAutomationRobotServiceInterface)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -89,7 +89,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO(this: Integer; p_context: Integer): Integer;
+function InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO__xBundleContext(this: Integer; p_context: Integer): Integer;
 var
   l_context: Integer;
   l_serviceReference: Integer;
@@ -97,7 +97,7 @@ var
 begin
   Result := 0;
   l_context := p_context;
-  l_serviceReference := jm_getServiceReference_1__hS(l_context, jm_getName_0(jr_str(jls_e9b614160dfb9e19)));
+  l_serviceReference := jm_getServiceReference_1__hS(l_context, jm_getName_0(jr_classObject(jcid_InputAutomationRobotChangeListener)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -105,7 +105,7 @@ begin
   end;
   if (l_serviceReference <> 0) then
   begin
-    l_inputAutomationRobotChangeListener := jm_getService_1__hO(l_context, l_serviceReference);
+    l_inputAutomationRobotChangeListener := jm_getService_1__hO__xServiceReference(l_context, l_serviceReference);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -125,7 +125,7 @@ begin
   end
   else
   begin
-    jm_putF_3__hSOS(InputAutomationRobotBundleActivator__uget_logUtil(this), jr_concat(jr_str(jls_b081672216559776), jm_getName_0(jr_str(jls_e9b614160dfb9e19))), this, jr_str(jls_8824dfd0730d178c));
+    jm_putF_3__hSOS(InputAutomationRobotBundleActivator__uget_logUtil(this), jr_concat(jr_str(jls_b081672216559776), jm_getName_0(jr_classObject(jcid_InputAutomationRobotChangeListener))), this, jr_str(jls_8824dfd0730d178c));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -136,12 +136,12 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationRobotBundleActivator__m_addRobots_1__pO(this: Integer; p_context: Integer): Integer;
+function InputAutomationRobotBundleActivator__m_addRobots_1__pO__xBundleContext(this: Integer; p_context: Integer): Integer;
 var
   l_context: Integer;
   l_inputAutomationRobotChangeListener: Integer;
   l_index: Integer;
-  jfirst_N69417: Boolean;
+  jfirst_N69432: Boolean;
   l_inputAutomationRobotChangeEvent: Integer;
   l_e: Integer;
 begin
@@ -154,7 +154,7 @@ begin
     begin
       Break;
     end;
-    l_inputAutomationRobotChangeListener := jm_getInputAutomationRobotChangeListener_1__hO(this, l_context);
+    l_inputAutomationRobotChangeListener := jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext(this, l_context);
     if (jexc <> 0) then
     begin
       Break;
@@ -162,14 +162,14 @@ begin
     if (l_inputAutomationRobotChangeListener <> 0) then
     begin
       l_index := 0;
-      jfirst_N69417 := True;
+      jfirst_N69432 := True;
       while True do
       begin
-        if (not jfirst_N69417) then
+        if (not jfirst_N69432) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N69417 := False;
+        jfirst_N69432 := False;
         if (not (l_index < jr_alen(jm_getInputRobotInterface_0(this)))) then
         begin
           Break;
@@ -179,7 +179,7 @@ begin
         begin
           Break;
         end;
-        jm_onAdd_1__hO(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent);
+        jm_onAdd_1__hO__xInputAutomationRobotChangeEvent(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent);
         if (jexc <> 0) then
         begin
           Break;
@@ -210,12 +210,12 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationRobotBundleActivator__m_removeRobots_1__pO(this: Integer; p_context: Integer): Integer;
+function InputAutomationRobotBundleActivator__m_removeRobots_1__pO__xBundleContext(this: Integer; p_context: Integer): Integer;
 var
   l_context: Integer;
   l_inputAutomationRobotChangeListener: Integer;
   l_index: Integer;
-  jfirst_N69869: Boolean;
+  jfirst_N69884: Boolean;
   l_inputAutomationRobotChangeEvent: Integer;
   l_e: Integer;
 begin
@@ -228,7 +228,7 @@ begin
     begin
       Break;
     end;
-    l_inputAutomationRobotChangeListener := jm_getInputAutomationRobotChangeListener_1__hO(this, l_context);
+    l_inputAutomationRobotChangeListener := jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext(this, l_context);
     if (jexc <> 0) then
     begin
       Break;
@@ -236,14 +236,14 @@ begin
     if (l_inputAutomationRobotChangeListener <> 0) then
     begin
       l_index := 0;
-      jfirst_N69869 := True;
+      jfirst_N69884 := True;
       while True do
       begin
-        if (not jfirst_N69869) then
+        if (not jfirst_N69884) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N69869 := False;
+        jfirst_N69884 := False;
         if (not (l_index < jr_alen(jm_getInputRobotInterface_0(this)))) then
         begin
           Break;
@@ -253,7 +253,7 @@ begin
         begin
           Break;
         end;
-        jm_onRemove_1__hO(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent);
+        jm_onRemove_1__hO__xInputAutomationRobotChangeEvent(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent);
         if (jexc <> 0) then
         begin
           Break;
@@ -284,7 +284,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationRobotBundleActivator__m_start_1__pO(this: Integer; p_context: Integer): Integer;
+function InputAutomationRobotBundleActivator__m_start_1__pO__xBundleContext(this: Integer; p_context: Integer): Integer;
 var
   l_context: Integer;
 begin
@@ -296,13 +296,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addRobots_1__hO(this, l_context);
+  jm_addRobots_1__hO__xBundleContext(this, l_context);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_registerAsService_1__hO(this, l_context);
+  jm_registerAsService_1__hO__xBundleContext(this, l_context);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -310,7 +310,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationRobotBundleActivator__m_stop_1__pO(this: Integer; p_context: Integer): Integer;
+function InputAutomationRobotBundleActivator__m_stop_1__pO__xBundleContext(this: Integer; p_context: Integer): Integer;
 var
   l_context: Integer;
 begin
@@ -322,7 +322,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_removeRobots_1__hO(this, l_context);
+  jm_removeRobots_1__hO__xBundleContext(this, l_context);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -336,7 +336,7 @@ begin
   Result := InputAutomationRobotBundleActivator__uget_serviceFactory(this);
   Exit;
 end;
-function InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO(this: Integer; p_serviceObject: Integer): Integer;
+function InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO__xServiceFactory(this: Integer; p_serviceObject: Integer): Integer;
 var
   l_serviceObject: Integer;
 begin
@@ -351,7 +351,7 @@ begin
   Result := InputAutomationRobotBundleActivator__uget_inputRobotInterface(this);
   Exit;
 end;
-function InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA(this: Integer; p_inputRobotInterface: Integer): Integer;
+function InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA__xInputRobotInterfaceA(this: Integer; p_inputRobotInterface: Integer): Integer;
 var
   l_inputRobotInterface: Integer;
 begin
@@ -366,7 +366,5 @@ end;
 // jstr jls_3cd0e6afe0496945 "removeRobots"
 // jstr jls_653f21135da8afe9 "No Service For ServiceReference"
 // jstr jls_8824dfd0730d178c "getInputAutomationRobotChangeListener"
-// jstr jls_9c820c5dbeeba962 "InputAutomationRobotServiceInterface"
 // jstr jls_b081672216559776 "No ServiceReference: "
-// jstr jls_e9b614160dfb9e19 "InputAutomationRobotChangeListener"
 

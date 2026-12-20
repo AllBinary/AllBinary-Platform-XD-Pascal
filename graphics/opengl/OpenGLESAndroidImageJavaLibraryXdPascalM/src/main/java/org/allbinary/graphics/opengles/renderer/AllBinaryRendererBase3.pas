@@ -51,7 +51,7 @@ begin
   end;
   Result := this;
 end;
-function AllBinaryRendererBase3__m_update_1__pO(this: Integer; p_gl: Integer): Integer;
+function AllBinaryRendererBase3__m_update_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
   l_openGLESImage: Integer;
@@ -67,7 +67,7 @@ begin
     end;
     if (l_openGLESImage <> 0) then
     begin
-      jm_set_1__hO(l_openGLESImage, l_gl);
+      jm_set_1__hO__xGL10(l_openGLESImage, l_gl);
       if (jexc <> 0) then
       begin
         Break;
@@ -81,13 +81,13 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryRendererBase3__m_add_1__pO(this: Integer; p_image: Integer): Integer;
+function AllBinaryRendererBase3__m_add_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
 begin
   Result := 0;
   l_image := p_image;
-  jm_add_1__hO(AllBinaryRendererBase3__uget_list(this), l_image);
+  jm_add_1__hO__xImage(AllBinaryRendererBase3__uget_list(this), l_image);
   if (jexc <> 0) then
   begin
     Result := 0;

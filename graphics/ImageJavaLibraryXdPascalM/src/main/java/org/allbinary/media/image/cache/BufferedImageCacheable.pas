@@ -33,7 +33,7 @@ begin
   end;
   BufferedImageCacheable__initFields(this);
   BufferedImageCacheable__uset_key(this, l_key);
-  jm_setBufferedImage_1__hO(this, BufferedImage__new_3(jm_getWidth_0(l_key), jm_getHeight_0(l_key), jm_getType_0(l_key)));
+  jm_setBufferedImage_1__hO__xBufferedImage(this, BufferedImage__new_3(jm_getWidth_0(l_key), jm_getHeight_0(l_key), jm_getType_0(l_key)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -68,7 +68,7 @@ begin
   Result := BufferedImageCacheable__uget_bufferedImage(this);
   Exit;
 end;
-function BufferedImageCacheable__m_setBufferedImage_1__pO(this: Integer; p_bufferedImage: Integer): Integer;
+function BufferedImageCacheable__m_setBufferedImage_1__pO__xBufferedImage(this: Integer; p_bufferedImage: Integer): Integer;
 var
   l_bufferedImage: Integer;
 begin
@@ -88,7 +88,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jr_classNameOf(this));
+  jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

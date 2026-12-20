@@ -92,7 +92,7 @@ begin
   Result := InputAutomationBundleActivator__sget_bundleContext();
   Exit;
 end;
-function InputAutomationBundleActivator__m_start_1__pO(this: Integer; p_bundleContext: Integer): Integer;
+function InputAutomationBundleActivator__m_start_1__pO__xBundleContext(this: Integer; p_bundleContext: Integer): Integer;
 var
   l_bundleContext: Integer;
   l_e: Integer;
@@ -151,13 +151,13 @@ end;
 function InputAutomationBundleActivator__m_registerAsService_0(this: Integer): Integer;
 begin
   Result := 0;
-  OSGIActivatorUtil__s_registerAsService_3__hOUS(jm_getBundleContext_0(this), InputAutomationServiceFactory__s_getInstance_0(), jm_getName_0(jr_str(jls_348b933984e4e815)));
+  OSGIActivatorUtil__s_registerAsService_3__hOUS(jm_getBundleContext_0(this), InputAutomationServiceFactory__s_getInstance_0(), jm_getName_0(jr_classObject(jcid_InputAutomationConfigurationModuleChangeListener)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  OSGIActivatorUtil__s_registerAsService_3__hOUS(jm_getBundleContext_0(this), InputAutomationServiceFactory__s_getInstance_0(), jm_getName_0(jr_str(jls_e9b614160dfb9e19)));
+  OSGIActivatorUtil__s_registerAsService_3__hOUS(jm_getBundleContext_0(this), InputAutomationServiceFactory__s_getInstance_0(), jm_getName_0(jr_classObject(jcid_InputAutomationRobotChangeListener)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -182,7 +182,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationBundleActivator__m_stop_1__pO(this: Integer; p_context: Integer): Integer;
+function InputAutomationBundleActivator__m_stop_1__pO__xBundleContext(this: Integer; p_context: Integer): Integer;
 var
   l_context: Integer;
 begin
@@ -214,8 +214,6 @@ begin
   end;
   Result := 0;
 end;
-// jstr jls_348b933984e4e815 "InputAutomationConfigurationModuleChangeListener"
 // jstr jls_d872274833cb68c5 "Nothing to stop"
-// jstr jls_e9b614160dfb9e19 "InputAutomationRobotChangeListener"
 // jstr jls_ef399b2d446bb37b "stop"
 

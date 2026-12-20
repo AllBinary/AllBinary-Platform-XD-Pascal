@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function OpenGLBitmap__m_getPixels_7__pAIIIIII(this: Integer; p_pixels: Integer; p_offset: Integer; p_stride: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer): Integer;
+function OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this: Integer; p_pixels: Integer; p_offset: Integer; p_stride: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_pixels: Integer;
   l_offset: Integer;
@@ -68,7 +68,7 @@ begin
   l_y := p_y;
   l_width := p_width;
   l_height := p_height;
-  jm_getPixels_7__hAIIIIII(OpenGLBitmap__uget_bitmap(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
+  jm_getPixels_7__hAIIIIII__xintA_int_int_int_int_int_int(OpenGLBitmap__uget_bitmap(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -76,7 +76,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLBitmap__m_setPixels_7__pAIIIIII(this: Integer; p_pixels: Integer; p_offset: Integer; p_stride: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer): Integer;
+function OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this: Integer; p_pixels: Integer; p_offset: Integer; p_stride: Integer; p_x: Integer; p_y: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_pixels: Integer;
   l_offset: Integer;
@@ -94,7 +94,7 @@ begin
   l_y := p_y;
   l_width := p_width;
   l_height := p_height;
-  jm_setPixels_7__hAIIIIII(OpenGLBitmap__uget_bitmap(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
+  jm_setPixels_7__hAIIIIII__xintA_int_int_int_int_int_int(OpenGLBitmap__uget_bitmap(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -95,21 +95,21 @@ function OpenGLImageCache__m_update_1__pO__xGL10(this: Integer; p_gl: Integer): 
 var
   l_gl: Integer;
   l_index: Integer;
-  jfirst_N75587: Boolean;
+  jfirst_N77638: Boolean;
   l_openGLESImage: Integer;
 begin
   Result := 0;
   l_gl := p_gl;
   OpenGLImageCache__uset_gl(this, l_gl);
   l_index := (jm_size_0(OpenGLImageCache__uget_list(this)) - 1);
-  jfirst_N75587 := True;
+  jfirst_N77638 := True;
   while True do
   begin
-    if (not jfirst_N75587) then
+    if (not jfirst_N77638) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N75587 := False;
+    jfirst_N77638 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

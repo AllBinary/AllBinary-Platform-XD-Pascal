@@ -84,6 +84,7 @@ begin
 end;
 function NumberStringHudFactory__m_createHud_0(this: Integer): Integer;
 var
+  jreturn_N69440: Integer;
   l_e: Integer;
   l_logUtil: Integer;
   l_commonStrings: Integer;
@@ -91,7 +92,12 @@ begin
   Result := 0;
   while True do
   begin
-    Result := NumberStringHud__new_6(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 9, jgetf_ABSOLUTE(BasicHudFactory__s_getInstance_0()), 1, 0, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0()));
+    jreturn_N69440 := NumberStringHud__new_6(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 9, jgetf_ABSOLUTE(BasicHudFactory__s_getInstance_0()), 1, 0, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0()));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69440;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

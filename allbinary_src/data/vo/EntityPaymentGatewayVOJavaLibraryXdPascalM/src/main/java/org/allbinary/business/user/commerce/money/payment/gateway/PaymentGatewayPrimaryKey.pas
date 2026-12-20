@@ -104,13 +104,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_str(jls_c1b433a4b93fb45c)));
+  jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classObject(jcid_PaymentGatewayPrimaryKey)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_str(jls_52bbad71a92829d7)));
+  jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classObject(jcid_StoreFront)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -122,7 +122,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getStoreName_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getStoreName_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -134,7 +134,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_str(jls_d5d91bd31c464e02)));
+  jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classObject(jcid_PaymentGateway)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -157,7 +157,4 @@ begin
 end;
 // jstr jls_375ec27bfad65b17 " ="
 // jstr jls_43ec3e5dee6e706a "="
-// jstr jls_52bbad71a92829d7 "StoreFront"
-// jstr jls_c1b433a4b93fb45c "PaymentGatewayPrimaryKey"
-// jstr jls_d5d91bd31c464e02 "PaymentGateway"
 

@@ -255,109 +255,109 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_ONE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 0));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_ONE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 0));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_ONE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 0));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_ONE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 0));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_TWO_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 1));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_TWO_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 1));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_TWO_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 1));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_TWO_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 1));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_THREE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 2));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_THREE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 2));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_THREE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 2));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_THREE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 2));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_FOUR_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 3));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_FOUR_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 3));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_FOUR_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 3));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_FOUR_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 3));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_FIVE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 4));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_FIVE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 4));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_FIVE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 4));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_FIVE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 4));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_SIX_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 5));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_SIX_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 5));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_SIX_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 5));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_SIX_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 5));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_SEVEN_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 6));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_SEVEN_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 6));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_SEVEN_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 6));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_SEVEN_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 6));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_EIGHT_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 7));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_EIGHT_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 7));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_EIGHT_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 7));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_EIGHT_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 7));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_NINE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 8));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_NINE_ITEM(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), 8));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_values, BasicOptionItemData__sget_OPTION_ONE_NINE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 8));
+  jm_put_2__hSU__xString_Any(l_values, BasicOptionItemData__sget_OPTION_ONE_NINE_VALUE(), jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), 8));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -391,8 +391,9 @@ var
   l_values: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N75182: Boolean;
+  jfirst_N76171: Boolean;
   l_success: Integer;
+  jreturn_N76626: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -425,24 +426,24 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N75182 := True;
+    jfirst_N76171 := True;
     while True do
     begin
-      if (not jfirst_N75182) then
+      if (not jfirst_N76171) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N75182 := False;
+      jfirst_N76171 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
       end;
-      jm_add_1__hU(l_values, jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), l_index));
+      jm_add_1__hU__xAny(l_values, jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), l_index));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_add_1__hU(l_values, jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), l_index));
+      jm_add_1__hU__xAny(l_values, jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), l_index));
       if (jexc <> 0) then
       begin
         Break;
@@ -462,7 +463,7 @@ begin
     begin
       Break;
     end;
-    jm_insert_1__hO(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), l_values);
+    jm_insert_1__hO__xBasicArrayList(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -476,7 +477,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N76626 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76626;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -506,6 +512,7 @@ end;
 function BasicOptionItemsRequestHelper__m_delete_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N77084: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -526,7 +533,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N77084 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77084;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -557,6 +569,7 @@ function BasicOptionItemsRequestHelper__m_update_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_values: Integer;
+  jreturn_N77640: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -569,7 +582,7 @@ begin
     begin
       Break;
     end;
-    jm_update_1__hO(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), l_values);
+    jm_update_1__hO__xHashMap(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -582,7 +595,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N77640 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77640;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -52,7 +52,7 @@ var
   l_actionNode: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N72220: Boolean;
+  jfirst_N79372: Boolean;
   l_childNode: Integer;
   l_locationX: Integer;
   l_locationY: Integer;
@@ -88,14 +88,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N72220 := True;
+    jfirst_N79372 := True;
     while True do
     begin
-      if (not jfirst_N72220) then
+      if (not jfirst_N79372) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N72220 := False;
+      jfirst_N79372 := False;
       if (not (l_index < jm_getLength_0(l_nodeList))) then
       begin
         Break;
@@ -107,7 +107,7 @@ begin
       end;
       if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_LOCATION_X()) = 0) then
       begin
-        l_locationX := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_locationX := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
@@ -120,7 +120,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_LOCATION_Y()) = 0) then
       begin
-        l_locationY := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_locationY := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
@@ -133,12 +133,12 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MIN_RED()) = 0) then
       begin
-        l_string := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_string := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_setMinRed_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string));
+        jm_setMinRed_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string));
         if (jexc <> 0) then
         begin
           Break;
@@ -146,12 +146,12 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MAX_RED()) = 0) then
       begin
-        l_string := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_string := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_setMaxRed_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string));
+        jm_setMaxRed_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string));
         if (jexc <> 0) then
         begin
           Break;
@@ -159,12 +159,12 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MIN_GREEN()) = 0) then
       begin
-        l_string := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_string := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_setMinGreen_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string));
+        jm_setMinGreen_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string));
         if (jexc <> 0) then
         begin
           Break;
@@ -172,12 +172,12 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MAX_GREEN()) = 0) then
       begin
-        l_string := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_string := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_setMaxGreen_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string));
+        jm_setMaxGreen_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string));
         if (jexc <> 0) then
         begin
           Break;
@@ -185,12 +185,12 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MIN_BLUE()) = 0) then
       begin
-        l_string := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_string := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_setMinBlue_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string));
+        jm_setMinBlue_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string));
         if (jexc <> 0) then
         begin
           Break;
@@ -198,12 +198,12 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MAX_BLUE()) = 0) then
       begin
-        l_string := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_string := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_setMaxBlue_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string));
+        jm_setMaxBlue_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string));
         if (jexc <> 0) then
         begin
           Break;
@@ -304,7 +304,7 @@ begin
   Result := ColorAtActionScriptCondition__uget_point(this);
   Exit;
 end;
-function ColorAtActionScriptCondition__m_setPoint_1__pO(this: Integer; p_point: Integer): Integer;
+function ColorAtActionScriptCondition__m_setPoint_1__pO__xPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
 begin
@@ -392,20 +392,20 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function ColorAtActionScriptCondition__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ColorAtActionScriptCondition__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
 begin
   Result := 0;
   l_document := p_document;
-  l_node := BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this, l_document);
+  l_node := BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this, l_document);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, ColorAtActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)));
+  jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, ColorAtActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -444,13 +444,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_colorInteger := Integer__s_valueOf_1__hU(jm_getRGB_2__hII(l_bufferedImage, jgetf_x(jm_getPoint_0(this)), jgetf_y(jm_getPoint_0(this))));
+  l_colorInteger := Integer__s_valueOf_1__hI(jm_getRGB_2__hII(l_bufferedImage, jgetf_x(jm_getPoint_0(this)), jgetf_y(jm_getPoint_0(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_colorCacheable := jm_get_1__hO(l_automaticCacheInterface, l_colorInteger);
+  l_colorCacheable := jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -462,7 +462,7 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jm_isInRange_1__hO(ColorAtActionScriptCondition__uget_colorRangeInterface(this), l_color) <> 0) then
+  if (jm_isInRange_1__hO__xColor(ColorAtActionScriptCondition__uget_colorRangeInterface(this), l_color) <> 0) then
   begin
     Result := BasicProfileActionScriptCondition__m_shouldProcess_1__hL(this, l_frame);
     Exit;
@@ -495,7 +495,7 @@ begin
   Result := ColorAtActionScriptCondition__uget_colorRangeInterface(this);
   Exit;
 end;
-function ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO(this: Integer; p_colorRangeInterface: Integer): Integer;
+function ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO__xColorRangeInterface(this: Integer; p_colorRangeInterface: Integer): Integer;
 var
   l_colorRangeInterface: Integer;
 begin

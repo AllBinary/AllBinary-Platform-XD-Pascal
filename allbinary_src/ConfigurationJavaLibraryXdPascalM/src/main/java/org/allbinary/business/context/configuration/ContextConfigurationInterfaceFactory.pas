@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function ContextConfigurationInterfaceFactory__m_getInstance_1__pO(this: Integer; p_document: Integer): Integer;
+function ContextConfigurationInterfaceFactory__m_getInstance_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_contextConfigurationData: Integer;
@@ -112,7 +112,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_documentString := jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_contextConfigurationData), jgetf_ENCRYPTED_EXTENSION(l_contextConfigurationData)), l_abPath);
+  l_documentString := jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_contextConfigurationData), jgetf_ENCRYPTED_EXTENSION(l_contextConfigurationData)), l_abPath);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -124,7 +124,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_getInstance_1__hO(this, l_document);
+  Result := jm_getInstance_1__hO__xDocument(this, l_document);
   Exit;
 end;
 

@@ -86,7 +86,7 @@ var
   l_inputTypeNameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71549: Boolean;
+  jfirst_N71988: Boolean;
   l_inputTypeNameString: Integer;
   l_robot: Integer;
 begin
@@ -117,14 +117,14 @@ begin
   end;
   l_size := jr_alen(l_inputTypeNameArray);
   l_index := 0;
-  jfirst_N71549 := True;
+  jfirst_N71988 := True;
   while True do
   begin
-    if (not jfirst_N71549) then
+    if (not jfirst_N71988) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71549 := False;
+    jfirst_N71988 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

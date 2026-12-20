@@ -67,7 +67,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_init_1__hO(this, l_genericProfileActionsJPanel);
+  jm_init_1__hO__xGenericProfileActionsJPanel(this, l_genericProfileActionsJPanel);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -119,7 +119,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_init_1__hO(this, l_genericProfileActionsJPanel);
+  jm_init_1__hO__xGenericProfileActionsJPanel(this, l_genericProfileActionsJPanel);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -171,13 +171,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_init_1__hO(this, l_genericProfileActionsJPanel);
+  jm_init_1__hO__xGenericProfileActionsJPanel(this, l_genericProfileActionsJPanel);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_fileInit_1__hO(this, l_fileInputStream);
+  jm_fileInit_1__hO__xFileInputStream(this, l_fileInputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -200,13 +200,13 @@ begin
   end;
   Result := this;
 end;
-function GenericProfileActions__m_init_1__pO(this: Integer; p_genericProfileActionsJPanel: Integer): Integer;
+function GenericProfileActions__m_init_1__pO__xGenericProfileActionsJPanel(this: Integer; p_genericProfileActionsJPanel: Integer): Integer;
 var
   l_genericProfileActionsJPanel: Integer;
 begin
   Result := 0;
   l_genericProfileActionsJPanel := p_genericProfileActionsJPanel;
-  jm_setGenericProfileActionsJPanel_1__hO(this, l_genericProfileActionsJPanel);
+  jm_setGenericProfileActionsJPanel_1__hO__xGenericProfileActionsJPanel(this, l_genericProfileActionsJPanel);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -218,7 +218,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setHashMap_1__hO(this, HashMap__new_0());
+  jm_setHashMap_1__hO__xHashMap(this, HashMap__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -283,7 +283,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_fileInit_1__hO(this, l_idFile);
+    jm_fileInit_1__hO__xFileInputStream(this, l_idFile);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -292,7 +292,7 @@ begin
   end
   else
   begin
-    jm_putF_3__hSOS(GenericProfileActions__uget_logUtil(this), jr_concat(jr_str(jls_64ffd1c38822ec53), jr_strOf(jm_getAbsolutePath_0(l_file))), this, jr_str(jls_7ce8f415cbdbd467));
+    jm_putF_3__hSOS(GenericProfileActions__uget_logUtil(this), jr_concat(jr_str(jls_64ffd1c38822ec53), jm_getAbsolutePath_0(l_file)), this, jr_str(jls_7ce8f415cbdbd467));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -301,7 +301,7 @@ begin
   end;
   Result := 0;
 end;
-function GenericProfileActions__m_fileInit_1__pO(this: Integer; p_fileInputStream: Integer): Integer;
+function GenericProfileActions__m_fileInit_1__pO__xFileInputStream(this: Integer; p_fileInputStream: Integer): Integer;
 var
   l_fileInputStream: Integer;
   l_bytes: Integer;
@@ -311,7 +311,7 @@ var
   l_document: Integer;
   l_nameNodeList: Integer;
   l_index: Integer;
-  jfirst_N74138: Boolean;
+  jfirst_N81278: Boolean;
   l_node: Integer;
   l_nodeList: Integer;
 begin
@@ -323,7 +323,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_length := jm_read_1__hA(l_fileInputStream, l_bytes);
+  l_length := jm_read_1__hA__xbyteA(l_fileInputStream, l_bytes);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -353,21 +353,21 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putF_3__hSOS(GenericProfileActions__uget_logUtil(this), jr_concat(jr_str(jls_a802e3eaf83faae6), jr_strOf(jm_getLength_0(l_nameNodeList))), this, jr_str(jls_7ce8f415cbdbd467));
+  jm_putF_3__hSOS(GenericProfileActions__uget_logUtil(this), jr_concat(jr_str(jls_a802e3eaf83faae6), jr_strOfLong(jm_getLength_0(l_nameNodeList))), this, jr_str(jls_7ce8f415cbdbd467));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
   l_index := 0;
-  jfirst_N74138 := True;
+  jfirst_N81278 := True;
   while True do
   begin
-    if (not jfirst_N74138) then
+    if (not jfirst_N81278) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74138 := False;
+    jfirst_N81278 := False;
     if (not (l_index < jm_getLength_0(l_nameNodeList))) then
     begin
       Break;
@@ -384,7 +384,7 @@ begin
     end;
     if (l_nodeList <> 0) then
     begin
-      jm_initActions_1__hO(this, l_nodeList);
+      jm_initActions_1__hO__xNodeList(this, l_nodeList);
       if (jexc <> 0) then
       begin
         Break;
@@ -418,25 +418,25 @@ begin
   end;
   Result := 0;
 end;
-function GenericProfileActions__m_initActions_1__pO(this: Integer; p_nodeList: Integer): Integer;
+function GenericProfileActions__m_initActions_1__pO__xNodeList(this: Integer; p_nodeList: Integer): Integer;
 var
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N74570: Boolean;
+  jfirst_N81710: Boolean;
   l_actionNode: Integer;
   l_genericConfigurationProfileAction: Integer;
 begin
   Result := 0;
   l_nodeList := p_nodeList;
   l_index := 0;
-  jfirst_N74570 := True;
+  jfirst_N81710 := True;
   while True do
   begin
-    if (not jfirst_N74570) then
+    if (not jfirst_N81710) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74570 := False;
+    jfirst_N81710 := False;
     if (not (l_index < jm_getLength_0(l_nodeList))) then
     begin
       Break;
@@ -453,7 +453,7 @@ begin
       begin
         Break;
       end;
-      jm_put_2__hSO(jm_getHashMap_0(this), jm_getName_0(l_genericConfigurationProfileAction), l_genericConfigurationProfileAction);
+      jm_put_2__hSO__xString_GenericProfileAction(jm_getHashMap_0(this), jm_getName_0(l_genericConfigurationProfileAction), l_genericConfigurationProfileAction);
       if (jexc <> 0) then
       begin
         Break;
@@ -508,7 +508,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSO(jm_getHashMap_0(this), jm_getName_0(l_genericProfileAction), l_genericProfileAction);
+  jm_put_2__hSO__xString_GenericProfileAction(jm_getHashMap_0(this), jm_getName_0(l_genericProfileAction), l_genericProfileAction);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -586,7 +586,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function GenericProfileActions__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function GenericProfileActions__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -594,7 +594,7 @@ var
   l_actionNameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N75904: Boolean;
+  jfirst_N83044: Boolean;
   l_nextActionName: Integer;
   l_nextGenericProfileAction: Integer;
 begin
@@ -620,14 +620,14 @@ begin
   end;
   l_size := jr_alen(l_actionNameArray);
   l_index := 0;
-  jfirst_N75904 := True;
+  jfirst_N83044 := True;
   while True do
   begin
-    if (not jfirst_N75904) then
+    if (not jfirst_N83044) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75904 := False;
+    jfirst_N83044 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -642,7 +642,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_nextGenericProfileAction, l_document));
+    jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_nextGenericProfileAction, l_document));
     if (jexc <> 0) then
     begin
       Break;
@@ -668,13 +668,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_node := jm_toXmlNode_1__hO(this, l_document);
+  l_node := jm_toXmlNode_1__hO__xDocument(this, l_document);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_document, l_node);
+  jm_appendChild_1__hO__xNode(l_document, l_node);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -689,7 +689,7 @@ begin
   Result := GenericProfileActions__uget_genericProfileActionsJPanel(this);
   Exit;
 end;
-function GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO(this: Integer; p_genericProfileActionsJPanel: Integer): Integer;
+function GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO__xGenericProfileActionsJPanel(this: Integer; p_genericProfileActionsJPanel: Integer): Integer;
 var
   l_genericProfileActionsJPanel: Integer;
 begin
@@ -704,7 +704,7 @@ begin
   Result := GenericProfileActions__uget_hashMap(this);
   Exit;
 end;
-function GenericProfileActions__m_setHashMap_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function GenericProfileActions__m_setHashMap_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
 begin

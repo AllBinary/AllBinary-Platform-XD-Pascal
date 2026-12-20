@@ -103,13 +103,13 @@ begin
   Result := jm_toHashMap_0(AbEmail__uget_email(this));
   Exit;
 end;
-function AbEmail__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function AbEmail__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
   Result := 0;
   l_document := p_document;
-  Result := jm_toXmlNode_1__hO(AbEmail__uget_email(this), l_document);
+  Result := jm_toXmlNode_1__hO__xDocument(AbEmail__uget_email(this), l_document);
   Exit;
 end;
 function AbEmail__m_getEmail_0(this: Integer): Integer;

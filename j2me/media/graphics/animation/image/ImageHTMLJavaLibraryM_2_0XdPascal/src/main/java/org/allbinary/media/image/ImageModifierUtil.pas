@@ -76,7 +76,7 @@ begin
   Result := ImageModifierUtil__new_0();
   Exit;
 end;
-function ImageModifierUtil__m_setColor_4__pOOIO(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
+function ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
 var
   l_unusedOriginalImage: Integer;
   l_image: Integer;
@@ -90,7 +90,7 @@ begin
   l_basicColor := p_basicColor;
   Result := 0;
 end;
-function ImageModifierUtil__m_changeColor_4__pOOIO(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
+function ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
 var
   l_unusedOriginalImage: Integer;
   l_image: Integer;
@@ -104,7 +104,7 @@ begin
   l_basicColor := p_basicColor;
   Result := 0;
 end;
-function ImageModifierUtil__m_setAlpha_4__pOOII(this: Integer; p_originalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alpha: Integer): Integer;
+function ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(this: Integer; p_originalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alpha: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -120,7 +120,7 @@ begin
   l_alpha := p_alpha;
   l_alphaF := jl2d(l_alpha);
   l_alphaFloat := jd((jf(l_alphaF) / jf(1132396544)));
-  jm_setAlphaF_4__hOOID(this, l_originalImage, l_image, l_imageIndex, l_alphaFloat);
+  jm_setAlphaF_4__hOOID__xImage_Image_int_float(this, l_originalImage, l_image, l_imageIndex, l_alphaFloat);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -128,7 +128,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_setAlphaF_4__pOOID(this: Integer; p_originalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alpha: Integer): Integer;
+function ImageModifierUtil__m_setAlphaF_4__pOOID__xImage_Image_int_float(this: Integer; p_originalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alpha: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -148,7 +148,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setAlpha2_4__hOOID(this, l_originalImage, l_image, l_imageIndex, l_alpha);
+    jm_setAlpha2_4__hOOID__xImage_Image_int_float(this, l_originalImage, l_image, l_imageIndex, l_alpha);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -157,7 +157,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_setAlpha2_4__pOOID(this: Integer; p_originalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alpha: Integer): Integer;
+function ImageModifierUtil__m_setAlpha2_4__pOOID__xImage_Image_int_float(this: Integer; p_originalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alpha: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -186,7 +186,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_canvas := jm_getCanvas_1__hO(ImageModifierUtil__uget_playnUtil(this), l_canvasImage);
+  l_canvas := jm_getCanvas_1__hO__xImageImpl(ImageModifierUtil__uget_playnUtil(this), l_canvasImage);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -204,7 +204,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_draw_3__hOII(l_canvas, l_originalPlaynImage, 0, 0);
+  jm_draw_3__hOII__xCoreImage_int_int(l_canvas, l_originalPlaynImage, 0, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -212,7 +212,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_setAlpha3_2__pOD(this: Integer; p_image: Integer; p_alpha: Integer): Integer;
+function ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float(this: Integer; p_image: Integer; p_alpha: Integer): Integer;
 var
   l_image: Integer;
   l_alpha: Integer;
@@ -234,7 +234,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_canvas := jm_getCanvas_1__hO(ImageModifierUtil__uget_playnUtil(this), l_canvasImage);
+  l_canvas := jm_getCanvas_1__hO__xImageImpl(ImageModifierUtil__uget_playnUtil(this), l_canvasImage);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -248,13 +248,13 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_getImageArray_1__pA(this: Integer; p_originalImageArray: Integer): Integer;
+function ImageModifierUtil__m_getImageArray_1__pA__xImageA(this: Integer; p_originalImageArray: Integer): Integer;
 var
   l_originalImageArray: Integer;
   l_size: Integer;
   l_imageArray: Integer;
   l_index: Integer;
-  jfirst_N79872: Boolean;
+  jfirst_N79985: Boolean;
 begin
   Result := 0;
   l_originalImageArray := p_originalImageArray;
@@ -272,14 +272,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N79872 := True;
+  jfirst_N79985 := True;
   while True do
   begin
-    if (not jfirst_N79872) then
+    if (not jfirst_N79985) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79872 := False;
+    jfirst_N79985 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -303,7 +303,7 @@ begin
   Result := l_imageArray;
   Exit;
 end;
-function ImageModifierUtil__m_handleImage_3__pAIO(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer): Integer;
+function ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer): Integer;
 var
   l_imageArray: Integer;
   l_index: Integer;
@@ -325,7 +325,7 @@ begin
   begin
     if (((jm_isReady_0(l_image3) <> 0) or ((jm_width_0(l_image3) + jm_height_0(l_image3)) <= 0)) or (jm_getName_0(l_image) = jgetf_FROM_DATA(ImageModifierUtil__uget_resourceCallbackStrings(this)))) then
     begin
-      jm_copy_4__hAIOO(this, l_imageArray, l_index, l_image, l_image3);
+      jm_copy_4__hAIOO__xImageA_int_Image_CoreImage(this, l_imageArray, l_index, l_image, l_image3);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -340,7 +340,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_addCallback_1__hO(l_image3, l_callback);
+      jm_addCallback_1__hO__xCallback(l_image3, l_callback);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -359,7 +359,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_copy_4__pAIOO(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer; p_image3: Integer): Integer;
+function ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_CoreImage(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer; p_image3: Integer): Integer;
 var
   l_imageArray: Integer;
   l_index: Integer;
@@ -386,7 +386,7 @@ begin
     begin
       Break;
     end;
-    jm_drawImage_4__hOIII(l_graphics, l_image, 0, 0, Anchor__sget_TOP_LEFT());
+    jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_image, 0, 0, Anchor__sget_TOP_LEFT());
     if (jexc <> 0) then
     begin
       Break;
@@ -420,19 +420,19 @@ function ImageModifierUtil__m_reset_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N82384: Boolean;
+  jfirst_N82497: Boolean;
 begin
   Result := 0;
   l_size := jr_alen(ImageModifierUtil__uget_alphaArray(this));
   l_index := 0;
-  jfirst_N82384 := True;
+  jfirst_N82497 := True;
   while True do
   begin
-    if (not jfirst_N82384) then
+    if (not jfirst_N82497) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N82384 := False;
+    jfirst_N82497 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -471,7 +471,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function ImageModifierUtil__init_5(this: Integer; p_imageModifierUtil: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer; p_image3: Integer): Integer;
+function ImageCopyCallback__init_6(this: Integer; p_jouter: Integer; p_imageModifierUtil: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer; p_image3: Integer): Integer;
 var
   l_imageModifierUtil: Integer;
   l_imageArray: Integer;
@@ -480,6 +480,7 @@ var
   l_image3: Integer;
 begin
   Result := 0;
+  ImageCopyCallback__uset_jouter(this, p_jouter);
   l_imageModifierUtil := p_imageModifierUtil;
   l_imageArray := p_imageArray;
   l_index := p_index;
@@ -491,22 +492,22 @@ begin
     Result := 0;
     Exit;
   end;
-  ImageModifierUtil__initFields(this);
-  ImageModifierUtil__uset_imageModifierUtil(this, l_imageModifierUtil);
-  ImageModifierUtil__uset_imageArray(this, l_imageArray);
-  ImageModifierUtil__uset_index(this, l_index);
-  ImageModifierUtil__uset_image(this, l_image);
-  ImageModifierUtil__uset_image3(this, l_image3);
+  ImageCopyCallback__initFields(this);
+  ImageCopyCallback__uset_imageModifierUtil(this, l_imageModifierUtil);
+  ImageCopyCallback__uset_imageArray(this, l_imageArray);
+  ImageCopyCallback__uset_index(this, l_index);
+  ImageCopyCallback__uset_image(this, l_image);
+  ImageCopyCallback__uset_image3(this, l_image3);
   Result := 0;
 end;
-function ImageModifierUtil__new_5(p_imageModifierUtil: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer; p_image3: Integer): Integer;
+function ImageCopyCallback__new_6(p_jouter: Integer; p_imageModifierUtil: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer; p_image3: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  ImageModifierUtil__clinit();
-  this := jnew(jcid_ImageModifierUtil, jsize_ImageModifierUtil);
-  ImageModifierUtil__init_5(this, p_imageModifierUtil, p_imageArray, p_index, p_image, p_image3);
+  ImageCopyCallback__clinit();
+  this := jnew(jcid_ImageCopyCallback, jsize_ImageCopyCallback);
+  ImageCopyCallback__init_6(this, p_jouter, p_imageModifierUtil, p_imageArray, p_index, p_image, p_image3);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -514,7 +515,7 @@ begin
   end;
   Result := this;
 end;
-function ImageModifierUtil__m_onSuccess_1__pO(this: Integer; p_resource: Integer): Integer;
+function ImageCopyCallback__m_onSuccess_1__pO__xAny(this: Integer; p_resource: Integer): Integer;
 var
   l_resource: Integer;
   l_logUtil: Integer;
@@ -528,14 +529,14 @@ begin
     Result := 0;
     Exit;
   end;
-  l_resourceCallbackStrings := jgetf_resourceCallbackStrings(ImageModifierUtil__uget_imageModifierUtil(this));
-  jm_putF_3__hSOS(l_logUtil, jr_concat(jgetf_DONE(l_resourceCallbackStrings), jm_getName_0(ImageModifierUtil__uget_image(this))), this, jgetf_HANDLE_IMAGE(l_resourceCallbackStrings));
+  l_resourceCallbackStrings := jgetf_resourceCallbackStrings(ImageCopyCallback__uget_imageModifierUtil(this));
+  jm_putF_3__hSOS(l_logUtil, jr_concat(jgetf_DONE(l_resourceCallbackStrings), jm_getName_0(ImageCopyCallback__uget_image(this))), this, jgetf_HANDLE_IMAGE(l_resourceCallbackStrings));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_copy_4__hAIOO(ImageModifierUtil__uget_imageModifierUtil(this), ImageModifierUtil__uget_imageArray(this), ImageModifierUtil__uget_index(this), ImageModifierUtil__uget_image(this), ImageModifierUtil__uget_image3(this));
+  jm_copy_4__hAIOO(ImageCopyCallback__uget_imageModifierUtil(this), ImageCopyCallback__uget_imageArray(this), ImageCopyCallback__uget_index(this), ImageCopyCallback__uget_image(this), ImageCopyCallback__uget_image3(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -543,7 +544,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_onFailure_1__pO(this: Integer; p_e: Integer): Integer;
+function ImageCopyCallback__m_onFailure_1__pO__xThrowable(this: Integer; p_e: Integer): Integer;
 var
   l_e: Integer;
   l_logUtil: Integer;
@@ -557,8 +558,8 @@ begin
     Result := 0;
     Exit;
   end;
-  l_resourceCallbackStrings := jgetf_resourceCallbackStrings(ImageModifierUtil__uget_imageModifierUtil(this));
-  jm_put_4__hSOSO(l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(jgetf_commonStrings(ImageModifierUtil__uget_imageModifierUtil(this)))), jgetf_ERROR(l_resourceCallbackStrings)), jm_getName_0(ImageModifierUtil__uget_image(this)))), this, jgetf_HANDLE_IMAGE(l_resourceCallbackStrings), l_e);
+  l_resourceCallbackStrings := jgetf_resourceCallbackStrings(ImageCopyCallback__uget_imageModifierUtil(this));
+  jm_put_4__hSOSO(l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(jgetf_commonStrings(ImageCopyCallback__uget_imageModifierUtil(this)))), jgetf_ERROR(l_resourceCallbackStrings)), jm_getName_0(ImageCopyCallback__uget_image(this)))), this, jgetf_HANDLE_IMAGE(l_resourceCallbackStrings), l_e);
   if (jexc <> 0) then
   begin
     Result := 0;

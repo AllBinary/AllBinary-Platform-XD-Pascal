@@ -57,16 +57,16 @@ var
   l_frameIndex: Integer;
   l_indexedAnimation: Integer;
   l_index: Integer;
-  jfirst_N67662: Boolean;
+  jfirst_N68138: Boolean;
 begin
   Result := 0;
   l_frameIndex := p_frameIndex;
   l_indexedAnimation := 0;
   l_index := jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
-  jfirst_N67662 := True;
+  jfirst_N68138 := True;
   while True do
   begin
-    jfirst_N67662 := False;
+    jfirst_N68138 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -122,15 +122,15 @@ function SimultaneousCompoundIndexedAnimation__m_previousFrame_0(this: Integer):
 var
   l_indexedAnimation: Integer;
   l_index: Integer;
-  jfirst_N68149: Boolean;
+  jfirst_N68625: Boolean;
 begin
   Result := 0;
   l_indexedAnimation := 0;
   l_index := jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
-  jfirst_N68149 := True;
+  jfirst_N68625 := True;
   while True do
   begin
-    jfirst_N68149 := False;
+    jfirst_N68625 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -171,14 +171,14 @@ end;
 function SimultaneousCompoundIndexedAnimation__m_nextFrame_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N68453: Boolean;
+  jfirst_N68929: Boolean;
 begin
   Result := 0;
   l_index := jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
-  jfirst_N68453 := True;
+  jfirst_N68929 := True;
   while True do
   begin
-    jfirst_N68453 := False;
+    jfirst_N68929 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -204,7 +204,7 @@ var
   l_y: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68651: Boolean;
+  jfirst_N69127: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -212,14 +212,14 @@ begin
   l_y := p_y;
   l_size := jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
   l_index := 0;
-  jfirst_N68651 := True;
+  jfirst_N69127 := True;
   while True do
   begin
-    if (not jfirst_N68651) then
+    if (not jfirst_N69127) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68651 := False;
+    jfirst_N69127 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -245,7 +245,7 @@ var
   l_z: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68932: Boolean;
+  jfirst_N69408: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -254,14 +254,14 @@ begin
   l_z := p_z;
   l_size := jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
   l_index := 0;
-  jfirst_N68932 := True;
+  jfirst_N69408 := True;
   while True do
   begin
-    if (not jfirst_N68932) then
+    if (not jfirst_N69408) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68932 := False;
+    jfirst_N69408 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

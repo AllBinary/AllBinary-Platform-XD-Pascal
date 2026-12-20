@@ -69,11 +69,11 @@ var
   l_isLargeEnoughDisplayForBigMenu: Integer;
   l_command: Integer;
   l_index: Integer;
-  jfirst_N76139: Boolean;
+  jfirst_N73914: Boolean;
   l_aBoolean: Integer;
   l_textItemArray: Integer;
   l_size2: Integer;
-  jfirst_N76674: Boolean;
+  jfirst_N74449: Boolean;
 begin
   Result := 0;
   l_vector := p_vector;
@@ -117,14 +117,14 @@ begin
   end;
   l_command := 0;
   l_index := 0;
-  jfirst_N76139 := True;
+  jfirst_N73914 := True;
   while True do
   begin
-    if (not jfirst_N76139) then
+    if (not jfirst_N73914) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76139 := False;
+    jfirst_N73914 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -169,14 +169,14 @@ begin
   end;
   l_size2 := jr_alen(l_textItemArray);
   l_index := 0;
-  jfirst_N76674 := True;
+  jfirst_N74449 := True;
   while True do
   begin
-    if (not jfirst_N76674) then
+    if (not jfirst_N74449) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76674 := False;
+    jfirst_N74449 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;

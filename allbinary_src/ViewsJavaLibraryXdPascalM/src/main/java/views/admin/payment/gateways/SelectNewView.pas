@@ -60,6 +60,7 @@ var
   l_paymentGatewayEntityInterface: Integer;
   l_existingGateways: Integer;
   l_allGatewaysLessExisting: Integer;
+  jreturn_N71462: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -75,12 +76,17 @@ begin
     begin
       Break;
     end;
-    l_allGatewaysLessExisting := jm_difference_1__hO(BasicPaymentTypeUtil__s_getInstance_0(), l_existingGateways);
+    l_allGatewaysLessExisting := jm_difference_1__hO__xBasicArrayList(BasicPaymentTypeUtil__s_getInstance_0(), l_existingGateways);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jm_view_0(PaymentGatewaysView__new_2(jm_getTransformInfoInterface_0(this), l_allGatewaysLessExisting));
+    jreturn_N71462 := jm_view_0(PaymentGatewaysView__new_2(jm_getTransformInfoInterface_0(this), l_allGatewaysLessExisting));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71462;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

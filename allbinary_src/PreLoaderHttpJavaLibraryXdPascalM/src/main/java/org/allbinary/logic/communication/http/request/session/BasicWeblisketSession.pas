@@ -63,13 +63,13 @@ begin
   end;
   Result := this;
 end;
-function BasicWeblisketSession__m_setRole_1__pO(this: Integer; p_aRole: Integer): Integer;
+function BasicWeblisketSession__m_setRole_1__pO__xBasicUserRole(this: Integer; p_aRole: Integer): Integer;
 var
   l_aRole: Integer;
 begin
   Result := 0;
   l_aRole := p_aRole;
-  jm_setAttribute_2__hSO(BasicWeblisketSession__uget_session(this), jm_toString_0(BasicUserRoleData__sget_NAME()), l_aRole);
+  jm_setAttribute_2__hSO__xString_BasicUserRole(BasicWeblisketSession__uget_session(this), jm_toString_0(BasicUserRoleData__sget_NAME()), l_aRole);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -136,13 +136,13 @@ begin
   end;
   Result := 0;
 end;
-function BasicWeblisketSession__m_setAttempts_1__pO(this: Integer; p_value: Integer): Integer;
+function BasicWeblisketSession__m_setAttempts_1__pO__xInteger(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin
   Result := 0;
   l_value := p_value;
-  jm_setAttribute_2__hSO(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_ATTEMPTS(), l_value);
+  jm_setAttribute_2__hSO__xString_Integer(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_ATTEMPTS(), l_value);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -170,7 +170,7 @@ var
 begin
   Result := 0;
   l_value := p_value;
-  jm_setAttribute_2__hUS(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value);
+  jm_setAttribute_2__hSS(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -223,7 +223,7 @@ end;
 function BasicWeblisketSession__m_getStoreName_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := jm_getAttribute_1__hU(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()));
+  Result := jm_getAttribute_1__hS(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()));
   Exit;
 end;
 function BasicWeblisketSession__m_setAuthenticated_1__pZ(this: Integer; p_value: Integer): Integer;

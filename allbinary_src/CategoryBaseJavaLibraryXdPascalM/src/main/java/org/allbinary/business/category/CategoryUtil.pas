@@ -99,7 +99,7 @@ begin
     end;
     if (l_labelNode <> 0) then
     begin
-      Result := DomNodeHelper__s_getTextNodeValue_1__hO(l_labelNode);
+      Result := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_labelNode);
       Exit;
     end;
   end;

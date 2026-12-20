@@ -66,7 +66,7 @@ begin
   Result := AlphaProcessor__sget_instanceC();
   Exit;
 end;
-function AlphaProcessor__m_setAlpha_4__pOOOI(this: Integer; p_imageModifierUtil: Integer; p_originalImage: Integer; p_imageToShow: Integer; p_alpha: Integer): Integer;
+function AlphaProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int(this: Integer; p_imageModifierUtil: Integer; p_originalImage: Integer; p_imageToShow: Integer; p_alpha: Integer): Integer;
 var
   l_imageModifierUtil: Integer;
   l_originalImage: Integer;
@@ -78,7 +78,7 @@ begin
   l_originalImage := p_originalImage;
   l_imageToShow := p_imageToShow;
   l_alpha := p_alpha;
-  jm_setAlpha3_2__hOI(l_imageModifierUtil, l_imageToShow, l_alpha);
+  jm_setAlpha3_2__hOI__xImage_int(l_imageModifierUtil, l_imageToShow, l_alpha);
   if (jexc <> 0) then
   begin
     Result := 0;

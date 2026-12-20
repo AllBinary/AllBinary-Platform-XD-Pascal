@@ -83,6 +83,7 @@ var
   l_userName: Integer;
   l_stringBuffer: Integer;
   l_success: Integer;
+  jreturn_N91311: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -147,7 +148,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N91311 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N91311;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -180,6 +186,7 @@ var
   l_enable: Integer;
   l_values: Integer;
   l_success: Integer;
+  jreturn_N92042: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -209,7 +216,7 @@ begin
     begin
       Break;
     end;
-    jm_insert_1__hO(UserEntityFactory__s_getInstance_0(), l_values);
+    jm_insert_1__hO__xBasicArrayList(UserEntityFactory__s_getInstance_0(), l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -223,7 +230,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N92042 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N92042;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -255,6 +267,7 @@ var
   l_user: Integer;
   l_values: Integer;
   l_success: Integer;
+  jreturn_N92599: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -271,7 +284,7 @@ begin
     begin
       Break;
     end;
-    jm_update_2__hSO(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(l_user), l_values);
+    jm_update_2__hSO__xString_HashMap(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(l_user), l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -285,7 +298,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N92599 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N92599;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -315,6 +333,7 @@ end;
 function UserHelper__m_drop_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N93017: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -334,7 +353,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N93017 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N93017;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -364,6 +388,7 @@ end;
 function UserHelper__m_create_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N93435: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -383,7 +408,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N93435 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N93435;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -414,6 +444,7 @@ function UserHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N93913: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -434,7 +465,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N93913 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N93913;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -465,6 +501,7 @@ function UserHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N94380: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -472,7 +509,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_6f3446d8579a0665);
-    l_result := jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), UserEntityFactory__s_getInstance_0());
+    l_result := jm_backupTable_1__hU__xUserEntity(AbSqlTableUtil__s_getInstance_0(), UserEntityFactory__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Break;
@@ -485,7 +522,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N94380 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N94380;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

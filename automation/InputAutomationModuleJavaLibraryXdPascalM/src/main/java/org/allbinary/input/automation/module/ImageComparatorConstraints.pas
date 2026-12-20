@@ -39,7 +39,7 @@ begin
   end;
   ImageComparatorConstraints__initFields(this);
   ImageComparatorConstraints__uset_doImageComparisonEveryNthFrame(this, l_doImageComparisonEveryNthFrame);
-  jm_setAvoidVector_1__hO(this, BasicArrayListD__new_0());
+  jm_setAvoidVector_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -68,7 +68,7 @@ begin
   Result := ImageComparatorConstraints__uget_avoidVector(this);
   Exit;
 end;
-function ImageComparatorConstraints__m_isColorAllowed_3__pIOO(this: Integer; p_frame: Integer; p_point: Integer; p_color: Integer): Integer;
+function ImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color(this: Integer; p_frame: Integer; p_point: Integer; p_color: Integer): Integer;
 var
   l_frame: Integer;
   l_point: Integer;
@@ -86,14 +86,14 @@ begin
   end;
   Result := 0;
 end;
-function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO(this: Integer; p_rectangle: Integer): Integer;
+function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectangle(this: Integer; p_rectangle: Integer): Integer;
 var
   l_rectangle: Integer;
   l_isCollsionWithAvoidRectangles: Integer;
   l_avoidVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69179: Boolean;
+  jfirst_N70718: Boolean;
   l_avoidRectangle: Integer;
 begin
   Result := 0;
@@ -112,14 +112,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69179 := True;
+  jfirst_N70718 := True;
   while True do
   begin
-    if (not jfirst_N69179) then
+    if (not jfirst_N70718) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69179 := False;
+    jfirst_N70718 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -129,7 +129,7 @@ begin
     begin
       Break;
     end;
-    if (RectangleCollisionUtil__s_isCollision_2__hOO(l_avoidRectangle, l_rectangle) <> 0) then
+    if (RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_Rectangle(l_avoidRectangle, l_rectangle) <> 0) then
     begin
       l_isCollsionWithAvoidRectangles := 1;
     end;
@@ -142,14 +142,14 @@ begin
   Result := l_isCollsionWithAvoidRectangles;
   Exit;
 end;
-function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO(this: Integer; p_point: Integer): Integer;
+function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
   l_isCollsionWithAvoidRectangles: Integer;
   l_avoidVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69566: Boolean;
+  jfirst_N71105: Boolean;
   l_avoidRectangle: Integer;
 begin
   Result := 0;
@@ -168,14 +168,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69566 := True;
+  jfirst_N71105 := True;
   while True do
   begin
-    if (not jfirst_N69566) then
+    if (not jfirst_N71105) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69566 := False;
+    jfirst_N71105 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -185,7 +185,7 @@ begin
     begin
       Break;
     end;
-    if (RectangleCollisionUtil__s_isCollision_2__hOO(l_avoidRectangle, l_point) <> 0) then
+    if (RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_GPoint(l_avoidRectangle, l_point) <> 0) then
     begin
       l_isCollsionWithAvoidRectangles := 1;
       Break;
@@ -199,7 +199,7 @@ begin
   Result := l_isCollsionWithAvoidRectangles;
   Exit;
 end;
-function ImageComparatorConstraints__m_setAvoidVector_1__pO(this: Integer; p_avoidVector: Integer): Integer;
+function ImageComparatorConstraints__m_setAvoidVector_1__pO__xBasicArrayList(this: Integer; p_avoidVector: Integer): Integer;
 var
   l_avoidVector: Integer;
 begin
@@ -249,7 +249,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageComparatorConstraints__m_isImageValid_1__pO(this: Integer; p_bufferedImage: Integer): Integer;
+function ImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage(this: Integer; p_bufferedImage: Integer): Integer;
 var
   l_bufferedImage: Integer;
 begin
@@ -268,7 +268,7 @@ var
   l_avoidVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70439: Boolean;
+  jfirst_N71978: Boolean;
   l_avoidRectangle: Integer;
 begin
   Result := 0;
@@ -285,14 +285,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70439 := True;
+  jfirst_N71978 := True;
   while True do
   begin
-    if (not jfirst_N70439) then
+    if (not jfirst_N71978) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70439 := False;
+    jfirst_N71978 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

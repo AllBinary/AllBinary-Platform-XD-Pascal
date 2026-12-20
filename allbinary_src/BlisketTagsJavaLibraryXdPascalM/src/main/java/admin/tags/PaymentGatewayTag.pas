@@ -35,13 +35,13 @@ begin
     Exit;
   end;
   PaymentGatewayTag__initFields(this);
-  jm_setTagHelperFactory_1__hO(this, PaymentGatewayHelperFactory__new_0());
+  jm_setTagHelperFactory_1__hO__xPaymentGatewayHelperFactory(this, PaymentGatewayHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTagRequestHelperFactory_1__hO(this, PaymentGatewayHelperFactory__new_0());
+  jm_setTagRequestHelperFactory_1__hO__xPaymentGatewayHelperFactory(this, PaymentGatewayHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -70,6 +70,7 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N70879: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -80,7 +81,7 @@ begin
     begin
       Break;
     end;
-    l_helperClass := jr_classNameOf(l_anyType);
+    l_helperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -95,7 +96,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N70879 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70879;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -145,6 +151,10 @@ end;
 function PaymentGatewayTag__m_doStartTag_0(this: Integer): Integer;
 var
   l_output: Integer;
+  jreturn_N71612: Integer;
+  jreturn_N71590: Integer;
+  jreturn_N71409: Integer;
+  jreturn_N71636: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -166,22 +176,42 @@ begin
         end;
         if (jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) = 0) then
         begin
-          Result := PaymentGatewayTag__uget_SKIP_BODY(this);
+          jreturn_N71612 := PaymentGatewayTag__uget_SKIP_BODY(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N71612;
           Exit;
         end
         else
         begin
-          Result := PaymentGatewayTag__uget_EVAL_BODY_INCLUDE(this);
+          jreturn_N71590 := PaymentGatewayTag__uget_EVAL_BODY_INCLUDE(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N71590;
           Exit;
         end;
       end
       else
       begin
-        Result := TableTag__m_doStartTag_0(this);
+        jreturn_N71409 := TableTag__m_doStartTag_0(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N71409;
         Exit;
       end;
     end;
-    Result := PaymentGatewayTag__uget_SKIP_BODY(this);
+    jreturn_N71636 := PaymentGatewayTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71636;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

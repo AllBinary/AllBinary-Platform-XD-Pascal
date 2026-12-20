@@ -184,7 +184,7 @@ begin
   end;
   Result := 0;
 end;
-function Money__m_add_1__pO(this: Integer; p_moreMoney: Integer): Integer;
+function Money__m_add_1__pO__xMoney(this: Integer; p_moreMoney: Integer): Integer;
 var
   l_moreMoney: Integer;
 begin
@@ -226,7 +226,7 @@ begin
   end;
   Result := 0;
 end;
-function Money__m_multiply_1__pO(this: Integer; p_multiplier: Integer): Integer;
+function Money__m_multiply_1__pO__xFloat(this: Integer; p_multiplier: Integer): Integer;
 var
   l_multiplier: Integer;
 begin

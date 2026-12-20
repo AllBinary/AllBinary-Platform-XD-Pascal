@@ -111,7 +111,7 @@ begin
   end;
   Result := this;
 end;
-function VelocityWidget__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function VelocityWidget__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -227,7 +227,7 @@ begin
   end;
   Result := 0;
 end;
-function VelocityWidget__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function VelocityWidget__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

@@ -84,7 +84,7 @@ begin
   end;
   Result := 0;
 end;
-function RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO(this: Integer; p_value: Integer): Integer;
+function RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO__xAbPath(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin
@@ -145,7 +145,7 @@ begin
   end;
   Result := 0;
 end;
-function RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO(this: Integer; p_categoryHierarchyInterface: Integer): Integer;
+function RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO__xCategoryHierarchyInterface(this: Integer; p_categoryHierarchyInterface: Integer): Integer;
 var
   l_categoryHierarchyInterface: Integer;
 begin
@@ -159,7 +159,7 @@ begin
   end;
   Result := 0;
 end;
-function RootCategoryPropertiesAbstract__m_getPath_1__pO(this: Integer; p_categoryHierarchyInterface: Integer): Integer;
+function RootCategoryPropertiesAbstract__m_getPath_1__pO__xCategoryHierarchyInterface(this: Integer; p_categoryHierarchyInterface: Integer): Integer;
 var
   l_categoryHierarchyInterface: Integer;
 begin
@@ -226,7 +226,7 @@ begin
   Result := 0;
   Exit;
 end;
-function RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

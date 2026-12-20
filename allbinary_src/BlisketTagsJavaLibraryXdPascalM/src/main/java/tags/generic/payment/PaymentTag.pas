@@ -47,6 +47,9 @@ begin
 end;
 function PaymentTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N67992: Integer;
+  jreturn_N67969: Integer;
+  jreturn_N68018: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -72,12 +75,22 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(PaymentTag__uget_commonStrings(this))) = 0) then
       begin
-        Result := PaymentTag__uget_EVAL_BODY_INCLUDE(this);
+        jreturn_N67992 := PaymentTag__uget_EVAL_BODY_INCLUDE(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N67992;
         Exit;
       end
       else if (jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_SELECT()) = 0) then
       begin
-        Result := PaymentTag__uget_EVAL_BODY_INCLUDE(this);
+        jreturn_N67969 := PaymentTag__uget_EVAL_BODY_INCLUDE(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N67969;
         Exit;
       end
       else
@@ -88,7 +101,12 @@ begin
           Break;
         end;
       end;
-      Result := StoreValidationTransformTag__m_doStartTag_0(this);
+      jreturn_N68018 := StoreValidationTransformTag__m_doStartTag_0(this);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N68018;
       Exit;
     end;
     jthrow(Exception__new_1(jr_str(jls_9dc8fcc0780ca77c)));

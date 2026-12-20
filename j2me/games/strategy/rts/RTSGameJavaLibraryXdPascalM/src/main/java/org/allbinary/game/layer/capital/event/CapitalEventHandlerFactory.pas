@@ -18,7 +18,7 @@ end;
 function CapitalEventHandlerFactory__clinit: Integer;
 var
   l_index: Integer;
-  jfirst_N67645: Boolean;
+  jfirst_N68863: Boolean;
 begin
   Result := 0;
   if (CapitalEventHandlerFactory__sinit <> 0) then
@@ -30,14 +30,14 @@ begin
   Object__clinit();
   CapitalEventHandlerFactory__sv_capitalEventHandlerArray := jr_newArray(10);
   l_index := (jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1);
-  jfirst_N67645 := True;
+  jfirst_N68863 := True;
   while True do
   begin
-    if (not jfirst_N67645) then
+    if (not jfirst_N68863) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67645 := False;
+    jfirst_N68863 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -106,19 +106,19 @@ end;
 function CapitalEventHandlerFactory__s_removeAll_0: Integer;
 var
   l_index: Integer;
-  jfirst_N67944: Boolean;
+  jfirst_N69162: Boolean;
 begin
   Result := 0;
   CapitalEventHandlerFactory__clinit();
   l_index := (jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1);
-  jfirst_N67944 := True;
+  jfirst_N69162 := True;
   while True do
   begin
-    if (not jfirst_N67944) then
+    if (not jfirst_N69162) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67944 := False;
+    jfirst_N69162 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

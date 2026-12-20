@@ -127,7 +127,7 @@ begin
   end;
   Result := 0;
 end;
-function GeographicMapCellTypeFactory__m_isPath_1__pO(this: Integer; p_cellType: Integer): Integer;
+function GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this: Integer; p_cellType: Integer): Integer;
 var
   l_cellType: Integer;
 begin

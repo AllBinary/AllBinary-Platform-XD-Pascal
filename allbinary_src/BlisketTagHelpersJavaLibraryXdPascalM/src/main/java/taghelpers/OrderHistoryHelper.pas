@@ -124,7 +124,13 @@ var
   l_success: Integer;
   l_orderReviewInterface: Integer;
   l_status: Integer;
+  jreturn_N75920: Integer;
+  jreturn_N75879: Integer;
+  jreturn_N75838: Integer;
+  jreturn_N75797: Integer;
   l_orderHistoryEntityInterface: Integer;
+  jreturn_N75756: Integer;
+  jreturn_N76059: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -144,22 +150,42 @@ begin
     end;
     if (jm_compareTo_1__hS(l_status, OrderHistoryData__sget_CANCELLED()) = 0) then
     begin
-      Result := jr_concat(jr_concat(jr_str(jls_733154f7eeee6cd4), OrderHistoryHelper__uget_id(this)), jr_str(jls_c735a509b2ee42c3));
+      jreturn_N75920 := jr_concat(jr_concat(jr_str(jls_733154f7eeee6cd4), OrderHistoryHelper__uget_id(this)), jr_str(jls_c735a509b2ee42c3));
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N75920;
       Exit;
     end
     else if (jm_compareTo_1__hS(l_status, OrderHistoryData__sget_SHIPPED()) = 0) then
     begin
-      Result := jr_concat(jr_concat(jr_str(jls_733154f7eeee6cd4), OrderHistoryHelper__uget_id(this)), jr_str(jls_c4a895267448cdf0));
+      jreturn_N75879 := jr_concat(jr_concat(jr_str(jls_733154f7eeee6cd4), OrderHistoryHelper__uget_id(this)), jr_str(jls_c4a895267448cdf0));
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N75879;
       Exit;
     end
     else if (jm_compareTo_1__hS(l_status, OrderHistoryData__sget_PREPROCESSING()) = 0) then
     begin
-      Result := jr_concat(jr_concat(jr_str(jls_733154f7eeee6cd4), OrderHistoryHelper__uget_id(this)), jr_str(jls_b6228e34c0bfcd4a));
+      jreturn_N75838 := jr_concat(jr_concat(jr_str(jls_733154f7eeee6cd4), OrderHistoryHelper__uget_id(this)), jr_str(jls_b6228e34c0bfcd4a));
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N75838;
       Exit;
     end
     else if (jm_compareTo_1__hS(l_status, OrderHistoryData__sget_PARTIALLYSHIPPED()) = 0) then
     begin
-      Result := jr_concat(jr_concat(jr_str(jls_733154f7eeee6cd4), OrderHistoryHelper__uget_id(this)), jr_str(jls_645c1e2e57c60164));
+      jreturn_N75797 := jr_concat(jr_concat(jr_str(jls_733154f7eeee6cd4), OrderHistoryHelper__uget_id(this)), jr_str(jls_645c1e2e57c60164));
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N75797;
       Exit;
     end
     else if (jm_compareTo_1__hS(l_status, OrderHistoryData__sget_PROCESSING()) = 0) then
@@ -174,7 +200,12 @@ begin
       begin
         Break;
       end;
-      Result := jr_concat(jr_concat(jr_str(jls_733154f7eeee6cd4), OrderHistoryHelper__uget_id(this)), jr_str(jls_b6228e34c0bfcd4a));
+      jreturn_N75756 := jr_concat(jr_concat(jr_str(jls_733154f7eeee6cd4), OrderHistoryHelper__uget_id(this)), jr_str(jls_b6228e34c0bfcd4a));
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N75756;
       Exit;
     end;
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
@@ -185,7 +216,12 @@ begin
         Break;
       end;
     end;
-    Result := jr_str(jls_39b81746cd77d6e9);
+    jreturn_N76059 := jr_str(jls_39b81746cd77d6e9);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76059;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

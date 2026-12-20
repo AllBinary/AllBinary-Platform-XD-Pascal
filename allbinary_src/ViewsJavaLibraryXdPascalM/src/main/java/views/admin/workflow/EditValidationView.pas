@@ -70,6 +70,9 @@ begin
 end;
 function EditValidationView__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N73120: Integer;
+  jreturn_N73338: Integer;
+  jreturn_N73361: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -77,7 +80,12 @@ begin
   begin
     if (EditValidationView__uget_workFlowName(this) = 0) then
     begin
-      Result := 0;
+      jreturn_N73120 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73120;
       Exit;
     end;
     if (jm_get_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), EditValidationView__uget_workFlowName(this), jm_getStoreName_0(jm_getTransformInfoInterface_0(this))) = 0) then
@@ -90,10 +98,20 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N73338 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73338;
       Exit;
     end;
-    Result := 1;
+    jreturn_N73361 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73361;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -122,6 +140,7 @@ end;
 function EditValidationView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N73901: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -156,7 +175,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N73901 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73901;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -188,7 +212,7 @@ begin
   Result := 0;
   Exit;
 end;
-function EditValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function EditValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

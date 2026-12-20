@@ -80,14 +80,14 @@ begin
   end;
   Result := this;
 end;
-function BasicProfileActionScriptProcessor__m_actionPerformed_1__pO(this: Integer; p_actionEvent: Integer): Integer;
+function BasicProfileActionScriptProcessor__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_actionEvent: Integer): Integer;
 var
   l_actionEvent: Integer;
   l_profileActionScriptConditionInterface: Integer;
 begin
   Result := 0;
   l_actionEvent := p_actionEvent;
-  ProfileActionScriptItem__m_actionPerformed_1__hO(this, l_actionEvent);
+  ProfileActionScriptItem__m_actionPerformed_1__hO__xActionEvent(this, l_actionEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -103,7 +103,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_removeProcessor_1__hO(l_profileActionScriptConditionInterface, this);
+      jm_removeProcessor_1__hO__xProfileActionScriptProcessorInterface(l_profileActionScriptConditionInterface, this);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -119,7 +119,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicProfileActionScriptProcessor__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function BasicProfileActionScriptProcessor__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;

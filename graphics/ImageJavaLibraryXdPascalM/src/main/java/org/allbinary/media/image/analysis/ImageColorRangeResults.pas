@@ -29,7 +29,7 @@ begin
     Exit;
   end;
   ImageColorRangeResults__initFields(this);
-  jm_setColorRangeInterface_1__hO(this, ColorRange__new_0());
+  jm_setColorRangeInterface_1__hO__xColorRangeInterface(this, ColorRange__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -58,7 +58,7 @@ begin
   Result := ImageColorRangeResults__uget_colorRangeInterface(this);
   Exit;
 end;
-function ImageColorRangeResults__m_setColorRangeInterface_1__pO(this: Integer; p_colorRangeInterface: Integer): Integer;
+function ImageColorRangeResults__m_setColorRangeInterface_1__pO__xColorRangeInterface(this: Integer; p_colorRangeInterface: Integer): Integer;
 var
   l_colorRangeInterface: Integer;
 begin

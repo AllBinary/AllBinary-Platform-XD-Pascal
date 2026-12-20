@@ -66,7 +66,7 @@ begin
   Result := SimulatedBuildingPropertiesFactory__sget_instanceC();
   Exit;
 end;
-function SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO(this: Integer; p_buildingLayer: Integer): Integer;
+function SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer(this: Integer; p_buildingLayer: Integer): Integer;
 var
   l_buildingLayer: Integer;
 begin
@@ -75,7 +75,7 @@ begin
   Result := 0;
   Exit;
 end;
-function SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO(this: Integer; p_buildingLayer: Integer): Integer;
+function SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer(this: Integer; p_buildingLayer: Integer): Integer;
 var
   l_buildingLayer: Integer;
   l_damageFloaters: Integer;
@@ -92,7 +92,7 @@ begin
   Result := l_damageFloaters;
   Exit;
 end;
-function SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO(this: Integer; p_buildingLayer: Integer): Integer;
+function SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer(this: Integer; p_buildingLayer: Integer): Integer;
 var
   l_buildingLayer: Integer;
 begin
@@ -107,7 +107,7 @@ begin
   Result := jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
   Exit;
 end;
-function SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO(this: Integer; p_buildingLayer: Integer): Integer;
+function SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer(this: Integer; p_buildingLayer: Integer): Integer;
 var
   l_buildingLayer: Integer;
 begin

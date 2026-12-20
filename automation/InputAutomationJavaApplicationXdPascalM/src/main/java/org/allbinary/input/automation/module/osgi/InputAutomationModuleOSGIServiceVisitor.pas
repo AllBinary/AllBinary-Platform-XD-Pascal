@@ -58,22 +58,23 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO(this: Integer; p_anyType: Integer): Integer;
+function InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
   Result := 0;
   l_anyType := p_anyType;
-  Result := jm_visit_1__hO(this, l_anyType);
+  Result := jm_visit_1__hO__xOSGIServiceInterface(this, l_anyType);
   Exit;
 end;
-function InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO(this: Integer; p_osgiServiceInterface: Integer): Integer;
+function InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface(this: Integer; p_osgiServiceInterface: Integer): Integer;
 var
   l_osgiServiceInterface: Integer;
   l_inputAutomationModuleService: Integer;
   l_inputAutomationModuleInterfaceArray: Integer;
   l_index: Integer;
-  jfirst_N68828: Boolean;
+  jfirst_N72643: Boolean;
+  jreturn_N72795: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -87,19 +88,19 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N68828 := True;
+    jfirst_N72643 := True;
     while True do
     begin
-      if (not jfirst_N68828) then
+      if (not jfirst_N72643) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N68828 := False;
+      jfirst_N72643 := False;
       if (not (l_index < jr_alen(l_inputAutomationModuleInterfaceArray))) then
       begin
         Break;
       end;
-      jm_onAdd_1__hU(InputAutomationJFrame__s_getInstance_0(), InputAutomationConfigurationUtil__s_getChangeEvent_1__hO(jr_aget(l_inputAutomationModuleInterfaceArray, l_index)));
+      jm_onAdd_1__hU__xInputAutomationConfigurationModuleChangeEvent(InputAutomationJFrame__s_getInstance_0(), InputAutomationConfigurationUtil__s_getChangeEvent_1__hO(jr_aget(l_inputAutomationModuleInterfaceArray, l_index)));
       if (jexc <> 0) then
       begin
         Break;
@@ -109,7 +110,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N72795 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72795;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

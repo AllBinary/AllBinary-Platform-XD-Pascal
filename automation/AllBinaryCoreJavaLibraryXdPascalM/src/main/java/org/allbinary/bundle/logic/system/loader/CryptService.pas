@@ -47,7 +47,7 @@ begin
     Exit;
   end;
   CryptService__initFields(this);
-  jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(this)), jr_str(jls_0374ec857381230f));
+  jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(Object__m_getClass_0(this)), jr_str(jls_0374ec857381230f));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -76,13 +76,14 @@ begin
   end;
   Result := this;
 end;
-function CryptService__m_getDecryptedInputStream_3__pOSO(this: Integer; p_abeClientInformation: Integer; p_name: Integer; p_inputStream: Integer): Integer;
+function CryptService__m_getDecryptedInputStream_3__pOSO__xAbeClientInformationInterface_String_InputStream(this: Integer; p_abeClientInformation: Integer; p_name: Integer; p_inputStream: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_name: Integer;
   l_inputStream: Integer;
   l_key: Integer;
   l_decrypted: Integer;
+  jreturn_N74412: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -91,24 +92,29 @@ begin
   l_inputStream := p_inputStream;
   while True do
   begin
-    l_key := jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, l_name);
+    l_key := jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, l_name);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_decrypted := jm_decrypt_2__hOS(CryptService__uget_abCryptUtil(this), l_inputStream, l_key);
+    l_decrypted := jm_decrypt_2__hOS__xInputStream_String(CryptService__uget_abCryptUtil(this), l_inputStream, l_key);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := ByteArrayInputStream__new_1(l_decrypted);
+    jreturn_N74412 := ByteArrayInputStream__new_1(l_decrypted);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74412;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
   begin
     l_e := jexc;
     jexc := 0;
-    jm_showLicenseDialog_2__hOU(this, l_abeClientInformation, l_e);
+    jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception(this, l_abeClientInformation, l_e);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -119,7 +125,7 @@ begin
   begin
     l_e := jexc;
     jexc := 0;
-    jm_showLicenseDialog_2__hOU(this, l_abeClientInformation, l_e);
+    jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception(this, l_abeClientInformation, l_e);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -134,7 +140,7 @@ begin
   Result := 0;
   Exit;
 end;
-function CryptService__m_showLicenseDialog_2__pOO(this: Integer; p_abeClientInformation: Integer; p_e: Integer): Integer;
+function CryptService__m_showLicenseDialog_2__pOO__xAbeClientInformationInterface_Exception(this: Integer; p_abeClientInformation: Integer; p_e: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_e: Integer;
@@ -160,7 +166,7 @@ begin
     end;
     while True do
     begin
-      l_abeLicenseInterface := jm_getLicenseInstance_1__hO(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation);
+      l_abeLicenseInterface := jm_getLicenseInstance_1__hO__xAbeClientInformationInterface(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation);
       if (jexc <> 0) then
       begin
         Break;
@@ -192,7 +198,7 @@ begin
     begin
       Break;
     end;
-    jm_addCloseListener_1__hO(l_basicTextJDialog, ExitCloseListener__new_0());
+    jm_addCloseListener_1__hO__xExitCloseListener(l_basicTextJDialog, ExitCloseListener__new_0());
     if (jexc <> 0) then
     begin
       Break;

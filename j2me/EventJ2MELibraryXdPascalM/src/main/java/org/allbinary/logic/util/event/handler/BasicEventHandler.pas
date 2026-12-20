@@ -87,7 +87,7 @@ var
   l_eventListenerInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68336: Boolean;
+  jfirst_N68515: Boolean;
 begin
   Result := 0;
   l_vector := p_vector;
@@ -99,14 +99,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68336 := True;
+  jfirst_N68515 := True;
   while True do
   begin
-    if (not jfirst_N68336) then
+    if (not jfirst_N68515) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68336 := False;
+    jfirst_N68515 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -135,7 +135,7 @@ var
   l_eventListenerInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68636: Boolean;
+  jfirst_N68815: Boolean;
 begin
   Result := 0;
   l_vector := p_vector;
@@ -147,14 +147,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68636 := True;
+  jfirst_N68815 := True;
   while True do
   begin
-    if (not jfirst_N68636) then
+    if (not jfirst_N68815) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68636 := False;
+    jfirst_N68815 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

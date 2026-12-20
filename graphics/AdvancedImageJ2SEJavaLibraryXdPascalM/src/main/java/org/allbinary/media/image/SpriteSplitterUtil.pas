@@ -140,7 +140,7 @@ begin
   Result := SpriteSplitterUtil__sget_instance();
   Exit;
 end;
-function SpriteSplitterUtil__m_process_9__pOIIIIIISO(this: Integer; p_imageProcessorInput: Integer; p_totalFrames: Integer; p_totalAnimations: Integer; p_widthReduction: Integer; p_heightReduction: Integer; p_increaseWidth: Integer; p_increaseHeight: Integer; p_spriteType: Integer; p_visitor: Integer): Integer;
+function SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_int_int_int_String_ImageProcessedVisitor(this: Integer; p_imageProcessorInput: Integer; p_totalFrames: Integer; p_totalAnimations: Integer; p_widthReduction: Integer; p_heightReduction: Integer; p_increaseWidth: Integer; p_increaseHeight: Integer; p_spriteType: Integer; p_visitor: Integer): Integer;
 var
   l_imageProcessorInput: Integer;
   l_totalFrames: Integer;
@@ -155,7 +155,7 @@ var
   l_generatedBufferedImageArray: Integer;
   l_bufferedImageArray: Integer;
   l_index: Integer;
-  jfirst_N70170: Boolean;
+  jfirst_N70944: Boolean;
   l_cellHeight: Integer;
   l_cellWidth: Integer;
   l_columns: Integer;
@@ -165,20 +165,20 @@ var
   l_x: Integer;
   l_y: Integer;
   l_index2: Integer;
-  jfirst_N73134: Boolean;
+  jfirst_N73908: Boolean;
   l_index3: Integer;
-  jfirst_N73180: Boolean;
+  jfirst_N73954: Boolean;
   l_imageUnifierProperties: Integer;
   l_imageUnifierCell: Integer;
-  jfirst_N74276: Boolean;
+  jfirst_N75050: Boolean;
   l_tempBufferedImageArray: Integer;
-  jfirst_N74388: Boolean;
+  jfirst_N75162: Boolean;
   l_generatedBufferedImage: Integer;
   l_totalFrames2: Integer;
-  jfirst_N70774: Boolean;
-  jfirst_N70820: Boolean;
-  jfirst_N71973: Boolean;
-  jfirst_N72085: Boolean;
+  jfirst_N71548: Boolean;
+  jfirst_N71594: Boolean;
+  jfirst_N72747: Boolean;
+  jfirst_N72859: Boolean;
 begin
   Result := 0;
   l_imageProcessorInput := p_imageProcessorInput;
@@ -199,14 +199,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70170 := True;
+  jfirst_N70944 := True;
   while True do
   begin
-    if (not jfirst_N70170) then
+    if (not jfirst_N70944) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70170 := False;
+    jfirst_N70944 := False;
     if (not (l_index < jr_alen(l_bufferedImageArray))) then
     begin
       Break;
@@ -259,28 +259,28 @@ begin
       l_x := 0;
       l_y := 0;
       l_index2 := 0;
-      jfirst_N73134 := True;
+      jfirst_N73908 := True;
       while True do
       begin
-        if (not jfirst_N73134) then
+        if (not jfirst_N73908) then
         begin
           l_index2 := (l_index2 + 1);
         end;
-        jfirst_N73134 := False;
+        jfirst_N73908 := False;
         if (not (l_index2 < l_rows)) then
         begin
           Break;
         end;
         l_y := (l_cellHeight * l_index2);
         l_index3 := 0;
-        jfirst_N73180 := True;
+        jfirst_N73954 := True;
         while True do
         begin
-          if (not jfirst_N73180) then
+          if (not jfirst_N73954) then
           begin
             l_index3 := (l_index3 + 1);
           end;
-          jfirst_N73180 := False;
+          jfirst_N73954 := False;
           if (not (l_index3 < l_columns)) then
           begin
             Break;
@@ -329,12 +329,12 @@ begin
       begin
         Break;
       end;
-      jm_setRows_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1));
+      jm_setRows_1__hU__xInteger(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_setColumns_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns));
+      jm_setColumns_1__hU__xInteger(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns));
       if (jexc <> 0) then
       begin
         Break;
@@ -344,20 +344,20 @@ begin
       begin
         Break;
       end;
-      jm_setImageUnifierCell_1__hO(l_imageUnifierProperties, l_imageUnifierCell);
+      jm_setImageUnifierCell_1__hO__xImageUnifierCell(l_imageUnifierProperties, l_imageUnifierCell);
       if (jexc <> 0) then
       begin
         Break;
       end;
       l_index2 := 0;
-      jfirst_N74276 := True;
+      jfirst_N75050 := True;
       while True do
       begin
-        if (not jfirst_N74276) then
+        if (not jfirst_N75050) then
         begin
           l_index2 := (l_index2 + 1);
         end;
-        jfirst_N74276 := False;
+        jfirst_N75050 := False;
         if (not (l_index2 < l_rows)) then
         begin
           Break;
@@ -369,14 +369,14 @@ begin
           Break;
         end;
         l_index3 := 0;
-        jfirst_N74388 := True;
+        jfirst_N75162 := True;
         while True do
         begin
-          if (not jfirst_N74388) then
+          if (not jfirst_N75162) then
           begin
             l_index3 := (l_index3 + 1);
           end;
-          jfirst_N74388 := False;
+          jfirst_N75162 := False;
           if (not (l_index3 < l_columns)) then
           begin
             Break;
@@ -396,12 +396,12 @@ begin
         begin
           Break;
         end;
-        l_generatedBufferedImage := jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties);
+        l_generatedBufferedImage := jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index);
+        jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index);
         if (jexc <> 0) then
         begin
           Break;
@@ -444,28 +444,28 @@ begin
       l_x := 0;
       l_y := 0;
       l_index2 := 0;
-      jfirst_N70774 := True;
+      jfirst_N71548 := True;
       while True do
       begin
-        if (not jfirst_N70774) then
+        if (not jfirst_N71548) then
         begin
           l_index2 := (l_index2 + 1);
         end;
-        jfirst_N70774 := False;
+        jfirst_N71548 := False;
         if (not (l_index2 < l_rows)) then
         begin
           Break;
         end;
         l_y := (l_cellHeight * l_index2);
         l_index3 := 0;
-        jfirst_N70820 := True;
+        jfirst_N71594 := True;
         while True do
         begin
-          if (not jfirst_N70820) then
+          if (not jfirst_N71594) then
           begin
             l_index3 := (l_index3 + 1);
           end;
-          jfirst_N70820 := False;
+          jfirst_N71594 := False;
           if (not (l_index3 < l_columns)) then
           begin
             Break;
@@ -509,12 +509,12 @@ begin
       begin
         Break;
       end;
-      jm_setRows_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1));
+      jm_setRows_1__hU__xInteger(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_setColumns_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns));
+      jm_setColumns_1__hU__xInteger(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns));
       if (jexc <> 0) then
       begin
         Break;
@@ -524,7 +524,7 @@ begin
       begin
         Break;
       end;
-      jm_setImageUnifierCell_1__hO(l_imageUnifierProperties, l_imageUnifierCell);
+      jm_setImageUnifierCell_1__hO__xImageUnifierCell(l_imageUnifierProperties, l_imageUnifierCell);
       if (jexc <> 0) then
       begin
         Break;
@@ -535,14 +535,14 @@ begin
         Break;
       end;
       l_index2 := 0;
-      jfirst_N71973 := True;
+      jfirst_N72747 := True;
       while True do
       begin
-        if (not jfirst_N71973) then
+        if (not jfirst_N72747) then
         begin
           l_index2 := (l_index2 + 1);
         end;
-        jfirst_N71973 := False;
+        jfirst_N72747 := False;
         if (not (l_index2 < l_rows)) then
         begin
           Break;
@@ -554,14 +554,14 @@ begin
           Break;
         end;
         l_index3 := 0;
-        jfirst_N72085 := True;
+        jfirst_N72859 := True;
         while True do
         begin
-          if (not jfirst_N72085) then
+          if (not jfirst_N72859) then
           begin
             l_index3 := (l_index3 + 1);
           end;
-          jfirst_N72085 := False;
+          jfirst_N72859 := False;
           if (not (l_index3 < l_columns)) then
           begin
             Break;
@@ -581,12 +581,12 @@ begin
         begin
           Break;
         end;
-        l_generatedBufferedImage := jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties);
+        l_generatedBufferedImage := jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index);
+        jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index);
         if (jexc <> 0) then
         begin
           Break;

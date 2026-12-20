@@ -290,7 +290,7 @@ var
   l_commonSeps: Integer;
   l_allBinaryLayer: Integer;
   l_index: Integer;
-  jfirst_N75714: Boolean;
+  jfirst_N72954: Boolean;
 begin
   Result := 0;
   l_layerManager := p_layerManager;
@@ -326,14 +326,14 @@ begin
   end;
   l_allBinaryLayer := 0;
   l_index := 0;
-  jfirst_N75714 := True;
+  jfirst_N72954 := True;
   while True do
   begin
-    if (not jfirst_N75714) then
+    if (not jfirst_N72954) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75714 := False;
+    jfirst_N72954 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

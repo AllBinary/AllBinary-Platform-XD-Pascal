@@ -69,7 +69,7 @@ begin
   end;
   Result := 0;
 end;
-function CategoryAbstractFactory__m_getRootInstance_1__pO(this: Integer; p_categoryAbPath: Integer): Integer;
+function CategoryAbstractFactory__m_getRootInstance_1__pO__xAbPath(this: Integer; p_categoryAbPath: Integer): Integer;
 var
   l_categoryAbPath: Integer;
 begin
@@ -83,7 +83,7 @@ begin
   end;
   Result := 0;
 end;
-function CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO(this: Integer; p_node: Integer): Integer;
+function CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO__xNode(this: Integer; p_node: Integer): Integer;
 var
   l_node: Integer;
 begin
@@ -101,6 +101,7 @@ function CategoryAbstractFactory__m_getInstance_1__pS(this: Integer; p_categoryN
 var
   l_categoryName: Integer;
   l_categoryPropertiesFactoryInterface: Integer;
+  jreturn_N72368: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -120,7 +121,12 @@ begin
     begin
       Break;
     end;
-    Result := Category__new_1(l_categoryPropertiesFactoryInterface);
+    jreturn_N72368 := Category__new_1(l_categoryPropertiesFactoryInterface);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72368;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -146,12 +152,13 @@ begin
   end;
   Result := 0;
 end;
-function CategoryAbstractFactory__m_getInstance_3__pOOS(this: Integer; p_rootCategoryInterface: Integer; p_parentCategoryInterface: Integer; p_categoryName: Integer): Integer;
+function CategoryAbstractFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String(this: Integer; p_rootCategoryInterface: Integer; p_parentCategoryInterface: Integer; p_categoryName: Integer): Integer;
 var
   l_rootCategoryInterface: Integer;
   l_parentCategoryInterface: Integer;
   l_categoryName: Integer;
   l_categoryPropertiesFactoryInterface: Integer;
+  jreturn_N72808: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -173,7 +180,12 @@ begin
     begin
       Break;
     end;
-    Result := Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
+    jreturn_N72808 := Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72808;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -199,10 +211,11 @@ begin
   end;
   Result := 0;
 end;
-function CategoryAbstractFactory__m_getInstance_1__pO(this: Integer; p_node: Integer): Integer;
+function CategoryAbstractFactory__m_getInstance_1__pO__xNode(this: Integer; p_node: Integer): Integer;
 var
   l_node: Integer;
   l_categoryPropertiesFactoryInterface: Integer;
+  jreturn_N73298: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -217,12 +230,17 @@ begin
         Break;
       end;
     end;
-    l_categoryPropertiesFactoryInterface := CategoryPropertiesFactory__new_1(l_node);
+    l_categoryPropertiesFactoryInterface := CategoryPropertiesFactory__new_b_1(l_node);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := Category__new_1(l_categoryPropertiesFactoryInterface);
+    jreturn_N73298 := Category__new_1(l_categoryPropertiesFactoryInterface);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73298;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -248,12 +266,13 @@ begin
   end;
   Result := 0;
 end;
-function CategoryAbstractFactory__m_getInstance_3__pOOO(this: Integer; p_rootCategoryInterface: Integer; p_parentCategoryInterface: Integer; p_node: Integer): Integer;
+function CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node(this: Integer; p_rootCategoryInterface: Integer; p_parentCategoryInterface: Integer; p_node: Integer): Integer;
 var
   l_rootCategoryInterface: Integer;
   l_parentCategoryInterface: Integer;
   l_node: Integer;
   l_categoryPropertiesFactoryInterface: Integer;
+  jreturn_N73734: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -270,12 +289,17 @@ begin
         Break;
       end;
     end;
-    l_categoryPropertiesFactoryInterface := CategoryPropertiesFactory__new_1(l_node);
+    l_categoryPropertiesFactoryInterface := CategoryPropertiesFactory__new_b_1(l_node);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
+    jreturn_N73734 := Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73734;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -301,12 +325,13 @@ begin
   end;
   Result := 0;
 end;
-function CategoryAbstractFactory__m_getInstance_3__pOOO(this: Integer; p_rootCategoryInterface: Integer; p_parentCategoryInterface: Integer; p_categoryPropertiesHashMap: Integer): Integer;
+function CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap(this: Integer; p_rootCategoryInterface: Integer; p_parentCategoryInterface: Integer; p_categoryPropertiesHashMap: Integer): Integer;
 var
   l_rootCategoryInterface: Integer;
   l_parentCategoryInterface: Integer;
   l_categoryPropertiesHashMap: Integer;
   l_categoryPropertiesFactoryInterface: Integer;
+  jreturn_N74221: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -323,12 +348,17 @@ begin
         Break;
       end;
     end;
-    l_categoryPropertiesFactoryInterface := CategoryPropertiesFactory__new_1(l_categoryPropertiesHashMap);
+    l_categoryPropertiesFactoryInterface := CategoryPropertiesFactory__new_c_1(l_categoryPropertiesHashMap);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
+    jreturn_N74221 := Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74221;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

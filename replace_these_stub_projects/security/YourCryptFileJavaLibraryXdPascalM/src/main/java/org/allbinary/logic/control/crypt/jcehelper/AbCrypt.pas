@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function AbCrypt__m_encrypt_1__pA(this: Integer; p_array: Integer): Integer;
+function AbCrypt__m_encrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
 begin
@@ -59,7 +59,7 @@ begin
   Result := 0;
   Exit;
 end;
-function AbCrypt__m_decrypt_1__pA(this: Integer; p_array: Integer): Integer;
+function AbCrypt__m_decrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
 begin
@@ -68,7 +68,7 @@ begin
   Result := 0;
   Exit;
 end;
-function AbCrypt__m_mutilate_1__pA(this: Integer; p_array: Integer): Integer;
+function AbCrypt__m_mutilate_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
 begin

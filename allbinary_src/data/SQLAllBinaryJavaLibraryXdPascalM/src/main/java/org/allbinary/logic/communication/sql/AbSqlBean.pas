@@ -76,6 +76,8 @@ var
   l_sqlStatement: Integer;
   l_field: Integer;
   l_rset: Integer;
+  jreturn_N74970: Integer;
+  jreturn_N75001: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -196,14 +198,24 @@ begin
           Break;
         end;
       end;
-      Result := l_field;
+      jreturn_N74970 := l_field;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N74970;
       Exit;
     end;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := 0;
+    jreturn_N75001 := 0;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75001;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -229,7 +241,7 @@ begin
   end;
   Result := 0;
 end;
-function AbSqlBean__m_getField_2__pOS(this: Integer; p_keysAndValues: Integer; p_requestedField: Integer): Integer;
+function AbSqlBean__m_getField_2__pOS__xHashMap_String(this: Integer; p_keysAndValues: Integer; p_requestedField: Integer): Integer;
 var
   l_keysAndValues: Integer;
   l_requestedField: Integer;
@@ -241,9 +253,11 @@ var
   l_key: Integer;
   l_value: Integer;
   l_i: Integer;
-  jfirst_N73321: Boolean;
+  jfirst_N75802: Boolean;
   l_sqlStatement: Integer;
   l_rset: Integer;
+  jreturn_N76687: Integer;
+  jreturn_N76718: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -302,14 +316,14 @@ begin
     l_key := 0;
     l_value := 0;
     l_i := 0;
-    jfirst_N73321 := True;
+    jfirst_N75802 := True;
     while True do
     begin
-      if (not jfirst_N73321) then
+      if (not jfirst_N75802) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N73321 := False;
+      jfirst_N75802 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -407,14 +421,24 @@ begin
           Break;
         end;
       end;
-      Result := l_field;
+      jreturn_N76687 := l_field;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N76687;
       Exit;
     end;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := 0;
+    jreturn_N76718 := 0;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76718;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -446,7 +470,7 @@ begin
   end;
   Result := 0;
 end;
-function AbSqlBean__m_isSubsetOfEntry_3__pSSO(this: Integer; p_key: Integer; p_value: Integer; p_columnsAndValues: Integer): Integer;
+function AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap(this: Integer; p_key: Integer; p_value: Integer; p_columnsAndValues: Integer): Integer;
 var
   l_key: Integer;
   l_value: Integer;
@@ -455,14 +479,17 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N74846: Boolean;
+  jfirst_N77327: Boolean;
   l_sqlStatement: Integer;
   l_rset: Integer;
   l_columnName: Integer;
   l_field: Integer;
   l_keyArray2: Integer;
   l_size2: Integer;
-  jfirst_N75537: Boolean;
+  jfirst_N78018: Boolean;
+  jreturn_N78198: Integer;
+  jreturn_N78366: Integer;
+  jreturn_N78339: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -500,14 +527,14 @@ begin
       Break;
     end;
     l_i := 0;
-    jfirst_N74846 := True;
+    jfirst_N77327 := True;
     while True do
     begin
-      if (not jfirst_N74846) then
+      if (not jfirst_N77327) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N74846 := False;
+      jfirst_N77327 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -583,14 +610,14 @@ begin
       end;
       l_size2 := jr_alen(l_keyArray2);
       l_i := 0;
-      jfirst_N75537 := True;
+      jfirst_N78018 := True;
       while True do
       begin
-        if (not jfirst_N75537) then
+        if (not jfirst_N78018) then
         begin
           l_i := (l_i + 1);
         end;
-        jfirst_N75537 := False;
+        jfirst_N78018 := False;
         if (not (l_i < l_size2)) then
         begin
           Break;
@@ -605,9 +632,14 @@ begin
         begin
           Break;
         end;
-        if (jm_compareTo_1__hO(l_field, jm_get_1__hS(l_columnsAndValues, l_columnName)) <> 0) then
+        if (jm_compareTo_1__hO__xString(l_field, jm_get_1__hS(l_columnsAndValues, l_columnName)) <> 0) then
         begin
-          Result := GLOBALS2__sget_NOTASUBSET();
+          jreturn_N78198 := GLOBALS2__sget_NOTASUBSET();
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N78198;
           Exit;
         end;
       end;
@@ -622,12 +654,22 @@ begin
     end;
     if (jm_getRow_0(l_rset) <> 1) then
     begin
-      Result := GLOBALS2__sget_NOTASUBSET();
+      jreturn_N78366 := GLOBALS2__sget_NOTASUBSET();
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N78366;
       Exit;
     end
     else
     begin
-      Result := GLOBALS2__sget_ISASUBSET();
+      jreturn_N78339 := GLOBALS2__sget_ISASUBSET();
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N78339;
       Exit;
     end;
     Break;

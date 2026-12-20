@@ -94,13 +94,13 @@ begin
   end;
   Result := this;
 end;
-function VectorCenterGenerator__m_calculate_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function VectorCenterGenerator__m_calculate_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
   l_graphicItemArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69946: Boolean;
+  jfirst_N70695: Boolean;
   l_item: Integer;
   l_max: Integer;
   l_middle: Integer;
@@ -119,14 +119,14 @@ begin
   end;
   l_size := jr_alen(l_graphicItemArray);
   l_index := 0;
-  jfirst_N69946 := True;
+  jfirst_N70695 := True;
   while True do
   begin
-    if (not jfirst_N69946) then
+    if (not jfirst_N70695) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69946 := False;
+    jfirst_N70695 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -218,20 +218,20 @@ begin
   VectorCenterGenerator__uset_dy(this, (l_middle - l_currentMiddleY));
   Result := 0;
 end;
-function VectorCenterGenerator__m_transform_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function VectorCenterGenerator__m_transform_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
   l_graphicItemArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71412: Boolean;
+  jfirst_N72161: Boolean;
   l_item: Integer;
   l_list: Integer;
   l_newPoints: Integer;
 begin
   Result := 0;
   l_hashMap := p_hashMap;
-  jm_calculate_1__hO(this, l_hashMap);
+  jm_calculate_1__hO__xHashMap(this, l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -251,14 +251,14 @@ begin
   end;
   l_size := jr_alen(l_graphicItemArray);
   l_index := 0;
-  jfirst_N71412 := True;
+  jfirst_N72161 := True;
   while True do
   begin
-    if (not jfirst_N71412) then
+    if (not jfirst_N72161) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71412 := False;
+    jfirst_N72161 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -278,12 +278,12 @@ begin
     begin
       Break;
     end;
-    jm_addPoints_1__hO(l_newPoints, l_list);
+    jm_addPoints_1__hO__xBasicArrayList(l_newPoints, l_list);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_setPointsInterface_1__hO(l_item, l_newPoints);
+    jm_setPointsInterface_1__hO__xPoints(l_item, l_newPoints);
     if (jexc <> 0) then
     begin
       Break;
@@ -296,12 +296,12 @@ begin
   end;
   Result := 0;
 end;
-function VectorCenterGenerator__m_getInstance_1__pO(this: Integer; p_pointVector: Integer): Integer;
+function VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList(this: Integer; p_pointVector: Integer): Integer;
 var
   l_pointVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71861: Boolean;
+  jfirst_N72610: Boolean;
   l_point: Integer;
   l_e: Integer;
 begin
@@ -315,14 +315,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N71861 := True;
+    jfirst_N72610 := True;
     while True do
     begin
-      if (not jfirst_N71861) then
+      if (not jfirst_N72610) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71861 := False;
+      jfirst_N72610 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

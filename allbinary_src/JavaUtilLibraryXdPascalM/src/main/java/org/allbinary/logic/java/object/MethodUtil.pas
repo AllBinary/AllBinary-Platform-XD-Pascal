@@ -52,7 +52,7 @@ var
   l_stringBuffer: Integer;
   l_method: Integer;
   l_index: Integer;
-  jfirst_N67152: Boolean;
+  jfirst_N67638: Boolean;
 begin
   Result := 0;
   MethodUtil__clinit();
@@ -83,14 +83,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67152 := True;
+  jfirst_N67638 := True;
   while True do
   begin
-    if (not jfirst_N67152) then
+    if (not jfirst_N67638) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67152 := False;
+    jfirst_N67638 := False;
     if (not (l_index < jr_alen(l_method))) then
     begin
       Break;

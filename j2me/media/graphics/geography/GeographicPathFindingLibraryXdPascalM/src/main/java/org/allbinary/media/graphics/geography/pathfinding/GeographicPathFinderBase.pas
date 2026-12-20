@@ -66,7 +66,7 @@ begin
   end;
   Result := this;
 end;
-function GeographicPathFinderBase__m_searchTotalPath_3__pOOI(this: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer; p_totalPaths: Integer): Integer;
+function GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int(this: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer; p_totalPaths: Integer): Integer;
 var
   l_startPathFindingNodeList: Integer;
   l_endPathFindingNodeList: Integer;
@@ -84,7 +84,7 @@ begin
   end;
   Result := 0;
 end;
-function GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO(this: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer; p_totalPaths: Integer; p_multipassState: Integer): Integer;
+function GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(this: Integer; p_startPathFindingNodeList: Integer; p_endPathFindingNodeList: Integer; p_totalPaths: Integer; p_multipassState: Integer): Integer;
 var
   l_startPathFindingNodeList: Integer;
   l_endPathFindingNodeList: Integer;

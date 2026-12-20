@@ -130,7 +130,7 @@ begin
   Result := 0;
   Exit;
 end;
-function ThemesValidation__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ThemesValidation__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -139,13 +139,13 @@ begin
   Result := 0;
   Exit;
 end;
-function ThemesValidation__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ThemesValidation__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N68921: Boolean;
+  jfirst_N70866: Boolean;
   l_themeDomNodeInterface: Integer;
 begin
   Result := 0;
@@ -163,14 +163,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N68921 := True;
+  jfirst_N70866 := True;
   while True do
   begin
-    if (not jfirst_N68921) then
+    if (not jfirst_N70866) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N68921 := False;
+    jfirst_N70866 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -180,7 +180,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_themeDomNodeInterface, l_document));
+    jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_themeDomNodeInterface, l_document));
     if (jexc <> 0) then
     begin
       Break;

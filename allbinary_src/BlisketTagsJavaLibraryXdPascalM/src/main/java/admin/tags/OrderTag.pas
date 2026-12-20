@@ -76,6 +76,7 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N72907: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -87,7 +88,7 @@ begin
     begin
       Break;
     end;
-    l_helperClass := jr_classNameOf(l_anyType);
+    l_helperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -102,7 +103,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N72907 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72907;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -146,6 +152,7 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N73459: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -157,7 +164,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -172,7 +179,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N73459 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73459;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -212,6 +224,8 @@ begin
 end;
 function OrderTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N74052: Integer;
+  jreturn_N74104: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -224,7 +238,7 @@ begin
       begin
         Break;
       end;
-      jm_put_2__hUS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this));
+      jm_put_2__hSS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this));
       if (jexc <> 0) then
       begin
         Break;
@@ -241,12 +255,22 @@ begin
       begin
         if (jm_setPaymentGateway_0(this) = 1) then
         begin
-          Result := TagSupport__sget_EVAL_BODY_INCLUDE();
+          jreturn_N74052 := TagSupport__sget_EVAL_BODY_INCLUDE();
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N74052;
           Exit;
         end;
       end;
     end;
-    Result := TagSupport__sget_SKIP_BODY();
+    jreturn_N74104 := TagSupport__sget_SKIP_BODY();
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74104;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

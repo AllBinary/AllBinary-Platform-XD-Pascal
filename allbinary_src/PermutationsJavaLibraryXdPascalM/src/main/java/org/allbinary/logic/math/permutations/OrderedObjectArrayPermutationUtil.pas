@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function OrderedObjectArrayPermutationUtil__m_getNext_1__pA(this: Integer; p_data: Integer): Integer;
+function OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA(this: Integer; p_data: Integer): Integer;
 var
   l_data: Integer;
   l_length: Integer;
@@ -117,7 +117,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_swap_3__hAII(this, l_data, (l_i - 1), (l_j - 1));
+  jm_swap_3__hAII__xAnyA_int_int(this, l_data, (l_i - 1), (l_j - 1));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -127,7 +127,7 @@ begin
   l_j := l_length;
   while (l_i < l_j) do
   begin
-    jm_swap_3__hAII(this, l_data, (l_i - 1), (l_j - 1));
+    jm_swap_3__hAII__xAnyA_int_int(this, l_data, (l_i - 1), (l_j - 1));
     if (jexc <> 0) then
     begin
       Break;
@@ -142,7 +142,7 @@ begin
   end;
   Result := 0;
 end;
-function OrderedObjectArrayPermutationUtil__m_swap_3__pAII(this: Integer; p_data: Integer; p_a: Integer; p_b: Integer): Integer;
+function OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int(this: Integer; p_data: Integer; p_a: Integer; p_b: Integer): Integer;
 var
   l_data: Integer;
   l_a: Integer;
@@ -178,7 +178,7 @@ var
   l_dataLength: Integer;
   l_temp: Integer;
   l_i: Integer;
-  jfirst_N68028: Boolean;
+  jfirst_N69692: Boolean;
 begin
   Result := 0;
   l_dataLength := p_dataLength;
@@ -186,14 +186,14 @@ begin
   if (l_dataLength > 1) then
   begin
     l_i := 1;
-    jfirst_N68028 := True;
+    jfirst_N69692 := True;
     while True do
     begin
-      if (not jfirst_N68028) then
+      if (not jfirst_N69692) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N68028 := False;
+      jfirst_N69692 := False;
       if (not (l_i <= l_dataLength)) then
       begin
         Break;
@@ -204,13 +204,13 @@ begin
   Result := l_temp;
   Exit;
 end;
-function OrderedObjectArrayPermutationUtil__m_generate_2__pAO(this: Integer; p_data: Integer; p_visitor: Integer): Integer;
+function OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor(this: Integer; p_data: Integer; p_visitor: Integer): Integer;
 var
   l_data: Integer;
   l_visitor: Integer;
   l_iterations: Integer;
   l_count: Integer;
-  jfirst_N68318: Boolean;
+  jfirst_N69982: Boolean;
 begin
   Result := 0;
   l_data := p_data;
@@ -234,19 +234,19 @@ begin
     Exit;
   end;
   l_count := 0;
-  jfirst_N68318 := True;
+  jfirst_N69982 := True;
   while True do
   begin
-    if (not jfirst_N68318) then
+    if (not jfirst_N69982) then
     begin
       l_count := (l_count + 1);
     end;
-    jfirst_N68318 := False;
+    jfirst_N69982 := False;
     if (not (l_count < (l_iterations - 1))) then
     begin
       Break;
     end;
-    jm_getNext_1__hA(this, l_data);
+    jm_getNext_1__hA__xAnyA(this, l_data);
     if (jexc <> 0) then
     begin
       Break;
@@ -276,7 +276,7 @@ var
   l_TOTAL: Integer;
   l_data: Integer;
   l_i: Integer;
-  jfirst_N68670: Boolean;
+  jfirst_N70334: Boolean;
   l_permutationVisitor: Integer;
   l_ORIGINAL_DATA_LABEL: Integer;
 begin
@@ -291,14 +291,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N68670 := True;
+  jfirst_N70334 := True;
   while True do
   begin
-    if (not jfirst_N68670) then
+    if (not jfirst_N70334) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N68670 := False;
+    jfirst_N70334 := False;
     if (not (l_i < l_TOTAL)) then
     begin
       Break;
@@ -333,13 +333,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_visit_1__hA(l_permutationVisitor, l_data);
+  jm_visit_1__hA__xAnyA(l_permutationVisitor, l_data);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_generate_2__hAO(OrderedObjectArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor);
+  jm_generate_2__hAO__xAnyA_ObjectPermutationVisitor(OrderedObjectArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -66,7 +66,7 @@ begin
   Result := ParentInventoryTagHelper__sget_instance();
   Exit;
 end;
-function ParentInventoryTagHelper__m_isValid_2__pOO(this: Integer; p_tagClass: Integer; p_parentTag: Integer): Integer;
+function ParentInventoryTagHelper__m_isValid_2__pOO__xAny_Tag(this: Integer; p_tagClass: Integer; p_parentTag: Integer): Integer;
 var
   l_tagClass: Integer;
   l_parentTag: Integer;
@@ -116,7 +116,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_parentTag));
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(l_parentTag)));
     if (jexc <> 0) then
     begin
       Result := 0;

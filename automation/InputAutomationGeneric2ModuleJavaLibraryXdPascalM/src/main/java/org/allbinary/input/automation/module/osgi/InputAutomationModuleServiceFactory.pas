@@ -58,7 +58,7 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationModuleServiceFactory__m_getService_2__pOO(this: Integer; p_bundle: Integer; p_registration: Integer): Integer;
+function InputAutomationModuleServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration(this: Integer; p_bundle: Integer; p_registration: Integer): Integer;
 var
   l_bundle: Integer;
   l_registration: Integer;
@@ -75,7 +75,7 @@ begin
   Result := InputAutomationModuleService__new_1(jm_getInputAutomationModuleInterfaceArray_0(this));
   Exit;
 end;
-function InputAutomationModuleServiceFactory__m_ungetService_3__pOOO(this: Integer; p_bundle: Integer; p_registration: Integer; p_service: Integer): Integer;
+function InputAutomationModuleServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any(this: Integer; p_bundle: Integer; p_registration: Integer; p_service: Integer): Integer;
 var
   l_bundle: Integer;
   l_registration: Integer;
@@ -93,7 +93,7 @@ begin
   Result := InputAutomationModuleServiceFactory__uget_inputAutomationModuleInterfaceArray(this);
   Exit;
 end;
-function InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA(this: Integer; p_inputAutomationModuleInterfaceArray: Integer): Integer;
+function InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA(this: Integer; p_inputAutomationModuleInterfaceArray: Integer): Integer;
 var
   l_inputAutomationModuleInterfaceArray: Integer;
 begin

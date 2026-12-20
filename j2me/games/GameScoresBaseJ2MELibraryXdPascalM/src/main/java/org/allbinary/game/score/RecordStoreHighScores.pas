@@ -180,7 +180,7 @@ var
   l_highScoreBytes: Integer;
   l_recordId: Integer;
   l_e: Integer;
-  jsave_N73973: Integer;
+  jsave_N75307: Integer;
 begin
   Result := 0;
   l_newHighScore := p_newHighScore;
@@ -260,7 +260,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N73973 := jexc;
+  jsave_N75307 := jexc;
   jexc := 0;
   while True do
   begin
@@ -297,7 +297,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N73973;
+    jexc := jsave_N75307;
   end;
   if (jexc <> 0) then
   begin
@@ -320,7 +320,7 @@ var
   l_nextScore: Integer;
   l_nextCurrentHighScore: Integer;
   l_e: Integer;
-  jsave_N75055: Integer;
+  jsave_N76389: Integer;
 begin
   Result := 0;
   l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
@@ -431,7 +431,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N75055 := jexc;
+  jsave_N76389 := jexc;
   jexc := 0;
   while True do
   begin
@@ -468,7 +468,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N75055;
+    jexc := jsave_N76389;
   end;
   if (jexc <> 0) then
   begin
@@ -492,10 +492,10 @@ var
   l_size: Integer;
   l_lastIndex: Integer;
   l_index: Integer;
-  jfirst_N77649: Boolean;
+  jfirst_N78983: Boolean;
   l_highScore: Integer;
   l_e: Integer;
-  jsave_N76618: Integer;
+  jsave_N77952: Integer;
 begin
   Result := 0;
   l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
@@ -572,14 +572,14 @@ begin
           end;
           l_lastIndex := l_size;
           l_index := 0;
-          jfirst_N77649 := True;
+          jfirst_N78983 := True;
           while True do
           begin
-            if (not jfirst_N77649) then
+            if (not jfirst_N78983) then
             begin
               l_index := (l_index + 1);
             end;
-            jfirst_N77649 := False;
+            jfirst_N78983 := False;
             if (not (l_index < l_size)) then
             begin
               Break;
@@ -677,7 +677,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N76618 := jexc;
+  jsave_N77952 := jexc;
   jexc := 0;
   while True do
   begin
@@ -714,7 +714,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N76618;
+    jexc := jsave_N77952;
   end;
   if (jexc <> 0) then
   begin
@@ -747,11 +747,14 @@ end;
 function RecordStoreHighScores__m_isBestScore_1__pO__xHighScore(this: Integer; p_newHighScore: Integer): Integer;
 var
   l_newHighScore: Integer;
+  jreturn_N80533: Integer;
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N78872: Boolean;
+  jfirst_N80206: Boolean;
   l_highScore: Integer;
+  jreturn_N80412: Integer;
+  jreturn_N80585: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -765,7 +768,12 @@ begin
       begin
         Break;
       end;
-      Result := 1;
+      jreturn_N80533 := 1;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N80533;
       Exit;
     end
     else
@@ -781,14 +789,14 @@ begin
         Break;
       end;
       l_index := 0;
-      jfirst_N78872 := True;
+      jfirst_N80206 := True;
       while True do
       begin
-        if (not jfirst_N78872) then
+        if (not jfirst_N80206) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N78872 := False;
+        jfirst_N80206 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
@@ -805,7 +813,12 @@ begin
           begin
             Break;
           end;
-          Result := 1;
+          jreturn_N80412 := 1;
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N80412;
           Exit;
         end;
       end;
@@ -819,7 +832,12 @@ begin
     begin
       Break;
     end;
-    Result := 0;
+    jreturn_N80585 := 0;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N80585;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -852,7 +870,7 @@ var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79623: Boolean;
+  jfirst_N80957: Boolean;
   l_highScore: Integer;
 begin
   Result := 0;
@@ -881,14 +899,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N79623 := True;
+  jfirst_N80957 := True;
   while True do
   begin
-    if (not jfirst_N79623) then
+    if (not jfirst_N80957) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79623 := False;
+    jfirst_N80957 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -227,7 +227,7 @@ var
   l_lineNodes: Integer;
   l_numberOfLines: Integer;
   l_index: Integer;
-  jfirst_N77546: Boolean;
+  jfirst_N80237: Boolean;
   l_lineNode: Integer;
   l_pointNodes: Integer;
   l_pointOneNode: Integer;
@@ -268,14 +268,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N77546 := True;
+  jfirst_N80237 := True;
   while True do
   begin
-    if (not jfirst_N77546) then
+    if (not jfirst_N80237) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77546 := False;
+    jfirst_N80237 := False;
     if (not (l_index < l_numberOfLines)) then
     begin
       Break;
@@ -290,7 +290,7 @@ begin
     begin
       Break;
     end;
-    l_pointOneNode := jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), jgetf_POINTONE(PointsDomUtil__s_getInstance_0()), l_pointNodes);
+    l_pointOneNode := jm_searchNodeList_2__hSO__xString_BasicArrayList(DomHelper__s_getInstance_0(), jgetf_POINTONE(PointsDomUtil__s_getInstance_0()), l_pointNodes);
     if (jexc <> 0) then
     begin
       Break;
@@ -302,7 +302,7 @@ begin
     end;
     if (l_index = (l_numberOfLines - 1)) then
     begin
-      l_pointTwoNode := jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), jgetf_POINTTWO(PointsDomUtil__s_getInstance_0()), l_pointNodes);
+      l_pointTwoNode := jm_searchNodeList_2__hSO__xString_BasicArrayList(DomHelper__s_getInstance_0(), jgetf_POINTTWO(PointsDomUtil__s_getInstance_0()), l_pointNodes);
       if (jexc <> 0) then
       begin
         Break;
@@ -408,7 +408,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addPoints_1__hU(LinesGraphicItem__uget_points(this), jm_getMatrix_0(l_basicGraphicsPipeline));
+  jm_addPoints_1__hU__xBasicArrayList(LinesGraphicItem__uget_points(this), jm_getMatrix_0(l_basicGraphicsPipeline));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -494,7 +494,7 @@ begin
   Result := LinesGraphicItem__sget_NAME();
   Exit;
 end;
-function LinesGraphicItem__m_addPoint_1__pO(this: Integer; p_pointNodes: Integer): Integer;
+function LinesGraphicItem__m_addPoint_1__pO__xNodeList(this: Integer; p_pointNodes: Integer): Integer;
 var
   l_pointNodes: Integer;
   l_list: Integer;
@@ -508,13 +508,13 @@ var
 begin
   Result := 0;
   l_pointNodes := p_pointNodes;
-  l_list := jm_getWithoutTextNodes_1__hO(DomHelper__s_getInstance_0(), l_pointNodes);
+  l_list := jm_getWithoutTextNodes_1__hO__xNodeList(DomHelper__s_getInstance_0(), l_pointNodes);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_xNode := jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), jgetf_X(PositionStrings__s_getInstance_0()), l_list);
+  l_xNode := jm_searchNodeList_2__hSO__xString_BasicArrayList(DomHelper__s_getInstance_0(), jgetf_X(PositionStrings__s_getInstance_0()), l_list);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -532,7 +532,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_yNode := jm_searchNodeList_2__hSO(DomHelper__s_getInstance_0(), jgetf_Y(PositionStrings__s_getInstance_0()), l_list);
+  l_yNode := jm_searchNodeList_2__hSO__xString_BasicArrayList(DomHelper__s_getInstance_0(), jgetf_Y(PositionStrings__s_getInstance_0()), l_list);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -556,7 +556,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addPoint_1__hO(this, l_point);
+  jm_addPoint_1__hO__xGPoint(this, l_point);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -564,13 +564,13 @@ begin
   end;
   Result := 0;
 end;
-function LinesGraphicItem__m_addPoint_1__pO(this: Integer; p_point: Integer): Integer;
+function LinesGraphicItem__m_addPoint_1__pO__xGPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
 begin
   Result := 0;
   l_point := p_point;
-  jm_add_1__hO(jm_getPoints_0(LinesGraphicItem__uget_points(this)), l_point);
+  jm_add_1__hO__xGPoint(jm_getPoints_0(LinesGraphicItem__uget_points(this)), l_point);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -582,13 +582,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point)));
+  jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), (jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this)) - 1)));
+  jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), (jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this)) - 1)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -626,13 +626,13 @@ begin
     end;
     if (l_index > 0) then
     begin
-      jm_remove_1__hO(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), l_index));
+      jm_remove_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), l_index));
       if (jexc <> 0) then
       begin
         Result := 0;
         Exit;
       end;
-      jm_removeAt_1(LinesGraphicItem__uget_pointTreeNodeVector(this), l_index);
+      jm_remove_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), l_index);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -661,12 +661,12 @@ begin
   LinesGraphicItem__uset_active(this, 1);
   Result := 0;
 end;
-function LinesGraphicItem__m_duplicatePoints_1__pO(this: Integer; p_list: Integer): Integer;
+function LinesGraphicItem__m_duplicatePoints_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N80879: Boolean;
+  jfirst_N83570: Boolean;
   l_point: Integer;
 begin
   Result := 0;
@@ -678,14 +678,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N80879 := True;
+  jfirst_N83570 := True;
   while True do
   begin
-    if (not jfirst_N80879) then
+    if (not jfirst_N83570) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80879 := False;
+    jfirst_N83570 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -697,17 +697,17 @@ begin
     end;
     if (l_point <> 0) then
     begin
-      jm_add_1__hU(jm_getPoints_0(LinesGraphicItem__uget_points(this)), jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getX_0(l_point), jm_getY_0(l_point)));
+      jm_add_1__hU__xGPoint(jm_getPoints_0(LinesGraphicItem__uget_points(this)), jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getX_0(l_point), jm_getY_0(l_point)));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_add_1__hO(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point)));
+      jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point)));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_add_1__hO(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), (jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this)) - 1)));
+      jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), (jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this)) - 1)));
       if (jexc <> 0) then
       begin
         Break;
@@ -732,7 +732,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_duplicatePoints_1__hU(l_linesGraphicItem, jm_getPoints_0(LinesGraphicItem__uget_points(this)));
+  jm_duplicatePoints_1__hU__xBasicArrayList(l_linesGraphicItem, jm_getPoints_0(LinesGraphicItem__uget_points(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -753,7 +753,7 @@ begin
   Result := Math__s_toDegrees_1(LinesGraphicItem__uget_theta(this));
   Exit;
 end;
-function LinesGraphicItem__m_setFulcrumPoint_1__pO(this: Integer; p_point: Integer): Integer;
+function LinesGraphicItem__m_setFulcrumPoint_1__pO__xGPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
 begin
@@ -762,7 +762,7 @@ begin
   LinesGraphicItem__uset_fulcrumPoint(this, l_point);
   Result := 0;
 end;
-function LinesGraphicItem__m_paint_5__pOOOII(this: Integer; p_g: Integer; p_canvasAngle: Integer; p_dimension: Integer; p_x: Integer; p_y: Integer): Integer;
+function LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int(this: Integer; p_g: Integer; p_canvasAngle: Integer; p_dimension: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_g: Integer;
   l_canvasAngle: Integer;
@@ -774,7 +774,7 @@ var
   l_size: Integer;
   l_firstPoint: Integer;
   l_index: Integer;
-  jfirst_N82275: Boolean;
+  jfirst_N84966: Boolean;
   l_secondPoint: Integer;
   l_e: Integer;
 begin
@@ -792,7 +792,7 @@ begin
     begin
       Break;
     end;
-    jm_setStroke_1__hO(l_graphics, BasicStroke__new_1(l_x));
+    jm_setStroke_1__hO__xBasicStroke(l_graphics, BasicStroke__new_1(l_x));
     if (jexc <> 0) then
     begin
       Break;
@@ -805,7 +805,7 @@ begin
         Break;
       end;
     end;
-    l_tempPointVector := jm_doTransforms_3__hUOU(PointsUtil__s_getInstance_0(), jm_getPoints_0(LinesGraphicItem__uget_points(this)), l_canvasAngle, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getWidth_0(l_dimension), jm_getHeight_0(l_dimension)));
+    l_tempPointVector := jm_doTransforms_3__hUOU__xBasicArrayList_Double_GPoint(PointsUtil__s_getInstance_0(), jm_getPoints_0(LinesGraphicItem__uget_points(this)), l_canvasAngle, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getWidth_0(l_dimension), jm_getHeight_0(l_dimension)));
     if (jexc <> 0) then
     begin
       Break;
@@ -833,14 +833,14 @@ begin
       end;
     end;
     l_index := 1;
-    jfirst_N82275 := True;
+    jfirst_N84966 := True;
     while True do
     begin
-      if (not jfirst_N82275) then
+      if (not jfirst_N84966) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N82275 := False;
+      jfirst_N84966 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -881,13 +881,13 @@ begin
   end;
   Result := 0;
 end;
-function LinesGraphicItem__m_toDom_1__pO(this: Integer; p_canvasDom: Integer): Integer;
+function LinesGraphicItem__m_toDom_1__pO__xCanvasDom(this: Integer; p_canvasDom: Integer): Integer;
 var
   l_canvasDom: Integer;
 begin
   Result := 0;
   l_canvasDom := p_canvasDom;
-  Result := jm_toDom_2__hOU(PointsDomUtil__s_getInstance_0(), l_canvasDom, jm_getPoints_0(LinesGraphicItem__uget_points(this)));
+  Result := jm_toDom_2__hOU__xCanvasDom_BasicArrayList(PointsDomUtil__s_getInstance_0(), l_canvasDom, jm_getPoints_0(LinesGraphicItem__uget_points(this)));
   Exit;
 end;
 function LinesGraphicItem__m_isValid_0(this: Integer): Integer;
@@ -902,7 +902,7 @@ begin
   Result := LinesGraphicItem__uget_points(this);
   Exit;
 end;
-function LinesGraphicItem__m_setPointsInterface_1__pO(this: Integer; p_points: Integer): Integer;
+function LinesGraphicItem__m_setPointsInterface_1__pO__xPoints(this: Integer; p_points: Integer): Integer;
 var
   l_points: Integer;
 begin
@@ -917,7 +917,7 @@ begin
   Result := LinesGraphicItem__uget_color(this);
   Exit;
 end;
-function LinesGraphicItem__m_setColor_1__pO(this: Integer; p_color: Integer): Integer;
+function LinesGraphicItem__m_setColor_1__pO__xColor(this: Integer; p_color: Integer): Integer;
 var
   l_color: Integer;
 begin
@@ -926,7 +926,7 @@ begin
   LinesGraphicItem__uset_color(this, l_color);
   Result := 0;
 end;
-function LinesGraphicItem__m_mouseClicked_3__pOII(this: Integer; p_mouseEvent: Integer; p_x: Integer; p_y: Integer): Integer;
+function LinesGraphicItem__m_mouseClicked_3__pOII__xMouseEvent_int_int(this: Integer; p_mouseEvent: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_mouseEvent: Integer;
   l_x: Integer;
@@ -958,7 +958,7 @@ begin
       begin
         Break;
       end;
-      jm_addPoint_1__hO(this, l_point);
+      jm_addPoint_1__hO__xGPoint(this, l_point);
       if (jexc <> 0) then
       begin
         Break;
@@ -998,7 +998,7 @@ begin
   end;
   Result := 0;
 end;
-function LinesGraphicItem__m_mouseEntered_1__pO(this: Integer; p_mouseEvent: Integer): Integer;
+function LinesGraphicItem__m_mouseEntered_1__pO__xMouseEvent(this: Integer; p_mouseEvent: Integer): Integer;
 var
   l_mouseEvent: Integer;
 begin
@@ -1006,7 +1006,7 @@ begin
   l_mouseEvent := p_mouseEvent;
   Result := 0;
 end;
-function LinesGraphicItem__m_mouseExited_1__pO(this: Integer; p_mouseEvent: Integer): Integer;
+function LinesGraphicItem__m_mouseExited_1__pO__xMouseEvent(this: Integer; p_mouseEvent: Integer): Integer;
 var
   l_mouseEvent: Integer;
 begin
@@ -1014,19 +1014,7 @@ begin
   l_mouseEvent := p_mouseEvent;
   Result := 0;
 end;
-function LinesGraphicItem__m_mousePressed_3__pOII(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
-var
-  l_mouseEvent: Integer;
-  l_xPixelsPerCell: Integer;
-  l_yPixelsPerCell: Integer;
-begin
-  Result := 0;
-  l_mouseEvent := p_mouseEvent;
-  l_xPixelsPerCell := p_xPixelsPerCell;
-  l_yPixelsPerCell := p_yPixelsPerCell;
-  Result := 0;
-end;
-function LinesGraphicItem__m_mouseReleased_3__pOII(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
+function LinesGraphicItem__m_mousePressed_3__pOII__xMouseEvent_int_int(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
 var
   l_mouseEvent: Integer;
   l_xPixelsPerCell: Integer;
@@ -1038,7 +1026,7 @@ begin
   l_yPixelsPerCell := p_yPixelsPerCell;
   Result := 0;
 end;
-function LinesGraphicItem__m_mouseDragged_3__pOII(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
+function LinesGraphicItem__m_mouseReleased_3__pOII__xMouseEvent_int_int(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
 var
   l_mouseEvent: Integer;
   l_xPixelsPerCell: Integer;
@@ -1050,7 +1038,19 @@ begin
   l_yPixelsPerCell := p_yPixelsPerCell;
   Result := 0;
 end;
-function LinesGraphicItem__m_mouseMoved_3__pOII(this: Integer; p_mouseEvent: Integer; p_x: Integer; p_y: Integer): Integer;
+function LinesGraphicItem__m_mouseDragged_3__pOII__xMouseEvent_int_int(this: Integer; p_mouseEvent: Integer; p_xPixelsPerCell: Integer; p_yPixelsPerCell: Integer): Integer;
+var
+  l_mouseEvent: Integer;
+  l_xPixelsPerCell: Integer;
+  l_yPixelsPerCell: Integer;
+begin
+  Result := 0;
+  l_mouseEvent := p_mouseEvent;
+  l_xPixelsPerCell := p_xPixelsPerCell;
+  l_yPixelsPerCell := p_yPixelsPerCell;
+  Result := 0;
+end;
+function LinesGraphicItem__m_mouseMoved_3__pOII__xMouseEvent_int_int(this: Integer; p_mouseEvent: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_mouseEvent: Integer;
   l_x: Integer;
@@ -1096,7 +1096,7 @@ begin
   end;
   Result := 0;
 end;
-function LinesGraphicItem__m_keyPressed_1__pO(this: Integer; p_keyEvent: Integer): Integer;
+function LinesGraphicItem__m_keyPressed_1__pO__xAwtKeyEvent(this: Integer; p_keyEvent: Integer): Integer;
 var
   l_keyEvent: Integer;
   l_keyCode: Integer;
@@ -1176,7 +1176,7 @@ begin
   end;
   Result := 0;
 end;
-function LinesGraphicItem__m_keyReleased_1__pO(this: Integer; p_keyEvent: Integer): Integer;
+function LinesGraphicItem__m_keyReleased_1__pO__xAwtKeyEvent(this: Integer; p_keyEvent: Integer): Integer;
 var
   l_keyEvent: Integer;
 begin
@@ -1184,7 +1184,7 @@ begin
   l_keyEvent := p_keyEvent;
   Result := 0;
 end;
-function LinesGraphicItem__m_keyTyped_1__pO(this: Integer; p_keyEvent: Integer): Integer;
+function LinesGraphicItem__m_keyTyped_1__pO__xAwtKeyEvent(this: Integer; p_keyEvent: Integer): Integer;
 var
   l_keyEvent: Integer;
 begin

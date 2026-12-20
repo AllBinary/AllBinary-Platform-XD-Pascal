@@ -35,13 +35,13 @@ begin
     Exit;
   end;
   PaymentTag__initFields(this);
-  jm_setTagHelperFactory_1__hO(this, PaymentHelperFactory__new_0());
+  jm_setTagHelperFactory_1__hO__xPaymentHelperFactory(this, PaymentHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTagRequestHelperFactory_1__hO(this, PaymentHelperFactory__new_0());
+  jm_setTagRequestHelperFactory_1__hO__xPaymentHelperFactory(this, PaymentHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -79,6 +79,7 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N72673: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -90,7 +91,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -105,7 +106,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N72673 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72673;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -146,6 +152,9 @@ end;
 function PaymentTag__m_doStartTag_0(this: Integer): Integer;
 var
   l_output: Integer;
+  jreturn_N73352: Integer;
+  jreturn_N73179: Integer;
+  jreturn_N73376: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -180,17 +189,32 @@ begin
               Break;
             end;
           end;
-          Result := PaymentTag__uget_EVAL_BODY_INCLUDE(this);
+          jreturn_N73352 := PaymentTag__uget_EVAL_BODY_INCLUDE(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N73352;
           Exit;
         end
         else
         begin
-          Result := TableTag__m_doStartTag_0(this);
+          jreturn_N73179 := TableTag__m_doStartTag_0(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N73179;
           Exit;
         end;
       end;
     end;
-    Result := PaymentTag__uget_SKIP_BODY(this);
+    jreturn_N73376 := PaymentTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73376;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

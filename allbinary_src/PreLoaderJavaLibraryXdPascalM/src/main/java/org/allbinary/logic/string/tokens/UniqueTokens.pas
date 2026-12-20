@@ -196,7 +196,7 @@ begin
   end;
   Result := this;
 end;
-function UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(this: Integer; p_stringVector: Integer): Integer;
+function UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList(this: Integer; p_stringVector: Integer): Integer;
 var
   l_stringVector: Integer;
   l_hashSet: Integer;
@@ -206,13 +206,14 @@ var
   l_tokenizer: Integer;
   l_keywordVector: Integer;
   l_forIndex: Integer;
-  jfirst_N68815: Boolean;
+  jfirst_N70634: Boolean;
   l_cleanString: Integer;
   l_spaceTokenizer: Integer;
   l_subKeywordVector: Integer;
   l_spaceIndex: Integer;
-  jfirst_N69234: Boolean;
+  jfirst_N71053: Boolean;
   l_subCleanString: Integer;
+  jreturn_N71422: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -242,20 +243,20 @@ begin
       begin
         Break;
       end;
-      l_keywordVector := jm_getTokensFromString_2__hSO(l_tokenizer, l_keywords, BasicArrayListD__new_0());
+      l_keywordVector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_keywords, BasicArrayListD__new_0());
       if (jexc <> 0) then
       begin
         Break;
       end;
       l_forIndex := 0;
-      jfirst_N68815 := True;
+      jfirst_N70634 := True;
       while True do
       begin
-        if (not jfirst_N68815) then
+        if (not jfirst_N70634) then
         begin
           l_forIndex := (l_forIndex + 1);
         end;
-        jfirst_N68815 := False;
+        jfirst_N70634 := False;
         if (not (l_forIndex < jm_size_0(l_keywordVector))) then
         begin
           Break;
@@ -290,20 +291,20 @@ begin
           begin
             Break;
           end;
-          l_subKeywordVector := jm_getTokensFromString_2__hSO(l_spaceTokenizer, l_cleanString, BasicArrayListD__new_0());
+          l_subKeywordVector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_spaceTokenizer, l_cleanString, BasicArrayListD__new_0());
           if (jexc <> 0) then
           begin
             Break;
           end;
           l_spaceIndex := 0;
-          jfirst_N69234 := True;
+          jfirst_N71053 := True;
           while True do
           begin
-            if (not jfirst_N69234) then
+            if (not jfirst_N71053) then
             begin
               l_spaceIndex := (l_spaceIndex + 1);
             end;
-            jfirst_N69234 := False;
+            jfirst_N71053 := False;
             if (not (l_spaceIndex < jm_size_0(l_subKeywordVector))) then
             begin
               Break;
@@ -338,7 +339,12 @@ begin
     begin
       Break;
     end;
-    Result := l_hashSet;
+    jreturn_N71422 := l_hashSet;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71422;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -362,6 +368,7 @@ end;
 function UniqueTokens__m_numberOnly_1__pS(this: Integer; p_subCleaningString: Integer): Integer;
 var
   l_subCleaningString: Integer;
+  jreturn_N71580: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -373,7 +380,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N71580 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71580;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_NumberFormatException))) then
@@ -394,24 +406,24 @@ function UniqueTokens__m_isSpecialCharacter_1__pS(this: Integer; p_subCleaningSt
 var
   l_subCleaningString: Integer;
   l_index: Integer;
-  jfirst_N69864: Boolean;
+  jfirst_N71683: Boolean;
 begin
   Result := 0;
   l_subCleaningString := p_subCleaningString;
   l_index := 0;
-  jfirst_N69864 := True;
+  jfirst_N71683 := True;
   while True do
   begin
-    if (not jfirst_N69864) then
+    if (not jfirst_N71683) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69864 := False;
+    jfirst_N71683 := False;
     if (not (l_index < jm_size_0(UniqueTokens__uget_specialCharacters(this)))) then
     begin
       Break;
     end;
-    if (jm_compareTo_1__hO(l_subCleaningString, jm_get_1__hI(UniqueTokens__uget_specialCharacters(this), l_index)) = 0) then
+    if (jm_compareTo_1__hO__xString(l_subCleaningString, jm_get_1__hI(UniqueTokens__uget_specialCharacters(this), l_index)) = 0) then
     begin
       Result := 1;
       Exit;

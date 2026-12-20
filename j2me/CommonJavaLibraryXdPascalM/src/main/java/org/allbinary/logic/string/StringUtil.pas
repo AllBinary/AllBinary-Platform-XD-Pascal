@@ -132,7 +132,7 @@ var
   l_count: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67266: Boolean;
+  jfirst_N66891: Boolean;
 begin
   Result := 0;
   l_string := p_string;
@@ -145,14 +145,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67266 := True;
+  jfirst_N66891 := True;
   while True do
   begin
-    if (not jfirst_N67266) then
+    if (not jfirst_N66891) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67266 := False;
+    jfirst_N66891 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

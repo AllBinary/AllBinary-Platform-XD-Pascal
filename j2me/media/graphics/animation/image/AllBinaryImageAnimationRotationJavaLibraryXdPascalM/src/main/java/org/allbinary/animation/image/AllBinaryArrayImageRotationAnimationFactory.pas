@@ -129,7 +129,7 @@ end;
 function AllBinaryArrayImageRotationAnimationFactory__m_init_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_setImageArray_1__hU(this, jm_generate_3__hUII(ImageToRotationImageArrayUtil__s_getInstance_0(), jm_getImage_0(this), jm_getAngleIncrement_0(this), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())));
+  jm_setImageArray_1__hU__xImageA(this, jm_generate_3__hUII(ImageToRotationImageArrayUtil__s_getInstance_0(), jm_getImage_0(this), jm_getAngleIncrement_0(this), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -158,7 +158,7 @@ var
   l_size: Integer;
   l_image: Integer;
   l_index: Integer;
-  jfirst_N74391: Boolean;
+  jfirst_N74426: Boolean;
 begin
   Result := 0;
   l_instanceId := p_instanceId;
@@ -176,14 +176,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N74391 := True;
+  jfirst_N74426 := True;
   while True do
   begin
-    if (not jfirst_N74391) then
+    if (not jfirst_N74426) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74391 := False;
+    jfirst_N74426 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -217,7 +217,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA(this: Integer; p_imageArray: Integer): Integer;
+function AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA(this: Integer; p_imageArray: Integer): Integer;
 var
   l_imageArray: Integer;
 begin

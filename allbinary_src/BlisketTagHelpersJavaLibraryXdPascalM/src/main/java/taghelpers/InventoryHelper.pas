@@ -140,6 +140,7 @@ function InventoryHelper__m_viewSummary_0(this: Integer): Integer;
 var
   l_inventoryViewSearchInterface: Integer;
   l_result: Integer;
+  jreturn_N74033: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -164,7 +165,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N74033 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74033;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -195,8 +201,10 @@ function InventoryHelper__m_search_0(this: Integer): Integer;
 var
   l_stringUtil: Integer;
   l_keywords: Integer;
+  jreturn_N74538: Integer;
   l_inventoryViewSearchInterface: Integer;
   l_result: Integer;
+  jreturn_N74752: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -215,7 +223,12 @@ begin
     end;
     if ((l_keywords = 0) or (jm_compareTo_1__hS(l_keywords, jgetf_EMPTY_STRING(l_stringUtil)) = 0)) then
     begin
-      Result := jr_str(jls_cde5cbb7db5687f6);
+      jreturn_N74538 := jr_str(jls_cde5cbb7db5687f6);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N74538;
       Exit;
     end;
     l_inventoryViewSearchInterface := InventoryViewFactory__s_getInstance_1__hO(InventoryHelper__uget_searchRequest(this));
@@ -236,7 +249,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N74752 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74752;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

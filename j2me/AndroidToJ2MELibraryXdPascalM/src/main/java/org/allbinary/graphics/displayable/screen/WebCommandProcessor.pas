@@ -91,7 +91,7 @@ begin
   Result := WebCommandProcessor__sget_instance();
   Exit;
 end;
-function WebCommandProcessor__m_process_3__pOOO(this: Integer; p_midletCommandListener: Integer; p_command: Integer; p_canvas: Integer): Integer;
+function WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(this: Integer; p_midletCommandListener: Integer; p_command: Integer; p_canvas: Integer): Integer;
 var
   l_midletCommandListener: Integer;
   l_command: Integer;
@@ -117,7 +117,7 @@ begin
     begin
       Break;
     end;
-    jm_putExtra_2__hSO(l_intent, jgetf_URL(WebCommandProcessor__uget_aboutCommandProcessor(this)), jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0));
+    jm_putExtra_2__hSO__xString_String(l_intent, jgetf_URL(WebCommandProcessor__uget_aboutCommandProcessor(this)), jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0));
     if (jexc <> 0) then
     begin
       Break;
@@ -127,7 +127,7 @@ begin
     begin
       Break;
     end;
-    jm_startActivity_1__hO(l_context, l_intent);
+    jm_startActivity_1__hO__xIntent(l_context, l_intent);
     if (jexc <> 0) then
     begin
       Break;

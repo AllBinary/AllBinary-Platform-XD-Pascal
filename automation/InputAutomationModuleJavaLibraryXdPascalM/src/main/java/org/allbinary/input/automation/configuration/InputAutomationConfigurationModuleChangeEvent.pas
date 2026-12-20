@@ -32,7 +32,7 @@ begin
     Exit;
   end;
   InputAutomationConfigurationModuleChangeEvent__initFields(this);
-  jm_setInputAutomationModuleConfiguration_1__hO(this, l_inputAutomationModuleConfiguration);
+  jm_setInputAutomationModuleConfiguration_1__hO__xInputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -61,7 +61,7 @@ begin
   Result := InputAutomationConfigurationModuleChangeEvent__uget_inputAutomationModuleConfiguration(this);
   Exit;
 end;
-function InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO(this: Integer; p_inputAutomationModuleConfiguration: Integer): Integer;
+function InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO__xInputAutomationModuleConfiguration(this: Integer; p_inputAutomationModuleConfiguration: Integer): Integer;
 var
   l_inputAutomationModuleConfiguration: Integer;
 begin

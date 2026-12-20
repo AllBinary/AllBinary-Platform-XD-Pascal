@@ -85,7 +85,7 @@ begin
   Result := CommandUriAction__sget_instance();
   Exit;
 end;
-function CommandUriAction__m_add_2__pOS(this: Integer; p_command: Integer; p_url: Integer): Integer;
+function CommandUriAction__m_add_2__pOS__xCommand_String(this: Integer; p_command: Integer; p_url: Integer): Integer;
 var
   l_command: Integer;
   l_url: Integer;
@@ -93,7 +93,7 @@ begin
   Result := 0;
   l_command := p_command;
   l_url := p_url;
-  jm_put_2__hOS(CommandUriAction__uget_hashtable(this), l_command, l_url);
+  jm_put_2__hOS__xCommand_String(CommandUriAction__uget_hashtable(this), l_command, l_url);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -101,7 +101,7 @@ begin
   end;
   Result := 0;
 end;
-function CommandUriAction__m_process_1__pO(this: Integer; p_command: Integer): Integer;
+function CommandUriAction__m_process_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
   l_command: Integer;
   l_e: Integer;
@@ -130,14 +130,14 @@ begin
   end;
   Result := 0;
 end;
-function CommandUriAction__m_getIntent_1__pO(this: Integer; p_command: Integer): Integer;
+function CommandUriAction__m_getIntent_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
   l_command: Integer;
   l_url: Integer;
 begin
   Result := 0;
   l_command := p_command;
-  l_url := jm_get_1__hO(CommandUriAction__uget_hashtable(this), l_command);
+  l_url := jm_get_1__hO__xCommand(CommandUriAction__uget_hashtable(this), l_command);
   if (jexc <> 0) then
   begin
     Result := 0;

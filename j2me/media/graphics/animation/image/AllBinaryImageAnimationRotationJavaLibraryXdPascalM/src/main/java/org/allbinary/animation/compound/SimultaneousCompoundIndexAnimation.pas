@@ -159,7 +159,7 @@ begin
   end;
   Result := 0;
 end;
-function SimultaneousCompoundIndexAnimation__m_setSequence_1__pA(this: Integer; p_sequence: Integer): Integer;
+function SimultaneousCompoundIndexAnimation__m_setSequence_1__pA__xintA(this: Integer; p_sequence: Integer): Integer;
 var
   l_sequence: Integer;
 begin
@@ -173,7 +173,7 @@ begin
   Result := PrimitiveIntUtil__s_getArrayInstance_0();
   Exit;
 end;
-function SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -208,7 +208,7 @@ begin
   end;
   Result := 0;
 end;
-function SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -245,7 +245,7 @@ begin
   end;
   Result := 0;
 end;
-function SimultaneousCompoundIndexAnimation__m_set_1__pO(this: Integer; p_gl: Integer): Integer;
+function SimultaneousCompoundIndexAnimation__m_set_1__pO__xGL(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
   l_index: Integer;
@@ -282,7 +282,7 @@ begin
   Result := SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this);
   Exit;
 end;
-function SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA(this: Integer; p_animationInterfaceArray: Integer): Integer;
+function SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA__xIndexedAnimationA(this: Integer; p_animationInterfaceArray: Integer): Integer;
 var
   l_animationInterfaceArray: Integer;
 begin

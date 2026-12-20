@@ -120,8 +120,9 @@ var
   l_outputStream2: Integer;
   l_byteArray: Integer;
   l_outputStream: Integer;
+  jreturn_N69401: Integer;
   l_e: Integer;
-  jsave_N68212: Integer;
+  jsave_N69318: Integer;
 begin
   Result := 0;
   l_inputStream := p_inputStream;
@@ -135,7 +136,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toByteArray_0(l_outputStream);
+    jreturn_N69401 := jm_toByteArray_0(l_outputStream);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69401;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -149,7 +155,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N68212 := jexc;
+  jsave_N69318 := jexc;
   jexc := 0;
   jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream);
   if (jexc <> 0) then
@@ -159,7 +165,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N68212;
+    jexc := jsave_N69318;
   end;
   if (jexc <> 0) then
   begin
@@ -171,6 +177,7 @@ end;
 function StreamUtil__m_close_1__pO__xCloseable(this: Integer; p_closeable: Integer): Integer;
 var
   l_closeable: Integer;
+  jreturn_N69648: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -186,7 +193,12 @@ begin
         Break;
       end;
     end;
-    Result := 1;
+    jreturn_N69648 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69648;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

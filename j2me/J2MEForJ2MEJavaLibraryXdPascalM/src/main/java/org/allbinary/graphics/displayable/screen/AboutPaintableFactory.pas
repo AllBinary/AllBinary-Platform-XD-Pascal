@@ -84,7 +84,7 @@ begin
   jr_aput(jt_1, 0, jr_str(jls_3cc1e2f1eb715649));
   jr_aput(jt_1, 1, jr_str(jls_f46b5a29667d9239));
   l_DEVELOPERS := jt_1;
-  AboutPaintableFactory__uset_paintableArray(this, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(l_INFO, l_DEVELOPERS)));
+  AboutPaintableFactory__uset_paintableArray(this, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA__xStringA_StringA(l_INFO, l_DEVELOPERS)));
   if (jexc <> 0) then
   begin
     Result := 0;

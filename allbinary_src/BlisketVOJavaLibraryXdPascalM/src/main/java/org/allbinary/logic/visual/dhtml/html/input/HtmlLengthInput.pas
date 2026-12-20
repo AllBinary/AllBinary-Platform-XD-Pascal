@@ -69,7 +69,7 @@ begin
   end;
   Result := this;
 end;
-function HtmlLengthInput__m_setMaxLength_1__pO(this: Integer; p_length: Integer): Integer;
+function HtmlLengthInput__m_setMaxLength_1__pO__xInteger(this: Integer; p_length: Integer): Integer;
 var
   l_length: Integer;
 begin
@@ -81,7 +81,7 @@ begin
     Result := 0;
     Exit;
   end;
-  HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), jr_alen(this));
+  HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), HtmlLengthInput__uget_length(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -89,7 +89,7 @@ begin
   end;
   Result := 0;
 end;
-function HtmlLengthInput__m_setSize_1__pO(this: Integer; p_size: Integer): Integer;
+function HtmlLengthInput__m_setSize_1__pO__xInteger(this: Integer; p_size: Integer): Integer;
 var
   l_size: Integer;
 begin

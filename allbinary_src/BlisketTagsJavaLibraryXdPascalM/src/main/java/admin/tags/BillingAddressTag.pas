@@ -35,13 +35,13 @@ begin
     Exit;
   end;
   BillingAddressTag__initFields(this);
-  jm_setTagHelperFactory_1__hO(this, BillingAddressHelperFactory__new_0());
+  jm_setTagHelperFactory_1__hO__xBillingAddressHelperFactory(this, BillingAddressHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTagRequestHelperFactory_1__hO(this, BillingAddressHelperFactory__new_0());
+  jm_setTagRequestHelperFactory_1__hO__xBillingAddressHelperFactory(this, BillingAddressHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -79,6 +79,7 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N70760: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -90,7 +91,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -105,7 +106,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N70760 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70760;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -149,6 +155,7 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N71297: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -160,7 +167,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -175,7 +182,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N71297 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71297;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -215,6 +227,9 @@ begin
 end;
 function BillingAddressTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N71808: Integer;
+  jreturn_N71748: Integer;
+  jreturn_N71836: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -231,7 +246,12 @@ begin
           begin
             Break;
           end;
-          Result := BillingAddressTag__uget_EVAL_BODY_INCLUDE(this);
+          jreturn_N71808 := BillingAddressTag__uget_EVAL_BODY_INCLUDE(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N71808;
           Exit;
         end
         else if (jm_compareTo_1__hS(jm_getCommand_0(this), BillingAddressData__sget_SETTOSHIPPINGADDRESS()) = 0) then
@@ -244,12 +264,22 @@ begin
         end
         else
         begin
-          Result := TableTag__m_doStartTag_0(this);
+          jreturn_N71748 := TableTag__m_doStartTag_0(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N71748;
           Exit;
         end;
       end;
     end;
-    Result := BillingAddressTag__uget_SKIP_BODY(this);
+    jreturn_N71836 := BillingAddressTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71836;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

@@ -85,7 +85,7 @@ begin
   Result := WebCommandProcessor__sget_instance();
   Exit;
 end;
-function WebCommandProcessor__m_process_3__pOOO(this: Integer; p_midletCommandListener: Integer; p_command: Integer; p_canvas: Integer): Integer;
+function WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(this: Integer; p_midletCommandListener: Integer; p_command: Integer; p_canvas: Integer): Integer;
 var
   l_midletCommandListener: Integer;
   l_command: Integer;
@@ -99,7 +99,7 @@ begin
   l_canvas := p_canvas;
   while True do
   begin
-    PlayN__s_openURL_1__hO(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0));
+    PlayN__s_openURL_1__hO__xString(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0));
     if (jexc <> 0) then
     begin
       Break;

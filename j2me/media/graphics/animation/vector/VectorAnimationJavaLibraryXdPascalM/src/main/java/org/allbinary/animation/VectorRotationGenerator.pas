@@ -108,8 +108,9 @@ var
   l_pointFactory: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68158: Boolean;
+  jfirst_N69311: Boolean;
   l_newPoints: Integer;
+  jreturn_N69742: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -139,14 +140,14 @@ begin
     end;
     l_size := jr_alen(l_points);
     l_index := 0;
-    jfirst_N68158 := True;
+    jfirst_N69311 := True;
     while True do
     begin
-      if (not jfirst_N68158) then
+      if (not jfirst_N69311) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N68158 := False;
+      jfirst_N69311 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -180,7 +181,12 @@ begin
     begin
       Break;
     end;
-    Result := l_newPoints;
+    jreturn_N69742 := l_newPoints;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69742;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

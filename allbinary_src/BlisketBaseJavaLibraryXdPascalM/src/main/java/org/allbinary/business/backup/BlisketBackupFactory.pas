@@ -105,13 +105,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_path);
+  l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Result := jm_search_2__hOZ(BlisketBackupFactory__uget_directory(this), l_file, 1);
+  Result := jm_search_2__hOZ__xAbFile_boolean(BlisketBackupFactory__uget_directory(this), l_file, 1);
   Exit;
 end;
 function BlisketBackupFactory__m_backup_0(this: Integer): Integer;
@@ -160,7 +160,7 @@ begin
     begin
       Break;
     end;
-    jm_backup_2__hOS(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(jls_5478e7dc73b0cdaf)));
+    jm_backup_2__hOS__xBasicArrayList_String(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(jls_5478e7dc73b0cdaf)));
     if (jexc <> 0) then
     begin
       Break;
@@ -197,7 +197,7 @@ var
   l_nextStore: Integer;
   l_viewsPath: Integer;
   l_index: Integer;
-  jfirst_N75444: Boolean;
+  jfirst_N75481: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -256,14 +256,14 @@ begin
     l_nextStore := 0;
     l_viewsPath := 0;
     l_index := 0;
-    jfirst_N75444 := True;
+    jfirst_N75481 := True;
     while True do
     begin
-      if (not jfirst_N75444) then
+      if (not jfirst_N75481) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N75444 := False;
+      jfirst_N75481 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -338,7 +338,7 @@ begin
     begin
       Break;
     end;
-    jm_backup_2__hOS(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(jls_f09dd19c4d47937d)));
+    jm_backup_2__hOS__xBasicArrayList_String(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(jls_f09dd19c4d47937d)));
     if (jexc <> 0) then
     begin
       Break;
@@ -376,7 +376,7 @@ var
   l_storeFrontInterface: Integer;
   l_resourcesPath: Integer;
   l_index: Integer;
-  jfirst_N76794: Boolean;
+  jfirst_N76831: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -436,14 +436,14 @@ begin
     l_storeFrontInterface := 0;
     l_resourcesPath := 0;
     l_index := 0;
-    jfirst_N76794 := True;
+    jfirst_N76831 := True;
     while True do
     begin
-      if (not jfirst_N76794) then
+      if (not jfirst_N76831) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N76794 := False;
+      jfirst_N76831 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -523,7 +523,7 @@ begin
     begin
       Break;
     end;
-    jm_backup_2__hOS(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(jls_3961e3caae0b8aac)));
+    jm_backup_2__hOS__xBasicArrayList_String(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(jls_3961e3caae0b8aac)));
     if (jexc <> 0) then
     begin
       Break;
@@ -559,7 +559,7 @@ var
   l_size: Integer;
   l_nextStore: Integer;
   l_index: Integer;
-  jfirst_N78134: Boolean;
+  jfirst_N78171: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -617,14 +617,14 @@ begin
     end;
     l_nextStore := 0;
     l_index := 0;
-    jfirst_N78134 := True;
+    jfirst_N78171 := True;
     while True do
     begin
-      if (not jfirst_N78134) then
+      if (not jfirst_N78171) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N78134 := False;
+      jfirst_N78171 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -664,7 +664,7 @@ begin
     begin
       Break;
     end;
-    jm_backup_2__hOS(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(jls_8391a288a5a0eae0)));
+    jm_backup_2__hOS__xBasicArrayList_String(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(jls_8391a288a5a0eae0)));
     if (jexc <> 0) then
     begin
       Break;
@@ -689,7 +689,7 @@ begin
   end;
   Result := 0;
 end;
-function BlisketBackupFactory__m_backup_2__pOS(this: Integer; p_fileBasicArrayList: Integer; p_zipFile: Integer): Integer;
+function BlisketBackupFactory__m_backup_2__pOS__xBasicArrayList_String(this: Integer; p_fileBasicArrayList: Integer; p_zipFile: Integer): Integer;
 var
   l_fileBasicArrayList: Integer;
   l_zipFile: Integer;
@@ -736,7 +736,7 @@ begin
     begin
       Break;
     end;
-    jm_create_2__hSO(ZipFileUtil__s_getInstance_0(), l_zipFile, l_fileBasicArrayList);
+    jm_create_2__hSO__xString_BasicArrayList(ZipFileUtil__s_getInstance_0(), l_zipFile, l_fileBasicArrayList);
     if (jexc <> 0) then
     begin
       Break;

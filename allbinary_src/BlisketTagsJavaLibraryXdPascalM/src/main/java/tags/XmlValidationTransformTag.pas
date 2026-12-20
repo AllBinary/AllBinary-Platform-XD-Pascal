@@ -57,12 +57,13 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N70350: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_helperClass := jr_classNameOf(jm_getHelper_0(this));
+    l_helperClass := Object__m_getClass_0(jm_getHelper_0(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -77,7 +78,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_result);
+    jreturn_N70350 := jm_booleanValue_0(l_result);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70350;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -109,6 +115,8 @@ begin
 end;
 function XmlValidationTransformTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N70684: Integer;
+  jreturn_N70647: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -126,7 +134,12 @@ begin
       begin
         Break;
       end;
-      Result := XmlValidationTransformTag__uget_EVAL_BODY_INCLUDE(this);
+      jreturn_N70684 := XmlValidationTransformTag__uget_EVAL_BODY_INCLUDE(this);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N70684;
       Exit;
     end
     else
@@ -136,7 +149,12 @@ begin
       begin
         Break;
       end;
-      Result := XmlValidationTransformTag__uget_SKIP_BODY(this);
+      jreturn_N70647 := XmlValidationTransformTag__uget_SKIP_BODY(this);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N70647;
       Exit;
     end;
     Break;

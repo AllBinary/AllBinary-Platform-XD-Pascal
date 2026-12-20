@@ -74,8 +74,8 @@ var
   l_list: Integer;
   l_touchButton: Integer;
   l_index: Integer;
-  jfirst_N68530: Boolean;
-  jfirst_N68689: Boolean;
+  jfirst_N68990: Boolean;
+  jfirst_N69149: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -93,10 +93,10 @@ begin
   end;
   l_touchButton := 0;
   l_index := jm_size_0(l_list);
-  jfirst_N68530 := True;
+  jfirst_N68990 := True;
   while True do
   begin
-    jfirst_N68530 := False;
+    jfirst_N68990 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -119,10 +119,10 @@ begin
     Exit;
   end;
   l_index := jm_size_0(l_list);
-  jfirst_N68689 := True;
+  jfirst_N69149 := True;
   while True do
   begin
-    jfirst_N68689 := False;
+    jfirst_N69149 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

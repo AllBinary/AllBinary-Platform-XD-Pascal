@@ -173,7 +173,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_nextSong_3__hOII(this, l_randomSongSound, 0, 0);
+    jm_nextSong_3__hOII__xSound_int_int(this, l_randomSongSound, 0, 0);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -188,7 +188,7 @@ begin
   end;
   Result := 0;
 end;
-function MusicManager__m_nextSong_3__pOII(this: Integer; p_nextSongSound: Integer; p_leftVolume: Integer; p_rightVolume: Integer): Integer;
+function MusicManager__m_nextSong_3__pOII__xSound_int_int(this: Integer; p_nextSongSound: Integer; p_leftVolume: Integer; p_rightVolume: Integer): Integer;
 var
   l_nextSongSound: Integer;
   l_leftVolume: Integer;
@@ -281,7 +281,7 @@ begin
         begin
           Break;
         end;
-        jm_addPlayerListener_1__hO(jm_getPlayerP_0(MusicManager__uget_currentSongSound(this)), MusicManager__uget_playerListener(this));
+        jm_addPlayerListener_1__hO__xPlayerListener(jm_getPlayerP_0(MusicManager__uget_currentSongSound(this)), MusicManager__uget_playerListener(this));
         if (jexc <> 0) then
         begin
           Break;
@@ -307,7 +307,7 @@ begin
           begin
             Break;
           end;
-          jm_waitForStateChange_2__hOO(this, l_endingCurrentSongSound, l_startingCurrentSongSound);
+          jm_waitForStateChange_2__hOO__xSound_Sound(this, l_endingCurrentSongSound, l_startingCurrentSongSound);
           if (jexc <> 0) then
           begin
             Break;
@@ -327,7 +327,7 @@ begin
             begin
               Break;
             end;
-            jm_waitForStateChange_2__hOO(this, l_endingCurrentSongSound, l_startingCurrentSongSound);
+            jm_waitForStateChange_2__hOO__xSound_Sound(this, l_endingCurrentSongSound, l_startingCurrentSongSound);
             if (jexc <> 0) then
             begin
               Break;
@@ -410,7 +410,7 @@ begin
   end;
   Result := 0;
 end;
-function MusicManager__m_waitForStateChange_2__pOO(this: Integer; p_endingCurrentSongSound: Integer; p_startingCurrentSongSound: Integer): Integer;
+function MusicManager__m_waitForStateChange_2__pOO__xSound_Sound(this: Integer; p_endingCurrentSongSound: Integer; p_startingCurrentSongSound: Integer): Integer;
 var
   l_endingCurrentSongSound: Integer;
   l_startingCurrentSongSound: Integer;
@@ -479,7 +479,7 @@ begin
     begin
       Break;
     end;
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_END(MusicManager__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_currentSongSound))), this, jgetf_END(MusicManager__uget_commonStrings(this)));
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_END(MusicManager__uget_commonStrings(this))), jm_toString_1__hO__xSound(StringUtil__s_getInstance_0(), l_currentSongSound))), this, jgetf_END(MusicManager__uget_commonStrings(this)));
     if (jexc <> 0) then
     begin
       Break;
@@ -496,9 +496,9 @@ begin
       Result := 0;
       Exit;
     end;
-    if (l_currentSongSound <> NoSound__s_getInstance_0()) then
+    if (MusicManager__uget_currentSongSound(this) <> NoSound__s_getInstance_0()) then
     begin
-      l_resource := jm_getResource_0(l_currentSongSound);
+      l_resource := jm_getResource_0(MusicManager__uget_currentSongSound(this));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -540,11 +540,12 @@ begin
   Result := 0;
   Result := 0;
 end;
-function MusicManager__init_1(this: Integer; p_musicManager: Integer): Integer;
+function MusicManagerPlayerListener__init_2(this: Integer; p_jouter: Integer; p_musicManager: Integer): Integer;
 var
   l_musicManager: Integer;
 begin
   Result := 0;
+  MusicManagerPlayerListener__uset_jouter(this, p_jouter);
   l_musicManager := p_musicManager;
   Object__init_0(this);
   if (jexc <> 0) then
@@ -552,18 +553,18 @@ begin
     Result := 0;
     Exit;
   end;
-  MusicManager__initFields(this);
-  MusicManager__uset_musicManager(this, l_musicManager);
+  MusicManagerPlayerListener__initFields(this);
+  MusicManagerPlayerListener__uset_musicManager(this, l_musicManager);
   Result := 0;
 end;
-function MusicManager__new_1(p_musicManager: Integer): Integer;
+function MusicManagerPlayerListener__new_2(p_jouter: Integer; p_musicManager: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  MusicManager__clinit();
-  this := jnew(jcid_MusicManager, jsize_MusicManager);
-  MusicManager__init_1(this, p_musicManager);
+  MusicManagerPlayerListener__clinit();
+  this := jnew(jcid_MusicManagerPlayerListener, jsize_MusicManagerPlayerListener);
+  MusicManagerPlayerListener__init_2(this, p_jouter, p_musicManager);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -571,7 +572,7 @@ begin
   end;
   Result := this;
 end;
-function MusicManager__m_playerUpdate_3__pOSO(this: Integer; p_player: Integer; p_event: Integer; p_eventData: Integer): Integer;
+function MusicManagerPlayerListener__m_playerUpdate_3__pOSO__xPlayer_String_Any(this: Integer; p_player: Integer; p_event: Integer; p_eventData: Integer): Integer;
 var
   l_player: Integer;
   l_event: Integer;
@@ -581,7 +582,7 @@ begin
   l_player := p_player;
   l_event := p_event;
   l_eventData := p_eventData;
-  PreLogUtil__s_put_3__hSOS(l_event, this, jgetf_PROCESS(jgetf_commonStrings(MusicManager__uget_musicManager(this))));
+  PreLogUtil__s_put_3__hSOS(l_event, this, jgetf_PROCESS(jgetf_commonStrings(MusicManagerPlayerListener__uget_musicManager(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -589,7 +590,7 @@ begin
   end;
   if (((l_event = PlayerListener__sget_END_OF_MEDIA()) or (l_event = PlayerListener__sget_STOPPED())) or (l_event = PlayerListener__sget_CLOSED())) then
   begin
-    jm_reset_0(MusicManager__uget_musicManager(this));
+    jm_reset_0(MusicManagerPlayerListener__uget_musicManager(this));
     if (jexc <> 0) then
     begin
       Result := 0;

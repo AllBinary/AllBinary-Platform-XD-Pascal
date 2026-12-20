@@ -114,7 +114,7 @@ begin
     Exit;
   end;
   PageValidation__initFields(this);
-  jm_getFormData_1__hO(this, l_hashMap);
+  jm_getFormData_1__hO__xHashMap(this, l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -137,13 +137,13 @@ begin
   end;
   Result := this;
 end;
-function PageValidation__m_getFormData_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function PageValidation__m_getFormData_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
 begin
   Result := 0;
   l_hashMap := p_hashMap;
-  PageValidation__uset_title(this, TitleValidation__new_1(l_hashMap));
+  PageValidation__uset_title(this, TitleValidation__new_b_1(l_hashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -154,6 +154,7 @@ end;
 function PageValidation__m_isValid_0(this: Integer): Integer;
 var
   l_valid: Integer;
+  jreturn_N72132: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -180,7 +181,12 @@ begin
         Break;
       end;
     end;
-    Result := l_valid;
+    jreturn_N72132 := l_valid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72132;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -209,6 +215,7 @@ end;
 function PageValidation__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N72482: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -221,13 +228,18 @@ begin
     end;
     if (jm_booleanValue_0(jm_isValid_0(PageValidation__uget_title(this))) = 0) then
     begin
-      jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(PageValidation__uget_title(this)));
+      jm_append_1__hU__xString(l_stringBuffer, jm_validationInfo_0(PageValidation__uget_title(this)));
       if (jexc <> 0) then
       begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N72482 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72482;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -259,7 +271,7 @@ begin
   Result := 0;
   Exit;
 end;
-function PageValidation__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function PageValidation__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -268,7 +280,7 @@ begin
   Result := 0;
   Exit;
 end;
-function PageValidation__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function PageValidation__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -281,7 +293,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(PageValidation__uget_title(this), l_document));
+  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(PageValidation__uget_title(this), l_document));
   if (jexc <> 0) then
   begin
     Result := 0;

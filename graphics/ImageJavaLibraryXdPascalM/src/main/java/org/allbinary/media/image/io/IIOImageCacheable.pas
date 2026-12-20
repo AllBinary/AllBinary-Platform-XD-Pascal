@@ -56,13 +56,13 @@ begin
   Result := IIOImageCacheable__uget_key(this);
   Exit;
 end;
-function IIOImageCacheable__m_setBufferedImage_1__pO(this: Integer; p_bufferedImage: Integer): Integer;
+function IIOImageCacheable__m_setBufferedImage_1__pO__xBufferedImage(this: Integer; p_bufferedImage: Integer): Integer;
 var
   l_bufferedImage: Integer;
 begin
   Result := 0;
   l_bufferedImage := p_bufferedImage;
-  jm_setIioImage_1__hO(this, IIOImage__new_3(l_bufferedImage, 0, 0));
+  jm_setIioImage_1__hO__xIIOImage(this, IIOImage__new_3(l_bufferedImage, 0, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -76,7 +76,7 @@ begin
   Result := IIOImageCacheable__uget_iioImage(this);
   Exit;
 end;
-function IIOImageCacheable__m_setIioImage_1__pO(this: Integer; p_iioImage: Integer): Integer;
+function IIOImageCacheable__m_setIioImage_1__pO__xIIOImage(this: Integer; p_iioImage: Integer): Integer;
 var
   l_iioImage: Integer;
 begin
@@ -96,7 +96,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jr_classNameOf(this));
+  jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

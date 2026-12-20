@@ -70,7 +70,7 @@ end;
 function StoreFrontStatisticsComponent__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, StoreFrontStatisticsComponent__uget_domNodeInterface(this));
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, StoreFrontStatisticsComponent__uget_domNodeInterface(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -80,6 +80,7 @@ begin
 end;
 function StoreFrontStatisticsComponent__m_view_0(this: Integer): Integer;
 var
+  jreturn_N71536: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -90,7 +91,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N71536 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71536;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function StoreCustomizerComponentUtil__m_generate_2__pOO(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer): Integer;
+function StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_transformInfoInterface: Integer;
@@ -82,7 +82,7 @@ var
   l_allCustomizedViews: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70557: Boolean;
+  jfirst_N70667: Boolean;
   l_nextTransformInfoInterface: Integer;
   l_allViewsToBeModified: Integer;
 begin
@@ -104,7 +104,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_allCustomizedViews := jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO(l_customizerUtil, l_transformInfoInterface);
+  l_allCustomizedViews := jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface(l_customizerUtil, l_transformInfoInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -117,14 +117,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70557 := True;
+  jfirst_N70667 := True;
   while True do
   begin
-    if (not jfirst_N70557) then
+    if (not jfirst_N70667) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70557 := False;
+    jfirst_N70667 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -134,7 +134,7 @@ begin
     begin
       Break;
     end;
-    l_allViewsToBeModified := jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface);
+    l_allViewsToBeModified := jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO__xTransformInfoInterface_TransformInfo(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -147,7 +147,7 @@ begin
         Break;
       end;
     end;
-    jm_generate_3__hOOO(this, l_abeClientInformation, l_transformInfoInterface, l_allViewsToBeModified);
+    jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList(this, l_abeClientInformation, l_transformInfoInterface, l_allViewsToBeModified);
     if (jexc <> 0) then
     begin
       Break;
@@ -161,7 +161,7 @@ begin
   Result := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
   Exit;
 end;
-function StoreCustomizerComponentUtil__m_generate_3__pOOO(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer; p_allViewsToBeModifiedVector: Integer): Integer;
+function StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer; p_allViewsToBeModifiedVector: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_transformInfoInterface: Integer;
@@ -169,7 +169,7 @@ var
   l_customizerUtil: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71134: Boolean;
+  jfirst_N71244: Boolean;
   l_nextTransformInfoInterface: Integer;
   l_specifiedTransformInfoInterface: Integer;
 begin
@@ -190,14 +190,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71134 := True;
+  jfirst_N71244 := True;
   while True do
   begin
-    if (not jfirst_N71134) then
+    if (not jfirst_N71244) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71134 := False;
+    jfirst_N71244 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -207,7 +207,7 @@ begin
     begin
       Break;
     end;
-    l_specifiedTransformInfoInterface := jm_getTransformInfoInterfaceToCustomize_2__hOO(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface);
+    l_specifiedTransformInfoInterface := jm_getTransformInfoInterfaceToCustomize_2__hOO__xTransformInfoInterface_TransformInfo(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -220,7 +220,7 @@ begin
         Break;
       end;
     end;
-    jm_generate_3__hOOO(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface);
+    jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfo_TransformInfoInterface(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface);
     if (jexc <> 0) then
     begin
       Break;

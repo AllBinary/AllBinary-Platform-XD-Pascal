@@ -75,7 +75,7 @@ begin
   end;
   Result := this;
 end;
-function AuthenticationRequestHelperFactory__m_getInstance_2__pOO(this: Integer; p_hashMap: Integer; p_pageContext: Integer): Integer;
+function AuthenticationRequestHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(this: Integer; p_hashMap: Integer; p_pageContext: Integer): Integer;
 var
   l_hashMap: Integer;
   l_pageContext: Integer;
@@ -83,10 +83,10 @@ begin
   Result := 0;
   l_hashMap := p_hashMap;
   l_pageContext := p_pageContext;
-  Result := HelperFactory__s_getInstance_4__hSSOO(AuthenticationRequestHelperFactory__sget_FACTORYNAME(), AuthenticationRequestHelperFactory__sget_CLASSNAME(), l_hashMap, l_pageContext);
+  Result := HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(AuthenticationRequestHelperFactory__sget_FACTORYNAME(), AuthenticationRequestHelperFactory__sget_CLASSNAME(), l_hashMap, l_pageContext);
   Exit;
 end;
-function AuthenticationRequestHelperFactory__m_getInstance_2__pOO(this: Integer; p_hashMap: Integer; p_httpServletRequest: Integer): Integer;
+function AuthenticationRequestHelperFactory__m_getInstance_2__pOO__xHashMap_HttpServletRequest(this: Integer; p_hashMap: Integer; p_httpServletRequest: Integer): Integer;
 var
   l_hashMap: Integer;
   l_httpServletRequest: Integer;
@@ -94,7 +94,7 @@ begin
   Result := 0;
   l_hashMap := p_hashMap;
   l_httpServletRequest := p_httpServletRequest;
-  Result := HelperFactory__s_getInstance_4__hSSOO(AuthenticationRequestHelperFactory__sget_FACTORYNAME(), AuthenticationRequestHelperFactory__sget_CLASSNAME(), l_hashMap, l_httpServletRequest);
+  Result := HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_HttpServletRequest(AuthenticationRequestHelperFactory__sget_FACTORYNAME(), AuthenticationRequestHelperFactory__sget_CLASSNAME(), l_hashMap, l_httpServletRequest);
   Exit;
 end;
 // jstr jls_6bf00c5c8d3b40c1 "admin.taghelpers.AuthenticationRequestHelper"

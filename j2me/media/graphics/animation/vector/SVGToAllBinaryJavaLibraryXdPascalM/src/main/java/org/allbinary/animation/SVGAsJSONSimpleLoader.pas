@@ -199,9 +199,10 @@ var
   l_objectArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70519: Boolean;
+  jfirst_N71407: Boolean;
   l_key: Integer;
   l_value: Integer;
+  jreturn_N71949: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -213,7 +214,7 @@ begin
   end;
   while True do
   begin
-    l_root := JSONObject__new_1(l_svgAsJson);
+    l_root := JSONObject__new_c_1(l_svgAsJson);
     if (jexc <> 0) then
     begin
       Break;
@@ -248,14 +249,14 @@ begin
     end;
     l_size := jr_alen(l_objectArray);
     l_index := 0;
-    jfirst_N70519 := True;
+    jfirst_N71407 := True;
     while True do
     begin
-      if (not jfirst_N70519) then
+      if (not jfirst_N71407) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70519 := False;
+      jfirst_N71407 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -299,7 +300,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toPoints_1__hO__xBasicArrayList(this, l_pointVector);
+    jreturn_N71949 := jm_toPoints_1__hO__xBasicArrayList(this, l_pointVector);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71949;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_JSONException))) then
@@ -320,7 +326,7 @@ begin
   end;
   Result := 0;
 end;
-function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(this: Integer; p_pointVector: Integer; p_value: Integer; p_shapeType: Integer): Integer;
+function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType(this: Integer; p_pointVector: Integer; p_value: Integer; p_shapeType: Integer): Integer;
 var
   l_pointVector: Integer;
   l_value: Integer;
@@ -328,7 +334,7 @@ var
   l_array: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71414: Boolean;
+  jfirst_N72302: Boolean;
 begin
   Result := 0;
   l_pointVector := p_pointVector;
@@ -344,19 +350,19 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N71414 := True;
+    jfirst_N72302 := True;
     while True do
     begin
-      if (not jfirst_N71414) then
+      if (not jfirst_N72302) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71414 := False;
+      jfirst_N72302 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
       end;
-      jm_addShape_3__hOUO(this, l_pointVector, jm_opt_1__hI(l_array, l_index), l_shapeType);
+      jm_addShape_3__hOUO__xBasicArrayList_Any_ShapeType(this, l_pointVector, jm_opt_1__hI(l_array, l_index), l_shapeType);
       if (jexc <> 0) then
       begin
         Break;
@@ -379,7 +385,7 @@ begin
   end;
   Result := 0;
 end;
-function SVGAsJSONSimpleLoader__m_addShape_3__pOOO(this: Integer; p_pointVector: Integer; p_value: Integer; p_shapeType: Integer): Integer;
+function SVGAsJSONSimpleLoader__m_addShape_3__pOOO__xBasicArrayList_Any_ShapeType(this: Integer; p_pointVector: Integer; p_value: Integer; p_shapeType: Integer): Integer;
 var
   l_pointVector: Integer;
   l_value: Integer;
@@ -425,7 +431,7 @@ begin
   end;
   Result := 0;
 end;
-function SVGAsJSONSimpleLoader__m_addLine_2__pOO(this: Integer; p_pointVector: Integer; p_line: Integer): Integer;
+function SVGAsJSONSimpleLoader__m_addLine_2__pOO__xBasicArrayList_JSONObject(this: Integer; p_pointVector: Integer; p_line: Integer): Integer;
 var
   l_pointVector: Integer;
   l_line: Integer;
@@ -453,7 +459,7 @@ begin
   end;
   Result := 0;
 end;
-function SVGAsJSONSimpleLoader__m_addCircle_2__pOO(this: Integer; p_pointVector: Integer; p_circle: Integer): Integer;
+function SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject(this: Integer; p_pointVector: Integer; p_circle: Integer): Integer;
 var
   l_pointVector: Integer;
   l_circle: Integer;
@@ -461,7 +467,7 @@ var
   l_cy: Integer;
   l_radius: Integer;
   l_index: Integer;
-  jfirst_N72506: Boolean;
+  jfirst_N73394: Boolean;
   l_angle: Integer;
   l_x: Integer;
   l_y: Integer;
@@ -488,14 +494,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72506 := True;
+  jfirst_N73394 := True;
   while True do
   begin
-    if (not jfirst_N72506) then
+    if (not jfirst_N73394) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72506 := False;
+    jfirst_N73394 := False;
     if (not (l_index <= SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(this))) then
     begin
       Break;
@@ -530,7 +536,7 @@ begin
   end;
   Result := 0;
 end;
-function SVGAsJSONSimpleLoader__m_addRectangle_2__pOO(this: Integer; p_pointVector: Integer; p_rectangle: Integer): Integer;
+function SVGAsJSONSimpleLoader__m_addRectangle_2__pOO__xBasicArrayList_JSONObject(this: Integer; p_pointVector: Integer; p_rectangle: Integer): Integer;
 var
   l_pointVector: Integer;
   l_rectangle: Integer;
@@ -604,7 +610,7 @@ begin
   end;
   Result := 0;
 end;
-function SVGAsJSONSimpleLoader__m_addPoint_3__pOII(this: Integer; p_pointVector: Integer; p_x: Integer; p_y: Integer): Integer;
+function SVGAsJSONSimpleLoader__m_addPoint_3__pOII__xBasicArrayList_int_int(this: Integer; p_pointVector: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_pointVector: Integer;
   l_x: Integer;
@@ -620,7 +626,7 @@ begin
   jt_0 := jr_newArray(2);
   jr_aput(jt_0, 0, l_x);
   jr_aput(jt_0, 1, l_y);
-  jm_add_1__hA(jt_1, jt_0);
+  jm_add_1__hA__xintA(jt_1, jt_0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -628,7 +634,7 @@ begin
   end;
   Result := 0;
 end;
-function SVGAsJSONSimpleLoader__m_addSeparator_1__pO(this: Integer; p_pointVector: Integer): Integer;
+function SVGAsJSONSimpleLoader__m_addSeparator_1__pO__xBasicArrayList(this: Integer; p_pointVector: Integer): Integer;
 var
   l_pointVector: Integer;
   jt_0: Integer;
@@ -640,7 +646,7 @@ begin
   jt_0 := jr_newArray(2);
   jr_aput(jt_0, 0, jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 0));
   jr_aput(jt_0, 1, jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 1));
-  jm_add_1__hA(jt_1, jt_0);
+  jm_add_1__hA__xintA(jt_1, jt_0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -648,7 +654,7 @@ begin
   end;
   Result := 0;
 end;
-function SVGAsJSONSimpleLoader__m_readInt_2__pOS(this: Integer; p_anyType: Integer; p_key: Integer): Integer;
+function SVGAsJSONSimpleLoader__m_readInt_2__pOS__xJSONObject_String(this: Integer; p_anyType: Integer; p_key: Integer): Integer;
 var
   l_anyType: Integer;
   l_key: Integer;
@@ -675,12 +681,13 @@ begin
   Result := jm_toInt_2__hOS__xAny_String(this, l_value, l_key);
   Exit;
 end;
-function SVGAsJSONSimpleLoader__m_readInt_3__pOSI(this: Integer; p_anyType: Integer; p_key: Integer; p_defaultValue: Integer): Integer;
+function SVGAsJSONSimpleLoader__m_readInt_3__pOSI__xJSONObject_String_int(this: Integer; p_anyType: Integer; p_key: Integer; p_defaultValue: Integer): Integer;
 var
   l_anyType: Integer;
   l_key: Integer;
   l_defaultValue: Integer;
   l_value: Integer;
+  jreturn_N75209: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -696,7 +703,12 @@ begin
       begin
         Break;
       end;
-      Result := jm_toInt_2__hOS__xAny_String(this, l_value, l_key);
+      jreturn_N75209 := jm_toInt_2__hOS__xAny_String(this, l_value, l_key);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N75209;
       Exit;
     end;
     Break;
@@ -720,7 +732,7 @@ begin
   Result := l_defaultValue;
   Exit;
 end;
-function SVGAsJSONSimpleLoader__m_toInt_2__pOS(this: Integer; p_value: Integer; p_key: Integer): Integer;
+function SVGAsJSONSimpleLoader__m_toInt_2__pOS__xAny_String(this: Integer; p_value: Integer; p_key: Integer): Integer;
 var
   l_value: Integer;
   l_key: Integer;
@@ -746,7 +758,7 @@ begin
   end;
   Result := 0;
 end;
-function SVGAsJSONSimpleLoader__m_asObject_2__pOS(this: Integer; p_value: Integer; p_name: Integer): Integer;
+function SVGAsJSONSimpleLoader__m_asObject_2__pOS__xAny_String(this: Integer; p_value: Integer; p_name: Integer): Integer;
 var
   l_value: Integer;
   l_name: Integer;
@@ -767,12 +779,12 @@ begin
   end;
   Result := 0;
 end;
-function SVGAsJSONSimpleLoader__m_toPoints_1__pO(this: Integer; p_pointVector: Integer): Integer;
+function SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList(this: Integer; p_pointVector: Integer): Integer;
 var
   l_pointVector: Integer;
   l_points: Integer;
   l_index: Integer;
-  jfirst_N75136: Boolean;
+  jfirst_N76024: Boolean;
   l_point: Integer;
 begin
   Result := 0;
@@ -789,14 +801,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N75136 := True;
+  jfirst_N76024 := True;
   while True do
   begin
-    if (not jfirst_N75136) then
+    if (not jfirst_N76024) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75136 := False;
+    jfirst_N76024 := False;
     if (not (l_index < jm_size_0(l_pointVector))) then
     begin
       Break;
@@ -828,10 +840,10 @@ var
   l_stringBuilder: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N75695: Boolean;
+  jfirst_N76583: Boolean;
   l_size2: Integer;
   l_index2: Integer;
-  jfirst_N75761: Boolean;
+  jfirst_N76649: Boolean;
 begin
   Result := 0;
   SVGAsJSONSimpleLoader__clinit();
@@ -851,14 +863,14 @@ begin
   end;
   l_size := jr_alen(l_points);
   l_index := 0;
-  jfirst_N75695 := True;
+  jfirst_N76583 := True;
   while True do
   begin
-    if (not jfirst_N75695) then
+    if (not jfirst_N76583) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75695 := False;
+    jfirst_N76583 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -869,14 +881,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N75761 := True;
+    jfirst_N76649 := True;
     while True do
     begin
-      if (not jfirst_N75761) then
+      if (not jfirst_N76649) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N75761 := False;
+      jfirst_N76649 := False;
       if (not (l_index2 < l_size2)) then
       begin
         Break;

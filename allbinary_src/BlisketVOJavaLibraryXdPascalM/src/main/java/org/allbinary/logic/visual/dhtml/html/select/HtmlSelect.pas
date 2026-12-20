@@ -223,7 +223,7 @@ var
   l_optionsArray: Integer;
   l_optionsSize: Integer;
   l_i: Integer;
-  jfirst_N70350: Boolean;
+  jfirst_N71225: Boolean;
   l_value: Integer;
 begin
   Result := 0;
@@ -242,14 +242,14 @@ begin
   end;
   l_optionsSize := jr_alen(l_optionsArray);
   l_i := 0;
-  jfirst_N70350 := True;
+  jfirst_N71225 := True;
   while True do
   begin
-    if (not jfirst_N70350) then
+    if (not jfirst_N71225) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N70350 := False;
+    jfirst_N71225 := False;
     if (not (l_i < l_optionsSize)) then
     begin
       Break;
@@ -282,7 +282,7 @@ var
   l_attributeKeys: Integer;
   l_attributeSize: Integer;
   l_i: Integer;
-  jfirst_N71111: Boolean;
+  jfirst_N71986: Boolean;
   l_key: Integer;
   l_value: Integer;
 begin
@@ -310,14 +310,14 @@ begin
   l_result := jr_concat(l_result, HtmlSelect__uget_size(this));
   l_result := jr_concat(l_result, jr_str(jls_8fad489673dfb34c));
   l_i := 0;
-  jfirst_N71111 := True;
+  jfirst_N71986 := True;
   while True do
   begin
-    if (not jfirst_N71111) then
+    if (not jfirst_N71986) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N71111 := False;
+    jfirst_N71986 := False;
     if (not (l_i < l_attributeSize)) then
     begin
       Break;

@@ -68,13 +68,13 @@ begin
   end;
   Result := this;
 end;
-function MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO(this: Integer; p_imageComparisonResultsEvent: Integer): Integer;
+function MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent(this: Integer; p_imageComparisonResultsEvent: Integer): Integer;
 var
   l_imageComparisonResultsEvent: Integer;
 begin
   Result := 0;
   l_imageComparisonResultsEvent := p_imageComparisonResultsEvent;
-  jm_add_1__hO(MotionRectanglesWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent);
+  jm_add_1__hO__xImageComparisonResultsEvent(MotionRectanglesWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -88,13 +88,13 @@ begin
   end;
   Result := 0;
 end;
-function MotionRectanglesWorker__m_onEvent_1__pO(this: Integer; p_allBinaryEventObject: Integer): Integer;
+function MotionRectanglesWorker__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_allBinaryEventObject: Integer): Integer;
 var
   l_allBinaryEventObject: Integer;
 begin
   Result := 0;
   l_allBinaryEventObject := p_allBinaryEventObject;
-  jm_onImageComparisonResultsEvent_1__hO(this, l_allBinaryEventObject);
+  jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent(this, l_allBinaryEventObject);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -170,7 +170,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(AllMotionRectanglesResultsCacheSingleton__s_getInstance_0(), MotionRectanglesResultsFrameCacheable__new_2(l_allMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo)));
+    jm_add_1__hO__xMotionRectanglesResultsFrameCacheable(AllMotionRectanglesResultsCacheSingleton__s_getInstance_0(), MotionRectanglesResultsFrameCacheable__new_2(l_allMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo)));
     if (jexc <> 0) then
     begin
       Break;
@@ -180,7 +180,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0(), MotionRectanglesResultsFrameCacheable__new_2(l_consolidatedMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo)));
+    jm_add_1__hO__xMotionRectanglesResultsFrameCacheable(ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0(), MotionRectanglesResultsFrameCacheable__new_2(l_consolidatedMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo)));
     if (jexc <> 0) then
     begin
       Break;
@@ -190,22 +190,22 @@ begin
     begin
       Break;
     end;
-    jm_applyMotionRectangleConstraints_1__hO(l_constrainedMotionRectangles, l_consolidatedMotionRectangles);
+    jm_applyMotionRectangleConstraints_1__hO__xConsolidateMotionRectangles(l_constrainedMotionRectangles, l_consolidatedMotionRectangles);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hO(ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0(), MotionRectanglesResultsFrameCacheable__new_2(l_constrainedMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo)));
+    jm_add_1__hO__xMotionRectanglesResultsFrameCacheable(ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0(), MotionRectanglesResultsFrameCacheable__new_2(l_constrainedMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_fireEvent_1__hO(this, MotionRectanglesResultsEvent__new_3(this, jm_getFrameTwo_0(l_imageComparisonInfo), l_constrainedMotionRectangles));
+    jm_fireEvent_1__hO__xMotionRectanglesResultsEvent(this, MotionRectanglesResultsEvent__new_3(this, jm_getFrameTwo_0(l_imageComparisonInfo), l_constrainedMotionRectangles));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_remove_1__hO(MotionRectanglesWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent);
+    jm_remove_1__hO__xImageComparisonResultsEvent(MotionRectanglesWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent);
     if (jexc <> 0) then
     begin
       Break;

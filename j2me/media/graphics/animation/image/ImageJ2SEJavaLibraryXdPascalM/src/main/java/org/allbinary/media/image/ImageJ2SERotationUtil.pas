@@ -86,7 +86,7 @@ begin
   end;
   Result := this;
 end;
-function ImageJ2SERotationUtil__m_getRotatedImage_2__pOI(this: Integer; p_bufferedImage: Integer; p_totalAngle: Integer): Integer;
+function ImageJ2SERotationUtil__m_getRotatedImage_2__pOI__xImage_int(this: Integer; p_bufferedImage: Integer; p_totalAngle: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_totalAngle: Integer;
@@ -94,10 +94,10 @@ begin
   Result := 0;
   l_bufferedImage := p_bufferedImage;
   l_totalAngle := p_totalAngle;
-  Result := jm_getRotatedImageRadians_2__hOD(this, l_bufferedImage, jd((jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle))))) / jf(1135869952))));
+  Result := jm_getRotatedImageRadians_2__hOD__xImage_double(this, l_bufferedImage, jd((jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle))))) / jf(1135869952))));
   Exit;
 end;
-function ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD(this: Integer; p_bufferedImage: Integer; p_radians: Integer): Integer;
+function ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD__xImage_double(this: Integer; p_bufferedImage: Integer; p_radians: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_radians: Integer;
@@ -106,16 +106,16 @@ begin
   Result := 0;
   l_bufferedImage := p_bufferedImage;
   l_radians := p_radians;
-  l_newBufferedImage := jm_create_2__hUU(ImageJ2SERotationUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0));
+  l_newBufferedImage := jm_create_2__hII(ImageJ2SERotationUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Result := jm_drawRotatedImageRadians_4__hOOUD(this, l_bufferedImage, l_newBufferedImage, jm_createGraphics_0(l_newBufferedImage), l_radians);
+  Result := jm_drawRotatedImageRadians_4__hOOUD__xImage_BufferedImage_Graphics2D_double(this, l_bufferedImage, l_newBufferedImage, jm_createGraphics_0(l_newBufferedImage), l_radians);
   Exit;
 end;
-function ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD(this: Integer; p_bufferedImage: Integer; p_newBufferedImage: Integer; p_g: Integer; p_radians: Integer): Integer;
+function ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD__xImage_BufferedImage_Graphics2D_double(this: Integer; p_bufferedImage: Integer; p_newBufferedImage: Integer; p_g: Integer; p_radians: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_newBufferedImage: Integer;
@@ -127,13 +127,13 @@ begin
   l_newBufferedImage := p_newBufferedImage;
   l_g := p_g;
   l_radians := p_radians;
-  jm_rotate_3__hDUU(l_g, l_radians, jidiv(jm_getWidth_1__hN(l_newBufferedImage, 0), 2), jidiv(jm_getHeight_1__hN(l_newBufferedImage, 0), 2));
+  jm_rotate_3__hDII(l_g, l_radians, jidiv(jm_getWidth_1__hN(l_newBufferedImage, 0), 2), jidiv(jm_getHeight_1__hN(l_newBufferedImage, 0), 2));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_drawImage_6__hOIIUUN(l_g, l_bufferedImage, 0, 0, jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0), 0);
+  jm_drawImage_6__hOIIIIN(l_g, l_bufferedImage, 0, 0, jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0), 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -148,7 +148,7 @@ begin
   Result := l_newBufferedImage;
   Exit;
 end;
-function ImageJ2SERotationUtil__m_rotateImage_3__pOOI(this: Integer; p_bufferedImage: Integer; p_newBufferedImage: Integer; p_totalAngle: Integer): Integer;
+function ImageJ2SERotationUtil__m_rotateImage_3__pOOI__xImage_BufferedImage_int(this: Integer; p_bufferedImage: Integer; p_newBufferedImage: Integer; p_totalAngle: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_newBufferedImage: Integer;
@@ -177,10 +177,10 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_drawRotatedImageRadians_4__hOOOD(this, l_bufferedImage, l_newBufferedImage, l_g, jd((jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle))))) / jf(1135869952))));
+  Result := jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double(this, l_bufferedImage, l_newBufferedImage, l_g, jd((jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle))))) / jf(1135869952))));
   Exit;
 end;
-function ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI(this: Integer; p_bufferedImage: Integer; p_newBufferedImage: Integer; p_totalAngle: Integer): Integer;
+function ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI__xImage_BufferedImage_int(this: Integer; p_bufferedImage: Integer; p_newBufferedImage: Integer; p_totalAngle: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_newBufferedImage: Integer;
@@ -197,10 +197,10 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_drawRotatedImageRadians_4__hOOOD(this, l_bufferedImage, l_newBufferedImage, l_g, jd((jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle))))) / jf(1135869952))));
+  Result := jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double(this, l_bufferedImage, l_newBufferedImage, l_g, jd((jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle))))) / jf(1135869952))));
   Exit;
 end;
-function ImageJ2SERotationUtil__m_getRotatedImages_3__pOII(this: Integer; p_bufferedImage: Integer; p_numberOfFrames: Integer; p_totalAngle: Integer): Integer;
+function ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int(this: Integer; p_bufferedImage: Integer; p_numberOfFrames: Integer; p_totalAngle: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_numberOfFrames: Integer;
@@ -209,7 +209,7 @@ var
   l_arc: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72905: Boolean;
+  jfirst_N73769: Boolean;
   l_radians: Integer;
 begin
   Result := 0;
@@ -225,20 +225,20 @@ begin
   l_arc := jd((jf(jd((jf((ImageJ2SERotationUtil__uget_TWO_PIE(this))) * jf(jl2d(l_totalAngle))))) / jf(1135869952)));
   l_size := jr_alen(l_bufferedImageArray);
   l_index := 0;
-  jfirst_N72905 := True;
+  jfirst_N73769 := True;
   while True do
   begin
-    if (not jfirst_N72905) then
+    if (not jfirst_N73769) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72905 := False;
+    jfirst_N73769 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
     l_radians := jd((jf((jd((jf(l_arc) / jf(jl2d(l_size)))))) * jf(jl2d(l_index))));
-    jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImageRadians_2__hOD(this, l_bufferedImage, l_radians));
+    jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImageRadians_2__hOD__xImage_double(this, l_bufferedImage, l_radians));
     if (jexc <> 0) then
     begin
       Break;
@@ -252,7 +252,7 @@ begin
   Result := l_bufferedImageArray;
   Exit;
 end;
-function ImageJ2SERotationUtil__m_createSpriteImage_1__pA(this: Integer; p_bufferedImageArray: Integer): Integer;
+function ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA(this: Integer; p_bufferedImageArray: Integer): Integer;
 var
   l_bufferedImageArray: Integer;
   l_columns: Integer;
@@ -265,7 +265,7 @@ var
   l_rowIndex: Integer;
   l_nextBufferedImage: Integer;
   l_index: Integer;
-  jfirst_N73792: Boolean;
+  jfirst_N74656: Boolean;
 begin
   Result := 0;
   l_bufferedImageArray := p_bufferedImageArray;
@@ -287,7 +287,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_bufferedImage := jm_create_2__hUU(ImageJ2SERotationUtil__uget_imageUtil(this), (jm_getWidth_1__hN(l_firstBufferedImage, 0) * l_columns), (jm_getHeight_1__hN(l_firstBufferedImage, 0) * l_rows));
+  l_bufferedImage := jm_create_2__hII(ImageJ2SERotationUtil__uget_imageUtil(this), (jm_getWidth_1__hN(l_firstBufferedImage, 0) * l_columns), (jm_getHeight_1__hN(l_firstBufferedImage, 0) * l_rows));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -303,14 +303,14 @@ begin
   l_rowIndex := 0;
   l_nextBufferedImage := 0;
   l_index := 0;
-  jfirst_N73792 := True;
+  jfirst_N74656 := True;
   while True do
   begin
-    if (not jfirst_N73792) then
+    if (not jfirst_N74656) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73792 := False;
+    jfirst_N74656 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -325,7 +325,7 @@ begin
     begin
       Break;
     end;
-    jm_drawImage_6__hOUUUUN(l_g, l_nextBufferedImage, (jm_getWidth_1__hN(l_nextBufferedImage, 0) * l_columnIndex), (jm_getHeight_1__hN(l_nextBufferedImage, 0) * l_rowIndex), jm_getWidth_1__hN(l_nextBufferedImage, 0), jm_getHeight_1__hN(l_nextBufferedImage, 0), 0);
+    jm_drawImage_6__hOIIIIN(l_g, l_nextBufferedImage, (jm_getWidth_1__hN(l_nextBufferedImage, 0) * l_columnIndex), (jm_getHeight_1__hN(l_nextBufferedImage, 0) * l_rowIndex), jm_getWidth_1__hN(l_nextBufferedImage, 0), jm_getHeight_1__hN(l_nextBufferedImage, 0), 0);
     if (jexc <> 0) then
     begin
       Break;

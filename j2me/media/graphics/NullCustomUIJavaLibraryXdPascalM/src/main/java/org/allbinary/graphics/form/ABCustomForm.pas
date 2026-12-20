@@ -106,7 +106,7 @@ begin
   l_itemNum := p_itemNum;
   Result := 0;
 end;
-function ABCustomForm__m_append_1__pO(this: Integer; p_item: Integer): Integer;
+function ABCustomForm__m_append_1__pO__xABCustomItem(this: Integer; p_item: Integer): Integer;
 var
   l_item: Integer;
 begin
@@ -115,7 +115,7 @@ begin
   Result := ($FFFFFFFF);
   Exit;
 end;
-function ABCustomForm__m_insert_2__pIO(this: Integer; p_itemNum: Integer; p_item: Integer): Integer;
+function ABCustomForm__m_insert_2__pIO__xint_ABCustomItem(this: Integer; p_itemNum: Integer; p_item: Integer): Integer;
 var
   l_itemNum: Integer;
   l_item: Integer;
@@ -125,7 +125,7 @@ begin
   l_item := p_item;
   Result := 0;
 end;
-function ABCustomForm__m_set_2__pIO(this: Integer; p_itemNum: Integer; p_item: Integer): Integer;
+function ABCustomForm__m_set_2__pIO__xint_ABCustomItem(this: Integer; p_itemNum: Integer; p_item: Integer): Integer;
 var
   l_itemNum: Integer;
   l_item: Integer;
@@ -155,7 +155,7 @@ begin
   end;
   Result := 0;
 end;
-function ABCustomForm__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function ABCustomForm__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

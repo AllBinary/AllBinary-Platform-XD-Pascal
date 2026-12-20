@@ -64,7 +64,7 @@ begin
   Result := 0;
   Exit;
 end;
-function BasicWeightShippingModuleView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function BasicWeightShippingModuleView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -79,10 +79,11 @@ begin
   Result := 0;
   Exit;
 end;
-function BasicWeightShippingModuleView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function BasicWeightShippingModuleView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_shippingMethodNode: Integer;
+  jreturn_N70945: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -94,17 +95,22 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this)));
+    jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this)));
+    jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_shippingMethodNode;
+    jreturn_N70945 := l_shippingMethodNode;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70945;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -133,6 +139,7 @@ end;
 function BasicWeightShippingModuleView__m_toXmlDoc_0(this: Integer): Integer;
 var
   l_document: Integer;
+  jreturn_N71225: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -143,7 +150,12 @@ begin
     begin
       Break;
     end;
-    Result := l_document;
+    jreturn_N71225 := l_document;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71225;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -171,12 +183,18 @@ begin
 end;
 function BasicWeightShippingModuleView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N71446: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jgetf_NOT_IMPLEMENTED(BasicWeightShippingModuleView__uget_commonStrings(this));
+    jreturn_N71446 := jgetf_NOT_IMPLEMENTED(BasicWeightShippingModuleView__uget_commonStrings(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71446;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

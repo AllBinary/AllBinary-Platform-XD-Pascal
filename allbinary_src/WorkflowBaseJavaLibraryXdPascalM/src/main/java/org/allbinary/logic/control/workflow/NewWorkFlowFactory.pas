@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function NewWorkFlowFactory__m_getInstance_3__pOOO(this: Integer; p_abeClientInformation: Integer; p_hashMap: Integer; p_pageContext: Integer): Integer;
+function NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext(this: Integer; p_abeClientInformation: Integer; p_hashMap: Integer; p_pageContext: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_hashMap: Integer;
@@ -83,6 +83,7 @@ var
   l_params: Integer;
   l_classes: Integer;
   l_anyType: Integer;
+  jreturn_N70966: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -107,12 +108,12 @@ begin
     begin
       Break;
     end;
-    jr_aset(l_classes, 0, jr_classNameOf(l_hashMap));
+    jr_aset(l_classes, 0, Object__m_getClass_0(l_hashMap));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jr_aset(l_classes, 1, jm_getClass_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str(jls_cb86803df62d7033)));
+    jr_aset(l_classes, 1, jm_getClass_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str(jls_cb86803df62d7033)));
     if (jexc <> 0) then
     begin
       Break;
@@ -127,12 +128,17 @@ begin
     begin
       Break;
     end;
-    l_anyType := jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params);
+    l_anyType := jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := WorkFlowWrapper__new_1(l_anyType);
+    jreturn_N70966 := WorkFlowWrapper__new_1(l_anyType);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70966;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -194,12 +200,13 @@ begin
   end;
   Result := 0;
 end;
-function NewWorkFlowFactory__m_getInstance_2__pOS(this: Integer; p_abeClientInformation: Integer; p_className: Integer): Integer;
+function NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String(this: Integer; p_abeClientInformation: Integer; p_className: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_className: Integer;
   l_stringUtil: Integer;
   l_anyType: Integer;
+  jreturn_N71798: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -220,7 +227,12 @@ begin
       begin
         Break;
       end;
-      Result := WorkFlowWrapper__new_1(l_anyType);
+      jreturn_N71798 := WorkFlowWrapper__new_1(l_anyType);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71798;
       Exit;
     end
     else

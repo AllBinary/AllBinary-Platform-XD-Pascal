@@ -79,6 +79,7 @@ var
   l_operatingSystems: Integer;
   l_osName: Integer;
   l_operatingSystemInterface: Integer;
+  jreturn_N69404: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -123,7 +124,12 @@ begin
         end;
       end;
     end;
-    Result := l_operatingSystemInterface;
+    jreturn_N69404 := l_operatingSystemInterface;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69404;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

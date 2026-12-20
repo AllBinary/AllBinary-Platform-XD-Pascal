@@ -86,7 +86,7 @@ begin
   end;
   Result := this;
 end;
-function TaxFactory__m_getInstance_2__pOO(this: Integer; p_abeClientInformation: Integer; p_storeFrontInterface: Integer): Integer;
+function TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInterface(this: Integer; p_abeClientInformation: Integer; p_storeFrontInterface: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_storeFrontInterface: Integer;
@@ -97,7 +97,7 @@ var
   l_document: Integer;
   l_taxNameNodeList: Integer;
   l_index: Integer;
-  jfirst_N73078: Boolean;
+  jfirst_N74236: Boolean;
   l_node: Integer;
   l_nodeList: Integer;
   l_classNameNode: Integer;
@@ -172,7 +172,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_data := jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(l_transformInfoObjectConfigData)), l_abPath);
+  l_data := jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(l_transformInfoObjectConfigData)), l_abPath);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -191,14 +191,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N73078 := True;
+  jfirst_N74236 := True;
   while True do
   begin
-    if (not jfirst_N73078) then
+    if (not jfirst_N74236) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73078 := False;
+    jfirst_N74236 := False;
     if (not (l_index < jm_getLength_0(l_taxNameNodeList))) then
     begin
       Break;
@@ -215,19 +215,19 @@ begin
     end;
     if (l_nodeList <> 0) then
     begin
-      l_classNameNode := DomSearchHelper__s_getNode_2__hSO(DynamicObjectData__sget_NAME(), l_nodeList);
+      l_classNameNode := DomSearchHelper__s_getNode_2__hSO__xString_NodeList(DynamicObjectData__sget_NAME(), l_nodeList);
       if (jexc <> 0) then
       begin
         Break;
       end;
       if (l_classNameNode <> 0) then
       begin
-        l_className := DomNodeHelper__s_getTextNodeValue_1__hO(l_classNameNode);
+        l_className := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_classNameNode);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        Result := jm_getInstance_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className);
+        Result := jm_getInstance_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className);
         Exit;
       end
       else

@@ -94,7 +94,7 @@ begin
   Result := AllBinaryPreloaderActivator__sget_context();
   Exit;
 end;
-function AllBinaryPreloaderActivator__m_start_1__pO(this: Integer; p_context: Integer): Integer;
+function AllBinaryPreloaderActivator__m_start_1__pO__xBundleContext(this: Integer; p_context: Integer): Integer;
 var
   l_context: Integer;
   l_e: Integer;
@@ -153,7 +153,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_serviceRegistration := jm_registerService_3__hSOO(AllBinaryPreloaderActivator__sget_context(), AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME(this), CryptServiceFactory__new_0(), l_properties);
+  l_serviceRegistration := jm_registerService_3__hSOO__xString_CryptServiceFactory_ABHashtable(AllBinaryPreloaderActivator__sget_context(), AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME(this), CryptServiceFactory__new_0(), l_properties);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -182,7 +182,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryPreloaderActivator__m_stop_1__pO(this: Integer; p_context: Integer): Integer;
+function AllBinaryPreloaderActivator__m_stop_1__pO__xBundleContext(this: Integer; p_context: Integer): Integer;
 var
   l_context: Integer;
 begin

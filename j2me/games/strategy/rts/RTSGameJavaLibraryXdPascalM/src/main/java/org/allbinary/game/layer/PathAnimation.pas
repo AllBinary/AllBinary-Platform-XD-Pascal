@@ -83,7 +83,7 @@ begin
   end;
   Result := this;
 end;
-function PathAnimation__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
 begin
@@ -97,7 +97,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function PathAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function PathAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -114,7 +114,7 @@ var
   l_point: Integer;
   l_start: Integer;
   l_index: Integer;
-  jfirst_N76923: Boolean;
+  jfirst_N76946: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -163,14 +163,14 @@ begin
         l_point := 0;
         l_start := (l_size - 2);
         l_index := 0;
-        jfirst_N76923 := True;
+        jfirst_N76946 := True;
         while True do
         begin
-          if (not jfirst_N76923) then
+          if (not jfirst_N76946) then
           begin
             l_index := (l_index + 1);
           end;
-          jfirst_N76923 := False;
+          jfirst_N76946 := False;
           if (not (l_index < (l_size - 1))) then
           begin
             Break;

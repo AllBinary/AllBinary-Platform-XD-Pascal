@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function NotificationBuilder__m_build_5__pOOSOO(this: Integer; p_context: Integer; p_command: Integer; p_message: Integer; p_integer: Integer; p_pendingIntent: Integer): Integer;
+function NotificationBuilder__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent(this: Integer; p_context: Integer; p_command: Integer; p_message: Integer; p_integer: Integer; p_pendingIntent: Integer): Integer;
 var
   l_context: Integer;
   l_command: Integer;

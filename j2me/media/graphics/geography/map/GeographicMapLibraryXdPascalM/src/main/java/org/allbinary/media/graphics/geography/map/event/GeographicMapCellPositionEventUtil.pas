@@ -61,13 +61,13 @@ begin
   end;
   Result := this;
 end;
-function GeographicMapCellPositionEventUtil__m_update_1__pO(this: Integer; p_geographicMapCellPositionTracking: Integer): Integer;
+function GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking(this: Integer; p_geographicMapCellPositionTracking: Integer): Integer;
 var
   l_geographicMapCellPositionTracking: Integer;
 begin
   Result := 0;
   l_geographicMapCellPositionTracking := p_geographicMapCellPositionTracking;
-  jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking));
+  jm_setGeographicMapCellPosition_1__hU__xGeographicMapCellPosition(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -81,13 +81,13 @@ begin
   end;
   Result := 0;
 end;
-function GeographicMapCellPositionEventUtil__m_remove_1__pO(this: Integer; p_geographicMapCellPositionTracking: Integer): Integer;
+function GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking(this: Integer; p_geographicMapCellPositionTracking: Integer): Integer;
 var
   l_geographicMapCellPositionTracking: Integer;
 begin
   Result := 0;
   l_geographicMapCellPositionTracking := p_geographicMapCellPositionTracking;
-  jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking));
+  jm_setGeographicMapCellPosition_1__hU__xGeographicMapCellPosition(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking));
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function FileDomDataModel__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function FileDomDataModel__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_tableMappingInterface: Integer;
@@ -70,7 +70,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jr_str(jls_8c7dd922ad47494f), l_hashMap);
+  Result := ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jr_str(jls_8c7dd922ad47494f), l_hashMap);
   Exit;
 end;
 // jstr jls_8c7dd922ad47494f "file"

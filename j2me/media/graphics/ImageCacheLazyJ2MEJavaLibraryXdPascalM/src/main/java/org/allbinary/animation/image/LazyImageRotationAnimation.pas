@@ -90,7 +90,7 @@ begin
     Result := 0;
     Exit;
   end;
-  LazyImageRotationAnimation__uset_animation(this, ActualRotationAnimation__new_1(this));
+  LazyImageRotationAnimation__uset_animation(this, ActualRotationAnimation__initCaptured(ActualRotationAnimation__new_1(this), l_animationBehavior));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -132,7 +132,7 @@ begin
     begin
       Break;
     end;
-    jm_setState_1__hO(LazyImageRotationAnimation__uget_animation(this), l_animation);
+    jm_setState_1__hO__xIndexedAnimation(LazyImageRotationAnimation__uget_animation(this), l_animation);
     if (jexc <> 0) then
     begin
       Break;
@@ -179,13 +179,13 @@ begin
   Result := jm_getAnimationBehavior_0(LazyImageRotationAnimation__uget_animation(this));
   Exit;
 end;
-function LazyImageRotationAnimation__m_set_1__pO(this: Integer; p_gl: Integer): Integer;
+function LazyImageRotationAnimation__m_set_1__pO__xGL(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin
   Result := 0;
   l_gl := p_gl;
-  jm_set_1__hO(LazyImageRotationAnimation__uget_animation(this), l_gl);
+  jm_set_1__hO__xGL(LazyImageRotationAnimation__uget_animation(this), l_gl);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -335,13 +335,13 @@ begin
   end;
   Result := 0;
 end;
-function LazyImageRotationAnimation__m_changeBasicColor_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function LazyImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
   Result := 0;
   l_basicColor := p_basicColor;
-  jm_changeBasicColor_1__hO(LazyImageRotationAnimation__uget_animation(this), l_basicColor);
+  jm_changeBasicColor_1__hO__xBasicColor(LazyImageRotationAnimation__uget_animation(this), l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -462,13 +462,13 @@ begin
   Result := jm_isLastFrame_0(LazyImageRotationAnimation__uget_animation(this));
   Exit;
 end;
-function LazyImageRotationAnimation__m_setSequence_1__pA(this: Integer; p_sequence: Integer): Integer;
+function LazyImageRotationAnimation__m_setSequence_1__pA__xintA(this: Integer; p_sequence: Integer): Integer;
 var
   l_sequence: Integer;
 begin
   Result := 0;
   l_sequence := p_sequence;
-  jm_setSequence_1__hA(LazyImageRotationAnimation__uget_animation(this), l_sequence);
+  jm_setSequence_1__hA__xintA(LazyImageRotationAnimation__uget_animation(this), l_sequence);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -488,7 +488,7 @@ begin
   Result := jm_getWidth_0(LazyImageRotationAnimation__uget_animation(this));
   Exit;
 end;
-function LazyImageRotationAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function LazyImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -501,7 +501,7 @@ begin
   l_y := p_y;
   while True do
   begin
-    jm_paintXY_3__hOII(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y);
     if (jexc <> 0) then
     begin
       Break;
@@ -526,7 +526,7 @@ begin
   end;
   Result := 0;
 end;
-function LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -541,7 +541,7 @@ begin
   l_z := p_z;
   while True do
   begin
-    jm_paintThreedXYZ_4__hOIII(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y, l_z);
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y, l_z);
     if (jexc <> 0) then
     begin
       Break;
@@ -584,11 +584,22 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hU(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), RotationAnimation__m_toString_0(this)), jgetf_SPACE(l_commonSeps)), jm_getName_0(l_image)), jgetf_SPACE(l_commonSeps)), jm_getWidth_0(l_image)), jgetf_SPACE(l_commonSeps)), jm_getHeight_0(l_image)));
+  Result := jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), RotationAnimation__m_toString_0(this)), jgetf_SPACE(l_commonSeps)), jm_getName_0(l_image)), jgetf_SPACE(l_commonSeps)), jm_getWidth_0(l_image)), jgetf_SPACE(l_commonSeps)), jm_getHeight_0(l_image)));
   Exit;
 end;
 // jclass ActualRotationAnimation extends RotationAnimation
-// jfield ActualRotationAnimation lazyImageRotationAnimation index
+// jfield ActualRotationAnimation c_animationBehavior lazyImageRotationAnimation index
+function ActualRotationAnimation__initCaptured(this: Integer; p_c_animationBehavior: Integer): Integer;
+begin
+  Result := 0;
+  if (this = 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  ActualRotationAnimation__uset_c_animationBehavior(this, p_c_animationBehavior);
+  Result := this;
+end;
 // jouter ActualRotationAnimation LazyImageRotationAnimation
 var ActualRotationAnimation__sinit: Integer = 0;
 function ActualRotationAnimation__clinit: Integer;
@@ -608,30 +619,30 @@ begin
   Result := 0;
   Result := 0;
 end;
-function LazyImageRotationAnimation__init_1(this: Integer; p_lazyImageRotationAnimation: Integer): Integer;
+function ActualRotationAnimation__init_1(this: Integer; p_lazyImageRotationAnimation: Integer): Integer;
 var
   l_lazyImageRotationAnimation: Integer;
 begin
   Result := 0;
   l_lazyImageRotationAnimation := p_lazyImageRotationAnimation;
-  RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), LazyImageRotationAnimation__uget_animationBehavior(this));
+  RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), ActualRotationAnimation__uget_c_animationBehavior(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  LazyImageRotationAnimation__initFields(this);
-  LazyImageRotationAnimation__uset_lazyImageRotationAnimation(this, l_lazyImageRotationAnimation);
+  ActualRotationAnimation__initFields(this);
+  ActualRotationAnimation__uset_lazyImageRotationAnimation(this, l_lazyImageRotationAnimation);
   Result := 0;
 end;
-function LazyImageRotationAnimation__new_1(p_lazyImageRotationAnimation: Integer): Integer;
+function ActualRotationAnimation__new_1(p_lazyImageRotationAnimation: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  LazyImageRotationAnimation__clinit();
-  this := jnew(jcid_LazyImageRotationAnimation, jsize_LazyImageRotationAnimation);
-  LazyImageRotationAnimation__init_1(this, p_lazyImageRotationAnimation);
+  ActualRotationAnimation__clinit();
+  this := jnew(jcid_ActualRotationAnimation, jsize_ActualRotationAnimation);
+  ActualRotationAnimation__init_1(this, p_lazyImageRotationAnimation);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -639,22 +650,22 @@ begin
   end;
   Result := this;
 end;
-function LazyImageRotationAnimation__m_setFrame_1__pI(this: Integer; p_index: Integer): Integer;
+function ActualRotationAnimation__m_setFrame_1__pI(this: Integer; p_index: Integer): Integer;
 var
   l_index: Integer;
 begin
   Result := 0;
   l_index := p_index;
-  LazyImageRotationAnimation__uset_index(this, l_index);
+  ActualRotationAnimation__uset_index(this, l_index);
   Result := 0;
 end;
-function LazyImageRotationAnimation__m_getFrame_0(this: Integer): Integer;
+function ActualRotationAnimation__m_getFrame_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := LazyImageRotationAnimation__uget_index(this);
+  Result := ActualRotationAnimation__uget_index(this);
   Exit;
 end;
-function LazyImageRotationAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function ActualRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -668,12 +679,12 @@ begin
   l_y := p_y;
   while True do
   begin
-    jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), this);
+    jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), ActualRotationAnimation__uget_jouter(this));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jsetf_animation(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this), jgetf_NULL_INDEX_ANIMATION(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this)));
+    jsetf_animation(ActualRotationAnimation__uget_lazyImageRotationAnimation(this), jgetf_NULL_INDEX_ANIMATION(ActualRotationAnimation__uget_lazyImageRotationAnimation(this)));
     Break;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -686,7 +697,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(LazyImageRotationAnimation__uget_commonStrings(this)), l_e);
+    jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(ActualRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(ActualRotationAnimation__uget_commonStrings(this)), l_e);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -700,7 +711,7 @@ begin
   end;
   Result := 0;
 end;
-function LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
+function ActualRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer; p_z: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -716,12 +727,12 @@ begin
   l_z := p_z;
   while True do
   begin
-    jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), this);
+    jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), ActualRotationAnimation__uget_jouter(this));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jsetf_animation(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this), jgetf_NULL_INDEX_ANIMATION(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this)));
+    jsetf_animation(ActualRotationAnimation__uget_lazyImageRotationAnimation(this), jgetf_NULL_INDEX_ANIMATION(ActualRotationAnimation__uget_lazyImageRotationAnimation(this)));
     Break;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -734,7 +745,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(LazyImageRotationAnimation__uget_commonStrings(this)), l_e);
+    jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(ActualRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(ActualRotationAnimation__uget_commonStrings(this)), l_e);
     if (jexc <> 0) then
     begin
       Result := 0;

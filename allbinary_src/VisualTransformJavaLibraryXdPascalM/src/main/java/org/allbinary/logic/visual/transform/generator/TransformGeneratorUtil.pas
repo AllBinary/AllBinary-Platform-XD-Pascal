@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function TransformGeneratorUtil__m_generate_3__pOOO(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer; p_ownerTransformInfoInterface: Integer): Integer;
+function TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer; p_ownerTransformInfoInterface: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_transformInfoInterface: Integer;
@@ -99,7 +99,7 @@ begin
         Break;
       end;
     end;
-    l_componentInterface := jm_getInstance_3__hOSO(TransformFactory__s_getInstance_0(), l_abeClientInformation, jm_getName_0(l_transformInfoInterface), l_ownerTransformInfoInterface);
+    l_componentInterface := jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface(TransformFactory__s_getInstance_0(), l_abeClientInformation, jm_getName_0(l_transformInfoInterface), l_ownerTransformInfoInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -169,7 +169,7 @@ begin
   end;
   Result := 0;
 end;
-function TransformGeneratorUtil__m_generate_3__pOOO(this: Integer; p_abeClientInformation: Integer; p_transformInfoDomNode: Integer; p_ownerTransformInfoInterface: Integer): Integer;
+function TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface(this: Integer; p_abeClientInformation: Integer; p_transformInfoDomNode: Integer; p_ownerTransformInfoInterface: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_transformInfoDomNode: Integer;
@@ -179,7 +179,7 @@ begin
   l_abeClientInformation := p_abeClientInformation;
   l_transformInfoDomNode := p_transformInfoDomNode;
   l_ownerTransformInfoInterface := p_ownerTransformInfoInterface;
-  jm_generate_3__hOUO(this, l_abeClientInformation, jm_getTransformInfoInterface_0(l_transformInfoDomNode), l_ownerTransformInfoInterface);
+  jm_generate_3__hOUO__xAbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface(this, l_abeClientInformation, jm_getTransformInfoInterface_0(l_transformInfoDomNode), l_ownerTransformInfoInterface);
   if (jexc <> 0) then
   begin
     Result := 0;

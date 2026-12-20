@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function ImageComparator__m_process_2__pOO(this: Integer; p_imageComparisonInfo: Integer; p_point: Integer): Integer;
+function ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint(this: Integer; p_imageComparisonInfo: Integer; p_point: Integer): Integer;
 var
   l_imageComparisonInfo: Integer;
   l_point: Integer;
@@ -68,7 +68,7 @@ begin
   Result := 0;
   l_imageComparisonInfo := p_imageComparisonInfo;
   l_point := p_point;
-  l_isCollsionWithAvoidRectangles := jm_isCollisionWithAvoidRectangles_1__hO(ImageComparator__uget_imageComparatorConstraintsInterface(this), l_point);
+  l_isCollsionWithAvoidRectangles := jm_isCollisionWithAvoidRectangles_1__hO__xGPoint(ImageComparator__uget_imageComparatorConstraintsInterface(this), l_point);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -100,7 +100,7 @@ begin
       Result := 0;
       Exit;
     end;
-    l_colorCacheable := jm_get_1__hO(l_automaticCacheInterface, l_colorInteger);
+    l_colorCacheable := jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -118,7 +118,7 @@ begin
       Result := 0;
       Exit;
     end;
-    l_colorCacheable2 := jm_get_1__hO(l_automaticCacheInterface, l_colorInteger);
+    l_colorCacheable2 := jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -130,7 +130,7 @@ begin
       Result := 0;
       Exit;
     end;
-    if ((jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this), 0, l_point, l_color) <> 0) or (jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this), 1, l_point, l_color2) <> 0)) then
+    if ((jm_isColorAllowed_3__hIOO__xint_GPoint_Color(ImageComparator__uget_imageComparatorConstraintsInterface(this), 0, l_point, l_color) <> 0) or (jm_isColorAllowed_3__hIOO__xint_GPoint_Color(ImageComparator__uget_imageComparatorConstraintsInterface(this), 1, l_point, l_color2) <> 0)) then
     begin
       if (jr_iabs((l_rgb1 - l_rgb2)) <= jm_getTolerance_0(l_imageComparisonInfo)) then
       begin
@@ -138,7 +138,7 @@ begin
       end
       else
       begin
-        jm_add_1__hU(l_imageComparisonInfo, PixelDeltaFactory__s_getInstance_4__hIIII(jm_getX_0(l_point), jm_getY_0(l_point), l_rgb1, l_rgb2));
+        jm_add_1__hU__xPixelDelta(l_imageComparisonInfo, PixelDeltaFactory__s_getInstance_4__hIIII(jm_getX_0(l_point), jm_getY_0(l_point), l_rgb1, l_rgb2));
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -153,7 +153,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageComparator__m_compare_5__pOOOOI(this: Integer; p_bufferedImage1: Integer; p_bufferedImage2: Integer; p_frameOne: Integer; p_frameTwo: Integer; p_tolerance: Integer): Integer;
+function ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int(this: Integer; p_bufferedImage1: Integer; p_bufferedImage2: Integer; p_frameOne: Integer; p_frameTwo: Integer; p_tolerance: Integer): Integer;
 var
   l_bufferedImage1: Integer;
   l_bufferedImage2: Integer;
@@ -167,10 +167,10 @@ begin
   l_frameOne := p_frameOne;
   l_frameTwo := p_frameTwo;
   l_tolerance := p_tolerance;
-  Result := jm_compare_6__hOOOOIS(this, l_bufferedImage1, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+  Result := jm_compare_6__hOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String(this, l_bufferedImage1, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
   Exit;
 end;
-function ImageComparator__m_compare_6__pOOOOIS(this: Integer; p_bufferedImage1: Integer; p_bufferedImage2: Integer; p_frameOne: Integer; p_frameTwo: Integer; p_tolerance: Integer; p_name: Integer): Integer;
+function ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String(this: Integer; p_bufferedImage1: Integer; p_bufferedImage2: Integer; p_frameOne: Integer; p_frameTwo: Integer; p_tolerance: Integer; p_name: Integer): Integer;
 var
   l_bufferedImage1: Integer;
   l_bufferedImage2: Integer;
@@ -180,9 +180,9 @@ var
   l_name: Integer;
   l_imageComparisonInfo: Integer;
   l_indexY: Integer;
-  jfirst_N70214: Boolean;
+  jfirst_N71164: Boolean;
   l_indexX: Integer;
-  jfirst_N70222: Boolean;
+  jfirst_N71172: Boolean;
 begin
   Result := 0;
   l_bufferedImage1 := p_bufferedImage1;
@@ -207,32 +207,32 @@ begin
     Exit;
   end;
   l_indexY := 0;
-  jfirst_N70214 := True;
+  jfirst_N71164 := True;
   while True do
   begin
-    if (not jfirst_N70214) then
+    if (not jfirst_N71164) then
     begin
       l_indexY := (l_indexY + 1);
     end;
-    jfirst_N70214 := False;
+    jfirst_N71164 := False;
     if (not (l_indexY < jgetf_imageHeight(l_imageComparisonInfo))) then
     begin
       Break;
     end;
     l_indexX := 0;
-    jfirst_N70222 := True;
+    jfirst_N71172 := True;
     while True do
     begin
-      if (not jfirst_N70222) then
+      if (not jfirst_N71172) then
       begin
         l_indexX := (l_indexX + 1);
       end;
-      jfirst_N70222 := False;
+      jfirst_N71172 := False;
       if (not (l_indexX < jgetf_imageWidth(l_imageComparisonInfo))) then
       begin
         Break;
       end;
-      jm_process_2__hOU(this, l_imageComparisonInfo, jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_indexX, l_indexY));
+      jm_process_2__hOU__xImageComparisonResult_GPoint(this, l_imageComparisonInfo, jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_indexX, l_indexY));
       if (jexc <> 0) then
       begin
         Break;

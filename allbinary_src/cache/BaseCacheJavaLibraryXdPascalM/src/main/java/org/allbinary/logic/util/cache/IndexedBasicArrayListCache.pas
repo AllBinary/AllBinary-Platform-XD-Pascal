@@ -91,7 +91,7 @@ function IndexedBasicArrayListCache__m_init_1__pI(this: Integer; p_size: Integer
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N66844: Boolean;
+  jfirst_N67157: Boolean;
 begin
   Result := 0;
   l_size := p_size;
@@ -104,14 +104,14 @@ begin
       Exit;
     end;
     l_index := (l_size - 1);
-    jfirst_N66844 := True;
+    jfirst_N67157 := True;
     while True do
     begin
-      if (not jfirst_N66844) then
+      if (not jfirst_N67157) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N66844 := False;
+      jfirst_N67157 := False;
       if (not (l_index >= IndexedBasicArrayListCache__uget_size(this))) then
       begin
         Break;

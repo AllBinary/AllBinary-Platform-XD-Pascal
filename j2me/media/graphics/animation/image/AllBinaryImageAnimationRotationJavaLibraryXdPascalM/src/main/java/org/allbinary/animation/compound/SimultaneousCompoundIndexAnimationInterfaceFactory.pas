@@ -94,10 +94,10 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_getOrCreate_1__hA(this, l_animationInterfaceArray);
+  Result := jm_getOrCreate_1__hA__xIndexedAnimationA(this, l_animationInterfaceArray);
   Exit;
 end;
-function SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA(this: Integer; p_animationInterfaceArray: Integer): Integer;
+function SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA(this: Integer; p_animationInterfaceArray: Integer): Integer;
 var
   l_animationInterfaceArray: Integer;
 begin
@@ -112,7 +112,7 @@ begin
   Result := SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this);
   Exit;
 end;
-function SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+function SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this: Integer; p_scaleProperties: Integer): Integer;
 var
   l_scaleProperties: Integer;
 begin

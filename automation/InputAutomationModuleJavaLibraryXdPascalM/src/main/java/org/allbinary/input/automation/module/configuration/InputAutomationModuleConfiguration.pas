@@ -73,7 +73,7 @@ begin
     Exit;
   end;
   InputAutomationModuleConfiguration__initFields(this);
-  jm_init_2__hOO(this, l_abeClientInformation, l_node);
+  jm_init_2__hOO__xAbeClientInformationInterface_Node(this, l_abeClientInformation, l_node);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -125,7 +125,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_init_1__hO(this, l_abeClientInformation);
+  jm_init_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -161,13 +161,13 @@ begin
     Exit;
   end;
   InputAutomationModuleConfiguration__initFields(this);
-  jm_setInputAutomationModuleInterface_1__hO(this, l_inputAutomationModuleInterface);
+  jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface(this, l_inputAutomationModuleInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setClassName_1__hS(this, jr_classNameOf(InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this)));
+  jm_setClassName_1__hS(this, jm_getName_0(Object__m_getClass_0(InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -190,7 +190,7 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationModuleConfiguration__m_init_2__pOO(this: Integer; p_abeClientInformation: Integer; p_node: Integer): Integer;
+function InputAutomationModuleConfiguration__m_init_2__pOO__xAbeClientInformationInterface_Node(this: Integer; p_abeClientInformation: Integer; p_node: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_node: Integer;
@@ -208,7 +208,7 @@ begin
   end;
   if (l_nodeList <> 0) then
   begin
-    l_classNameNode := DomSearchHelper__s_getNode_2__hSO(DynamicObjectData__sget_NAME(), l_nodeList);
+    l_classNameNode := DomSearchHelper__s_getNode_2__hSO__xString_NodeList(DynamicObjectData__sget_NAME(), l_nodeList);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -216,13 +216,13 @@ begin
     end;
     if (l_classNameNode <> 0) then
     begin
-      jm_setClassName_1__hS(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_classNameNode));
+      jm_setClassName_1__hS(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_classNameNode));
       if (jexc <> 0) then
       begin
         Result := 0;
         Exit;
       end;
-      jm_init_1__hO(this, l_abeClientInformation);
+      jm_init_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -250,7 +250,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationModuleConfiguration__m_init_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function InputAutomationModuleConfiguration__m_init_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_e: Integer;
@@ -269,7 +269,7 @@ begin
     begin
       Break;
     end;
-    jm_setInputAutomationModuleInterface_1__hO(this, jm_getInstance_2__hOO(jm_getInstance_0(AbeFactory__s_getInstance_0()), l_abeClientInformation, InputAutomationModuleConfiguration__u_getClassName_0(this)));
+    jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface(this, jm_getInstance_2__hOO(jm_getInstance_0(AbeFactory__s_getInstance_0()), l_abeClientInformation, InputAutomationModuleConfiguration__u_getClassName_0(this)));
     if (jexc <> 0) then
     begin
       Break;
@@ -300,7 +300,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationModuleConfiguration__m_toDomNode_1__pO(this: Integer; p_document: Integer): Integer;
+function InputAutomationModuleConfiguration__m_toDomNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -320,7 +320,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_node, l_classNameNode);
+  jm_appendChild_1__hO__xNode(l_node, l_classNameNode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -377,7 +377,7 @@ begin
   Result := InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this);
   Exit;
 end;
-function InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO(this: Integer; p_inputAutomationModuleInterface: Integer): Integer;
+function InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO__xInputAutomationModuleFactoryInterface(this: Integer; p_inputAutomationModuleInterface: Integer): Integer;
 var
   l_inputAutomationModuleInterface: Integer;
 begin

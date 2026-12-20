@@ -104,7 +104,7 @@ var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68511: Boolean;
+  jfirst_N68760: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -131,14 +131,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N68511 := True;
+    jfirst_N68760 := True;
     while True do
     begin
-      if (not jfirst_N68511) then
+      if (not jfirst_N68760) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N68511 := False;
+      jfirst_N68760 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

@@ -52,10 +52,11 @@ begin
   end;
   Result := this;
 end;
-function WorkFlowHelperFactory__m_getInstance_2__pOO(this: Integer; p_hashMap: Integer; p_pageContext: Integer): Integer;
+function WorkFlowHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(this: Integer; p_hashMap: Integer; p_pageContext: Integer): Integer;
 var
   l_hashMap: Integer;
   l_pageContext: Integer;
+  jreturn_N69212: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -63,7 +64,12 @@ begin
   l_pageContext := p_pageContext;
   while True do
   begin
-    Result := WorkFlowHelper__new_2(l_hashMap, l_pageContext);
+    jreturn_N69212 := WorkFlowHelper__new_2(l_hashMap, l_pageContext);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69212;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

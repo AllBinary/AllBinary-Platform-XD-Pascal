@@ -51,7 +51,7 @@ begin
   Result := WizardWebStoreAdminUser__new_0();
   Exit;
 end;
-function WizardWebStoreAdminUserFactory__m_getInstance_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function WizardWebStoreAdminUserFactory__m_getInstance_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
 begin

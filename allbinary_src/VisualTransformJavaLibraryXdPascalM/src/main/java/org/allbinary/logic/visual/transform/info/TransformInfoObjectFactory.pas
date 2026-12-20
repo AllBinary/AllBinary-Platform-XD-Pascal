@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function TransformInfoObjectFactory__m_getInstance_2__pOO(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer): Integer;
+function TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_transformInfoInterface: Integer;
@@ -83,6 +83,7 @@ var
   l_classes: Integer;
   l_anyType: Integer;
   l_stringBuffer: Integer;
+  jreturn_N71052: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -114,7 +115,7 @@ begin
     begin
       Break;
     end;
-    jr_aset(l_classes, 0, jr_str(jls_568bc629349184b5));
+    jr_aset(l_classes, 0, jr_classObject(jcid_TransformInfoInterface));
     if (jexc <> 0) then
     begin
       Break;
@@ -124,7 +125,7 @@ begin
     begin
       Break;
     end;
-    l_anyType := jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getObjectFile_0(l_transformInfoInterface), l_classes, l_params);
+    l_anyType := jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getObjectFile_0(l_transformInfoInterface), l_classes, l_params);
     if (jexc <> 0) then
     begin
       Break;
@@ -173,7 +174,12 @@ begin
         end;
       end;
     end;
-    Result := l_anyType;
+    jreturn_N71052 := l_anyType;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71052;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -256,7 +262,6 @@ begin
   Result := 0;
 end;
 // jstr jls_161d681420b1476a "Creating View: "
-// jstr jls_568bc629349184b5 "TransformInfoInterface"
 // jstr jls_7c2b26491adf4cb3 "~000ANo Such View Name: "
 // jstr jls_8fb77cda0351acea "~000ANo Such View Object: "
 // jstr jls_c515dbf005e41a57 "Failed To Get Instance: "

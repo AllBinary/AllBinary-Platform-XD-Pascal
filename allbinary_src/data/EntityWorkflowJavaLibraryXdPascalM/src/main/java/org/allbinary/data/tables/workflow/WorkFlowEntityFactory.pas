@@ -76,13 +76,19 @@ begin
 end;
 function WorkFlowEntityFactory__m_create2_0(this: Integer): Integer;
 var
+  jreturn_N71201: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := WorkFlowEntity__new_0();
+    jreturn_N71201 := WorkFlowEntity__new_0();
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71201;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

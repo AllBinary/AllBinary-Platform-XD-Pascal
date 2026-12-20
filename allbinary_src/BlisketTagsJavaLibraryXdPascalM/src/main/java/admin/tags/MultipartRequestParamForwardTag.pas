@@ -63,7 +63,7 @@ begin
   MultipartRequestParamForwardTag__uset_command(this, l_command);
   Result := 0;
 end;
-function MultipartRequestParamForwardTag__m_setParamVector_1__pO(this: Integer; p_paramVector: Integer): Integer;
+function MultipartRequestParamForwardTag__m_setParamVector_1__pO__xBasicArrayList(this: Integer; p_paramVector: Integer): Integer;
 var
   l_paramVector: Integer;
 begin
@@ -77,6 +77,7 @@ var
   l_parentTag: Integer;
   l_hashMap: Integer;
   l_multipartRequestParamForwardHelper: Integer;
+  jreturn_N70168: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -97,7 +98,7 @@ begin
     begin
       Break;
     end;
-    jm_put_2__hSO(l_hashMap, AbTagData__sget_PARENT(), l_parentTag);
+    jm_put_2__hSO__xString_HelperTag(l_hashMap, AbTagData__sget_PARENT(), l_parentTag);
     if (jexc <> 0) then
     begin
       Break;
@@ -112,7 +113,12 @@ begin
     begin
       Break;
     end;
-    Result := Tag__sget_SKIP_BODY();
+    jreturn_N70168 := Tag__sget_SKIP_BODY();
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70168;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

@@ -38,7 +38,7 @@ begin
     Exit;
   end;
   UpdateValidationUserView__initFields(this);
-  UpdateValidationUserView__uset_user(this, NewUserFactory__s_getInstance_1__hO(l_transformInfoInterface));
+  UpdateValidationUserView__uset_user(this, NewUserFactory__s_getInstance_1__hO__xTransformInfoInterface(l_transformInfoInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -63,6 +63,9 @@ begin
 end;
 function UpdateValidationUserView__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N72835: Integer;
+  jreturn_N72906: Integer;
+  jreturn_N72929: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -78,15 +81,30 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N72835 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72835;
       Exit;
     end;
     if (jm_isValid_0(UpdateValidationUserView__uget_user(this)) = 0) then
     begin
-      Result := 0;
+      jreturn_N72906 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72906;
       Exit;
     end;
-    Result := 1;
+    jreturn_N72929 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72929;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -115,6 +133,7 @@ end;
 function UpdateValidationUserView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N73486: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -149,7 +168,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N73486 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73486;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -181,7 +205,7 @@ begin
   Result := 0;
   Exit;
 end;
-function UpdateValidationUserView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function UpdateValidationUserView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

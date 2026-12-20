@@ -70,7 +70,7 @@ begin
   Result := (ViewPosition__m_getZ_0(this) - jm_getZP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this)));
   Exit;
 end;
-function TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO(this: Integer; p_tiledLayer: Integer): Integer;
+function TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer(this: Integer; p_tiledLayer: Integer): Integer;
 var
   l_tiledLayer: Integer;
 begin

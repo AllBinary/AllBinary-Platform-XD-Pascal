@@ -28,13 +28,13 @@ begin
     Exit;
   end;
   XmlOptionItemsTag__initFields(this);
-  jm_setTagHelperFactory_1__hO(this, XmlOptionItemsHelperFactory__new_0());
+  jm_setTagHelperFactory_1__hO__xXmlOptionItemsHelperFactory(this, XmlOptionItemsHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTagRequestHelperFactory_1__hO(this, XmlOptionItemsRequestHelperFactory__new_0());
+  jm_setTagRequestHelperFactory_1__hO__xXmlOptionItemsRequestHelperFactory(this, XmlOptionItemsRequestHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;

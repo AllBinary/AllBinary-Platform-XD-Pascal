@@ -49,7 +49,8 @@ var
   l_files: Integer;
   l_abFileArray: Integer;
   l_index: Integer;
-  jfirst_N66825: Boolean;
+  jfirst_N67620: Boolean;
+  jreturn_N67787: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -63,14 +64,14 @@ begin
       Break;
     end;
     l_index := (jr_alen(l_files) - 1);
-    jfirst_N66825 := True;
+    jfirst_N67620 := True;
     while True do
     begin
-      if (not jfirst_N66825) then
+      if (not jfirst_N67620) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N66825 := False;
+      jfirst_N67620 := False;
       if (not (l_index >= 0)) then
       begin
         Break;
@@ -85,7 +86,12 @@ begin
     begin
       Break;
     end;
-    Result := l_abFileArray;
+    jreturn_N67787 := l_abFileArray;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N67787;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -111,6 +117,7 @@ end;
 function FileWrapperUtil__s_wrapFile_1__pO(p_file: Integer): Integer;
 var
   l_file: Integer;
+  jreturn_N67979: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -118,7 +125,12 @@ begin
   l_file := p_file;
   while True do
   begin
-    Result := AbFile__new_1(l_file);
+    jreturn_N67979 := AbFile__new_1(l_file);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N67979;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

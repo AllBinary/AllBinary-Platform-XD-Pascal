@@ -77,7 +77,7 @@ begin
   l_databaseHashMap := p_databaseHashMap;
   l_propertiesHashMap := p_propertiesHashMap;
   l_pageContext := p_pageContext;
-  TransformInfoHttp__init_3(this, l_databaseHashMap, l_propertiesHashMap, l_pageContext);
+  TransformInfoHttp__init_c_3(this, l_databaseHashMap, l_propertiesHashMap, l_pageContext);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -123,7 +123,7 @@ begin
       Exit;
     end;
   end;
-  jm_setStoreName_1__hO(this, jm_get_1__hS(l_databaseHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())));
+  jm_setStoreName_1__hO__xString(this, jm_get_1__hS(l_databaseHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -218,7 +218,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getStoreName_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getStoreName_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;

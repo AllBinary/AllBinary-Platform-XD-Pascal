@@ -76,7 +76,7 @@ begin
   end;
   Result := this;
 end;
-function Waypoint__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function Waypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
   l_geographicMapCompositeInterface: Integer;
@@ -136,27 +136,27 @@ end;
 function Waypoint__m_releaseCachedPaths_0(this: Integer): Integer;
 var
   l_columnIndex: Integer;
-  jfirst_N80662: Boolean;
+  jfirst_N80685: Boolean;
   l_rowIndex: Integer;
-  jfirst_N80670: Boolean;
+  jfirst_N80693: Boolean;
   l_pathsList: Integer;
 begin
   Result := 0;
   l_columnIndex := jr_alen(Waypoint__uget_paths(this));
-  jfirst_N80662 := True;
+  jfirst_N80685 := True;
   while True do
   begin
-    jfirst_N80662 := False;
+    jfirst_N80685 := False;
     l_columnIndex := l_columnIndex - 1;
     if (not (l_columnIndex >= 0)) then
     begin
       Break;
     end;
     l_rowIndex := jr_alen(Waypoint__uget_paths(this));
-    jfirst_N80670 := True;
+    jfirst_N80693 := True;
     while True do
     begin
-      jfirst_N80670 := False;
+      jfirst_N80693 := False;
       l_rowIndex := l_rowIndex - 1;
       if (not (l_rowIndex >= 0)) then
       begin
@@ -188,7 +188,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint__m_getPathsListFromCacheOnly_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function Waypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
 begin
@@ -197,7 +197,7 @@ begin
   Result := jr_aget(jr_aget(Waypoint__uget_paths(this), jm_getColumn_0(l_geographicMapCellPosition)), jm_getRow_0(l_geographicMapCellPosition));
   Exit;
 end;
-function Waypoint__m_getPathsListRunnable_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function Waypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
   l_pathsList: Integer;
@@ -228,12 +228,12 @@ begin
   Result := l_pathsList;
   Exit;
 end;
-function Waypoint__m_getEndGeographicMapCellPosition_1__pO(this: Integer; p_startGeographicMapCellPosition: Integer): Integer;
+function Waypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: Integer; p_startGeographicMapCellPosition: Integer): Integer;
 var
   l_startGeographicMapCellPosition: Integer;
   l_endGeographicMapCellPosition: Integer;
   l_index: Integer;
-  jfirst_N81540: Boolean;
+  jfirst_N81563: Boolean;
 begin
   Result := 0;
   l_startGeographicMapCellPosition := p_startGeographicMapCellPosition;
@@ -246,14 +246,14 @@ begin
   if (l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) then
   begin
     l_index := (jm_size_0(Waypoint__uget_endList(this)) - 1);
-    jfirst_N81540 := True;
+    jfirst_N81563 := True;
     while True do
     begin
-      if (not jfirst_N81540) then
+      if (not jfirst_N81563) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N81540 := False;
+      jfirst_N81563 := False;
       if (not (l_index >= 0)) then
       begin
         Break;
@@ -277,7 +277,7 @@ begin
   Result := l_endGeographicMapCellPosition;
   Exit;
 end;
-function Waypoint__m_createPaths_1__pO(this: Integer; p_startGeographicMapCellPosition: Integer): Integer;
+function Waypoint__m_createPaths_1__pO__xGeographicMapCellPosition(this: Integer; p_startGeographicMapCellPosition: Integer): Integer;
 var
   l_startGeographicMapCellPosition: Integer;
   l_endGeographicMapCellPosition: Integer;
@@ -369,7 +369,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_pathFindingInfo := jm_getInstancePathFindingInfo_2__hOA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray);
+  l_pathFindingInfo := jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -393,7 +393,7 @@ begin
   Result := l_list;
   Exit;
 end;
-function Waypoint__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function Waypoint__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -407,7 +407,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint__m_onBuildingEvent_1__pO(this: Integer; p_event: Integer): Integer;
+function Waypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent(this: Integer; p_event: Integer): Integer;
 var
   l_event: Integer;
 begin
@@ -424,26 +424,26 @@ end;
 function Waypoint__m_clearPaths_0(this: Integer): Integer;
 var
   l_columnIndex: Integer;
-  jfirst_N83161: Boolean;
+  jfirst_N83184: Boolean;
   l_rowIndex: Integer;
-  jfirst_N83169: Boolean;
+  jfirst_N83192: Boolean;
 begin
   Result := 0;
   l_columnIndex := jr_alen(Waypoint__uget_paths(this));
-  jfirst_N83161 := True;
+  jfirst_N83184 := True;
   while True do
   begin
-    jfirst_N83161 := False;
+    jfirst_N83184 := False;
     l_columnIndex := l_columnIndex - 1;
     if (not (l_columnIndex >= 0)) then
     begin
       Break;
     end;
     l_rowIndex := jr_alen(Waypoint__uget_paths(this));
-    jfirst_N83169 := True;
+    jfirst_N83192 := True;
     while True do
     begin
-      jfirst_N83169 := False;
+      jfirst_N83192 := False;
       l_rowIndex := l_rowIndex - 1;
       if (not (l_rowIndex >= 0)) then
       begin
@@ -484,7 +484,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint__m_visit_1__pO(this: Integer; p_unitLayer: Integer): Integer;
+function Waypoint__m_visit_1__pO__xPathFindingLayerInterface(this: Integer; p_unitLayer: Integer): Integer;
 var
   l_unitLayer: Integer;
   l_size: Integer;

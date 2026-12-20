@@ -36,13 +36,19 @@ begin
 end;
 function Life__s_createLife_0: Integer;
 var
+  jreturn_N66089: Integer;
   l_e: Integer;
 begin
   Result := 0;
   Life__clinit();
   while True do
   begin
-    Result := Life__new_2(jr_i16(0), jr_i16(0));
+    jreturn_N66089 := Life__new_2(jr_i16(0), jr_i16(0));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N66089;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

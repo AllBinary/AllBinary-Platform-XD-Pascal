@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO(this: Integer; p_customizerTransformInfoInterface: Integer; p_transformInfoInterface: Integer): Integer;
+function CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface(this: Integer; p_customizerTransformInfoInterface: Integer; p_transformInfoInterface: Integer): Integer;
 var
   l_customizerTransformInfoInterface: Integer;
   l_transformInfoInterface: Integer;
@@ -108,7 +108,7 @@ begin
     Exit;
   end;
   l_httpTransformInfoInterface := l_customizerTransformInfoInterface;
-  l_customizedTransformInfoInterface := jm_get_3__hSUU(l_transformInfoEntityInterface, l_viewName, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
+  l_customizedTransformInfoInterface := jm_get_3__hSUU__xString_HashMap_PageContext(l_transformInfoEntityInterface, l_viewName, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -117,7 +117,7 @@ begin
   Result := l_customizedTransformInfoInterface;
   Exit;
 end;
-function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO(this: Integer; p_customizerTransformInfoInterface: Integer; p_transformInfoInterface: Integer): Integer;
+function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface(this: Integer; p_customizerTransformInfoInterface: Integer; p_transformInfoInterface: Integer): Integer;
 var
   l_customizerTransformInfoInterface: Integer;
   l_transformInfoInterface: Integer;
@@ -151,16 +151,16 @@ begin
     Exit;
   end;
   l_httpTransformInfoInterface := l_customizerTransformInfoInterface;
-  l_customizedTransformInfoInterface := jm_get_3__hSUU(l_transformInfoEntityInterface, l_viewName, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
+  l_customizedTransformInfoInterface := jm_get_3__hSUU__xString_HashMap_PageContext(l_transformInfoEntityInterface, l_viewName, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Result := jm_getTransformInfoObjectConfigComponentNodes_1__hO(this, l_customizedTransformInfoInterface);
+  Result := jm_getTransformInfoObjectConfigComponentNodes_1__hO__xTransformInfoInterface(this, l_customizedTransformInfoInterface);
   Exit;
 end;
-function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO(this: Integer; p_transformInfoInterface: Integer): Integer;
+function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO__xTransformInfoInterface(this: Integer; p_transformInfoInterface: Integer): Integer;
 var
   l_transformInfoInterface: Integer;
   l_transformInfoObjectConfigInterface: Integer;
@@ -185,7 +185,7 @@ begin
   Result := jm_getTransforms_0(l_transformInfoObjectConfigInterface);
   Exit;
 end;
-function CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO(this: Integer; p_transformInfoInterface: Integer): Integer;
+function CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO__xTransformInfoInterface(this: Integer; p_transformInfoInterface: Integer): Integer;
 var
   l_transformInfoInterface: Integer;
   l_transformInfoObjectConfigInterface: Integer;
@@ -210,7 +210,7 @@ begin
   Result := jm_getGroupTransforms_0(l_transformInfoObjectConfigInterface);
   Exit;
 end;
-function CustomizerUtil__m_insert_2__pOO(this: Integer; p_transformInfoInterface: Integer; p_domNodeInterface: Integer): Integer;
+function CustomizerUtil__m_insert_2__pOO__xTransformInfoInterface_DomNodeInterface(this: Integer; p_transformInfoInterface: Integer; p_domNodeInterface: Integer): Integer;
 var
   l_transformInfoInterface: Integer;
   l_domNodeInterface: Integer;
@@ -221,7 +221,7 @@ var
   l_stringBuffer: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N75553: Boolean;
+  jfirst_N76710: Boolean;
   l_transformInfo: Integer;
   l_viewNameOfViewToBeModified: Integer;
   l_httpTransformInfoInterface: Integer;
@@ -245,7 +245,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_allViewsToBeModified := jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO(this, l_transformInfoInterface);
+  l_allViewsToBeModified := jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface(this, l_transformInfoInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -257,13 +257,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(l_domNodeInterface, l_document));
+  jm_appendChild_1__hU__xNode(l_document, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_documentString := XmlDocumentHelper__s_toString_1__hO(l_document);
+  l_documentString := XmlDocumentHelper__s_toString_1__hO__xDocument(l_document);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -321,14 +321,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N75553 := True;
+  jfirst_N76710 := True;
   while True do
   begin
-    if (not jfirst_N75553) then
+    if (not jfirst_N76710) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75553 := False;
+    jfirst_N76710 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -372,7 +372,7 @@ begin
       end;
     end;
     l_httpTransformInfoInterface := l_transformInfoInterface;
-    l_specifiedTransformInfoInterface := jm_get_3__hSUU(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
+    l_specifiedTransformInfoInterface := jm_get_3__hSUU__xString_HashMap_PageContext(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
     if (jexc <> 0) then
     begin
       Break;
@@ -461,7 +461,7 @@ begin
           Break;
         end;
       end;
-      jm_write_2__hOS(this, l_specifiedTransformInfoInterface, l_documentString);
+      jm_write_2__hOS__xTransformInfoInterface_String(this, l_specifiedTransformInfoInterface, l_documentString);
       if (jexc <> 0) then
       begin
         Break;
@@ -475,7 +475,7 @@ begin
   end;
   Result := 0;
 end;
-function CustomizerUtil__m_write_2__pOS(this: Integer; p_specifiedTransformInfoInterface: Integer; p_documentString: Integer): Integer;
+function CustomizerUtil__m_write_2__pOS__xTransformInfoInterface_String(this: Integer; p_specifiedTransformInfoInterface: Integer; p_documentString: Integer): Integer;
 var
   l_specifiedTransformInfoInterface: Integer;
   l_documentString: Integer;
@@ -513,7 +513,7 @@ begin
   end;
   Result := 0;
 end;
-function CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO(this: Integer; p_transformInfoInterface: Integer): Integer;
+function CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO__xTransformInfoInterface(this: Integer; p_transformInfoInterface: Integer): Integer;
 var
   l_transformInfoInterface: Integer;
   l_transformInfoObjectConfigInterface: Integer;
@@ -521,7 +521,7 @@ var
   l_transformInfoEntityInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77610: Boolean;
+  jfirst_N78767: Boolean;
   l_nextTransformInfoInterface: Integer;
   l_viewNameOfViewToBeModified: Integer;
   l_httpTransformInfoInterface: Integer;
@@ -563,14 +563,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N77610 := True;
+  jfirst_N78767 := True;
   while True do
   begin
-    if (not jfirst_N77610) then
+    if (not jfirst_N78767) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77610 := False;
+    jfirst_N78767 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -586,7 +586,7 @@ begin
       Break;
     end;
     l_httpTransformInfoInterface := l_transformInfoInterface;
-    l_specifiedTransformInfoInterface := jm_get_3__hSUU(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
+    l_specifiedTransformInfoInterface := jm_get_3__hSUU__xString_HashMap_PageContext(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface));
     if (jexc <> 0) then
     begin
       Break;

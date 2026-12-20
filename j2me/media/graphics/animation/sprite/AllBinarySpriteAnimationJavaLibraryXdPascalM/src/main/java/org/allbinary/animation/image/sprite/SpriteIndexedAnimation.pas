@@ -77,19 +77,19 @@ function SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(this: Integ
 var
   l_basicColor: Integer;
   l_index: Integer;
-  jfirst_N71597: Boolean;
+  jfirst_N73797: Boolean;
 begin
   Result := 0;
   l_basicColor := p_basicColor;
   l_index := 0;
-  jfirst_N71597 := True;
+  jfirst_N73797 := True;
   while True do
   begin
-    if (not jfirst_N71597) then
+    if (not jfirst_N73797) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71597 := False;
+    jfirst_N73797 := False;
     if (not (l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))) then
     begin
       Break;

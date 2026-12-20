@@ -55,7 +55,7 @@ begin
   end;
   Result := this;
 end;
-function CollidableVehicleBehavior__m_collide_2__pOO(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
+function CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collidableInterfaceCompositeInterface: Integer;
@@ -108,7 +108,7 @@ begin
   end;
   Result := 0;
 end;
-function CollidableVehicleBehavior__m_collideInterface_2__pOO(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
+function CollidableVehicleBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: Integer; p_ownerLayer: Integer; p_collidableInterfaceCompositeInterface: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_collidableInterfaceCompositeInterface: Integer;
@@ -124,7 +124,7 @@ begin
   end;
   Result := 0;
 end;
-function CollidableVehicleBehavior__m_collideVehicle_2__pOO(this: Integer; p_ownerLayer: Integer; p_vehiclePropertiesCompositeInterface: Integer): Integer;
+function CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface(this: Integer; p_ownerLayer: Integer; p_vehiclePropertiesCompositeInterface: Integer): Integer;
 var
   l_ownerLayer: Integer;
   l_vehiclePropertiesCompositeInterface: Integer;
@@ -215,7 +215,7 @@ begin
   CollidableVehicleBehavior__uset_totalImpactVelocity(this, (l_impactVelocityX + l_impactVelocityY));
   Result := 0;
 end;
-function CollidableVehicleBehavior__m_collideFriction_1__pO(this: Integer; p_vehiclePropertiesCompositeInterface: Integer): Integer;
+function CollidableVehicleBehavior__m_collideFriction_1__pO__xVehiclePropertiesCompositeInterface(this: Integer; p_vehiclePropertiesCompositeInterface: Integer): Integer;
 var
   l_vehiclePropertiesCompositeInterface: Integer;
   l_vehicleFrictionProperties: Integer;

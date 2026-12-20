@@ -73,7 +73,7 @@ begin
   Result := BasicGeographicMapUtil__sget_instance();
   Exit;
 end;
-function BasicGeographicMapUtil__m_getBorderingRow_2__pIO(this: Integer; p_direction: Integer; p_oldGeographicMapCellPosition: Integer): Integer;
+function BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition(this: Integer; p_direction: Integer; p_oldGeographicMapCellPosition: Integer): Integer;
 var
   l_direction: Integer;
   l_oldGeographicMapCellPosition: Integer;
@@ -126,7 +126,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicGeographicMapUtil__m_getBorderingColumn_2__pIO(this: Integer; p_direction: Integer; p_oldGeographicMapCellPosition: Integer): Integer;
+function BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition(this: Integer; p_direction: Integer; p_oldGeographicMapCellPosition: Integer): Integer;
 var
   l_direction: Integer;
   l_oldGeographicMapCellPosition: Integer;
@@ -179,7 +179,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicGeographicMapUtil__m_isSameCellPosition_2__pOO(this: Integer; p_fromGeographicMapCellPosition: Integer; p_toGeographicMapCellPosition: Integer): Integer;
+function BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this: Integer; p_fromGeographicMapCellPosition: Integer; p_toGeographicMapCellPosition: Integer): Integer;
 var
   l_fromGeographicMapCellPosition: Integer;
   l_toGeographicMapCellPosition: Integer;
@@ -227,7 +227,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA(this: Integer; p_geographicMapInterfaceArray: Integer): Integer;
+function BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA(this: Integer; p_geographicMapInterfaceArray: Integer): Integer;
 var
   l_geographicMapInterfaceArray: Integer;
   l_tiledLayerArray: Integer;
@@ -240,10 +240,10 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_getAllBinaryTiledLayerArray_3__hAAI(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0);
+  Result := jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0);
   Exit;
 end;
-function BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI(this: Integer; p_geographicMapInterfaceArray: Integer; p_tiledLayerArray: Integer; p_startIndex: Integer): Integer;
+function BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int(this: Integer; p_geographicMapInterfaceArray: Integer; p_tiledLayerArray: Integer; p_startIndex: Integer): Integer;
 var
   l_geographicMapInterfaceArray: Integer;
   l_tiledLayerArray: Integer;
@@ -295,7 +295,7 @@ begin
   Result := l_tiledLayerArray;
   Exit;
 end;
-function BasicGeographicMapUtil__m_move_3__pAII(this: Integer; p_geographicMapInterfaceArray: Integer; p_dx: Integer; p_dy: Integer): Integer;
+function BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int(this: Integer; p_geographicMapInterfaceArray: Integer; p_dx: Integer; p_dy: Integer): Integer;
 var
   l_geographicMapInterfaceArray: Integer;
   l_dx: Integer;
@@ -339,7 +339,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicGeographicMapUtil__m_setPosition_3__pAII(this: Integer; p_geographicMapInterfaceArray: Integer; p_x: Integer; p_y: Integer): Integer;
+function BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int(this: Integer; p_geographicMapInterfaceArray: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_geographicMapInterfaceArray: Integer;
   l_x: Integer;

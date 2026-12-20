@@ -37,7 +37,7 @@ var
 begin
   Result := 0;
   l_databaseConnectionInfoInterface := p_databaseConnectionInfoInterface;
-  AbDatabaseManagement__init_1(this, l_databaseConnectionInfoInterface);
+  AbDatabaseManagement__init_b_1(this, l_databaseConnectionInfoInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -66,18 +66,24 @@ var
   l_CUSTOMERDB: Integer;
   l_CUSTOMERDBUSER: Integer;
   l_CUSTOMERDBPASSWORD: Integer;
+  jreturn_N76829: Integer;
   l_INVENTORYDB: Integer;
   l_INVENTORYDBUSER: Integer;
   l_INVENTORYDBPASSWORD: Integer;
+  jreturn_N77105: Integer;
   l_HISTORYDB: Integer;
   l_HISTORYDBUSER: Integer;
   l_HISTORYDBPASSWORD: Integer;
+  jreturn_N77381: Integer;
   l_STATICPAGESDB: Integer;
   l_STATICPAGESDBUSER: Integer;
   l_STATICPAGESDBPASSWORD: Integer;
+  jreturn_N77657: Integer;
   l_LOGDB: Integer;
   l_LOGDBUSER: Integer;
   l_LOGDBPASSWORD: Integer;
+  jreturn_N77933: Integer;
+  jreturn_N78015: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -135,7 +141,12 @@ begin
       begin
         Break;
       end;
-      Result := 0;
+      jreturn_N76829 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N76829;
       Exit;
     end;
     l_INVENTORYDB := jm_getName_0(InitDbCrypted__uget_inventoryDbInitInfo(this));
@@ -160,7 +171,12 @@ begin
       begin
         Break;
       end;
-      Result := 0;
+      jreturn_N77105 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N77105;
       Exit;
     end;
     l_HISTORYDB := jm_getName_0(InitDbCrypted__uget_historyDbInitInfo(this));
@@ -185,7 +201,12 @@ begin
       begin
         Break;
       end;
-      Result := 0;
+      jreturn_N77381 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N77381;
       Exit;
     end;
     l_STATICPAGESDB := jm_getName_0(InitDbCrypted__uget_staticpagesDbInitInfo(this));
@@ -210,7 +231,12 @@ begin
       begin
         Break;
       end;
-      Result := 0;
+      jreturn_N77657 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N77657;
       Exit;
     end;
     l_LOGDB := jm_getName_0(InitDbCrypted__uget_logDbInitInfo(this));
@@ -235,7 +261,12 @@ begin
       begin
         Break;
       end;
-      Result := 0;
+      jreturn_N77933 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N77933;
       Exit;
     end;
     jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jgetf_END(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_USERS(this));
@@ -243,7 +274,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N78015 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78015;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -269,12 +305,18 @@ end;
 function InitDbCrypted__m_addDatabases_0(this: Integer): Integer;
 var
   l_CUSTOMERDB: Integer;
+  jreturn_N78562: Integer;
   l_INVENTORYDB: Integer;
+  jreturn_N78730: Integer;
   l_HISTORYDB: Integer;
+  jreturn_N78898: Integer;
   l_STATICPAGESDB: Integer;
+  jreturn_N79066: Integer;
   l_LOGDB: Integer;
+  jreturn_N79234: Integer;
   l_file: Integer;
   l_idOutData: Integer;
+  jreturn_N79446: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -322,7 +364,12 @@ begin
       begin
         Break;
       end;
-      Result := 0;
+      jreturn_N78562 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N78562;
       Exit;
     end;
     l_INVENTORYDB := jm_getName_0(InitDbCrypted__uget_inventoryDbInitInfo(this));
@@ -337,7 +384,12 @@ begin
       begin
         Break;
       end;
-      Result := 0;
+      jreturn_N78730 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N78730;
       Exit;
     end;
     l_HISTORYDB := jm_getName_0(InitDbCrypted__uget_historyDbInitInfo(this));
@@ -352,7 +404,12 @@ begin
       begin
         Break;
       end;
-      Result := 0;
+      jreturn_N78898 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N78898;
       Exit;
     end;
     l_STATICPAGESDB := jm_getName_0(InitDbCrypted__uget_staticpagesDbInitInfo(this));
@@ -367,7 +424,12 @@ begin
       begin
         Break;
       end;
-      Result := 0;
+      jreturn_N79066 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N79066;
       Exit;
     end;
     l_LOGDB := jm_getName_0(InitDbCrypted__uget_logDbInitInfo(this));
@@ -382,7 +444,12 @@ begin
       begin
         Break;
       end;
-      Result := 0;
+      jreturn_N79234 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N79234;
       Exit;
     end;
     l_file := jm_getInstance_1__hS(FileFactory__s_getInstance_0(), InitDbCrypted__uget_SQL_FILE(this));
@@ -395,7 +462,7 @@ begin
     begin
       Break;
     end;
-    l_idOutData := jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_file);
+    l_idOutData := jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_file);
     if (jexc <> 0) then
     begin
       Break;
@@ -405,7 +472,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N79446 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79446;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -431,6 +503,7 @@ end;
 function InitDbCrypted__m_addTables_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N80680: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -531,7 +604,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N80680 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N80680;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

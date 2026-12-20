@@ -120,7 +120,7 @@ begin
   Result := jm_getType_0(RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this));
   Exit;
 end;
-function RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO(this: Integer; p_cellType: Integer): Integer;
+function RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this: Integer; p_cellType: Integer): Integer;
 var
   l_cellType: Integer;
 begin

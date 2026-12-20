@@ -142,7 +142,7 @@ begin
   ColorRange__uset_maxBlue(this, l_maxBlue);
   Result := 0;
 end;
-function ColorRange__m_isInRange_1__pO(this: Integer; p_color: Integer): Integer;
+function ColorRange__m_isInRange_1__pO__xColor(this: Integer; p_color: Integer): Integer;
 var
   l_color: Integer;
 begin

@@ -79,7 +79,7 @@ begin
   Result := CanvasTrimUtil__sget_instance();
   Exit;
 end;
-function CanvasTrimUtil__m_process_6__pOIIIIO(this: Integer; p_imageProcessorInput: Integer; p_cutCanvasFromLeftReduction: Integer; p_cutCanvasFromTopReduction: Integer; p_cutCanvasFromRightReduction: Integer; p_cutCanvasFromBottomReduction: Integer; p_visitor: Integer): Integer;
+function CanvasTrimUtil__m_process_6__pOIIIIO__xImageProcessorInput_int_int_int_int_ImageProcessedVisitor(this: Integer; p_imageProcessorInput: Integer; p_cutCanvasFromLeftReduction: Integer; p_cutCanvasFromTopReduction: Integer; p_cutCanvasFromRightReduction: Integer; p_cutCanvasFromBottomReduction: Integer; p_visitor: Integer): Integer;
 var
   l_imageProcessorInput: Integer;
   l_cutCanvasFromLeftReduction: Integer;
@@ -92,7 +92,7 @@ var
   l_size: Integer;
   l_bufferedImage: Integer;
   l_index: Integer;
-  jfirst_N67711: Boolean;
+  jfirst_N68583: Boolean;
 begin
   Result := 0;
   l_imageProcessorInput := p_imageProcessorInput;
@@ -116,14 +116,14 @@ begin
   l_size := jr_alen(l_bufferedImageArray);
   l_bufferedImage := 0;
   l_index := 0;
-  jfirst_N67711 := True;
+  jfirst_N68583 := True;
   while True do
   begin
-    if (not jfirst_N67711) then
+    if (not jfirst_N68583) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67711 := False;
+    jfirst_N68583 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -133,7 +133,7 @@ begin
     begin
       Break;
     end;
-    jr_aset(l_subBufferedImageArray, l_index, jm_getSubimage_4__hIIUU(l_bufferedImage, l_cutCanvasFromLeftReduction, l_cutCanvasFromTopReduction, ((jm_getWidth_0(l_bufferedImage) - l_cutCanvasFromLeftReduction) - l_cutCanvasFromRightReduction), ((jm_getHeight_0(l_bufferedImage) - l_cutCanvasFromTopReduction) - l_cutCanvasFromBottomReduction)));
+    jr_aset(l_subBufferedImageArray, l_index, jm_getSubimage_4__hIIII(l_bufferedImage, l_cutCanvasFromLeftReduction, l_cutCanvasFromTopReduction, ((jm_getWidth_0(l_bufferedImage) - l_cutCanvasFromLeftReduction) - l_cutCanvasFromRightReduction), ((jm_getHeight_0(l_bufferedImage) - l_cutCanvasFromTopReduction) - l_cutCanvasFromBottomReduction)));
     if (jexc <> 0) then
     begin
       Break;

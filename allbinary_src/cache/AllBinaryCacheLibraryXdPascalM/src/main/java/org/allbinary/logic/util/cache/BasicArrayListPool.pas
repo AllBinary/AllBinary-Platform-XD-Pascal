@@ -59,7 +59,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicArrayListPool__m_remove_1__pO(this: Integer; p_key: Integer): Integer;
+function BasicArrayListPool__m_remove_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
   l_size: Integer;
@@ -84,7 +84,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicArrayListPool__m_addAll_1__pO(this: Integer; p_usedList: Integer): Integer;
+function BasicArrayListPool__m_addAll_1__pO__xBasicArrayList(this: Integer; p_usedList: Integer): Integer;
 var
   l_usedList: Integer;
   l_index: Integer;
@@ -127,7 +127,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicArrayListPool__m_releaseUsedBackToPool_1__pO(this: Integer; p_usedList: Integer): Integer;
+function BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList(this: Integer; p_usedList: Integer): Integer;
 var
   l_usedList: Integer;
   l_index: Integer;

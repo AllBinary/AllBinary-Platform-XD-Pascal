@@ -100,9 +100,9 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jr_classNameOf(l_anyType) <> 0) then
+  if (jm_getName_0(Object__m_getClass_0(l_anyType)) <> 0) then
   begin
-    l_className := jr_newString1(jr_classNameOf(l_anyType));
+    l_className := jr_newString1(jm_getName_0(Object__m_getClass_0(l_anyType)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -189,7 +189,7 @@ begin
   Result := 0;
   PreLogUtil__clinit();
   l_anyType := p_anyType;
-  Result := jr_classNameOf(l_anyType);
+  Result := jm_getName_0(Object__m_getClass_0(l_anyType));
   Exit;
 end;
 // jstr jls_953f02d82372b911 "org.allbinary: "

@@ -165,7 +165,7 @@ var
 begin
   Result := 0;
   l_fullScreenInterface := p_fullScreenInterface;
-  Result := jm_isScreenChange_1__hU(this, jm_isFullScreenMode_0(l_fullScreenInterface));
+  Result := jm_isScreenChange_1__hZ(this, jm_isFullScreenMode_0(l_fullScreenInterface));
   Exit;
 end;
 

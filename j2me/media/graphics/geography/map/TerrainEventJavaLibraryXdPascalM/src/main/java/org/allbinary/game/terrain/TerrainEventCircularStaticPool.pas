@@ -84,7 +84,7 @@ begin
   end;
   Result := 0;
 end;
-function TerrainEventCircularStaticPool__m_getNext_1__pO(this: Integer; p_basicTerrainInfo: Integer): Integer;
+function TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo(this: Integer; p_basicTerrainInfo: Integer): Integer;
 var
   l_basicTerrainInfo: Integer;
   l_trackingEvent: Integer;

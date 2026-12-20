@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function ImageRotationUtil__m_rotateImage_3__pOOI(this: Integer; p_originalImage: Integer; p_image: Integer; p_totalAngle: Integer): Integer;
+function ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(this: Integer; p_originalImage: Integer; p_image: Integer; p_totalAngle: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -90,7 +90,7 @@ begin
       Result := 0;
       Exit;
     end;
-    l_canvasSurface := jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage);
+    l_canvasSurface := jm_getCanvasSurface_1__hO__xCanvasImage(l_htmlImage, l_canvasImage);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -102,13 +102,13 @@ begin
       Result := 0;
       Exit;
     end;
-    l_image2 := jm_rotateImageCanvasSurface_4__hOOOI(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle);
+    l_image2 := jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CanvasSurface_int(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_drawImage_3__hOOO(this, l_originalImage, l_image, l_canvasSurface);
+    jm_drawImage_3__hOOO__xImage_Image_CanvasSurface(this, l_originalImage, l_image, l_canvasSurface);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -124,7 +124,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI(this: Integer; p_originalImage: Integer; p_image: Integer; p_canvasSurface: Integer; p_totalAngle: Integer): Integer;
+function ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_CanvasSurface_int(this: Integer; p_originalImage: Integer; p_image: Integer; p_canvasSurface: Integer; p_totalAngle: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -156,7 +156,7 @@ begin
       Result := 0;
       Exit;
     end;
-    Result := jm_rotateImageCanvasSurface_4__hOOOI(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle);
+    Result := jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CanvasSurface_int(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle);
     Exit;
   end
   else
@@ -166,7 +166,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI(this: Integer; p_originalImage: Integer; p_image: Integer; p_canvasSurface: Integer; p_totalAngle: Integer): Integer;
+function ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_CanvasSurface_int(this: Integer; p_originalImage: Integer; p_image: Integer; p_canvasSurface: Integer; p_totalAngle: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -196,7 +196,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageRotationUtil__m_drawImage_3__pOOO(this: Integer; p_originalImage: Integer; p_image: Integer; p_canvasSurface: Integer): Integer;
+function ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_CanvasSurface(this: Integer; p_originalImage: Integer; p_image: Integer; p_canvasSurface: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -229,7 +229,7 @@ begin
       Exit;
     end;
   end;
-  jm_drawImage_3__hOII(l_canvasSurface, l_originalPlayNImage, jidiv((0 - jm_getWidth_0(l_originalImage)), 2), jidiv((0 - jm_getHeight_0(l_originalImage)), 2));
+  jm_drawImage_3__hOII__xImage_int_int(l_canvasSurface, l_originalPlayNImage, jidiv((0 - jm_getWidth_0(l_originalImage)), 2), jidiv((0 - jm_getHeight_0(l_originalImage)), 2));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -237,7 +237,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageRotationUtil__m_createRotatedImage_2__pOI(this: Integer; p_originalImage: Integer; p_rotationInDegrees: Integer): Integer;
+function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this: Integer; p_originalImage: Integer; p_rotationInDegrees: Integer): Integer;
 var
   l_originalImage: Integer;
   l_rotationInDegrees: Integer;
@@ -253,7 +253,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_rotatedImage := jm_rotateImage_3__hOOI(this, l_originalImage, l_image, l_rotationInDegrees);
+  l_rotatedImage := jm_rotateImage_3__hOOI__xImage_Image_int(this, l_originalImage, l_image, l_rotationInDegrees);
   if (jexc <> 0) then
   begin
     Result := 0;

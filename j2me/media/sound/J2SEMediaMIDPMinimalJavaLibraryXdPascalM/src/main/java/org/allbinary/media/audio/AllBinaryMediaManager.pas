@@ -171,6 +171,7 @@ var
   l_resource: Integer;
   l_inputStream: Integer;
   l_bufferedInputStream: Integer;
+  jreturn_N77578: Integer;
   l_e: Integer;
   l_logUtil: Integer;
   l_commonString: Integer;
@@ -178,7 +179,7 @@ begin
   Result := 0;
   AllBinaryMediaManager__clinit();
   l_resource := p_resource;
-  if (jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) <> 0) then
+  if (((l_resource <> 0) and (Manager__sget_TONE_DEVICE_LOCATOR() <> 0)) and (jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) <> 0)) then
   begin
     Result := AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0())));
     Exit;
@@ -197,7 +198,12 @@ begin
       begin
         Break;
       end;
-      Result := PCClipWavPlayer__new_1(l_bufferedInputStream);
+      jreturn_N77578 := PCClipWavPlayer__new_1(l_bufferedInputStream);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N77578;
       Exit;
     end;
     if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

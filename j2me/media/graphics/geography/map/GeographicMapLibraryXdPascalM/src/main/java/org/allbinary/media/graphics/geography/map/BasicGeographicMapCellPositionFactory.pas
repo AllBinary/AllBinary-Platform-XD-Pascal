@@ -174,7 +174,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicGeographicMapCellPositionFactory__m_visit_1__pO(this: Integer; p_geographicMapCelPositionFactoryInitVisitorInterface: Integer): Integer;
+function BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface(this: Integer; p_geographicMapCelPositionFactoryInitVisitorInterface: Integer): Integer;
 var
   l_geographicMapCelPositionFactoryInitVisitorInterface: Integer;
   l_tiledLayer: Integer;
@@ -295,7 +295,7 @@ begin
   Result := jr_aget(jr_aget(BasicGeographicMapCellPositionFactory__uget_geographicMapCellPositionArray(this), l_i_row), l_i_column);
   Exit;
 end;
-function BasicGeographicMapCellPositionFactory__m_getInstance_1__pO(this: Integer; p_anotherMapGeographicMapCellPosition: Integer): Integer;
+function BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition(this: Integer; p_anotherMapGeographicMapCellPosition: Integer): Integer;
 var
   l_anotherMapGeographicMapCellPosition: Integer;
 begin

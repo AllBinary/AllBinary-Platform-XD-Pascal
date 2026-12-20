@@ -329,7 +329,7 @@ begin
   end;
   Result := this;
 end;
-function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: Integer; p_gl: Integer; p_filename: Integer; p_cellSize: Integer; p_basicColor: Integer): Integer;
+function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(this: Integer; p_gl: Integer; p_filename: Integer; p_cellSize: Integer; p_basicColor: Integer): Integer;
 var
   l_gl: Integer;
   l_filename: Integer;
@@ -340,6 +340,8 @@ var
   l_FONT_ATLAS_1024: Integer;
   l_image: Integer;
   l_FONT_ATLAS_512: Integer;
+  jreturn_N81156: Integer;
+  jreturn_N80253: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -365,7 +367,7 @@ begin
       if ((jm_isTextureSizeValid_1__hI(l_openGLCapabilities, 1024) <> 0) and (TrueTypeFontUtil__uget_scale(this) = 2)) then
       begin
         l_FONT_ATLAS_1024 := jr_str(jls_f35f3ca0f3bbda10);
-        l_image := Image__s_createImageFromInputStream_1__hU(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_FONT_ATLAS_1024));
+        l_image := Image__s_createImageFromInputStream_1__hU__xInputStream(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_FONT_ATLAS_1024));
         if (jexc <> 0) then
         begin
           Break;
@@ -384,7 +386,7 @@ begin
       else if (jm_isTextureSizeValid_1__hI(l_openGLCapabilities, 512) <> 0) then
       begin
         l_FONT_ATLAS_512 := jr_str(jls_0fc3f285500d5dca);
-        l_image := Image__s_createImageFromInputStream_1__hU(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_FONT_ATLAS_512));
+        l_image := Image__s_createImageFromInputStream_1__hU__xInputStream(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_FONT_ATLAS_512));
         if (jexc <> 0) then
         begin
           Break;
@@ -403,7 +405,7 @@ begin
       else
       begin
         l_FONT_ATLAS_512 := jr_str(jls_0fc3f285500d5dca);
-        l_image := Image__s_createImageFromInputStream_1__hU(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_FONT_ATLAS_512));
+        l_image := Image__s_createImageFromInputStream_1__hU__xInputStream(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_FONT_ATLAS_512));
         if (jexc <> 0) then
         begin
           Break;
@@ -419,12 +421,22 @@ begin
           Break;
         end;
       end;
-      Result := TrueTypeFontUtil__uget_fontImage(this);
+      jreturn_N81156 := TrueTypeFontUtil__uget_fontImage(this);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N81156;
       Exit;
     end
     else
     begin
-      Result := TrueTypeFontUtil__uget_fontImage(this);
+      jreturn_N80253 := TrueTypeFontUtil__uget_fontImage(this);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N80253;
       Exit;
     end;
     Break;
@@ -468,9 +480,9 @@ var
   l_pixels: Integer;
   l_imageData: Integer;
   l_index: Integer;
-  jfirst_N81788: Boolean;
+  jfirst_N81928: Boolean;
   l_row: Integer;
-  jfirst_N81903: Boolean;
+  jfirst_N82043: Boolean;
   jt_0: Integer;
   jt_1: Integer;
 begin
@@ -505,7 +517,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_getRGB_7__hAIIIIII(l_image, l_pixels, 0, l_width, 0, 0, l_width, l_height);
+  jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_image, l_pixels, 0, l_width, 0, 0, l_width, l_height);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -518,14 +530,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N81788 := True;
+  jfirst_N81928 := True;
   while True do
   begin
-    if (not jfirst_N81788) then
+    if (not jfirst_N81928) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81788 := False;
+    jfirst_N81928 := False;
     if (not (l_index < jr_alen(l_pixels))) then
     begin
       Break;
@@ -542,19 +554,19 @@ begin
     Exit;
   end;
   l_row := 0;
-  jfirst_N81903 := True;
+  jfirst_N82043 := True;
   while True do
   begin
-    if (not jfirst_N81903) then
+    if (not jfirst_N82043) then
     begin
       l_row := (l_row + 1);
     end;
-    jfirst_N81903 := False;
+    jfirst_N82043 := False;
     if (not (l_row < l_height)) then
     begin
       Break;
     end;
-    jm_setPixels_5__hIIIAI(l_imageData, 0, l_row, l_width, l_pixels, (l_row * l_width));
+    jm_setPixels_5__hIIIAI__xint_int_int_intA_int(l_imageData, 0, l_row, l_width, l_pixels, (l_row * l_width));
     if (jexc <> 0) then
     begin
       Break;
@@ -588,7 +600,7 @@ begin
   end;
   Result := 0;
 end;
-function TrueTypeFontUtil__m_getFontBitmap_3__pSIO(this: Integer; p_filename: Integer; p_cellSize: Integer; p_basicColor: Integer): Integer;
+function TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor(this: Integer; p_filename: Integer; p_cellSize: Integer; p_basicColor: Integer): Integer;
 var
   l_filename: Integer;
   l_cellSize: Integer;
@@ -606,7 +618,7 @@ var
   l_x: Integer;
   l_y: Integer;
   l_index: Integer;
-  jfirst_N82923: Boolean;
+  jfirst_N83063: Boolean;
 begin
   Result := 0;
   l_filename := p_filename;
@@ -646,14 +658,14 @@ begin
   l_x := 0;
   l_y := 0;
   l_index := 0;
-  jfirst_N82923 := True;
+  jfirst_N83063 := True;
   while True do
   begin
-    if (not jfirst_N82923) then
+    if (not jfirst_N83063) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N82923 := False;
+    jfirst_N83063 := False;
     if (not (l_index < TrueTypeFontUtil__uget_size(this))) then
     begin
       Break;
@@ -734,7 +746,7 @@ var
   l_fontSize: Integer;
   l_commonStrings: Integer;
   l_index: Integer;
-  jfirst_N84071: Boolean;
+  jfirst_N84211: Boolean;
   l_shortPatternIndex: Integer;
   l_w: Integer;
 begin
@@ -748,14 +760,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N84071 := True;
+  jfirst_N84211 := True;
   while True do
   begin
-    if (not jfirst_N84071) then
+    if (not jfirst_N84211) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N84071 := False;
+    jfirst_N84211 := False;
     if (not (l_index < TrueTypeFontUtil__uget_size(this))) then
     begin
       Break;

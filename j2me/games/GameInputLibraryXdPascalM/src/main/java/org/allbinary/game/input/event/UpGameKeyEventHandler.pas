@@ -126,7 +126,7 @@ end;
 function UpGameKeyEventHandler__m_removeAllListeners_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N67113: Boolean;
+  jfirst_N67439: Boolean;
 begin
   Result := 0;
   UpGameKeyEventHandlerBase__m_removeAllListeners_0(this);
@@ -136,14 +136,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1);
-  jfirst_N67113 := True;
+  jfirst_N67439 := True;
   while True do
   begin
-    if (not jfirst_N67113) then
+    if (not jfirst_N67439) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67113 := False;
+    jfirst_N67439 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -165,7 +165,7 @@ function UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventList
 var
   l_eventListenerInterface: Integer;
   l_index: Integer;
-  jfirst_N67314: Boolean;
+  jfirst_N67640: Boolean;
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
@@ -176,14 +176,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1);
-  jfirst_N67314 := True;
+  jfirst_N67640 := True;
   while True do
   begin
-    if (not jfirst_N67314) then
+    if (not jfirst_N67640) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67314 := False;
+    jfirst_N67640 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -205,7 +205,7 @@ function UpGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(
 var
   l_eventListenerInterface: Integer;
   l_index: Integer;
-  jfirst_N67546: Boolean;
+  jfirst_N67872: Boolean;
 begin
   Result := 0;
   l_eventListenerInterface := p_eventListenerInterface;
@@ -216,14 +216,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1);
-  jfirst_N67546 := True;
+  jfirst_N67872 := True;
   while True do
   begin
-    if (not jfirst_N67546) then
+    if (not jfirst_N67872) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67546 := False;
+    jfirst_N67872 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

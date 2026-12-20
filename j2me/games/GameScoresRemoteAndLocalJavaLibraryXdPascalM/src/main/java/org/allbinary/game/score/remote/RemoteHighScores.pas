@@ -79,7 +79,7 @@ begin
   RemoteHighScores__initFields(this);
   RemoteHighScores__uset_abeClientInformation(this, l_abeClientInformation);
   RemoteHighScores__uset_softwareInformation(this, l_softwareInformation);
-  jm_setAscending_1__hO(this, l_ascending);
+  jm_setAscending_1__hO__xBoolean(this, l_ascending);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -128,7 +128,7 @@ begin
   l_heading := p_heading;
   l_columnTwoHeading := p_columnTwoHeading;
   l_isAscending := p_isAscending;
-  Result := RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1);
+  Result := RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ__xAbeClientInformationInterface_SoftwareInformation_GameInfo_String_String_Boolean_boolean(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1);
   Exit;
 end;
 function RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ(p_abeClientInformation: Integer; p_softwareInformation: Integer; p_gameInfo: Integer; p_heading: Integer; p_columnTwoHeading: Integer; p_isAscending: Integer; p_preload: Integer): Integer;
@@ -142,6 +142,7 @@ var
   l_preload: Integer;
   l_logUtil: Integer;
   l_highScores: Integer;
+  jreturn_N72450: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -162,7 +163,7 @@ begin
   end;
   while True do
   begin
-    l_highScores := jm_get_1__hO(RemoteHighScores__sget_hashTable(), l_gameInfo);
+    l_highScores := jm_get_1__hO__xGameInfo(RemoteHighScores__sget_hashTable(), l_gameInfo);
     if (jexc <> 0) then
     begin
       Break;
@@ -174,13 +175,18 @@ begin
       begin
         Break;
       end;
-      jm_put_2__hOO(RemoteHighScores__sget_hashTable(), l_gameInfo, l_highScores);
+      jm_put_2__hOO__xGameInfo_HighScores(RemoteHighScores__sget_hashTable(), l_gameInfo, l_highScores);
       if (jexc <> 0) then
       begin
         Break;
       end;
     end;
-    Result := l_highScores;
+    jreturn_N72450 := l_highScores;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72450;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -209,7 +215,7 @@ begin
   end;
   Result := 0;
 end;
-function RemoteHighScores__m_addHighScore_1__pO(this: Integer; p_newHighScore: Integer): Integer;
+function RemoteHighScores__m_addHighScore_1__pO__xHighScore(this: Integer; p_newHighScore: Integer): Integer;
 var
   l_newHighScore: Integer;
 begin
@@ -223,13 +229,13 @@ begin
   end;
   Result := 0;
 end;
-function RemoteHighScores__m_update_1__pO(this: Integer; p_hashtable: Integer): Integer;
+function RemoteHighScores__m_update_1__pO__xABHashtable(this: Integer; p_hashtable: Integer): Integer;
 var
   l_hashtable: Integer;
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72817: Boolean;
+  jfirst_N73545: Boolean;
   l_highScoreVector: Integer;
   l_displayName: Integer;
   l_score: Integer;
@@ -248,7 +254,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_vector := jm_get_1__hO(l_hashtable, jgetf_HIGH_SCORES(RemoteHighScoresData__s_getInstance_0()));
+  l_vector := jm_get_1__hO__xAny(l_hashtable, jgetf_HIGH_SCORES(RemoteHighScoresData__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -263,14 +269,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N72817 := True;
+    jfirst_N73545 := True;
     while True do
     begin
-      if (not jfirst_N72817) then
+      if (not jfirst_N73545) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N72817 := False;
+      jfirst_N73545 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -300,7 +306,7 @@ begin
       begin
         Break;
       end;
-      jm_add_1__hO(jm_getList_0(this), l_highScore);
+      jm_add_1__hO__xHighScore(jm_getList_0(this), l_highScore);
       if (jexc <> 0) then
       begin
         Break;
@@ -333,9 +339,9 @@ begin
       Exit;
     end;
     l_nextElement := 0;
-    while (jm_hasMoreElements_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration) <> 0) do
+    while (jm_hasMoreElements_1__hO__xEnumeration(RemoteHighScores__uget_enumerationUtil(this), l_enumeration) <> 0) do
     begin
-      l_nextElement := jm_nextElement_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration);
+      l_nextElement := jm_nextElement_1__hO__xEnumeration(RemoteHighScores__uget_enumerationUtil(this), l_enumeration);
       if (jexc <> 0) then
       begin
         Break;
@@ -354,7 +360,7 @@ begin
   end;
   Result := 0;
 end;
-function RemoteHighScores__m_setAscending_1__pO(this: Integer; p_ascending: Integer): Integer;
+function RemoteHighScores__m_setAscending_1__pO__xBoolean(this: Integer; p_ascending: Integer): Integer;
 var
   l_ascending: Integer;
 begin

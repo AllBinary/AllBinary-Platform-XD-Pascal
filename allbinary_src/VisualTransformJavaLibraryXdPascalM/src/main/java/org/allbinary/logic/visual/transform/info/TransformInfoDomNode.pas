@@ -120,7 +120,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_appendint_1__hU(l_stringBuffer, jm_getLength_0(l_nodeList));
+      jm_appendint_1__hI(l_stringBuffer, jm_getLength_0(l_nodeList));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -139,49 +139,49 @@ begin
         Exit;
       end;
     end;
-    l_objectFileNameNode := DomSearchHelper__s_getNode_2__hSO(jgetf_OBJECTFILENAME(l_transformInfoData), l_nodeList);
+    l_objectFileNameNode := DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_OBJECTFILENAME(l_transformInfoData), l_nodeList);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    l_objectFileName := DomNodeHelper__s_getTextNodeValue_1__hO(l_objectFileNameNode);
+    l_objectFileName := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_objectFileNameNode);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    l_objectConfigFileNameNode := DomSearchHelper__s_getNode_2__hSO(jgetf_OBJECTCONFIGFILENAME(l_transformInfoData), l_nodeList);
+    l_objectConfigFileNameNode := DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_OBJECTCONFIGFILENAME(l_transformInfoData), l_nodeList);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    l_objectConfigFileName := DomNodeHelper__s_getTextNodeValue_1__hO(l_objectConfigFileNameNode);
+    l_objectConfigFileName := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_objectConfigFileNameNode);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    l_templateFileNameNode := DomSearchHelper__s_getNode_2__hSO(jgetf_TEMPLATEFILENAME(l_transformInfoData), l_nodeList);
+    l_templateFileNameNode := DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_TEMPLATEFILENAME(l_transformInfoData), l_nodeList);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    l_templateFileName := DomNodeHelper__s_getTextNodeValue_1__hO(l_templateFileNameNode);
+    l_templateFileName := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_templateFileNameNode);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    l_dataFileNameNode := DomSearchHelper__s_getNode_2__hSO(jgetf_DATAFILENAME(l_transformInfoData), l_nodeList);
+    l_dataFileNameNode := DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_DATAFILENAME(l_transformInfoData), l_nodeList);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    l_dataFileName := DomNodeHelper__s_getTextNodeValue_1__hO(l_dataFileNameNode);
+    l_dataFileName := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_dataFileNameNode);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -222,7 +222,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_appendint_1__hU(l_stringBuffer, jm_getLength_0(l_nodeList));
+      jm_appendint_1__hI(l_stringBuffer, jm_getLength_0(l_nodeList));
       if (jexc <> 0) then
       begin
         Result := 0;

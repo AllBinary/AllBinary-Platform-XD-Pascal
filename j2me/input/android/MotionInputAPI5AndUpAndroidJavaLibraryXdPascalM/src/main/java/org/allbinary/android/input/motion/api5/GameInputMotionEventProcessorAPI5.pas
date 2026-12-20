@@ -156,7 +156,7 @@ begin
   end;
   Result := 0;
 end;
-function GameInputMotionEventProcessorAPI5__m_process_1__pO(this: Integer; p_motionEvent: Integer): Integer;
+function GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent(this: Integer; p_motionEvent: Integer): Integer;
 var
   l_motionEvent: Integer;
   l_action: Integer;

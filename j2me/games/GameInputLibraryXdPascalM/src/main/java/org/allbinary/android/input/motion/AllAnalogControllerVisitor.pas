@@ -51,7 +51,7 @@ var
   l_analogLocationInputList: Integer;
   l_analogLocationInput: Integer;
   l_index: Integer;
-  jfirst_N67777: Boolean;
+  jfirst_N68345: Boolean;
 begin
   Result := 0;
   l_allbinaryLayerManager := p_allbinaryLayerManager;
@@ -64,14 +64,14 @@ begin
   end;
   l_analogLocationInput := 0;
   l_index := (jm_size_0(l_analogLocationInputList) - 1);
-  jfirst_N67777 := True;
+  jfirst_N68345 := True;
   while True do
   begin
-    if (not jfirst_N67777) then
+    if (not jfirst_N68345) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67777 := False;
+    jfirst_N68345 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

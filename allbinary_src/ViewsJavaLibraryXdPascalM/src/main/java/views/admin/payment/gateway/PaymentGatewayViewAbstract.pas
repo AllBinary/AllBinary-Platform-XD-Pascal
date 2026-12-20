@@ -32,7 +32,7 @@ begin
     Exit;
   end;
   PaymentGatewayViewAbstract__initFields(this);
-  jm_getFormData_1__hO(this, jm_getRequest_0(jm_getPageContext_0(this)));
+  jm_getFormData_1__hO__xHttpServletRequest(this, jm_getRequest_0(jm_getPageContext_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -55,7 +55,7 @@ begin
   end;
   Result := this;
 end;
-function PaymentGatewayViewAbstract__m_getFormData_1__pO(this: Integer; p_request: Integer): Integer;
+function PaymentGatewayViewAbstract__m_getFormData_1__pO__xHttpServletRequest(this: Integer; p_request: Integer): Integer;
 var
   l_request: Integer;
   l_storeName: Integer;
@@ -75,7 +75,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setPaymentGatewayPrimaryKey_1__hO(this, PaymentGatewayPrimaryKey__new_2(l_storeName, l_gatewayName));
+  jm_setPaymentGatewayPrimaryKey_1__hO__xPaymentGatewayPrimaryKey(this, PaymentGatewayPrimaryKey__new_2(l_storeName, l_gatewayName));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -89,7 +89,7 @@ begin
   Result := PaymentGatewayViewAbstract__uget_paymentGatewayPrimaryKey(this);
   Exit;
 end;
-function PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO(this: Integer; p_paymentGatewayPrimaryKey: Integer): Integer;
+function PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO__xPaymentGatewayPrimaryKey(this: Integer; p_paymentGatewayPrimaryKey: Integer): Integer;
 var
   l_paymentGatewayPrimaryKey: Integer;
 begin

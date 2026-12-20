@@ -83,7 +83,7 @@ begin
     Result := 0;
     Exit;
   end;
-  CssProperty__uset_propertyName(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_propertyNode));
+  CssProperty__uset_propertyName(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_propertyNode));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -98,7 +98,7 @@ begin
       Exit;
     end;
   end;
-  l_propertyValuesNode := DomSearchHelper__s_getNode_2__hUU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node));
+  l_propertyValuesNode := DomSearchHelper__s_getNode_2__hSU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -153,7 +153,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function CssProperty__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function CssProperty__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_hashMap: Integer;
@@ -176,13 +176,13 @@ begin
       Exit;
     end;
   end;
-  l_node := ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(CssPropertyData__s_getInstance_0()), CssProperty__uget_propertyName(this));
+  l_node := ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(CssPropertyData__s_getInstance_0()), CssProperty__uget_propertyName(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(CssProperty__uget_cssPropertyValues(this), l_document));
+  jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(CssProperty__uget_cssPropertyValues(this), l_document));
   if (jexc <> 0) then
   begin
     Result := 0;

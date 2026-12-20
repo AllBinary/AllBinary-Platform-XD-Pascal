@@ -127,7 +127,7 @@ begin
   end;
   Result := this;
 end;
-function GeographicMapCellHistory__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -172,13 +172,13 @@ begin
   Result := jm_size_0(GeographicMapCellHistory__uget_list(this));
   Exit;
 end;
-function GeographicMapCellHistory__m_trackAll_1__pO(this: Integer; p_list: Integer): Integer;
+function GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_size: Integer;
   l_geographicMapCellPosition: Integer;
   l_index: Integer;
-  jfirst_N74055: Boolean;
+  jfirst_N74071: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -202,14 +202,14 @@ begin
   end;
   l_geographicMapCellPosition := 0;
   l_index := 0;
-  jfirst_N74055 := True;
+  jfirst_N74071 := True;
   while True do
   begin
-    if (not jfirst_N74055) then
+    if (not jfirst_N74071) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74055 := False;
+    jfirst_N74071 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -232,7 +232,7 @@ begin
   end;
   Result := 0;
 end;
-function GeographicMapCellHistory__m_track_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
 begin
@@ -267,7 +267,7 @@ begin
   Result := GeographicMapCellHistory__uget_visitedList(this);
   Exit;
 end;
-function GeographicMapCellHistory__m_getAfterIfNotLast_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
   l_localList: Integer;
@@ -297,7 +297,7 @@ var
   l_size: Integer;
   l_value: Integer;
   l_index: Integer;
-  jfirst_N74966: Boolean;
+  jfirst_N74982: Boolean;
 begin
   Result := 0;
   l_localList := GeographicMapCellHistory__uget_list(this);
@@ -310,14 +310,14 @@ begin
   end;
   l_value := 0;
   l_index := 0;
-  jfirst_N74966 := True;
+  jfirst_N74982 := True;
   while True do
   begin
-    if (not jfirst_N74966) then
+    if (not jfirst_N74982) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74966 := False;
+    jfirst_N74982 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -347,7 +347,7 @@ var
   l_size: Integer;
   l_value: Integer;
   l_index: Integer;
-  jfirst_N75358: Boolean;
+  jfirst_N75374: Boolean;
 begin
   Result := 0;
   l_localVisitedList := GeographicMapCellHistory__uget_visitedList(this);
@@ -359,14 +359,14 @@ begin
   end;
   l_value := 0;
   l_index := 0;
-  jfirst_N75358 := True;
+  jfirst_N75374 := True;
   while True do
   begin
-    if (not jfirst_N75358) then
+    if (not jfirst_N75374) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75358 := False;
+    jfirst_N75374 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -390,7 +390,7 @@ begin
   Result := 0;
   Exit;
 end;
-function GeographicMapCellHistory__m_getInPathButNotTracked_1__pO(this: Integer; p_pathList: Integer): Integer;
+function GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList(this: Integer; p_pathList: Integer): Integer;
 var
   l_pathList: Integer;
   l_inPathButNotTrackedList: Integer;
@@ -398,7 +398,7 @@ var
   l_size: Integer;
   l_geographicMapCellPosition: Integer;
   l_index: Integer;
-  jfirst_N75744: Boolean;
+  jfirst_N75760: Boolean;
 begin
   Result := 0;
   l_pathList := p_pathList;
@@ -417,14 +417,14 @@ begin
   end;
   l_geographicMapCellPosition := 0;
   l_index := 0;
-  jfirst_N75744 := True;
+  jfirst_N75760 := True;
   while True do
   begin
-    if (not jfirst_N75744) then
+    if (not jfirst_N75760) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75744 := False;
+    jfirst_N75760 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -451,7 +451,7 @@ begin
   Result := l_inPathButNotTrackedList;
   Exit;
 end;
-function GeographicMapCellHistory__m_isVisited_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
   l_index: Integer;
@@ -485,7 +485,7 @@ begin
   Result := 0;
   Exit;
 end;
-function GeographicMapCellHistory__m_visit_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
   l_index: Integer;
@@ -559,7 +559,7 @@ begin
   end;
   Result := 0;
 end;
-function GeographicMapCellHistory__m_isPortionVisited_1__pO(this: Integer; p_basicDecimal: Integer): Integer;
+function GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal(this: Integer; p_basicDecimal: Integer): Integer;
 var
   l_basicDecimal: Integer;
   l_size: Integer;
@@ -604,7 +604,7 @@ var
   l_localFalseBoolean: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77356: Boolean;
+  jfirst_N77372: Boolean;
 begin
   Result := 0;
   l_localVisitedList := GeographicMapCellHistory__uget_visitedList(this);
@@ -616,14 +616,14 @@ begin
     Exit;
   end;
   l_index := (l_size - 1);
-  jfirst_N77356 := True;
+  jfirst_N77372 := True;
   while True do
   begin
-    if (not jfirst_N77356) then
+    if (not jfirst_N77372) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N77356 := False;
+    jfirst_N77372 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -642,7 +642,7 @@ begin
   GeographicMapCellHistory__uset_totalVisited(this, 0);
   Result := 0;
 end;
-function GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO(this: Integer; p_graphics: Integer; p_tiledLayer: Integer; p_point: Integer): Integer;
+function GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint(this: Integer; p_graphics: Integer; p_tiledLayer: Integer; p_point: Integer): Integer;
 var
   l_graphics: Integer;
   l_tiledLayer: Integer;
@@ -685,7 +685,7 @@ begin
   end;
   Result := 0;
 end;
-function GeographicMapCellHistory__m_paintNotVisited_2__pOO(this: Integer; p_graphics: Integer; p_geographicMapInterface: Integer): Integer;
+function GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap(this: Integer; p_graphics: Integer; p_geographicMapInterface: Integer): Integer;
 var
   l_graphics: Integer;
   l_geographicMapInterface: Integer;
@@ -694,7 +694,7 @@ var
   l_geographicMapCellPosition: Integer;
   l_isCellVisitedBoolean: Integer;
   l_index: Integer;
-  jfirst_N78302: Boolean;
+  jfirst_N78318: Boolean;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -722,10 +722,10 @@ begin
     l_geographicMapCellPosition := 0;
     l_isCellVisitedBoolean := 0;
     l_index := l_size;
-    jfirst_N78302 := True;
+    jfirst_N78318 := True;
     while True do
     begin
-      jfirst_N78302 := False;
+      jfirst_N78318 := False;
       l_index := l_index - 1;
       if (not (l_index >= 0)) then
       begin
@@ -743,7 +743,7 @@ begin
       end;
       if (jm_booleanValue_0(l_isCellVisitedBoolean) = 0) then
       begin
-        jm_paintNotVisitedRelativeToPoint_3__hOUU(this, l_graphics, jm_getAllBinaryTiledLayer_0(l_geographicMapInterface), jm_getPoint_0(l_geographicMapCellPosition));
+        jm_paintNotVisitedRelativeToPoint_3__hOUU__xGraphics_AllBinaryTiledLayer_GPoint(this, l_graphics, jm_getAllBinaryTiledLayer_0(l_geographicMapInterface), jm_getPoint_0(l_geographicMapCellPosition));
         if (jexc <> 0) then
         begin
           Break;

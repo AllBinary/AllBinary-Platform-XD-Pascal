@@ -58,7 +58,7 @@ begin
     begin
       Break;
     end;
-    l_tokens := jm_getTokensFromString_2__hSO(l_tokenizer, l_result, BasicArrayListD__new_0());
+    l_tokens := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_result, BasicArrayListD__new_0());
     if (jexc <> 0) then
     begin
       Break;
@@ -68,12 +68,12 @@ begin
     begin
       Break;
     end;
-    l_hashtable := jm_getTokens_1__hO(l_tokenizer2, l_tokens);
+    l_hashtable := jm_getTokens_1__hO__xBasicArrayList(l_tokenizer2, l_tokens);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_putAll_1__hO(TransactionResult__uget_keyValuePairs(this), l_hashtable);
+    jm_putAll_1__hO__xABHashtable(TransactionResult__uget_keyValuePairs(this), l_hashtable);
     if (jexc <> 0) then
     begin
       Break;
@@ -317,7 +317,7 @@ var
   l_valueVector: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N71551: Boolean;
+  jfirst_N73453: Boolean;
   l_key: Integer;
   l_stringUtil: Integer;
 begin
@@ -341,14 +341,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N71551 := True;
+  jfirst_N73453 := True;
   while True do
   begin
-    if (not jfirst_N71551) then
+    if (not jfirst_N73453) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N71551 := False;
+    jfirst_N73453 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -360,7 +360,7 @@ begin
     end;
     if (jm_containsKey_1__hS(TransactionResult__uget_keyValuePairs(this), l_key) <> 0) then
     begin
-      jm_add_1__hU(l_valueVector, jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), l_key));
+      jm_add_1__hU__xObject(l_valueVector, jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), l_key));
       if (jexc <> 0) then
       begin
         Break;

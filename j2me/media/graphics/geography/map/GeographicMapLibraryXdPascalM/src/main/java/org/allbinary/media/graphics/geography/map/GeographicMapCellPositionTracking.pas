@@ -70,7 +70,7 @@ begin
   end;
   Result := this;
 end;
-function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(this: Integer; p_geographicMap: Integer): Integer;
+function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap(this: Integer; p_geographicMap: Integer): Integer;
 var
   l_geographicMap: Integer;
   l_geographicMapCellPosition: Integer;
@@ -90,7 +90,7 @@ begin
   Result := GeographicMapCellPositionTracking__uget_currentCellType(this);
   Exit;
 end;
-function GeographicMapCellPositionTracking__m_updateStart_2__pOO(this: Integer; p_gameCanvasInterface: Integer; p_layer: Integer): Integer;
+function GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer(this: Integer; p_gameCanvasInterface: Integer; p_layer: Integer): Integer;
 var
   l_gameCanvasInterface: Integer;
   l_layer: Integer;

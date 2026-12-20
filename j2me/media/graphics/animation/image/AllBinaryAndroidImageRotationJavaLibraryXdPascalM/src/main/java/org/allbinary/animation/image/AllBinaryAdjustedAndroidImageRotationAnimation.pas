@@ -109,7 +109,7 @@ begin
   Result := AllBinaryAdjustedAndroidImageRotationAnimation__uget_dy(this);
   Exit;
 end;
-function AllBinaryAdjustedAndroidImageRotationAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function AllBinaryAdjustedAndroidImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -119,7 +119,7 @@ begin
   l_graphics := p_graphics;
   l_x := p_x;
   l_y := p_y;
-  AllBinaryFlickerAndroidImageRotationAnimation__m_paintXY_3__hOII(this, l_graphics, (l_x + AllBinaryAdjustedAndroidImageRotationAnimation__uget_dx(this)), (l_y + AllBinaryAdjustedAndroidImageRotationAnimation__uget_dy(this)));
+  AllBinaryFlickerAndroidImageRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, (l_x + AllBinaryAdjustedAndroidImageRotationAnimation__uget_dx(this)), (l_y + AllBinaryAdjustedAndroidImageRotationAnimation__uget_dy(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

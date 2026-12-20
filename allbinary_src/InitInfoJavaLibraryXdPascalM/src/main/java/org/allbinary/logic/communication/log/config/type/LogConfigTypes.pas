@@ -121,7 +121,7 @@ begin
     begin
       Break;
     end;
-    jm_addAllList_1__hO(LogConfigTypes__sget_LOGGING(), l_logConfigTypeVector);
+    jm_addAllList_1__hO__xBasicArrayList(LogConfigTypes__sget_LOGGING(), l_logConfigTypeVector);
     if (jexc <> 0) then
     begin
       Break;
@@ -162,7 +162,7 @@ var
   l_size: Integer;
   l_logConfigType: Integer;
   l_index: Integer;
-  jfirst_N69269: Boolean;
+  jfirst_N70397: Boolean;
 begin
   Result := 0;
   LogConfigTypes__clinit();
@@ -173,7 +173,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_name := DomNodeHelper__s_getTextNodeValue_1__hO(l_nameValueNode);
+  l_name := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameValueNode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -187,7 +187,7 @@ begin
   end;
   if (l_descriptionValueNode <> 0) then
   begin
-    l_description := DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode);
+    l_description := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -203,14 +203,14 @@ begin
   end;
   l_logConfigType := 0;
   l_index := 0;
-  jfirst_N69269 := True;
+  jfirst_N70397 := True;
   while True do
   begin
-    if (not jfirst_N69269) then
+    if (not jfirst_N70397) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69269 := False;
+    jfirst_N70397 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

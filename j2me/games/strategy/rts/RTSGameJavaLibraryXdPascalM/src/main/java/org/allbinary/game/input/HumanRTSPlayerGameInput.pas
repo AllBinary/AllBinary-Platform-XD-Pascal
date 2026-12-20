@@ -173,7 +173,7 @@ begin
   end;
   Result := this;
 end;
-function HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
   l_geographicMapCompositeInterface: Integer;
@@ -188,7 +188,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setBasicColorP_1__hU(HumanRTSPlayerGameInput__uget_notYoursGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+  jm_setBasicColorP_1__hU__xBasicColor(HumanRTSPlayerGameInput__uget_notYoursGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -196,7 +196,7 @@ begin
   end;
   Result := 0;
 end;
-function HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
   l_motionGestureEvent: Integer;
@@ -303,7 +303,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setSelectedStickyItem_1__hU(l_rtsFormInput, ABCustomItem__s_getNullInstance_0());
+    jm_setSelectedStickyItem_1__hU__xABCustomItem(l_rtsFormInput, ABCustomItem__s_getNullInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -331,7 +331,7 @@ var
   l_stringBuffer: Integer;
   l_rtsLayer: Integer;
   l_index: Integer;
-  jfirst_N100889: Boolean;
+  jfirst_N101048: Boolean;
   l_viewPosition: Integer;
   l_gameLayer: Integer;
   l_lastRTSLayer: Integer;
@@ -449,14 +449,14 @@ begin
   end;
   l_rtsLayer := 0;
   l_index := (jm_size_0(l_rtsLayerList) - 1);
-  jfirst_N100889 := True;
+  jfirst_N101048 := True;
   while True do
   begin
-    if (not jfirst_N100889) then
+    if (not jfirst_N101048) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N100889 := False;
+    jfirst_N101048 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -551,7 +551,7 @@ begin
     l_lastRTSLayer := l_gameLayer;
     if (jm_getScrollSelectionForm_0(l_lastRTSLayer) <> ScrollSelectionForm__s_getNullScrollSelectionForm_0()) then
     begin
-      jm_updateForm_2__hUU(this, jm_getScrollSelectionForm_0(l_lastRTSLayer), jm_getRTSFormInput_0(l_lastRTSLayer));
+      jm_updateForm_2__hUU__xScrollSelectionForm_RTSFormInput(this, jm_getScrollSelectionForm_0(l_lastRTSLayer), jm_getRTSFormInput_0(l_lastRTSLayer));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -573,11 +573,11 @@ begin
   end;
   Result := 0;
 end;
-function HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
   l_index: Integer;
-  jfirst_N102105: Boolean;
+  jfirst_N102264: Boolean;
   l_motionGestureEvent: Integer;
   l_motionGestureInput: Integer;
   l_point: Integer;
@@ -585,14 +585,14 @@ begin
   Result := 0;
   l_layerManager := p_layerManager;
   l_index := (jm_size_0(jm_getMotionGestureInputList_0(this)) - 1);
-  jfirst_N102105 := True;
+  jfirst_N102264 := True;
   while True do
   begin
-    if (not jfirst_N102105) then
+    if (not jfirst_N102264) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N102105 := False;
+    jfirst_N102264 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -648,7 +648,7 @@ begin
   end;
   Result := 0;
 end;
-function HumanRTSPlayerGameInput__m_processMotionInput_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function HumanRTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
   l_endDrag: Integer;
@@ -685,7 +685,7 @@ begin
   end;
   Result := 0;
 end;
-function HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO(this: Integer; p_selectedRtsFormInput: Integer): Integer;
+function HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput(this: Integer; p_selectedRtsFormInput: Integer): Integer;
 var
   l_selectedRtsFormInput: Integer;
   l_logUtil: Integer;
@@ -710,7 +710,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setSelectedRtsLayer_1__hU(this, CollidableDestroyableDamageableLayer__s_getNullInstance_0());
+  jm_setSelectedRtsLayer_1__hU__xCollidableDestroyableDamageableLayer(this, CollidableDestroyableDamageableLayer__s_getNullInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -718,7 +718,7 @@ begin
   end;
   Result := 0;
 end;
-function HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO(this: Integer; p_rtsLayer: Integer): Integer;
+function HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO__xRTSLayer(this: Integer; p_rtsLayer: Integer): Integer;
 var
   l_rtsLayer: Integer;
   l_scrollSelectionForm: Integer;
@@ -733,13 +733,13 @@ begin
   end;
   if ((l_scrollSelectionForm <> ScrollSelectionForm__s_getNullScrollSelectionForm_0()) and (jr_aget(jm_getGroupInterface_0(jm_getRtsPlayerLayerInterface_0(this)), 0) = jr_aget(jm_getGroupInterface_0(l_rtsLayer), 0))) then
   begin
-    jm_updateForm_2__hOU(this, l_scrollSelectionForm, jm_getRTSFormInput_0(l_rtsLayer));
+    jm_updateForm_2__hOU__xScrollSelectionForm_RTSFormInput(this, l_scrollSelectionForm, jm_getRTSFormInput_0(l_rtsLayer));
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_setSelectedRTSLayer_1__hU(jm_getSelectedBuildingPlayerGameInput_0(this), CollidableDestroyableDamageableLayer__s_getNullInstance_0());
+    jm_setSelectedRTSLayer_1__hU__xCollidableDestroyableDamageableLayer(jm_getSelectedBuildingPlayerGameInput_0(this), CollidableDestroyableDamageableLayer__s_getNullInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -766,7 +766,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setSelectedRTSLayer_1__hU(jm_getSelectedBuildingPlayerGameInput_0(this), CollidableDestroyableDamageableLayer__s_getNullInstance_0());
+    jm_setSelectedRTSLayer_1__hU__xCollidableDestroyableDamageableLayer(jm_getSelectedBuildingPlayerGameInput_0(this), CollidableDestroyableDamageableLayer__s_getNullInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -775,7 +775,7 @@ begin
   end;
   Result := 0;
 end;
-function HumanRTSPlayerGameInput__m_updateForm_2__pOO(this: Integer; p_scrollSelectionForm: Integer; p_rtfFormInput: Integer): Integer;
+function HumanRTSPlayerGameInput__m_updateForm_2__pOO__xScrollSelectionForm_RTSFormInput(this: Integer; p_scrollSelectionForm: Integer; p_rtfFormInput: Integer): Integer;
 var
   l_scrollSelectionForm: Integer;
   l_rtfFormInput: Integer;
@@ -797,7 +797,7 @@ begin
   end;
   Result := 0;
 end;
-function HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(this: Integer; p_rtSLayer: Integer; p_geographicMapCellPosition: Integer): Integer;
+function HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition(this: Integer; p_rtSLayer: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_rtSLayer: Integer;
   l_geographicMapCellPosition: Integer;
@@ -811,7 +811,7 @@ begin
   l_geographicMapCellPosition := p_geographicMapCellPosition;
   if ((l_rtSLayer <> CollidableDestroyableDamageableLayer__s_getNullInstance_0()) and (jr_aget(jm_getGroupInterface_0(jm_getRtsPlayerLayerInterface_0(this)), 0) <> jr_aget(jm_getGroupInterface_0(l_rtSLayer), 0))) then
   begin
-    jm_add_1__hU(jm_getRtsPlayerLayerInterface_0(this), ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(jm_getRtsPlayerLayerInterface_0(this), ErrorSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -834,7 +834,7 @@ begin
   end;
   if (l_rtSLayer <> CollidableDestroyableDamageableLayer__s_getNullInstance_0()) then
   begin
-    jm_add_1__hU(jm_getRtsPlayerLayerInterface_0(this), SelectBuildingSound__s_getInstance_0());
+    jm_add_1__hU__xSound(jm_getRtsPlayerLayerInterface_0(this), SelectBuildingSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -884,7 +884,7 @@ begin
       end;
       if (HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory(this) <> 0) then
       begin
-        jm_add_1__hU(l_endLevelTouchButtonsBuilder, jm_getInstance_0(HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory(this)));
+        jm_add_1__hU__xBaseTouchInput(l_endLevelTouchButtonsBuilder, jm_getInstance_0(HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory(this)));
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -919,7 +919,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setSelectedRTSLayer_1__hU(jm_getSelectedBuildingPlayerGameInput_0(this), CollidableDestroyableDamageableLayer__s_getNullInstance_0());
+    jm_setSelectedRTSLayer_1__hU__xCollidableDestroyableDamageableLayer(jm_getSelectedBuildingPlayerGameInput_0(this), CollidableDestroyableDamageableLayer__s_getNullInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -944,7 +944,7 @@ begin
       end;
       if (HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory(this) <> 0) then
       begin
-        jm_add_1__hU(l_endLevelNoBuildingSelectedTouchButtonsBuilder, jm_getInstance_0(HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory(this)));
+        jm_add_1__hU__xBaseTouchInput(l_endLevelNoBuildingSelectedTouchButtonsBuilder, jm_getInstance_0(HumanRTSPlayerGameInput__uget_touchButtonsBuilderFactory(this)));
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -1007,7 +1007,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setBasicColorP_1__hU(HumanRTSPlayerGameInput__uget_multiSelectPaintable(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+    jm_setBasicColorP_1__hU__xBasicColor(HumanRTSPlayerGameInput__uget_multiSelectPaintable(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -1034,7 +1034,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_updateRTSLayerInfoSelection_1__hU(jm_getRTSLayerInfoPaintable_0(this), jm_createHudPaintable_0(l_rtsLayer));
+    jm_updateRTSLayerInfoSelection_1__hU__xSelectionHudPaintable(jm_getRTSLayerInfoPaintable_0(this), jm_createHudPaintable_0(l_rtsLayer));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -1043,7 +1043,7 @@ begin
   end
   else
   begin
-    jm_updateRTSLayerInfoInit_1__hU(jm_getRTSLayerInfoPaintable_0(this), NullInitUpdatePaintable__s_getInstance_0());
+    jm_updateRTSLayerInfoInit_1__hU__xInitUpdatePaintable(jm_getRTSLayerInfoPaintable_0(this), NullInitUpdatePaintable__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -1052,7 +1052,7 @@ begin
   end;
   Result := 0;
 end;
-function HumanRTSPlayerGameInput__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function HumanRTSPlayerGameInput__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_rectX1: Integer;
@@ -1129,7 +1129,7 @@ begin
   end;
   Result := 0;
 end;
-function HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO(this: Integer; p_motionGestureEvent: Integer): Integer;
+function HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_motionGestureEvent: Integer): Integer;
 var
   l_motionGestureEvent: Integer;
 begin
@@ -1143,7 +1143,7 @@ begin
   end;
   Result := 0;
 end;
-function HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO(this: Integer; p_motionGestureEvent: Integer): Integer;
+function HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this: Integer; p_motionGestureEvent: Integer): Integer;
 var
   l_motionGestureEvent: Integer;
 begin
@@ -1157,7 +1157,7 @@ begin
   Result := HumanRTSPlayerGameInput__uget_selectedRtsLayer(this);
   Exit;
 end;
-function HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO(this: Integer; p_selectedRtsLayer: Integer): Integer;
+function HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO__xCollidableDestroyableDamageableLayer(this: Integer; p_selectedRtsLayer: Integer): Integer;
 var
   l_selectedRtsLayer: Integer;
 begin

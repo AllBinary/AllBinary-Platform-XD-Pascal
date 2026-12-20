@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO(this: Integer; p_selectedRTSLayersPlayerGameInput: Integer): Integer;
+function SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput(this: Integer; p_selectedRTSLayersPlayerGameInput: Integer): Integer;
 var
   l_selectedRTSLayersPlayerGameInput: Integer;
 begin

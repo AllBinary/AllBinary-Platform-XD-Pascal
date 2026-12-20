@@ -28,13 +28,13 @@ begin
     Exit;
   end;
   PaymentTransactionTag__initFields(this);
-  jm_setTagHelperFactory_1__hO(this, PaymentTransactionHelperFactory__new_0());
+  jm_setTagHelperFactory_1__hO__xPaymentTransactionHelperFactory(this, PaymentTransactionHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTagRequestHelperFactory_1__hO(this, PaymentTransactionHelperFactory__new_0());
+  jm_setTagRequestHelperFactory_1__hO__xPaymentTransactionHelperFactory(this, PaymentTransactionHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;

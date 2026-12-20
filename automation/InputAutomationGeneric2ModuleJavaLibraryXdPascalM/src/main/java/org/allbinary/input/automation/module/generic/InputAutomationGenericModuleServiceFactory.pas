@@ -65,7 +65,7 @@ begin
     begin
       Break;
     end;
-    jm_setInputAutomationModuleInterfaceArray_1__hA(this, l_inputAutomationModuleInterfaceArray);
+    jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA(this, l_inputAutomationModuleInterfaceArray);
     if (jexc <> 0) then
     begin
       Break;

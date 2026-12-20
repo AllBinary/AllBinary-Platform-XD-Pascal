@@ -350,15 +350,15 @@ function CompoundRotationAnimation__m_set_1__pO__xGL(this: Integer; p_gl: Intege
 var
   l_gl: Integer;
   l_index: Integer;
-  jfirst_N71098: Boolean;
+  jfirst_N71590: Boolean;
 begin
   Result := 0;
   l_gl := p_gl;
   l_index := jr_alen(CompoundRotationAnimation__uget_animationInterfaceArray(this));
-  jfirst_N71098 := True;
+  jfirst_N71590 := True;
   while True do
   begin
-    jfirst_N71098 := False;
+    jfirst_N71590 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

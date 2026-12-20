@@ -62,14 +62,14 @@ begin
   Result := CategoryView__uget_categoryInterface(this);
   Exit;
 end;
-function CategoryView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function CategoryView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
   l_childCategoryVector: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N69977: Boolean;
+  jfirst_N71105: Boolean;
   l_anyType: Integer;
   l_categoryPropertiesInterface: Integer;
   l_categoryInterface: Integer;
@@ -106,14 +106,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N69977 := True;
+  jfirst_N71105 := True;
   while True do
   begin
-    if (not jfirst_N69977) then
+    if (not jfirst_N71105) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N69977 := False;
+    jfirst_N71105 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -124,11 +124,11 @@ begin
       Break;
     end;
     l_categoryPropertiesInterface := 0;
-    if (InterfaceUtil__s_isImplemented_2__hSO(jr_str(jls_143a64eb8fc234fc), l_anyType) <> 0) then
+    if (InterfaceUtil__s_isImplemented_2__hSO__xString_Any(jr_str(jls_143a64eb8fc234fc), l_anyType) <> 0) then
     begin
       l_categoryPropertiesInterface := l_anyType;
     end
-    else if (InterfaceUtil__s_isImplemented_2__hSO(jr_str(jls_0a033a81f673269c), l_anyType) <> 0) then
+    else if (InterfaceUtil__s_isImplemented_2__hSO__xString_Any(jr_str(jls_0a033a81f673269c), l_anyType) <> 0) then
     begin
       l_categoryInterface := l_anyType;
       l_categoryPropertiesInterface := jm_getProperties_0(l_categoryInterface);
@@ -139,7 +139,7 @@ begin
     end
     else
     begin
-      l_isImpl := InterfaceUtil__s_viewAll_2__hUS(jr_classNameOf(l_anyType), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+      l_isImpl := InterfaceUtil__s_viewAll_2__hUS__xClass_String(Object__m_getClass_0(l_anyType), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
       if (jexc <> 0) then
       begin
         Break;
@@ -150,12 +150,12 @@ begin
         Break;
       end;
     end;
-    l_childCategoryNode := jm_toXmlNode_1__hO(CategoryPropertiesView__new_1(l_categoryPropertiesInterface), l_document);
+    l_childCategoryNode := jm_toXmlNode_1__hO__xDocument(CategoryPropertiesView__new_1(l_categoryPropertiesInterface), l_document);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hO(l_node, l_childCategoryNode);
+    jm_appendChild_1__hO__xNode(l_node, l_childCategoryNode);
     if (jexc <> 0) then
     begin
       Break;

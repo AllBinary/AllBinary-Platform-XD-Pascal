@@ -124,7 +124,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO(this: Integer; p_list: Integer): Integer;
+function BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
 begin

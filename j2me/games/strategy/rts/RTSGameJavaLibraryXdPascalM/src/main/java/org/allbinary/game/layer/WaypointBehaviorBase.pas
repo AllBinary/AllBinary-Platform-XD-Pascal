@@ -73,7 +73,7 @@ end;
 function WaypointBehaviorBase__m_getName_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := jr_classNameOf(this);
+  Result := jm_getName_0(Object__m_getClass_0(this));
   Exit;
 end;
 function WaypointBehaviorBase__m_isRunning_0(this: Integer): Integer;
@@ -82,7 +82,7 @@ begin
   Result := 0;
   Exit;
 end;
-function WaypointBehaviorBase__m_processTick_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
 begin
@@ -102,7 +102,7 @@ begin
   Result := WaypointBehaviorBase__uget_waypoint(this);
   Exit;
 end;
-function WaypointBehaviorBase__m_setWaypoint_1__pO(this: Integer; p_waypoint: Integer): Integer;
+function WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase(this: Integer; p_waypoint: Integer): Integer;
 var
   l_waypoint: Integer;
 begin
@@ -139,7 +139,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointBehaviorBase__m_isInSensorRange_2__pOI(this: Integer; p_layerInterface: Integer; p_targetDistance: Integer): Integer;
+function WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int(this: Integer; p_layerInterface: Integer; p_targetDistance: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_targetDistance: Integer;
@@ -238,7 +238,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointBehaviorBase__m_setWaypointPathsList_1__pO(this: Integer; p_waypointPathsList: Integer): Integer;
+function WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList(this: Integer; p_waypointPathsList: Integer): Integer;
 var
   l_waypointPathsList: Integer;
 begin
@@ -263,7 +263,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointBehaviorBase__m_setTarget_1__pO(this: Integer; p_layerInterface: Integer): Integer;
+function WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface(this: Integer; p_layerInterface: Integer): Integer;
 var
   l_layerInterface: Integer;
 begin
@@ -277,7 +277,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointBehaviorBase__m_setTargetWithDistance_2__pOI(this: Integer; p_layerInterface: Integer; p_anotherTargetDistance: Integer): Integer;
+function WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int(this: Integer; p_layerInterface: Integer; p_anotherTargetDistance: Integer): Integer;
 var
   l_layerInterface: Integer;
   l_anotherTargetDistance: Integer;

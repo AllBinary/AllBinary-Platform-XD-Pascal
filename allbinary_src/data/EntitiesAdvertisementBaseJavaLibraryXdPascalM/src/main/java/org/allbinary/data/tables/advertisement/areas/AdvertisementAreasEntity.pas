@@ -117,7 +117,7 @@ var
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73987: Boolean;
+  jfirst_N74663: Boolean;
   l_hashMap: Integer;
 begin
   Result := 0;
@@ -134,7 +134,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_hashMapVector := AbSqlBean__m_getRows_1__hO(this, l_keysAndValues);
+  l_hashMapVector := AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -153,14 +153,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N73987 := True;
+  jfirst_N74663 := True;
   while True do
   begin
-    if (not jfirst_N73987) then
+    if (not jfirst_N74663) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73987 := False;
+    jfirst_N74663 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -172,7 +172,7 @@ begin
     end;
     if (l_hashMap <> 0) then
     begin
-      jm_add_1__hO(l_vector, AdvertisementArea__new_1(l_hashMap));
+      jm_add_1__hO__xAdvertisementAreaInterface(l_vector, AdvertisementArea__new_1(l_hashMap));
       if (jexc <> 0) then
       begin
         Break;
@@ -215,7 +215,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_hashMap := AbSqlBean__m_getRow_1__hO(this, l_keysAndValues);
+  l_hashMap := AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keysAndValues);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -292,13 +292,13 @@ begin
   Result := l_returnStr;
   Exit;
 end;
-function AdvertisementAreasEntity__m_update_1__pO(this: Integer; p_updatedValues: Integer): Integer;
+function AdvertisementAreasEntity__m_update_1__pO__xHashMap(this: Integer; p_updatedValues: Integer): Integer;
 var
   l_updatedValues: Integer;
 begin
   Result := 0;
   l_updatedValues := p_updatedValues;
-  AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_NAME(AdvertisementAreaData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(AdvertisementAreaData__s_getInstance_0())), l_updatedValues);
+  AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_NAME(AdvertisementAreaData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(AdvertisementAreaData__s_getInstance_0())), l_updatedValues);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -312,13 +312,13 @@ begin
   Result := AbSqlBean__m_dropTable_0(this);
   Exit;
 end;
-function AdvertisementAreasEntity__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function AdvertisementAreasEntity__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
 begin
   Result := 0;
   l_values := p_values;
-  AbSqlBean__m_insert_1__hO(this, l_values);
+  AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
   if (jexc <> 0) then
   begin
     Result := 0;

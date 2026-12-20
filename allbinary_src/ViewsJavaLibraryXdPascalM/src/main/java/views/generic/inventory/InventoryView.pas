@@ -55,7 +55,7 @@ begin
   end;
   Result := this;
 end;
-function InventoryView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function InventoryView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_inventoryEntityInterface: Integer;
@@ -63,9 +63,10 @@ var
   l_itemVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N75994: Boolean;
+  jfirst_N77151: Boolean;
   l_itemInterface: Integer;
   l_node: Integer;
+  jreturn_N77478: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -90,12 +91,12 @@ begin
     begin
       Break;
     end;
-    l_itemVector := jm_getItems_1__hU(l_inventoryEntityInterface, StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getTransformInfoInterface_0(this))));
+    l_itemVector := jm_getItems_1__hU__xStoreFront(l_inventoryEntityInterface, StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getTransformInfoInterface_0(this))));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(jm_size_0(l_itemVector)))));
+    jm_appendChild_1__hU__xNode(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(jm_size_0(l_itemVector)))));
     if (jexc <> 0) then
     begin
       Break;
@@ -106,14 +107,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N75994 := True;
+    jfirst_N77151 := True;
     while True do
     begin
-      if (not jfirst_N75994) then
+      if (not jfirst_N77151) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N75994 := False;
+      jfirst_N77151 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -125,12 +126,12 @@ begin
       end;
       if (l_itemInterface <> 0) then
       begin
-        l_node := jm_toXmlNode_1__hO(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), l_document);
+        l_node := jm_toXmlNode_1__hO__xDocument(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), l_document);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_appendChild_1__hO(l_inventoryNode, l_node);
+        jm_appendChild_1__hO__xNode(l_inventoryNode, l_node);
         if (jexc <> 0) then
         begin
           Break;
@@ -149,7 +150,12 @@ begin
     begin
       Break;
     end;
-    Result := l_inventoryNode;
+    jreturn_N77478 := l_inventoryNode;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77478;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -182,7 +188,7 @@ end;
 function InventoryView__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, this);
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -192,6 +198,7 @@ begin
 end;
 function InventoryView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N77800: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -203,7 +210,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N77800 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77800;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

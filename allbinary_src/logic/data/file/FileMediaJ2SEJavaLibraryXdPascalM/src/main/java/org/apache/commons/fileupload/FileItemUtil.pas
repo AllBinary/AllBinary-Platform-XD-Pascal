@@ -79,7 +79,7 @@ begin
   Result := FileItemUtil__sget_instance();
   Exit;
 end;
-function FileItemUtil__m_getString_1__pA(this: Integer; p_byteArray: Integer): Integer;
+function FileItemUtil__m_getString_1__pA__xbyteA(this: Integer; p_byteArray: Integer): Integer;
 var
   l_byteArray: Integer;
 begin
@@ -88,23 +88,24 @@ begin
   Result := jr_newString1(l_byteArray);
   Exit;
 end;
-function FileItemUtil__m_getString_1__pO(this: Integer; p_fileItem: Integer): Integer;
+function FileItemUtil__m_getString_1__pO__xFileItemStream(this: Integer; p_fileItem: Integer): Integer;
 var
   l_fileItem: Integer;
 begin
   Result := 0;
   l_fileItem := p_fileItem;
-  Result := jr_newString1(jm_getBytes_1__hO(this, l_fileItem));
+  Result := jr_newString1(jm_getBytes_1__hO__xFileItemStream(this, l_fileItem));
   Exit;
 end;
-function FileItemUtil__m_getBytes_1__pO(this: Integer; p_fileItem: Integer): Integer;
+function FileItemUtil__m_getBytes_1__pO__xFileItemStream(this: Integer; p_fileItem: Integer): Integer;
 var
   l_fileItem: Integer;
   l_streamUtil: Integer;
   l_inputStream: Integer;
   l_outputStream: Integer;
   l_stringBuffer: Integer;
-  jsave_N70239: Integer;
+  jreturn_N70966: Integer;
+  jsave_N70432: Integer;
 begin
   Result := 0;
   l_fileItem := p_fileItem;
@@ -169,23 +170,28 @@ begin
         Break;
       end;
     end;
-    l_outputStream := jm_get_3__hOOA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384));
+    l_outputStream := jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jm_toByteArray_0(l_outputStream);
+    jreturn_N70966 := jm_toByteArray_0(l_outputStream);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70966;
     Exit;
   end;
-  jsave_N70239 := jexc;
+  jsave_N70432 := jexc;
   jexc := 0;
-  jm_close_1__hO(l_streamUtil, l_outputStream);
+  jm_close_1__hO__xByteArrayOutputStream(l_streamUtil, l_outputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_close_1__hO(l_streamUtil, l_inputStream);
+  jm_close_1__hO__xInputStream(l_streamUtil, l_inputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -193,7 +199,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N70239;
+    jexc := jsave_N70432;
   end;
   if (jexc <> 0) then
   begin
@@ -202,7 +208,7 @@ begin
   end;
   Result := 0;
 end;
-function FileItemUtil__m_write_2__pOO(this: Integer; p_fileItem: Integer; p_file: Integer): Integer;
+function FileItemUtil__m_write_2__pOO__xFileItem_AbFile(this: Integer; p_fileItem: Integer; p_file: Integer): Integer;
 var
   l_fileItem: Integer;
   l_file: Integer;
@@ -210,7 +216,7 @@ begin
   Result := 0;
   l_fileItem := p_fileItem;
   l_file := p_file;
-  jm_write_1__hU(l_fileItem, AbFileNativeUtil__s_get_1__hO(l_file));
+  jm_write_1__hU__xFile(l_fileItem, AbFileNativeUtil__s_get_1__hO__xAbFile(l_file));
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function DbWorkFlowFactory__m_getInstance_2__pOO(this: Integer; p_abeClientInformation: Integer; p_hashMap: Integer): Integer;
+function DbWorkFlowFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_HashMap(this: Integer; p_abeClientInformation: Integer; p_hashMap: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_hashMap: Integer;
@@ -82,6 +82,7 @@ var
   l_params: Integer;
   l_classes: Integer;
   l_anyType: Integer;
+  jreturn_N70720: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -105,7 +106,7 @@ begin
     begin
       Break;
     end;
-    jr_aset(l_classes, 0, jr_classNameOf(l_hashMap));
+    jr_aset(l_classes, 0, Object__m_getClass_0(l_hashMap));
     if (jexc <> 0) then
     begin
       Break;
@@ -115,12 +116,17 @@ begin
     begin
       Break;
     end;
-    l_anyType := jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params);
+    l_anyType := jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := WorkFlowWrapper__new_1(l_anyType);
+    jreturn_N70720 := WorkFlowWrapper__new_1(l_anyType);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70720;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

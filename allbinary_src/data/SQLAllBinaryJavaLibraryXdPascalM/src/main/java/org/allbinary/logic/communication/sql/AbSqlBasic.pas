@@ -190,6 +190,7 @@ var
   l_stmt: Integer;
   l_rset: Integer;
   l_tempConnection: Integer;
+  jreturn_N79142: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -223,12 +224,17 @@ begin
     end;
     l_tempConnection := AbSqlBasic__uget_conn(this);
     AbSqlBasic__uset_conn(this, 0);
-    jm_add_2__hSO(AbSqlBasic__uget_sqlConnectionPool(this), jm_getUrl_0(jm_getDatabaseConnectionInfoInterface_0(this)), l_tempConnection);
+    jm_add_2__hSO__xString_Connection(AbSqlBasic__uget_sqlConnectionPool(this), jm_getUrl_0(jm_getDatabaseConnectionInfoInterface_0(this)), l_tempConnection);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_rset;
+    jreturn_N79142 := l_rset;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79142;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_SQLException))) then
@@ -268,6 +274,7 @@ end;
 function AbSqlBasic__m_create_1__pS(this: Integer; p_databaseName: Integer): Integer;
 var
   l_databaseName: Integer;
+  jreturn_N79633: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -287,7 +294,12 @@ begin
         Break;
       end;
     end;
-    Result := jr_concat(l_databaseName, jgetf_CREATE_RETURN(AbSqlBasic__uget_sqlStrings(this)));
+    jreturn_N79633 := jr_concat(l_databaseName, jgetf_CREATE_RETURN(AbSqlBasic__uget_sqlStrings(this)));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79633;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -466,7 +478,7 @@ begin
   Result := AbSqlBasic__uget_databaseConnectionInfoInterface(this);
   Exit;
 end;
-function AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO(this: Integer; p_databaseConnectionInfoInterface: Integer): Integer;
+function AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo(this: Integer; p_databaseConnectionInfoInterface: Integer): Integer;
 var
   l_databaseConnectionInfoInterface: Integer;
 begin

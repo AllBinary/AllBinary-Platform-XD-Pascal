@@ -139,7 +139,7 @@ begin
   Result := Waypoint2SelectedLogHelper__sget_instanceC();
   Exit;
 end;
-function Waypoint2SelectedLogHelper__m_initRange_3__pOII(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_closeRange: Integer; p_sensorRange: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_closeRange: Integer; p_sensorRange: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_closeRange: Integer;
@@ -194,7 +194,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_waypointBehaviorBase: Integer; p_layerInterface: Integer; p_anotherTargetDistance: Integer; p_isShorterThanCurrentTargetDistance: Integer; p_isCurrentTargetDestroyed: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_waypointBehaviorBase: Integer; p_layerInterface: Integer; p_anotherTargetDistance: Integer; p_isShorterThanCurrentTargetDistance: Integer; p_isCurrentTargetDestroyed: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_waypointBehaviorBase: Integer;
@@ -282,7 +282,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_waypointBehaviorBase: Integer; p_layerInterface: Integer; p_anotherTargetDistance: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_waypointBehaviorBase: Integer; p_layerInterface: Integer; p_anotherTargetDistance: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_waypointBehaviorBase: Integer;
@@ -351,7 +351,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_waypointBehaviorBase: Integer; p_layerInterface: Integer; p_anotherTargetDistance: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_waypointBehaviorBase: Integer; p_layerInterface: Integer; p_anotherTargetDistance: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_waypointBehaviorBase: Integer;
@@ -420,7 +420,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_waypointBehaviorBase: Integer; p_layerInterface: Integer; p_anotherTargetDistance: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_waypointBehaviorBase: Integer; p_layerInterface: Integer; p_anotherTargetDistance: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_waypointBehaviorBase: Integer;
@@ -501,7 +501,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_setTargetPath_1__pO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
 begin
@@ -515,7 +515,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_waypointBehaviorBase: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_waypointBehaviorBase: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_waypointBehaviorBase: Integer;
@@ -554,7 +554,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(Waypoint2SelectedLogHelper__uget_stringUtil(this), jm_getCurrentTargetLayerInterface_0(l_waypointBehaviorBase)));
+  jm_append_1__hS(l_stringBuffer, jm_toString_1__hU__xCollidableDestroyableDamageableLayer(Waypoint2SelectedLogHelper__uget_stringUtil(this), jm_getCurrentTargetLayerInterface_0(l_waypointBehaviorBase)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -568,7 +568,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_waypointBehaviorBase: Integer; p_targetLayer: Integer; p_size: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_waypointBehaviorBase: Integer; p_targetLayer: Integer; p_size: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_waypointBehaviorBase: Integer;
@@ -623,7 +623,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(Waypoint2SelectedLogHelper__uget_stringUtil(this), jm_getCurrentTargetLayerInterface_0(l_waypointBehaviorBase)));
+  jm_append_1__hS(l_stringBuffer, jm_toString_1__hU__xCollidableDestroyableDamageableLayer(Waypoint2SelectedLogHelper__uget_stringUtil(this), jm_getCurrentTargetLayerInterface_0(l_waypointBehaviorBase)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -661,7 +661,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_waypointBehaviorBase: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_waypointBehaviorBase: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_waypointBehaviorBase: Integer;
@@ -688,7 +688,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(Waypoint2SelectedLogHelper__uget_stringUtil(this), jm_getCurrentPathGeographicMapCellPosition_0(l_waypointBehaviorBase)));
+  jm_append_1__hS(l_stringBuffer, jm_toString_1__hU__xGeographicMapCellPosition(Waypoint2SelectedLogHelper__uget_stringUtil(this), jm_getCurrentPathGeographicMapCellPosition_0(l_waypointBehaviorBase)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -700,7 +700,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(Waypoint2SelectedLogHelper__uget_stringUtil(this), jm_getNextUnvisitedPathGeographicMapCellPosition_0(l_waypointBehaviorBase)));
+  jm_append_1__hS(l_stringBuffer, jm_toString_1__hU__xGeographicMapCellPosition(Waypoint2SelectedLogHelper__uget_stringUtil(this), jm_getNextUnvisitedPathGeographicMapCellPosition_0(l_waypointBehaviorBase)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -726,7 +726,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_geographicMapCellPosition: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_geographicMapCellPosition: Integer;
@@ -767,7 +767,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_reason: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_reason: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_reason: Integer;
@@ -783,7 +783,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_wander_1__pO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_wander_1__pO__xPathFindingLayerInterface(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
 begin
@@ -797,7 +797,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
 begin
@@ -811,7 +811,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_processTargeting_3__pOII(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_dx: Integer; p_dy: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_dx: Integer; p_dy: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_dx: Integer;
@@ -878,7 +878,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_dx: Integer; p_dy: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_dx: Integer; p_dy: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_dx: Integer;
@@ -945,7 +945,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_unitWaypointBehavior2: Integer; p_waypointLayer: Integer; p_reason: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_unitWaypointBehavior2: Integer; p_waypointLayer: Integer; p_reason: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_unitWaypointBehavior2: Integer;
@@ -1014,7 +1014,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_unitWaypointBehavior2: Integer; p_list: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_unitWaypointBehavior2: Integer; p_list: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_unitWaypointBehavior2: Integer;
@@ -1069,7 +1069,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
 begin
@@ -1083,7 +1083,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_clearTarget_1__pO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
 begin
@@ -1097,7 +1097,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_advancedRTSGameLayer: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface(this: Integer; p_associatedAdvancedRTSGameLayer: Integer; p_advancedRTSGameLayer: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
   l_advancedRTSGameLayer: Integer;
@@ -1153,7 +1153,7 @@ begin
   end;
   Result := 0;
 end;
-function Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
+function Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface(this: Integer; p_associatedAdvancedRTSGameLayer: Integer): Integer;
 var
   l_associatedAdvancedRTSGameLayer: Integer;
 begin

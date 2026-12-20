@@ -95,7 +95,7 @@ begin
   end;
   Result := this;
 end;
-function OwnershipPaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -128,7 +128,7 @@ begin
   end;
   Result := 0;
 end;
-function OwnershipPaintable__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -149,7 +149,7 @@ begin
   Result := OwnershipPaintable__uget_basicColor(this);
   Exit;
 end;
-function OwnershipPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function OwnershipPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_halfWidth: Integer;
@@ -157,7 +157,7 @@ var
 begin
   Result := 0;
   l_graphics := p_graphics;
-  jm_process_1__hO(OwnershipPaintable__uget_myFontProcessor(this), l_graphics);
+  jm_process_1__hO__xGraphics(OwnershipPaintable__uget_myFontProcessor(this), l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;

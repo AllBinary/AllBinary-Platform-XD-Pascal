@@ -58,7 +58,7 @@ begin
   end;
   Result := this;
 end;
-function MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
 begin
@@ -77,7 +77,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
   l_startGeographicMapCellPosition: Integer;
@@ -165,7 +165,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_pathFindingInfo := jm_getInstancePathFindingInfo_2__hOA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray);
+  l_pathFindingInfo := jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -174,14 +174,17 @@ begin
   Result := l_pathFindingInfo;
   Exit;
 end;
-function MultipassNoCacheWaypoint__m_getPathsList_3__pOOO(this: Integer; p_geographicMapCellPosition: Integer; p_pathFindingInfo: Integer; p_multipassState: Integer): Integer;
+function MultipassNoCacheWaypoint__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState(this: Integer; p_geographicMapCellPosition: Integer; p_pathFindingInfo: Integer; p_multipassState: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
   l_pathFindingInfo: Integer;
   l_multipassState: Integer;
+  jreturn_N81164: Integer;
   l_geographicMapCompositeInterface: Integer;
   l_geographicMapInterface: Integer;
   l_list: Integer;
+  jreturn_N81536: Integer;
+  jreturn_N81551: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -198,7 +201,12 @@ begin
       begin
         Break;
       end;
-      Result := jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
+      jreturn_N81164 := jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N81164;
       Exit;
     end;
     l_geographicMapCompositeInterface := MultipassNoCacheWaypoint__uget_allBinaryGameLayerManagerP(this);
@@ -222,10 +230,20 @@ begin
           Break;
         end;
       end;
-      Result := l_list;
+      jreturn_N81536 := l_list;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N81536;
       Exit;
     end;
-    Result := jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
+    jreturn_N81551 := jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N81551;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -254,13 +272,13 @@ begin
   end;
   Result := 0;
 end;
-function MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this: Integer; p_startGeographicMapCellPosition: Integer): Integer;
+function MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: Integer; p_startGeographicMapCellPosition: Integer): Integer;
 var
   l_startGeographicMapCellPosition: Integer;
   l_endList: Integer;
   l_endGeographicMapCellPosition: Integer;
   l_index: Integer;
-  jfirst_N82012: Boolean;
+  jfirst_N82035: Boolean;
 begin
   Result := 0;
   l_startGeographicMapCellPosition := p_startGeographicMapCellPosition;
@@ -279,14 +297,14 @@ begin
   if (l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) then
   begin
     l_index := (jm_size_0(l_endList) - 1);
-    jfirst_N82012 := True;
+    jfirst_N82035 := True;
     while True do
     begin
-      if (not jfirst_N82012) then
+      if (not jfirst_N82035) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N82012 := False;
+      jfirst_N82035 := False;
       if (not (l_index >= 0)) then
       begin
         Break;
@@ -310,7 +328,7 @@ begin
   Result := l_endGeographicMapCellPosition;
   Exit;
 end;
-function MultipassNoCacheWaypoint__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function MultipassNoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -324,7 +342,7 @@ begin
   end;
   Result := 0;
 end;
-function MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO(this: Integer; p_event: Integer): Integer;
+function MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent(this: Integer; p_event: Integer): Integer;
 var
   l_event: Integer;
 begin
@@ -343,7 +361,7 @@ begin
   end;
   Result := 0;
 end;
-function MultipassNoCacheWaypoint__m_visit_1__pO(this: Integer; p_unitLayer: Integer): Integer;
+function MultipassNoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface(this: Integer; p_unitLayer: Integer): Integer;
 var
   l_unitLayer: Integer;
   l_size: Integer;

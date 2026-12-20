@@ -117,7 +117,7 @@ begin
   l_lineNumberReader := 0;
   while True do
   begin
-    jm_init_2__hOS(this, l_lineNumberReader, l_filePath);
+    jm_init_2__hOS__xLineNumberReader_String(this, l_lineNumberReader, l_filePath);
     if (jexc <> 0) then
     begin
       Break;
@@ -151,7 +151,7 @@ begin
   end;
   Result := 0;
 end;
-function Cpu__m_init_2__pOS(this: Integer; p_lineNumberReader: Integer; p_filePath: Integer): Integer;
+function Cpu__m_init_2__pOS__xLineNumberReader_String(this: Integer; p_lineNumberReader: Integer; p_filePath: Integer): Integer;
 var
   l_lineNumberReader: Integer;
   l_filePath: Integer;
@@ -163,7 +163,7 @@ var
   l_key: Integer;
   l_valueIndex: Integer;
   l_value: Integer;
-  jsave_N89439: Integer;
+  jsave_N90455: Integer;
 begin
   Result := 0;
   l_lineNumberReader := p_lineNumberReader;
@@ -187,7 +187,7 @@ begin
     end;
     if (l_lineNumberReader = 0) then
     begin
-      l_fileVector := jm_search_2__hSU(SubDirectory__s_getInstance_0(), l_filePath, AbFile__s_createAbFile_1__hS(jgetf_PATH_START(FilePathData__s_getInstance_0())));
+      l_fileVector := jm_search_2__hSU__xString_AbFile(SubDirectory__s_getInstance_0(), l_filePath, AbFile__s_createAbFile_1__hS(jgetf_PATH_START(FilePathData__s_getInstance_0())));
       if (jexc <> 0) then
       begin
         Break;
@@ -319,7 +319,7 @@ begin
     end;
     Break;
   end;
-  jsave_N89439 := jexc;
+  jsave_N90455 := jexc;
   jexc := 0;
   if (l_lineNumberReader <> 0) then
   begin
@@ -332,7 +332,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N89439;
+    jexc := jsave_N90455;
   end;
   if (jexc <> 0) then
   begin
@@ -389,7 +389,7 @@ begin
   Result := jm_get_1__hU(Cpu__uget_cpuHashMap(this), CpuInfo__sget_CACHESIZE());
   Exit;
 end;
-function Cpu__m_compareTo_1__pO(this: Integer; p_cpuInterface: Integer): Integer;
+function Cpu__m_compareTo_1__pO__xCpuInterface(this: Integer; p_cpuInterface: Integer): Integer;
 var
   l_cpuInterface: Integer;
 begin
@@ -398,7 +398,7 @@ begin
   Result := 1;
   Exit;
 end;
-function Cpu__m_compareTo_1__pO(this: Integer; p_componentInterface: Integer): Integer;
+function Cpu__m_compareTo_1__pO__xHardwareComponentInterface(this: Integer; p_componentInterface: Integer): Integer;
 var
   l_componentInterface: Integer;
 begin
@@ -432,7 +432,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_PROCESSOR())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getProcessor_0(this)));
+  jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_PROCESSOR())), jgetf_COLON_SEP(l_commonLabels)), jm_getProcessor_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -444,7 +444,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_VENDORID())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getVendorId_0(this)));
+  jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_VENDORID())), jgetf_COLON_SEP(l_commonLabels)), jm_getVendorId_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -456,7 +456,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_CPUFAMILY())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getCpuFamily_0(this)));
+  jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_CPUFAMILY())), jgetf_COLON_SEP(l_commonLabels)), jm_getCpuFamily_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -468,7 +468,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_MODEL())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getModel_0(this)));
+  jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_MODEL())), jgetf_COLON_SEP(l_commonLabels)), jm_getModel_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -480,7 +480,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_MODELNAME())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getModelName_0(this)));
+  jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_MODELNAME())), jgetf_COLON_SEP(l_commonLabels)), jm_getModelName_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -492,7 +492,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_STEPPING())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getStepping_0(this)));
+  jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_STEPPING())), jgetf_COLON_SEP(l_commonLabels)), jm_getStepping_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -504,7 +504,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_CPUMHZ())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getCpuSpeed_0(this)));
+  jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_CPUMHZ())), jgetf_COLON_SEP(l_commonLabels)), jm_getCpuSpeed_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -516,7 +516,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_CACHESIZE())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getCacheSize_0(this)));
+  jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_CACHESIZE())), jgetf_COLON_SEP(l_commonLabels)), jm_getCacheSize_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;

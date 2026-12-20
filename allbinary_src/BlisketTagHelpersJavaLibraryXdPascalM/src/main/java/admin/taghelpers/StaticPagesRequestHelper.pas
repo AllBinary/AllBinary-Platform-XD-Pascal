@@ -197,6 +197,7 @@ var
   l_contentType: Integer;
   l_searchRequest: Integer;
   l_success: Integer;
+  jreturn_N76160: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -213,7 +214,7 @@ begin
     begin
       Break;
     end;
-    l_success := jm_generateAll_1__hS(ProductListingFactory__s_getInstance_1__hO(l_searchRequest), StaticPagesRequestHelper__uget_storeName(this));
+    l_success := jm_generateAll_1__hS(ProductListingFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest), StaticPagesRequestHelper__uget_storeName(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -231,7 +232,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N76160 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76160;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -264,6 +270,7 @@ var
   l_fromAbPath: Integer;
   l_toAbPath: Integer;
   l_success: Integer;
+  jreturn_N76903: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -285,7 +292,7 @@ begin
     begin
       Break;
     end;
-    jm_copy_2__hOO(FileUtil__s_getInstance_0(), l_fromAbPath, l_toAbPath);
+    jm_copy_2__hOO__xAbPath_AbPath(FileUtil__s_getInstance_0(), l_fromAbPath, l_toAbPath);
     if (jexc <> 0) then
     begin
       Break;
@@ -299,7 +306,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N76903 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76903;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

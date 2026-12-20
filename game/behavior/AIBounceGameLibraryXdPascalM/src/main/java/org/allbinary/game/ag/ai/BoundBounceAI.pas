@@ -63,7 +63,7 @@ begin
   end;
   Result := this;
 end;
-function BoundBounceAI__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function BoundBounceAI__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_rectange: Integer;
@@ -84,7 +84,7 @@ begin
   end;
   Result := 0;
 end;
-function BoundBounceAI__m_processAI_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
 begin

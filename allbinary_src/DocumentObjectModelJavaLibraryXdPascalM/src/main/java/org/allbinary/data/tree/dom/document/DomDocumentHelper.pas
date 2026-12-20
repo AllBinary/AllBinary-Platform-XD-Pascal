@@ -96,6 +96,7 @@ var
   l_factory: Integer;
   l_builder: Integer;
   l_document: Integer;
+  jreturn_N70627: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -117,7 +118,12 @@ begin
     begin
       Break;
     end;
-    Result := l_document;
+    jreturn_N70627 := l_document;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70627;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -140,6 +146,7 @@ var
   l_factory: Integer;
   l_builder: Integer;
   l_document: Integer;
+  jreturn_N70866: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -157,12 +164,17 @@ begin
     begin
       Break;
     end;
-    l_document := jm_parse_1__hO(l_builder, l_inputStream);
+    l_document := jm_parse_1__hO__xInputStream(l_builder, l_inputStream);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_document;
+    jreturn_N70866 := l_document;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70866;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -189,6 +201,7 @@ var
   l_factory: Integer;
   l_builder: Integer;
   l_document: Integer;
+  jreturn_N71152: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -206,12 +219,17 @@ begin
     begin
       Break;
     end;
-    l_document := jm_parse_1__hO(l_builder, StringBufferInputStream__new_1(l_xmlString));
+    l_document := jm_parse_1__hO__xStringBufferInputStream(l_builder, StringBufferInputStream__new_1(l_xmlString));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_document;
+    jreturn_N71152 := l_document;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71152;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

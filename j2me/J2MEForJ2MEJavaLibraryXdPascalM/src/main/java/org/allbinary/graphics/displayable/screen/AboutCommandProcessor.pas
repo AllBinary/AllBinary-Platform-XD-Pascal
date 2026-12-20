@@ -66,7 +66,7 @@ begin
   Result := AboutCommandProcessor__sget_instance();
   Exit;
 end;
-function AboutCommandProcessor__m_process_3__pOOO(this: Integer; p_midletCommandListener: Integer; p_command: Integer; p_canvas: Integer): Integer;
+function AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(this: Integer; p_midletCommandListener: Integer; p_command: Integer; p_canvas: Integer): Integer;
 var
   l_midletCommandListener: Integer;
   l_command: Integer;

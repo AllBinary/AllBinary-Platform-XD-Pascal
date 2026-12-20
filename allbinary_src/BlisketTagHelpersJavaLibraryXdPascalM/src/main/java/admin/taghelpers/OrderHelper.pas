@@ -49,7 +49,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_storeName := jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
+  l_storeName := jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -98,6 +98,7 @@ var
   l_paymentGatewayInterface: Integer;
   l_paymentGateway: Integer;
   l_stringBuffer: Integer;
+  jreturn_N77752: Integer;
   l_e: Integer;
   l_ex: Integer;
 begin
@@ -146,7 +147,7 @@ begin
       begin
         Break;
       end;
-      l_paymentGatewayInterface := jm_getPaymentGatewayInterface_2__hSO(l_paymentGatewayEntityInterface, jm_getStoreName_0(OrderHelper__uget_weblisketSession(this)), l_paymentType);
+      l_paymentGatewayInterface := jm_getPaymentGatewayInterface_2__hSO__xString_BasicPaymentType(l_paymentGatewayEntityInterface, jm_getStoreName_0(OrderHelper__uget_weblisketSession(this)), l_paymentType);
       if (jexc <> 0) then
       begin
         Break;
@@ -201,7 +202,12 @@ begin
         Break;
       end;
     end;
-    Result := l_paymentGatewayBoolean;
+    jreturn_N77752 := l_paymentGatewayBoolean;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77752;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -286,6 +292,7 @@ function OrderHelper__m_process_0(this: Integer): Integer;
 var
   l_order: Integer;
   l_result: Integer;
+  jreturn_N78585: Integer;
   l_e: Integer;
   l_stringBuffer: Integer;
   l_ex: Integer;
@@ -304,7 +311,7 @@ begin
     begin
       Break;
     end;
-    l_result := jm_process_2__hSO(OrderProcessorUtil__s_getInstance_0(), jm_getUserName_0(OrderHelper__uget_weblisketSession(this)), l_order);
+    l_result := jm_process_2__hSO__xString_Order(OrderProcessorUtil__s_getInstance_0(), jm_getUserName_0(OrderHelper__uget_weblisketSession(this)), l_order);
     if (jexc <> 0) then
     begin
       Break;
@@ -317,7 +324,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N78585 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78585;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -100,7 +100,8 @@ var
   l_end: Integer;
   l_nextFile: Integer;
   l_index: Integer;
-  jfirst_N71550: Boolean;
+  jfirst_N71558: Boolean;
+  jreturn_N71841: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -153,12 +154,12 @@ begin
       begin
         Break;
       end;
-      l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_path);
+      l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_fileBasicArrayList := jm_search_2__hOZ(Directory__s_getInstance_0(), l_file, 1);
+      l_fileBasicArrayList := jm_search_2__hOZ__xAbFile_boolean(Directory__s_getInstance_0(), l_file, 1);
       if (jexc <> 0) then
       begin
         Break;
@@ -227,14 +228,14 @@ begin
       end;
       l_nextFile := 0;
       l_index := l_start;
-      jfirst_N71550 := True;
+      jfirst_N71558 := True;
       while True do
       begin
-        if (not jfirst_N71550) then
+        if (not jfirst_N71558) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N71550 := False;
+        jfirst_N71558 := False;
         if (not (l_index < l_end)) then
         begin
           Break;
@@ -249,7 +250,7 @@ begin
         end
         else
         begin
-          jm_copyToCloud_6__hOOOSZZ(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll);
+          jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll);
           if (jexc <> 0) then
           begin
             Break;
@@ -266,7 +267,12 @@ begin
         Break;
       end;
     end;
-    Result := 1;
+    jreturn_N71841 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71841;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

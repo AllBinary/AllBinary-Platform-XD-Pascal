@@ -73,7 +73,7 @@ begin
   Result := OpenGLBitmapFactory__sget_instance();
   Exit;
 end;
-function OpenGLBitmapFactory__m_createBitmap_3__pIIO(this: Integer; p_width: Integer; p_height: Integer; p_config: Integer): Integer;
+function OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig(this: Integer; p_width: Integer; p_height: Integer; p_config: Integer): Integer;
 var
   l_width: Integer;
   l_height: Integer;
@@ -86,16 +86,16 @@ begin
   Result := OpenGLBitmap__new_1(Bitmap__s_createBitmap_3__hIIU(l_width, l_height, jgetf_bitmapConfig(l_config)));
   Exit;
 end;
-function OpenGLBitmapFactory__m_decodeStream_1__pO(this: Integer; p_inputStream: Integer): Integer;
+function OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream(this: Integer; p_inputStream: Integer): Integer;
 var
   l_inputStream: Integer;
 begin
   Result := 0;
   l_inputStream := p_inputStream;
-  Result := OpenGLBitmap__new_1(BitmapFactory__s_decodeStream_1__hO(l_inputStream));
+  Result := OpenGLBitmap__new_1(BitmapFactory__s_decodeStream_1__hO__xInputStream(l_inputStream));
   Exit;
 end;
-function OpenGLBitmapFactory__m_createBitmap_1__pO(this: Integer; p_image: Integer): Integer;
+function OpenGLBitmapFactory__m_createBitmap_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
 begin

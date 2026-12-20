@@ -47,7 +47,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_emailConfigurationNode := DomSearchHelper__s_getNode_2__hSO(EmailServerConfigurationData__sget_NAME(), l_childNodeList);
+  l_emailConfigurationNode := DomSearchHelper__s_getNode_2__hSO__xString_NodeList(EmailServerConfigurationData__sget_NAME(), l_childNodeList);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -59,7 +59,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setEmailServerConfigurationInterface_1__hO(ContextConfigurationView__uget_contextConfigurationInterface(this), jm_getEmailConfigurationInterface_0(l_emailServerConfigurationView));
+  jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(ContextConfigurationView__uget_contextConfigurationInterface(this), jm_getEmailConfigurationInterface_0(l_emailServerConfigurationView));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -119,7 +119,7 @@ begin
   Result := ContextConfigurationView__uget_contextConfigurationInterface(this);
   Exit;
 end;
-function ContextConfigurationView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ContextConfigurationView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -133,13 +133,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_emailServerConfigurationView := EmailServerConfigurationView__new_1(jm_getEmailServerConfigurationInterface_0(jm_getContextConfigurationInterface_0(this)));
+  l_emailServerConfigurationView := EmailServerConfigurationView__new_b_1(jm_getEmailServerConfigurationInterface_0(jm_getContextConfigurationInterface_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_emailServerConfigurationView, l_document));
+  jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_emailServerConfigurationView, l_document));
   if (jexc <> 0) then
   begin
     Result := 0;

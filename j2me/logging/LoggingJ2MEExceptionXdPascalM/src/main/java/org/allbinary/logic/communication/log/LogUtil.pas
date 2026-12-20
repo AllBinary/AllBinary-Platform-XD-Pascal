@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function LogUtil__m_putL_1__pO(this: Integer; p_log: Integer): Integer;
+function LogUtil__m_putL_1__pO__xLog(this: Integer; p_log: Integer): Integer;
 var
   l_log: Integer;
   l_exception: Integer;
@@ -132,7 +132,7 @@ begin
   end;
   Result := 0;
 end;
-function LogUtil__m_putF_3__pSOS(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer): Integer;
+function LogUtil__m_putF_3__pSOS__xString_Any_String(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer): Integer;
 var
   l_specialMessage: Integer;
   l_anyType: Integer;
@@ -156,7 +156,7 @@ begin
   l_functionName := p_functionName;
   Result := 0;
 end;
-function LogUtil__m_put_4__pSOSO(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer; p_exception: Integer): Integer;
+function LogUtil__m_put_4__pSOSO__xString_Any_String_Any(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer; p_exception: Integer): Integer;
 var
   l_specialMessage: Integer;
   l_anyType: Integer;
@@ -176,9 +176,9 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jr_classNameOf(l_anyType) <> 0) then
+  if (jm_getName_0(Object__m_getClass_0(l_anyType)) <> 0) then
   begin
-    l_className := jr_newString1(jr_classNameOf(l_anyType));
+    l_className := jr_newString1(jm_getName_0(Object__m_getClass_0(l_anyType)));
     if (jexc <> 0) then
     begin
       Result := 0;

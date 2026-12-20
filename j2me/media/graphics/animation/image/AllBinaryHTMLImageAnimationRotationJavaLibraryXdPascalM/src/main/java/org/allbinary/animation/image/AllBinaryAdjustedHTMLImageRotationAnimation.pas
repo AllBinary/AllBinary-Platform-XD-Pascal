@@ -109,7 +109,7 @@ begin
   Result := AllBinaryAdjustedHTMLImageRotationAnimation__uget_dy(this);
   Exit;
 end;
-function AllBinaryAdjustedHTMLImageRotationAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function AllBinaryAdjustedHTMLImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -119,7 +119,7 @@ begin
   l_graphics := p_graphics;
   l_x := p_x;
   l_y := p_y;
-  AllBinaryHTMLImageRotationAnimation__m_paintXY_3__hOII(this, l_graphics, (l_x + AllBinaryAdjustedHTMLImageRotationAnimation__uget_dx(this)), (l_y + AllBinaryAdjustedHTMLImageRotationAnimation__uget_dy(this)));
+  AllBinaryHTMLImageRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, (l_x + AllBinaryAdjustedHTMLImageRotationAnimation__uget_dx(this)), (l_y + AllBinaryAdjustedHTMLImageRotationAnimation__uget_dy(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

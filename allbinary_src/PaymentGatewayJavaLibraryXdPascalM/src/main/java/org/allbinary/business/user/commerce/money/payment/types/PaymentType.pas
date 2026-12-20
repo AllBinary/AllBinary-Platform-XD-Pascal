@@ -142,7 +142,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addAllList_1__hU(l_vector, jm_toVector_0(jm_getBasicPaymentType_0(this)));
+  jm_addAllList_1__hU__xBasicArrayList(l_vector, jm_toVector_0(jm_getBasicPaymentType_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -150,7 +150,7 @@ begin
   end;
   if (PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this) <> 0) then
   begin
-    jm_add_1__hS(l_vector, jr_classNameOf(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this)));
+    jm_add_1__hS(l_vector, jm_getName_0(Object__m_getClass_0(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this))));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -159,7 +159,7 @@ begin
   end;
   if (PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this) <> 0) then
   begin
-    jm_add_1__hS(l_vector, jr_classNameOf(PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this)));
+    jm_add_1__hS(l_vector, jm_getName_0(Object__m_getClass_0(PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this))));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -180,7 +180,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putAll_1__hU(l_hashMap, jm_toHashMap_0(jm_getBasicPaymentType_0(this)));
+  jm_putAll_1__hU__xHashMap(l_hashMap, jm_toHashMap_0(jm_getBasicPaymentType_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -188,7 +188,7 @@ begin
   end;
   if (PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this) <> 0) then
   begin
-    jm_put_2__hSS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE()), jr_classNameOf(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this)));
+    jm_put_2__hSS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE()), jm_getName_0(Object__m_getClass_0(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this))));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -197,7 +197,7 @@ begin
   end;
   if (PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this) <> 0) then
   begin
-    jm_put_2__hSS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE()), jr_classNameOf(PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this)));
+    jm_put_2__hSS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE()), jm_getName_0(Object__m_getClass_0(PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this))));
     if (jexc <> 0) then
     begin
       Result := 0;

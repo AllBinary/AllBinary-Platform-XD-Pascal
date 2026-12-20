@@ -132,7 +132,7 @@ begin
   ColorDeltaFactory__clinit();
   l_rgb1 := p_rgb1;
   l_rgb2 := p_rgb2;
-  l_colorDelta := jm_get_1__hU(ColorDeltaFactory__sget_cacheInterface(), ColorDelta__s_getKey_2__hII(l_rgb1, l_rgb2));
+  l_colorDelta := jm_get_1__hU__xAny(ColorDeltaFactory__sget_cacheInterface(), ColorDelta__s_getKey_2__hII(l_rgb1, l_rgb2));
   if (jexc <> 0) then
   begin
     Result := 0;

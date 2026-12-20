@@ -201,7 +201,7 @@ var
   l_layerProcessorInterfaceArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71306: Boolean;
+  jfirst_N71331: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -213,14 +213,14 @@ begin
   end;
   l_size := jr_alen(l_layerProcessorInterfaceArray);
   l_index := 0;
-  jfirst_N71306 := True;
+  jfirst_N71331 := True;
   while True do
   begin
-    if (not jfirst_N71306) then
+    if (not jfirst_N71331) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71306 := False;
+    jfirst_N71331 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

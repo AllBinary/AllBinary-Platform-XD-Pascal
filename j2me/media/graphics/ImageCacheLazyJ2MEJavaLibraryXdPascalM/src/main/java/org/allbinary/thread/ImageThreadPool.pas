@@ -81,13 +81,13 @@ begin
   end;
   Result := this;
 end;
-function ImageThreadPool__m_runTask_1__pO(this: Integer; p_task: Integer): Integer;
+function ImageThreadPool__m_runTask_1__pO__xRunnable(this: Integer; p_task: Integer): Integer;
 var
   l_task: Integer;
 begin
   Result := 0;
   l_task := p_task;
-  ThreadPool__m_runTask_1__hO(this, l_task);
+  ThreadPool__m_runTask_1__hO__xRunnable(this, l_task);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -95,7 +95,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageThreadPool__m_startTask_1__pO(this: Integer; p_task: Integer): Integer;
+function ImageThreadPool__m_startTask_1__pO__xRunnable(this: Integer; p_task: Integer): Integer;
 var
   l_task: Integer;
 begin
@@ -103,7 +103,7 @@ begin
   l_task := p_task;
   Result := 0;
 end;
-function ImageThreadPool__m_completedTask_1__pO(this: Integer; p_task: Integer): Integer;
+function ImageThreadPool__m_completedTask_1__pO__xRunnable(this: Integer; p_task: Integer): Integer;
 var
   l_task: Integer;
 begin

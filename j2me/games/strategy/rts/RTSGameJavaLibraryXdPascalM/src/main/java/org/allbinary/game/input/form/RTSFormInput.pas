@@ -60,7 +60,7 @@ var
   l_groupInterfaceArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N83598: Boolean;
+  jfirst_N85096: Boolean;
 begin
   Result := 0;
   l_groupInterfaceArray := p_groupInterfaceArray;
@@ -73,14 +73,14 @@ begin
   RTSFormInput__initFields(this);
   l_size := jr_alen(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this));
   l_index := 0;
-  jfirst_N83598 := True;
+  jfirst_N85096 := True;
   while True do
   begin
-    if (not jfirst_N83598) then
+    if (not jfirst_N85096) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83598 := False;
+    jfirst_N85096 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -129,7 +129,7 @@ begin
   end;
   Result := this;
 end;
-function RTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function RTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
 begin
@@ -137,7 +137,7 @@ begin
   l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
   Result := 0;
 end;
-function RTSFormInput__m_processAtPoint_4__pOOOO(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_point: Integer): Integer;
+function RTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_point: Integer): Integer;
 var
   l_associatedRtsLayer: Integer;
   l_rtsPlayerLayerInterface: Integer;
@@ -188,7 +188,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSFormInput__m_process_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function RTSFormInput__m_process_1__pO__xAllBinaryLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
 begin
@@ -202,7 +202,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSFormInput__m_processGameSpecific_5__pOOOOI(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_index: Integer): Integer;
+function RTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_index: Integer): Integer;
 var
   l_associatedRtsLayer: Integer;
   l_rtsPlayerLayerInterface: Integer;
@@ -218,7 +218,7 @@ begin
   l_index := p_index;
   Result := 0;
 end;
-function RTSFormInput__m_processSticky_4__pOOOO(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_point: Integer): Integer;
+function RTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_point: Integer): Integer;
 var
   l_associatedRtsLayer: Integer;
   l_rtsPlayerLayerInterface: Integer;
@@ -270,7 +270,7 @@ begin
   Result := 1;
   Exit;
 end;
-function RTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_index: Integer): Integer;
+function RTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_index: Integer): Integer;
 var
   l_associatedRtsLayer: Integer;
   l_rtsPlayerLayerInterface: Integer;
@@ -286,7 +286,7 @@ begin
   l_index := p_index;
   Result := 0;
 end;
-function RTSFormInput__m_getItemAt_2__pOO(this: Integer; p_rtsPlayerLayerInterface: Integer; p_point: Integer): Integer;
+function RTSFormInput__m_getItemAt_2__pOO__xRTSPlayerLayerInterface_GPoint(this: Integer; p_rtsPlayerLayerInterface: Integer; p_point: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
   l_point: Integer;
@@ -310,7 +310,7 @@ begin
   Result := jm_getSelectedItem_1__hO__xGPoint(l_scrollSelectionForm, l_point);
   Exit;
 end;
-function RTSFormInput__m_getIndexAt_2__pOO(this: Integer; p_rtsPlayerLayerInterface: Integer; p_point: Integer): Integer;
+function RTSFormInput__m_getIndexAt_2__pOO__xRTSPlayerLayerInterface_GPoint(this: Integer; p_rtsPlayerLayerInterface: Integer; p_point: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
   l_point: Integer;
@@ -334,7 +334,7 @@ begin
   Result := jm_getSelectedIndexForPoint_1__hO__xGPoint(l_scrollSelectionForm, l_point);
   Exit;
 end;
-function RTSFormInput__m_getInstance_3__pOOO(this: Integer; p_layerManager: Integer; p_aItem: Integer; p_geographicMapCellPosition: Integer): Integer;
+function RTSFormInput__m_getInstance_3__pOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition(this: Integer; p_layerManager: Integer; p_aItem: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_layerManager: Integer;
   l_aItem: Integer;
@@ -380,7 +380,7 @@ begin
   Result := RTSFormInput__uget_selectedGeographicCellPosition(this);
   Exit;
 end;
-function RTSFormInput__m_setSelectedGeographicCellPosition_1__pO(this: Integer; p_selectedGeographicCellPosition: Integer): Integer;
+function RTSFormInput__m_setSelectedGeographicCellPosition_1__pO__xGeographicMapCellPosition(this: Integer; p_selectedGeographicCellPosition: Integer): Integer;
 var
   l_selectedGeographicCellPosition: Integer;
 begin
@@ -416,7 +416,7 @@ begin
   Result := RTSFormInput__uget_selectedStickyItem(this);
   Exit;
 end;
-function RTSFormInput__m_setSelectedStickyItem_1__pO(this: Integer; p_selectedStickyItem: Integer): Integer;
+function RTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem(this: Integer; p_selectedStickyItem: Integer): Integer;
 var
   l_selectedStickyItem: Integer;
 begin

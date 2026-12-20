@@ -94,7 +94,7 @@ begin
   end;
   Result := this;
 end;
-function BasicGeographicMap__m_getCellPosition_2__pIO(this: Integer; p_direction: Integer; p_oldGeographicMapCellPosition: Integer): Integer;
+function BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition(this: Integer; p_direction: Integer; p_oldGeographicMapCellPosition: Integer): Integer;
 var
   l_direction: Integer;
   l_oldGeographicMapCellPosition: Integer;
@@ -145,7 +145,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicGeographicMap__m_getCellPositionNoThrow_2__pIO(this: Integer; p_direction: Integer; p_oldGeographicMapCellPosition: Integer): Integer;
+function BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition(this: Integer; p_direction: Integer; p_oldGeographicMapCellPosition: Integer): Integer;
 var
   l_direction: Integer;
   l_oldGeographicMapCellPosition: Integer;
@@ -225,7 +225,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicGeographicMap__m_isOfFourDirections_2__pOO(this: Integer; p_oldGeographicMapCellPosition: Integer; p_newGeographicMapCellPosition: Integer): Integer;
+function BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this: Integer; p_oldGeographicMapCellPosition: Integer; p_newGeographicMapCellPosition: Integer): Integer;
 var
   l_oldGeographicMapCellPosition: Integer;
   l_newGeographicMapCellPosition: Integer;
@@ -301,6 +301,7 @@ var
   l_allBinaryTiledLayer: Integer;
   l_i_column: Integer;
   l_i_row: Integer;
+  jreturn_N71751: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -328,7 +329,12 @@ begin
   begin
     while True do
     begin
-      Result := jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), l_i_column, l_i_row);
+      jreturn_N71751 := jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), l_i_column, l_i_row);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71751;
       Exit;
     end;
     if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -351,7 +357,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicGeographicMap__m_isOnMap_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
   l_allBinaryTiledLayer: Integer;
@@ -390,7 +396,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO(this: Integer; p_x: Integer; p_y: Integer; p_x2: Integer; p_y2: Integer; p_geographicMapCellPositionList: Integer): Integer;
+function BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList(this: Integer; p_x: Integer; p_y: Integer; p_x2: Integer; p_y2: Integer; p_geographicMapCellPositionList: Integer): Integer;
 var
   l_x: Integer;
   l_y: Integer;
@@ -477,7 +483,7 @@ begin
       end;
       if ((jm_getColumns_0(l_allBinaryTiledLayer) > l_columnIndex) and (jm_getRows_0(l_allBinaryTiledLayer) > l_rowIndex)) then
       begin
-        jm_add_1__hU(l_geographicMapCellPositionList, jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), l_columnIndex, l_rowIndex));
+        jm_add_1__hU__xGeographicMapCellPosition(l_geographicMapCellPositionList, jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), l_columnIndex, l_rowIndex));
         if (jexc <> 0) then
         begin
           Break;
@@ -497,7 +503,7 @@ begin
   Result := l_geographicMapCellPositionList;
   Exit;
 end;
-function BasicGeographicMap__m_getCellPositionsAt_3__pOAA(this: Integer; p_layer: Integer; p_currentCellPositionArray: Integer; p_cellPositionArray: Integer): Integer;
+function BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA(this: Integer; p_layer: Integer; p_currentCellPositionArray: Integer; p_cellPositionArray: Integer): Integer;
 var
   l_layer: Integer;
   l_currentCellPositionArray: Integer;
@@ -663,7 +669,7 @@ begin
   Result := SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(this, l_cellTypeId);
   Exit;
 end;
-function BasicGeographicMap__m_getCellTypeAt_1__pO(this: Integer; p_cellPosition: Integer): Integer;
+function BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(this: Integer; p_cellPosition: Integer): Integer;
 var
   l_cellPosition: Integer;
 begin

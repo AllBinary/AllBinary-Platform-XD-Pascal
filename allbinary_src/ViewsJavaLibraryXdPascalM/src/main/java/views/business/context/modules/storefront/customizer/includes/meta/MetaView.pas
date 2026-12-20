@@ -64,7 +64,7 @@ end;
 function MetaView__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, MetaView__uget_metasValidation(this));
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, MetaView__uget_metasValidation(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -72,16 +72,22 @@ begin
   end;
   Result := 0;
 end;
-function MetaView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function MetaView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
+  jreturn_N71918: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_document := p_document;
   while True do
   begin
-    Result := jm_toXmlNode_1__hO(MetaView__uget_metasValidation(this), l_document);
+    jreturn_N71918 := jm_toXmlNode_1__hO__xDocument(MetaView__uget_metasValidation(this), l_document);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71918;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -113,6 +119,7 @@ begin
 end;
 function MetaView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N72204: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -123,7 +130,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N72204 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72204;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

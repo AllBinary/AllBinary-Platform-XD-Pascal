@@ -56,7 +56,7 @@ var
   l_nextTouchButtonInput: Integer;
   l_gameKeyEvent: Integer;
   l_index: Integer;
-  jfirst_N66987: Boolean;
+  jfirst_N67291: Boolean;
 begin
   Result := 0;
   l_touchButtonInput := p_touchButtonInput;
@@ -70,14 +70,14 @@ begin
   l_nextTouchButtonInput := 0;
   l_gameKeyEvent := 0;
   l_index := (jm_size_0(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(this))) - 1);
-  jfirst_N66987 := True;
+  jfirst_N67291 := True;
   while True do
   begin
-    if (not jfirst_N66987) then
+    if (not jfirst_N67291) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N66987 := False;
+    jfirst_N67291 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

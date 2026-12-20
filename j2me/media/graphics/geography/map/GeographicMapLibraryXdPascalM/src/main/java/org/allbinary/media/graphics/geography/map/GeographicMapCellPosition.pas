@@ -104,7 +104,7 @@ begin
   Result := GeographicMapCellPosition__uget_midPoint(this);
   Exit;
 end;
-function GeographicMapCellPosition__m_setMidPoint_1__pO(this: Integer; p_midPoint: Integer): Integer;
+function GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint(this: Integer; p_midPoint: Integer): Integer;
 var
   l_midPoint: Integer;
 begin

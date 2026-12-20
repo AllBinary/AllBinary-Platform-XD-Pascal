@@ -55,7 +55,7 @@ begin
   end;
   Result := this;
 end;
-function InputPersistance__m_loadAll_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_recordStore: Integer;
@@ -120,7 +120,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hU(InputPersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
+    jm_add_1__hU__xInteger(InputPersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
     if (jexc <> 0) then
     begin
       Break;
@@ -139,7 +139,7 @@ begin
   end;
   Result := 0;
 end;
-function InputPersistance__m_save_2__pOO(this: Integer; p_abeClientInformation: Integer; p_hashtable: Integer): Integer;
+function InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(this: Integer; p_abeClientInformation: Integer; p_hashtable: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_hashtable: Integer;
@@ -150,9 +150,9 @@ var
   l_inputObjectArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71295: Boolean;
+  jfirst_N72014: Boolean;
   l_index2: Integer;
-  jfirst_N71420: Boolean;
+  jfirst_N72139: Boolean;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -180,14 +180,14 @@ begin
   end;
   l_size := jr_alen(l_inputObjectArray);
   l_index := 0;
-  jfirst_N71295 := True;
+  jfirst_N72014 := True;
   while True do
   begin
-    if (not jfirst_N71295) then
+    if (not jfirst_N72014) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71295 := False;
+    jfirst_N72014 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -203,14 +203,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N71420 := True;
+    jfirst_N72139 := True;
     while True do
     begin
-      if (not jfirst_N71420) then
+      if (not jfirst_N72139) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N71420 := False;
+      jfirst_N72139 := False;
       if (not (l_index2 < jm_size_0(l_list))) then
       begin
         Break;

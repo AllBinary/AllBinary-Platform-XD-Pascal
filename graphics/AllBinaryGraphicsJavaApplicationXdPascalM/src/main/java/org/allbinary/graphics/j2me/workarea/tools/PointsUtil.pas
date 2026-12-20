@@ -66,7 +66,7 @@ begin
   Result := PointsUtil__sget_instance();
   Exit;
 end;
-function PointsUtil__m_doTransforms_3__pOOO(this: Integer; p_pointVector: Integer; p_angle: Integer; p_fulcrumPoint: Integer): Integer;
+function PointsUtil__m_doTransforms_3__pOOO__xBasicArrayList_Double_GPoint(this: Integer; p_pointVector: Integer; p_angle: Integer; p_fulcrumPoint: Integer): Integer;
 var
   l_pointVector: Integer;
   l_angle: Integer;
@@ -76,7 +76,7 @@ begin
   l_pointVector := p_pointVector;
   l_angle := p_angle;
   l_fulcrumPoint := p_fulcrumPoint;
-  Result := jm_getListAtAngle_4__hIIOU(VectorRotationGenerator__s_getInstance_0(), jm_getX_0(l_fulcrumPoint), jm_getY_0(l_fulcrumPoint), l_pointVector, jm_getAt_1__hI(AngleFactory__s_getInstance_0(), jm_intValue_0(l_angle)));
+  Result := jm_getListAtAngle_4__hIIOU__xint_int_BasicArrayList_Angle(VectorRotationGenerator__s_getInstance_0(), jm_getX_0(l_fulcrumPoint), jm_getY_0(l_fulcrumPoint), l_pointVector, jm_getAt_1__hI(AngleFactory__s_getInstance_0(), jm_intValue_0(l_angle)));
   Exit;
 end;
 

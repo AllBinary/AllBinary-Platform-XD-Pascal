@@ -60,19 +60,19 @@ function HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand(this
 var
   l_command: Integer;
   l_index: Integer;
-  jfirst_N67636: Boolean;
+  jfirst_N69193: Boolean;
 begin
   Result := 0;
   l_command := p_command;
   l_index := (jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1);
-  jfirst_N67636 := True;
+  jfirst_N69193 := True;
   while True do
   begin
-    if (not jfirst_N67636) then
+    if (not jfirst_N69193) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67636 := False;
+    jfirst_N69193 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -95,19 +95,19 @@ function HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand(this: Integer;
 var
   l_command: Integer;
   l_index: Integer;
-  jfirst_N67839: Boolean;
+  jfirst_N69396: Boolean;
 begin
   Result := 0;
   l_command := p_command;
   l_index := (jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1);
-  jfirst_N67839 := True;
+  jfirst_N69396 := True;
   while True do
   begin
-    if (not jfirst_N67839) then
+    if (not jfirst_N69396) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N67839 := False;
+    jfirst_N69396 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

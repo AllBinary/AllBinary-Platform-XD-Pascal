@@ -75,7 +75,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO(this: Integer; p_context: Integer): Integer;
+function InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO__xBundleContext(this: Integer; p_context: Integer): Integer;
 var
   l_context: Integer;
   l_serviceReference: Integer;
@@ -83,7 +83,7 @@ var
 begin
   Result := 0;
   l_context := p_context;
-  l_serviceReference := jm_getServiceReference_1__hS(l_context, jm_getName_0(jr_str(jls_348b933984e4e815)));
+  l_serviceReference := jm_getServiceReference_1__hS(l_context, jm_getName_0(jr_classObject(jcid_InputAutomationConfigurationModuleChangeListener)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -91,7 +91,7 @@ begin
   end;
   if (l_serviceReference <> 0) then
   begin
-    l_inputAutomationConfigurationModuleChangeListener := jm_getService_1__hO(l_context, l_serviceReference);
+    l_inputAutomationConfigurationModuleChangeListener := jm_getService_1__hO__xServiceReference(l_context, l_serviceReference);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -111,7 +111,7 @@ begin
   end
   else
   begin
-    jm_putF_3__hSOS(InputAutomationModuleBundleActivator__uget_logUtil(this), jr_concat(jr_str(jls_b081672216559776), jm_getName_0(jr_str(jls_348b933984e4e815))), this, jr_str(jls_04c96946da6789d9));
+    jm_putF_3__hSOS(InputAutomationModuleBundleActivator__uget_logUtil(this), jr_concat(jr_str(jls_b081672216559776), jm_getName_0(jr_classObject(jcid_InputAutomationConfigurationModuleChangeListener))), this, jr_str(jls_04c96946da6789d9));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -122,12 +122,12 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationModuleBundleActivator__m_addModules_1__pO(this: Integer; p_context: Integer): Integer;
+function InputAutomationModuleBundleActivator__m_addModules_1__pO__xBundleContext(this: Integer; p_context: Integer): Integer;
 var
   l_context: Integer;
   l_inputAutomationConfigurationModuleChangeListener: Integer;
   l_index: Integer;
-  jfirst_N68921: Boolean;
+  jfirst_N68936: Boolean;
   l_inputAutomationConfigurationModuleChangeEvent: Integer;
   l_e: Integer;
 begin
@@ -140,7 +140,7 @@ begin
     begin
       Break;
     end;
-    l_inputAutomationConfigurationModuleChangeListener := jm_getInputAutomationConfigurationModuleChangeListener_1__hO(this, l_context);
+    l_inputAutomationConfigurationModuleChangeListener := jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext(this, l_context);
     if (jexc <> 0) then
     begin
       Break;
@@ -148,14 +148,14 @@ begin
     if (l_inputAutomationConfigurationModuleChangeListener <> 0) then
     begin
       l_index := 0;
-      jfirst_N68921 := True;
+      jfirst_N68936 := True;
       while True do
       begin
-        if (not jfirst_N68921) then
+        if (not jfirst_N68936) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N68921 := False;
+        jfirst_N68936 := False;
         if (not (l_index < jr_alen(jm_getInputAutomationModuleInterface_0(this)))) then
         begin
           Break;
@@ -165,7 +165,7 @@ begin
         begin
           Break;
         end;
-        jm_onAdd_1__hO(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent);
+        jm_onAdd_1__hO__xInputAutomationConfigurationModuleChangeEvent(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent);
         if (jexc <> 0) then
         begin
           Break;
@@ -196,13 +196,13 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationModuleBundleActivator__m_registerAsService_1__pO(this: Integer; p_bundleContext: Integer): Integer;
+function InputAutomationModuleBundleActivator__m_registerAsService_1__pO__xBundleContext(this: Integer; p_bundleContext: Integer): Integer;
 var
   l_bundleContext: Integer;
 begin
   Result := 0;
   l_bundleContext := p_bundleContext;
-  OSGIActivatorUtil__s_registerAsService_3__hOOS(l_bundleContext, InputAutomationModuleBundleActivator__u_getServiceFactory_0(this), jm_getName_0(jr_str(jls_ce2fd91876d397ad)));
+  OSGIActivatorUtil__s_registerAsService_3__hOOS(l_bundleContext, InputAutomationModuleBundleActivator__u_getServiceFactory_0(this), jm_getName_0(jr_classObject(jcid_InputAutomationModuleServiceInterface)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -210,12 +210,12 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationModuleBundleActivator__m_removeModules_1__pO(this: Integer; p_context: Integer): Integer;
+function InputAutomationModuleBundleActivator__m_removeModules_1__pO__xBundleContext(this: Integer; p_context: Integer): Integer;
 var
   l_context: Integer;
   l_inputAutomationConfigurationModuleChangeListener: Integer;
   l_index: Integer;
-  jfirst_N69488: Boolean;
+  jfirst_N69503: Boolean;
   l_inputAutomationConfigurationModuleChangeEvent: Integer;
   l_e: Integer;
 begin
@@ -228,7 +228,7 @@ begin
     begin
       Break;
     end;
-    l_inputAutomationConfigurationModuleChangeListener := jm_getInputAutomationConfigurationModuleChangeListener_1__hO(this, l_context);
+    l_inputAutomationConfigurationModuleChangeListener := jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext(this, l_context);
     if (jexc <> 0) then
     begin
       Break;
@@ -236,14 +236,14 @@ begin
     if (l_inputAutomationConfigurationModuleChangeListener <> 0) then
     begin
       l_index := 0;
-      jfirst_N69488 := True;
+      jfirst_N69503 := True;
       while True do
       begin
-        if (not jfirst_N69488) then
+        if (not jfirst_N69503) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N69488 := False;
+        jfirst_N69503 := False;
         if (not (l_index < jr_alen(jm_getInputAutomationModuleInterface_0(this)))) then
         begin
           Break;
@@ -253,7 +253,7 @@ begin
         begin
           Break;
         end;
-        jm_onRemove_1__hO(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent);
+        jm_onRemove_1__hO__xInputAutomationConfigurationModuleChangeEvent(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent);
         if (jexc <> 0) then
         begin
           Break;
@@ -284,7 +284,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationModuleBundleActivator__m_start_1__pO(this: Integer; p_context: Integer): Integer;
+function InputAutomationModuleBundleActivator__m_start_1__pO__xBundleContext(this: Integer; p_context: Integer): Integer;
 var
   l_context: Integer;
 begin
@@ -296,13 +296,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addModules_1__hO(this, l_context);
+  jm_addModules_1__hO__xBundleContext(this, l_context);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_registerAsService_1__hO(this, l_context);
+  jm_registerAsService_1__hO__xBundleContext(this, l_context);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -310,7 +310,7 @@ begin
   end;
   Result := 0;
 end;
-function InputAutomationModuleBundleActivator__m_stop_1__pO(this: Integer; p_context: Integer): Integer;
+function InputAutomationModuleBundleActivator__m_stop_1__pO__xBundleContext(this: Integer; p_context: Integer): Integer;
 var
   l_context: Integer;
 begin
@@ -322,7 +322,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_removeModules_1__hO(this, l_context);
+  jm_removeModules_1__hO__xBundleContext(this, l_context);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -336,7 +336,7 @@ begin
   Result := InputAutomationModuleBundleActivator__uget_inputAutomationModuleInterface(this);
   Exit;
 end;
-function InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA(this: Integer; p_inputAutomationModuleInterface: Integer): Integer;
+function InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA__xInputAutomationModuleFactoryInterfaceA(this: Integer; p_inputAutomationModuleInterface: Integer): Integer;
 var
   l_inputAutomationModuleInterface: Integer;
 begin
@@ -351,7 +351,7 @@ begin
   Result := InputAutomationModuleBundleActivator__uget_serviceFactory(this);
   Exit;
 end;
-function InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO(this: Integer; p_serviceObject: Integer): Integer;
+function InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO__xServiceFactory(this: Integer; p_serviceObject: Integer): Integer;
 var
   l_serviceObject: Integer;
 begin
@@ -361,10 +361,8 @@ begin
   Result := 0;
 end;
 // jstr jls_04c96946da6789d9 "addModules"
-// jstr jls_348b933984e4e815 "InputAutomationConfigurationModuleChangeListener"
 // jstr jls_653f21135da8afe9 "No Service For ServiceReference"
 // jstr jls_7ffd380d95ac4433 "removeModules"
 // jstr jls_b081672216559776 "No ServiceReference: "
-// jstr jls_ce2fd91876d397ad "InputAutomationModuleServiceInterface"
 // jstr jls_ef399b2d446bb37b "stop"
 

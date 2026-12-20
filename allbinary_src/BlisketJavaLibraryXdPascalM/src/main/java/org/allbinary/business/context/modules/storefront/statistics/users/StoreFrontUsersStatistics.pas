@@ -26,7 +26,7 @@ var
   l_userVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70029: Boolean;
+  jfirst_N71166: Boolean;
   l_userInterface: Integer;
   l_nextUserRole: Integer;
   l_currentNumberOfUsersForRole: Integer;
@@ -71,14 +71,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70029 := True;
+  jfirst_N71166 := True;
   while True do
   begin
-    if (not jfirst_N70029) then
+    if (not jfirst_N71166) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70029 := False;
+    jfirst_N71166 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -93,12 +93,12 @@ begin
     begin
       Break;
     end;
-    l_currentNumberOfUsersForRole := jm_getNewTotal_1__hO(this, l_nextUserRole);
+    l_currentNumberOfUsersForRole := jm_getNewTotal_1__hO__xUserRole(this, l_nextUserRole);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_put_2__hOO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole, l_currentNumberOfUsersForRole);
+    jm_put_2__hOO__xUserRole_Long(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole, l_currentNumberOfUsersForRole);
     if (jexc <> 0) then
     begin
       Break;
@@ -126,14 +126,14 @@ begin
   end;
   Result := this;
 end;
-function StoreFrontUsersStatistics__m_getNewTotal_1__pO(this: Integer; p_userRole: Integer): Integer;
+function StoreFrontUsersStatistics__m_getNewTotal_1__pO__xUserRole(this: Integer; p_userRole: Integer): Integer;
 var
   l_userRole: Integer;
   l_numberOfUsersForRoleLong: Integer;
 begin
   Result := 0;
   l_userRole := p_userRole;
-  l_numberOfUsersForRoleLong := jm_get_1__hO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_userRole);
+  l_numberOfUsersForRoleLong := jm_get_1__hO__xUserRole(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_userRole);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -181,7 +181,7 @@ var
   l_userRoleArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71049: Boolean;
+  jfirst_N72186: Boolean;
   l_totalForRole: Integer;
 begin
   Result := 0;
@@ -212,14 +212,14 @@ begin
   end;
   l_size := jr_alen(l_userRoleArray);
   l_index := 0;
-  jfirst_N71049 := True;
+  jfirst_N72186 := True;
   while True do
   begin
-    if (not jfirst_N71049) then
+    if (not jfirst_N72186) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71049 := False;
+    jfirst_N72186 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -229,7 +229,7 @@ begin
     begin
       Break;
     end;
-    l_totalForRole := jm_get_1__hO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole);
+    l_totalForRole := jm_get_1__hO__xUserRole(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole);
     if (jexc <> 0) then
     begin
       Break;

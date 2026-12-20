@@ -124,7 +124,7 @@ begin
   Result := CellPositionsUtil__sget_instance();
   Exit;
 end;
-function CellPositionsUtil__m_getAll_5__pOOIIO(this: Integer; p_geographicMapInterface: Integer; p_topRightGeographicMapCellPosition: Integer; p_columns: Integer; p_rows: Integer; p_reusableList: Integer): Integer;
+function CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(this: Integer; p_geographicMapInterface: Integer; p_topRightGeographicMapCellPosition: Integer; p_columns: Integer; p_rows: Integer; p_reusableList: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_topRightGeographicMapCellPosition: Integer;
@@ -225,7 +225,7 @@ begin
   Result := l_reusableList;
   Exit;
 end;
-function CellPositionsUtil__m_getAllSurrounding_3__pOOO(this: Integer; p_geographicMapInterface: Integer; p_occupyList: Integer; p_reusableList: Integer): Integer;
+function CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList(this: Integer; p_geographicMapInterface: Integer; p_occupyList: Integer; p_reusableList: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_occupyList: Integer;
@@ -311,7 +311,7 @@ begin
   Result := l_reusableList;
   Exit;
 end;
-function CellPositionsUtil__m_getAllSurroundingAt_3__pOOO(this: Integer; p_geographicMapInterface: Integer; p_layerGeographicMapCellPosition: Integer; p_reusableSurroundingList: Integer): Integer;
+function CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_BasicArrayList(this: Integer; p_geographicMapInterface: Integer; p_layerGeographicMapCellPosition: Integer; p_reusableSurroundingList: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_layerGeographicMapCellPosition: Integer;

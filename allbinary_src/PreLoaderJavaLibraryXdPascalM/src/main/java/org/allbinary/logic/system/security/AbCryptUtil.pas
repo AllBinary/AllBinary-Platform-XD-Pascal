@@ -74,13 +74,14 @@ begin
   end;
   Result := this;
 end;
-function AbCryptUtil__m_decrypt_2__pOS(this: Integer; p_inputStream: Integer; p_key: Integer): Integer;
+function AbCryptUtil__m_decrypt_2__pOS__xInputStream_String(this: Integer; p_inputStream: Integer; p_key: Integer): Integer;
 var
   l_inputStream: Integer;
   l_key: Integer;
   l_outputStream: Integer;
   l_abCrypt: Integer;
-  jsave_N68465: Integer;
+  jreturn_N68927: Integer;
+  jsave_N68650: Integer;
 begin
   Result := 0;
   l_inputStream := p_inputStream;
@@ -88,7 +89,7 @@ begin
   l_outputStream := 0;
   while True do
   begin
-    l_outputStream := jm_get_3__hOOA(AbCryptUtil__uget_streamUtil(this), l_inputStream, ByteArrayOutputStream__new_0(), jr_newArray(16384));
+    l_outputStream := jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(AbCryptUtil__uget_streamUtil(this), l_inputStream, ByteArrayOutputStream__new_0(), jr_newArray(16384));
     if (jexc <> 0) then
     begin
       Break;
@@ -103,18 +104,23 @@ begin
     begin
       Break;
     end;
-    Result := jm_decrypt_1__hU(l_abCrypt, jm_toByteArray_0(l_outputStream));
+    jreturn_N68927 := jm_decrypt_1__hU__xbyteA(l_abCrypt, jm_toByteArray_0(l_outputStream));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68927;
     Exit;
   end;
-  jsave_N68465 := jexc;
+  jsave_N68650 := jexc;
   jexc := 0;
-  jm_close_1__hO(AbCryptUtil__uget_streamUtil(this), l_outputStream);
+  jm_close_1__hO__xByteArrayOutputStream(AbCryptUtil__uget_streamUtil(this), l_outputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_close_1__hO(AbCryptUtil__uget_streamUtil(this), l_inputStream);
+  jm_close_1__hO__xInputStream(AbCryptUtil__uget_streamUtil(this), l_inputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -122,7 +128,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N68465;
+    jexc := jsave_N68650;
   end;
   if (jexc <> 0) then
   begin

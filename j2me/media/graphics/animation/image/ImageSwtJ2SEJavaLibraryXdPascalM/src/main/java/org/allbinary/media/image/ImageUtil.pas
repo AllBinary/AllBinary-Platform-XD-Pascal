@@ -153,7 +153,7 @@ var
   l_bufferedImage: Integer;
   l_imageData: Integer;
   l_index: Integer;
-  jfirst_N93154: Boolean;
+  jfirst_N101604: Boolean;
   l_newWidth: Integer;
   l_newHeight: Integer;
 begin
@@ -171,14 +171,14 @@ begin
   l_bufferedImage := 0;
   l_imageData := 0;
   l_index := 0;
-  jfirst_N93154 := True;
+  jfirst_N101604 := True;
   while True do
   begin
-    if (not jfirst_N93154) then
+    if (not jfirst_N101604) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N93154 := False;
+    jfirst_N101604 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -219,7 +219,7 @@ var
   l_bufferedImage: Integer;
   l_imageData: Integer;
   l_index: Integer;
-  jfirst_N93829: Boolean;
+  jfirst_N102279: Boolean;
   l_newWidth: Integer;
   l_newHeight: Integer;
 begin
@@ -237,14 +237,14 @@ begin
   l_bufferedImage := 0;
   l_imageData := 0;
   l_index := 0;
-  jfirst_N93829 := True;
+  jfirst_N102279 := True;
   while True do
   begin
-    if (not jfirst_N93829) then
+    if (not jfirst_N102279) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N93829 := False;
+    jfirst_N102279 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -284,7 +284,7 @@ var
   l_size: Integer;
   l_scaledBufferedImageArray: Integer;
   l_index: Integer;
-  jfirst_N94432: Boolean;
+  jfirst_N102882: Boolean;
 begin
   Result := 0;
   l_bufferedImageArray := p_bufferedImageArray;
@@ -299,14 +299,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N94432 := True;
+  jfirst_N102882 := True;
   while True do
   begin
-    if (not jfirst_N94432) then
+    if (not jfirst_N102882) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N94432 := False;
+    jfirst_N102882 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

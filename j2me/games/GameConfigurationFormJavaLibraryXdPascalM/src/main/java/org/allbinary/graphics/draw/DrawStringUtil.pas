@@ -140,7 +140,7 @@ var
   l_y: Integer;
   l_extraLines: Integer;
   l_index: Integer;
-  jfirst_N69076: Boolean;
+  jfirst_N69130: Boolean;
   l_string: Integer;
   l_width: Integer;
   l_minTotalLines: Integer;
@@ -167,14 +167,14 @@ begin
   l_y := p_y;
   l_extraLines := 0;
   l_index := 0;
-  jfirst_N69076 := True;
+  jfirst_N69130 := True;
   while True do
   begin
-    if (not jfirst_N69076) then
+    if (not jfirst_N69130) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69076 := False;
+    jfirst_N69130 := False;
     if (not (l_index < jr_alen(l_stringArray))) then
     begin
       Break;

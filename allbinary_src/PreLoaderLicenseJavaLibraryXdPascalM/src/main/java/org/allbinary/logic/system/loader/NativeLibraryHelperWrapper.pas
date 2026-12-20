@@ -83,13 +83,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jr_aset(l_classes, 0, jr_classNameOf(jm_getLibraryName_0(this)));
+  jr_aset(l_classes, 0, Object__m_getClass_0(jm_getLibraryName_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  NativeLibraryHelperWrapper__uset_loader(this, NativeLibraryClassLoader__new_1(jm_getClassLoader_0(jr_classNameOf(this))));
+  NativeLibraryHelperWrapper__uset_loader(this, NativeLibraryClassLoader__new_1(jm_getClassLoader_0(Object__m_getClass_0(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -101,13 +101,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_constructor := jm_getConstructor_1__hA(l_myClass, l_classes);
+  l_constructor := jm_getConstructor_1__hA__xClassA(l_myClass, l_classes);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  NativeLibraryHelperWrapper__uset_anyType(this, jm_newInstance_1__hA(l_constructor, l_params));
+  NativeLibraryHelperWrapper__uset_anyType(this, jm_newInstance_1__hA__xAnyA(l_constructor, l_params));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -119,7 +119,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_method := jm_getMethod_2__hSN(jr_classNameOf(NativeLibraryHelperWrapper__uget_anyType(this)), jgetf_LOAD(l_commonStrings), 0);
+  l_method := jm_getMethod_2__hSN(Object__m_getClass_0(NativeLibraryHelperWrapper__uget_anyType(this)), jgetf_LOAD(l_commonStrings), 0);
   if (jexc <> 0) then
   begin
     Result := 0;

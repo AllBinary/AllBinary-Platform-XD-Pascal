@@ -83,7 +83,7 @@ begin
     Result := 0;
     Exit;
   end;
-  StreetAddress__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_nameNode));
+  StreetAddress__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameNode));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -95,7 +95,7 @@ begin
     Result := 0;
     Exit;
   end;
-  StreetAddress__uset_street(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_streetNode));
+  StreetAddress__uset_street(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_streetNode));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -107,7 +107,7 @@ begin
     Result := 0;
     Exit;
   end;
-  StreetAddress__uset_city(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_cityNode));
+  StreetAddress__uset_city(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_cityNode));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -119,7 +119,7 @@ begin
     Result := 0;
     Exit;
   end;
-  StreetAddress__uset_state(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_stateNode));
+  StreetAddress__uset_state(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_stateNode));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -131,7 +131,7 @@ begin
     Result := 0;
     Exit;
   end;
-  StreetAddress__uset_code(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_codeNode));
+  StreetAddress__uset_code(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_codeNode));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -143,7 +143,7 @@ begin
     Result := 0;
     Exit;
   end;
-  StreetAddress__uset_country(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_countryNode));
+  StreetAddress__uset_country(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_countryNode));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -765,10 +765,11 @@ begin
   Result := 0;
   Exit;
 end;
-function StreetAddress__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function StreetAddress__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
+  jreturn_N79294: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -781,12 +782,17 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(this, l_document));
+    jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO__xDocument(this, l_document));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_node;
+    jreturn_N79294 := l_node;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79294;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -874,7 +880,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function StreetAddress__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function StreetAddress__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_stringUtil: Integer;
@@ -884,7 +890,7 @@ var
   l_size: Integer;
   l_node: Integer;
   l_i: Integer;
-  jfirst_N77957: Boolean;
+  jfirst_N80290: Boolean;
   l_name: Integer;
   l_value: Integer;
 begin
@@ -922,14 +928,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N77957 := True;
+  jfirst_N80290 := True;
   while True do
   begin
-    if (not jfirst_N77957) then
+    if (not jfirst_N80290) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N77957 := False;
+    jfirst_N80290 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -939,12 +945,12 @@ begin
     begin
       Break;
     end;
-    l_value := jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, l_name));
+    l_value := jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, l_name));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
     if (jexc <> 0) then
     begin
       Break;

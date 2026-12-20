@@ -103,6 +103,7 @@ var
   l_filePath: Integer;
   l_helpSetURI: Integer;
   l_helpSetURL: Integer;
+  jreturn_N74005: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -119,7 +120,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_getHelpSet_1__hO(this, l_helpSetURL);
+    jreturn_N74005 := jm_getHelpSet_1__hO__xURL(this, l_helpSetURL);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74005;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -142,16 +148,22 @@ begin
   end;
   Result := 0;
 end;
-function JavaHelpUtil__m_getHelpSet_1__pO(this: Integer; p_url: Integer): Integer;
+function JavaHelpUtil__m_getHelpSet_1__pO__xURL(this: Integer; p_url: Integer): Integer;
 var
   l_url: Integer;
+  jreturn_N74195: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_url := p_url;
   while True do
   begin
-    Result := HelpSet__new_2(0, l_url);
+    jreturn_N74195 := HelpSet__new_2(0, l_url);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74195;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -174,7 +186,7 @@ begin
   end;
   Result := 0;
 end;
-function JavaHelpUtil__m_show_1__pO(this: Integer; p_helpSet: Integer): Integer;
+function JavaHelpUtil__m_show_1__pO__xHelpSet(this: Integer; p_helpSet: Integer): Integer;
 var
   l_helpSet: Integer;
   l_helpBroker: Integer;
@@ -245,7 +257,7 @@ begin
     begin
       Break;
     end;
-    jm_show_1__hO(l_javaHelpUtil, jm_getHelpSet_1__hS(l_javaHelpUtil, jr_str(jls_440803548e74a552)));
+    jm_show_1__hO__xHelpSet(l_javaHelpUtil, jm_getHelpSet_1__hS(l_javaHelpUtil, jr_str(jls_440803548e74a552)));
     if (jexc <> 0) then
     begin
       Break;

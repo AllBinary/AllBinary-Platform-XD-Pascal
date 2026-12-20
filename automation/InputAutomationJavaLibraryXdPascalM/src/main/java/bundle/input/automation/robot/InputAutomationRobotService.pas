@@ -32,7 +32,7 @@ begin
     Exit;
   end;
   InputAutomationRobotService__initFields(this);
-  jm_setInputRobotInterfaceArray_1__hA(this, l_inputRobotInterfaceArray);
+  jm_setInputRobotInterfaceArray_1__hA__xInputRobotInterfaceA(this, l_inputRobotInterfaceArray);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -61,7 +61,7 @@ begin
   Result := InputAutomationRobotService__uget_inputRobotInterfaceArray(this);
   Exit;
 end;
-function InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA(this: Integer; p_inputRobotInterfaceArray: Integer): Integer;
+function InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA__xInputRobotInterfaceA(this: Integer; p_inputRobotInterfaceArray: Integer): Integer;
 var
   l_inputRobotInterfaceArray: Integer;
 begin

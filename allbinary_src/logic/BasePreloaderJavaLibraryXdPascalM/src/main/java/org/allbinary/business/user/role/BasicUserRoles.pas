@@ -79,7 +79,7 @@ var
   l_roleVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67202: Boolean;
+  jfirst_N66691: Boolean;
   l_userRole: Integer;
 begin
   Result := 0;
@@ -97,14 +97,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67202 := True;
+  jfirst_N66691 := True;
   while True do
   begin
-    if (not jfirst_N67202) then
+    if (not jfirst_N66691) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67202 := False;
+    jfirst_N66691 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

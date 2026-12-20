@@ -46,7 +46,7 @@ begin
   AllBinaryJ2METiledLayer__initFields(this);
   AllBinaryJ2METiledLayer__uset_tiledLayerP(this, l_tiledLayer);
   AllBinaryJ2METiledLayer__uset_debugColor(this, l_debugColor);
-  jm_setCells_1__hA(this, l_mapTwoDArray);
+  jm_setCells_1__hA__xintAA(this, l_mapTwoDArray);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -69,7 +69,7 @@ begin
   end;
   Result := this;
 end;
-function AllBinaryJ2METiledLayer__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -83,7 +83,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryJ2METiledLayer__m_paintDebug_1__pO(this: Integer; p_graphics: Integer): Integer;
+function AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -100,9 +100,9 @@ var
   l_commonSeps: Integer;
   l_stringMaker: Integer;
   l_rowIndex: Integer;
-  jfirst_N70553: Boolean;
+  jfirst_N70561: Boolean;
   l_columnIndex: Integer;
-  jfirst_N70586: Boolean;
+  jfirst_N70594: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -177,30 +177,30 @@ begin
     Exit;
   end;
   l_rowIndex := l_firstRow;
-  jfirst_N70553 := True;
+  jfirst_N70561 := True;
   while True do
   begin
-    if (not jfirst_N70553) then
+    if (not jfirst_N70561) then
     begin
       l_rowIndex := (l_rowIndex + 1);
       l_y := (l_y + l_tileHeight);
     end;
-    jfirst_N70553 := False;
+    jfirst_N70561 := False;
     if (not (l_rowIndex < l_totalRows)) then
     begin
       Break;
     end;
     l_x := l_x0;
     l_columnIndex := l_firstColumn;
-    jfirst_N70586 := True;
+    jfirst_N70594 := True;
     while True do
     begin
-      if (not jfirst_N70586) then
+      if (not jfirst_N70594) then
       begin
         l_columnIndex := (l_columnIndex + 1);
         l_x := (l_x + l_tileWidth);
       end;
-      jfirst_N70586 := False;
+      jfirst_N70594 := False;
       if (not (l_columnIndex < l_totalColumns)) then
       begin
         Break;

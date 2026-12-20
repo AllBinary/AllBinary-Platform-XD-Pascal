@@ -78,13 +78,13 @@ begin
   end;
   Result := this;
 end;
-function VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO(this: Integer; p_virtualKeyboardEvent: Integer): Integer;
+function VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(this: Integer; p_virtualKeyboardEvent: Integer): Integer;
 var
   l_virtualKeyboardEvent: Integer;
 begin
   Result := 0;
   l_virtualKeyboardEvent := p_virtualKeyboardEvent;
-  VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO(this, l_virtualKeyboardEvent);
+  VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(this, l_virtualKeyboardEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -92,13 +92,13 @@ begin
   end;
   Result := 0;
 end;
-function VirtualKeyboardAPI1__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function VirtualKeyboardAPI1__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
   Result := 0;
   l_eventObject := p_eventObject;
-  VirtualKeyboard__m_onEvent_1__hO(this, l_eventObject);
+  VirtualKeyboard__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
   if (jexc <> 0) then
   begin
     Result := 0;

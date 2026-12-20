@@ -47,6 +47,7 @@ begin
 end;
 function IdGeneratorEntityFactory__s_getInstance_0: Integer;
 var
+  jreturn_N70392: Integer;
   l_e: Integer;
   l_logUtil: Integer;
   l_commonStrings: Integer;
@@ -55,7 +56,12 @@ begin
   IdGeneratorEntityFactory__clinit();
   while True do
   begin
-    Result := IdGeneratorEntity__new_0();
+    jreturn_N70392 := IdGeneratorEntity__new_0();
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70392;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

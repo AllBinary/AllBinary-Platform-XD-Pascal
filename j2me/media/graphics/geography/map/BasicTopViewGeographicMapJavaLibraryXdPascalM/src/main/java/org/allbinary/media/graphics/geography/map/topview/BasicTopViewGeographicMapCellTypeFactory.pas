@@ -41,7 +41,7 @@ var
   l_key: Integer;
   l_basicPlatormGeographicMapCellType: Integer;
   l_index: Integer;
-  jfirst_N69310: Boolean;
+  jfirst_N69390: Boolean;
 begin
   Result := 0;
   l_tileTypeToTileIdsMap := p_tileTypeToTileIdsMap;
@@ -120,14 +120,14 @@ begin
   l_key := 0;
   l_basicPlatormGeographicMapCellType := 0;
   l_index := 0;
-  jfirst_N69310 := True;
+  jfirst_N69390 := True;
   while True do
   begin
-    if (not jfirst_N69310) then
+    if (not jfirst_N69390) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69310 := False;
+    jfirst_N69390 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -279,7 +279,7 @@ begin
   Result := jr_aget(jm_getTypes_0(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this)), 0);
   Exit;
 end;
-function BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO(this: Integer; p_cellType: Integer): Integer;
+function BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this: Integer; p_cellType: Integer): Integer;
 var
   l_cellType: Integer;
 begin

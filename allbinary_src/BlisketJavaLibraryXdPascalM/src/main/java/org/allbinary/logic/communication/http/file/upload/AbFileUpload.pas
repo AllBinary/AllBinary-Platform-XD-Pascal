@@ -48,13 +48,13 @@ begin
   end;
   Result := this;
 end;
-function AbFileUpload__m_getItemIterator_1__pO(this: Integer; p_request: Integer): Integer;
+function AbFileUpload__m_getItemIterator_1__pO__xHttpServletRequest(this: Integer; p_request: Integer): Integer;
 var
   l_request: Integer;
 begin
   Result := 0;
   l_request := p_request;
-  Result := FileUpload__m_getItemIterator_1__hO(this, ServletRequestContext__new_1(l_request));
+  Result := FileUpload__m_getItemIterator_1__hO__xServletRequestContext(this, ServletRequestContext__new_1(l_request));
   Exit;
 end;
 

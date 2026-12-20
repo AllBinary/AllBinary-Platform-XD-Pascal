@@ -51,7 +51,7 @@ begin
   Result := AffiliateUser__new_0();
   Exit;
 end;
-function AffiliateUserFactory__m_getInstance_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function AffiliateUserFactory__m_getInstance_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
 begin

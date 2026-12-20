@@ -68,6 +68,7 @@ end;
 function StoreCategoryFactory__m_getRootInstance_0(this: Integer): Integer;
 var
   l_categoryPropertiesFactoryInterface: Integer;
+  jreturn_N72152: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -78,7 +79,12 @@ begin
     begin
       Break;
     end;
-    Result := Category__new_1(l_categoryPropertiesFactoryInterface);
+    jreturn_N72152 := Category__new_1(l_categoryPropertiesFactoryInterface);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72152;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -104,18 +110,19 @@ begin
   end;
   Result := 0;
 end;
-function StoreCategoryFactory__m_getRootInstance_1__pO(this: Integer; p_categoryPath: Integer): Integer;
+function StoreCategoryFactory__m_getRootInstance_1__pO__xAbPath(this: Integer; p_categoryPath: Integer): Integer;
 var
   l_categoryPath: Integer;
   l_level: Integer;
   l_categoryPropertiesFactoryInterface: Integer;
+  jreturn_N72519: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_categoryPath := p_categoryPath;
   while True do
   begin
-    l_level := CategoryUtil__s_getPathLevel_1__hO(l_categoryPath);
+    l_level := CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath);
     if (jexc <> 0) then
     begin
       Break;
@@ -125,7 +132,12 @@ begin
     begin
       Break;
     end;
-    Result := Category__new_2(l_categoryPropertiesFactoryInterface, l_level);
+    jreturn_N72519 := Category__new_2(l_categoryPropertiesFactoryInterface, l_level);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72519;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -151,34 +163,40 @@ begin
   end;
   Result := 0;
 end;
-function StoreCategoryFactory__m_getRootInstanceFromNode_1__pO(this: Integer; p_node: Integer): Integer;
+function StoreCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode(this: Integer; p_node: Integer): Integer;
 var
   l_node: Integer;
   l_categoryPropertiesFactoryInterface: Integer;
   l_categoryPath: Integer;
   l_level: Integer;
+  jreturn_N73004: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_node := p_node;
   while True do
   begin
-    l_categoryPropertiesFactoryInterface := RootStoreCategoryPropertiesFactory__new_2(StoreCategoryFactory__uget_transformInfoInterface(this), l_node);
+    l_categoryPropertiesFactoryInterface := RootStoreCategoryPropertiesFactory__new_b_2(StoreCategoryFactory__uget_transformInfoInterface(this), l_node);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_categoryPath := AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    l_categoryPath := AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_level := CategoryUtil__s_getPathLevel_1__hO(l_categoryPath);
+    l_level := CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := Category__new_2(l_categoryPropertiesFactoryInterface, l_level);
+    jreturn_N73004 := Category__new_2(l_categoryPropertiesFactoryInterface, l_level);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73004;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -160,7 +160,7 @@ function DownKeyEventHandlerBase__m_fireEventI_1__pO__xInteger(this: Integer; p_
 var
   l_eventObject: Integer;
   l_index: Integer;
-  jfirst_N69157: Boolean;
+  jfirst_N68394: Boolean;
   l_playerGameInput: Integer;
   l_e: Integer;
   l_eventListenerInterface: Integer;
@@ -168,10 +168,10 @@ begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_index := jm_size_0(DownKeyEventHandlerBase__uget_list(this));
-  jfirst_N69157 := True;
+  jfirst_N68394 := True;
   while True do
   begin
-    jfirst_N69157 := False;
+    jfirst_N68394 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -257,7 +257,7 @@ var
   l_eventObject: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69907: Boolean;
+  jfirst_N69144: Boolean;
   l_playerGameInput: Integer;
   l_e: Integer;
   l_eventListenerInterface: Integer;
@@ -271,10 +271,10 @@ begin
     Exit;
   end;
   l_index := l_size;
-  jfirst_N69907 := True;
+  jfirst_N69144 := True;
   while True do
   begin
-    jfirst_N69907 := False;
+    jfirst_N69144 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -396,7 +396,7 @@ var
   l_stringBuffer: Integer;
   l_eventListenerInterface: Integer;
   l_index: Integer;
-  jfirst_N71205: Boolean;
+  jfirst_N70442: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -426,14 +426,14 @@ begin
   end;
   l_eventListenerInterface := 0;
   l_index := 0;
-  jfirst_N71205 := True;
+  jfirst_N70442 := True;
   while True do
   begin
-    if (not jfirst_N71205) then
+    if (not jfirst_N70442) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71205 := False;
+    jfirst_N70442 := False;
     if (not (l_index < jm_size_0(DownKeyEventHandlerBase__uget_list(this)))) then
     begin
       Break;

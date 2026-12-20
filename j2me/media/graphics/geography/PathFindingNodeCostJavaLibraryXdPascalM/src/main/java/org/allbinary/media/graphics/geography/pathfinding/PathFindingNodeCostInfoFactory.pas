@@ -55,7 +55,7 @@ begin
   end;
   Result := this;
 end;
-function PathFindingNodeCostInfoFactory__m_create_5__pOOOLL(this: Integer; p_geographicMapInterface: Integer; p_goingToGeographicMapCellPosition: Integer; p_geographicMapCellPosition: Integer; p_costFromStart: Integer; p_costToEnd: Integer): Integer;
+function PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long(this: Integer; p_geographicMapInterface: Integer; p_goingToGeographicMapCellPosition: Integer; p_geographicMapCellPosition: Integer; p_costFromStart: Integer; p_costToEnd: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_goingToGeographicMapCellPosition: Integer;
@@ -77,7 +77,7 @@ begin
   end;
   Result := 0;
 end;
-function PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL(this: Integer; p_goingToGeographicMapCellPosition: Integer; p_geographicMapCellPosition: Integer; p_costFromStart: Integer; p_costToEnd: Integer): Integer;
+function PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(this: Integer; p_goingToGeographicMapCellPosition: Integer; p_geographicMapCellPosition: Integer; p_costFromStart: Integer; p_costToEnd: Integer): Integer;
 var
   l_goingToGeographicMapCellPosition: Integer;
   l_geographicMapCellPosition: Integer;
@@ -141,7 +141,7 @@ begin
   Result := l_pathFindingNodeCostInfo;
   Exit;
 end;
-function PathFindingNodeCostInfoFactory__m_getInstance_2__pOO(this: Integer; p_goingToFromGeographicMapCellPosition: Integer; p_geographicMapCellPosition: Integer): Integer;
+function PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this: Integer; p_goingToFromGeographicMapCellPosition: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_goingToFromGeographicMapCellPosition: Integer;
   l_geographicMapCellPosition: Integer;
@@ -152,7 +152,7 @@ begin
   Result := jr_aget(jr_aget(PathFindingNodeCostInfoFactory__uget_pathFindingNodeCostInfoAdjacencyList(this), jm_getId_0(l_geographicMapCellPosition)), jm_getId_0(l_goingToFromGeographicMapCellPosition));
   Exit;
 end;
-function PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(this: Integer; p_geographicMapInterface: Integer; p_comingFromGeographicMapCellPosition: Integer; p_geographicMapCellPosition: Integer): Integer;
+function PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition(this: Integer; p_geographicMapInterface: Integer; p_comingFromGeographicMapCellPosition: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_comingFromGeographicMapCellPosition: Integer;

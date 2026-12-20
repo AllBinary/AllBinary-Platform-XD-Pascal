@@ -62,7 +62,7 @@ var
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68658: Boolean;
+  jfirst_N68867: Boolean;
   l_imageType: Integer;
   l_imageIOInterface: Integer;
 begin
@@ -107,14 +107,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68658 := True;
+  jfirst_N68867 := True;
   while True do
   begin
-    if (not jfirst_N68658) then
+    if (not jfirst_N68867) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68658 := False;
+    jfirst_N68867 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -124,12 +124,12 @@ begin
     begin
       Break;
     end;
-    l_imageIOInterface := InputImageIOInterfaceFactory__s_getInstance_1__hO(l_imageType);
+    l_imageIOInterface := InputImageIOInterfaceFactory__s_getInstance_1__hO__xInputImageType(l_imageType);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_save_1__hO(l_imageIOInterface, l_frame);
+    jm_save_1__hO__xLong(l_imageIOInterface, l_frame);
     if (jexc <> 0) then
     begin
       Break;

@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationConfigurationFactory__m_init_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_logUtil: Integer;
@@ -94,7 +94,7 @@ var
   l_size: Integer;
   l_inputAutomationModuleConfiguration: Integer;
   l_index: Integer;
-  jfirst_N78304: Boolean;
+  jfirst_N79056: Boolean;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -125,7 +125,7 @@ begin
       Result := 0;
       Exit;
     end;
-    l_jaxbContext := JAXBContext__s_newInstance_1__hU(jr_str(jls_f17df9c01e369dea));
+    l_jaxbContext := JAXBContext__s_newInstance_1__hU__xClass(jr_classObject(jcid_InputAutomationConfiguration));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -137,7 +137,7 @@ begin
       Result := 0;
       Exit;
     end;
-    l_root := jm_unmarshal_2__hOU(l_unmarshaller, StreamSource__new_1(FileInputStream__new_1(l_file)), jr_str(jls_f17df9c01e369dea));
+    l_root := jm_unmarshal_2__hOU__xStreamSource_Class(l_unmarshaller, StreamSource__new_1(FileInputStream__new_1(l_file)), jr_classObject(jcid_InputAutomationConfiguration));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -171,14 +171,14 @@ begin
       end;
       l_inputAutomationModuleConfiguration := 0;
       l_index := 0;
-      jfirst_N78304 := True;
+      jfirst_N79056 := True;
       while True do
       begin
-        if (not jfirst_N78304) then
+        if (not jfirst_N79056) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N78304 := False;
+        jfirst_N79056 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
@@ -188,7 +188,7 @@ begin
         begin
           Break;
         end;
-        jm_init_1__hO(l_inputAutomationModuleConfiguration, l_abeClientInformation);
+        jm_init_1__hO__xAbeClientInformationInterface(l_inputAutomationModuleConfiguration, l_abeClientInformation);
         if (jexc <> 0) then
         begin
           Break;

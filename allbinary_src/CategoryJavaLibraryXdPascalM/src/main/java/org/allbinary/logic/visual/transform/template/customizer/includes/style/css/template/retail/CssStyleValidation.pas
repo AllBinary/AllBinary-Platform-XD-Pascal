@@ -71,7 +71,7 @@ begin
     Exit;
   end;
   CssStyleValidation__initFields(this);
-  CssStyleValidation__uset_cssStyleElementVector(this, jm_getInstance_1__hO(StylesValidationFactory__s_getInstance_0(), l_document));
+  CssStyleValidation__uset_cssStyleElementVector(this, jm_getInstance_1__hO__xDocument(StylesValidationFactory__s_getInstance_0(), l_document));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -107,7 +107,7 @@ begin
     Exit;
   end;
   CssStyleValidation__initFields(this);
-  CssStyleValidation__uset_cssStyleElementVector(this, StylesValidationFactory__s_getInstance_1__hO(l_hashMap));
+  CssStyleValidation__uset_cssStyleElementVector(this, StylesValidationFactory__s_getInstance_1__hO__xHashMap(l_hashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -135,8 +135,9 @@ var
   l_isValid: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N70899: Boolean;
+  jfirst_N72844: Boolean;
   l_styleValidationInterface: Integer;
+  jreturn_N73187: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -157,14 +158,14 @@ begin
       Break;
     end;
     l_i := 0;
-    jfirst_N70899 := True;
+    jfirst_N72844 := True;
     while True do
     begin
-      if (not jfirst_N70899) then
+      if (not jfirst_N72844) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N70899 := False;
+      jfirst_N72844 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -191,7 +192,12 @@ begin
         Break;
       end;
     end;
-    Result := l_isValid;
+    jreturn_N73187 := l_isValid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73187;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -220,6 +226,7 @@ end;
 function CssStyleValidation__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N73452: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -230,7 +237,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N73452 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73452;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -262,7 +274,7 @@ begin
   Result := 0;
   Exit;
 end;
-function CssStyleValidation__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function CssStyleValidation__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -271,14 +283,14 @@ begin
   Result := 0;
   Exit;
 end;
-function CssStyleValidation__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function CssStyleValidation__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
   l_styleNode: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N72013: Boolean;
+  jfirst_N73958: Boolean;
   l_styleDomNodeInterface: Integer;
 begin
   Result := 0;
@@ -295,7 +307,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_node, l_styleNode);
+  jm_appendChild_1__hO__xNode(l_node, l_styleNode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -308,14 +320,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N72013 := True;
+  jfirst_N73958 := True;
   while True do
   begin
-    if (not jfirst_N72013) then
+    if (not jfirst_N73958) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N72013 := False;
+    jfirst_N73958 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -325,7 +337,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO(l_styleDomNodeInterface, l_document));
+    jm_appendChild_1__hU__xNode(l_styleNode, jm_toXmlNode_1__hO__xDocument(l_styleDomNodeInterface, l_document));
     if (jexc <> 0) then
     begin
       Break;

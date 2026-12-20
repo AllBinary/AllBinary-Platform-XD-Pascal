@@ -97,6 +97,7 @@ var
   l_success: Integer;
   l_paymentEntity: Integer;
   l_paymentInterface: Integer;
+  jreturn_N91818: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -114,12 +115,12 @@ begin
     begin
       Break;
     end;
-    jm_add_2__hSO(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), l_paymentInterface);
+    jm_add_2__hSO__xString_PaymentInterface(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), l_paymentInterface);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_setDefault_2__hSO(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(jm_getLastId_1__hS(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)))));
+    jm_setDefault_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(jm_getLastId_1__hS(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)))));
     if (jexc <> 0) then
     begin
       Break;
@@ -132,7 +133,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N91818 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N91818;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -163,6 +169,7 @@ function PaymentHelper__m_select_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_paymentEntity: Integer;
+  jreturn_N92320: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -175,7 +182,7 @@ begin
     begin
       Break;
     end;
-    jm_setDefault_2__hSO(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(PaymentHelper__uget_value(this)));
+    jm_setDefault_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(PaymentHelper__uget_value(this)));
     if (jexc <> 0) then
     begin
       Break;
@@ -188,7 +195,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N92320 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N92320;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -220,6 +232,7 @@ var
   l_success: Integer;
   l_paymentEntity: Integer;
   l_paymentInterface: Integer;
+  jreturn_N93009: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -232,7 +245,7 @@ begin
     begin
       Break;
     end;
-    jm_remove_2__hSO(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(PaymentHelper__uget_value(this)));
+    jm_remove_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(PaymentHelper__uget_value(this)));
     if (jexc <> 0) then
     begin
       Break;
@@ -244,7 +257,7 @@ begin
     end;
     if (l_paymentInterface = 0) then
     begin
-      jm_setDefault_2__hSO(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(jm_getLastId_1__hS(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)))));
+      jm_setDefault_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(jm_getLastId_1__hS(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)))));
       if (jexc <> 0) then
       begin
         Break;
@@ -258,7 +271,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N93009 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N93009;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -289,6 +307,7 @@ function PaymentHelper__m_drop_0(this: Integer): Integer;
 var
   l_paymentEntity: Integer;
   l_success: Integer;
+  jreturn_N93470: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -313,7 +332,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N93470 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N93470;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -344,6 +368,7 @@ function PaymentHelper__m_create_0(this: Integer): Integer;
 var
   l_paymentEntity: Integer;
   l_success: Integer;
+  jreturn_N93931: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -368,7 +393,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N93931 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N93931;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -399,6 +429,7 @@ function PaymentHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N94414: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -406,7 +437,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_6f3446d8579a0665);
-    l_result := jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), jm_getPaymentEntityInstance_0(PaymentEntityFactory__s_getInstance_0()), PaymentHelper__uget_portion(this));
+    l_result := jm_restoreTable_2__hUO__xPaymentEntity_Portion(AbSqlTableUtil__s_getInstance_0(), jm_getPaymentEntityInstance_0(PaymentEntityFactory__s_getInstance_0()), PaymentHelper__uget_portion(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -419,7 +450,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N94414 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N94414;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -450,6 +486,7 @@ function PaymentHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N94889: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -457,7 +494,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_af662664efcc2c53);
-    l_result := jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getPaymentEntityInstance_0(PaymentEntityFactory__s_getInstance_0()));
+    l_result := jm_backupTable_1__hU__xPaymentEntity(AbSqlTableUtil__s_getInstance_0(), jm_getPaymentEntityInstance_0(PaymentEntityFactory__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -470,7 +507,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N94889 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N94889;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

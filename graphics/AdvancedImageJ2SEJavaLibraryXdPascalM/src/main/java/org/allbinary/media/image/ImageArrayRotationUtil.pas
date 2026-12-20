@@ -85,7 +85,7 @@ begin
   Result := ImageArrayRotationUtil__sget_instance();
   Exit;
 end;
-function ImageArrayRotationUtil__m_process_3__pOSO(this: Integer; p_imageProcessorInput: Integer; p_input: Integer; p_visitor: Integer): Integer;
+function ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProcessedVisitor(this: Integer; p_imageProcessorInput: Integer; p_input: Integer; p_visitor: Integer): Integer;
 var
   l_imageProcessorInput: Integer;
   l_input: Integer;
@@ -94,7 +94,7 @@ var
   l_generatedBufferedImage: Integer;
   l_bufferedImageArray: Integer;
   l_index: Integer;
-  jfirst_N68476: Boolean;
+  jfirst_N69348: Boolean;
 begin
   Result := 0;
   l_imageProcessorInput := p_imageProcessorInput;
@@ -136,14 +136,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68476 := True;
+  jfirst_N69348 := True;
   while True do
   begin
-    if (not jfirst_N68476) then
+    if (not jfirst_N69348) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68476 := False;
+    jfirst_N69348 := False;
     if (not (l_index < jr_alen(l_bufferedImageArray))) then
     begin
       Break;
@@ -158,7 +158,7 @@ begin
     begin
       Break;
     end;
-    jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_input, l_index);
+    jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage, l_input, l_index);
     if (jexc <> 0) then
     begin
       Break;

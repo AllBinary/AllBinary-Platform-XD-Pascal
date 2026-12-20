@@ -160,7 +160,7 @@ begin
   Result := BasicTouchInputFactory__sget_instance();
   Exit;
 end;
-function BasicTouchInputFactory__m_init_1__pO(this: Integer; p_inputToGameKeyMapping: Integer): Integer;
+function BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping(this: Integer; p_inputToGameKeyMapping: Integer): Integer;
 var
   l_inputToGameKeyMapping: Integer;
 begin
@@ -238,7 +238,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicTouchInputFactory__m_updateAll_1__pO(this: Integer; p_inputToGameKeyMapping: Integer): Integer;
+function BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping(this: Integer; p_inputToGameKeyMapping: Integer): Integer;
 var
   l_inputToGameKeyMapping: Integer;
 begin
@@ -252,12 +252,12 @@ begin
   end;
   Result := 0;
 end;
-function BasicTouchInputFactory__m_updateAllList_2__pOO(this: Integer; p_list: Integer; p_inputToGameKeyMapping: Integer): Integer;
+function BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMapping(this: Integer; p_list: Integer; p_inputToGameKeyMapping: Integer): Integer;
 var
   l_list: Integer;
   l_inputToGameKeyMapping: Integer;
   l_index: Integer;
-  jfirst_N71159: Boolean;
+  jfirst_N71167: Boolean;
   l_touchButtonInput: Integer;
 begin
   Result := 0;
@@ -270,14 +270,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N71159 := True;
+  jfirst_N71167 := True;
   while True do
   begin
-    if (not jfirst_N71159) then
+    if (not jfirst_N71167) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N71159 := False;
+    jfirst_N71167 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

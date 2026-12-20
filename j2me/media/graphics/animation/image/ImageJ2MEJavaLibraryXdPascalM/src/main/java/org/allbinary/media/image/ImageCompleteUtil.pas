@@ -66,7 +66,7 @@ begin
   Result := ImageCompleteUtil__sget_instance();
   Exit;
 end;
-function ImageCompleteUtil__m_waitForImage_2__pOS(this: Integer; p_image: Integer; p_name: Integer): Integer;
+function ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(this: Integer; p_image: Integer; p_name: Integer): Integer;
 var
   l_image: Integer;
   l_name: Integer;

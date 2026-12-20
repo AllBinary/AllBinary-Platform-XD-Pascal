@@ -109,7 +109,7 @@ var
   l_geographicMapCellPosition: Integer;
   l_raceTrackGeographicMapCellType: Integer;
   l_index: Integer;
-  jfirst_N75470: Boolean;
+  jfirst_N76204: Boolean;
 begin
   Result := 0;
   l_column := p_column;
@@ -155,10 +155,10 @@ begin
   l_geographicMapCellPosition := 0;
   l_raceTrackGeographicMapCellType := 0;
   l_index := jr_alen(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this));
-  jfirst_N75470 := True;
+  jfirst_N76204 := True;
   while True do
   begin
-    jfirst_N75470 := False;
+    jfirst_N76204 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -188,7 +188,7 @@ begin
   Result := l_nonRoadGeographicMapCellPosition;
   Exit;
 end;
-function RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO(this: Integer; p_allBinaryGameLayerManager: Integer; p_geographicMapInterface: Integer): Integer;
+function RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this: Integer; p_allBinaryGameLayerManager: Integer; p_geographicMapInterface: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
   l_geographicMapInterface: Integer;
@@ -210,7 +210,7 @@ begin
   end;
   Result := 0;
 end;
-function RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(this: Integer; p_allBinaryLayerManager: Integer; p_index: Integer): Integer;
+function RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(this: Integer; p_allBinaryLayerManager: Integer; p_index: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_index: Integer;
@@ -228,7 +228,7 @@ var
   l_list: Integer;
   l_geographicMapCellType: Integer;
   l_index2: Integer;
-  jfirst_N77226: Boolean;
+  jfirst_N77960: Boolean;
 begin
   Result := 0;
   l_allBinaryLayerManager := p_allBinaryLayerManager;
@@ -332,10 +332,10 @@ begin
     end;
     l_geographicMapCellType := 0;
     l_index2 := jm_size_0(l_list);
-    jfirst_N77226 := True;
+    jfirst_N77960 := True;
     while True do
     begin
-      jfirst_N77226 := False;
+      jfirst_N77960 := False;
       l_index2 := l_index2 - 1;
       if (not (l_index2 >= 0)) then
       begin
@@ -363,7 +363,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface));
+    jm_append_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface);
     if (jexc <> 0) then
     begin
       Result := 0;

@@ -26,7 +26,7 @@ var
   l_itemVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69906: Boolean;
+  jfirst_N70553: Boolean;
   l_itemInterface: Integer;
   l_numberInStock: Integer;
   l_itemPriceMoney: Integer;
@@ -52,7 +52,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_itemVector := jm_getItems_1__hO(l_inventoryEntityInterface, l_storeFrontInterface);
+  l_itemVector := jm_getItems_1__hO__xStoreFrontInterface(l_inventoryEntityInterface, l_storeFrontInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -65,14 +65,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69906 := True;
+  jfirst_N70553 := True;
   while True do
   begin
-    if (not jfirst_N69906) then
+    if (not jfirst_N70553) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69906 := False;
+    jfirst_N70553 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -82,7 +82,7 @@ begin
     begin
       Break;
     end;
-    l_numberInStock := jm_intValue_0(Integer__s_valueOf_1__hU(jm_getNumber_0(l_itemInterface)));
+    l_numberInStock := jm_intValue_0(Integer__s_valueOf_1__hU__xString(jm_getNumber_0(l_itemInterface)));
     if (jexc <> 0) then
     begin
       Break;

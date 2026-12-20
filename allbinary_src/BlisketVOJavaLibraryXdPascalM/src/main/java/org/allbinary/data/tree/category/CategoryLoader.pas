@@ -64,13 +64,14 @@ begin
   end;
   Result := this;
 end;
-function CategoryLoader__m_getDoc_1__pO(this: Integer; p_categoryInterface: Integer): Integer;
+function CategoryLoader__m_getDoc_1__pO__xCategoryInterface(this: Integer; p_categoryInterface: Integer): Integer;
 var
   l_categoryInterface: Integer;
   l_rootAbFile: Integer;
   l_fileAbPath: Integer;
   l_cryptFileReader: Integer;
   l_document: Integer;
+  jreturn_N73692: Integer;
   l_e: Integer;
   l_e2: Integer;
 begin
@@ -78,11 +79,11 @@ begin
   l_categoryInterface := p_categoryInterface;
   while True do
   begin
-    if (jm_getPath_1__hU(jm_getProperties_0(l_categoryInterface), jm_getHierarchy_0(l_categoryInterface)) <> 0) then
+    if (jm_getPath_1__hU__xCategoryHierarchyInterface(jm_getProperties_0(l_categoryInterface), jm_getHierarchy_0(l_categoryInterface)) <> 0) then
     begin
       if (jm_getLevel_0(jm_getHierarchy_0(l_categoryInterface)) = 1) then
       begin
-        l_rootAbFile := AbFile__s_createAbFileFromAbPath_1__hU(jm_getRootFilePath_0(l_categoryInterface));
+        l_rootAbFile := AbFile__s_createAbFileFromAbPath_1__hU__xAbPath(jm_getRootFilePath_0(l_categoryInterface));
         if (jexc <> 0) then
         begin
           Break;
@@ -102,7 +103,7 @@ begin
               Break;
             end;
           end;
-          jm_save_1__hO(this, l_categoryInterface);
+          jm_save_1__hO__xCategoryInterface(this, l_categoryInterface);
           if (jexc <> 0) then
           begin
             Break;
@@ -119,12 +120,17 @@ begin
       begin
         Break;
       end;
-      l_document := DomDocumentHelper__s_create_1__hU(jm_get_1__hO(l_cryptFileReader, l_fileAbPath));
+      l_document := DomDocumentHelper__s_create_1__hU__xString(jm_get_1__hO__xAbPath(l_cryptFileReader, l_fileAbPath));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := l_document;
+      jreturn_N73692 := l_document;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73692;
       Exit;
     end
     else
@@ -185,18 +191,19 @@ begin
   end;
   Result := 0;
 end;
-function CategoryLoader__m_get_1__pO(this: Integer; p_categoryInterface: Integer): Integer;
+function CategoryLoader__m_get_1__pO__xCategoryInterface(this: Integer; p_categoryInterface: Integer): Integer;
 var
   l_categoryInterface: Integer;
   l_document: Integer;
   l_categoryNode: Integer;
+  jreturn_N74178: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_categoryInterface := p_categoryInterface;
   while True do
   begin
-    l_document := jm_getDoc_1__hO(this, l_categoryInterface);
+    l_document := jm_getDoc_1__hO__xCategoryInterface(this, l_categoryInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -206,7 +213,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_addProperties_2__hOU(this, l_categoryInterface, jm_getChildNodes_0(l_categoryNode));
+    jreturn_N74178 := jm_addProperties_2__hOU(this, l_categoryInterface, jm_getChildNodes_0(l_categoryNode));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74178;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -232,11 +244,12 @@ begin
   end;
   Result := 0;
 end;
-function CategoryLoader__m_get_1__pO(this: Integer; p_document: Integer): Integer;
+function CategoryLoader__m_get_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_categoryNode: Integer;
   l_loadedCategoryInterface: Integer;
+  jreturn_N74607: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -248,12 +261,17 @@ begin
     begin
       Break;
     end;
-    l_loadedCategoryInterface := jm_getRootInstanceFromNode_1__hO(CategoryLoader__uget_categoryFactoryInterface(this), l_categoryNode);
+    l_loadedCategoryInterface := jm_getRootInstanceFromNode_1__hO__xNode(CategoryLoader__uget_categoryFactoryInterface(this), l_categoryNode);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jm_addProperties_2__hOU(this, l_loadedCategoryInterface, jm_getChildNodes_0(l_categoryNode));
+    jreturn_N74607 := jm_addProperties_2__hOU(this, l_loadedCategoryInterface, jm_getChildNodes_0(l_categoryNode));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74607;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -279,22 +297,28 @@ begin
   end;
   Result := 0;
 end;
-function CategoryLoader__m_getAll_1__pO(this: Integer; p_categoryInterface: Integer): Integer;
+function CategoryLoader__m_getAll_1__pO__xCategoryInterface(this: Integer; p_categoryInterface: Integer): Integer;
 var
   l_categoryInterface: Integer;
   l_document: Integer;
+  jreturn_N74942: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_categoryInterface := p_categoryInterface;
   while True do
   begin
-    l_document := jm_getDoc_1__hO(this, l_categoryInterface);
+    l_document := jm_getDoc_1__hO__xCategoryInterface(this, l_categoryInterface);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jm_getAll_1__hO(this, l_document);
+    jreturn_N74942 := jm_getAll_1__hO__xDocument(this, l_document);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74942;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -320,11 +344,12 @@ begin
   end;
   Result := 0;
 end;
-function CategoryLoader__m_getAll_1__pO(this: Integer; p_document: Integer): Integer;
+function CategoryLoader__m_getAll_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_categoryNode: Integer;
   l_loadedCategoryInterface: Integer;
+  jreturn_N75355: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -336,12 +361,17 @@ begin
     begin
       Break;
     end;
-    l_loadedCategoryInterface := jm_getRootInstanceFromNode_1__hO(CategoryLoader__uget_categoryFactoryInterface(this), l_categoryNode);
+    l_loadedCategoryInterface := jm_getRootInstanceFromNode_1__hO__xNode(CategoryLoader__uget_categoryFactoryInterface(this), l_categoryNode);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jm_addProperties_2__hOU(this, l_loadedCategoryInterface, jm_getChildNodes_0(l_categoryNode));
+    jreturn_N75355 := jm_addProperties_2__hOU(this, l_loadedCategoryInterface, jm_getChildNodes_0(l_categoryNode));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75355;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -367,14 +397,15 @@ begin
   end;
   Result := 0;
 end;
-function CategoryLoader__m_getAll_2__pOO(this: Integer; p_parentCategoryInterface: Integer; p_categoryNodeList: Integer): Integer;
+function CategoryLoader__m_getAll_2__pOO__xCategoryInterface_NodeList(this: Integer; p_parentCategoryInterface: Integer; p_categoryNodeList: Integer): Integer;
 var
   l_parentCategoryInterface: Integer;
   l_categoryNodeList: Integer;
   l_index: Integer;
-  jfirst_N74337: Boolean;
+  jfirst_N75665: Boolean;
   l_categoryNode: Integer;
   l_categoryInterface: Integer;
+  jreturn_N76028: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -385,14 +416,14 @@ begin
     if (l_categoryNodeList <> 0) then
     begin
       l_index := 0;
-      jfirst_N74337 := True;
+      jfirst_N75665 := True;
       while True do
       begin
-        if (not jfirst_N74337) then
+        if (not jfirst_N75665) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N74337 := False;
+        jfirst_N75665 := False;
         if (not (l_index < jm_getLength_0(l_categoryNodeList))) then
         begin
           Break;
@@ -409,7 +440,7 @@ begin
           begin
             Break;
           end;
-          jm_addChild_1__hO(l_parentCategoryInterface, l_categoryInterface);
+          jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_categoryInterface);
           if (jexc <> 0) then
           begin
             Break;
@@ -421,7 +452,12 @@ begin
         Break;
       end;
     end;
-    Result := l_parentCategoryInterface;
+    jreturn_N76028 := l_parentCategoryInterface;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76028;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -447,14 +483,15 @@ begin
   end;
   Result := 0;
 end;
-function CategoryLoader__m_addProperties_2__pOO(this: Integer; p_loadedCategoryInterface: Integer; p_categoryNodeList: Integer): Integer;
+function CategoryLoader__m_addProperties_2__pOO__xCategoryInterface_NodeList(this: Integer; p_loadedCategoryInterface: Integer; p_categoryNodeList: Integer): Integer;
 var
   l_loadedCategoryInterface: Integer;
   l_categoryNodeList: Integer;
   l_index: Integer;
-  jfirst_N74993: Boolean;
+  jfirst_N76321: Boolean;
   l_categoryNode: Integer;
   l_categoryPropertiesInterface: Integer;
+  jreturn_N76645: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -465,14 +502,14 @@ begin
     if (l_categoryNodeList <> 0) then
     begin
       l_index := 0;
-      jfirst_N74993 := True;
+      jfirst_N76321 := True;
       while True do
       begin
-        if (not jfirst_N74993) then
+        if (not jfirst_N76321) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N74993 := False;
+        jfirst_N76321 := False;
         if (not (l_index < jm_getLength_0(l_categoryNodeList))) then
         begin
           Break;
@@ -484,12 +521,12 @@ begin
         end;
         if ((l_categoryNode <> 0) and (jm_compareTo_1__hS(jm_getNodeName_0(l_categoryNode), jgetf_NAME(CategoryData__s_getInstance_0())) = 0)) then
         begin
-          l_categoryPropertiesInterface := CategoryProperties__new_1(l_categoryNode);
+          l_categoryPropertiesInterface := CategoryProperties__new_b_1(l_categoryNode);
           if (jexc <> 0) then
           begin
             Break;
           end;
-          jm_addChildProperty_1__hO(l_loadedCategoryInterface, l_categoryPropertiesInterface);
+          jm_addChildProperty_1__hO__xCategoryPropertiesInterface(l_loadedCategoryInterface, l_categoryPropertiesInterface);
           if (jexc <> 0) then
           begin
             Break;
@@ -501,7 +538,12 @@ begin
         Break;
       end;
     end;
-    Result := l_loadedCategoryInterface;
+    jreturn_N76645 := l_loadedCategoryInterface;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76645;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

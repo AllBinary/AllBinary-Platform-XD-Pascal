@@ -35,13 +35,13 @@ begin
     Result := 0;
     Exit;
   end;
-  UserConfiguration__uset_timeCreated(this, TimeCreated__new_1(0));
+  UserConfiguration__uset_timeCreated(this, TimeCreated__new_b_1(0));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  UserConfiguration__uset_timeLastModified(this, TimeLastModified__new_1(0));
+  UserConfiguration__uset_timeLastModified(this, TimeLastModified__new_b_1(0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -118,7 +118,7 @@ begin
   Result := UserConfiguration__uget_userEmailConfigurationInterface(this);
   Exit;
 end;
-function UserConfiguration__m_setUserEmailConfigurationInterface_1__pO(this: Integer; p_userEmailConfigurationInterface: Integer): Integer;
+function UserConfiguration__m_setUserEmailConfigurationInterface_1__pO__xUserEmailConfigurationInterface(this: Integer; p_userEmailConfigurationInterface: Integer): Integer;
 var
   l_userEmailConfigurationInterface: Integer;
 begin
@@ -139,7 +139,7 @@ begin
   Result := UserConfiguration__uget_timeLastModified(this);
   Exit;
 end;
-function UserConfiguration__m_setTimeCreated_1__pO(this: Integer; p_timeCreated: Integer): Integer;
+function UserConfiguration__m_setTimeCreated_1__pO__xTimeCreated(this: Integer; p_timeCreated: Integer): Integer;
 var
   l_timeCreated: Integer;
 begin
@@ -148,7 +148,7 @@ begin
   UserConfiguration__uset_timeCreated(this, l_timeCreated);
   Result := 0;
 end;
-function UserConfiguration__m_setTimeLastModified_1__pO(this: Integer; p_timeLastModified: Integer): Integer;
+function UserConfiguration__m_setTimeLastModified_1__pO__xTimeLastModified(this: Integer; p_timeLastModified: Integer): Integer;
 var
   l_timeLastModified: Integer;
 begin

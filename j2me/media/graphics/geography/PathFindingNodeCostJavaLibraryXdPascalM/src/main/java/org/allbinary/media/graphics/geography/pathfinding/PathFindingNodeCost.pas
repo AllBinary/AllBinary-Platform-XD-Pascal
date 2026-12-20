@@ -99,7 +99,7 @@ begin
   Result := PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this);
   Exit;
 end;
-function PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO(this: Integer; p_pathFindingNodeCostInfo: Integer): Integer;
+function PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo(this: Integer; p_pathFindingNodeCostInfo: Integer): Integer;
 var
   l_pathFindingNodeCostInfo: Integer;
 begin
@@ -108,7 +108,7 @@ begin
   PathFindingNodeCost__uset_pathFindingNodeCostInfoP(this, l_pathFindingNodeCostInfo);
   Result := 0;
 end;
-function PathFindingNodeCost__m_compareTo_1__pO(this: Integer; p_pathFindingNodeCost: Integer): Integer;
+function PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost(this: Integer; p_pathFindingNodeCost: Integer): Integer;
 var
   l_pathFindingNodeCost: Integer;
 begin
@@ -129,7 +129,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jr_classNameOf(this));
+  jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

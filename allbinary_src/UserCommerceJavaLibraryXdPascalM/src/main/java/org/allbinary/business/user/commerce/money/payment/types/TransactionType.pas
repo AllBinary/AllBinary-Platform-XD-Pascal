@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function TransactionType__m_isEqual_1__pO(this: Integer; p_transactionType: Integer): Integer;
+function TransactionType__m_isEqual_1__pO__xTransactionType(this: Integer; p_transactionType: Integer): Integer;
 var
   l_transactionType: Integer;
 begin

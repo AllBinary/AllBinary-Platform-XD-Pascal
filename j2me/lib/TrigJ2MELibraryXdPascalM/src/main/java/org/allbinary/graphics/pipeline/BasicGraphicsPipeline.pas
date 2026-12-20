@@ -79,7 +79,7 @@ var
   l_pointFactory: Integer;
   l_secondPoint: Integer;
   l_index: Integer;
-  jfirst_N66901: Boolean;
+  jfirst_N67185: Boolean;
 begin
   Result := 0;
   l_x := p_x;
@@ -104,14 +104,14 @@ begin
   end;
   l_secondPoint := 0;
   l_index := 0;
-  jfirst_N66901 := True;
+  jfirst_N67185 := True;
   while True do
   begin
-    if (not jfirst_N66901) then
+    if (not jfirst_N67185) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66901 := False;
+    jfirst_N67185 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -174,7 +174,7 @@ var
   l_sin: Integer;
   l_cos: Integer;
   l_index: Integer;
-  jfirst_N67747: Boolean;
+  jfirst_N68031: Boolean;
 begin
   Result := 0;
   l_angle := p_angle;
@@ -204,14 +204,14 @@ begin
   l_sin := 0;
   l_cos := 0;
   l_index := 0;
-  jfirst_N67747 := True;
+  jfirst_N68031 := True;
   while True do
   begin
-    if (not jfirst_N67747) then
+    if (not jfirst_N68031) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67747 := False;
+    jfirst_N68031 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -287,7 +287,7 @@ var
   l_point: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68728: Boolean;
+  jfirst_N69012: Boolean;
 begin
   Result := 0;
   l_width := p_width;
@@ -314,14 +314,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68728 := True;
+  jfirst_N69012 := True;
   while True do
   begin
-    if (not jfirst_N68728) then
+    if (not jfirst_N69012) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68728 := False;
+    jfirst_N69012 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

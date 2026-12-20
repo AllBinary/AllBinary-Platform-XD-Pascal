@@ -193,9 +193,9 @@ var
   l_input: Integer;
   l_size2: Integer;
   l_index: Integer;
-  jfirst_N73163: Boolean;
+  jfirst_N73821: Boolean;
   l_index2: Integer;
-  jfirst_N73958: Boolean;
+  jfirst_N74616: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -267,14 +267,14 @@ begin
   l_input := 0;
   l_size2 := 0;
   l_index := 0;
-  jfirst_N73163 := True;
+  jfirst_N73821 := True;
   while True do
   begin
-    if (not jfirst_N73163) then
+    if (not jfirst_N73821) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73163 := False;
+    jfirst_N73821 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -340,14 +340,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N73958 := True;
+    jfirst_N74616 := True;
     while True do
     begin
-      if (not jfirst_N73958) then
+      if (not jfirst_N74616) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N73958 := False;
+      jfirst_N74616 := False;
       if (not (l_index2 < l_size2)) then
       begin
         Break;
@@ -440,10 +440,10 @@ var
   l_gameKey: Integer;
   l_list: Integer;
   l_index: Integer;
-  jfirst_N75645: Boolean;
+  jfirst_N76303: Boolean;
   l_size2: Integer;
   l_index2: Integer;
-  jfirst_N75873: Boolean;
+  jfirst_N76531: Boolean;
   l_indexOfSelectedInput: Integer;
 begin
   Result := 0;
@@ -496,14 +496,14 @@ begin
   l_gameKey := 0;
   l_list := 0;
   l_index := 0;
-  jfirst_N75645 := True;
+  jfirst_N76303 := True;
   while True do
   begin
-    if (not jfirst_N75645) then
+    if (not jfirst_N76303) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75645 := False;
+    jfirst_N76303 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -534,14 +534,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N75873 := True;
+    jfirst_N76531 := True;
     while True do
     begin
-      if (not jfirst_N75873) then
+      if (not jfirst_N76531) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N75873 := False;
+      jfirst_N76531 := False;
       if (not (l_index2 < l_size2)) then
       begin
         Break;
@@ -640,7 +640,7 @@ var
   l_key: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77062: Boolean;
+  jfirst_N77720: Boolean;
 begin
   Result := 0;
   l_keyList := p_keyList;
@@ -658,14 +658,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N77062 := True;
+  jfirst_N77720 := True;
   while True do
   begin
-    if (not jfirst_N77062) then
+    if (not jfirst_N77720) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77062 := False;
+    jfirst_N77720 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -734,9 +734,9 @@ var
   l_sep: Integer;
   l_beginWidth: Integer;
   l_index: Integer;
-  jfirst_N78096: Boolean;
+  jfirst_N78754: Boolean;
   l_index2: Integer;
-  jfirst_N78558: Boolean;
+  jfirst_N79216: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -775,14 +775,14 @@ begin
   l_sep := 0;
   l_beginWidth := 0;
   l_index := 0;
-  jfirst_N78096 := True;
+  jfirst_N78754 := True;
   while True do
   begin
-    if (not jfirst_N78096) then
+    if (not jfirst_N78754) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N78096 := False;
+    jfirst_N78754 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -825,14 +825,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N78558 := True;
+    jfirst_N79216 := True;
     while True do
     begin
-      if (not jfirst_N78558) then
+      if (not jfirst_N79216) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N78558 := False;
+      jfirst_N79216 := False;
       if (not (l_index2 < l_size2)) then
       begin
         Break;

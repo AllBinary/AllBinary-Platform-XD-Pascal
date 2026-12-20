@@ -102,20 +102,20 @@ function SecretComposite__m_mutilate_1__pA__xbyteA(this: Integer; p_array: Integ
 var
   l_array: Integer;
   l_index: Integer;
-  jfirst_N67022: Boolean;
+  jfirst_N67230: Boolean;
   l_value: Integer;
 begin
   Result := 0;
   l_array := p_array;
   l_index := 0;
-  jfirst_N67022 := True;
+  jfirst_N67230 := True;
   while True do
   begin
-    if (not jfirst_N67022) then
+    if (not jfirst_N67230) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67022 := False;
+    jfirst_N67230 := False;
     if (not (l_index < jr_alen(SecretComposite__uget_key(this)))) then
     begin
       Break;

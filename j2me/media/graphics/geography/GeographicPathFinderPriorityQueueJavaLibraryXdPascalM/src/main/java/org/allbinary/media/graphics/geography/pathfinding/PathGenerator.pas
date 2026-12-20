@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function PathGenerator__m_init_2__pOI(this: Integer; p_geographicMapInterface: Integer; p_totalPaths: Integer): Integer;
+function PathGenerator__m_init_2__pOI__xAny_int(this: Integer; p_geographicMapInterface: Integer; p_totalPaths: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_totalPaths: Integer;
@@ -77,7 +77,7 @@ begin
   l_totalPaths := p_totalPaths;
   Result := 0;
 end;
-function PathGenerator__m_getInstanceNoCache_3__pOOI(this: Integer; p_geographicMapInterface: Integer; p_pathFindingInfo: Integer; p_totalPaths: Integer): Integer;
+function PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int(this: Integer; p_geographicMapInterface: Integer; p_pathFindingInfo: Integer; p_totalPaths: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_pathFindingInfo: Integer;
@@ -97,7 +97,7 @@ begin
   Result := l_geographicMapCellPositionBasicArrayList;
   Exit;
 end;
-function PathGenerator__m_createList_4__pOOOI(this: Integer; p_geographicMapInterface: Integer; p_geographicMapCellHistory: Integer; p_pathFindingInfo: Integer; p_totalPaths: Integer): Integer;
+function PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int(this: Integer; p_geographicMapInterface: Integer; p_geographicMapCellHistory: Integer; p_pathFindingInfo: Integer; p_totalPaths: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_geographicMapCellHistory: Integer;
@@ -117,7 +117,7 @@ begin
   end;
   Result := 0;
 end;
-function PathGenerator__m_create_3__pOOI(this: Integer; p_geographicMapInterface: Integer; p_pathFindingInfo: Integer; p_totalPaths: Integer): Integer;
+function PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int(this: Integer; p_geographicMapInterface: Integer; p_pathFindingInfo: Integer; p_totalPaths: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_pathFindingInfo: Integer;
@@ -158,7 +158,7 @@ begin
   Result := l_geographicMapCellPositionBasicArrayList;
   Exit;
 end;
-function PathGenerator__m_createN_4__pOOIO(this: Integer; p_geographicMapInterface: Integer; p_pathFindingInfo: Integer; p_totalPaths: Integer; p_multipassState: Integer): Integer;
+function PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState(this: Integer; p_geographicMapInterface: Integer; p_pathFindingInfo: Integer; p_totalPaths: Integer; p_multipassState: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_pathFindingInfo: Integer;
@@ -201,7 +201,7 @@ begin
   Result := l_geographicMapCellPositionBasicArrayList;
   Exit;
 end;
-function PathGenerator__m_isValid_2__pOO(this: Integer; p_pathList: Integer; p_geographicMapCellHistory: Integer): Integer;
+function PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory(this: Integer; p_pathList: Integer; p_geographicMapCellHistory: Integer): Integer;
 var
   l_pathList: Integer;
   l_geographicMapCellHistory: Integer;

@@ -66,7 +66,7 @@ begin
   Result := ColorUtil__sget_instance();
   Exit;
 end;
-function ColorUtil__m_isGreyishOrWhiteLike_1__pO(this: Integer; p_color: Integer): Integer;
+function ColorUtil__m_isGreyishOrWhiteLike_1__pO__xColor(this: Integer; p_color: Integer): Integer;
 var
   l_color: Integer;
 begin
@@ -80,7 +80,7 @@ begin
   Result := 1;
   Exit;
 end;
-function ColorUtil__m_isDark_1__pO(this: Integer; p_color: Integer): Integer;
+function ColorUtil__m_isDark_1__pO__xColor(this: Integer; p_color: Integer): Integer;
 var
   l_color: Integer;
 begin

@@ -94,12 +94,12 @@ begin
   end;
   Result := 0;
 end;
-function MapSelectionGameInputProcessor__m_onInput_1__pO(this: Integer; p_list: Integer): Integer;
+function MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N85961: Boolean;
+  jfirst_N85977: Boolean;
   l_anyType: Integer;
   l_key: Integer;
   l_selectedIndex: Integer;
@@ -113,14 +113,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N85961 := True;
+  jfirst_N85977 := True;
   while True do
   begin
-    if (not jfirst_N85961) then
+    if (not jfirst_N85977) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N85961 := False;
+    jfirst_N85977 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -139,7 +139,7 @@ begin
     begin
       if (jm_isTimeTNT_0(MapSelectionGameInputProcessor__uget_inputTimeHelper(this)) <> 0) then
       begin
-        jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+        jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
         if (jexc <> 0) then
         begin
           Break;
@@ -198,7 +198,7 @@ begin
   end;
   Result := 0;
 end;
-function MapSelectionGameInputProcessor__m_processInput_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
 begin
@@ -292,7 +292,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+    jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Break;
@@ -317,7 +317,7 @@ begin
     begin
       Break;
     end;
-    jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionRunnable__uget_inputProcessor(this)));
+    jm_removeListener_1__hU__xPlayerGameInput(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionRunnable__uget_inputProcessor(this)));
     if (jexc <> 0) then
     begin
       Break;

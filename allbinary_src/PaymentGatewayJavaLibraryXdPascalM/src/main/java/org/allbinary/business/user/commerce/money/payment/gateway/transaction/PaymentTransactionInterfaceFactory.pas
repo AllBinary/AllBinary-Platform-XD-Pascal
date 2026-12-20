@@ -74,13 +74,14 @@ begin
   end;
   Result := this;
 end;
-function PaymentTransactionInterfaceFactory__m_getInstance_1__pO(this: Integer; p_orderReview: Integer): Integer;
+function PaymentTransactionInterfaceFactory__m_getInstance_1__pO__xOrderHistory(this: Integer; p_orderReview: Integer): Integer;
 var
   l_orderReview: Integer;
   l_gatewayName: Integer;
   l_paymentType: Integer;
   l_paymentTransactionInterfaceFactoryInterface: Integer;
   l_paymentTransactionInterface: Integer;
+  jreturn_N70960: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -105,12 +106,17 @@ begin
       begin
         Break;
       end;
-      l_paymentTransactionInterface := jm_getInstance_1__hO(l_paymentTransactionInterfaceFactoryInterface, l_orderReview);
+      l_paymentTransactionInterface := jm_getInstance_1__hO__xOrderHistory(l_paymentTransactionInterfaceFactoryInterface, l_orderReview);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := l_paymentTransactionInterface;
+      jreturn_N70960 := l_paymentTransactionInterface;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N70960;
       Exit;
     end;
     jthrow(Exception__new_1(jr_concat(jr_concat(jr_str(jls_45034f283be274e6), jr_str(jls_a87dedd70150d3da)), l_gatewayName)));

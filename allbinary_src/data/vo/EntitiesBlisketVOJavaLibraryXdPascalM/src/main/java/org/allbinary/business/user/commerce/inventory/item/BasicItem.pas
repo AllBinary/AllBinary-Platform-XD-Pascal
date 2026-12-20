@@ -185,7 +185,7 @@ begin
     Result := 0;
     Exit;
   end;
-  BasicItem__uset_price(this, Money__new_1(jm_get_1__hS(l_itemHashMap, jgetf_PRICE(BasicItem__uget_basicItemData(this)))));
+  BasicItem__uset_price(this, Money__new_b_1(jm_get_1__hS(l_itemHashMap, jgetf_PRICE(BasicItem__uget_basicItemData(this)))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -203,7 +203,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setDownloads_1__hO(this, jm_get_1__hS(l_itemHashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this))));
+  jm_setDownloads_1__hO__xString(this, jm_get_1__hS(l_itemHashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -523,7 +523,7 @@ begin
   BasicItem__uset_lastModified(this, l_value);
   Result := 0;
 end;
-function BasicItem__m_setPrice_1__pO(this: Integer; p_value: Integer): Integer;
+function BasicItem__m_setPrice_1__pO__xMoney(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin

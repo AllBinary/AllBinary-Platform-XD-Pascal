@@ -51,6 +51,7 @@ var
   l_transformInfoObjectConfigAndManipulatorFactoryInterface: Integer;
   l_transformInfoFactoryInterface: Integer;
   l_logUtil: Integer;
+  jreturn_N71616: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -67,7 +68,12 @@ begin
   end;
   while True do
   begin
-    Result := TransformInfoEntity__new_3(l_transformInfoObjectConfigGeneratorFactoryInterface, l_transformInfoObjectConfigAndManipulatorFactoryInterface, l_transformInfoFactoryInterface);
+    jreturn_N71616 := TransformInfoEntity__new_3(l_transformInfoObjectConfigGeneratorFactoryInterface, l_transformInfoObjectConfigAndManipulatorFactoryInterface, l_transformInfoFactoryInterface);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71616;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

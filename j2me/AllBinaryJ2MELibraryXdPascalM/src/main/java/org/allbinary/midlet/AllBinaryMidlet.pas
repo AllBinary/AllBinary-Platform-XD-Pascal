@@ -125,7 +125,7 @@ begin
   end;
   Result := this;
 end;
-function AllBinaryMidlet__m_setDisplay_1__pO(this: Integer; p_newDisplay: Integer): Integer;
+function AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable(this: Integer; p_newDisplay: Integer): Integer;
 var
   l_newDisplay: Integer;
   l_title: Integer;
@@ -273,7 +273,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryMidlet__m_setStartStateHashtable_1__pO(this: Integer; p_hashtable: Integer): Integer;
+function AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable(this: Integer; p_hashtable: Integer): Integer;
 var
   l_hashtable: Integer;
 begin
@@ -312,7 +312,7 @@ begin
   Result := jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
   Exit;
 end;
-function AllBinaryMidlet__m_commandAction_2__pOO(this: Integer; p_command: Integer; p_displayable: Integer): Integer;
+function AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable(this: Integer; p_command: Integer; p_displayable: Integer): Integer;
 var
   l_command: Integer;
   l_displayable: Integer;

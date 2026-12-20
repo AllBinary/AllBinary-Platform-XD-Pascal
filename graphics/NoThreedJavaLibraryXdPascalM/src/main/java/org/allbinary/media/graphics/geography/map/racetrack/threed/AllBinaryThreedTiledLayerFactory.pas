@@ -66,7 +66,7 @@ begin
   Result := AllBinaryThreedTiledLayerFactory__sget_instance();
   Exit;
 end;
-function AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO(this: Integer; p_raceTrackInfo: Integer; p_raceTrackData: Integer): Integer;
+function AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData(this: Integer; p_raceTrackInfo: Integer; p_raceTrackData: Integer): Integer;
 var
   l_raceTrackInfo: Integer;
   l_raceTrackData: Integer;

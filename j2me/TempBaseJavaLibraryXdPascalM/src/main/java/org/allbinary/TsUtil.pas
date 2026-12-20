@@ -84,7 +84,7 @@ begin
   Result := Float__s_intBitsToFloat_1__hI(l_bits);
   Exit;
 end;
-function TsUtil__m_hashCode_1__pO(this: Integer; p_anyType: Integer): Integer;
+function TsUtil__m_hashCode_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -93,7 +93,7 @@ begin
   Result := jm_hashCode_0(l_anyType);
   Exit;
 end;
-function TsUtil__m_waitFor_2__pOL(this: Integer; p_any: Integer; p_timeoutMillis: Integer): Integer;
+function TsUtil__m_waitFor_2__pOL__xAny_long(this: Integer; p_any: Integer; p_timeoutMillis: Integer): Integer;
 var
   l_any: Integer;
   l_timeoutMillis: Integer;

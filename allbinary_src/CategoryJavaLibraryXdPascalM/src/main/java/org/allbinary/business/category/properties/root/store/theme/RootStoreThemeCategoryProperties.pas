@@ -88,7 +88,7 @@ begin
   Result := 0;
   l_transformInfoInterface := p_transformInfoInterface;
   l_node := p_node;
-  RootStoreCategoryProperties__init_2(this, l_transformInfoInterface, l_node);
+  RootStoreCategoryProperties__init_b_2(this, l_transformInfoInterface, l_node);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -120,7 +120,7 @@ begin
   Result := 0;
   l_transformInfoInterface := p_transformInfoInterface;
   l_categoryPropertiesHashMap := p_categoryPropertiesHashMap;
-  RootStoreCategoryProperties__init_2(this, l_transformInfoInterface, l_categoryPropertiesHashMap);
+  RootStoreCategoryProperties__init_c_2(this, l_transformInfoInterface, l_categoryPropertiesHashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -214,7 +214,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setRootFilePath_1__hO(this, AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), jm_toString_0(l_abPath)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+  jm_setRootFilePath_1__hO__xAbPath(this, AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), jm_toString_0(l_abPath)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
   if (jexc <> 0) then
   begin
     Result := 0;

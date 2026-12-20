@@ -68,6 +68,7 @@ var
   l_base: Integer;
   l_stringBuffer: Integer;
   l_fileAbPath: Integer;
+  jreturn_N71003: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -178,7 +179,12 @@ begin
         Break;
       end;
     end;
-    Result := StreamSource__new_1(jm_getInputStream_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath));
+    jreturn_N71003 := StreamSource__new_1(jm_getInputStream_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71003;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_TransformerException))) then
@@ -212,12 +218,18 @@ begin
 end;
 function ContextUriResolver__m_toString_0(this: Integer): Integer;
 var
+  jreturn_N71291: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INSTALLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jgetf_IMPORT_URL(ContextUriResolver__uget_uriResolverStrings(this)));
+    jreturn_N71291 := jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INSTALLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jgetf_IMPORT_URL(ContextUriResolver__uget_uriResolverStrings(this)));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71291;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

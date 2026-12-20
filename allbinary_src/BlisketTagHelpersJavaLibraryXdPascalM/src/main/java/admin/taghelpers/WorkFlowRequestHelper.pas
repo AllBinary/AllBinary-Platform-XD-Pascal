@@ -73,6 +73,7 @@ function WorkFlowRequestHelper__m_delete_0(this: Integer): Integer;
 var
   l_stringUtil: Integer;
   l_success: Integer;
+  jreturn_N71446: Integer;
   l_e: Integer;
   l_error: Integer;
   l_e2: Integer;
@@ -103,7 +104,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N71446 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71446;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -165,6 +171,7 @@ end;
 function WorkFlowRequestHelper__m_insert_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N72141: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -180,7 +187,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N72141 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72141;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -210,6 +222,7 @@ end;
 function WorkFlowRequestHelper__m_update_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N72528: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -225,7 +238,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N72528 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72528;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

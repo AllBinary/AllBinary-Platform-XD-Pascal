@@ -109,7 +109,7 @@ var
   l_foregroundBasicColor: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N86435: Boolean;
+  jfirst_N86691: Boolean;
 begin
   Result := 0;
   l_title := p_title;
@@ -136,14 +136,14 @@ begin
   end;
   l_size := jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this));
   l_index := 0;
-  jfirst_N86435 := True;
+  jfirst_N86691 := True;
   while True do
   begin
-    if (not jfirst_N86435) then
+    if (not jfirst_N86691) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N86435 := False;
+    jfirst_N86691 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -185,7 +185,7 @@ begin
   begin
     if (AndroidBasicTitleProgressBar__sget_background() <> 0) then
     begin
-      jm_addResource_2__hSO(ResourceUtil__s_getInstance_0(), AndroidBasicTitleProgressBar__sget_RESOURCE(), Integer__new_1(AndroidBasicTitleProgressBar__sget_background()));
+      jm_addResource_2__hSO__xString_Integer(ResourceUtil__s_getInstance_0(), AndroidBasicTitleProgressBar__sget_RESOURCE(), Integer__new_1(AndroidBasicTitleProgressBar__sget_background()));
       if (jexc <> 0) then
       begin
         Break;
@@ -221,7 +221,7 @@ begin
   end;
   Result := 0;
 end;
-function AndroidBasicTitleProgressBar__m_initActivity_1__pO(this: Integer; p_activity: Integer): Integer;
+function AndroidBasicTitleProgressBar__m_initActivity_1__pO__xActivity(this: Integer; p_activity: Integer): Integer;
 var
   l_activity: Integer;
   l_e: Integer;
@@ -362,7 +362,7 @@ begin
   end;
   Result := 0;
 end;
-function AndroidBasicTitleProgressBar__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function AndroidBasicTitleProgressBar__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -376,7 +376,7 @@ begin
   end;
   Result := 0;
 end;
-function AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO(this: Integer; p_displayChangeEvent: Integer): Integer;
+function AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: Integer; p_displayChangeEvent: Integer): Integer;
 var
   l_displayChangeEvent: Integer;
   l_e: Integer;
@@ -800,7 +800,7 @@ begin
     begin
       if (jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) = NullImage__sget_NULL_IMAGE()) then
       begin
-        jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index, jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jl2d(l_lastWidth), jl2d(jm_getWidth_0(l_image)), jd((jf(jl2d(l_lastHeight)) - jf(1101004800))), jl2d(jm_getHeight_0(l_image)), 0));
+        jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index, jm_createImage2_7__hUODDDDZ__xImageCache_Image_float_float_float_float_boolean(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jl2d(l_lastWidth), jl2d(jm_getWidth_0(l_image)), jd((jf(jl2d(l_lastHeight)) - jf(1101004800))), jl2d(jm_getHeight_0(l_image)), 0));
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -813,7 +813,7 @@ begin
       l_nextIndex := (l_index + 1);
       if (jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_nextIndex) = NullImage__sget_NULL_IMAGE()) then
       begin
-        jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_nextIndex, jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jl2d(l_lastWidth), jl2d(jm_getWidth_0(l_image)), jd((jf(jl2d(l_lastHeight)) - jf(1105199104))), jl2d(jm_getHeight_0(l_image)), 0));
+        jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_nextIndex, jm_createImage2_7__hUODDDDZ__xImageCache_Image_float_float_float_float_boolean(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jl2d(l_lastWidth), jl2d(jm_getWidth_0(l_image)), jd((jf(jl2d(l_lastHeight)) - jf(1105199104))), jl2d(jm_getHeight_0(l_image)), 0));
         if (jexc <> 0) then
         begin
           Result := 0;
@@ -824,13 +824,13 @@ begin
   end;
   Result := 0;
 end;
-function AndroidBasicTitleProgressBar__m_initOpenGL_1__pO(this: Integer; p_graphics: Integer): Integer;
+function AndroidBasicTitleProgressBar__m_initOpenGL_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_preResourceImageUtil: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N91761: Boolean;
+  jfirst_N92017: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -854,14 +854,14 @@ begin
   end;
   l_size := jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this));
   l_index := 0;
-  jfirst_N91761 := True;
+  jfirst_N92017 := True;
   while True do
   begin
-    if (not jfirst_N91761) then
+    if (not jfirst_N92017) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N91761 := False;
+    jfirst_N92017 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -888,13 +888,13 @@ begin
   end;
   Result := 0;
 end;
-function AndroidBasicTitleProgressBar__m_update_1__pO(this: Integer; p_graphics: Integer): Integer;
+function AndroidBasicTitleProgressBar__m_update_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_preResourceImageUtil: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N92276: Boolean;
+  jfirst_N92532: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -904,7 +904,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_initOpenGL_1__hO(this, l_graphics);
+  jm_initOpenGL_1__hO__xGraphics(this, l_graphics);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -924,14 +924,14 @@ begin
   end;
   l_size := jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this));
   l_index := 0;
-  jfirst_N92276 := True;
+  jfirst_N92532 := True;
   while True do
   begin
-    if (not jfirst_N92276) then
+    if (not jfirst_N92532) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N92276 := False;
+    jfirst_N92532 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -981,7 +981,7 @@ begin
   Result := l_image;
   Exit;
 end;
-function AndroidBasicTitleProgressBar__m_paint2_1__pO(this: Integer; p_graphics: Integer): Integer;
+function AndroidBasicTitleProgressBar__m_paint2_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_e: Integer;
@@ -990,12 +990,12 @@ begin
   l_graphics := p_graphics;
   while True do
   begin
-    jm_paintXY_3__hOII(AndroidBasicTitleProgressBar__uget_animation(this), l_graphics, 0, 20);
+    jm_paintXY_3__hOII__xGraphics_int_int(AndroidBasicTitleProgressBar__uget_animation(this), l_graphics, 0, 20);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    ProgressCanvas__m_paint2_1__hO(this, l_graphics);
+    ProgressCanvas__m_paint2_1__hO__xGraphics(this, l_graphics);
     if (jexc <> 0) then
     begin
       Break;

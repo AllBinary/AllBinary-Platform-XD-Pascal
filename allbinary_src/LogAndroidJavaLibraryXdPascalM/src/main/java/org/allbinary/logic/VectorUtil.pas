@@ -66,7 +66,7 @@ begin
   Result := VectorUtil__sget_instance();
   Exit;
 end;
-function VectorUtil__m_getSize_1__pO(this: Integer; p_anyType: Integer): Integer;
+function VectorUtil__m_getSize_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
   l_vector: Integer;
@@ -77,7 +77,7 @@ begin
   Result := jm_size_0(l_vector);
   Exit;
 end;
-function VectorUtil__m_elementAt_2__pOI(this: Integer; p_anyType: Integer; p_index: Integer): Integer;
+function VectorUtil__m_elementAt_2__pOI__xAny_int(this: Integer; p_anyType: Integer; p_index: Integer): Integer;
 var
   l_anyType: Integer;
   l_index: Integer;

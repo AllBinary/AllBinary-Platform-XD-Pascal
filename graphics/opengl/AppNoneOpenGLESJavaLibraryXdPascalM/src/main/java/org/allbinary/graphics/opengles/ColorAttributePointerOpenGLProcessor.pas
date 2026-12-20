@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function ColorAttributePointerOpenGLProcessor__m_process_2__pOO(this: Integer; p_gl: Integer; p_anyType: Integer): Integer;
+function ColorAttributePointerOpenGLProcessor__m_process_2__pOO__xGL10_Any(this: Integer; p_gl: Integer; p_anyType: Integer): Integer;
 var
   l_gl: Integer;
   l_anyType: Integer;

@@ -121,13 +121,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_copy_2__hOO(FileUtil__s_getInstance_0(), AbPath__new_2(jm_getAbsolutePath_0(l_file), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), AbPath__new_2(jr_concat(jm_getAbsolutePath_0(l_file), jr_str(jls_c3804d445b0220de)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+  jm_copy_2__hOO__xAbPath_AbPath(FileUtil__s_getInstance_0(), AbPath__new_2(jm_getAbsolutePath_0(l_file), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), AbPath__new_2(jr_concat(jm_getAbsolutePath_0(l_file), jr_str(jls_c3804d445b0220de)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_jaxbContext := JAXBContext__s_newInstance_1__hU(jr_str(jls_f17df9c01e369dea));
+  l_jaxbContext := JAXBContext__s_newInstance_1__hU__xClass(jr_classObject(jcid_InputAutomationConfiguration));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -151,7 +151,7 @@ begin
     Result := 0;
     Exit;
   end;
-  DomDocumentFileHelper__s_save_2__hUO(FileWrapperUtil__s_wrapFile_1__hO(l_file), l_document);
+  DomDocumentFileHelper__s_save_2__hUO__xAbFile_Document(FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file), l_document);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -163,5 +163,4 @@ end;
 // jstr jls_b5ad4f96fdf898ba "InputAutomationConfig.xml"
 // jstr jls_c3804d445b0220de ".bak.xml"
 // jstr jls_db42d93ab5aae88f "setIntalled"
-// jstr jls_f17df9c01e369dea "InputAutomationConfiguration"
 

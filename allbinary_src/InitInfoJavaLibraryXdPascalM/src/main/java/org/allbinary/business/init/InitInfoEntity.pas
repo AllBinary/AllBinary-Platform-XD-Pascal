@@ -208,6 +208,8 @@ function InitInfoEntity__m_get_0(this: Integer): Integer;
 var
   l_keyAndValue: Integer;
   l_hashMap: Integer;
+  jreturn_N73955: Integer;
+  jreturn_N73901: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -223,19 +225,24 @@ begin
     begin
       Break;
     end;
-    l_hashMap := InitInfoEntity__u_getRow_1__hO(this, l_keyAndValue);
+    l_hashMap := InitInfoEntity__u_getRow_1__hO__xHashMap(this, l_keyAndValue);
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (l_hashMap <> 0) then
     begin
-      jm_set_1__hO(InitInfo__s_getInstance_0(), l_hashMap);
+      jm_set_1__hO__xHashMap(InitInfo__s_getInstance_0(), l_hashMap);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := 1;
+      jreturn_N73955 := 1;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73955;
       Exit;
     end
     else
@@ -248,7 +255,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N73901 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73901;
       Exit;
     end;
     Break;
@@ -280,6 +292,8 @@ function InitInfoEntity__m_is_0(this: Integer): Integer;
 var
   l_keyAndValue: Integer;
   l_hashMap: Integer;
+  jreturn_N74475: Integer;
+  jreturn_N74460: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -295,14 +309,19 @@ begin
     begin
       Break;
     end;
-    l_hashMap := InitInfoEntity__u_getRow_1__hO(this, l_keyAndValue);
+    l_hashMap := InitInfoEntity__u_getRow_1__hO__xHashMap(this, l_keyAndValue);
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (l_hashMap <> 0) then
     begin
-      Result := 1;
+      jreturn_N74475 := 1;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N74475;
       Exit;
     end
     else
@@ -315,7 +334,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N74460 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N74460;
       Exit;
     end;
     Break;
@@ -346,7 +370,7 @@ end;
 function InitInfoEntity__m_update_0(this: Integer): Integer;
 begin
   Result := 0;
-  InitInfoEntity__u_updateWhere_3__hSSU(this, InitInfoEntity__uget_NOTHING(this), InitInfoEntity__uget_NOTHING(this), jm_toHashMap_0(InitInfo__s_getInstance_0()));
+  InitInfoEntity__u_updateWhere_3__hSSU__xString_String_HashMap(this, InitInfoEntity__uget_NOTHING(this), InitInfoEntity__uget_NOTHING(this), jm_toHashMap_0(InitInfo__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -387,7 +411,7 @@ begin
     begin
       Break;
     end;
-    InitInfoEntity__u_insert_1__hO(this, l_values);
+    InitInfoEntity__u_insert_1__hO__xBasicArrayList(this, l_values);
     if (jexc <> 0) then
     begin
       Break;

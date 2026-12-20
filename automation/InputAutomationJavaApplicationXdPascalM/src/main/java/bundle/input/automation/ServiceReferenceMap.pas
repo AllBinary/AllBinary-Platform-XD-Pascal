@@ -62,7 +62,7 @@ begin
   Result := 0;
   Exit;
 end;
-function ServiceReferenceMap__m_containsKey_1__pO(this: Integer; p_key: Integer): Integer;
+function ServiceReferenceMap__m_containsKey_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
 begin
@@ -71,7 +71,7 @@ begin
   Result := 0;
   Exit;
 end;
-function ServiceReferenceMap__m_containsValue_1__pO(this: Integer; p_value: Integer): Integer;
+function ServiceReferenceMap__m_containsValue_1__pO__xAny(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin
@@ -80,16 +80,16 @@ begin
   Result := 0;
   Exit;
 end;
-function ServiceReferenceMap__m_get_1__pO(this: Integer; p_key: Integer): Integer;
+function ServiceReferenceMap__m_get_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
 begin
   Result := 0;
   l_key := p_key;
-  Result := jm_getProperty_1__hO(ServiceReferenceMap__uget_serviceReference(this), l_key);
+  Result := jm_getProperty_1__hO__xString(ServiceReferenceMap__uget_serviceReference(this), l_key);
   Exit;
 end;
-function ServiceReferenceMap__m_put_2__pOO(this: Integer; p_key: Integer; p_value: Integer): Integer;
+function ServiceReferenceMap__m_put_2__pOO__xAny_Any(this: Integer; p_key: Integer; p_value: Integer): Integer;
 var
   l_key: Integer;
   l_value: Integer;
@@ -100,7 +100,7 @@ begin
   Result := 0;
   Exit;
 end;
-function ServiceReferenceMap__m_remove_1__pO(this: Integer; p_key: Integer): Integer;
+function ServiceReferenceMap__m_remove_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
 begin
@@ -109,7 +109,7 @@ begin
   Result := 0;
   Exit;
 end;
-function ServiceReferenceMap__m_putAll_1__pO(this: Integer; p_m: Integer): Integer;
+function ServiceReferenceMap__m_putAll_1__pO__xMap(this: Integer; p_m: Integer): Integer;
 var
   l_m: Integer;
 begin

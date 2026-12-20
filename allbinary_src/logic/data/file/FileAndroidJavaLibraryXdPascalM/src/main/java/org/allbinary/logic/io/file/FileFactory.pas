@@ -75,6 +75,7 @@ end;
 function FileFactory__m_isFile_1__pS(this: Integer; p_path: Integer): Integer;
 var
   l_path: Integer;
+  jreturn_N69726: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -86,7 +87,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N69726 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69726;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_FileNotFoundException))) then
@@ -118,7 +124,7 @@ begin
   Result := AbFile__s_createAbFileFromRawPath_1__hS(l_filePath);
   Exit;
 end;
-function FileFactory__m_getInstance_2__pOS(this: Integer; p_file: Integer; p_childFilePath: Integer): Integer;
+function FileFactory__m_getInstance_2__pOS__xAbFile_String(this: Integer; p_file: Integer; p_childFilePath: Integer): Integer;
 var
   l_file: Integer;
   l_childFilePath: Integer;
@@ -126,7 +132,7 @@ begin
   Result := 0;
   l_file := p_file;
   l_childFilePath := p_childFilePath;
-  Result := AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath);
+  Result := AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath);
   Exit;
 end;
 

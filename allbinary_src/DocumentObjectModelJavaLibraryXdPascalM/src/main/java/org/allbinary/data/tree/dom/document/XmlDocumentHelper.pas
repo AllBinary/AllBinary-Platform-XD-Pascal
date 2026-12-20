@@ -104,6 +104,7 @@ var
   l_ignoreDeclaration: Integer;
   l_booleanFactory: Integer;
   l_transformerFactory: Integer;
+  l_e: Integer;
   l_transformer: Integer;
   jt_0: Integer;
   jt_1: Integer;
@@ -118,13 +119,26 @@ begin
     Result := 0;
     Exit;
   end;
-  l_transformerFactory := TransformerFactory__s_newInstance_0();
+  l_transformerFactory := jm_newTransformerFactory_0(XslHelper__s_getInstance_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setAttribute_2__hSI(l_transformerFactory, XmlDocumentHelper__uget_INDENT_NUMBER(this), l_indent);
+  while True do
+  begin
+    jm_setAttribute_2__hSI(l_transformerFactory, XmlDocumentHelper__uget_INDENT_NUMBER(this), l_indent);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Break;
+  end;
+  if ((jexc <> 0) and (jr_catch(jcid_IllegalArgumentException))) then
+  begin
+    l_e := jexc;
+    jexc := 0;
+  end;
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -136,7 +150,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setOutputProperty_2__hUS(l_transformer, OutputKeys__sget_ENCODING(), jgetf_UTF_8(CharacterSetData__s_getInstance_0()));
+  jm_setOutputProperty_2__hSS(l_transformer, OutputKeys__sget_ENCODING(), jgetf_UTF_8(CharacterSetData__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -152,7 +166,7 @@ begin
   begin
     jt_0 := jgetf_NO(l_booleanFactory);
   end;
-  jm_setOutputProperty_2__hUU(jt_1, jt_2, jt_0);
+  jm_setOutputProperty_2__hSU(jt_1, jt_2, jt_0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -189,7 +203,7 @@ begin
   Result := jm_formatWithTransformer_2__hSO(this, l_xmlString, jm_createTransformer_0(this));
   Exit;
 end;
-function XmlDocumentHelper__m_formatWithTransformer_2__pSO(this: Integer; p_xmlString: Integer; p_transformer: Integer): Integer;
+function XmlDocumentHelper__m_formatWithTransformer_2__pSO__xString_Transformer(this: Integer; p_xmlString: Integer; p_transformer: Integer): Integer;
 var
   l_xmlString: Integer;
   l_transformer: Integer;
@@ -206,7 +220,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_document := jm_parse_1__hO(jm_newDocumentBuilder_0(DocumentBuilderFactory__s_newInstance_0()), l_src);
+  l_document := jm_parse_1__hO__xInputSource(jm_newDocumentBuilder_0(DocumentBuilderFactory__s_newInstance_0()), l_src);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -218,7 +232,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_transform_2__hOO(l_transformer, DOMSource__new_1(l_document), StreamResult__new_1(l_out));
+  jm_transform_2__hOO__xDOMSource_StreamResult(l_transformer, DOMSource__new_1(l_document), StreamResult__new_1(l_out));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -235,6 +249,7 @@ var
   l_streamResult: Integer;
   l_copyTransformerFactory: Integer;
   l_copyTransformer: Integer;
+  jreturn_N73359: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -257,7 +272,7 @@ begin
     begin
       Break;
     end;
-    l_copyTransformerFactory := TransformerFactory__s_newInstance_0();
+    l_copyTransformerFactory := jm_newTransformerFactory_0(XslHelper__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Break;
@@ -267,12 +282,17 @@ begin
     begin
       Break;
     end;
-    jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult);
+    jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jm_toString_0(l_byteArrayOutputStream);
+    jreturn_N73359 := jm_toString_0(l_byteArrayOutputStream);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73359;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -58,7 +58,7 @@ begin
   end;
   Result := this;
 end;
-function PreGameLockablePaintable__m_paint_4__pOIII(this: Integer; p_graphics: Integer; p_currentIndex: Integer; p_x: Integer; p_y: Integer): Integer;
+function PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int(this: Integer; p_graphics: Integer; p_currentIndex: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_currentIndex: Integer;

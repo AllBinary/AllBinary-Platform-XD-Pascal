@@ -73,7 +73,7 @@ begin
   Result := LayerCoveringCellPositionsUtil__sget_instance();
   Exit;
 end;
-function LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(this: Integer; p_geographicMapInterface: Integer; p_layerInterface: Integer; p_x: Integer; p_y: Integer; p_reusableList: Integer): Integer;
+function LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList(this: Integer; p_geographicMapInterface: Integer; p_layerInterface: Integer; p_x: Integer; p_y: Integer; p_reusableList: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_layerInterface: Integer;
@@ -97,7 +97,7 @@ begin
   Result := jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList);
   Exit;
 end;
-function LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(this: Integer; p_geographicMapInterface: Integer; p_topLeftGeographicMapCellPosition: Integer; p_layerInterface: Integer; p_reusableList: Integer): Integer;
+function LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this: Integer; p_geographicMapInterface: Integer; p_topLeftGeographicMapCellPosition: Integer; p_layerInterface: Integer; p_reusableList: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_topLeftGeographicMapCellPosition: Integer;

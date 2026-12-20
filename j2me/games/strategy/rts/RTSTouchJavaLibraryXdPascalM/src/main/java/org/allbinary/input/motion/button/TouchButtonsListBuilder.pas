@@ -51,7 +51,7 @@ begin
   end;
   Result := this;
 end;
-function TouchButtonsListBuilder__m_addList_1__pO(this: Integer; p_list: Integer): Integer;
+function TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList(this: Integer; p_list: Integer): Integer;
 var
   l_list: Integer;
   l_size: Integer;
@@ -86,7 +86,7 @@ begin
     begin
       Break;
     end;
-    jm_addAllList_1__hU(l_list, jm_getList_0(l_baseTouchInput));
+    jm_addAllList_1__hU__xBasicArrayList(l_list, jm_getList_0(l_baseTouchInput));
     if (jexc <> 0) then
     begin
       Break;
@@ -99,7 +99,7 @@ begin
   end;
   Result := 0;
 end;
-function TouchButtonsListBuilder__m_add_1__pO(this: Integer; p_baseTouchInput: Integer): Integer;
+function TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput(this: Integer; p_baseTouchInput: Integer): Integer;
 var
   l_baseTouchInput: Integer;
 begin

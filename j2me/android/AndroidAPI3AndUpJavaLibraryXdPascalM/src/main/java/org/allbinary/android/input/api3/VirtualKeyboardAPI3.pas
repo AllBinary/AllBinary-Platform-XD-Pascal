@@ -111,7 +111,7 @@ begin
   end;
   Result := this;
 end;
-function VirtualKeyboardAPI3__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function VirtualKeyboardAPI3__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -125,7 +125,7 @@ begin
   end;
   Result := 0;
 end;
-function VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO(this: Integer; p_virtualKeyboardEvent: Integer): Integer;
+function VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(this: Integer; p_virtualKeyboardEvent: Integer): Integer;
 var
   l_virtualKeyboardEvent: Integer;
   l_isShow: Integer;

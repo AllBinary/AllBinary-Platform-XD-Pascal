@@ -98,7 +98,7 @@ begin
   AuthenticationTag__uset_newPassword(this, l_value);
   Result := 0;
 end;
-function AuthenticationTag__m_setRoles_1__pO(this: Integer; p_values: Integer): Integer;
+function AuthenticationTag__m_setRoles_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
 begin
@@ -113,6 +113,7 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N73604: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -123,7 +124,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -138,7 +139,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_result);
+    jreturn_N73604 := jm_booleanValue_0(l_result);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73604;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -181,6 +187,7 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N74110: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -191,7 +198,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -206,7 +213,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_result);
+    jreturn_N74110 := jm_booleanValue_0(l_result);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74110;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -249,6 +261,7 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_resultInteger: Integer;
+  jreturn_N74616: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -259,7 +272,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -274,7 +287,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_intValue_0(l_resultInteger);
+    jreturn_N74616 := jm_intValue_0(l_resultInteger);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74616;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -317,6 +335,7 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_resultBoolean: Integer;
+  jreturn_N75134: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -327,7 +346,7 @@ begin
     begin
       Break;
     end;
-    l_helperClass := jr_classNameOf(l_anyType);
+    l_helperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -342,7 +361,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_resultBoolean);
+    jreturn_N75134 := jm_booleanValue_0(l_resultBoolean);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75134;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -389,6 +413,7 @@ var
   jt_1: Integer;
   l_methodArgs: Integer;
   l_resultBoolean: Integer;
+  jreturn_N75818: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -399,21 +424,21 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
     end;
     jt_0 := jr_newArray(3);
-    jr_aput(jt_0, 0, jr_classNameOf(AuthenticationTag__uget_userName(this)));
-    jr_aput(jt_0, 1, jr_classNameOf(AuthenticationTag__uget_password(this)));
-    jr_aput(jt_0, 2, jr_classNameOf(AuthenticationTag__uget_roles(this)));
+    jr_aput(jt_0, 0, Object__m_getClass_0(AuthenticationTag__uget_userName(this)));
+    jr_aput(jt_0, 1, Object__m_getClass_0(AuthenticationTag__uget_password(this)));
+    jr_aput(jt_0, 2, Object__m_getClass_0(AuthenticationTag__uget_roles(this)));
     l_methodParams := jt_0;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_method := jm_getMethod_2__hSA(l_addressHelperClass, jr_str(jls_101382bcde280671), l_methodParams);
+    l_method := jm_getMethod_2__hSA__xString_ClassA(l_addressHelperClass, jr_str(jls_101382bcde280671), l_methodParams);
     if (jexc <> 0) then
     begin
       Break;
@@ -423,12 +448,17 @@ begin
     jr_aput(jt_1, 1, AuthenticationTag__uget_password(this));
     jr_aput(jt_1, 2, AuthenticationTag__uget_roles(this));
     l_methodArgs := jt_1;
-    l_resultBoolean := jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs);
+    l_resultBoolean := jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_resultBoolean);
+    jreturn_N75818 := jm_booleanValue_0(l_resultBoolean);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75818;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -471,6 +501,7 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N76324: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -482,7 +513,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -497,7 +528,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N76324 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76324;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -541,6 +577,7 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N76861: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -552,7 +589,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -567,7 +604,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N76861 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76861;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -615,6 +657,7 @@ var
   jt_1: Integer;
   l_methodArgs: Integer;
   l_resultBoolean: Integer;
+  jreturn_N77516: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -625,19 +668,19 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
     end;
     jt_0 := jr_newArray(1);
-    jr_aput(jt_0, 0, jr_classNameOf(AuthenticationTag__uget_roles(this)));
+    jr_aput(jt_0, 0, Object__m_getClass_0(AuthenticationTag__uget_roles(this)));
     l_methodParams := jt_0;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_method := jm_getMethod_2__hSA(l_addressHelperClass, jr_str(jls_929b643f2d947a0e), l_methodParams);
+    l_method := jm_getMethod_2__hSA__xString_ClassA(l_addressHelperClass, jr_str(jls_929b643f2d947a0e), l_methodParams);
     if (jexc <> 0) then
     begin
       Break;
@@ -645,12 +688,17 @@ begin
     jt_1 := jr_newArray(1);
     jr_aput(jt_1, 0, AuthenticationTag__uget_roles(this));
     l_methodArgs := jt_1;
-    l_resultBoolean := jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs);
+    l_resultBoolean := jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_resultBoolean);
+    jreturn_N77516 := jm_booleanValue_0(l_resultBoolean);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77516;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -697,6 +745,7 @@ var
   jt_1: Integer;
   l_methodArgs: Integer;
   l_resultBoolean: Integer;
+  jreturn_N78170: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -707,20 +756,20 @@ begin
     begin
       Break;
     end;
-    l_helperClass := jr_classNameOf(l_anyType);
+    l_helperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
     end;
     jt_0 := jr_newArray(2);
-    jr_aput(jt_0, 0, jr_classNameOf(AuthenticationTag__uget_userName(this)));
-    jr_aput(jt_0, 1, jr_classNameOf(AuthenticationTag__uget_password(this)));
+    jr_aput(jt_0, 0, Object__m_getClass_0(AuthenticationTag__uget_userName(this)));
+    jr_aput(jt_0, 1, Object__m_getClass_0(AuthenticationTag__uget_password(this)));
     l_methodParams := jt_0;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    l_method := jm_getMethod_2__hSA(l_helperClass, jr_str(jls_c596d05a75e7196a), l_methodParams);
+    l_method := jm_getMethod_2__hSA__xString_ClassA(l_helperClass, jr_str(jls_c596d05a75e7196a), l_methodParams);
     if (jexc <> 0) then
     begin
       Break;
@@ -729,12 +778,17 @@ begin
     jr_aput(jt_1, 0, AuthenticationTag__uget_userName(this));
     jr_aput(jt_1, 1, AuthenticationTag__uget_password(this));
     l_methodArgs := jt_1;
-    l_resultBoolean := jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs);
+    l_resultBoolean := jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_resultBoolean);
+    jreturn_N78170 := jm_booleanValue_0(l_resultBoolean);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78170;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -777,6 +831,7 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_resultBoolean: Integer;
+  jreturn_N78676: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -787,7 +842,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -802,7 +857,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_resultBoolean);
+    jreturn_N78676 := jm_booleanValue_0(l_resultBoolean);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78676;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -844,6 +904,24 @@ var
   l_stringUtil: Integer;
   l_request: Integer;
   l_stringBuffer: Integer;
+  jreturn_N82429: Integer;
+  jreturn_N82375: Integer;
+  jreturn_N82182: Integer;
+  jreturn_N82128: Integer;
+  jreturn_N81935: Integer;
+  jreturn_N80008: Integer;
+  jreturn_N79981: Integer;
+  jreturn_N79742: Integer;
+  jreturn_N79715: Integer;
+  jreturn_N80441: Integer;
+  jreturn_N80414: Integer;
+  jreturn_N81449: Integer;
+  jreturn_N81430: Integer;
+  jreturn_N81203: Integer;
+  jreturn_N81184: Integer;
+  jreturn_N81790: Integer;
+  jreturn_N81763: Integer;
+  jreturn_N82450: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -906,7 +984,12 @@ begin
           begin
             Break;
           end;
-          Result := AuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
+          jreturn_N82429 := AuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N82429;
           Exit;
         end
         else
@@ -916,7 +999,12 @@ begin
           begin
             Break;
           end;
-          Result := AuthenticationTag__uget_SKIP_BODY(this);
+          jreturn_N82375 := AuthenticationTag__uget_SKIP_BODY(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N82375;
           Exit;
         end;
       end
@@ -937,7 +1025,12 @@ begin
           begin
             Break;
           end;
-          Result := AuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
+          jreturn_N82182 := AuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N82182;
           Exit;
         end
         else
@@ -947,7 +1040,12 @@ begin
           begin
             Break;
           end;
-          Result := AuthenticationTag__uget_SKIP_BODY(this);
+          jreturn_N82128 := AuthenticationTag__uget_SKIP_BODY(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N82128;
           Exit;
         end;
       end
@@ -961,7 +1059,12 @@ begin
             Break;
           end;
         end;
-        Result := jm_invalidateSession_0(this);
+        jreturn_N81935 := jm_invalidateSession_0(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N81935;
         Exit;
       end
       else
@@ -985,12 +1088,22 @@ begin
             end;
             if (jm_compareTo_1__hS(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) = 0) then
             begin
-              Result := TagSupport__sget_SKIP_BODY();
+              jreturn_N80008 := TagSupport__sget_SKIP_BODY();
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N80008;
               Exit;
             end
             else
             begin
-              Result := TagSupport__sget_EVAL_BODY_INCLUDE();
+              jreturn_N79981 := TagSupport__sget_EVAL_BODY_INCLUDE();
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N79981;
               Exit;
             end;
           end
@@ -1006,12 +1119,22 @@ begin
             end;
             if (jm_compareTo_1__hS(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) = 0) then
             begin
-              Result := TagSupport__sget_SKIP_BODY();
+              jreturn_N79742 := TagSupport__sget_SKIP_BODY();
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N79742;
               Exit;
             end
             else
             begin
-              Result := TagSupport__sget_EVAL_BODY_INCLUDE();
+              jreturn_N79715 := TagSupport__sget_EVAL_BODY_INCLUDE();
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N79715;
               Exit;
             end;
           end;
@@ -1028,12 +1151,22 @@ begin
           end;
           if (jm_compareTo_1__hS(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) = 0) then
           begin
-            Result := TagSupport__sget_EVAL_BODY_INCLUDE();
+            jreturn_N80441 := TagSupport__sget_EVAL_BODY_INCLUDE();
+            if (jexc <> 0) then
+            begin
+              Break;
+            end;
+            Result := jreturn_N80441;
             Exit;
           end
           else
           begin
-            Result := TagSupport__sget_SKIP_BODY();
+            jreturn_N80414 := TagSupport__sget_SKIP_BODY();
+            if (jexc <> 0) then
+            begin
+              Break;
+            end;
+            Result := jreturn_N80414;
             Exit;
           end;
         end;
@@ -1057,19 +1190,29 @@ begin
                 Break;
               end;
             end;
-            jm_print_1(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), jr_strOf(AuthenticationTag__u_validRole_0(this)));
+            jm_print_1__hO(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), AuthenticationTag__u_validRole_0(this));
             if (jexc <> 0) then
             begin
               Break;
             end;
             if (jm_compareTo_1__hS(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) = 0) then
             begin
-              Result := AuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
+              jreturn_N81449 := AuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N81449;
               Exit;
             end
             else
             begin
-              Result := AuthenticationTag__uget_SKIP_BODY(this);
+              jreturn_N81430 := AuthenticationTag__uget_SKIP_BODY(this);
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N81430;
               Exit;
             end;
           end
@@ -1083,19 +1226,29 @@ begin
                 Break;
               end;
             end;
-            jm_print_1(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), jr_strOf(AuthenticationTag__u_invalidRole_0(this)));
+            jm_print_1__hO(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), AuthenticationTag__u_invalidRole_0(this));
             if (jexc <> 0) then
             begin
               Break;
             end;
             if (jm_compareTo_1__hS(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) = 0) then
             begin
-              Result := AuthenticationTag__uget_SKIP_BODY(this);
+              jreturn_N81203 := AuthenticationTag__uget_SKIP_BODY(this);
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N81203;
               Exit;
             end
             else
             begin
-              Result := AuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
+              jreturn_N81184 := AuthenticationTag__uget_EVAL_BODY_INCLUDE(this);
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N81184;
               Exit;
             end;
           end;
@@ -1129,17 +1282,32 @@ begin
         end;
         if (jm_compareTo_1__hS(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) = 0) then
         begin
-          Result := TagSupport__sget_SKIP_BODY();
+          jreturn_N81790 := TagSupport__sget_SKIP_BODY();
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N81790;
           Exit;
         end
         else
         begin
-          Result := TagSupport__sget_EVAL_BODY_INCLUDE();
+          jreturn_N81763 := TagSupport__sget_EVAL_BODY_INCLUDE();
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N81763;
           Exit;
         end;
       end;
     end;
-    Result := AuthenticationTag__uget_SKIP_BODY(this);
+    jreturn_N82450 := AuthenticationTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N82450;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

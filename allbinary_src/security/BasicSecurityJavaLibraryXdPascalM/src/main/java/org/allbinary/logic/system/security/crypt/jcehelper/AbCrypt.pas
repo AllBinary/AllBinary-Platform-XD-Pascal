@@ -159,13 +159,19 @@ end;
 function AbCrypt__m_encrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
+  jreturn_N69921: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_array := p_array;
   while True do
   begin
-    Result := jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array);
+    jreturn_N69921 := jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69921;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -191,13 +197,19 @@ end;
 function AbCrypt__m_decrypt_1__pA__xbyteA(this: Integer; p_array: Integer): Integer;
 var
   l_array: Integer;
+  jreturn_N70145: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_array := p_array;
   while True do
   begin
-    Result := jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array);
+    jreturn_N70145 := jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70145;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

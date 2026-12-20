@@ -74,13 +74,14 @@ begin
   end;
   Result := this;
 end;
-function PaymentProcessorInterfaceFactory__m_getInstance_1__pO(this: Integer; p_transformInfoInterface: Integer): Integer;
+function PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface(this: Integer; p_transformInfoInterface: Integer): Integer;
 var
   l_transformInfoInterface: Integer;
   l_paymentTransactionInterface: Integer;
   l_gatewayName: Integer;
   l_paymentType: Integer;
   l_paymentProcessorInterfaceFactoryInterface: Integer;
+  jreturn_N71060: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -88,7 +89,7 @@ begin
   l_transformInfoInterface := p_transformInfoInterface;
   while True do
   begin
-    l_paymentTransactionInterface := jm_getInstance_1__hO(PaymentTransactionInterfaceRequestFactory__s_getInstance_0(), l_transformInfoInterface);
+    l_paymentTransactionInterface := jm_getInstance_1__hO__xTransformInfoInterface(PaymentTransactionInterfaceRequestFactory__s_getInstance_0(), l_transformInfoInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -110,7 +111,12 @@ begin
       begin
         Break;
       end;
-      Result := jm_getInstance_2__hOO(l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface);
+      jreturn_N71060 := jm_getInstance_2__hOO__xTransformInfoInterface_PaymentTransactionInterface(l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71060;
       Exit;
     end;
     jthrow(Exception__new_1(jr_str(jls_8b204309396ea536)));

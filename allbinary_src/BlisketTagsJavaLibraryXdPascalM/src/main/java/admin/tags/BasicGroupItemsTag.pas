@@ -29,13 +29,13 @@ begin
     Exit;
   end;
   BasicGroupItemsTag__initFields(this);
-  jm_setTagHelperFactory_1__hO(this, BasicGroupItemsHelperFactory__new_0());
+  jm_setTagHelperFactory_1__hO__xBasicGroupItemsHelperFactory(this, BasicGroupItemsHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTagRequestHelperFactory_1__hO(this, BasicGroupItemsRequestHelperFactory__new_0());
+  jm_setTagRequestHelperFactory_1__hO__xBasicGroupItemsRequestHelperFactory(this, BasicGroupItemsRequestHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;

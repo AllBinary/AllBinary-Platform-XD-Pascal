@@ -80,7 +80,7 @@ var
   l_gameKeyArray: Integer;
   l_inputFactory: Integer;
   l_index: Integer;
-  jfirst_N67042: Boolean;
+  jfirst_N67387: Boolean;
 begin
   Result := 0;
   jt_0 := jr_newArray(24);
@@ -116,10 +116,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(l_gameKeyArray);
-  jfirst_N67042 := True;
+  jfirst_N67387 := True;
   while True do
   begin
-    jfirst_N67042 := False;
+    jfirst_N67387 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

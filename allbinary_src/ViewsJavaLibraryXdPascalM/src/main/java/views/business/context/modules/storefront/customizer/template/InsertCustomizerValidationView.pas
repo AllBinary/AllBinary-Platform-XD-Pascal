@@ -85,7 +85,7 @@ var
   l_size: Integer;
   l_stringBuffer: Integer;
   l_index: Integer;
-  jfirst_N73667: Boolean;
+  jfirst_N75442: Boolean;
   l_transformInfo: Integer;
   l_transformInfoName: Integer;
   l_componentInterface: Integer;
@@ -99,6 +99,7 @@ var
   l_transformInfosData: Integer;
   l_newViewName: Integer;
   l_updatedTransformInfoHashMap: Integer;
+  jreturn_N77635: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -163,14 +164,14 @@ begin
         end;
       end;
       l_index := 0;
-      jfirst_N73667 := True;
+      jfirst_N75442 := True;
       while True do
       begin
-        if (not jfirst_N73667) then
+        if (not jfirst_N75442) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N73667 := False;
+        jfirst_N75442 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
@@ -368,7 +369,7 @@ begin
             Break;
           end;
         end;
-        jm_setObjectConfigInterface_1__hO(jm_getTransformInfoInterface_0(l_componentInterface), l_templateViewObjectConfig);
+        jm_setObjectConfigInterface_1__hO__xInsertTemplateCustomizerTransformInfoObjectConfig(jm_getTransformInfoInterface_0(l_componentInterface), l_templateViewObjectConfig);
         if (jexc <> 0) then
         begin
           Break;
@@ -378,7 +379,7 @@ begin
         begin
           Break;
         end;
-        jm_update_1__hO(TransformInfoEntityBuilder__s_getInstance_0(), l_updatedTransformInfoHashMap);
+        jm_update_1__hO__xHashMap(TransformInfoEntityBuilder__s_getInstance_0(), l_updatedTransformInfoHashMap);
         if (jexc <> 0) then
         begin
           Break;
@@ -389,7 +390,12 @@ begin
         Break;
       end;
     end;
-    Result := l_isValid;
+    jreturn_N77635 := l_isValid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77635;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -418,6 +424,7 @@ end;
 function InsertCustomizerValidationView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N77927: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -433,7 +440,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N77927 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77927;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -465,7 +477,7 @@ begin
   Result := 0;
   Exit;
 end;
-function InsertCustomizerValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function InsertCustomizerValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

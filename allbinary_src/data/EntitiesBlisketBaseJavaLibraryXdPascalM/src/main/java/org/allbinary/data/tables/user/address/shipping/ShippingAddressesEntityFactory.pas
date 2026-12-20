@@ -77,6 +77,7 @@ end;
 function ShippingAddressesEntityFactory__m_getInstance_1__pS(this: Integer; p_userName: Integer): Integer;
 var
   l_userName: Integer;
+  jreturn_N71494: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -84,7 +85,12 @@ begin
   l_userName := p_userName;
   while True do
   begin
-    Result := ShippingAddressesEntity__new_1(l_userName);
+    jreturn_N71494 := ShippingAddressesEntity__new_1(l_userName);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71494;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

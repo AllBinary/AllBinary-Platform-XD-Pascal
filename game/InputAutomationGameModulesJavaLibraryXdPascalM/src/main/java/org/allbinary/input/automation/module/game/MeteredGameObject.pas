@@ -56,7 +56,7 @@ var
   l_maxX: Integer;
   l_y: Integer;
   l_index: Integer;
-  jfirst_N67251: Boolean;
+  jfirst_N68025: Boolean;
   l_nominator: Integer;
 begin
   Result := 0;
@@ -71,25 +71,25 @@ begin
     Exit;
   end;
   MeteredGameObject__initFields(this);
-  jm_setRatios_1__hA(this, jr_newArray(jr_alen(l_bufferedImage)));
+  jm_setRatios_1__hA__xDoubleA(this, jr_newArray(jr_alen(l_bufferedImage)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setMinX_1__hO(this, l_minX);
+  jm_setMinX_1__hO__xInteger(this, l_minX);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setMaxX_1__hO(this, l_maxX);
+  jm_setMaxX_1__hO__xInteger(this, l_maxX);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setY_1__hO(this, l_y);
+  jm_setY_1__hO__xInteger(this, l_y);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -102,14 +102,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67251 := True;
+  jfirst_N68025 := True;
   while True do
   begin
-    if (not jfirst_N67251) then
+    if (not jfirst_N68025) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67251 := False;
+    jfirst_N68025 := False;
     if (not (l_index < jr_alen(l_bufferedImage))) then
     begin
       Break;
@@ -224,7 +224,7 @@ var
   l_stringBuffer: Integer;
   l_commonSeps: Integer;
   l_index: Integer;
-  jfirst_N68308: Boolean;
+  jfirst_N69082: Boolean;
 begin
   Result := 0;
   l_stringBuffer := StringMaker__new_0();
@@ -252,14 +252,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68308 := True;
+  jfirst_N69082 := True;
   while True do
   begin
-    if (not jfirst_N68308) then
+    if (not jfirst_N69082) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68308 := False;
+    jfirst_N69082 := False;
     if (not (l_index < jr_alen(jm_getRatios_0(this)))) then
     begin
       Break;
@@ -322,7 +322,7 @@ begin
   Result := jm_toString_0(l_stringBuffer);
   Exit;
 end;
-function MeteredGameObject__m_setRatios_1__pA(this: Integer; p_ratios: Integer): Integer;
+function MeteredGameObject__m_setRatios_1__pA__xDoubleA(this: Integer; p_ratios: Integer): Integer;
 var
   l_ratios: Integer;
 begin
@@ -337,7 +337,7 @@ begin
   Result := MeteredGameObject__uget_minX(this);
   Exit;
 end;
-function MeteredGameObject__m_setMinX_1__pO(this: Integer; p_minX: Integer): Integer;
+function MeteredGameObject__m_setMinX_1__pO__xInteger(this: Integer; p_minX: Integer): Integer;
 var
   l_minX: Integer;
 begin
@@ -352,7 +352,7 @@ begin
   Result := MeteredGameObject__uget_maxX(this);
   Exit;
 end;
-function MeteredGameObject__m_setMaxX_1__pO(this: Integer; p_maxX: Integer): Integer;
+function MeteredGameObject__m_setMaxX_1__pO__xInteger(this: Integer; p_maxX: Integer): Integer;
 var
   l_maxX: Integer;
 begin
@@ -367,7 +367,7 @@ begin
   Result := MeteredGameObject__uget_y(this);
   Exit;
 end;
-function MeteredGameObject__m_setY_1__pO(this: Integer; p_y: Integer): Integer;
+function MeteredGameObject__m_setY_1__pO__xInteger(this: Integer; p_y: Integer): Integer;
 var
   l_y: Integer;
 begin
@@ -382,7 +382,7 @@ begin
   Result := MeteredGameObject__uget_size(this);
   Exit;
 end;
-function MeteredGameObject__m_setSize_1__pO(this: Integer; p_size: Integer): Integer;
+function MeteredGameObject__m_setSize_1__pO__xInteger(this: Integer; p_size: Integer): Integer;
 var
   l_size: Integer;
 begin

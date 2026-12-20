@@ -92,7 +92,7 @@ var
   l_GET_CHOICE_GROUP: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N82693: Boolean;
+  jfirst_N81258: Boolean;
   l_gameFeature: Integer;
 begin
   Result := 0;
@@ -132,14 +132,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N82693 := True;
+  jfirst_N81258 := True;
   while True do
   begin
-    if (not jfirst_N82693) then
+    if (not jfirst_N81258) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N82693 := False;
+    jfirst_N81258 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -193,7 +193,7 @@ var
   l_objectArray: Integer;
   l_name: Integer;
   l_index: Integer;
-  jfirst_N83510: Boolean;
+  jfirst_N82075: Boolean;
 begin
   Result := 0;
   l_form := p_form;
@@ -221,14 +221,14 @@ begin
   end;
   l_name := 0;
   l_index := 0;
-  jfirst_N83510 := True;
+  jfirst_N82075 := True;
   while True do
   begin
-    if (not jfirst_N83510) then
+    if (not jfirst_N82075) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83510 := False;
+    jfirst_N82075 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -266,7 +266,7 @@ var
   l_form: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N84000: Boolean;
+  jfirst_N82565: Boolean;
   l_item: Integer;
 begin
   Result := 0;
@@ -278,14 +278,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N84000 := True;
+  jfirst_N82565 := True;
   while True do
   begin
-    if (not jfirst_N84000) then
+    if (not jfirst_N82565) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N84000 := False;
+    jfirst_N82565 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -96,7 +96,7 @@ begin
   Result := MediaData__uget_extension(this);
   Exit;
 end;
-function MediaData__m_isConvertableTo_1__pO(this: Integer; p_mediaData: Integer): Integer;
+function MediaData__m_isConvertableTo_1__pO__xMediaData(this: Integer; p_mediaData: Integer): Integer;
 var
   l_mediaData: Integer;
 begin

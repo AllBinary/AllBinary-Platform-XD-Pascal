@@ -58,17 +58,18 @@ begin
   end;
   Result := this;
 end;
-function PaymentGatewaysView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function PaymentGatewaysView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_storeName: Integer;
   l_paymentGatewaysNode: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71319: Boolean;
+  jfirst_N73094: Boolean;
   l_paymentType: Integer;
   l_hashMap: Integer;
   l_paymentGatewayNode: Integer;
+  jreturn_N73499: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -91,14 +92,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N71319 := True;
+    jfirst_N73094 := True;
     while True do
     begin
-      if (not jfirst_N71319) then
+      if (not jfirst_N73094) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71319 := False;
+      jfirst_N73094 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -118,12 +119,12 @@ begin
       begin
         Break;
       end;
-      l_paymentGatewayNode := ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap);
+      l_paymentGatewayNode := ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_appendChild_1__hO(l_paymentGatewaysNode, l_paymentGatewayNode);
+      jm_appendChild_1__hO__xNode(l_paymentGatewaysNode, l_paymentGatewayNode);
       if (jexc <> 0) then
       begin
         Break;
@@ -133,7 +134,12 @@ begin
     begin
       Break;
     end;
-    Result := l_paymentGatewaysNode;
+    jreturn_N73499 := l_paymentGatewaysNode;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73499;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -166,7 +172,7 @@ end;
 function PaymentGatewaysView__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, this);
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -176,6 +182,7 @@ begin
 end;
 function PaymentGatewaysView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N73821: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -187,7 +194,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N73821 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73821;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

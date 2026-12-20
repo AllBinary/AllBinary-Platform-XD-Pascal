@@ -73,7 +73,7 @@ begin
   Result := NotificationUtil__sget_SINGLETON();
   Exit;
 end;
-function NotificationUtil__m_notify_3__pOSS(this: Integer; p_command: Integer; p_resource: Integer; p_message: Integer): Integer;
+function NotificationUtil__m_notify_3__pOSS__xCommand_String_String(this: Integer; p_command: Integer; p_resource: Integer; p_message: Integer): Integer;
 var
   l_command: Integer;
   l_resource: Integer;
@@ -94,7 +94,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_intent := jm_getIntent_1__hO(CommandUriAction__s_getInstance_0(), l_command);
+  l_intent := jm_getIntent_1__hO__xCommand(CommandUriAction__s_getInstance_0(), l_command);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -112,19 +112,19 @@ begin
     Result := 0;
     Exit;
   end;
-  l_pendingIntent := PendingIntent__s_getActivity_4__hOIOI(l_context, 0, l_intent, 0);
+  l_pendingIntent := PendingIntent__s_getActivity_4__hOIOI__xContext_int_Intent_int(l_context, 0, l_intent, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setLatestEventInfo_4__hOSSO(l_notification, l_context, jm_getLabel_0(l_command), l_message, l_pendingIntent);
+  jm_setLatestEventInfo_4__hOSSO__xContext_String_String_PendingIntent(l_notification, l_context, jm_getLabel_0(l_command), l_message, l_pendingIntent);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_notify_2__hIO(NotificationUtil__uget_notificationManager(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_command), l_notification);
+  jm_notify_2__hIO__xint_Notification(NotificationUtil__uget_notificationManager(this), jm_hashCode_1__hO__xCommand(TsUtil__s_getInstance_0(), l_command), l_notification);
   if (jexc <> 0) then
   begin
     Result := 0;

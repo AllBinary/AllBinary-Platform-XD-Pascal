@@ -45,16 +45,16 @@ begin
   end;
   Result := this;
 end;
-function DirectoryFileVisitor__m_accept_1__pO(this: Integer; p_arg0: Integer): Integer;
+function DirectoryFileVisitor__m_accept_1__pO__xFile(this: Integer; p_arg0: Integer): Integer;
 var
   l_arg0: Integer;
 begin
   Result := 0;
   l_arg0 := p_arg0;
-  Result := jm_booleanValue_0((jm_visit_1__hO(this, l_arg0)));
+  Result := jm_booleanValue_0((jm_visit_1__hO__xAny(this, l_arg0)));
   Exit;
 end;
-function DirectoryFileVisitor__m_visit_1__pO(this: Integer; p_anyType: Integer): Integer;
+function DirectoryFileVisitor__m_visit_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
   l_file: Integer;

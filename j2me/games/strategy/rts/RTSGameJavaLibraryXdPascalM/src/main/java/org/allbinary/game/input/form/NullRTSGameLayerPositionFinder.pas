@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
   l_layerInterface: Integer;

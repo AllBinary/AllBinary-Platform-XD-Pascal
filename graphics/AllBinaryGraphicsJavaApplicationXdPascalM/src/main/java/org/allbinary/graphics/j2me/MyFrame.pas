@@ -166,19 +166,19 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setSize_1__hO(this, Dimension__new_2(550, 400));
+  jm_setSize_1__hO__xDimension(this, Dimension__new_2(550, 400));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setSize_1__hO(MyFrame__uget_mainJPanel(this), Dimension__new_2(550, 400));
+  jm_setSize_1__hO__xDimension(MyFrame__uget_mainJPanel(this), Dimension__new_2(550, 400));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setSize_1__hO(MyFrame__uget_jTabbedPane(this), Dimension__new_2(550, 400));
+  jm_setSize_1__hO__xDimension(MyFrame__uget_jTabbedPane(this), Dimension__new_2(550, 400));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -409,7 +409,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    MyFrame__u_addWindowListener_1__hO(this, MyFrame_1__new_1(this));
+    MyFrame__u_addWindowListener_1__hO__xWindowAdapter(this, MyFrame_1__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -417,7 +417,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addActionListener_1__hO(MyFrame__uget_jButton2(this), MyFrame_2__new_1(this));
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_jButton2(this), MyFrame_2__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -429,7 +429,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addActionListener_1__hO(MyFrame__uget_saveJButton(this), MyFrame_3__new_1(this));
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_saveJButton(this), MyFrame_3__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -441,7 +441,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addActionListener_1__hO(MyFrame__uget_jButton1(this), MyFrame_4__new_1(this));
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_jButton1(this), MyFrame_4__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -453,7 +453,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addActionListener_1__hO(MyFrame__uget_openJButton(this), MyFrame_5__new_1(this));
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_openJButton(this), MyFrame_5__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -505,7 +505,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addMouseListener_1__hO(MyFrame__uget_playJButton(this), MyFrame_6__new_1(this));
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_playJButton(this), MyFrame_6__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -517,7 +517,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addMouseListener_1__hO(MyFrame__uget_stopJjButton(this), MyFrame_7__new_1(this));
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_stopJjButton(this), MyFrame_7__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -529,19 +529,19 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_setLayout_1__hO(MyFrame__uget_jPanel1(this), GridLayout__new_2(1, 0));
+    jm_setLayout_1__hO__xGridLayout(MyFrame__uget_jPanel1(this), GridLayout__new_2(1, 0));
   end;
   if jexc = 0 then
   begin
-    jm_setLayout_1__hO(MyFrame__uget_mainJPanel(this), GridLayout__new_2(1, 0));
+    jm_setLayout_1__hO__xGridLayout(MyFrame__uget_mainJPanel(this), GridLayout__new_2(1, 0));
   end;
   if jexc = 0 then
   begin
-    jm_setMinimumSize_1__hO(MyFrame__uget_jTabbedPane(this), Dimension__new_2(550, 400));
+    jm_setMinimumSize_1__hO__xDimension(MyFrame__uget_jTabbedPane(this), Dimension__new_2(550, 400));
   end;
   if jexc = 0 then
   begin
-    jm_addChangeListener_1__hO(MyFrame__uget_jTabbedPane(this), MyFrame_8__new_1(this));
+    jm_addChangeListener_1__hO__xChangeListener(MyFrame__uget_jTabbedPane(this), MyFrame_8__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -557,7 +557,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_setLayout_1__hO(MyFrame__uget_statusJPanel(this), GridLayout__new_2(1, 0));
+    jm_setLayout_1__hO__xGridLayout(MyFrame__uget_statusJPanel(this), GridLayout__new_2(1, 0));
   end;
   if jexc = 0 then
   begin
@@ -577,7 +577,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addActionListener_1__hO(MyFrame__uget_fileJMenu(this), MyFrame_9__new_1(this));
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_fileJMenu(this), MyFrame_9__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -585,7 +585,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addActionListener_1__hO(MyFrame__uget_newJMenuItem(this), MyFrame_10__new_1(this));
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_newJMenuItem(this), MyFrame_10__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -597,7 +597,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addActionListener_1__hO(MyFrame__uget_openJMenuItem(this), MyFrame_11__new_1(this));
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_openJMenuItem(this), MyFrame_11__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -609,7 +609,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addMouseListener_1__hO(MyFrame__uget_saveJMenuItem(this), MyFrame_12__new_1(this));
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_saveJMenuItem(this), MyFrame_12__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -629,7 +629,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addActionListener_1__hO(MyFrame__uget_exportJMenuItem1(this), MyFrame_13__new_1(this));
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_exportJMenuItem1(this), MyFrame_13__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -641,7 +641,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addActionListener_1__hO(MyFrame__uget_exitJMenuItem(this), MyFrame_14__new_1(this));
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_exitJMenuItem(this), MyFrame_14__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -661,7 +661,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addMouseListener_1__hO(MyFrame__uget_zoomInJMenuItem(this), MyFrame_15__new_1(this));
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_zoomInJMenuItem(this), MyFrame_15__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -673,7 +673,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addMouseListener_1__hO(MyFrame__uget_zoomOutJMenuItem(this), MyFrame_16__new_1(this));
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_zoomOutJMenuItem(this), MyFrame_16__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -693,7 +693,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addMouseListener_1__hO(MyFrame__uget_explodeAllJMenuItem(this), MyFrame_17__new_1(this));
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_explodeAllJMenuItem(this), MyFrame_17__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -709,7 +709,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addActionListener_1__hO(MyFrame__uget_frameJMenu(this), MyFrame_18__new_1(this));
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_frameJMenu(this), MyFrame_18__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -773,7 +773,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addActionListener_1__hO(MyFrame__uget_centerJMenuItem(this), MyFrame_19__new_1(this));
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_centerJMenuItem(this), MyFrame_19__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -793,7 +793,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addMouseListener_1__hO(MyFrame__uget_autoExplodeJMenuItem(this), MyFrame_20__new_1(this));
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_autoExplodeJMenuItem(this), MyFrame_20__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -813,7 +813,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addActionListener_1__hO(MyFrame__uget_jMenuItem1(this), MyFrame_21__new_1(this));
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_jMenuItem1(this), MyFrame_21__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -825,7 +825,7 @@ begin
   end;
   if jexc = 0 then
   begin
-    jm_addMouseListener_1__hO(MyFrame__uget_autoRotateGenerationJMenuItem(this), MyFrame_22__new_1(this));
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_autoRotateGenerationJMenuItem(this), MyFrame_22__new_1(this));
   end;
   if jexc = 0 then
   begin
@@ -872,7 +872,7 @@ begin
     Result := 0;
   end;
 end;
-function MyFrame__m_explodeAllJMenuItemMousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_explodeAllJMenuItemMousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_e: Integer;
@@ -881,7 +881,7 @@ begin
   l_evt := p_evt;
   while True do
   begin
-    MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_EXPLODE(), 0)));
+    MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_EXPLODE(), 0)));
     if (jexc <> 0) then
     begin
       Break;
@@ -906,7 +906,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_e: Integer;
@@ -915,7 +915,7 @@ begin
   l_evt := p_evt;
   while True do
   begin
-    MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_AUTOEXPLODE(), 0)));
+    MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_AUTOEXPLODE(), 0)));
     if (jexc <> 0) then
     begin
       Break;
@@ -940,7 +940,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_stopJjButtonMousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_stopJjButtonMousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -954,7 +954,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_playJButtonMousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_playJButtonMousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -968,7 +968,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -982,7 +982,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_zoomOutJMenuItemMousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_zoomOutJMenuItemMousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -996,7 +996,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_zoomInJMenuItemMousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_zoomInJMenuItemMousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1010,7 +1010,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_openJMenuItemActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_openJMenuItemActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1024,7 +1024,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_exportJMenuItem1ActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_exportJMenuItem1ActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1038,7 +1038,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_saveJMenuItemMousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_saveJMenuItemMousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1052,7 +1052,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_jTabbedPaneStateChanged_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_jTabbedPaneStateChanged_1__pO__xChangeEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1066,7 +1066,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_frameJMenuActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_frameJMenuActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1074,7 +1074,7 @@ begin
   l_evt := p_evt;
   Result := 0;
 end;
-function MyFrame__m_exitJMenuItemActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_exitJMenuItemActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1088,7 +1088,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_newJMenuItemActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_newJMenuItemActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1102,7 +1102,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_fileJMenuActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1110,7 +1110,7 @@ begin
   l_evt := p_evt;
   Result := 0;
 end;
-function MyFrame__m_exitForm_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_exitForm_1__pO__xAwtWindowEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1124,7 +1124,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_openJButtonActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_openJButtonActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1138,7 +1138,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_jButton2ActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_jButton2ActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1152,7 +1152,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_centerJMenuItemActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_centerJMenuItemActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_e: Integer;
@@ -1161,7 +1161,7 @@ begin
   l_evt := p_evt;
   while True do
   begin
-    MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_CENTER(), 0)));
+    MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_CENTER(), 0)));
     if (jexc <> 0) then
     begin
       Break;
@@ -1186,7 +1186,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_saveJButtonActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_saveJButtonActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1200,7 +1200,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_jButton1ActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_jButton1ActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -1214,7 +1214,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_jMenuItem1ActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame__m_jMenuItem1ActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_e: Integer;
@@ -1248,11 +1248,11 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_onFiles_1__pA(this: Integer; p_files: Integer): Integer;
+function MyFrame__m_onFiles_1__pA__xFileA(this: Integer; p_files: Integer): Integer;
 var
   l_files: Integer;
   l_index: Integer;
-  jfirst_N92153: Boolean;
+  jfirst_N99212: Boolean;
   l_document: Integer;
   l_workAreaJPanel: Integer;
   l_e: Integer;
@@ -1267,14 +1267,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N92153 := True;
+    jfirst_N99212 := True;
     while True do
     begin
-      if (not jfirst_N92153) then
+      if (not jfirst_N99212) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N92153 := False;
+      jfirst_N99212 := False;
       if (not (l_index < jr_alen(l_files))) then
       begin
         Break;
@@ -1289,12 +1289,12 @@ begin
       begin
         Break;
       end;
-      jm_setLayout_1__hO(l_workAreaJPanel, GridLayout__new_2(1, 1));
+      jm_setLayout_1__hO__xGridLayout(l_workAreaJPanel, GridLayout__new_2(1, 1));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_add_1__hO(this, l_workAreaJPanel);
+      jm_add_1__hO__xWorkAreaJPanelInterface(this, l_workAreaJPanel);
       if (jexc <> 0) then
       begin
         Break;
@@ -1438,12 +1438,12 @@ begin
     begin
       Break;
     end;
-    jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_concat(jr_str(jls_74ffc44884f730ed), jm_toString_1__hO(DomHelper__s_getInstance_0(), l_document)), this, jr_str(jls_fb9c63055a0a395d));
+    jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_concat(jr_str(jls_74ffc44884f730ed), jm_toString_1__hO__xDocument(DomHelper__s_getInstance_0(), l_document)), this, jr_str(jls_fb9c63055a0a395d));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_export_3__hOSO(MyFrame__uget_xslHelper(this), l_file, jr_concat(jr_concat(MyFrame__sget_TEMPLATE_EXPORT_PATH(), jr_str(jls_6666cd76f9695646)), MyFrame__uget_JAVA_TEMPLATE(this)), l_document);
+    jm_export_3__hOSO__xFile_String_Document(MyFrame__uget_xslHelper(this), l_file, jr_concat(jr_concat(MyFrame__sget_TEMPLATE_EXPORT_PATH(), jr_str(jls_6666cd76f9695646)), MyFrame__uget_JAVA_TEMPLATE(this)), l_document);
     if (jexc <> 0) then
     begin
       Break;
@@ -1484,7 +1484,7 @@ begin
     begin
       Break;
     end;
-    jm_save_2__hOU(DomHelper__s_getInstance_0(), File__new_1(jr_concat(jr_concat(jr_concat(MyFrame__uget_SAVE_PATH(this), jr_str(jls_6666cd76f9695646)), jm_getName_0(l_workAreaJPanel)), MyFrame__uget_SAVEEXTENSION(this))), jm_toDocument_0(l_workAreaJPanel));
+    jm_save_2__hOU__xFile_Document(DomHelper__s_getInstance_0(), File__new_1(jr_concat(jr_concat(jr_concat(MyFrame__uget_SAVE_PATH(this), jr_str(jls_6666cd76f9695646)), jm_getName_0(l_workAreaJPanel)), MyFrame__uget_SAVEEXTENSION(this))), jm_toDocument_0(l_workAreaJPanel));
     if (jexc <> 0) then
     begin
       Break;
@@ -1512,7 +1512,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_onHashMap_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function MyFrame__m_onHashMap_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
   l_angleIncrementInteger: Integer;
@@ -1520,13 +1520,13 @@ var
 begin
   Result := 0;
   l_hashMap := p_hashMap;
-  l_angleIncrementInteger := jm_get_1__hU(l_hashMap, Integer__s_valueOf_1__hI(0));
+  l_angleIncrementInteger := jm_get_1__hU__xInteger(l_hashMap, Integer__s_valueOf_1__hI(0));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_totalRotationInteger := jm_get_1__hU(l_hashMap, Integer__s_valueOf_1__hI(1));
+  l_totalRotationInteger := jm_get_1__hU__xInteger(l_hashMap, Integer__s_valueOf_1__hI(1));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1550,7 +1550,7 @@ function MyFrame__m_updateSelectedWorkArea_0(this: Integer): Integer;
 var
   l_numberOfTabs: Integer;
   l_index: Integer;
-  jfirst_N94496: Boolean;
+  jfirst_N101555: Boolean;
   l_workAreaJPanel: Integer;
 begin
   Result := 0;
@@ -1561,14 +1561,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N94496 := True;
+  jfirst_N101555 := True;
   while True do
   begin
-    if (not jfirst_N94496) then
+    if (not jfirst_N101555) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N94496 := False;
+    jfirst_N101555 := False;
     if (not (l_index < l_numberOfTabs)) then
     begin
       Break;
@@ -1606,7 +1606,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_add_1__pO(this: Integer; p_newCanvasInterface: Integer): Integer;
+function MyFrame__m_add_1__pO__xWorkAreaJPanelInterface(this: Integer; p_newCanvasInterface: Integer): Integer;
 var
   l_newCanvasInterface: Integer;
   l_animationThread: Integer;
@@ -1625,12 +1625,12 @@ begin
         Break;
       end;
     end;
-    jm_addTab_2__hSO(MyFrame__uget_jTabbedPane(this), jm_getName_0(l_newCanvasInterface), l_newCanvasInterface);
+    jm_addTab_2__hSO__xString_JPanel(MyFrame__uget_jTabbedPane(this), jm_getName_0(l_newCanvasInterface), l_newCanvasInterface);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_setSelectedComponent_1__hO(MyFrame__uget_jTabbedPane(this), l_newCanvasInterface);
+    jm_setSelectedComponent_1__hO__xJPanel(MyFrame__uget_jTabbedPane(this), l_newCanvasInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -1673,13 +1673,13 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_keyPressed_1__pO(this: Integer; p_keyEvent: Integer): Integer;
+function MyFrame__m_keyPressed_1__pO__xAwtKeyEvent(this: Integer; p_keyEvent: Integer): Integer;
 var
   l_keyEvent: Integer;
 begin
   Result := 0;
   l_keyEvent := p_keyEvent;
-  jm_keyPressed_1__hO(jm_getSelectedWorkArea_0(this), l_keyEvent);
+  jm_keyPressed_1__hO__xAwtKeyEvent(jm_getSelectedWorkArea_0(this), l_keyEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1687,7 +1687,7 @@ begin
   end;
   Result := 0;
 end;
-function MyFrame__m_keyReleased_1__pO(this: Integer; p_keyEvent: Integer): Integer;
+function MyFrame__m_keyReleased_1__pO__xAwtKeyEvent(this: Integer; p_keyEvent: Integer): Integer;
 var
   l_keyEvent: Integer;
 begin
@@ -1695,7 +1695,7 @@ begin
   l_keyEvent := p_keyEvent;
   Result := 0;
 end;
-function MyFrame__m_keyTyped_1__pO(this: Integer; p_keyEvent: Integer): Integer;
+function MyFrame__m_keyTyped_1__pO__xAwtKeyEvent(this: Integer; p_keyEvent: Integer): Integer;
 var
   l_keyEvent: Integer;
 begin
@@ -1789,13 +1789,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_1__m_windowClosing_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_1__m_windowClosing_1__pO__xAwtWindowEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_1__u_exitForm_1__hU(this, l_evt);
+  MyFrame_1__u_exitForm_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1837,13 +1837,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_2__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_2__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_2__u_jButton2ActionPerformed_1__hU(this, l_evt);
+  MyFrame_2__u_jButton2ActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1885,13 +1885,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_3__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_3__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_3__u_saveJButtonActionPerformed_1__hU(this, l_evt);
+  MyFrame_3__u_saveJButtonActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1933,13 +1933,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_4__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_4__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_4__u_jButton1ActionPerformed_1__hU(this, l_evt);
+  MyFrame_4__u_jButton1ActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -1981,13 +1981,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_5__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_5__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_5__u_openJButtonActionPerformed_1__hU(this, l_evt);
+  MyFrame_5__u_openJButtonActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2029,13 +2029,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_6__m_mousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_6__m_mousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_6__u_playJButtonMousePressed_1__hU(this, l_evt);
+  MyFrame_6__u_playJButtonMousePressed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2077,13 +2077,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_7__m_mousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_7__m_mousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_7__u_stopJjButtonMousePressed_1__hU(this, l_evt);
+  MyFrame_7__u_stopJjButtonMousePressed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2125,13 +2125,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_8__m_stateChanged_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_8__m_stateChanged_1__pO__xChangeEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_8__u_jTabbedPaneStateChanged_1__hU(this, l_evt);
+  MyFrame_8__u_jTabbedPaneStateChanged_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2173,13 +2173,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_9__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_9__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_9__u_fileJMenuActionPerformed_1__hU(this, l_evt);
+  MyFrame_9__u_fileJMenuActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2221,13 +2221,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_10__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_10__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_10__u_newJMenuItemActionPerformed_1__hU(this, l_evt);
+  MyFrame_10__u_newJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2269,13 +2269,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_11__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_11__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_11__u_openJMenuItemActionPerformed_1__hU(this, l_evt);
+  MyFrame_11__u_openJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2317,13 +2317,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_12__m_mousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_12__m_mousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_12__u_saveJMenuItemMousePressed_1__hU(this, l_evt);
+  MyFrame_12__u_saveJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2365,13 +2365,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_13__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_13__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU(this, l_evt);
+  MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2413,13 +2413,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_14__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_14__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_14__u_exitJMenuItemActionPerformed_1__hU(this, l_evt);
+  MyFrame_14__u_exitJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2461,13 +2461,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_15__m_mousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_15__m_mousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU(this, l_evt);
+  MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2509,13 +2509,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_16__m_mousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_16__m_mousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU(this, l_evt);
+  MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2557,13 +2557,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_17__m_mousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_17__m_mousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU(this, l_evt);
+  MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2605,13 +2605,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_18__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_18__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_18__u_frameJMenuActionPerformed_1__hU(this, l_evt);
+  MyFrame_18__u_frameJMenuActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2653,13 +2653,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_19__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_19__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_19__u_centerJMenuItemActionPerformed_1__hU(this, l_evt);
+  MyFrame_19__u_centerJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2701,13 +2701,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_20__m_mousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_20__m_mousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU(this, l_evt);
+  MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2749,13 +2749,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_21__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_21__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_21__u_jMenuItem1ActionPerformed_1__hU(this, l_evt);
+  MyFrame_21__u_jMenuItem1ActionPerformed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -2797,13 +2797,13 @@ begin
   end;
   Result := this;
 end;
-function MyFrame_22__m_mousePressed_1__pO(this: Integer; p_evt: Integer): Integer;
+function MyFrame_22__m_mousePressed_1__pO__xMouseEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU(this, l_evt);
+  MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;

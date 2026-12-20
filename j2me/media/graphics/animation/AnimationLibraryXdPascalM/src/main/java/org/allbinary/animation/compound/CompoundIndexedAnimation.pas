@@ -291,15 +291,15 @@ function CompoundIndexedAnimation__m_set_1__pO__xGL(this: Integer; p_gl: Integer
 var
   l_gl: Integer;
   l_index: Integer;
-  jfirst_N69738: Boolean;
+  jfirst_N70214: Boolean;
 begin
   Result := 0;
   l_gl := p_gl;
   l_index := jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this));
-  jfirst_N69738 := True;
+  jfirst_N70214 := True;
   while True do
   begin
-    jfirst_N69738 := False;
+    jfirst_N70214 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

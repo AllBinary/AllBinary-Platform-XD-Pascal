@@ -52,7 +52,7 @@ var
   l_stringBuffer: Integer;
   l_constructor: Integer;
   l_index: Integer;
-  jfirst_N66843: Boolean;
+  jfirst_N67384: Boolean;
 begin
   Result := 0;
   ConstructorUtil__clinit();
@@ -83,19 +83,19 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N66843 := True;
+  jfirst_N67384 := True;
   while True do
   begin
-    if (not jfirst_N66843) then
+    if (not jfirst_N67384) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66843 := False;
+    jfirst_N67384 := False;
     if (not (l_index < jr_alen(l_constructor))) then
     begin
       Break;
     end;
-    jm_append_1__hU(l_stringBuffer, ConstructorUtil__s_view_2__hOS(jr_aget(l_constructor, l_index), l_lineBreak));
+    jm_append_1__hU__xString(l_stringBuffer, ConstructorUtil__s_view_2__hOS(jr_aget(l_constructor, l_index), l_lineBreak));
     if (jexc <> 0) then
     begin
       Break;
@@ -117,7 +117,7 @@ var
   l_stringBuffer: Integer;
   l_classes: Integer;
   l_index: Integer;
-  jfirst_N67322: Boolean;
+  jfirst_N67863: Boolean;
 begin
   Result := 0;
   ConstructorUtil__clinit();
@@ -150,14 +150,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N67322 := True;
+    jfirst_N67863 := True;
     while True do
     begin
-      if (not jfirst_N67322) then
+      if (not jfirst_N67863) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N67322 := False;
+      jfirst_N67863 := False;
       if (not (l_index < jr_alen(l_classes))) then
       begin
         Break;

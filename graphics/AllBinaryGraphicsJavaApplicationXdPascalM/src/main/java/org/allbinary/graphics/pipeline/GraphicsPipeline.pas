@@ -107,7 +107,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(l_newVector, l_point);
+    jm_add_1__hO__xGPoint(l_newVector, l_point);
     if (jexc <> 0) then
     begin
       Break;

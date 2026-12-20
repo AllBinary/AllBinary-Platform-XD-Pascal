@@ -223,7 +223,7 @@ begin
   Result := 0;
   Result := 0;
 end;
-function OpenGLCapabilities__m_initCapabilities_1__pO(this: Integer; p_gl: Integer): Integer;
+function OpenGLCapabilities__m_initCapabilities_1__pO__xGL10(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
   l_METHOD_NAME: Integer;
@@ -500,7 +500,7 @@ begin
     begin
       Break;
     end;
-    jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0);
+    jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0);
     if (jexc <> 0) then
     begin
       Break;
@@ -537,7 +537,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLCapabilities__m_isExtension_1__pO(this: Integer; p_gameFeature: Integer): Integer;
+function OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature(this: Integer; p_gameFeature: Integer): Integer;
 var
   l_gameFeature: Integer;
   l_index: Integer;
@@ -692,7 +692,7 @@ var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79144: Boolean;
+  jfirst_N80335: Boolean;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -841,14 +841,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N79144 := True;
+    jfirst_N80335 := True;
     while True do
     begin
-      if (not jfirst_N79144) then
+      if (not jfirst_N80335) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N79144 := False;
+      jfirst_N80335 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

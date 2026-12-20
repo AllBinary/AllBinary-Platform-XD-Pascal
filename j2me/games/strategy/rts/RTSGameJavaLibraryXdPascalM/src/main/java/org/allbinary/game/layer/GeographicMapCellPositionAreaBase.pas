@@ -92,7 +92,7 @@ begin
   end;
   Result := 0;
 end;
-function GeographicMapCellPositionAreaBase__m_update_1__pO(this: Integer; p_geographicMapInterface: Integer): Integer;
+function GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap(this: Integer; p_geographicMapInterface: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
 begin

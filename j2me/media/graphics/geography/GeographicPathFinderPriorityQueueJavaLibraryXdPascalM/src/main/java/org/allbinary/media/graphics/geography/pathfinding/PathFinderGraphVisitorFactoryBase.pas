@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO(this: Integer; p_geographicMapInterface: Integer): Integer;
+function PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO__xBasicGeographicMap(this: Integer; p_geographicMapInterface: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
 begin

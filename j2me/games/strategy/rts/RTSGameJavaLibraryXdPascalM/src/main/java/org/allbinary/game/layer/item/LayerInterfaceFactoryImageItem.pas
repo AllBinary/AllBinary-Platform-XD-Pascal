@@ -69,13 +69,13 @@ begin
   Result := LayerInterfaceFactoryImageItem__uget_layerInterfaceFactoryInterface(this);
   Exit;
 end;
-function LayerInterfaceFactoryImageItem__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
   l_y: Integer;
   l_index: Integer;
-  jfirst_N75991: Boolean;
+  jfirst_N76049: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -88,10 +88,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this));
-  jfirst_N75991 := True;
+  jfirst_N76049 := True;
   while True do
   begin
-    jfirst_N75991 := False;
+    jfirst_N76049 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

@@ -110,16 +110,16 @@ begin
   Result := jm_read_0(AbFileInputStream__uget_fileInputStream(this));
   Exit;
 end;
-function AbFileInputStream__m_read_1__pA(this: Integer; p_b: Integer): Integer;
+function AbFileInputStream__m_read_1__pA__xbyteA(this: Integer; p_b: Integer): Integer;
 var
   l_b: Integer;
 begin
   Result := 0;
   l_b := p_b;
-  Result := jm_read_1__hA(AbFileInputStream__uget_fileInputStream(this), l_b);
+  Result := jm_read_1__hA__xbyteA(AbFileInputStream__uget_fileInputStream(this), l_b);
   Exit;
 end;
-function AbFileInputStream__m_read_3__pAII(this: Integer; p_buffer: Integer; p_offset: Integer; p_count: Integer): Integer;
+function AbFileInputStream__m_read_3__pAII__xbyteA_int_int(this: Integer; p_buffer: Integer; p_offset: Integer; p_count: Integer): Integer;
 var
   l_buffer: Integer;
   l_offset: Integer;
@@ -129,7 +129,7 @@ begin
   l_buffer := p_buffer;
   l_offset := p_offset;
   l_count := p_count;
-  Result := jm_read_3__hAII(AbFileInputStream__uget_fileInputStream(this), l_buffer, l_offset, l_count);
+  Result := jm_read_3__hAII__xbyteA_int_int(AbFileInputStream__uget_fileInputStream(this), l_buffer, l_offset, l_count);
   Exit;
 end;
 function AbFileInputStream__m_skip_1__pL(this: Integer; p_n: Integer): Integer;

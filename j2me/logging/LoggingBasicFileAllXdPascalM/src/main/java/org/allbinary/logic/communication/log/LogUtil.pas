@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function LogUtil__m_putL_1__pO(this: Integer; p_log: Integer): Integer;
+function LogUtil__m_putL_1__pO__xLog(this: Integer; p_log: Integer): Integer;
 var
   l_log: Integer;
   l_specialMessage: Integer;
@@ -101,7 +101,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception);
+  jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -109,7 +109,7 @@ begin
   end;
   Result := 0;
 end;
-function LogUtil__m_putF_3__pSOS(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer): Integer;
+function LogUtil__m_putF_3__pSOS__xString_Any_String(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer): Integer;
 var
   l_specialMessage: Integer;
   l_anyType: Integer;
@@ -119,7 +119,7 @@ begin
   l_specialMessage := p_specialMessage;
   l_anyType := p_anyType;
   l_functionName := p_functionName;
-  FileLog__s_put_3__hSOS(l_specialMessage, l_anyType, l_functionName);
+  FileLog__s_put_3__hSOS__xString_Any_String(l_specialMessage, l_anyType, l_functionName);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -145,7 +145,7 @@ begin
   end;
   Result := 0;
 end;
-function LogUtil__m_put_4__pSOSO(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer; p_exception: Integer): Integer;
+function LogUtil__m_put_4__pSOSO__xString_Any_String_Any(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer; p_exception: Integer): Integer;
 var
   l_specialMessage: Integer;
   l_anyType: Integer;
@@ -157,7 +157,7 @@ begin
   l_anyType := p_anyType;
   l_functionName := p_functionName;
   l_exception := p_exception;
-  FileLog__s_put_4__hSOSO(l_specialMessage, l_anyType, l_functionName, l_exception);
+  FileLog__s_put_4__hSOSO__xString_Any_String_Throwable(l_specialMessage, l_anyType, l_functionName, l_exception);
   if (jexc <> 0) then
   begin
     Result := 0;

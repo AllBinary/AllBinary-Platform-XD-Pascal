@@ -82,12 +82,13 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N70798: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_helperClass := jr_classNameOf(jm_getHelper_0(this));
+    l_helperClass := Object__m_getClass_0(jm_getHelper_0(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -102,7 +103,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_result);
+    jreturn_N70798 := jm_booleanValue_0(l_result);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70798;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -137,12 +143,13 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N71217: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_addressHelperClass := jr_classNameOf(jm_getHelper_0(this));
+    l_addressHelperClass := Object__m_getClass_0(jm_getHelper_0(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -157,7 +164,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N71217 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71217;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -191,6 +203,10 @@ function ValidationTransformTag__m_doStartTag_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_request: Integer;
+  jreturn_N72642: Integer;
+  jreturn_N72623: Integer;
+  jreturn_N72283: Integer;
+  jreturn_N72264: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -291,18 +307,28 @@ begin
       end;
       if (ValidationTransformTag__uget_logic(this) <> 0) then
       begin
-        Result := ValidationTransformTag__uget_EVAL_BODY_INCLUDE(this);
+        jreturn_N72642 := ValidationTransformTag__uget_EVAL_BODY_INCLUDE(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72642;
         Exit;
       end
       else
       begin
-        Result := ValidationTransformTag__uget_SKIP_BODY(this);
+        jreturn_N72623 := ValidationTransformTag__uget_SKIP_BODY(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72623;
         Exit;
       end;
     end
     else
     begin
-      jm_print_1(jm_getOut_0(ValidationTransformTag__uget_pageContext(this)), jr_strOf(jm_validationInfo_0(this)));
+      jm_print_1__hO(jm_getOut_0(ValidationTransformTag__uget_pageContext(this)), jm_validationInfo_0(this));
       if (jexc <> 0) then
       begin
         Break;
@@ -347,12 +373,22 @@ begin
       end;
       if (ValidationTransformTag__uget_logic(this) <> 0) then
       begin
-        Result := ValidationTransformTag__uget_SKIP_BODY(this);
+        jreturn_N72283 := ValidationTransformTag__uget_SKIP_BODY(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72283;
         Exit;
       end
       else
       begin
-        Result := ValidationTransformTag__uget_EVAL_BODY_INCLUDE(this);
+        jreturn_N72264 := ValidationTransformTag__uget_EVAL_BODY_INCLUDE(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72264;
         Exit;
       end;
     end;

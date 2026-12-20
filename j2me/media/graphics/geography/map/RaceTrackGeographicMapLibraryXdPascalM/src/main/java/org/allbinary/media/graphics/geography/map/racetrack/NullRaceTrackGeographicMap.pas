@@ -103,7 +103,7 @@ begin
   end;
   Result := 0;
 end;
-function NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA(this: Integer; p_layer: Integer; p_currentCellPositionArray: Integer; p_cellPositionArray: Integer): Integer;
+function NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA(this: Integer; p_layer: Integer; p_currentCellPositionArray: Integer; p_cellPositionArray: Integer): Integer;
 var
   l_layer: Integer;
   l_currentCellPositionArray: Integer;
@@ -183,7 +183,7 @@ begin
   end;
   Result := 0;
 end;
-function NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
 begin
@@ -252,7 +252,7 @@ begin
   end;
   Result := 0;
 end;
-function NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(this: Integer; p_aRaceTrackInfo: Integer): Integer;
+function NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo(this: Integer; p_aRaceTrackInfo: Integer): Integer;
 var
   l_aRaceTrackInfo: Integer;
 begin
@@ -277,7 +277,7 @@ begin
   end;
   Result := 0;
 end;
-function NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO(this: Integer; p_raceTrackData: Integer): Integer;
+function NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData(this: Integer; p_raceTrackData: Integer): Integer;
 var
   l_raceTrackData: Integer;
 begin

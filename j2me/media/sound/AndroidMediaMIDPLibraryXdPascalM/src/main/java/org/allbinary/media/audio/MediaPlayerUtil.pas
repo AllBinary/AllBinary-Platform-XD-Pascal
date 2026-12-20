@@ -73,7 +73,7 @@ begin
   Result := MediaPlayerUtil__sget_instance();
   Exit;
 end;
-function MediaPlayerUtil__m_waitForMediaPlayer_1__pO(this: Integer; p_mediaPlayer: Integer): Integer;
+function MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer(this: Integer; p_mediaPlayer: Integer): Integer;
 var
   l_mediaPlayer: Integer;
   l_MESSAGE: Integer;

@@ -122,7 +122,7 @@ begin
   Result := SimpleGeographicMap__uget_tiledLayer(this);
   Exit;
 end;
-function SimpleGeographicMap__m_getCellTypeAt_1__pO(this: Integer; p_cellPosition: Integer): Integer;
+function SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(this: Integer; p_cellPosition: Integer): Integer;
 var
   l_cellPosition: Integer;
   l_i_column: Integer;
@@ -176,7 +176,7 @@ begin
   Result := SimpleGeographicMap__uget_foregroundBasicColor(this);
   Exit;
 end;
-function SimpleGeographicMap__m_setForegroundBasicColor_1__pO(this: Integer; p_foregroundBasicColor: Integer): Integer;
+function SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor(this: Integer; p_foregroundBasicColor: Integer): Integer;
 var
   l_foregroundBasicColor: Integer;
 begin
@@ -191,7 +191,7 @@ begin
   Result := SimpleGeographicMap__uget_backgroundBasicColor(this);
   Exit;
 end;
-function SimpleGeographicMap__m_setBackgroundBasicColor_1__pO(this: Integer; p_backgroundBasicColor: Integer): Integer;
+function SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor(this: Integer; p_backgroundBasicColor: Integer): Integer;
 var
   l_backgroundBasicColor: Integer;
 begin

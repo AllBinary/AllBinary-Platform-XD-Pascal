@@ -123,7 +123,7 @@ begin
   Result := CompleteMotionGestureInputEvent__uget_name(this);
   Exit;
 end;
-function CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO(this: Integer; p_motionGestureInput: Integer): Integer;
+function CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput(this: Integer; p_motionGestureInput: Integer): Integer;
 var
   l_motionGestureInput: Integer;
 begin

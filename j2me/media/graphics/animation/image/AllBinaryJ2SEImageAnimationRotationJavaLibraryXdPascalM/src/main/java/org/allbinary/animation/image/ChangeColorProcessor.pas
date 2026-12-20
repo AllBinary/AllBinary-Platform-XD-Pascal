@@ -66,7 +66,7 @@ begin
   Result := ChangeColorProcessor__sget_instanceC();
   Exit;
 end;
-function ChangeColorProcessor__m_updateColor_5__pOOOIO(this: Integer; p_imageModifierUtil: Integer; p_originalImage: Integer; p_imageToShow: Integer; p_index: Integer; p_basicColor: Integer): Integer;
+function ChangeColorProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor(this: Integer; p_imageModifierUtil: Integer; p_originalImage: Integer; p_imageToShow: Integer; p_index: Integer; p_basicColor: Integer): Integer;
 var
   l_imageModifierUtil: Integer;
   l_originalImage: Integer;
@@ -80,7 +80,7 @@ begin
   l_imageToShow := p_imageToShow;
   l_index := p_index;
   l_basicColor := p_basicColor;
-  jm_changeColor_4__hOOIO(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor);
+  jm_changeColor_4__hOOIO__xImage_Image_int_BasicColor(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;

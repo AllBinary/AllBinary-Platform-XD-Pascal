@@ -74,10 +74,12 @@ begin
   end;
   Result := this;
 end;
-function AbKeys__m_getKey_2__pOS(this: Integer; p_abeClientInformation: Integer; p_keyName: Integer): Integer;
+function AbKeys__m_getKey_2__pOS__xAbeClientInformationInterface_String(this: Integer; p_abeClientInformation: Integer; p_keyName: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_keyName: Integer;
+  jreturn_N68551: Integer;
+  jreturn_N68566: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -92,10 +94,20 @@ begin
     end;
     if ((((jm_compareTo_1__hS(l_keyName, jr_str(jls_077d6e00050e4c0f)) = 0) or (jm_compareTo_1__hS(l_keyName, jr_str(jls_54ba95893e0ab4b6)) = 0)) or (jm_compareTo_1__hS(l_keyName, jr_str(jls_6f679699dfcabe18)) = 0)) or (jm_compareTo_1__hS(l_keyName, jr_str(jls_6b8b127240b31c81)) = 0)) then
     begin
-      Result := jr_str(jls_986a5f19259009b5);
+      jreturn_N68551 := jr_str(jls_986a5f19259009b5);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N68551;
       Exit;
     end;
-    Result := jm_getKey_1__hS(jm_getLicenseInstance_1__hO(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName);
+    jreturn_N68566 := jm_getKey_1__hS(jm_getLicenseInstance_1__hO__xAbeClientInformationInterface(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68566;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

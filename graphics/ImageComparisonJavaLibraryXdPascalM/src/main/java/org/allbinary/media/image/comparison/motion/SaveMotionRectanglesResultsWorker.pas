@@ -70,13 +70,13 @@ begin
   Result := SaveMotionRectanglesResultsWorker__uget_motionRectanglesVector(this);
   Exit;
 end;
-function SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO(this: Integer; p_motionRectanglesResultsEvent: Integer): Integer;
+function SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent(this: Integer; p_motionRectanglesResultsEvent: Integer): Integer;
 var
   l_motionRectanglesResultsEvent: Integer;
 begin
   Result := 0;
   l_motionRectanglesResultsEvent := p_motionRectanglesResultsEvent;
-  jm_add_1__hO(jm_getMotionRectanglesVector_0(this), l_motionRectanglesResultsEvent);
+  jm_add_1__hO__xMotionRectanglesResultsEvent(jm_getMotionRectanglesVector_0(this), l_motionRectanglesResultsEvent);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -90,13 +90,13 @@ begin
   end;
   Result := 0;
 end;
-function SaveMotionRectanglesResultsWorker__m_onEvent_1__pO(this: Integer; p_allBinaryEventObject: Integer): Integer;
+function SaveMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_allBinaryEventObject: Integer): Integer;
 var
   l_allBinaryEventObject: Integer;
 begin
   Result := 0;
   l_allBinaryEventObject := p_allBinaryEventObject;
-  jm_onMotionRectanglesImageComparisonResultsEvent_1__hO(this, l_allBinaryEventObject);
+  jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent(this, l_allBinaryEventObject);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -159,12 +159,12 @@ begin
     begin
       Break;
     end;
-    jm_save_2__hOU(MotionRectanglesImageInputOutput__new_0(), l_motionRectangles, jm_getFrame_0(l_motionRectanglesResultsEvent));
+    jm_save_2__hOU__xMotionRectangles_Long(MotionRectanglesImageInputOutput__new_0(), l_motionRectangles, jm_getFrame_0(l_motionRectanglesResultsEvent));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_remove_1__hO(jm_getMotionRectanglesVector_0(this), l_motionRectangles);
+    jm_remove_1__hO__xMotionRectangles(jm_getMotionRectanglesVector_0(this), l_motionRectangles);
     if (jexc <> 0) then
     begin
       Break;

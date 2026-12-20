@@ -128,10 +128,10 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_createCompatibleImage_3__hIIU(l_graphicsConfiguration, l_width, l_height, Transparency__sget_TRANSLUCENT());
+  Result := jm_createCompatibleImage_3__hIII(l_graphicsConfiguration, l_width, l_height, Transparency__sget_TRANSLUCENT());
   Exit;
 end;
-function ImageUtil__m_createBufferedImageForResize_3__pAIZ(this: Integer; p_bufferedImageArray: Integer; p_percent: Integer; p_scale: Integer): Integer;
+function ImageUtil__m_createBufferedImageForResize_3__pAIZ__xBufferedImageA_int_boolean(this: Integer; p_bufferedImageArray: Integer; p_percent: Integer; p_scale: Integer): Integer;
 var
   l_bufferedImageArray: Integer;
   l_percent: Integer;
@@ -140,7 +140,7 @@ var
   l_scaledBufferedImageArray: Integer;
   l_bufferedImage: Integer;
   l_index: Integer;
-  jfirst_N72239: Boolean;
+  jfirst_N74541: Boolean;
   l_newWidth: Integer;
   l_newHeight: Integer;
 begin
@@ -157,14 +157,14 @@ begin
   end;
   l_bufferedImage := 0;
   l_index := 0;
-  jfirst_N72239 := True;
+  jfirst_N74541 := True;
   while True do
   begin
-    if (not jfirst_N72239) then
+    if (not jfirst_N74541) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72239 := False;
+    jfirst_N74541 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -184,7 +184,7 @@ begin
     begin
       Break;
     end;
-    jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
+    jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
     if (jexc <> 0) then
     begin
       Break;
@@ -198,7 +198,7 @@ begin
   Result := l_scaledBufferedImageArray;
   Exit;
 end;
-function ImageUtil__m_createBufferedImage2_3__pADZ(this: Integer; p_bufferedImageArray: Integer; p_percent: Integer; p_scale: Integer): Integer;
+function ImageUtil__m_createBufferedImage2_3__pADZ__xBufferedImageA_float_boolean(this: Integer; p_bufferedImageArray: Integer; p_percent: Integer; p_scale: Integer): Integer;
 var
   l_bufferedImageArray: Integer;
   l_percent: Integer;
@@ -207,7 +207,7 @@ var
   l_scaledBufferedImageArray: Integer;
   l_bufferedImage: Integer;
   l_index: Integer;
-  jfirst_N72854: Boolean;
+  jfirst_N75156: Boolean;
   l_newWidth: Integer;
   l_newHeight: Integer;
 begin
@@ -224,14 +224,14 @@ begin
   end;
   l_bufferedImage := 0;
   l_index := 0;
-  jfirst_N72854 := True;
+  jfirst_N75156 := True;
   while True do
   begin
-    if (not jfirst_N72854) then
+    if (not jfirst_N75156) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72854 := False;
+    jfirst_N75156 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -251,7 +251,7 @@ begin
     begin
       Break;
     end;
-    jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
+    jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
     if (jexc <> 0) then
     begin
       Break;
@@ -265,7 +265,7 @@ begin
   Result := l_scaledBufferedImageArray;
   Exit;
 end;
-function ImageUtil__m_createBufferedImage3_4__pAIIZ(this: Integer; p_bufferedImageArray: Integer; p_width: Integer; p_height: Integer; p_scale: Integer): Integer;
+function ImageUtil__m_createBufferedImage3_4__pAIIZ__xBufferedImageA_int_int_boolean(this: Integer; p_bufferedImageArray: Integer; p_width: Integer; p_height: Integer; p_scale: Integer): Integer;
 var
   l_bufferedImageArray: Integer;
   l_width: Integer;
@@ -274,7 +274,7 @@ var
   l_size: Integer;
   l_scaledBufferedImageArray: Integer;
   l_index: Integer;
-  jfirst_N73424: Boolean;
+  jfirst_N75726: Boolean;
 begin
   Result := 0;
   l_bufferedImageArray := p_bufferedImageArray;
@@ -289,14 +289,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N73424 := True;
+  jfirst_N75726 := True;
   while True do
   begin
-    if (not jfirst_N73424) then
+    if (not jfirst_N75726) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73424 := False;
+    jfirst_N75726 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -315,7 +315,7 @@ begin
   Result := l_scaledBufferedImageArray;
   Exit;
 end;
-function ImageUtil__m_createBufferedImageForSave_3__pOII(this: Integer; p_bufferedImage: Integer; p_newWidth: Integer; p_newHeight: Integer): Integer;
+function ImageUtil__m_createBufferedImageForSave_3__pOII__xBufferedImage_int_int(this: Integer; p_bufferedImage: Integer; p_newWidth: Integer; p_newHeight: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_newWidth: Integer;
@@ -325,10 +325,10 @@ begin
   l_bufferedImage := p_bufferedImage;
   l_newWidth := p_newWidth;
   l_newHeight := p_newHeight;
-  Result := jm_createBufferedImage_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, 1);
+  Result := jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, 1);
   Exit;
 end;
-function ImageUtil__m_createBufferedImage_4__pOIIZ(this: Integer; p_bufferedImage: Integer; p_newWidth: Integer; p_newHeight: Integer; p_scale: Integer): Integer;
+function ImageUtil__m_createBufferedImage_4__pOIIZ__xBufferedImage_int_int_boolean(this: Integer; p_bufferedImage: Integer; p_newWidth: Integer; p_newHeight: Integer; p_scale: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_newWidth: Integer;
@@ -340,10 +340,10 @@ begin
   l_newWidth := p_newWidth;
   l_newHeight := p_newHeight;
   l_scale := p_scale;
-  Result := jm_createBufferedImageAllowTranslate_5__hOIIZZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0);
+  Result := jm_createBufferedImageAllowTranslate_5__hOIIZZ__xBufferedImage_int_int_boolean_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0);
   Exit;
 end;
-function ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ(this: Integer; p_bufferedImage: Integer; p_newWidth: Integer; p_newHeight: Integer; p_scale: Integer; p_allowTranslate: Integer): Integer;
+function ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ__xBufferedImage_int_int_boolean_boolean(this: Integer; p_bufferedImage: Integer; p_newWidth: Integer; p_newHeight: Integer; p_scale: Integer; p_allowTranslate: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_newWidth: Integer;
@@ -422,7 +422,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_drawRenderedImage_2__hOO(l_graphics, l_bufferedImage, l_affineTransform);
+  jm_drawRenderedImage_2__hOO__xBufferedImage_AffineTransform(l_graphics, l_bufferedImage, l_affineTransform);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -431,7 +431,7 @@ begin
   Result := l_newBufferedImage;
   Exit;
 end;
-function ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII(this: Integer; p_bufferedImage: Integer; p_newWidth: Integer; p_newHeight: Integer): Integer;
+function ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII__xBufferedImage_int_int(this: Integer; p_bufferedImage: Integer; p_newWidth: Integer; p_newHeight: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_newWidth: Integer;
@@ -498,7 +498,7 @@ begin
   Result := l_newBufferedImage;
   Exit;
 end;
-function ImageUtil__m_convertToBufferedImage_1__pO(this: Integer; p_toolkitImage: Integer): Integer;
+function ImageUtil__m_convertToBufferedImage_1__pO__xjava_awt_Image(this: Integer; p_toolkitImage: Integer): Integer;
 var
   l_toolkitImage: Integer;
   l_bufferedImage: Integer;
@@ -538,7 +538,7 @@ begin
   Result := l_bufferedImage;
   Exit;
 end;
-function ImageUtil__m_getBufferedImage_1__pO(this: Integer; p_image: Integer): Integer;
+function ImageUtil__m_getBufferedImage_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
   l_bufferedImage: Integer;
@@ -570,7 +570,7 @@ begin
   Result := l_bufferedImage;
   Exit;
 end;
-function ImageUtil__m_toString_1__pO(this: Integer; p_bufferedImage: Integer): Integer;
+function ImageUtil__m_toString_1__pO__xBufferedImage(this: Integer; p_bufferedImage: Integer): Integer;
 var
   l_bufferedImage: Integer;
   l_commonLabels: Integer;

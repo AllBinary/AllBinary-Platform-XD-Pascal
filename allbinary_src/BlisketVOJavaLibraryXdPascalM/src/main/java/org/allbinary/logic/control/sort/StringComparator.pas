@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function StringComparator__m_compare_2__pOO(this: Integer; p_anyType: Integer; p_object2: Integer): Integer;
+function StringComparator__m_compare_2__pOO__xAny_Any(this: Integer; p_anyType: Integer; p_object2: Integer): Integer;
 var
   l_anyType: Integer;
   l_object2: Integer;

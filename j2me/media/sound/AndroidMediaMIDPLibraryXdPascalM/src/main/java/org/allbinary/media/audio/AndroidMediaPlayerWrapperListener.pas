@@ -192,7 +192,7 @@ begin
   end;
   Result := this;
 end;
-function AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI(this: Integer; p_mediaPlayer: Integer; p_i: Integer): Integer;
+function MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int(this: Integer; p_mediaPlayer: Integer; p_i: Integer): Integer;
 var
   l_mediaPlayer: Integer;
   l_i: Integer;
@@ -250,7 +250,7 @@ begin
   end;
   Result := this;
 end;
-function AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO(this: Integer; p_mp: Integer): Integer;
+function MediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer(this: Integer; p_mp: Integer): Integer;
 var
   l_mp: Integer;
 begin
@@ -306,7 +306,7 @@ begin
   end;
   Result := this;
 end;
-function AndroidMediaPlayerWrapperListener__m_onError_3__pOII(this: Integer; p_mp: Integer; p_what: Integer; p_extra: Integer): Integer;
+function MediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int(this: Integer; p_mp: Integer; p_what: Integer; p_extra: Integer): Integer;
 var
   l_mp: Integer;
   l_what: Integer;
@@ -367,7 +367,7 @@ begin
   end;
   Result := this;
 end;
-function AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO(this: Integer; p_mp: Integer): Integer;
+function MediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer(this: Integer; p_mp: Integer): Integer;
 var
   l_mp: Integer;
 begin
@@ -375,7 +375,7 @@ begin
   l_mp := p_mp;
   Result := 0;
 end;
-// jclass AndroidMediaPlayerOnBufferingUpdateListener extends Object
+// jclass AndroidMediaPlayerOnBufferingUpdateListener extends MediaPlayerOnBufferingUpdateListener
 // jfield AndroidMediaPlayerOnBufferingUpdateListener jouter ON_BUFFERING_UPDATE androidMediaPlayerWrapperListener
 // jouter AndroidMediaPlayerOnBufferingUpdateListener AndroidMediaPlayerWrapperListener
 var AndroidMediaPlayerOnBufferingUpdateListener__sinit: Integer = 0;
@@ -388,7 +388,7 @@ begin
     Exit;
   end;
   AndroidMediaPlayerOnBufferingUpdateListener__sinit := 1;
-  Object__clinit();
+  MediaPlayerOnBufferingUpdateListener__clinit();
   Result := 0;
 end;
 function AndroidMediaPlayerOnBufferingUpdateListener__initFields(this: Integer): Integer;
@@ -402,30 +402,31 @@ begin
   end;
   Result := 0;
 end;
-function AndroidMediaPlayerWrapperListener__init_1(this: Integer; p_androidMediaPlayerWrapperListener: Integer): Integer;
+function AndroidMediaPlayerOnBufferingUpdateListener__init_2(this: Integer; p_jouter: Integer; p_androidMediaPlayerWrapperListener: Integer): Integer;
 var
   l_androidMediaPlayerWrapperListener: Integer;
 begin
   Result := 0;
+  AndroidMediaPlayerOnBufferingUpdateListener__uset_jouter(this, p_jouter);
   l_androidMediaPlayerWrapperListener := p_androidMediaPlayerWrapperListener;
-  Object__init_0(this);
+  MediaPlayerOnBufferingUpdateListener__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  AndroidMediaPlayerWrapperListener__initFields(this);
-  AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this, l_androidMediaPlayerWrapperListener);
+  AndroidMediaPlayerOnBufferingUpdateListener__initFields(this);
+  AndroidMediaPlayerOnBufferingUpdateListener__uset_androidMediaPlayerWrapperListener(this, l_androidMediaPlayerWrapperListener);
   Result := 0;
 end;
-function AndroidMediaPlayerWrapperListener__new_1(p_androidMediaPlayerWrapperListener: Integer): Integer;
+function AndroidMediaPlayerOnBufferingUpdateListener__new_2(p_jouter: Integer; p_androidMediaPlayerWrapperListener: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  AndroidMediaPlayerWrapperListener__clinit();
-  this := jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener);
-  AndroidMediaPlayerWrapperListener__init_1(this, p_androidMediaPlayerWrapperListener);
+  AndroidMediaPlayerOnBufferingUpdateListener__clinit();
+  this := jnew(jcid_AndroidMediaPlayerOnBufferingUpdateListener, jsize_AndroidMediaPlayerOnBufferingUpdateListener);
+  AndroidMediaPlayerOnBufferingUpdateListener__init_2(this, p_jouter, p_androidMediaPlayerWrapperListener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -433,7 +434,7 @@ begin
   end;
   Result := this;
 end;
-function AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI(this: Integer; p_mediaPlayer: Integer; p_i: Integer): Integer;
+function AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int(this: Integer; p_mediaPlayer: Integer; p_i: Integer): Integer;
 var
   l_mediaPlayer: Integer;
   l_i: Integer;
@@ -448,13 +449,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_750574d50b09deeb)), l_i), jr_str(jls_0bcef9c45bd8a48e))), this, AndroidMediaPlayerWrapperListener__uget_ON_BUFFERING_UPDATE(this));
+  jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_750574d50b09deeb)), l_i), jr_str(jls_0bcef9c45bd8a48e))), this, AndroidMediaPlayerOnBufferingUpdateListener__uget_ON_BUFFERING_UPDATE(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_DEVICE_UNAVAILABLE());
+  jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnBufferingUpdateListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_DEVICE_UNAVAILABLE());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -462,7 +463,7 @@ begin
   end;
   Result := 0;
 end;
-// jclass AndroidMediaPlayerOnPreparedListener extends Object
+// jclass AndroidMediaPlayerOnPreparedListener extends MediaPlayerOnPreparedListener
 // jfield AndroidMediaPlayerOnPreparedListener jouter ON_PREPARE androidMediaPlayerWrapperListener
 // jouter AndroidMediaPlayerOnPreparedListener AndroidMediaPlayerWrapperListener
 var AndroidMediaPlayerOnPreparedListener__sinit: Integer = 0;
@@ -475,7 +476,7 @@ begin
     Exit;
   end;
   AndroidMediaPlayerOnPreparedListener__sinit := 1;
-  Object__clinit();
+  MediaPlayerOnPreparedListener__clinit();
   Result := 0;
 end;
 function AndroidMediaPlayerOnPreparedListener__initFields(this: Integer): Integer;
@@ -489,30 +490,31 @@ begin
   end;
   Result := 0;
 end;
-function AndroidMediaPlayerWrapperListener__init_1(this: Integer; p_androidMediaPlayerWrapperListener: Integer): Integer;
+function AndroidMediaPlayerOnPreparedListener__init_2(this: Integer; p_jouter: Integer; p_androidMediaPlayerWrapperListener: Integer): Integer;
 var
   l_androidMediaPlayerWrapperListener: Integer;
 begin
   Result := 0;
+  AndroidMediaPlayerOnPreparedListener__uset_jouter(this, p_jouter);
   l_androidMediaPlayerWrapperListener := p_androidMediaPlayerWrapperListener;
-  Object__init_0(this);
+  MediaPlayerOnPreparedListener__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  AndroidMediaPlayerWrapperListener__initFields(this);
-  AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this, l_androidMediaPlayerWrapperListener);
+  AndroidMediaPlayerOnPreparedListener__initFields(this);
+  AndroidMediaPlayerOnPreparedListener__uset_androidMediaPlayerWrapperListener(this, l_androidMediaPlayerWrapperListener);
   Result := 0;
 end;
-function AndroidMediaPlayerWrapperListener__new_1(p_androidMediaPlayerWrapperListener: Integer): Integer;
+function AndroidMediaPlayerOnPreparedListener__new_2(p_jouter: Integer; p_androidMediaPlayerWrapperListener: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  AndroidMediaPlayerWrapperListener__clinit();
-  this := jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener);
-  AndroidMediaPlayerWrapperListener__init_1(this, p_androidMediaPlayerWrapperListener);
+  AndroidMediaPlayerOnPreparedListener__clinit();
+  this := jnew(jcid_AndroidMediaPlayerOnPreparedListener, jsize_AndroidMediaPlayerOnPreparedListener);
+  AndroidMediaPlayerOnPreparedListener__init_2(this, p_jouter, p_androidMediaPlayerWrapperListener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -520,7 +522,7 @@ begin
   end;
   Result := this;
 end;
-function AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO(this: Integer; p_mp: Integer): Integer;
+function AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer(this: Integer; p_mp: Integer): Integer;
 var
   l_mp: Integer;
   l_logUtil: Integer;
@@ -540,13 +542,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), this, AndroidMediaPlayerWrapperListener__uget_ON_PREPARE(this));
+  jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), this, AndroidMediaPlayerOnPreparedListener__uget_ON_PREPARE(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_DEVICE_AVAILABLE());
+  jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnPreparedListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_DEVICE_AVAILABLE());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -554,7 +556,7 @@ begin
   end;
   Result := 0;
 end;
-// jclass AndroidMediaPlayerOnErrorListener extends Object
+// jclass AndroidMediaPlayerOnErrorListener extends MediaPlayerOnErrorListener
 // jfield AndroidMediaPlayerOnErrorListener jouter ON_ERROR androidMediaPlayerWrapperListener
 // jouter AndroidMediaPlayerOnErrorListener AndroidMediaPlayerWrapperListener
 var AndroidMediaPlayerOnErrorListener__sinit: Integer = 0;
@@ -567,7 +569,7 @@ begin
     Exit;
   end;
   AndroidMediaPlayerOnErrorListener__sinit := 1;
-  Object__clinit();
+  MediaPlayerOnErrorListener__clinit();
   Result := 0;
 end;
 function AndroidMediaPlayerOnErrorListener__initFields(this: Integer): Integer;
@@ -581,30 +583,31 @@ begin
   end;
   Result := 0;
 end;
-function AndroidMediaPlayerWrapperListener__init_1(this: Integer; p_androidMediaPlayerWrapperListener: Integer): Integer;
+function AndroidMediaPlayerOnErrorListener__init_2(this: Integer; p_jouter: Integer; p_androidMediaPlayerWrapperListener: Integer): Integer;
 var
   l_androidMediaPlayerWrapperListener: Integer;
 begin
   Result := 0;
+  AndroidMediaPlayerOnErrorListener__uset_jouter(this, p_jouter);
   l_androidMediaPlayerWrapperListener := p_androidMediaPlayerWrapperListener;
-  Object__init_0(this);
+  MediaPlayerOnErrorListener__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  AndroidMediaPlayerWrapperListener__initFields(this);
-  AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this, l_androidMediaPlayerWrapperListener);
+  AndroidMediaPlayerOnErrorListener__initFields(this);
+  AndroidMediaPlayerOnErrorListener__uset_androidMediaPlayerWrapperListener(this, l_androidMediaPlayerWrapperListener);
   Result := 0;
 end;
-function AndroidMediaPlayerWrapperListener__new_1(p_androidMediaPlayerWrapperListener: Integer): Integer;
+function AndroidMediaPlayerOnErrorListener__new_2(p_jouter: Integer; p_androidMediaPlayerWrapperListener: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  AndroidMediaPlayerWrapperListener__clinit();
-  this := jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener);
-  AndroidMediaPlayerWrapperListener__init_1(this, p_androidMediaPlayerWrapperListener);
+  AndroidMediaPlayerOnErrorListener__clinit();
+  this := jnew(jcid_AndroidMediaPlayerOnErrorListener, jsize_AndroidMediaPlayerOnErrorListener);
+  AndroidMediaPlayerOnErrorListener__init_2(this, p_jouter, p_androidMediaPlayerWrapperListener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -612,7 +615,7 @@ begin
   end;
   Result := this;
 end;
-function AndroidMediaPlayerWrapperListener__m_onError_3__pOII(this: Integer; p_mp: Integer; p_what: Integer; p_extra: Integer): Integer;
+function AndroidMediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int(this: Integer; p_mp: Integer; p_what: Integer; p_extra: Integer): Integer;
 var
   l_mp: Integer;
   l_what: Integer;
@@ -629,13 +632,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jls_4f4c3ab93ef8f586)), l_what), jr_str(jls_45f0251c7c34e4cc)), l_extra)), this, AndroidMediaPlayerWrapperListener__uget_ON_ERROR(this));
+  jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jls_4f4c3ab93ef8f586)), l_what), jr_str(jls_45f0251c7c34e4cc)), l_extra)), this, AndroidMediaPlayerOnErrorListener__uget_ON_ERROR(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_ERROR());
+  jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnErrorListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_ERROR());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -644,7 +647,7 @@ begin
   Result := 1;
   Exit;
 end;
-// jclass AndroidMediaPlayerOnCompletionListener extends Object
+// jclass AndroidMediaPlayerOnCompletionListener extends MediaPlayerOnCompletionListener
 // jfield AndroidMediaPlayerOnCompletionListener jouter ON_COMPLETE androidMediaPlayerWrapperListener
 // jouter AndroidMediaPlayerOnCompletionListener AndroidMediaPlayerWrapperListener
 var AndroidMediaPlayerOnCompletionListener__sinit: Integer = 0;
@@ -657,7 +660,7 @@ begin
     Exit;
   end;
   AndroidMediaPlayerOnCompletionListener__sinit := 1;
-  Object__clinit();
+  MediaPlayerOnCompletionListener__clinit();
   Result := 0;
 end;
 function AndroidMediaPlayerOnCompletionListener__initFields(this: Integer): Integer;
@@ -671,30 +674,31 @@ begin
   end;
   Result := 0;
 end;
-function AndroidMediaPlayerWrapperListener__init_1(this: Integer; p_androidMediaPlayerWrapperListener: Integer): Integer;
+function AndroidMediaPlayerOnCompletionListener__init_2(this: Integer; p_jouter: Integer; p_androidMediaPlayerWrapperListener: Integer): Integer;
 var
   l_androidMediaPlayerWrapperListener: Integer;
 begin
   Result := 0;
+  AndroidMediaPlayerOnCompletionListener__uset_jouter(this, p_jouter);
   l_androidMediaPlayerWrapperListener := p_androidMediaPlayerWrapperListener;
-  Object__init_0(this);
+  MediaPlayerOnCompletionListener__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  AndroidMediaPlayerWrapperListener__initFields(this);
-  AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this, l_androidMediaPlayerWrapperListener);
+  AndroidMediaPlayerOnCompletionListener__initFields(this);
+  AndroidMediaPlayerOnCompletionListener__uset_androidMediaPlayerWrapperListener(this, l_androidMediaPlayerWrapperListener);
   Result := 0;
 end;
-function AndroidMediaPlayerWrapperListener__new_1(p_androidMediaPlayerWrapperListener: Integer): Integer;
+function AndroidMediaPlayerOnCompletionListener__new_2(p_jouter: Integer; p_androidMediaPlayerWrapperListener: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  AndroidMediaPlayerWrapperListener__clinit();
-  this := jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener);
-  AndroidMediaPlayerWrapperListener__init_1(this, p_androidMediaPlayerWrapperListener);
+  AndroidMediaPlayerOnCompletionListener__clinit();
+  this := jnew(jcid_AndroidMediaPlayerOnCompletionListener, jsize_AndroidMediaPlayerOnCompletionListener);
+  AndroidMediaPlayerOnCompletionListener__init_2(this, p_jouter, p_androidMediaPlayerWrapperListener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -702,7 +706,7 @@ begin
   end;
   Result := this;
 end;
-function AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO(this: Integer; p_mp: Integer): Integer;
+function AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer(this: Integer; p_mp: Integer): Integer;
 var
   l_mp: Integer;
   l_logUtil: Integer;
@@ -722,13 +726,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), this, AndroidMediaPlayerWrapperListener__uget_ON_COMPLETE(this));
+  jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), this, AndroidMediaPlayerOnCompletionListener__uget_ON_COMPLETE(this));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_END_OF_MEDIA());
+  jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnCompletionListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_END_OF_MEDIA());
   if (jexc <> 0) then
   begin
     Result := 0;

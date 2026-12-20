@@ -207,7 +207,7 @@ end;
 function DateRangeOrderHistoryView__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, this);
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -217,6 +217,7 @@ begin
 end;
 function DateRangeOrderHistoryView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N77987: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -227,7 +228,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N77987 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77987;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -257,7 +263,7 @@ begin
   end;
   Result := 0;
 end;
-function DateRangeOrderHistoryView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_stringBuffer: Integer;
@@ -265,12 +271,13 @@ var
   l_orderHistoryVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77399: Boolean;
+  jfirst_N78885: Boolean;
   l_orderHistory: Integer;
-  jfirst_N77901: Boolean;
-  jfirst_N78399: Boolean;
-  jfirst_N78897: Boolean;
-  jfirst_N79395: Boolean;
+  jfirst_N79387: Boolean;
+  jfirst_N79885: Boolean;
+  jfirst_N80383: Boolean;
+  jfirst_N80881: Boolean;
+  jreturn_N81566: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -341,14 +348,14 @@ begin
         Break;
       end;
       l_index := 0;
-      jfirst_N77399 := True;
+      jfirst_N78885 := True;
       while True do
       begin
-        if (not jfirst_N77399) then
+        if (not jfirst_N78885) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N77399 := False;
+        jfirst_N78885 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
@@ -358,7 +365,7 @@ begin
         begin
           Break;
         end;
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document));
+        jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document));
         if (jexc <> 0) then
         begin
           Break;
@@ -390,14 +397,14 @@ begin
         Break;
       end;
       l_index := 0;
-      jfirst_N77901 := True;
+      jfirst_N79387 := True;
       while True do
       begin
-        if (not jfirst_N77901) then
+        if (not jfirst_N79387) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N77901 := False;
+        jfirst_N79387 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
@@ -407,7 +414,7 @@ begin
         begin
           Break;
         end;
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document));
+        jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document));
         if (jexc <> 0) then
         begin
           Break;
@@ -439,14 +446,14 @@ begin
         Break;
       end;
       l_index := 0;
-      jfirst_N78399 := True;
+      jfirst_N79885 := True;
       while True do
       begin
-        if (not jfirst_N78399) then
+        if (not jfirst_N79885) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N78399 := False;
+        jfirst_N79885 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
@@ -456,7 +463,7 @@ begin
         begin
           Break;
         end;
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document));
+        jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document));
         if (jexc <> 0) then
         begin
           Break;
@@ -488,14 +495,14 @@ begin
         Break;
       end;
       l_index := 0;
-      jfirst_N78897 := True;
+      jfirst_N80383 := True;
       while True do
       begin
-        if (not jfirst_N78897) then
+        if (not jfirst_N80383) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N78897 := False;
+        jfirst_N80383 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
@@ -505,7 +512,7 @@ begin
         begin
           Break;
         end;
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document));
+        jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document));
         if (jexc <> 0) then
         begin
           Break;
@@ -537,14 +544,14 @@ begin
         Break;
       end;
       l_index := 0;
-      jfirst_N79395 := True;
+      jfirst_N80881 := True;
       while True do
       begin
-        if (not jfirst_N79395) then
+        if (not jfirst_N80881) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N79395 := False;
+        jfirst_N80881 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
@@ -554,7 +561,7 @@ begin
         begin
           Break;
         end;
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document));
+        jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document));
         if (jexc <> 0) then
         begin
           Break;
@@ -565,37 +572,42 @@ begin
         Break;
       end;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW()));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_node;
+    jreturn_N81566 := l_node;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N81566;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -634,6 +646,7 @@ var
   l_rangeDateLong: Integer;
   l_time: Integer;
   l_stringBuffer: Integer;
+  jreturn_N84162: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -731,7 +744,7 @@ begin
         begin
           Break;
         end;
-        jm_setCalendar_5__hOSSSS(TimeUtil__s_getInstance_0(), l_calendar, DateRangeOrderHistoryView__uget_fromYear(this), DateRangeOrderHistoryView__uget_fromMonth(this), DateRangeOrderHistoryView__uget_fromDay(this), DateRangeOrderHistoryView__uget_fromHour(this));
+        jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String(TimeUtil__s_getInstance_0(), l_calendar, DateRangeOrderHistoryView__uget_fromYear(this), DateRangeOrderHistoryView__uget_fromMonth(this), DateRangeOrderHistoryView__uget_fromDay(this), DateRangeOrderHistoryView__uget_fromHour(this));
         if (jexc <> 0) then
         begin
           Break;
@@ -741,7 +754,7 @@ begin
         begin
           Break;
         end;
-        jm_setCalendar_5__hOSSSS(TimeUtil__s_getInstance_0(), l_calendar, DateRangeOrderHistoryView__uget_toYear(this), DateRangeOrderHistoryView__uget_toMonth(this), DateRangeOrderHistoryView__uget_toDay(this), DateRangeOrderHistoryView__uget_toHour(this));
+        jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String(TimeUtil__s_getInstance_0(), l_calendar, DateRangeOrderHistoryView__uget_toYear(this), DateRangeOrderHistoryView__uget_toMonth(this), DateRangeOrderHistoryView__uget_toDay(this), DateRangeOrderHistoryView__uget_toHour(this));
         if (jexc <> 0) then
         begin
           Break;
@@ -799,7 +812,12 @@ begin
         Break;
       end;
     end;
-    Result := l_isValid;
+    jreturn_N84162 := l_isValid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N84162;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -831,7 +849,7 @@ begin
   Result := 0;
   Exit;
 end;
-function DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -843,6 +861,7 @@ end;
 function DateRangeOrderHistoryView__m_validationInfo_0(this: Integer): Integer;
 var
   l_result: Integer;
+  jreturn_N84918: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -877,7 +896,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_result);
+    jreturn_N84918 := jm_toString_0(l_result);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N84918;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

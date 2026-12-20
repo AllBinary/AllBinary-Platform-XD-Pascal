@@ -88,7 +88,7 @@ begin
   Result := Image__s_createImageWH_2__hII(l_width, l_height);
   Exit;
 end;
-function ImageFactory__m_createImageFromInputStream_2__pOO(this: Integer; p_key: Integer; p_inputStream: Integer): Integer;
+function ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream(this: Integer; p_key: Integer; p_inputStream: Integer): Integer;
 var
   l_key: Integer;
   l_inputStream: Integer;
@@ -97,7 +97,7 @@ begin
   Result := 0;
   l_key := p_key;
   l_inputStream := p_inputStream;
-  l_image := Image__s_createImageFromInputStream_1__hO(l_inputStream);
+  l_image := Image__s_createImageFromInputStream_1__hO__xInputStream(l_inputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -106,13 +106,13 @@ begin
   Result := l_image;
   Exit;
 end;
-function ImageFactory__m_createImageFromInputStream_1__pO(this: Integer; p_inputStream: Integer): Integer;
+function ImageFactory__m_createImageFromInputStream_1__pO__xInputStream(this: Integer; p_inputStream: Integer): Integer;
 var
   l_inputStream: Integer;
 begin
   Result := 0;
   l_inputStream := p_inputStream;
-  Result := Image__s_createImageFromInputStream_1__hO(l_inputStream);
+  Result := Image__s_createImageFromInputStream_1__hO__xInputStream(l_inputStream);
   Exit;
 end;
 

@@ -66,7 +66,7 @@ begin
   Result := BlisketServletUtil__sget_instance();
   Exit;
 end;
-function BlisketServletUtil__m_init_1__pO(this: Integer; p_request: Integer): Integer;
+function BlisketServletUtil__m_init_1__pO__xHttpServletRequest(this: Integer; p_request: Integer): Integer;
 var
   l_request: Integer;
   l_urlGlobals: Integer;
@@ -85,7 +85,7 @@ begin
     Result := 0;
     Exit;
   end;
-  URLGLOBALS__s_init_1__hO(l_urlGlobals);
+  URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals);
   if (jexc <> 0) then
   begin
     Result := 0;

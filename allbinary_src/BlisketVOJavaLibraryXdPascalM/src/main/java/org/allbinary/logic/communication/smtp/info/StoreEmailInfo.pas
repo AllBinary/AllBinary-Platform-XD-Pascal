@@ -100,7 +100,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setEmailServerConfigurationInterface_1__hO(this, l_emailServerConfigurationInterface);
+  jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(this, l_emailServerConfigurationInterface);
   if (jexc <> 0) then
   begin
     Result := 0;

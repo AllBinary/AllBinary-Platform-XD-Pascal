@@ -67,13 +67,13 @@ begin
   end;
   Result := this;
 end;
-function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this: Integer; p_images: Integer; p_width: Integer; p_height: Integer): Integer;
+function ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int(this: Integer; p_images: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_images: Integer;
   l_width: Integer;
   l_height: Integer;
   l_index: Integer;
-  jfirst_N71834: Boolean;
+  jfirst_N71869: Boolean;
   l_image: Integer;
 begin
   Result := 0;
@@ -81,14 +81,14 @@ begin
   l_width := p_width;
   l_height := p_height;
   l_index := 0;
-  jfirst_N71834 := True;
+  jfirst_N71869 := True;
   while True do
   begin
-    if (not jfirst_N71834) then
+    if (not jfirst_N71869) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71834 := False;
+    jfirst_N71869 := False;
     if (not (l_index < jr_alen(l_images))) then
     begin
       Break;
@@ -98,7 +98,7 @@ begin
     begin
       Break;
     end;
-    jr_aset(l_images, l_index, jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), l_image, jd((jf(jl2d(l_width)) / jf(1073741824))), jl2d(jm_getWidth_0(l_image)), jl2d(l_height), jl2d(jm_getHeight_0(l_image)), 0));
+    jr_aset(l_images, l_index, jm_createImage2_7__hUODDDDZ__xImageCache_Image_float_float_float_float_boolean(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), l_image, jd((jf(jl2d(l_width)) / jf(1073741824))), jl2d(jm_getWidth_0(l_image)), jl2d(l_height), jl2d(jm_getHeight_0(l_image)), 0));
     if (jexc <> 0) then
     begin
       Break;
@@ -112,7 +112,7 @@ begin
   Result := l_images;
   Exit;
 end;
-function ImageJ2MEScaleUtil__m_scale_3__pOII(this: Integer; p_image: Integer; p_width: Integer; p_height: Integer): Integer;
+function ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int(this: Integer; p_image: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_image: Integer;
   l_width: Integer;
@@ -122,7 +122,7 @@ begin
   l_image := p_image;
   l_width := p_width;
   l_height := p_height;
-  Result := jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), l_image, jl2d(l_width), jl2d(jm_getWidth_0(l_image)), jl2d(l_height), jl2d(jm_getHeight_0(l_image)), 0);
+  Result := jm_createImage2_7__hUODDDDZ__xImageCache_Image_float_float_float_float_boolean(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), l_image, jl2d(l_width), jl2d(jm_getWidth_0(l_image)), jl2d(l_height), jl2d(jm_getHeight_0(l_image)), 0);
   Exit;
 end;
 

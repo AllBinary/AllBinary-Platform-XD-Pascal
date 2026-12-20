@@ -90,7 +90,7 @@ var
   l_size: Integer;
   l_rectangleArray: Integer;
   l_index: Integer;
-  jfirst_N67116: Boolean;
+  jfirst_N67924: Boolean;
 begin
   Result := 0;
   l_graphicsEnvironment := GraphicsEnvironment__s_getLocalGraphicsEnvironment_0();
@@ -116,14 +116,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67116 := True;
+  jfirst_N67924 := True;
   while True do
   begin
-    if (not jfirst_N67116) then
+    if (not jfirst_N67924) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67116 := False;
+    jfirst_N67924 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -35,7 +35,7 @@ begin
   end;
   MotionRectanglesResultsFrameCacheable__initFields(this);
   MotionRectanglesResultsFrameCacheable__uset_frame(this, l_frame);
-  jm_setMotionRectangles_1__hO(this, l_motionRectangles);
+  jm_setMotionRectangles_1__hO__xMotionRectangles(this, l_motionRectangles);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -70,7 +70,7 @@ begin
   Result := MotionRectanglesResultsFrameCacheable__uget_motionRectangles(this);
   Exit;
 end;
-function MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO(this: Integer; p_motionRectangles: Integer): Integer;
+function MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO__xMotionRectangles(this: Integer; p_motionRectangles: Integer): Integer;
 var
   l_motionRectangles: Integer;
 begin
@@ -90,7 +90,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1__hS(l_stringBuffer, jr_classNameOf(this));
+  jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

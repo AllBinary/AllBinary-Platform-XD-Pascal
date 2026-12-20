@@ -70,7 +70,7 @@ begin
   Result := ImageModifierUtil__new_0();
   Exit;
 end;
-function ImageModifierUtil__m_setColor_4__pOOIO(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
+function ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
 var
   l_unusedOriginalImage: Integer;
   l_image: Integer;
@@ -84,7 +84,7 @@ begin
   l_basicColor := p_basicColor;
   Result := 0;
 end;
-function ImageModifierUtil__m_changeColor_4__pOOIO(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
+function ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
 var
   l_unusedOriginalImage: Integer;
   l_image: Integer;
@@ -98,7 +98,7 @@ begin
   l_basicColor := p_basicColor;
   Result := 0;
 end;
-function ImageModifierUtil__m_setAlpha_4__pOOII(this: Integer; p_originalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alpha: Integer): Integer;
+function ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(this: Integer; p_originalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alpha: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -114,7 +114,7 @@ begin
   l_alpha := p_alpha;
   l_alphaF := jl2d(l_alpha);
   l_alphaFloat := jd((jf(l_alphaF) / jf(1132396544)));
-  jm_setAlphaF_4__hOOID(this, l_originalImage, l_image, l_imageIndex, l_alphaFloat);
+  jm_setAlphaF_4__hOOID__xImage_Image_int_float(this, l_originalImage, l_image, l_imageIndex, l_alphaFloat);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -122,7 +122,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_setAlphaF_4__pOOID(this: Integer; p_originalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alpha: Integer): Integer;
+function ImageModifierUtil__m_setAlphaF_4__pOOID__xImage_Image_int_float(this: Integer; p_originalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alpha: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -142,7 +142,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_setAlpha2_4__hOOID(this, l_originalImage, l_image, l_imageIndex, l_alpha);
+    jm_setAlpha2_4__hOOID__xImage_Image_int_float(this, l_originalImage, l_image, l_imageIndex, l_alpha);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -151,7 +151,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_setAlpha2_4__pOOID(this: Integer; p_originalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alpha: Integer): Integer;
+function ImageModifierUtil__m_setAlpha2_4__pOOID__xImage_Image_int_float(this: Integer; p_originalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alpha: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -198,7 +198,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_drawImage_3__hOII(l_canvas, l_originalPlaynImage, 0, 0);
+  jm_drawImage_3__hOII__xImage_int_int(l_canvas, l_originalPlaynImage, 0, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -206,7 +206,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_setAlpha3_2__pOD(this: Integer; p_image: Integer; p_alpha: Integer): Integer;
+function ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float(this: Integer; p_image: Integer; p_alpha: Integer): Integer;
 var
   l_image: Integer;
   l_alpha: Integer;
@@ -242,13 +242,13 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_getImageArray_1__pA(this: Integer; p_originalImageArray: Integer): Integer;
+function ImageModifierUtil__m_getImageArray_1__pA__xImageA(this: Integer; p_originalImageArray: Integer): Integer;
 var
   l_originalImageArray: Integer;
   l_size: Integer;
   l_imageArray: Integer;
   l_index: Integer;
-  jfirst_N79743: Boolean;
+  jfirst_N79856: Boolean;
 begin
   Result := 0;
   l_originalImageArray := p_originalImageArray;
@@ -266,14 +266,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N79743 := True;
+  jfirst_N79856 := True;
   while True do
   begin
-    if (not jfirst_N79743) then
+    if (not jfirst_N79856) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79743 := False;
+    jfirst_N79856 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -297,7 +297,7 @@ begin
   Result := l_imageArray;
   Exit;
 end;
-function ImageModifierUtil__m_handleImage_3__pAIO(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer): Integer;
+function ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer): Integer;
 var
   l_imageArray: Integer;
   l_index: Integer;
@@ -319,7 +319,7 @@ begin
   begin
     if (((jm_isReady_0(l_image3) <> 0) or ((jm_width_0(l_image3) + jm_height_0(l_image3)) <= 0)) or (jm_getName_0(l_image) = jgetf_FROM_DATA(ImageModifierUtil__uget_resourceCallbackStrings(this)))) then
     begin
-      jm_copy_4__hAIOO(this, l_imageArray, l_index, l_image, l_image3);
+      jm_copy_4__hAIOO__xImageA_int_Image_Image(this, l_imageArray, l_index, l_image, l_image3);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -334,7 +334,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_addCallback_1__hO(l_image3, l_callback);
+      jm_addCallback_1__hO__xCallback(l_image3, l_callback);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -353,7 +353,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_copy_4__pAIOO(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer; p_image3: Integer): Integer;
+function ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_playn_core_Image(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer; p_image3: Integer): Integer;
 var
   l_imageArray: Integer;
   l_index: Integer;
@@ -380,7 +380,7 @@ begin
     begin
       Break;
     end;
-    jm_drawImage_4__hOIII(l_graphics, l_image, 0, 0, Anchor__sget_TOP_LEFT());
+    jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_image, 0, 0, Anchor__sget_TOP_LEFT());
     if (jexc <> 0) then
     begin
       Break;
@@ -414,19 +414,19 @@ function ImageModifierUtil__m_reset_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N81621: Boolean;
+  jfirst_N81734: Boolean;
 begin
   Result := 0;
   l_size := jr_alen(ImageModifierUtil__uget_alphaArray(this));
   l_index := 0;
-  jfirst_N81621 := True;
+  jfirst_N81734 := True;
   while True do
   begin
-    if (not jfirst_N81621) then
+    if (not jfirst_N81734) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81621 := False;
+    jfirst_N81734 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -482,7 +482,7 @@ begin
   end;
   Result := this;
 end;
-function ImageModifierUtil_1__m_onSuccess_1__pO(this: Integer; p_resource: Integer): Integer;
+function ImageModifierUtil_1__m_onSuccess_1__pO__xAny(this: Integer; p_resource: Integer): Integer;
 var
   l_resource: Integer;
   l_logUtil: Integer;
@@ -501,7 +501,7 @@ begin
     Result := 0;
     Exit;
   end;
-  ImageModifierUtil_1__u_copy_4__hAIOO(this, ImageModifierUtil_1__uget_c_imageArray(this), ImageModifierUtil_1__uget_c_index(this), ImageModifierUtil_1__uget_c_image(this), ImageModifierUtil_1__uget_c_image3(this));
+  ImageModifierUtil_1__u_copy_4__hAIOO__xImageA_int_Image_Image(this, ImageModifierUtil_1__uget_c_imageArray(this), ImageModifierUtil_1__uget_c_index(this), ImageModifierUtil_1__uget_c_image(this), ImageModifierUtil_1__uget_c_image3(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -509,7 +509,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil_1__m_onFailure_1__pO(this: Integer; p_e: Integer): Integer;
+function ImageModifierUtil_1__m_onFailure_1__pO__xThrowable(this: Integer; p_e: Integer): Integer;
 var
   l_e: Integer;
   l_logUtil: Integer;

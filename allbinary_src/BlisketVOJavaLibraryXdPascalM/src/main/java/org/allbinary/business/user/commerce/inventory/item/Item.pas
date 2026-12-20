@@ -32,7 +32,7 @@ begin
     Exit;
   end;
   Item__initFields(this);
-  jm_setData_1__hO(this, l_itemHashMap);
+  jm_setData_1__hO__xHashMap(this, l_itemHashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -100,7 +100,7 @@ begin
   end;
   Result := this;
 end;
-function Item__m_setData_1__pO(this: Integer; p_itemHashMap: Integer): Integer;
+function Item__m_setData_1__pO__xHashMap(this: Integer; p_itemHashMap: Integer): Integer;
 var
   l_itemHashMap: Integer;
 begin
@@ -136,43 +136,43 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_itemHashMap, StreetAddressData__sget_NAME(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_NAME()));
+  jm_put_2__hSU__xString_Object(l_itemHashMap, StreetAddressData__sget_NAME(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_NAME()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_itemHashMap, StreetAddressData__sget_STREET(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_STREET()));
+  jm_put_2__hSU__xString_Object(l_itemHashMap, StreetAddressData__sget_STREET(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_STREET()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_itemHashMap, StreetAddressData__sget_CITY(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_CITY()));
+  jm_put_2__hSU__xString_Object(l_itemHashMap, StreetAddressData__sget_CITY(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_CITY()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_itemHashMap, StreetAddressData__sget_STATE(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_STATE()));
+  jm_put_2__hSU__xString_Object(l_itemHashMap, StreetAddressData__sget_STATE(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_STATE()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_itemHashMap, StreetAddressData__sget_CODE(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_CODE()));
+  jm_put_2__hSU__xString_Object(l_itemHashMap, StreetAddressData__sget_CODE(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_CODE()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSU(l_itemHashMap, StreetAddressData__sget_COUNTRY(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_COUNTRY()));
+  jm_put_2__hSU__xString_Object(l_itemHashMap, StreetAddressData__sget_COUNTRY(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_COUNTRY()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Item__uset_shippingAddress(this, StreetAddress__new_1(l_itemHashMap));
+  Item__uset_shippingAddress(this, StreetAddress__new_d_1(l_itemHashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -216,7 +216,7 @@ begin
   Item__uset_shippingCost(this, l_value);
   Result := 0;
 end;
-function Item__m_setShippingAddress_1__pO(this: Integer; p_value: Integer): Integer;
+function Item__m_setShippingAddress_1__pO__xStreetAddress(this: Integer; p_value: Integer): Integer;
 var
   l_value: Integer;
 begin

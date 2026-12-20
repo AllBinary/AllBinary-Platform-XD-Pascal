@@ -73,7 +73,7 @@ begin
   Result := AbSqlBean__m_getLargestIntegerInColumnWhere_3__hSSS(this, PaymentData__sget_ID(), UserData__sget_USERNAME(), l_userName);
   Exit;
 end;
-function PaymentEntity__m_setDefault_2__pSO(this: Integer; p_userName: Integer; p_index: Integer): Integer;
+function PaymentEntity__m_setDefault_2__pSO__xString_Integer(this: Integer; p_userName: Integer; p_index: Integer): Integer;
 var
   l_userName: Integer;
   l_index: Integer;
@@ -119,7 +119,7 @@ begin
       begin
         Break;
       end;
-      AbSqlBean__m_updateWhere_2__hOO(this, l_whereKeyAndValue, l_updateKeyAndValue);
+      AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this, l_whereKeyAndValue, l_updateKeyAndValue);
       if (jexc <> 0) then
       begin
         Break;
@@ -135,7 +135,7 @@ begin
     begin
       Break;
     end;
-    AbSqlBean__m_updateWhere_2__hOO(this, l_whereKeyAndValue, l_updateKeyAndValue);
+    AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this, l_whereKeyAndValue, l_updateKeyAndValue);
     if (jexc <> 0) then
     begin
       Break;
@@ -179,9 +179,10 @@ var
   l_paymentList: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N76910: Boolean;
+  jfirst_N78382: Boolean;
   l_paymentHashMap: Integer;
   l_payment: Integer;
+  jreturn_N78630: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -203,7 +204,7 @@ begin
     begin
       Break;
     end;
-    l_paymentList := AbSqlBean__m_getRows_1__hO(this, l_keyAndValue);
+    l_paymentList := AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keyAndValue);
     if (jexc <> 0) then
     begin
       Break;
@@ -214,14 +215,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N76910 := True;
+    jfirst_N78382 := True;
     while True do
     begin
-      if (not jfirst_N76910) then
+      if (not jfirst_N78382) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N76910 := False;
+      jfirst_N78382 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -238,7 +239,7 @@ begin
       end;
       if (l_payment <> 0) then
       begin
-        jm_add_1__hO(l_paymentVector, l_payment);
+        jm_add_1__hO__xPayment(l_paymentVector, l_payment);
         if (jexc <> 0) then
         begin
           Break;
@@ -249,7 +250,12 @@ begin
     begin
       Break;
     end;
-    Result := l_paymentVector;
+    jreturn_N78630 := l_paymentVector;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78630;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -281,6 +287,8 @@ var
   l_paymentHashMap: Integer;
   l_updateKeyAndValue: Integer;
   l_payment: Integer;
+  jreturn_N79339: Integer;
+  jreturn_N79161: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -307,7 +315,7 @@ begin
     begin
       Break;
     end;
-    l_paymentHashMap := AbSqlBean__m_getRow_1__hO(this, l_updateKeyAndValue);
+    l_paymentHashMap := AbSqlBean__m_getRow_1__hO__xHashMap(this, l_updateKeyAndValue);
     if (jexc <> 0) then
     begin
       Break;
@@ -327,12 +335,22 @@ begin
           Break;
         end;
       end;
-      Result := l_payment;
+      jreturn_N79339 := l_payment;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N79339;
       Exit;
     end
     else
     begin
-      Result := 0;
+      jreturn_N79161 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N79161;
       Exit;
     end;
     Break;
@@ -360,7 +378,7 @@ begin
   end;
   Result := 0;
 end;
-function PaymentEntity__m_remove_2__pSO(this: Integer; p_userName: Integer; p_index: Integer): Integer;
+function PaymentEntity__m_remove_2__pSO__xString_Integer(this: Integer; p_userName: Integer; p_index: Integer): Integer;
 var
   l_userName: Integer;
   l_index: Integer;
@@ -382,12 +400,12 @@ begin
     begin
       Break;
     end;
-    jm_put_2__hSO(l_whereHashMap, PaymentData__sget_ID(), jm_toString_0(l_index));
+    jm_put_2__hSO__xString_String(l_whereHashMap, PaymentData__sget_ID(), jm_toString_0(l_index));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    AbSqlBean__m_deleteWhere_1__hO(this, l_whereHashMap);
+    AbSqlBean__m_deleteWhere_1__hO__xHashMap(this, l_whereHashMap);
     if (jexc <> 0) then
     begin
       Break;
@@ -423,7 +441,7 @@ begin
   end;
   Result := 0;
 end;
-function PaymentEntity__m_add_2__pSO(this: Integer; p_userName: Integer; p_paymentInterface: Integer): Integer;
+function PaymentEntity__m_add_2__pSO__xString_PaymentInterface(this: Integer; p_userName: Integer; p_paymentInterface: Integer): Integer;
 var
   l_userName: Integer;
   l_paymentInterface: Integer;
@@ -468,7 +486,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hU(l_vector, jm_getExpiration_0(l_paymentInterface));
+    jm_add_1__hU__xString(l_vector, jm_getExpiration_0(l_paymentInterface));
     if (jexc <> 0) then
     begin
       Break;
@@ -478,7 +496,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hU(l_vector, jm_encrypt_1__hS(SuperCrypt__new_1(l_random), jm_getNumber_0(l_paymentInterface)));
+    jm_add_1__hU__xString(l_vector, jm_encrypt_1__hS(SuperCrypt__new_1(l_random), jm_getNumber_0(l_paymentInterface)));
     if (jexc <> 0) then
     begin
       Break;
@@ -503,7 +521,7 @@ begin
     begin
       Break;
     end;
-    AbSqlBean__m_insert_1__hO(this, l_vector);
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_vector);
     if (jexc <> 0) then
     begin
       Break;
@@ -578,13 +596,13 @@ begin
   Result := AbSqlBean__m_dropTable_0(this);
   Exit;
 end;
-function PaymentEntity__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function PaymentEntity__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
 begin
   Result := 0;
   l_values := p_values;
-  AbSqlBean__m_insert_1__hO(this, l_values);
+  AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
   if (jexc <> 0) then
   begin
     Result := 0;

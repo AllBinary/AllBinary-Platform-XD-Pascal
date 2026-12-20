@@ -57,7 +57,7 @@ begin
     begin
       Break;
     end;
-    l_scrollSelectionForm := RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label, l_items);
+    l_scrollSelectionForm := RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA(l_label, l_items);
     if (jexc <> 0) then
     begin
       Break;
@@ -104,7 +104,7 @@ begin
   end;
   Result := this;
 end;
-function AdvancedRTSLayerFormFactory__m_getInstance_1__pO(this: Integer; p_rtsLayer: Integer): Integer;
+function AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer(this: Integer; p_rtsLayer: Integer): Integer;
 var
   l_rtsLayer: Integer;
 begin

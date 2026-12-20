@@ -114,7 +114,7 @@ begin
     Exit;
   end;
   RootStoreCategoryPropertiesFactory__initFields(this);
-  RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_2(l_transformInfoInterface, l_node));
+  RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_b_2(l_transformInfoInterface, l_node));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -152,7 +152,7 @@ begin
     Exit;
   end;
   RootStoreCategoryPropertiesFactory__initFields(this);
-  RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_2(l_transformInfoInterface, l_categoryPropertiesHashMap));
+  RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_c_2(l_transformInfoInterface, l_categoryPropertiesHashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -177,13 +177,19 @@ begin
 end;
 function RootStoreCategoryPropertiesFactory__m_getInstance_0(this: Integer): Integer;
 var
+  jreturn_N72247: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := RootStoreCategoryPropertiesFactory__uget_categoryPropertiesInterface(this);
+    jreturn_N72247 := RootStoreCategoryPropertiesFactory__uget_categoryPropertiesInterface(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72247;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

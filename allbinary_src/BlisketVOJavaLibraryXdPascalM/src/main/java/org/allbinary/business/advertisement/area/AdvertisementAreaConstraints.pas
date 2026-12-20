@@ -68,7 +68,7 @@ begin
   end;
   Result := this;
 end;
-function AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO(this: Integer; p_displayInBrowserContraintsInterface: Integer): Integer;
+function AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO__xDisplayInBrowserContraintsInterface(this: Integer; p_displayInBrowserContraintsInterface: Integer): Integer;
 var
   l_displayInBrowserContraintsInterface: Integer;
 begin
@@ -77,7 +77,7 @@ begin
   AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface(this, l_displayInBrowserContraintsInterface);
   Result := 0;
 end;
-function AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO(this: Integer; p_twoDimensionConstraintsInterface: Integer): Integer;
+function AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO__xTwoDimensionalConstraintInterface(this: Integer; p_twoDimensionConstraintsInterface: Integer): Integer;
 var
   l_twoDimensionConstraintsInterface: Integer;
 begin

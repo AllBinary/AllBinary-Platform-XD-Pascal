@@ -118,21 +118,21 @@ var
   l_colorAsInt: Integer;
   l_basicColor: Integer;
   l_index: Integer;
-  jfirst_N66581: Boolean;
+  jfirst_N66862: Boolean;
   l_ALPHA_MASK: Integer;
 begin
   Result := 0;
   l_colorAsInt := p_colorAsInt;
   l_basicColor := 0;
   l_index := 0;
-  jfirst_N66581 := True;
+  jfirst_N66862 := True;
   while True do
   begin
-    if (not jfirst_N66581) then
+    if (not jfirst_N66862) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66581 := False;
+    jfirst_N66862 := False;
     if (not (l_index < SmallBasicColorCacheFactory__uget_SIZE(this))) then
     begin
       Break;

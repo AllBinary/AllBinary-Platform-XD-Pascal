@@ -185,14 +185,14 @@ begin
     end;
     if (l_componentNode <> 0) then
     begin
-      jm_removeChild_1__hO(l_document, l_componentNode);
+      jm_removeChild_1__hO__xNode(l_document, l_componentNode);
       if (jexc <> 0) then
       begin
         Result := 0;
         Exit;
       end;
     end;
-    jm_appendChild_1__hU(jm_item_1__hI(l_parentComponentsNodeList, 0), jm_toXmlNode_1__hO(TransformInfoDomNodeView__new_1(l_aParentViewName), l_document));
+    jm_appendChild_1__hU__xNode(jm_item_1__hI(l_parentComponentsNodeList, 0), jm_toXmlNode_1__hO__xDocument(TransformInfoDomNodeView__new_b_1(l_aParentViewName), l_document));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -222,19 +222,19 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_appendChild_1__hO(l_objectConfigNode, l_parentComponentsNode);
+    jm_appendChild_1__hO__xNode(l_objectConfigNode, l_parentComponentsNode);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    l_transformInfoDomNodeView := TransformInfoDomNodeView__new_1(l_aParentViewName);
+    l_transformInfoDomNodeView := TransformInfoDomNodeView__new_b_1(l_aParentViewName);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_appendChild_1__hU(l_parentComponentsNode, jm_toXmlNode_1__hO(l_transformInfoDomNodeView, l_document));
+    jm_appendChild_1__hU__xNode(l_parentComponentsNode, jm_toXmlNode_1__hO__xDocument(l_transformInfoDomNodeView, l_document));
     if (jexc <> 0) then
     begin
       Result := 0;

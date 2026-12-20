@@ -101,7 +101,7 @@ begin
   end;
   Result := this;
 end;
-function NotificationUtil__m_notify_3__pOSS(this: Integer; p_command: Integer; p_resource: Integer; p_message: Integer): Integer;
+function NotificationUtil__m_notify_3__pOSS__xCommand_String_String(this: Integer; p_command: Integer; p_resource: Integer; p_message: Integer): Integer;
 var
   l_command: Integer;
   l_resource: Integer;
@@ -127,7 +127,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_intent := jm_getIntent_1__hO(CommandUriAction__s_getInstance_0(), l_command);
+  l_intent := jm_getIntent_1__hO__xCommand(CommandUriAction__s_getInstance_0(), l_command);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -156,7 +156,7 @@ begin
   begin
     jt_0 := 0;
   end;
-  l_pendingIntent := PendingIntent__s_getActivity_4__hOIOI(jt_1, 0, jt_2, jt_0);
+  l_pendingIntent := PendingIntent__s_getActivity_4__hOIOI__xContext_int_Intent_int(jt_1, 0, jt_2, jt_0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -179,7 +179,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_build_5__hOOSOO(NotificationUtil__uget_notificationBuilder(this), l_context, l_command, l_message, l_integer, l_pendingIntent);
+  jm_build_5__hOOSOO__xContext_Command_String_Integer_PendingIntent(NotificationUtil__uget_notificationBuilder(this), l_context, l_command, l_message, l_integer, l_pendingIntent);
   if (jexc <> 0) then
   begin
     Result := 0;

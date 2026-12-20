@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer; p_group: Integer): Integer;
+function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS__xAbeClientInformationInterface_TransformInfoInterface_String(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer; p_group: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_transformInfoInterface: Integer;
@@ -101,7 +101,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_result := jm_generateComponentsFromObjectConfig_4__hOOOS(this, l_abeClientInformation, l_transformInfoObjectConfigInterface, l_transformInfoInterface, l_group);
+  l_result := jm_generateComponentsFromObjectConfig_4__hOOOS__xAbeClientInformationInterface_TransformInfoObjectConfigInterface_TransformInfoInterface_String(this, l_abeClientInformation, l_transformInfoObjectConfigInterface, l_transformInfoInterface, l_group);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -119,7 +119,7 @@ begin
   Result := l_result;
   Exit;
 end;
-function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS(this: Integer; p_abeClientInformation: Integer; p_transformInfoObjectConfigInterface: Integer; p_transformInfoInterface: Integer; p_group: Integer): Integer;
+function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS__xAbeClientInformationInterface_TransformInfoObjectConfigInterface_TransformInfoInterface_String(this: Integer; p_abeClientInformation: Integer; p_transformInfoObjectConfigInterface: Integer; p_transformInfoInterface: Integer; p_group: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_transformInfoObjectConfigInterface: Integer;
@@ -129,7 +129,7 @@ var
   l_stringBuffer: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70642: Boolean;
+  jfirst_N70752: Boolean;
   l_transformInfoObjectConfigComponent: Integer;
 begin
   Result := 0;
@@ -207,14 +207,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70642 := True;
+  jfirst_N70752 := True;
   while True do
   begin
-    if (not jfirst_N70642) then
+    if (not jfirst_N70752) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70642 := False;
+    jfirst_N70752 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -224,7 +224,7 @@ begin
     begin
       Break;
     end;
-    jm_generate_3__hOOO(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_transformInfoObjectConfigComponent, l_transformInfoInterface);
+    jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_transformInfoObjectConfigComponent, l_transformInfoInterface);
     if (jexc <> 0) then
     begin
       Break;

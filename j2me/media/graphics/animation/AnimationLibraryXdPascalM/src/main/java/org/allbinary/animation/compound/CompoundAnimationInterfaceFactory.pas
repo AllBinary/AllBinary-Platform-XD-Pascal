@@ -59,7 +59,7 @@ var
   l_size: Integer;
   l_animationInterfaceArray: Integer;
   l_index: Integer;
-  jfirst_N66797: Boolean;
+  jfirst_N67160: Boolean;
 begin
   Result := 0;
   l_instanceId := p_instanceId;
@@ -71,14 +71,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N66797 := True;
+  jfirst_N67160 := True;
   while True do
   begin
-    if (not jfirst_N66797) then
+    if (not jfirst_N67160) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66797 := False;
+    jfirst_N67160 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -126,20 +126,20 @@ var
   l_scaleProperties: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67325: Boolean;
+  jfirst_N67688: Boolean;
 begin
   Result := 0;
   l_scaleProperties := p_scaleProperties;
   l_size := jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this));
   l_index := 0;
-  jfirst_N67325 := True;
+  jfirst_N67688 := True;
   while True do
   begin
-    if (not jfirst_N67325) then
+    if (not jfirst_N67688) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67325 := False;
+    jfirst_N67688 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

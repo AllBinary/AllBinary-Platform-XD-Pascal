@@ -142,7 +142,7 @@ begin
   end;
   Result := this;
 end;
-function GenericStoreTransformInfoObjectConfig__m_generate_1__pO(this: Integer; p_objectConfigDocument: Integer): Integer;
+function GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument(this: Integer; p_objectConfigDocument: Integer): Integer;
 var
   l_objectConfigDocument: Integer;
   l_stringBuffer: Integer;
@@ -197,22 +197,22 @@ begin
     Result := 0;
     Exit;
   end;
-  l_objectConfigDocumentString := XmlDocumentHelper__s_toString_1__hO(l_objectConfigDocument);
+  l_objectConfigDocumentString := XmlDocumentHelper__s_toString_1__hO__xDocument(l_objectConfigDocument);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_replaceHashMap := jm_createReplaceHashMap_2__hOS(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString);
+  l_replaceHashMap := jm_createReplaceHashMap_2__hOS__xTransformInfoHttp_String(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  Result := jm_generate_2__hSO(this, l_objectConfigDocumentString, l_replaceHashMap);
+  Result := jm_generate_2__hSO__xString_HashMap(this, l_objectConfigDocumentString, l_replaceHashMap);
   Exit;
 end;
-function GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS(this: Integer; p_transformInfoHttpStoreInterface: Integer; p_objectConfigDocumentString: Integer): Integer;
+function GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS__xTransformInfoHttp_String(this: Integer; p_transformInfoHttpStoreInterface: Integer; p_objectConfigDocumentString: Integer): Integer;
 var
   l_transformInfoHttpStoreInterface: Integer;
   l_objectConfigDocumentString: Integer;
@@ -230,7 +230,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_hashMap := jm_createHashMap_2__hOS(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString);
+  l_hashMap := jm_createHashMap_2__hOS__xTransformInfoHttp_String(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -263,7 +263,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS(this: Integer; p_transformInfoHttpStoreInterface: Integer; p_objectConfigDocumentString: Integer): Integer;
+function GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHttp_String(this: Integer; p_transformInfoHttpStoreInterface: Integer; p_objectConfigDocumentString: Integer): Integer;
 var
   l_transformInfoHttpStoreInterface: Integer;
   l_objectConfigDocumentString: Integer;
@@ -297,7 +297,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_templateNameOverride := jm_getNonNull_1__hO(StringUtil__s_getInstance_0(), jm_get_1__hS(l_propertiesHashMap, jgetf_PARTIAL(TransformInfoData__s_getInstance_0())));
+  l_templateNameOverride := jm_getNonNull_1__hO__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(l_propertiesHashMap, jgetf_PARTIAL(TransformInfoData__s_getInstance_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -372,7 +372,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function GenericStoreTransformInfoObjectConfig__m_generate_2__pSO(this: Integer; p_objectConfigDocumentString: Integer; p_hashMap: Integer): Integer;
+function GenericStoreTransformInfoObjectConfig__m_generate_2__pSO__xString_HashMap(this: Integer; p_objectConfigDocumentString: Integer; p_hashMap: Integer): Integer;
 var
   l_objectConfigDocumentString: Integer;
   l_hashMap: Integer;
@@ -396,7 +396,7 @@ begin
   end;
   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
   begin
-    jm_putF_3__hSOS(GenericStoreTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jls_29b3d12a3ed7ae73), XmlDocumentHelper__s_toString_1__hO(l_newObjectConfigDocument)), this, jr_str(jls_5af88faf08a9099a));
+    jm_putF_3__hSOS(GenericStoreTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jls_29b3d12a3ed7ae73), XmlDocumentHelper__s_toString_1__hO__xDocument(l_newObjectConfigDocument)), this, jr_str(jls_5af88faf08a9099a));
     if (jexc <> 0) then
     begin
       Result := 0;

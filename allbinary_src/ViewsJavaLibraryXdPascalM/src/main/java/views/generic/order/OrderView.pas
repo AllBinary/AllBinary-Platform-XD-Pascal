@@ -101,18 +101,19 @@ begin
   end;
   Result := 0;
 end;
-function OrderView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function OrderView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_orderHistoryNode: Integer;
   l_node: Integer;
+  jreturn_N74010: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_document := p_document;
   while True do
   begin
-    l_orderHistoryNode := jm_toXmlNode_1__hO(OrderView__uget_orderHistory(this), l_document);
+    l_orderHistoryNode := jm_toXmlNode_1__hO__xDocument(OrderView__uget_orderHistory(this), l_document);
     if (jexc <> 0) then
     begin
       Break;
@@ -122,17 +123,22 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_orderHistoryNode, jm_toXmlNode_1__hO(OrderView__uget_basketReview(this), l_document));
+    jm_appendChild_1__hU__xNode(l_orderHistoryNode, jm_toXmlNode_1__hO__xDocument(OrderView__uget_basketReview(this), l_document));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hO(l_node, l_orderHistoryNode);
+    jm_appendChild_1__hO__xNode(l_node, l_orderHistoryNode);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := l_node;
+    jreturn_N74010 := l_node;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74010;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -161,7 +167,7 @@ end;
 function OrderView__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, this);
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -171,6 +177,7 @@ begin
 end;
 function OrderView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N74316: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -181,7 +188,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N74316 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74316;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

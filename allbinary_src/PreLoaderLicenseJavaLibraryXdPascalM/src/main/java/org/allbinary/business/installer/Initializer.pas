@@ -94,7 +94,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72888: Boolean;
+  jfirst_N73831: Boolean;
   l_key: Integer;
   l_values: Integer;
 begin
@@ -133,14 +133,14 @@ begin
   end;
   l_size := jr_alen(l_keyArray);
   l_index := 0;
-  jfirst_N72888 := True;
+  jfirst_N73831 := True;
   while True do
   begin
-    if (not jfirst_N72888) then
+    if (not jfirst_N73831) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72888 := False;
+    jfirst_N73831 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -155,7 +155,7 @@ begin
     begin
       Break;
     end;
-    jm_put_2__hOO(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
+    jm_put_2__hOO__xString_String(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)));
     if (jexc <> 0) then
     begin
       Break;
@@ -196,7 +196,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_getFormData_1__hO(this, l_hashMap);
+  jm_getFormData_1__hO__xHashMap(this, l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -232,7 +232,7 @@ begin
     Exit;
   end;
   Initializer__initFields(this);
-  jm_getFormData_1__hO(this, l_initHashMap);
+  jm_getFormData_1__hO__xHashMap(this, l_initHashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -255,7 +255,7 @@ begin
   end;
   Result := this;
 end;
-function Initializer__m_getFormData_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function Initializer__m_getFormData_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
   l_initializerData: Integer;
@@ -468,6 +468,7 @@ end;
 function Initializer__m_isJdbcDriverValid_1__pS(this: Integer; p_jdbcDriverClassPathString: Integer): Integer;
 var
   l_jdbcDriverClassPathString: Integer;
+  jreturn_N77036: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -480,7 +481,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N77036 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77036;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -727,7 +733,7 @@ begin
   if (jm_isJdbcDriverValid_1__hS(this, Initializer__uget_userJdbcDriver(this)) = 0) then
   begin
     l_isJdbcDriversValid := 0;
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_userJdbcDriver(this))));
+    jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_userJdbcDriver(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -770,7 +776,7 @@ begin
   if (jm_isJdbcDriverValid_1__hS(this, Initializer__uget_historyJdbcDriver(this)) = 0) then
   begin
     l_isJdbcDriversValid := 0;
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_historyJdbcDriver(this))));
+    jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_historyJdbcDriver(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -807,7 +813,7 @@ begin
   if (jm_isJdbcDriverValid_1__hS(this, Initializer__uget_logJdbcDriver(this)) = 0) then
   begin
     l_isJdbcDriversValid := 0;
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_logJdbcDriver(this))));
+    jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_logJdbcDriver(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -844,7 +850,7 @@ begin
   if (jm_isJdbcDriverValid_1__hS(this, Initializer__uget_inventoryJdbcDriver(this)) = 0) then
   begin
     l_isJdbcDriversValid := 0;
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_inventoryJdbcDriver(this))));
+    jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_inventoryJdbcDriver(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -881,7 +887,7 @@ begin
   if (jm_isJdbcDriverValid_1__hS(this, Initializer__uget_staticPagesJdbcDriver(this)) = 0) then
   begin
     l_isJdbcDriversValid := 0;
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_staticPagesJdbcDriver(this))));
+    jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_staticPagesJdbcDriver(this)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -917,7 +923,7 @@ begin
   end;
   if (l_isJdbcDriversValid = 0) then
   begin
-    jm_append_1(l_stringBuffer, jr_strOf(Initializer__u_getJdbcDriverSolutionInfo_0(this)));
+    jm_append_1__hO(l_stringBuffer, Initializer__u_getJdbcDriverSolutionInfo_0(this));
     if (jexc <> 0) then
     begin
       Result := 0;

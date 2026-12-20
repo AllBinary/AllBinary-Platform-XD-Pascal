@@ -73,7 +73,7 @@ begin
   Result := OpenGLESImageExclusionUtil__sget_instance();
   Exit;
 end;
-function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(this: Integer; p_image: Integer): Integer;
+function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage(this: Integer; p_image: Integer): Integer;
 var
   l_image: Integer;
 begin

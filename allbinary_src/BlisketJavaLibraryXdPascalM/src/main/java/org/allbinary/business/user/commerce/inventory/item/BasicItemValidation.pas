@@ -70,7 +70,30 @@ begin
 end;
 function BasicItemValidation__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N71349: Integer;
   l_stringValidationUtil: Integer;
+  jreturn_N71498: Integer;
+  jreturn_N71650: Integer;
+  jreturn_N71756: Integer;
+  jreturn_N71908: Integer;
+  jreturn_N72014: Integer;
+  jreturn_N72161: Integer;
+  jreturn_N72267: Integer;
+  jreturn_N72419: Integer;
+  jreturn_N72571: Integer;
+  jreturn_N72723: Integer;
+  jreturn_N72875: Integer;
+  jreturn_N73031: Integer;
+  jreturn_N73183: Integer;
+  jreturn_N73335: Integer;
+  jreturn_N73430: Integer;
+  jreturn_N73586: Integer;
+  jreturn_N73742: Integer;
+  jreturn_N73894: Integer;
+  jreturn_N74046: Integer;
+  jreturn_N74198: Integer;
+  jreturn_N74350: Integer;
+  jreturn_N74373: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -78,7 +101,12 @@ begin
   begin
     if (((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())) then
     begin
-      Result := 0;
+      jreturn_N71349 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71349;
       Exit;
     end;
     l_stringValidationUtil := StringValidationUtil__s_getInstance_0();
@@ -88,110 +116,220 @@ begin
     end;
     if ((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) <> 0) and (jm_isNumber_1__hS(l_stringValidationUtil, jm_getId_0(BasicItemValidation__uget_itemInterface(this))) = 0)) then
     begin
-      Result := 0;
+      jreturn_N71498 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71498;
       Exit;
     end;
     if (((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())) then
     begin
-      Result := 0;
+      jreturn_N71650 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71650;
       Exit;
     end;
     if ((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) <> 0) and (jm_isNumber_1__hS(l_stringValidationUtil, jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) = 0)) then
     begin
-      Result := 0;
+      jreturn_N71756 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71756;
       Exit;
     end;
     if (((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())) then
     begin
-      Result := 0;
+      jreturn_N71908 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71908;
       Exit;
     end;
     if ((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) <> 0) and (jm_isNumber_1__hS(l_stringValidationUtil, jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) = 0)) then
     begin
-      Result := 0;
+      jreturn_N72014 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72014;
       Exit;
     end;
     if (((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) > BasicItemValidation__uget_MAXWEIGHT(this))) then
     begin
-      Result := 0;
+      jreturn_N72161 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72161;
       Exit;
     end;
     if ((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) <> 0) and (jm_isNumber_1__hS(l_stringValidationUtil, jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) = 0)) then
     begin
-      Result := 0;
+      jreturn_N72267 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72267;
       Exit;
     end;
     if (((jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())) then
     begin
-      Result := 0;
+      jreturn_N72419 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72419;
       Exit;
     end;
     if (((jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())) then
     begin
-      Result := 0;
+      jreturn_N72571 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72571;
       Exit;
     end;
     if (((jm_getSummary_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())) then
     begin
-      Result := 0;
+      jreturn_N72723 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72723;
       Exit;
     end;
     if (((jm_getDescription_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXBLOB())) then
     begin
-      Result := 0;
+      jreturn_N72875 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72875;
       Exit;
     end;
     if (((jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())) then
     begin
-      Result := 0;
+      jreturn_N73031 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73031;
       Exit;
     end;
     if (((jm_getCategory_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())) then
     begin
-      Result := 0;
+      jreturn_N73183 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73183;
       Exit;
     end;
     if (((jm_getType_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())) then
     begin
-      Result := 0;
+      jreturn_N73335 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73335;
       Exit;
     end;
     if ((jm_getPrice_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_isValid_0(jm_getPrice_0(BasicItemValidation__uget_itemInterface(this))) = 0)) then
     begin
-      Result := 0;
+      jreturn_N73430 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73430;
       Exit;
     end;
     if (((jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())) then
     begin
-      Result := 0;
+      jreturn_N73586 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73586;
       Exit;
     end;
     if (((jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())) then
     begin
-      Result := 0;
+      jreturn_N73742 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73742;
       Exit;
     end;
     if (((jm_getGroups_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())) then
     begin
-      Result := 0;
+      jreturn_N73894 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73894;
       Exit;
     end;
     if (((jm_getOptions_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())) then
     begin
-      Result := 0;
+      jreturn_N74046 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N74046;
       Exit;
     end;
     if (((jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())) then
     begin
-      Result := 0;
+      jreturn_N74198 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N74198;
       Exit;
     end;
     if (((jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this)) = 0) or (jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) < 1)) or (jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())) then
     begin
-      Result := 0;
+      jreturn_N74350 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N74350;
       Exit;
     end;
-    Result := 1;
+    jreturn_N74373 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74373;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -221,6 +359,7 @@ function BasicItemValidation__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_stringValidationUtil: Integer;
+  jreturn_N78487: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -412,7 +551,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N78487 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78487;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -444,7 +588,7 @@ begin
   Result := 0;
   Exit;
 end;
-function BasicItemValidation__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function BasicItemValidation__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

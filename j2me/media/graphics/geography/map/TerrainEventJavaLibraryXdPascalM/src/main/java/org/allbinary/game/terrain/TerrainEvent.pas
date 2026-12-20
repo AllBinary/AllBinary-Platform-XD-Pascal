@@ -99,7 +99,7 @@ begin
   Result := TerrainEvent__uget_basicTerrainInfo(this);
   Exit;
 end;
-function TerrainEvent__m_setBasicTerrainInfo_1__pO(this: Integer; p_basicTerrainInfo: Integer): Integer;
+function TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo(this: Integer; p_basicTerrainInfo: Integer): Integer;
 var
   l_basicTerrainInfo: Integer;
 begin
@@ -108,7 +108,7 @@ begin
   TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo);
   Result := 0;
 end;
-function TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO(this: Integer; p_basicTerrainInfo: Integer): Integer;
+function TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo(this: Integer; p_basicTerrainInfo: Integer): Integer;
 var
   l_basicTerrainInfo: Integer;
 begin

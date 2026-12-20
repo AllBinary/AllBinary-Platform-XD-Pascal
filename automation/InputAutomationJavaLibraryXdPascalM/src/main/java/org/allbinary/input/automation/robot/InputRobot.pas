@@ -102,7 +102,7 @@ begin
   Result := l_point;
   Exit;
 end;
-function InputRobot__m_mouseMoveToTarget_3__pOOO(this: Integer; p_rectangle: Integer; p_x: Integer; p_y: Integer): Integer;
+function InputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer(this: Integer; p_rectangle: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_rectangle: Integer;
   l_x: Integer;
@@ -114,7 +114,7 @@ begin
   l_rectangle := p_rectangle;
   l_x := p_x;
   l_y := p_y;
-  l_point := PointHelper__s_getCenterPoint_1__hO(l_rectangle);
+  l_point := PointHelper__s_getCenterPoint_1__hO__xRectangle(l_rectangle);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -126,7 +126,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_message := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_c541dc0c28290150)), jgetf_x(l_point)), jr_str(jls_124b91c92029e836)), jgetf_y(l_point)), jr_str(jls_93ba7cbdeaa9bb10)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_rectangle)));
+  l_message := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_c541dc0c28290150)), jgetf_x(l_point)), jr_str(jls_124b91c92029e836)), jgetf_y(l_point)), jr_str(jls_93ba7cbdeaa9bb10)), jm_toString_1__hO__xRectangle(StringUtil__s_getInstance_0(), l_rectangle)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -140,7 +140,7 @@ begin
   end;
   Result := 0;
 end;
-function InputRobot__m_mouseMove_1__pO(this: Integer; p_point: Integer): Integer;
+function InputRobot__m_mouseMove_1__pO__xPoint(this: Integer; p_point: Integer): Integer;
 var
   l_point: Integer;
 begin
@@ -183,13 +183,13 @@ begin
   end;
   Result := 0;
 end;
-function InputRobot__m_mouseMoveToTarget_1__pO(this: Integer; p_rectangle: Integer): Integer;
+function InputRobot__m_mouseMoveToTarget_1__pO__xRectangle(this: Integer; p_rectangle: Integer): Integer;
 var
   l_rectangle: Integer;
 begin
   Result := 0;
   l_rectangle := p_rectangle;
-  jm_mouseMoveToTarget_3__hOII(this, l_rectangle, 0, 0);
+  jm_mouseMoveToTarget_3__hOII__xRectangle_int_int(this, l_rectangle, 0, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -197,22 +197,22 @@ begin
   end;
   Result := 0;
 end;
-function InputRobot__m_createScreenCapture_1__pO(this: Integer; p_screenRect: Integer): Integer;
+function InputRobot__m_createScreenCapture_1__pO__xRectangle(this: Integer; p_screenRect: Integer): Integer;
 var
   l_screenRect: Integer;
 begin
   Result := 0;
   l_screenRect := p_screenRect;
-  Result := jm_createScreenCapture_1__hO(InputRobot__uget_robot(this), l_screenRect);
+  Result := jm_createScreenCapture_1__hO__xRectangle(InputRobot__uget_robot(this), l_screenRect);
   Exit;
 end;
-function InputRobot__m_delay_1__pO(this: Integer; p_ms: Integer): Integer;
+function InputRobot__m_delay_1__pO__xInteger(this: Integer; p_ms: Integer): Integer;
 var
   l_ms: Integer;
 begin
   Result := 0;
   l_ms := p_ms;
-  jm_delay_1__hO(InputRobot__uget_robot(this), l_ms);
+  jm_delay_1__hO__xInteger(InputRobot__uget_robot(this), l_ms);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -226,7 +226,7 @@ begin
   Result := jm_getAutoDelay_0(InputRobot__uget_robot(this));
   Exit;
 end;
-function InputRobot__m_getPixelColor_2__pOO(this: Integer; p_x: Integer; p_y: Integer): Integer;
+function InputRobot__m_getPixelColor_2__pOO__xInteger_Integer(this: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_x: Integer;
   l_y: Integer;
@@ -234,7 +234,7 @@ begin
   Result := 0;
   l_x := p_x;
   l_y := p_y;
-  Result := jm_getPixelColor_2__hOO(InputRobot__uget_robot(this), l_x, l_y);
+  Result := jm_getPixelColor_2__hOO__xInteger_Integer(InputRobot__uget_robot(this), l_x, l_y);
   Exit;
 end;
 function InputRobot__m_isAutoWaitForIdle_0(this: Integer): Integer;
@@ -243,13 +243,13 @@ begin
   Result := jm_isAutoWaitForIdle_0(InputRobot__uget_robot(this));
   Exit;
 end;
-function InputRobot__m_keyPress_1__pO(this: Integer; p_keycode: Integer): Integer;
+function InputRobot__m_keyPress_1__pO__xInteger(this: Integer; p_keycode: Integer): Integer;
 var
   l_keycode: Integer;
 begin
   Result := 0;
   l_keycode := p_keycode;
-  jm_keyPress_1__hO(InputRobot__uget_robot(this), l_keycode);
+  jm_keyPress_1__hO__xInteger(InputRobot__uget_robot(this), l_keycode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -257,13 +257,13 @@ begin
   end;
   Result := 0;
 end;
-function InputRobot__m_keyRelease_1__pO(this: Integer; p_keycode: Integer): Integer;
+function InputRobot__m_keyRelease_1__pO__xInteger(this: Integer; p_keycode: Integer): Integer;
 var
   l_keycode: Integer;
 begin
   Result := 0;
   l_keycode := p_keycode;
-  jm_keyRelease_1__hO(InputRobot__uget_robot(this), l_keycode);
+  jm_keyRelease_1__hO__xInteger(InputRobot__uget_robot(this), l_keycode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -271,7 +271,7 @@ begin
   end;
   Result := 0;
 end;
-function InputRobot__m_mouseMove_2__pOO(this: Integer; p_x: Integer; p_y: Integer): Integer;
+function InputRobot__m_mouseMove_2__pOO__xInteger_Integer(this: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_x: Integer;
   l_y: Integer;
@@ -279,7 +279,7 @@ begin
   Result := 0;
   l_x := p_x;
   l_y := p_y;
-  jm_mouseMove_2__hOO(InputRobot__uget_robot(this), l_x, l_y);
+  jm_mouseMove_2__hOO__xInteger_Integer(InputRobot__uget_robot(this), l_x, l_y);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -287,13 +287,13 @@ begin
   end;
   Result := 0;
 end;
-function InputRobot__m_mousePress_1__pO(this: Integer; p_buttons: Integer): Integer;
+function InputRobot__m_mousePress_1__pO__xInteger(this: Integer; p_buttons: Integer): Integer;
 var
   l_buttons: Integer;
 begin
   Result := 0;
   l_buttons := p_buttons;
-  jm_mousePress_1__hO(InputRobot__uget_robot(this), l_buttons);
+  jm_mousePress_1__hO__xInteger(InputRobot__uget_robot(this), l_buttons);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -301,13 +301,13 @@ begin
   end;
   Result := 0;
 end;
-function InputRobot__m_mouseRelease_1__pO(this: Integer; p_buttons: Integer): Integer;
+function InputRobot__m_mouseRelease_1__pO__xInteger(this: Integer; p_buttons: Integer): Integer;
 var
   l_buttons: Integer;
 begin
   Result := 0;
   l_buttons := p_buttons;
-  jm_mouseRelease_1__hO(InputRobot__uget_robot(this), l_buttons);
+  jm_mouseRelease_1__hO__xInteger(InputRobot__uget_robot(this), l_buttons);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -315,13 +315,13 @@ begin
   end;
   Result := 0;
 end;
-function InputRobot__m_mouseWheel_1__pO(this: Integer; p_wheelAmt: Integer): Integer;
+function InputRobot__m_mouseWheel_1__pO__xInteger(this: Integer; p_wheelAmt: Integer): Integer;
 var
   l_wheelAmt: Integer;
 begin
   Result := 0;
   l_wheelAmt := p_wheelAmt;
-  jm_mouseWheel_1__hO(InputRobot__uget_robot(this), l_wheelAmt);
+  jm_mouseWheel_1__hO__xInteger(InputRobot__uget_robot(this), l_wheelAmt);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -329,13 +329,13 @@ begin
   end;
   Result := 0;
 end;
-function InputRobot__m_setAutoDelay_1__pO(this: Integer; p_ms: Integer): Integer;
+function InputRobot__m_setAutoDelay_1__pO__xInteger(this: Integer; p_ms: Integer): Integer;
 var
   l_ms: Integer;
 begin
   Result := 0;
   l_ms := p_ms;
-  jm_setAutoDelay_1__hO(InputRobot__uget_robot(this), l_ms);
+  jm_setAutoDelay_1__hO__xInteger(InputRobot__uget_robot(this), l_ms);
   if (jexc <> 0) then
   begin
     Result := 0;

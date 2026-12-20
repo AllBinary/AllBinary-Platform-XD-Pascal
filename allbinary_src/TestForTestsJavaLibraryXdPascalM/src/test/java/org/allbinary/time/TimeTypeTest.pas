@@ -88,8 +88,8 @@ end;
 function TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(this: Integer): Integer;
 var
   jt_0: Integer;
-  jiterable_N67060: Integer;
-  jiterator_N67060: Integer;
+  jiterable_N67408: Integer;
+  jiterator_N67408: Integer;
   l_h: Integer;
   l_util: Integer;
 begin
@@ -101,11 +101,11 @@ begin
   jr_aput(jt_0, 3, 3);
   jr_aput(jt_0, 4, 4);
   jr_aput(jt_0, 5, 5);
-  jiterable_N67060 := jt_0;
-  jiterator_N67060 := jm_iterator_0(jiterable_N67060);
-  while ((jexc = 0) and (jm_hasNext_0(jiterator_N67060) <> 0)) do
+  jiterable_N67408 := jt_0;
+  jiterator_N67408 := jm_iterator_0(jiterable_N67408);
+  while ((jexc = 0) and (jm_hasNext_0(jiterator_N67408) <> 0)) do
   begin
-    l_h := jm_next_0(jiterator_N67060);
+    l_h := jm_next_0(jiterator_N67408);
     l_util := TestableTimeTypeUtil__new_1(l_h);
     if (jexc <> 0) then
     begin
@@ -127,8 +127,8 @@ end;
 function TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(this: Integer): Integer;
 var
   jt_0: Integer;
-  jiterable_N67282: Integer;
-  jiterator_N67282: Integer;
+  jiterable_N67630: Integer;
+  jiterator_N67630: Integer;
   l_h: Integer;
   l_util: Integer;
 begin
@@ -139,11 +139,11 @@ begin
   jr_aput(jt_0, 2, 21);
   jr_aput(jt_0, 3, 22);
   jr_aput(jt_0, 4, 23);
-  jiterable_N67282 := jt_0;
-  jiterator_N67282 := jm_iterator_0(jiterable_N67282);
-  while ((jexc = 0) and (jm_hasNext_0(jiterator_N67282) <> 0)) do
+  jiterable_N67630 := jt_0;
+  jiterator_N67630 := jm_iterator_0(jiterable_N67630);
+  while ((jexc = 0) and (jm_hasNext_0(jiterator_N67630) <> 0)) do
   begin
-    l_h := jm_next_0(jiterator_N67282);
+    l_h := jm_next_0(jiterator_N67630);
     l_util := TestableTimeTypeUtil__new_1(l_h);
     if (jexc <> 0) then
     begin
@@ -165,8 +165,8 @@ end;
 function TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0(this: Integer): Integer;
 var
   jt_0: Integer;
-  jiterable_N67500: Integer;
-  jiterator_N67500: Integer;
+  jiterable_N67848: Integer;
+  jiterator_N67848: Integer;
   l_h: Integer;
   l_util: Integer;
 begin
@@ -174,11 +174,11 @@ begin
   jt_0 := jr_newArray(2);
   jr_aput(jt_0, 0, 6);
   jr_aput(jt_0, 1, 18);
-  jiterable_N67500 := jt_0;
-  jiterator_N67500 := jm_iterator_0(jiterable_N67500);
-  while ((jexc = 0) and (jm_hasNext_0(jiterator_N67500) <> 0)) do
+  jiterable_N67848 := jt_0;
+  jiterator_N67848 := jm_iterator_0(jiterable_N67848);
+  while ((jexc = 0) and (jm_hasNext_0(jiterator_N67848) <> 0)) do
   begin
-    l_h := jm_next_0(jiterator_N67500);
+    l_h := jm_next_0(jiterator_N67848);
     l_util := TestableTimeTypeUtil__new_1(l_h);
     if (jexc <> 0) then
     begin
@@ -233,8 +233,8 @@ function TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0(this: 
 var
   l_util: Integer;
   jt_0: Integer;
-  jiterable_N67988: Integer;
-  jiterator_N67988: Integer;
+  jiterable_N68336: Integer;
+  jiterator_N68336: Integer;
   l_h: Integer;
   l_millis: Integer;
 begin
@@ -251,17 +251,17 @@ begin
   jr_aput(jt_0, 2, 12);
   jr_aput(jt_0, 3, 18);
   jr_aput(jt_0, 4, 23);
-  jiterable_N67988 := jt_0;
-  jiterator_N67988 := jm_iterator_0(jiterable_N67988);
-  while ((jexc = 0) and (jm_hasNext_0(jiterator_N67988) <> 0)) do
+  jiterable_N68336 := jt_0;
+  jiterator_N68336 := jm_iterator_0(jiterable_N68336);
+  while ((jexc = 0) and (jm_hasNext_0(jiterator_N68336) <> 0)) do
   begin
-    l_h := jm_next_0(jiterator_N67988);
+    l_h := jm_next_0(jiterator_N68336);
     l_millis := TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Assertions__s_assertEquals_3__hIUS(l_h, jm_getHourOfDay_1__hL(l_util, l_millis), jr_concat(jr_str(jls_6e6c74696dbbdd6a), jr_strOfLong(l_h)));
+    Assertions__s_assertEquals_3__hIIS(l_h, jm_getHourOfDay_1__hL(l_util, l_millis), jr_concat(jr_str(jls_6e6c74696dbbdd6a), jr_strOfLong(l_h)));
     if (jexc <> 0) then
     begin
       Break;
@@ -278,13 +278,13 @@ function TimeTypeTest__m_isNight_long_expected_ranges_0(this: Integer): Integer;
 var
   l_util: Integer;
   jt_0: Integer;
-  jiterable_N68264: Integer;
-  jiterator_N68264: Integer;
+  jiterable_N68612: Integer;
+  jiterator_N68612: Integer;
   l_h: Integer;
   l_millis: Integer;
   jt_1: Integer;
-  jiterable_N68480: Integer;
-  jiterator_N68480: Integer;
+  jiterable_N68828: Integer;
+  jiterator_N68828: Integer;
 begin
   Result := 0;
   l_util := TimeTypeUtil__new_0();
@@ -305,11 +305,11 @@ begin
   jr_aput(jt_0, 8, 21);
   jr_aput(jt_0, 9, 22);
   jr_aput(jt_0, 10, 23);
-  jiterable_N68264 := jt_0;
-  jiterator_N68264 := jm_iterator_0(jiterable_N68264);
-  while ((jexc = 0) and (jm_hasNext_0(jiterator_N68264) <> 0)) do
+  jiterable_N68612 := jt_0;
+  jiterator_N68612 := jm_iterator_0(jiterable_N68612);
+  while ((jexc = 0) and (jm_hasNext_0(jiterator_N68612) <> 0)) do
   begin
-    l_h := jm_next_0(jiterator_N68264);
+    l_h := jm_next_0(jiterator_N68612);
     l_millis := TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
     if (jexc <> 0) then
     begin
@@ -331,11 +331,11 @@ begin
   jr_aput(jt_1, 1, 7);
   jr_aput(jt_1, 2, 12);
   jr_aput(jt_1, 3, 18);
-  jiterable_N68480 := jt_1;
-  jiterator_N68480 := jm_iterator_0(jiterable_N68480);
-  while ((jexc = 0) and (jm_hasNext_0(jiterator_N68480) <> 0)) do
+  jiterable_N68828 := jt_1;
+  jiterator_N68828 := jm_iterator_0(jiterable_N68828);
+  while ((jexc = 0) and (jm_hasNext_0(jiterator_N68828) <> 0)) do
   begin
-    l_h := jm_next_0(jiterator_N68480);
+    l_h := jm_next_0(jiterator_N68828);
     l_millis := TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
     if (jexc <> 0) then
     begin
@@ -397,8 +397,8 @@ function TimeTypeTest__m_boundaries_day_for_long_based_api_0(this: Integer): Int
 var
   l_util: Integer;
   jt_0: Integer;
-  jiterable_N69052: Integer;
-  jiterator_N69052: Integer;
+  jiterable_N69400: Integer;
+  jiterator_N69400: Integer;
   l_h: Integer;
   l_millis: Integer;
 begin
@@ -412,11 +412,11 @@ begin
   jt_0 := jr_newArray(2);
   jr_aput(jt_0, 0, 6);
   jr_aput(jt_0, 1, 18);
-  jiterable_N69052 := jt_0;
-  jiterator_N69052 := jm_iterator_0(jiterable_N69052);
-  while ((jexc = 0) and (jm_hasNext_0(jiterator_N69052) <> 0)) do
+  jiterable_N69400 := jt_0;
+  jiterator_N69400 := jm_iterator_0(jiterable_N69400);
+  while ((jexc = 0) and (jm_hasNext_0(jiterator_N69400) <> 0)) do
   begin
-    l_h := jm_next_0(jiterator_N69052);
+    l_h := jm_next_0(jiterator_N69400);
     l_millis := TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
     if (jexc <> 0) then
     begin
@@ -445,25 +445,31 @@ var
   l_util: Integer;
 begin
   Result := 0;
+  l_util := 0;
+  jr_free(l_util);
   l_util := TimeTypeUtil__new_0();
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_free(l_util);
     Exit;
   end;
   Assertions__s_assertEquals_2__hSS(jr_str(jls_0edc9b073397681d), jgetf_NIGHT(l_util));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_free(l_util);
     Exit;
   end;
   Assertions__s_assertEquals_2__hSS(jr_str(jls_03727ac48595a24d), jgetf_DAY(l_util));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_free(l_util);
     Exit;
   end;
   Result := 0;
+  jr_free(l_util);
 end;
 function TimeTypeTest__m_getInstance_returns_same_singleton_0(this: Integer): Integer;
 var
@@ -483,7 +489,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Assertions__s_assertSame_2__hOO(l_a, l_b);
+  Assertions__s_assertSame_2__hOO__xTimeTypeUtil_TimeTypeUtil(l_a, l_b);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -491,7 +497,7 @@ begin
   end;
   Result := 0;
 end;
-// jclass TestableTimeTypeUtil extends Object
+// jclass TestableTimeTypeUtil extends TimeTypeUtil
 // jfield TestableTimeTypeUtil hour
 // jouter TestableTimeTypeUtil TimeTypeTest
 var TestableTimeTypeUtil__sinit: Integer = 0;
@@ -504,7 +510,7 @@ begin
     Exit;
   end;
   TestableTimeTypeUtil__sinit := 1;
-  Object__clinit();
+  TimeTypeUtil__clinit();
   Result := 0;
 end;
 function TestableTimeTypeUtil__initFields(this: Integer): Integer;
@@ -512,30 +518,30 @@ begin
   Result := 0;
   Result := 0;
 end;
-function TimeTypeTest__init_1(this: Integer; p_hour: Integer): Integer;
+function TestableTimeTypeUtil__init_1(this: Integer; p_hour: Integer): Integer;
 var
   l_hour: Integer;
 begin
   Result := 0;
   l_hour := p_hour;
-  Object__init_0(this);
+  TimeTypeUtil__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  TimeTypeTest__initFields(this);
-  TimeTypeTest__uset_hour(this, l_hour);
+  TestableTimeTypeUtil__initFields(this);
+  TestableTimeTypeUtil__uset_hour(this, l_hour);
   Result := 0;
 end;
-function TimeTypeTest__new_1(p_hour: Integer): Integer;
+function TestableTimeTypeUtil__new_1(p_hour: Integer): Integer;
 var
   this: Integer;
 begin
   Result := 0;
-  TimeTypeTest__clinit();
-  this := jnew(jcid_TimeTypeTest, jsize_TimeTypeTest);
-  TimeTypeTest__init_1(this, p_hour);
+  TestableTimeTypeUtil__clinit();
+  this := jnew(jcid_TestableTimeTypeUtil, jsize_TestableTimeTypeUtil);
+  TestableTimeTypeUtil__init_1(this, p_hour);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -543,10 +549,10 @@ begin
   end;
   Result := this;
 end;
-function TimeTypeTest__m_getHourOfDay_0(this: Integer): Integer;
+function TestableTimeTypeUtil__m_getHourOfDay_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := TimeTypeTest__uget_hour(this);
+  Result := TestableTimeTypeUtil__uget_hour(this);
   Exit;
 end;
 // jstr jls_0019cdd69a036afe "Expected day for boundary hour="

@@ -58,7 +58,7 @@ begin
   end;
   Result := this;
 end;
-function OpenGLESGraphics__m_updateGL_1__pO(this: Integer; p_gl: Integer): Integer;
+function OpenGLESGraphics__m_updateGL_1__pO__xGL(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin
@@ -66,7 +66,7 @@ begin
   l_gl := p_gl;
   Result := 0;
 end;
-function OpenGLESGraphics__m_set_1__pO(this: Integer; p_gl: Integer): Integer;
+function OpenGLESGraphics__m_set_1__pO__xGL(this: Integer; p_gl: Integer): Integer;
 var
   l_gl: Integer;
 begin
@@ -100,7 +100,7 @@ begin
   Result := OpenGLESGraphics__uget_gl(this);
   Exit;
 end;
-function OpenGLESGraphics__m_setFontDebug_2__pOO(this: Integer; p_font: Integer; p_fontDebug: Integer): Integer;
+function OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase(this: Integer; p_font: Integer; p_fontDebug: Integer): Integer;
 var
   l_font: Integer;
   l_fontDebug: Integer;

@@ -101,7 +101,7 @@ var
   l_size: Integer;
   l_points: Integer;
   l_index: Integer;
-  jfirst_N67128: Boolean;
+  jfirst_N67412: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -121,14 +121,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67128 := True;
+  jfirst_N67412 := True;
   while True do
   begin
-    if (not jfirst_N67128) then
+    if (not jfirst_N67412) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67128 := False;
+    jfirst_N67412 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -201,6 +201,7 @@ var
   l_frameIndex: Integer;
   l_tempBasicArrayList: Integer;
   l_pointBasicArrayList: Integer;
+  jreturn_N68635: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -254,7 +255,12 @@ begin
         Break;
       end;
     end;
-    Result := l_pointsBasicArrayList;
+    jreturn_N68635 := l_pointsBasicArrayList;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68635;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -286,7 +292,7 @@ var
   l_sectionBasicArrayList: Integer;
   l_size: Integer;
   l_index2: Integer;
-  jfirst_N69090: Boolean;
+  jfirst_N69374: Boolean;
 begin
   Result := 0;
   l_tempBasicArrayList := p_tempBasicArrayList;
@@ -344,14 +350,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N69090 := True;
+    jfirst_N69374 := True;
     while True do
     begin
-      if (not jfirst_N69090) then
+      if (not jfirst_N69374) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N69090 := False;
+      jfirst_N69374 := False;
       if (not (l_index2 < l_size)) then
       begin
         Break;
@@ -394,7 +400,7 @@ var
   l_firstPointBasicArrayList: Integer;
   l_pointFactory: Integer;
   l_index: Integer;
-  jfirst_N69738: Boolean;
+  jfirst_N70022: Boolean;
 begin
   Result := 0;
   l_points := p_points;
@@ -420,14 +426,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69738 := True;
+  jfirst_N70022 := True;
   while True do
   begin
-    if (not jfirst_N69738) then
+    if (not jfirst_N70022) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69738 := False;
+    jfirst_N70022 := False;
     if (not (l_index < jr_alen(l_points))) then
     begin
       Break;

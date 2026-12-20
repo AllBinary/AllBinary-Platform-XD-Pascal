@@ -50,7 +50,7 @@ var
   l_tokens: Integer;
   l_sb: Integer;
   l_i: Integer;
-  jfirst_N67749: Boolean;
+  jfirst_N68396: Boolean;
   l_c: Integer;
   l_res: Integer;
 begin
@@ -70,14 +70,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N67749 := True;
+  jfirst_N68396 := True;
   while True do
   begin
-    if (not jfirst_N67749) then
+    if (not jfirst_N68396) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N67749 := False;
+    jfirst_N68396 := False;
     if (not (l_i < jm_length_0(l_d))) then
     begin
       Break;
@@ -153,7 +153,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_toArrayType_1__hA(l_tokens, l_res);
+  jm_toArrayType_1__hA__xStringA(l_tokens, l_res);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -463,7 +463,7 @@ begin
         l_x3 := (l_x3 + l_curX);
         l_y3 := (l_y3 + l_curY);
       end;
-      jm_flattenCubicBezier_12__hIIIIIIIIAAAI(PGUtil__s_getInstance_0(), l_curX, l_curY, l_x1, l_y1, l_x2, l_y2, l_x3, l_y3, l_outX, l_outY, l_count, l_maxPoints);
+      jm_flattenCubicBezier_12__hIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int(PGUtil__s_getInstance_0(), l_curX, l_curY, l_x1, l_y1, l_x2, l_y2, l_x3, l_y3, l_outX, l_outY, l_count, l_maxPoints);
       if (jexc <> 0) then
       begin
         Break;

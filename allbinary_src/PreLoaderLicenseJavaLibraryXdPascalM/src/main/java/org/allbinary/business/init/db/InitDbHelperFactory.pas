@@ -84,7 +84,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jr_aset(l_classes, 0, jr_str(jls_165845d33ca3df23));
+  jr_aset(l_classes, 0, jr_classObject(jcid_DatabaseConnectionInfoInterface));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -96,7 +96,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_anyType := jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), l_classes, l_params);
+  l_anyType := jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), l_classes, l_params);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -122,6 +122,5 @@ begin
   Result := l_anyType;
   Exit;
 end;
-// jstr jls_165845d33ca3df23 "DatabaseConnectionInfoInterface"
 // jstr jls_81e8f9d63cffffbc "org.allbinary.business.installer.InitDbCrypted"
 

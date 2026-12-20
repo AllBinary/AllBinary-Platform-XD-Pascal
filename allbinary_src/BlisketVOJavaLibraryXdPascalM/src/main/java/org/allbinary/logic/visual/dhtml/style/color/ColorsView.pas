@@ -70,7 +70,7 @@ begin
   end;
   Result := this;
 end;
-function ColorsView__m_getColorNode_4__pOIII(this: Integer; p_document: Integer; p_redIndex: Integer; p_greenIndex: Integer; p_blueIndex: Integer): Integer;
+function ColorsView__m_getColorNode_4__pOIII__xDocument_int_int_int(this: Integer; p_document: Integer; p_redIndex: Integer; p_greenIndex: Integer; p_blueIndex: Integer): Integer;
 var
   l_document: Integer;
   l_redIndex: Integer;
@@ -135,7 +135,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_colorNode := ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer));
+  l_colorNode := ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -144,61 +144,61 @@ begin
   Result := l_colorNode;
   Exit;
 end;
-function ColorsView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ColorsView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
   l_blackNode: Integer;
   l_index: Integer;
-  jfirst_N68323: Boolean;
+  jfirst_N69451: Boolean;
   l_hexColorStringBuffer: Integer;
   l_colorNode: Integer;
   l_whiteNode: Integer;
   l_blueIndex: Integer;
-  jfirst_N69097: Boolean;
+  jfirst_N70225: Boolean;
   l_greenIndex: Integer;
-  jfirst_N69105: Boolean;
+  jfirst_N70233: Boolean;
   l_redIndex: Integer;
-  jfirst_N69113: Boolean;
-  jfirst_N69468: Boolean;
-  jfirst_N69476: Boolean;
-  jfirst_N69484: Boolean;
-  jfirst_N69839: Boolean;
-  jfirst_N69847: Boolean;
-  jfirst_N69855: Boolean;
-  jfirst_N70210: Boolean;
-  jfirst_N70218: Boolean;
-  jfirst_N70226: Boolean;
+  jfirst_N70241: Boolean;
+  jfirst_N70596: Boolean;
+  jfirst_N70604: Boolean;
+  jfirst_N70612: Boolean;
+  jfirst_N70967: Boolean;
+  jfirst_N70975: Boolean;
+  jfirst_N70983: Boolean;
+  jfirst_N71338: Boolean;
+  jfirst_N71346: Boolean;
+  jfirst_N71354: Boolean;
 begin
   Result := 0;
   l_document := p_document;
-  l_node := ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorsData__s_getInstance_0()), jr_str(jls_93893c8ce411fa24));
+  l_node := ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorsData__s_getInstance_0()), jr_str(jls_93893c8ce411fa24));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_blackNode := ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str(jls_670b14728ad9902a));
+  l_blackNode := ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str(jls_670b14728ad9902a));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_node, l_blackNode);
+  jm_appendChild_1__hO__xNode(l_node, l_blackNode);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
   l_index := 0;
-  jfirst_N68323 := True;
+  jfirst_N69451 := True;
   while True do
   begin
-    if (not jfirst_N68323) then
+    if (not jfirst_N69451) then
     begin
       l_index := (l_index + ColorsView__uget_delta(this));
     end;
-    jfirst_N68323 := False;
+    jfirst_N69451 := False;
     if (not (l_index < ColorsView__uget_MAX(this))) then
     begin
       Break;
@@ -247,12 +247,12 @@ begin
     begin
       Break;
     end;
-    l_colorNode := ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer));
+    l_colorNode := ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hO(l_node, l_colorNode);
+    jm_appendChild_1__hO__xNode(l_node, l_colorNode);
     if (jexc <> 0) then
     begin
       Break;
@@ -263,58 +263,58 @@ begin
     Result := 0;
     Exit;
   end;
-  l_whiteNode := ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str(jls_f59b7efafd800e27));
+  l_whiteNode := ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str(jls_f59b7efafd800e27));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_node, l_whiteNode);
+  jm_appendChild_1__hO__xNode(l_node, l_whiteNode);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
   l_blueIndex := jidiv(ColorsView__uget_MAX(this), 2);
-  jfirst_N69097 := True;
+  jfirst_N70225 := True;
   while True do
   begin
-    if (not jfirst_N69097) then
+    if (not jfirst_N70225) then
     begin
       l_blueIndex := (l_blueIndex + ColorsView__uget_delta(this));
     end;
-    jfirst_N69097 := False;
+    jfirst_N70225 := False;
     if (not (l_blueIndex < ColorsView__uget_MAX(this))) then
     begin
       Break;
     end;
     l_greenIndex := 0;
-    jfirst_N69105 := True;
+    jfirst_N70233 := True;
     while True do
     begin
-      if (not jfirst_N69105) then
+      if (not jfirst_N70233) then
       begin
         l_greenIndex := (l_greenIndex + ColorsView__uget_delta(this));
       end;
-      jfirst_N69105 := False;
+      jfirst_N70233 := False;
       if (not (l_greenIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
       begin
         Break;
       end;
       l_redIndex := 0;
-      jfirst_N69113 := True;
+      jfirst_N70241 := True;
       while True do
       begin
-        if (not jfirst_N69113) then
+        if (not jfirst_N70241) then
         begin
           l_redIndex := (l_redIndex + ColorsView__uget_delta(this));
         end;
-        jfirst_N69113 := False;
+        jfirst_N70241 := False;
         if (not (l_redIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
         begin
           Break;
         end;
-        jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex, l_greenIndex, l_blueIndex));
+        jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex, l_greenIndex, l_blueIndex));
         if (jexc <> 0) then
         begin
           Break;
@@ -336,45 +336,45 @@ begin
     Exit;
   end;
   l_redIndex := jidiv(ColorsView__uget_MAX(this), 2);
-  jfirst_N69468 := True;
+  jfirst_N70596 := True;
   while True do
   begin
-    if (not jfirst_N69468) then
+    if (not jfirst_N70596) then
     begin
       l_redIndex := (l_redIndex + ColorsView__uget_delta(this));
     end;
-    jfirst_N69468 := False;
+    jfirst_N70596 := False;
     if (not (l_redIndex < ColorsView__uget_MAX(this))) then
     begin
       Break;
     end;
     l_greenIndex := 0;
-    jfirst_N69476 := True;
+    jfirst_N70604 := True;
     while True do
     begin
-      if (not jfirst_N69476) then
+      if (not jfirst_N70604) then
       begin
         l_greenIndex := (l_greenIndex + ColorsView__uget_delta(this));
       end;
-      jfirst_N69476 := False;
+      jfirst_N70604 := False;
       if (not (l_greenIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
       begin
         Break;
       end;
       l_blueIndex := 0;
-      jfirst_N69484 := True;
+      jfirst_N70612 := True;
       while True do
       begin
-        if (not jfirst_N69484) then
+        if (not jfirst_N70612) then
         begin
           l_blueIndex := (l_blueIndex + ColorsView__uget_delta(this));
         end;
-        jfirst_N69484 := False;
+        jfirst_N70612 := False;
         if (not (l_blueIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
         begin
           Break;
         end;
-        jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex, l_greenIndex, l_blueIndex));
+        jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex, l_greenIndex, l_blueIndex));
         if (jexc <> 0) then
         begin
           Break;
@@ -396,45 +396,45 @@ begin
     Exit;
   end;
   l_greenIndex := jidiv(ColorsView__uget_MAX(this), 2);
-  jfirst_N69839 := True;
+  jfirst_N70967 := True;
   while True do
   begin
-    if (not jfirst_N69839) then
+    if (not jfirst_N70967) then
     begin
       l_greenIndex := (l_greenIndex + ColorsView__uget_delta(this));
     end;
-    jfirst_N69839 := False;
+    jfirst_N70967 := False;
     if (not (l_greenIndex < ColorsView__uget_MAX(this))) then
     begin
       Break;
     end;
     l_redIndex := 0;
-    jfirst_N69847 := True;
+    jfirst_N70975 := True;
     while True do
     begin
-      if (not jfirst_N69847) then
+      if (not jfirst_N70975) then
       begin
         l_redIndex := (l_redIndex + ColorsView__uget_delta(this));
       end;
-      jfirst_N69847 := False;
+      jfirst_N70975 := False;
       if (not (l_redIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
       begin
         Break;
       end;
       l_blueIndex := 0;
-      jfirst_N69855 := True;
+      jfirst_N70983 := True;
       while True do
       begin
-        if (not jfirst_N69855) then
+        if (not jfirst_N70983) then
         begin
           l_blueIndex := (l_blueIndex + ColorsView__uget_delta(this));
         end;
-        jfirst_N69855 := False;
+        jfirst_N70983 := False;
         if (not (l_blueIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
         begin
           Break;
         end;
-        jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex, l_greenIndex, l_blueIndex));
+        jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex, l_greenIndex, l_blueIndex));
         if (jexc <> 0) then
         begin
           Break;
@@ -456,45 +456,45 @@ begin
     Exit;
   end;
   l_greenIndex := 0;
-  jfirst_N70210 := True;
+  jfirst_N71338 := True;
   while True do
   begin
-    if (not jfirst_N70210) then
+    if (not jfirst_N71338) then
     begin
       l_greenIndex := (l_greenIndex + (2 * ColorsView__uget_delta(this)));
     end;
-    jfirst_N70210 := False;
+    jfirst_N71338 := False;
     if (not (l_greenIndex < ColorsView__uget_MAX(this))) then
     begin
       Break;
     end;
     l_redIndex := 0;
-    jfirst_N70218 := True;
+    jfirst_N71346 := True;
     while True do
     begin
-      if (not jfirst_N70218) then
+      if (not jfirst_N71346) then
       begin
         l_redIndex := (l_redIndex + (2 * ColorsView__uget_delta(this)));
       end;
-      jfirst_N70218 := False;
+      jfirst_N71346 := False;
       if (not (l_redIndex < ColorsView__uget_MAX(this))) then
       begin
         Break;
       end;
       l_blueIndex := 0;
-      jfirst_N70226 := True;
+      jfirst_N71354 := True;
       while True do
       begin
-        if (not jfirst_N70226) then
+        if (not jfirst_N71354) then
         begin
           l_blueIndex := (l_blueIndex + (2 * ColorsView__uget_delta(this)));
         end;
-        jfirst_N70226 := False;
+        jfirst_N71354 := False;
         if (not (l_blueIndex < ColorsView__uget_MAX(this))) then
         begin
           Break;
         end;
-        jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex, l_greenIndex, l_blueIndex));
+        jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex, l_greenIndex, l_blueIndex));
         if (jexc <> 0) then
         begin
           Break;

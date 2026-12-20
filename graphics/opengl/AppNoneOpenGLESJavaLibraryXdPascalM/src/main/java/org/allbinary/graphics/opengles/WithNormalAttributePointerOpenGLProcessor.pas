@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function WithNormalAttributePointerOpenGLProcessor__m_process_2__pOO(this: Integer; p_gl: Integer; p_aObject3d: Integer): Integer;
+function WithNormalAttributePointerOpenGLProcessor__m_process_2__pOO__xGL10_Any(this: Integer; p_gl: Integer; p_aObject3d: Integer): Integer;
 var
   l_gl: Integer;
   l_aObject3d: Integer;

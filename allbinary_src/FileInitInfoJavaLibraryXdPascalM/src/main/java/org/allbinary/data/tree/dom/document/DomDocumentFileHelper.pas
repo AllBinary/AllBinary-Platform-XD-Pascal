@@ -48,6 +48,7 @@ end;
 function DomDocumentFileHelper__s_createDocument_1__pO(p_xmlFile: Integer): Integer;
 var
   l_xmlFile: Integer;
+  jreturn_N72003: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -55,7 +56,12 @@ begin
   l_xmlFile := p_xmlFile;
   while True do
   begin
-    Result := DomDocumentHelper__s_create_1__hU(AbFileInputStream__s_createFromAbFile_1__hO(l_xmlFile));
+    jreturn_N72003 := DomDocumentHelper__s_create_1__hU__xAbFileInputStream(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_xmlFile));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72003;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -86,7 +92,7 @@ var
   l_domSource: Integer;
   l_streamResult: Integer;
   l_e: Integer;
-  jsave_N70172: Integer;
+  jsave_N72202: Integer;
 begin
   Result := 0;
   DomDocumentFileHelper__clinit();
@@ -123,7 +129,7 @@ begin
     begin
       Break;
     end;
-    l_dataOutputStream := jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_file);
+    l_dataOutputStream := jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_file);
     if (jexc <> 0) then
     begin
       Break;
@@ -133,7 +139,7 @@ begin
     begin
       Break;
     end;
-    jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult);
+    jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult);
     if (jexc <> 0) then
     begin
       Break;
@@ -156,9 +162,9 @@ begin
       Exit;
     end;
   end;
-  jsave_N70172 := jexc;
+  jsave_N72202 := jexc;
   jexc := 0;
-  jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
+  jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -166,7 +172,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N70172;
+    jexc := jsave_N72202;
   end;
   if (jexc <> 0) then
   begin

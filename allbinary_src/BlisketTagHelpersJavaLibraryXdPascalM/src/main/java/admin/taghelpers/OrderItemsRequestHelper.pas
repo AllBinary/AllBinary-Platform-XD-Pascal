@@ -96,6 +96,7 @@ function OrderItemsRequestHelper__m_setOrderStatus_1__pS(this: Integer; p_newSta
 var
   l_newStatus: Integer;
   l_success: Integer;
+  jreturn_N70739: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -121,7 +122,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N70739 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70739;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -151,6 +157,7 @@ end;
 function OrderItemsRequestHelper__m_setOrderStatus_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N71222: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -171,7 +178,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N71222 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71222;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

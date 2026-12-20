@@ -37,7 +37,7 @@ begin
   end;
   MotionRectanglesResultsEvent__initFields(this);
   MotionRectanglesResultsEvent__uset_frame(this, l_frame);
-  jm_setMotionRectangles_1__hO(this, l_motionRectangles);
+  jm_setMotionRectangles_1__hO__xMotionRectangles(this, l_motionRectangles);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -66,7 +66,7 @@ begin
   Result := MotionRectanglesResultsEvent__uget_motionRectangles(this);
   Exit;
 end;
-function MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO(this: Integer; p_motionRectangles: Integer): Integer;
+function MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO__xMotionRectangles(this: Integer; p_motionRectangles: Integer): Integer;
 var
   l_motionRectangles: Integer;
 begin

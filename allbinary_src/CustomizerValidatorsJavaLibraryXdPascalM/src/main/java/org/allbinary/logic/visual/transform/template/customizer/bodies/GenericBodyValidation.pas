@@ -63,7 +63,7 @@ var
   l_document: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N70124: Boolean;
+  jfirst_N71921: Boolean;
   l_aBodyNode: Integer;
   l_aBodyValueNode: Integer;
 begin
@@ -83,14 +83,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70124 := True;
+  jfirst_N71921 := True;
   while True do
   begin
-    if (not jfirst_N70124) then
+    if (not jfirst_N71921) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70124 := False;
+    jfirst_N71921 := False;
     if (not (l_index < jm_getLength_0(l_nodeList))) then
     begin
       Break;
@@ -105,7 +105,7 @@ begin
     begin
       Break;
     end;
-    GenericBodyValidation__uset_body(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_aBodyValueNode));
+    GenericBodyValidation__uset_body(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_aBodyValueNode));
     if (jexc <> 0) then
     begin
       Break;
@@ -146,7 +146,7 @@ begin
     Exit;
   end;
   GenericBodyValidation__initFields(this);
-  jm_getFormData_1__hO(this, l_hashMap);
+  jm_getFormData_1__hO__xHashMap(this, l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -169,7 +169,7 @@ begin
   end;
   Result := this;
 end;
-function GenericBodyValidation__m_getFormData_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function GenericBodyValidation__m_getFormData_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
 begin
@@ -186,6 +186,7 @@ end;
 function GenericBodyValidation__m_isValid_0(this: Integer): Integer;
 var
   l_isValid: Integer;
+  jreturn_N72879: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -212,7 +213,12 @@ begin
         Break;
       end;
     end;
-    Result := l_isValid;
+    jreturn_N72879 := l_isValid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72879;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -241,6 +247,7 @@ end;
 function GenericBodyValidation__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N73299: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -271,7 +278,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N73299 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73299;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -303,7 +315,7 @@ begin
   Result := 0;
   Exit;
 end;
-function GenericBodyValidation__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function GenericBodyValidation__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -312,14 +324,14 @@ begin
   Result := 0;
   Exit;
 end;
-function GenericBodyValidation__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function GenericBodyValidation__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
 begin
   Result := 0;
   l_document := p_document;
-  l_node := ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(BodyData__s_getInstance_0()), GenericBodyValidation__uget_body(this));
+  l_node := ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(BodyData__s_getInstance_0()), GenericBodyValidation__uget_body(this));
   if (jexc <> 0) then
   begin
     Result := 0;

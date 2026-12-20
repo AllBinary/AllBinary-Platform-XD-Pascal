@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function RectangleCollisionUtil__s_isCollision_2__pOO(p_rectangle: Integer; p_point: Integer): Integer;
+function RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint(p_rectangle: Integer; p_point: Integer): Integer;
 var
   l_rectangle: Integer;
   l_point: Integer;
@@ -54,7 +54,7 @@ begin
   RectangleCollisionUtil__clinit();
   l_rectangle := p_rectangle;
   l_point := p_point;
-  if ((((jm_getX_0(l_point) > ((jgetf_x(l_rectangle) + jm_getWidth_0(l_rectangle)))) or (jm_getY_0(l_point) > ((jgetf_y(l_rectangle) + jm_getHeight_0(l_rectangle))))) or (jm_getX_0(l_point) < jgetf_x(l_rectangle))) or (jm_getY_0(l_point) < jgetf_y(l_rectangle))) then
+  if ((((jf(jl2d(jm_getX_0(l_point))) > jf((jd((jf(jl2d(jgetf_x(l_rectangle))) + jf(jm_getWidth_0(l_rectangle))))))) or (jf(jl2d(jm_getY_0(l_point))) > jf((jd((jf(jl2d(jgetf_y(l_rectangle))) + jf(jm_getHeight_0(l_rectangle)))))))) or (jm_getX_0(l_point) < jgetf_x(l_rectangle))) or (jm_getY_0(l_point) < jgetf_y(l_rectangle))) then
   begin
     Result := 0;
     Exit;
@@ -66,7 +66,7 @@ begin
   end;
   Result := 0;
 end;
-function RectangleCollisionUtil__s_isCollision_2__pOO(p_rectangle1: Integer; p_rectangle2: Integer): Integer;
+function RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle(p_rectangle1: Integer; p_rectangle2: Integer): Integer;
 var
   l_rectangle1: Integer;
   l_rectangle2: Integer;

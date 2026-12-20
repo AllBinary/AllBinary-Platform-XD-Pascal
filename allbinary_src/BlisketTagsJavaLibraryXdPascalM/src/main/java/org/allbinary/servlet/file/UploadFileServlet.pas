@@ -57,7 +57,7 @@ begin
   end;
   Result := this;
 end;
-function UploadFileServlet__m_processRequest_2__pOO(this: Integer; p_request: Integer; p_response: Integer): Integer;
+function UploadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse(this: Integer; p_request: Integer; p_response: Integer): Integer;
 var
   l_request: Integer;
   l_response: Integer;
@@ -67,7 +67,7 @@ var
   l_hashMap: Integer;
   l_authenticationHelper: Integer;
   l_e: Integer;
-  jsave_N73397: Integer;
+  jsave_N74453: Integer;
 begin
   Result := 0;
   l_request := p_request;
@@ -76,7 +76,7 @@ begin
   l_inputStream := 0;
   while True do
   begin
-    jm_init_1__hO(BlisketServletUtil__s_getInstance_0(), l_request);
+    jm_init_1__hO__xHttpServletRequest(BlisketServletUtil__s_getInstance_0(), l_request);
     if (jexc <> 0) then
     begin
       Break;
@@ -107,14 +107,14 @@ begin
     begin
       Break;
     end;
-    l_authenticationHelper := jm_getInstance_2__hOO(AuthenticationHelperFactory__new_0(), l_hashMap, l_request);
+    l_authenticationHelper := jm_getInstance_2__hOO__xHashMap_HttpServletRequest(AuthenticationHelperFactory__new_0(), l_hashMap, l_request);
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (jm_isAuthenticated_0(l_authenticationHelper) <> 0) then
     begin
-      if (jm_isAuthorized_2__hOS(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath) <> 0) then
+      if (jm_isAuthorized_2__hOS__xAuthenticationHelper_String(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath) <> 0) then
       begin
         jm_saveFile_1__hS(this, l_filePath);
         if (jexc <> 0) then
@@ -126,7 +126,7 @@ begin
         begin
           Break;
         end;
-        jm_write_1__hU(jm_getOutputStream_0(l_response), jm_getBytes_0(jr_str(jls_36f919521848d86b)));
+        jm_write_1__hU__xbyteA(jm_getOutputStream_0(l_response), jm_getBytes_0(jr_str(jls_36f919521848d86b)));
         if (jexc <> 0) then
         begin
           Break;
@@ -174,7 +174,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N73397 := jexc;
+  jsave_N74453 := jexc;
   jexc := 0;
   if (l_isError = 0) then
   begin
@@ -185,12 +185,12 @@ begin
       Exit;
     end;
   end;
-  if (jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream) = 0) then
+  if (jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream) = 0) then
   begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N73397;
+    jexc := jsave_N74453;
   end;
   if (jexc <> 0) then
   begin
@@ -207,7 +207,7 @@ var
   l_file: Integer;
   l_stringBuffer: Integer;
   l_byteArray: Integer;
-  jsave_N74590: Integer;
+  jsave_N75646: Integer;
 begin
   Result := 0;
   l_filePath := p_filePath;
@@ -268,7 +268,7 @@ begin
           Break;
         end;
       end;
-      HttpFileUploadUtil__s_log_1__hO(l_fileItem);
+      HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem);
       if (jexc <> 0) then
       begin
         Break;
@@ -291,12 +291,12 @@ begin
           Break;
         end;
       end;
-      l_fileOutputStream := AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+      l_fileOutputStream := AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_write_1__hA(l_fileOutputStream, l_byteArray);
+      jm_write_1__hA__xbyteA(l_fileOutputStream, l_byteArray);
       if (jexc <> 0) then
       begin
         Break;
@@ -304,7 +304,7 @@ begin
     end;
     Break;
   end;
-  jsave_N74590 := jexc;
+  jsave_N75646 := jexc;
   jexc := 0;
   if (l_fileOutputStream <> 0) then
   begin
@@ -317,7 +317,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N74590;
+    jexc := jsave_N75646;
   end;
   if (jexc <> 0) then
   begin
@@ -326,7 +326,7 @@ begin
   end;
   Result := 0;
 end;
-function UploadFileServlet__m_doGet_2__pOO(this: Integer; p_request: Integer; p_response: Integer): Integer;
+function UploadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse(this: Integer; p_request: Integer; p_response: Integer): Integer;
 var
   l_request: Integer;
   l_response: Integer;
@@ -334,7 +334,7 @@ begin
   Result := 0;
   l_request := p_request;
   l_response := p_response;
-  jm_processRequest_2__hOO(this, l_request, l_response);
+  jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -342,7 +342,7 @@ begin
   end;
   Result := 0;
 end;
-function UploadFileServlet__m_doPost_2__pOO(this: Integer; p_request: Integer; p_response: Integer): Integer;
+function UploadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse(this: Integer; p_request: Integer; p_response: Integer): Integer;
 var
   l_request: Integer;
   l_response: Integer;
@@ -350,7 +350,7 @@ begin
   Result := 0;
   l_request := p_request;
   l_response := p_response;
-  jm_processRequest_2__hOO(this, l_request, l_response);
+  jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response);
   if (jexc <> 0) then
   begin
     Result := 0;

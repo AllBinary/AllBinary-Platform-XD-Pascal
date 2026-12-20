@@ -104,7 +104,7 @@ begin
   end;
   Result := this;
 end;
-function AndroidGameStatistics__m_initView_1__pO(this: Integer; p_view: Integer): Integer;
+function AndroidGameStatistics__m_initView_1__pO__xView(this: Integer; p_view: Integer): Integer;
 var
   l_view: Integer;
 begin

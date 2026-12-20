@@ -64,7 +64,7 @@ begin
   end;
   Result := this;
 end;
-function ImageWaitCompleteUtil__m_waitForImage_2__pOS(this: Integer; p_image: Integer; p_name: Integer): Integer;
+function ImageWaitCompleteUtil__m_waitForImage_2__pOS__xImage_String(this: Integer; p_image: Integer; p_name: Integer): Integer;
 var
   l_image: Integer;
   l_name: Integer;
@@ -103,7 +103,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageWaitCompleteUtil__m_waitForATime_3__pOSO(this: Integer; p_image: Integer; p_name: Integer; p_timeDelayHelper: Integer): Integer;
+function ImageWaitCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper(this: Integer; p_image: Integer; p_name: Integer; p_timeDelayHelper: Integer): Integer;
 var
   l_image: Integer;
   l_name: Integer;
@@ -140,7 +140,7 @@ begin
   end;
   if (jm_isReady_0(l_image) = 0) then
   begin
-    jm_init_1__hU(l_image, jm_getImage_0(l_image));
+    jm_init_1__hU__xAny(l_image, jm_getImage_0(l_image));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -155,7 +155,7 @@ var
   l_objectArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73918: Boolean;
+  jfirst_N74025: Boolean;
 begin
   Result := 0;
   jm_setStartTimeTNT_0(ImageWaitCompleteUtil__uget_allTimeDelayHelper(this));
@@ -170,7 +170,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_objectArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+  l_objectArray := jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -184,14 +184,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N73918 := True;
+  jfirst_N74025 := True;
   while True do
   begin
-    if (not jfirst_N73918) then
+    if (not jfirst_N74025) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73918 := False;
+    jfirst_N74025 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

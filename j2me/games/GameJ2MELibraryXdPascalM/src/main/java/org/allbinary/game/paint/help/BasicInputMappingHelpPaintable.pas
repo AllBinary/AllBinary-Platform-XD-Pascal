@@ -77,7 +77,7 @@ var
   l_gameKey: Integer;
   l_list: Integer;
   l_index: Integer;
-  jfirst_N70015: Boolean;
+  jfirst_N69665: Boolean;
 begin
   Result := 0;
   l_selectedGameKey := p_selectedGameKey;
@@ -106,14 +106,14 @@ begin
   l_gameKey := 0;
   l_list := 0;
   l_index := 0;
-  jfirst_N70015 := True;
+  jfirst_N69665 := True;
   while True do
   begin
-    if (not jfirst_N70015) then
+    if (not jfirst_N69665) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70015 := False;
+    jfirst_N69665 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -166,7 +166,7 @@ var
   l_key: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70690: Boolean;
+  jfirst_N70340: Boolean;
 begin
   Result := 0;
   l_keyList := p_keyList;
@@ -191,14 +191,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70690 := True;
+  jfirst_N70340 := True;
   while True do
   begin
-    if (not jfirst_N70690) then
+    if (not jfirst_N70340) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70690 := False;
+    jfirst_N70340 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

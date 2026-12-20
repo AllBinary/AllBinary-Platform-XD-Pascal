@@ -97,7 +97,7 @@ begin
   Result := AbSqlTableUtil__sget_instance();
   Exit;
 end;
-function AbSqlTableUtil__m_backupTable_1__pO(this: Integer; p_abSqlTable: Integer): Integer;
+function AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable(this: Integer; p_abSqlTable: Integer): Integer;
 var
   l_abSqlTable: Integer;
   l_tableName: Integer;
@@ -113,7 +113,7 @@ begin
   Result := jr_concat(jr_concat(AbSqlTableUtil__uget_TABLE_LABEL(this), l_tableName), jr_str(jls_4cb6f4c108a65e12));
   Exit;
 end;
-function AbSqlTableUtil__m_restoreTable_2__pOO(this: Integer; p_abSqlTable: Integer; p_portion: Integer): Integer;
+function AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion(this: Integer; p_abSqlTable: Integer; p_portion: Integer): Integer;
 var
   l_abSqlTable: Integer;
   l_portion: Integer;

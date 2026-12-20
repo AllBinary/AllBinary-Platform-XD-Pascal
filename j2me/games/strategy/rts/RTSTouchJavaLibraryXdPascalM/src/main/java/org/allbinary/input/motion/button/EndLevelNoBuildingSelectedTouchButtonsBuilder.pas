@@ -54,6 +54,7 @@ end;
 function EndLevelNoBuildingSelectedTouchButtonsBuilder__m_getList_0(this: Integer): Integer;
 var
   l_list: Integer;
+  jreturn_N68185: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -69,12 +70,12 @@ begin
     begin
       Break;
     end;
-    jm_addAllList_1__hU(l_list, jm_getList_0(BasicTouchButtonsBuilder__new_0()));
+    jm_addAllList_1__hU__xBasicArrayList(l_list, jm_getList_0(BasicTouchButtonsBuilder__new_0()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_addAllList_1__hU(l_list, jm_getList_0(BuildingScrollTouchButtonsBuilder__new_0()));
+    jm_addAllList_1__hU__xBasicArrayList(l_list, jm_getList_0(BuildingScrollTouchButtonsBuilder__new_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -84,7 +85,12 @@ begin
     begin
       Break;
     end;
-    Result := l_list;
+    jreturn_N68185 := l_list;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68185;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -38,7 +38,7 @@ begin
     Exit;
   end;
   BooleanFileVisitor__initFields(this);
-  jm_setFilterStringBasicArrayList_1__hO(this, l_filterStringBasicArrayList);
+  jm_setFilterStringBasicArrayList_1__hO__xBasicArrayList(this, l_filterStringBasicArrayList);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -67,23 +67,23 @@ begin
   end;
   Result := this;
 end;
-function BooleanFileVisitor__m_visit_1__pO(this: Integer; p_anyType: Integer): Integer;
+function BooleanFileVisitor__m_visit_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
   Result := 0;
   l_anyType := p_anyType;
-  Result := jm_visit_1__hO(this, l_anyType);
+  Result := jm_visit_1__hO__xAbFile(this, l_anyType);
   Exit;
 end;
-function BooleanFileVisitor__m_visit_1__pO(this: Integer; p_file: Integer): Integer;
+function BooleanFileVisitor__m_visit_1__pO__xAbFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
   l_list: Integer;
   l_size: Integer;
   l_nextFileFilterString: Integer;
   l_index: Integer;
-  jfirst_N68408: Boolean;
+  jfirst_N68416: Boolean;
 begin
   Result := 0;
   l_file := p_file;
@@ -101,14 +101,14 @@ begin
   end;
   l_nextFileFilterString := 0;
   l_index := 0;
-  jfirst_N68408 := True;
+  jfirst_N68416 := True;
   while True do
   begin
-    if (not jfirst_N68408) then
+    if (not jfirst_N68416) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68408 := False;
+    jfirst_N68416 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -118,7 +118,7 @@ begin
     begin
       Break;
     end;
-    if (jm_booleanValue_0(jm_visit_2__hOS(this, l_file, l_nextFileFilterString)) <> 0) then
+    if (jm_booleanValue_0(jm_visit_2__hOS__xAbFile_String(this, l_file, l_nextFileFilterString)) <> 0) then
     begin
       Result := 1;
       Exit;
@@ -138,7 +138,7 @@ begin
   Result := BooleanFileVisitor__uget_filterStringBasicArrayList(this);
   Exit;
 end;
-function BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO(this: Integer; p_filterStringBasicArrayList: Integer): Integer;
+function BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO__xBasicArrayList(this: Integer; p_filterStringBasicArrayList: Integer): Integer;
 var
   l_filterStringBasicArrayList: Integer;
 begin
@@ -147,7 +147,7 @@ begin
   BooleanFileVisitor__uset_filterStringBasicArrayList(this, l_filterStringBasicArrayList);
   Result := 0;
 end;
-function BooleanFileVisitor__m_visit_2__pOS(this: Integer; p_file: Integer; p_fileNameString: Integer): Integer;
+function BooleanFileVisitor__m_visit_2__pOS__xAbFile_String(this: Integer; p_file: Integer; p_fileNameString: Integer): Integer;
 var
   l_file: Integer;
   l_fileNameString: Integer;

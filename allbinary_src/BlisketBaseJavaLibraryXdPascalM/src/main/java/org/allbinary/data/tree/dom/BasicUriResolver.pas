@@ -74,6 +74,7 @@ var
   l_base: Integer;
   l_stringBuffer: Integer;
   l_abPath: Integer;
+  jreturn_N70893: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -174,7 +175,12 @@ begin
         Break;
       end;
     end;
-    Result := StreamSource__new_1(jm_getInputStream_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_abPath));
+    jreturn_N70893 := StreamSource__new_1(jm_getInputStream_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_abPath));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70893;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_TransformerException))) then
@@ -209,6 +215,7 @@ end;
 function BasicUriResolver__m_toString_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N71355: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -234,7 +241,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N71355 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71355;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

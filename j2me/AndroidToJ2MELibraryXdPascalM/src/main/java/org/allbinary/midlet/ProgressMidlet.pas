@@ -32,7 +32,7 @@ begin
     Exit;
   end;
   ProgressMidlet__initFields(this);
-  jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassClassLoader_1__hO(TsUtil__s_getInstance_0(), this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+  jm_init_2__hUS__xClassLoader_String(Globals__s_getInstance_0(), jm_getClassClassLoader_1__hO(TsUtil__s_getInstance_0(), this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -101,7 +101,7 @@ begin
     begin
       Break;
     end;
-    jm_runTask_1__hO(l_primaryThreadPool, l_runnable);
+    jm_runTask_1__hO__xRunnable(l_primaryThreadPool, l_runnable);
     if (jexc <> 0) then
     begin
       Break;

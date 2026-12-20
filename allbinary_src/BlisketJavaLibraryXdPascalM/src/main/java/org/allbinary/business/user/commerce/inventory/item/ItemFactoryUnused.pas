@@ -45,7 +45,7 @@ begin
   end;
   Result := this;
 end;
-function ItemFactoryUnused__s_getInstance_1__pO(p_hashMap: Integer): Integer;
+function ItemFactoryUnused__s_getInstance_1__pO__xHashMap(p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
 begin
@@ -55,7 +55,7 @@ begin
   Result := Item__new_1(l_hashMap);
   Exit;
 end;
-function ItemFactoryUnused__s_getInstance_1__pO(p_request: Integer): Integer;
+function ItemFactoryUnused__s_getInstance_1__pO__xHttpServletRequest(p_request: Integer): Integer;
 var
   l_request: Integer;
 begin

@@ -266,7 +266,7 @@ begin
     Result := 0;
     Exit;
   end;
-  ThemeValidation__uset_themeName(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode));
+  ThemeValidation__uset_themeName(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -284,7 +284,7 @@ begin
     Result := 0;
     Exit;
   end;
-  ThemeValidation__uset_themePreviewImageName(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_previewImageNameValueNode));
+  ThemeValidation__uset_themePreviewImageName(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_previewImageNameValueNode));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -296,7 +296,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_init_1__hO(this, l_storeThemeCategoryInterface);
+  jm_init_1__hO__xStoreThemeCategoryInterface(this, l_storeThemeCategoryInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -332,7 +332,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_categoryLoaderInterface := CategoryLoaderFactory__s_getInstance_1__hO(l_categoryFactoryInterface);
+  l_categoryLoaderInterface := CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface(l_categoryFactoryInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -344,7 +344,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_init_1__hO(this, l_rootStoreThemeCategoryInterface);
+  jm_init_1__hO__xStoreThemeCategoryInterface(this, l_rootStoreThemeCategoryInterface);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -352,7 +352,7 @@ begin
   end;
   Result := 0;
 end;
-function ThemeValidation__m_init_1__pO(this: Integer; p_storeThemeCategoryInterface: Integer): Integer;
+function ThemeValidation__m_init_1__pO__xStoreThemeCategoryInterface(this: Integer; p_storeThemeCategoryInterface: Integer): Integer;
 var
   l_storeThemeCategoryInterface: Integer;
 begin
@@ -423,7 +423,7 @@ begin
       Result := 0;
       Exit;
     end;
-    l_document := DomDocumentHelper__s_create_1__hU(jm_get_1__hO(l_cryptFileReader, l_cssStyleFileAbPath));
+    l_document := DomDocumentHelper__s_create_1__hU__xString(jm_get_1__hO__xAbPath(l_cryptFileReader, l_cssStyleFileAbPath));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -442,6 +442,7 @@ end;
 function ThemeValidation__m_isValid_0(this: Integer): Integer;
 var
   l_isValid: Integer;
+  jreturn_N79017: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -476,7 +477,12 @@ begin
         Break;
       end;
     end;
-    Result := l_isValid;
+    jreturn_N79017 := l_isValid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79017;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -505,6 +511,7 @@ end;
 function ThemeValidation__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N79309: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -520,7 +527,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N79309 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79309;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -552,7 +564,7 @@ begin
   Result := 0;
   Exit;
 end;
-function ThemeValidation__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ThemeValidation__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -650,7 +662,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function ThemeValidation__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ThemeValidation__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -670,7 +682,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_domNodeInterface, l_document));
+  jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document));
   if (jexc <> 0) then
   begin
     Result := 0;

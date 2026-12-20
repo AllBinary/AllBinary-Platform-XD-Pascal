@@ -79,7 +79,7 @@ begin
   Result := CanvasExpandUtil__sget_instance();
   Exit;
 end;
-function CanvasExpandUtil__m_process_4__pOIIO(this: Integer; p_imageProcessorInput: Integer; p_increaseX: Integer; p_increaseY: Integer; p_visitor: Integer): Integer;
+function CanvasExpandUtil__m_process_4__pOIIO__xImageProcessorInput_int_int_ImageProcessedVisitor(this: Integer; p_imageProcessorInput: Integer; p_increaseX: Integer; p_increaseY: Integer; p_visitor: Integer): Integer;
 var
   l_imageProcessorInput: Integer;
   l_increaseX: Integer;
@@ -91,7 +91,7 @@ var
   l_size: Integer;
   l_bufferedImage: Integer;
   l_index: Integer;
-  jfirst_N69664: Boolean;
+  jfirst_N70438: Boolean;
 begin
   Result := 0;
   l_imageProcessorInput := p_imageProcessorInput;
@@ -119,14 +119,14 @@ begin
   l_size := jr_alen(l_bufferedImageArray);
   l_bufferedImage := 0;
   l_index := 0;
-  jfirst_N69664 := True;
+  jfirst_N70438 := True;
   while True do
   begin
-    if (not jfirst_N69664) then
+    if (not jfirst_N70438) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69664 := False;
+    jfirst_N70438 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -136,7 +136,7 @@ begin
     begin
       Break;
     end;
-    jr_aset(l_subBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ(l_imageUtil, l_bufferedImage, (jm_getWidth_0(l_bufferedImage) + l_increaseX), (jm_getHeight_0(l_bufferedImage) + l_increaseY), 0));
+    jr_aset(l_subBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(l_imageUtil, l_bufferedImage, (jm_getWidth_0(l_bufferedImage) + l_increaseX), (jm_getHeight_0(l_bufferedImage) + l_increaseY), 0));
     if (jexc <> 0) then
     begin
       Break;

@@ -55,15 +55,16 @@ begin
   end;
   Result := this;
 end;
-function UsersView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function UsersView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_usersNode: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73523: Boolean;
+  jfirst_N73468: Boolean;
   l_userInterface: Integer;
   l_node: Integer;
+  jreturn_N73786: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -81,14 +82,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N73523 := True;
+    jfirst_N73468 := True;
     while True do
     begin
-      if (not jfirst_N73523) then
+      if (not jfirst_N73468) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N73523 := False;
+      jfirst_N73468 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -100,12 +101,12 @@ begin
       end;
       if (l_userInterface <> 0) then
       begin
-        l_node := jm_toXmlNode_1__hO(UserDomNode__new_1(l_userInterface), l_document);
+        l_node := jm_toXmlNode_1__hO__xDocument(UserDomNode__new_1(l_userInterface), l_document);
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_appendChild_1__hO(l_usersNode, l_node);
+        jm_appendChild_1__hO__xNode(l_usersNode, l_node);
         if (jexc <> 0) then
         begin
           Break;
@@ -124,7 +125,12 @@ begin
     begin
       Break;
     end;
-    Result := l_usersNode;
+    jreturn_N73786 := l_usersNode;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73786;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -153,7 +159,7 @@ end;
 function UsersView__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, this);
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -163,6 +169,7 @@ begin
 end;
 function UsersView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N74092: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -173,7 +180,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N74092 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74092;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

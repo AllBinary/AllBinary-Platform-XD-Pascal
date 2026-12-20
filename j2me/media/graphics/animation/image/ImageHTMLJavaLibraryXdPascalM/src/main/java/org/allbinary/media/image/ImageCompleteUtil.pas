@@ -79,7 +79,7 @@ begin
   Result := ImageCompleteUtil__sget_instance();
   Exit;
 end;
-function ImageCompleteUtil__m_waitForImage_2__pOS(this: Integer; p_image: Integer; p_name: Integer): Integer;
+function ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(this: Integer; p_image: Integer; p_name: Integer): Integer;
 var
   l_image: Integer;
   l_name: Integer;
@@ -101,7 +101,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageCompleteUtil__m_isReady_3__pOSO(this: Integer; p_image: Integer; p_name: Integer; p_timeDelayHelper: Integer): Integer;
+function ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper(this: Integer; p_image: Integer; p_name: Integer; p_timeDelayHelper: Integer): Integer;
 var
   l_image: Integer;
   l_name: Integer;
@@ -130,7 +130,7 @@ begin
   Result := 1;
   Exit;
 end;
-function ImageCompleteUtil__m_waitForATime_3__pOSO(this: Integer; p_image: Integer; p_name: Integer; p_timeDelayHelper: Integer): Integer;
+function ImageCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper(this: Integer; p_image: Integer; p_name: Integer; p_timeDelayHelper: Integer): Integer;
 var
   l_image: Integer;
   l_name: Integer;
@@ -166,7 +166,7 @@ var
   l_objectArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72891: Boolean;
+  jfirst_N72998: Boolean;
 begin
   Result := 0;
   jm_setStartTime_0(ImageCompleteUtil__uget_allTimeDelayHelper(this));
@@ -181,7 +181,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_objectArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+  l_objectArray := jm_getKeysAsArray_1__hO__xHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -195,14 +195,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72891 := True;
+  jfirst_N72998 := True;
   while True do
   begin
-    if (not jfirst_N72891) then
+    if (not jfirst_N72998) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72891 := False;
+    jfirst_N72998 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

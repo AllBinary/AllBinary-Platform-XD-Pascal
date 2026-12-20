@@ -73,13 +73,14 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N70139: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_helperClass := jr_classNameOf(WorkFlowWrapper__uget_anyType(this));
+    l_helperClass := Object__m_getClass_0(WorkFlowWrapper__uget_anyType(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -94,7 +95,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N70139 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70139;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -130,13 +136,14 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N70585: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_helperClass := jr_classNameOf(WorkFlowWrapper__uget_anyType(this));
+    l_helperClass := Object__m_getClass_0(WorkFlowWrapper__uget_anyType(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -151,7 +158,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N70585 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70585;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -187,13 +199,14 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N71046: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_helperClass := jr_classNameOf(WorkFlowWrapper__uget_anyType(this));
+    l_helperClass := Object__m_getClass_0(WorkFlowWrapper__uget_anyType(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -208,7 +221,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N71046 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71046;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

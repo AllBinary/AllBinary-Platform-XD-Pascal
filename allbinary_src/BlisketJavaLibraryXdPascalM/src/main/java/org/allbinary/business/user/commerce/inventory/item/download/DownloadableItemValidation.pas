@@ -58,7 +58,21 @@ begin
 end;
 function DownloadableItemValidation__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N71030: Integer;
+  jreturn_N71144: Integer;
+  jreturn_N71296: Integer;
+  jreturn_N71448: Integer;
+  jreturn_N71600: Integer;
+  jreturn_N71752: Integer;
+  jreturn_N71904: Integer;
+  jreturn_N72121: Integer;
   l_size: Integer;
+  jreturn_N72091: Integer;
+  jreturn_N72342: Integer;
+  jreturn_N72312: Integer;
+  jreturn_N72559: Integer;
+  jreturn_N72529: Integer;
+  jreturn_N72582: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -66,42 +80,82 @@ begin
   begin
     if (((jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this)) = 0) or (jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXNUM())) then
     begin
-      Result := 0;
+      jreturn_N71030 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71030;
       Exit;
     end;
     if ((jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this)) <> 0) and (jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) = 0)) then
     begin
-      Result := 0;
+      jreturn_N71144 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71144;
       Exit;
     end;
     if (((jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this)) = 0) or (jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
     begin
-      Result := 0;
+      jreturn_N71296 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71296;
       Exit;
     end;
     if (((jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this)) = 0) or (jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
     begin
-      Result := 0;
+      jreturn_N71448 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71448;
       Exit;
     end;
     if (((jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this)) = 0) or (jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) < 0)) or (jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
     begin
-      Result := 0;
+      jreturn_N71600 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71600;
       Exit;
     end;
     if (((jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this)) = 0) or (jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
     begin
-      Result := 0;
+      jreturn_N71752 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71752;
       Exit;
     end;
     if (((jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this)) = 0) or (jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXBLOB())) then
     begin
-      Result := 0;
+      jreturn_N71904 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N71904;
       Exit;
     end;
     if (jm_getSize_0(DownloadableItemValidation__uget_downloadableItem(this)) = 0) then
     begin
-      Result := 0;
+      jreturn_N72121 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72121;
       Exit;
     end
     else
@@ -113,13 +167,23 @@ begin
       end;
       if ((jm_length_0(l_size) < 1) or (jm_length_0(l_size) > AbSqlData__sget_MAXNUM())) then
       begin
-        Result := 0;
+        jreturn_N72091 := 0;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72091;
         Exit;
       end;
     end;
     if (jm_getValidTime_0(DownloadableItemValidation__uget_downloadableItem(this)) = 0) then
     begin
-      Result := 0;
+      jreturn_N72342 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72342;
       Exit;
     end
     else
@@ -131,13 +195,23 @@ begin
       end;
       if ((jm_length_0(l_size) < 1) or (jm_length_0(l_size) > AbSqlData__sget_MAXNUM())) then
       begin
-        Result := 0;
+        jreturn_N72312 := 0;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72312;
         Exit;
       end;
     end;
     if (jm_getRetries_0(DownloadableItemValidation__uget_downloadableItem(this)) = 0) then
     begin
-      Result := 0;
+      jreturn_N72559 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72559;
       Exit;
     end
     else
@@ -149,11 +223,21 @@ begin
       end;
       if ((jm_length_0(l_size) < 1) or (jm_length_0(l_size) > AbSqlData__sget_MAXNUM())) then
       begin
-        Result := 0;
+        jreturn_N72529 := 0;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72529;
         Exit;
       end;
     end;
-    Result := 1;
+    jreturn_N72582 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72582;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -183,6 +267,7 @@ function DownloadableItemValidation__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_size: Integer;
+  jreturn_N75221: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -411,7 +496,12 @@ begin
         end;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N75221 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75221;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -443,7 +533,7 @@ begin
   Result := 0;
   Exit;
 end;
-function DownloadableItemValidation__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function DownloadableItemValidation__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

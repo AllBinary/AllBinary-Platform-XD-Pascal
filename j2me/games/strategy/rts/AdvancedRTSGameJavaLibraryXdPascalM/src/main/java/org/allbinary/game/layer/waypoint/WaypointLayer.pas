@@ -84,7 +84,7 @@ begin
   end;
   Result := this;
 end;
-function WaypointLayer__m_construct_1__pO(this: Integer; p_rtsPlayerLayerInterface: Integer): Integer;
+function WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this: Integer; p_rtsPlayerLayerInterface: Integer): Integer;
 var
   l_rtsPlayerLayerInterface: Integer;
 begin
@@ -99,7 +99,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointLayer__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function WaypointLayer__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -116,7 +116,7 @@ begin
   end;
   Result := 0;
 end;
-function WaypointLayer__m_processTick_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_e: Integer;

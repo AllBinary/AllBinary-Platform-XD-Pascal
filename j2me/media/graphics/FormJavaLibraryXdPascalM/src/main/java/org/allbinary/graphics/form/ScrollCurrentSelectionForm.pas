@@ -207,7 +207,7 @@ var
   l_totalWidth: Integer;
   l_item: Integer;
   l_index: Integer;
-  jfirst_N78773: Boolean;
+  jfirst_N75127: Boolean;
   l_maxTitleHeight: Integer;
 begin
   Result := 0;
@@ -220,14 +220,14 @@ begin
   l_totalWidth := 0;
   l_item := 0;
   l_index := 0;
-  jfirst_N78773 := True;
+  jfirst_N75127 := True;
   while True do
   begin
-    if (not jfirst_N78773) then
+    if (not jfirst_N75127) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N78773 := False;
+    jfirst_N75127 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -276,7 +276,7 @@ var
   l_size: Integer;
   l_item2: Integer;
   l_index: Integer;
-  jfirst_N79330: Boolean;
+  jfirst_N75684: Boolean;
   l_maxTitleHeight: Integer;
 begin
   Result := 0;
@@ -289,14 +289,14 @@ begin
   end;
   l_item2 := 0;
   l_index := 0;
-  jfirst_N79330 := True;
+  jfirst_N75684 := True;
   while True do
   begin
-    if (not jfirst_N79330) then
+    if (not jfirst_N75684) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79330 := False;
+    jfirst_N75684 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -430,7 +430,7 @@ var
   l_formTypeFactory: Integer;
   l_item: Integer;
   l_index: Integer;
-  jfirst_N80786: Boolean;
+  jfirst_N77140: Boolean;
   l_diffX: Integer;
   l_e: Integer;
 begin
@@ -466,14 +466,14 @@ begin
     end;
     l_item := 0;
     l_index := 0;
-    jfirst_N80786 := True;
+    jfirst_N77140 := True;
     while True do
     begin
-      if (not jfirst_N80786) then
+      if (not jfirst_N77140) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N80786 := False;
+      jfirst_N77140 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

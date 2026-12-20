@@ -48,6 +48,7 @@ end;
 function OrderItemsEntityFactory__s_getInstance_0: Integer;
 var
   l_logUtil: Integer;
+  jreturn_N71310: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -61,7 +62,12 @@ begin
   end;
   while True do
   begin
-    Result := OrderItemsEntity__new_0();
+    jreturn_N71310 := OrderItemsEntity__new_0();
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71310;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

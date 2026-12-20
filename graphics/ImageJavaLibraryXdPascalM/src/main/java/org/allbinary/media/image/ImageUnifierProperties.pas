@@ -64,7 +64,7 @@ begin
   Result := ImageUnifierProperties__uget_rows(this);
   Exit;
 end;
-function ImageUnifierProperties__m_setRows_1__pO(this: Integer; p_rows: Integer): Integer;
+function ImageUnifierProperties__m_setRows_1__pO__xInteger(this: Integer; p_rows: Integer): Integer;
 var
   l_rows: Integer;
 begin
@@ -79,7 +79,7 @@ begin
   Result := ImageUnifierProperties__uget_columns(this);
   Exit;
 end;
-function ImageUnifierProperties__m_setColumns_1__pO(this: Integer; p_columns: Integer): Integer;
+function ImageUnifierProperties__m_setColumns_1__pO__xInteger(this: Integer; p_columns: Integer): Integer;
 var
   l_columns: Integer;
 begin
@@ -94,7 +94,7 @@ begin
   Result := ImageUnifierProperties__uget_imageUnifierCell(this);
   Exit;
 end;
-function ImageUnifierProperties__m_setImageUnifierCell_1__pO(this: Integer; p_imageUnifierCell: Integer): Integer;
+function ImageUnifierProperties__m_setImageUnifierCell_1__pO__xImageUnifierCell(this: Integer; p_imageUnifierCell: Integer): Integer;
 var
   l_imageUnifierCell: Integer;
 begin

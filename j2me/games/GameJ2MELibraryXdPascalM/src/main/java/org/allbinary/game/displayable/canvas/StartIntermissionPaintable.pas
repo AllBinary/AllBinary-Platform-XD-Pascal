@@ -176,7 +176,7 @@ var
   l_displayInfo: Integer;
   l_beginWidth: Integer;
   l_index: Integer;
-  jfirst_N92265: Boolean;
+  jfirst_N83816: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -212,14 +212,14 @@ begin
   end;
   l_beginWidth := 0;
   l_index := (jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1);
-  jfirst_N92265 := True;
+  jfirst_N83816 := True;
   while True do
   begin
-    if (not jfirst_N92265) then
+    if (not jfirst_N83816) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N92265 := False;
+    jfirst_N83816 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -261,7 +261,7 @@ function StartIntermissionPaintable__m_update_0(this: Integer): Integer;
 var
   l_level: Integer;
   l_index: Integer;
-  jfirst_N93011: Boolean;
+  jfirst_N84562: Boolean;
 begin
   Result := 0;
   l_level := jm_getCurrentLevel_0(jm_getGameInfo_0(jm_getLayerManager_0(StartIntermissionPaintable__uget_gameCanvas(this))));
@@ -277,14 +277,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1);
-  jfirst_N93011 := True;
+  jfirst_N84562 := True;
   while True do
   begin
-    if (not jfirst_N93011) then
+    if (not jfirst_N84562) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N93011 := False;
+    jfirst_N84562 := False;
     if (not (l_index >= 1)) then
     begin
       Break;

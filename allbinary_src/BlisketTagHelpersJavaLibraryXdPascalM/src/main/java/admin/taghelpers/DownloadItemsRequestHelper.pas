@@ -55,7 +55,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_downloadableInventoryItemView := jm_getDownloadableInventoryItemView_1__hO(l_inventoryItemViewParentTagHelper, l_inventoryTag);
+  l_downloadableInventoryItemView := jm_getDownloadableInventoryItemView_1__hO__xHelperTag(l_inventoryItemViewParentTagHelper, l_inventoryTag);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -88,6 +88,7 @@ function DownloadItemsRequestHelper__m_insert_0(this: Integer): Integer;
 var
   l_vector: Integer;
   l_success: Integer;
+  jreturn_N72851: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -99,7 +100,7 @@ begin
     begin
       Break;
     end;
-    jm_insert_1__hO(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_vector);
+    jm_insert_1__hO__xBasicArrayList(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_vector);
     if (jexc <> 0) then
     begin
       Break;
@@ -117,7 +118,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N72851 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72851;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -152,6 +158,7 @@ end;
 function DownloadItemsRequestHelper__m_delete_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N73325: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -172,7 +179,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N73325 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73325;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -203,6 +215,7 @@ function DownloadItemsRequestHelper__m_update_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_values: Integer;
+  jreturn_N73854: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -215,7 +228,7 @@ begin
     begin
       Break;
     end;
-    jm_update_1__hO(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_values);
+    jm_update_1__hO__xHashMap(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -228,7 +241,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N73854 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73854;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

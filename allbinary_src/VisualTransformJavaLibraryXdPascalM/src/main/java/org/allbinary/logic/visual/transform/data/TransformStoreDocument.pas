@@ -57,12 +57,12 @@ begin
         Break;
       end;
     end;
-    jm_appendChild_1__hU(jm_getBaseNode_0(this), jm_toXmlNode_1__hU(StoreFrontViewFactory__s_getInstance_1__hS(l_storeName), jm_getDoc_0(this)));
+    jm_appendChild_1__hU__xNode(jm_getBaseNode_0(this), jm_toXmlNode_1__hU(StoreFrontViewFactory__s_getInstance_1__hS(l_storeName), jm_getDoc_0(this)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(jm_getBaseNode_0(this), jm_toXmlNode_1__hU(RequestParams__new_1(jm_getRequest_0(l_pageContext)), jm_getDoc_0(this)));
+    jm_appendChild_1__hU__xNode(jm_getBaseNode_0(this), jm_toXmlNode_1__hU(RequestParams__new_1(jm_getRequest_0(l_pageContext)), jm_getDoc_0(this)));
     if (jexc <> 0) then
     begin
       Break;
@@ -127,7 +127,7 @@ begin
   TransformStoreDocument__initFields(this);
   while True do
   begin
-    jm_appendChild_1__hU(jm_getBaseNode_0(this), jm_toXmlNode_1__hU(StoreFrontViewFactory__s_getInstance_1__hS(jm_getName_0(jm_getStoreFront_0(l_searchRequest))), jm_getDoc_0(this)));
+    jm_appendChild_1__hU__xNode(jm_getBaseNode_0(this), jm_toXmlNode_1__hU(StoreFrontViewFactory__s_getInstance_1__hS(jm_getName_0(jm_getStoreFront_0(l_searchRequest))), jm_getDoc_0(this)));
     if (jexc <> 0) then
     begin
       Break;

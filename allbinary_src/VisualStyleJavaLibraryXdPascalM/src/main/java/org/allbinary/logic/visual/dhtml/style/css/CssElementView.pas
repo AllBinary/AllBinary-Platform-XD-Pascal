@@ -114,7 +114,7 @@ begin
     begin
       Break;
     end;
-    CssElementView__uset_value(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode));
+    CssElementView__uset_value(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode));
     if (jexc <> 0) then
     begin
       Break;
@@ -126,7 +126,7 @@ begin
     end;
     if (l_titleValueNode <> 0) then
     begin
-      CssElementView__uset_title(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_titleValueNode));
+      CssElementView__uset_title(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_titleValueNode));
       if (jexc <> 0) then
       begin
         Break;
@@ -148,7 +148,7 @@ begin
     end;
     if (l_descriptionValueNode <> 0) then
     begin
-      CssElementView__uset_description(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode));
+      CssElementView__uset_description(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode));
       if (jexc <> 0) then
       begin
         Break;
@@ -183,7 +183,7 @@ begin
         Break;
       end;
     end;
-    CssElementView__uset_cssElementVector(this, CssElementsValidationFactory__s_getInstance_1__hO(l_cssElementStyleNodeVector));
+    CssElementView__uset_cssElementVector(this, CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList(l_cssElementStyleNodeVector));
     if (jexc <> 0) then
     begin
       Break;
@@ -193,7 +193,7 @@ begin
     begin
       Break;
     end;
-    CssElementView__uset_cssPropertyVector(this, CssPropertiesValidationFactory__s_getInstance_1__hO(l_nodeList));
+    CssElementView__uset_cssPropertyVector(this, CssPropertiesValidationFactory__s_getInstance_1__hO__xNodeList(l_nodeList));
     if (jexc <> 0) then
     begin
       Break;
@@ -280,17 +280,17 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function CssElementView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function CssElementView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_hashMap: Integer;
   l_node: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73196: Boolean;
+  jfirst_N75163: Boolean;
   l_cssPropertyDomNodeInterface: Integer;
   l_size2: Integer;
-  jfirst_N73438: Boolean;
+  jfirst_N75405: Boolean;
   l_cssElementDomNodeInterface: Integer;
 begin
   Result := 0;
@@ -310,7 +310,7 @@ begin
       Exit;
     end;
   end;
-  l_node := ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jgetf_NAME(CssElementData__s_getInstance_0()), l_hashMap);
+  l_node := ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(CssElementData__s_getInstance_0()), l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -323,14 +323,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N73196 := True;
+  jfirst_N75163 := True;
   while True do
   begin
-    if (not jfirst_N73196) then
+    if (not jfirst_N75163) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73196 := False;
+    jfirst_N75163 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -340,7 +340,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_cssPropertyDomNodeInterface, l_document));
+    jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_cssPropertyDomNodeInterface, l_document));
     if (jexc <> 0) then
     begin
       Break;
@@ -358,14 +358,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N73438 := True;
+  jfirst_N75405 := True;
   while True do
   begin
-    if (not jfirst_N73438) then
+    if (not jfirst_N75405) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73438 := False;
+    jfirst_N75405 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;
@@ -375,7 +375,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_cssElementDomNodeInterface, l_document));
+    jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_cssElementDomNodeInterface, l_document));
     if (jexc <> 0) then
     begin
       Break;

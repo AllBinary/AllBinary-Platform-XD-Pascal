@@ -64,7 +64,7 @@ begin
   end;
   Result := this;
 end;
-function AbeLicenseClient__m_get_1__pO(this: Integer; p_abeClientInformation: Integer): Integer;
+function AbeLicenseClient__m_get_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_xmlRpcAbeLicenseClient: Integer;
@@ -75,6 +75,7 @@ var
   l_isBetterServerList: Integer;
   l_stringValidationUtil: Integer;
   l_initInfo: Integer;
+  jreturn_N70257: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -117,7 +118,7 @@ begin
     begin
       l_isNewLicenseId := 1;
     end;
-    if ((jm_size_0(l_servers) >= AbeLicenseClient__uget_MINSERVERS(this)) and (jm_isLargerOrDifferentServerList_1__hO(l_abeClientInformation, l_servers) <> 0)) then
+    if ((jm_size_0(l_servers) >= AbeLicenseClient__uget_MINSERVERS(this)) and (jm_isLargerOrDifferentServerList_1__hO__xBasicArrayList(l_abeClientInformation, l_servers) <> 0)) then
     begin
       l_isBetterServerList := 1;
     end;
@@ -133,12 +134,12 @@ begin
       begin
         Break;
       end;
-      jm_setServerList_1__hO(l_initInfo, l_servers);
+      jm_setServerList_1__hO__xBasicArrayList(l_initInfo, l_servers);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_write_1__hO(LicenseInitInfoUtil__s_getInstance_0(), l_initInfo);
+      jm_write_1__hO__xLicenseInitInfo(LicenseInitInfoUtil__s_getInstance_0(), l_initInfo);
       if (jexc <> 0) then
       begin
         Break;
@@ -154,7 +155,12 @@ begin
     begin
       Break;
     end;
-    Result := l_abeLicenseInterface;
+    jreturn_N70257 := l_abeLicenseInterface;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70257;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

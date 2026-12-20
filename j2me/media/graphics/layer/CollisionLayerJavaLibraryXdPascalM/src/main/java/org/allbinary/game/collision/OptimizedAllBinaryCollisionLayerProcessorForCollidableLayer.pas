@@ -57,7 +57,7 @@ var
   l_collidableInterfaceCompositeInterface2: Integer;
   l_collidableBase2: Integer;
   l_index: Integer;
-  jfirst_N72582: Boolean;
+  jfirst_N70592: Boolean;
 begin
   Result := 0;
   l_allBinaryLayerManager := p_allBinaryLayerManager;
@@ -87,14 +87,14 @@ begin
     l_collidableInterfaceCompositeInterface2 := 0;
     l_collidableBase2 := 0;
     l_index := (l_startIndex + 1);
-    jfirst_N72582 := True;
+    jfirst_N70592 := True;
     while True do
     begin
-      if (not jfirst_N72582) then
+      if (not jfirst_N70592) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N72582 := False;
+      jfirst_N70592 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

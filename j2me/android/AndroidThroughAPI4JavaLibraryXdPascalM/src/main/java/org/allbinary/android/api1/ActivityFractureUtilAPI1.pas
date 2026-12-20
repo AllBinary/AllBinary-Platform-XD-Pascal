@@ -66,7 +66,7 @@ begin
   Result := ActivityFractureUtilAPI1__sget_instance();
   Exit;
 end;
-function ActivityFractureUtilAPI1__m_process_1__pO(this: Integer; p_activity: Integer): Integer;
+function ActivityFractureUtilAPI1__m_process_1__pO__xActivity(this: Integer; p_activity: Integer): Integer;
 var
   l_activity: Integer;
 begin
@@ -74,7 +74,7 @@ begin
   l_activity := p_activity;
   Result := 0;
 end;
-function ActivityFractureUtilAPI1__m_setFullScreen_1__pO(this: Integer; p_activity: Integer): Integer;
+function ActivityFractureUtilAPI1__m_setFullScreen_1__pO__xActivity(this: Integer; p_activity: Integer): Integer;
 var
   l_activity: Integer;
 begin

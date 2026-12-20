@@ -74,7 +74,7 @@ begin
     Result := 0;
     Exit;
   end;
-  RemoveActionScriptItemJPanel__u_setLayout_1__hO(this, GridLayout__new_0());
+  RemoveActionScriptItemJPanel__u_setLayout_1__hO__xGridLayout(this, GridLayout__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -86,7 +86,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_addActionListener_1__hO(RemoveActionScriptItemJPanel__uget_removeJButton(this), RemoveActionScriptItemJPanel_1__new_1(this));
+  jm_addActionListener_1__hO__xActionListener(RemoveActionScriptItemJPanel__uget_removeJButton(this), RemoveActionScriptItemJPanel_1__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -100,7 +100,7 @@ begin
   end;
   Result := 0;
 end;
-function RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_genericProfileAction: Integer;
@@ -172,13 +172,13 @@ begin
   end;
   Result := this;
 end;
-function RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU(this, l_evt);
+  RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU__xActionEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -35,7 +35,7 @@ begin
   l_vectorInfo := p_vectorInfo;
   l_basicColor := p_basicColor;
   l_animationBehaviorFactory := p_animationBehaviorFactory;
-  BaseImageAnimationFactory__init_7(this, jm_getInstanceTranslate_3__hIIU(AnimationFrameToImageUtil__s_getInstance_0(), jm_getWidth_0(l_vectorInfo), jm_getHeight_0(l_vectorInfo), VectorAnimation__s_createVectorAnimation_3__hUOU(jm_getPoints_0(l_vectorInfo), l_basicColor, jm_getOrCreateInstance_0(l_animationBehaviorFactory))), PrimitiveIntUtil__s_getArrayInstance_0(), 0, 0, 0, 0, l_animationBehaviorFactory);
+  BaseImageAnimationFactory__init_7(this, jm_getInstanceTranslate_3__hIIU__xint_int_VectorAnimation(AnimationFrameToImageUtil__s_getInstance_0(), jm_getWidth_0(l_vectorInfo), jm_getHeight_0(l_vectorInfo), VectorAnimation__s_createVectorAnimation_3__hUOU__xintAA_BasicColor_AnimationBehavior(jm_getPoints_0(l_vectorInfo), l_basicColor, jm_getOrCreateInstance_0(l_animationBehaviorFactory))), PrimitiveIntUtil__s_getArrayInstance_0(), 0, 0, 0, 0, l_animationBehaviorFactory);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -114,7 +114,7 @@ begin
   Result := VectorToImageArrayRotationAnimationFactory__uget_angleIncrement(this);
   Exit;
 end;
-function VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO(this: Integer; p_scaleProperties: Integer): Integer;
+function VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: Integer; p_scaleProperties: Integer): Integer;
 var
   l_scaleProperties: Integer;
 begin

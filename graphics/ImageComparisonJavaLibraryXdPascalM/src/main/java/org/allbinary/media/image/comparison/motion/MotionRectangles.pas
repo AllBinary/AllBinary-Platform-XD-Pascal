@@ -41,13 +41,13 @@ begin
   end;
   MotionRectangles__initFields(this);
   MotionRectangles__uset_name(this, l_name);
-  jm_setImageComparisonResult_1__hO(this, l_imageComparisonResult);
+  jm_setImageComparisonResult_1__hO__xImageComparisonResult(this, l_imageComparisonResult);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setVector_1__hO(this, BasicArrayListD__new_0());
+  jm_setVector_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -76,7 +76,7 @@ begin
   Result := MotionRectangles__uget_rectangleVector(this);
   Exit;
 end;
-function MotionRectangles__m_setVector_1__pO(this: Integer; p_rectangleVector: Integer): Integer;
+function MotionRectangles__m_setVector_1__pO__xBasicArrayList(this: Integer; p_rectangleVector: Integer): Integer;
 var
   l_rectangleVector: Integer;
 begin
@@ -97,7 +97,7 @@ begin
   Result := MotionRectangles__uget_imageComparisonResult(this);
   Exit;
 end;
-function MotionRectangles__m_setImageComparisonResult_1__pO(this: Integer; p_imageComparisonResult: Integer): Integer;
+function MotionRectangles__m_setImageComparisonResult_1__pO__xImageComparisonResult(this: Integer; p_imageComparisonResult: Integer): Integer;
 var
   l_imageComparisonResult: Integer;
 begin

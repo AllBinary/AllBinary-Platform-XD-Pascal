@@ -95,7 +95,7 @@ begin
   end;
   Result := this;
 end;
-function BasicHighScoresFactory__m_fetchHighScores_2__pOO(this: Integer; p_gameInfo: Integer; p_highScoresResultsListener: Integer): Integer;
+function BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this: Integer; p_gameInfo: Integer; p_highScoresResultsListener: Integer): Integer;
 var
   l_gameInfo: Integer;
   l_highScoresResultsListener: Integer;
@@ -109,7 +109,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_fetchHighScoresPreload_3__hOOZ(this, l_gameInfo, l_highScoresResultsListener, 1);
+  jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(this, l_gameInfo, l_highScoresResultsListener, 1);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -117,7 +117,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ(this: Integer; p_gameInfo: Integer; p_highScoresResultsListener: Integer; p_preload: Integer): Integer;
+function BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(this: Integer; p_gameInfo: Integer; p_highScoresResultsListener: Integer; p_preload: Integer): Integer;
 var
   l_gameInfo: Integer;
   l_highScoresResultsListener: Integer;
@@ -127,7 +127,7 @@ begin
   l_gameInfo := p_gameInfo;
   l_highScoresResultsListener := p_highScoresResultsListener;
   l_preload := p_preload;
-  jm_runTask_1__hO(SecondaryThreadPool__s_getInstance_0(), BasicHighScoresFactory_1__new_4(this, l_gameInfo, l_preload, l_highScoresResultsListener));
+  jm_runTask_1__hO__xARunnable(SecondaryThreadPool__s_getInstance_0(), BasicHighScoresFactory_1__new_4(this, l_gameInfo, l_preload, l_highScoresResultsListener));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -215,7 +215,7 @@ begin
     begin
       Break;
     end;
-    jr_aset(BasicHighScoresFactory_1__uget_highScoresArray(this), 0, RecordStoreHighScores__s_getInstance_6__hOOSSSO(BasicHighScoresFactory_1__uget_abeClientInformation(this), BasicHighScoresFactory_1__uget_c_gameInfo(this), BasicHighScoresFactory_1__uget_TOP(this), BasicHighScoresFactory_1__uget_PERSONAL_HIGH_SCORES(this), BasicHighScoresFactory_1__uget_SCORES(this), ScoreComparator__new_1(1)));
+    jr_aset(BasicHighScoresFactory_1__uget_highScoresArray(this), 0, RecordStoreHighScores__s_getInstance_6__hOOSSSO__xAbeClientInformationInterface_GameInfo_String_String_String_ScoreComparator(BasicHighScoresFactory_1__uget_abeClientInformation(this), BasicHighScoresFactory_1__uget_c_gameInfo(this), BasicHighScoresFactory_1__uget_TOP(this), BasicHighScoresFactory_1__uget_PERSONAL_HIGH_SCORES(this), BasicHighScoresFactory_1__uget_SCORES(this), ScoreComparator__new_1(1)));
     if (jexc <> 0) then
     begin
       Break;
@@ -262,7 +262,7 @@ begin
     begin
       Break;
     end;
-    jm_setHighScoresArray_1__hA(BasicHighScoresFactory_1__uget_c_highScoresResultsListener(this), BasicHighScoresFactory_1__uget_highScoresArray(this));
+    jm_setHighScoresArray_1__hA__xHighScoresA(BasicHighScoresFactory_1__uget_c_highScoresResultsListener(this), BasicHighScoresFactory_1__uget_highScoresArray(this));
     if (jexc <> 0) then
     begin
       Break;

@@ -32,7 +32,7 @@ begin
     Exit;
   end;
   InputAutomationModuleService__initFields(this);
-  jm_setInputAutomationModuleInterfaceArray_1__hA(this, l_inputAutomationModuleInterfaceArray);
+  jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA(this, l_inputAutomationModuleInterfaceArray);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -61,7 +61,7 @@ begin
   Result := InputAutomationModuleService__uget_inputAutomationModuleInterfaceArray(this);
   Exit;
 end;
-function InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA(this: Integer; p_inputAutomationModuleInterfaceArray: Integer): Integer;
+function InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA(this: Integer; p_inputAutomationModuleInterfaceArray: Integer): Integer;
 var
   l_inputAutomationModuleInterfaceArray: Integer;
 begin

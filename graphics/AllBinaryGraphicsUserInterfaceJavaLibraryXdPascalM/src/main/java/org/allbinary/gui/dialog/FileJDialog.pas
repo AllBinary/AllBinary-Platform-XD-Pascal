@@ -108,7 +108,7 @@ begin
   end;
   Result := this;
 end;
-function FileJDialog__m_addFinishedListener_1__pO(this: Integer; p_finishedListenerInterface: Integer): Integer;
+function FileJDialog__m_addFinishedListener_1__pO__xFileJDialogListenerInterface(this: Integer; p_finishedListenerInterface: Integer): Integer;
 var
   l_finishedListenerInterface: Integer;
 begin
@@ -128,13 +128,13 @@ begin
     Result := 0;
     Exit;
   end;
-  FileJDialog__u_setDefaultCloseOperation_1__hU(this, WindowConstants__sget_DISPOSE_ON_CLOSE());
+  FileJDialog__u_setDefaultCloseOperation_1__hI(this, WindowConstants__sget_DISPOSE_ON_CLOSE());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_addActionListener_1__hO(FileJDialog__uget_jFileChooser1(this), FileJDialog_1__new_1(this));
+  jm_addActionListener_1__hO__xActionListener(FileJDialog__uget_jFileChooser1(this), FileJDialog_1__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -146,7 +146,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setLayout_1__hO(FileJDialog__u_getContentPane_0(this), l_layout);
+  jm_setLayout_1__hO__xGroupLayout(FileJDialog__u_getContentPane_0(this), l_layout);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -172,14 +172,14 @@ begin
   end;
   Result := 0;
 end;
-function FileJDialog__m_jFileChooser1ActionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function FileJDialog__m_jFileChooser1ActionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_files: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  jm_putF_3__hSOS(FileJDialog__uget_logUtil(this), jr_concat(jr_str(jls_144b2b318e197b40), jr_strOf(jm_getActionCommand_0(l_evt))), this, jr_str(jls_1152fa99b7e43c41));
+  jm_putF_3__hSOS(FileJDialog__uget_logUtil(this), jr_concat(jr_str(jls_144b2b318e197b40), jm_getActionCommand_0(l_evt)), this, jr_str(jls_1152fa99b7e43c41));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -204,7 +204,7 @@ begin
   begin
     if ((l_files <> 0) and (jr_alen(l_files) > 0)) then
     begin
-      jm_onFiles_1__hA(FileJDialog__uget_finishedListenerInterface(this), l_files);
+      jm_onFiles_1__hA__xFileA(FileJDialog__uget_finishedListenerInterface(this), l_files);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -221,7 +221,7 @@ begin
   Result := 0;
   FileJDialog__clinit();
   l_args := p_args;
-  EventQueue__s_invokeLater_1__hO(FileJDialog_2__new_1(0));
+  EventQueue__s_invokeLater_1__hO__xARunnable(FileJDialog_2__new_1(0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -235,7 +235,7 @@ begin
   Result := FileJDialog__uget_jFileChooser1(this);
   Exit;
 end;
-function FileJDialog__m_setJFileChooser1_1__pO(this: Integer; p_jFileChooser1: Integer): Integer;
+function FileJDialog__m_setJFileChooser1_1__pO__xJFileChooser(this: Integer; p_jFileChooser1: Integer): Integer;
 var
   l_jFileChooser1: Integer;
 begin
@@ -278,13 +278,13 @@ begin
   end;
   Result := this;
 end;
-function FileJDialog_1__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function FileJDialog_1__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU(this, l_evt);
+  FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU__xActionEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;

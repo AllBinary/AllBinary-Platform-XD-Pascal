@@ -165,7 +165,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicEventHandler__m_addListenerSingleThreaded_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -182,7 +182,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicEventHandler__m_addListenerInterface_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -199,7 +199,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicEventHandler__m_removeListenerSingleThreaded_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -213,7 +213,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicEventHandler__m_removeListener_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -227,7 +227,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicEventHandler__m_fireEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
   l_index: Integer;
@@ -283,7 +283,7 @@ begin
   end;
   Result := 0;
 end;
-function BasicEventHandler__m_process_2__pOO(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
+function BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: Integer; p_eventObject: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventObject: Integer;
   l_eventListenerInterface: Integer;

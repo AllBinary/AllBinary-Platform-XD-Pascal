@@ -107,7 +107,7 @@ var
   l_serviceName: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77343: Boolean;
+  jfirst_N77695: Boolean;
 begin
   Result := 0;
   l_name := p_name;
@@ -133,14 +133,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N77343 := True;
+  jfirst_N77695 := True;
   while True do
   begin
-    if (not jfirst_N77343) then
+    if (not jfirst_N77695) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77343 := False;
+    jfirst_N77695 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -47,10 +47,10 @@ end;
 function BaseDropCellPositionGenerator__m_getName_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := jr_classNameOf(this);
+  Result := jm_getName_0(Object__m_getClass_0(this));
   Exit;
 end;
-function BaseDropCellPositionGenerator__m_update_2__pOO(this: Integer; p_allBinaryGameLayerManager: Integer; p_geographicMapInterface: Integer): Integer;
+function BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this: Integer; p_allBinaryGameLayerManager: Integer; p_geographicMapInterface: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
   l_geographicMapInterface: Integer;
@@ -60,7 +60,7 @@ begin
   l_geographicMapInterface := p_geographicMapInterface;
   Result := 0;
 end;
-function BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
 begin
@@ -69,7 +69,7 @@ begin
   Result := 1;
   Exit;
 end;
-function BaseDropCellPositionGenerator__m_processTick_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
 begin

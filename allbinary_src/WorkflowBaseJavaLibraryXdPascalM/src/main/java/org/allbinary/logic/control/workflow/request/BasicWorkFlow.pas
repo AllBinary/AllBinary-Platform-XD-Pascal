@@ -55,13 +55,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_workFlowNode := jm_createElement_1__hU(BasicWorkFlow__uget_workFlowDoc(this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
+  l_workFlowNode := jm_createElement_1__hS(BasicWorkFlow__uget_workFlowDoc(this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(BasicWorkFlow__uget_workFlowDoc(this), l_workFlowNode);
+  jm_appendChild_1__hO__xNode(BasicWorkFlow__uget_workFlowDoc(this), l_workFlowNode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -113,7 +113,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_requestHashMap := jm_toHashMap_0(RequestParams__new_1(l_pageContext));
+  l_requestHashMap := jm_toHashMap_0(RequestParams__new_b_1(l_pageContext));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -125,7 +125,7 @@ begin
     Result := 0;
     Exit;
   end;
-  BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hO(jm_get_1__hS(l_requestHashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))));
+  BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hO__xString(jm_get_1__hS(l_requestHashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -173,7 +173,7 @@ begin
     Result := 0;
     Exit;
   end;
-  BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hO(jm_get_1__hS(l_hashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))));
+  BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hO__xString(jm_get_1__hS(l_hashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -324,7 +324,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function BasicWorkFlow__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function BasicWorkFlow__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_hashMap: Integer;
@@ -333,9 +333,10 @@ var
   l_nameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N74795: Boolean;
+  jfirst_N77470: Boolean;
   l_name: Integer;
   l_value: Integer;
+  jreturn_N77735: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -352,7 +353,7 @@ begin
     begin
       Break;
     end;
-    l_node := jm_createElement_1__hU(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
+    l_node := jm_createElement_1__hS(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -364,14 +365,14 @@ begin
     end;
     l_size := jr_alen(l_nameArray);
     l_index := 0;
-    jfirst_N74795 := True;
+    jfirst_N77470 := True;
     while True do
     begin
-      if (not jfirst_N74795) then
+      if (not jfirst_N77470) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N74795 := False;
+      jfirst_N77470 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -386,7 +387,7 @@ begin
       begin
         Break;
       end;
-      jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+      jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
       if (jexc <> 0) then
       begin
         Break;
@@ -396,7 +397,12 @@ begin
     begin
       Break;
     end;
-    Result := l_node;
+    jreturn_N77735 := l_node;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77735;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -424,12 +430,18 @@ begin
 end;
 function BasicWorkFlow__m_toXmlDoc_0(this: Integer): Integer;
 var
+  jreturn_N77985: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := BasicWorkFlow__uget_workFlowDoc(this);
+    jreturn_N77985 := BasicWorkFlow__uget_workFlowDoc(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77985;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -458,6 +470,7 @@ end;
 function BasicWorkFlow__m_isValid_0(this: Integer): Integer;
 var
   l_returnBoolean: Integer;
+  jreturn_N78307: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -468,7 +481,12 @@ begin
     begin
       l_returnBoolean := 0;
     end;
-    Result := l_returnBoolean;
+    jreturn_N78307 := l_returnBoolean;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78307;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -497,6 +515,7 @@ end;
 function BasicWorkFlow__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N78626: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -515,7 +534,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N78626 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78626;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -547,7 +571,7 @@ begin
   Result := 0;
   Exit;
 end;
-function BasicWorkFlow__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function BasicWorkFlow__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

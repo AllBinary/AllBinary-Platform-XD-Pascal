@@ -58,7 +58,7 @@ begin
   Result := MotionRectangleConstraints__uget_maxDimension(this);
   Exit;
 end;
-function MotionRectangleConstraints__m_isTooSmall_1__pO(this: Integer; p_rectangle: Integer): Integer;
+function MotionRectangleConstraints__m_isTooSmall_1__pO__xRectangle(this: Integer; p_rectangle: Integer): Integer;
 var
   l_rectangle: Integer;
 begin
@@ -76,7 +76,7 @@ begin
   end;
   Result := 0;
 end;
-function MotionRectangleConstraints__m_isAreaTooSmall_1__pO(this: Integer; p_rectangle: Integer): Integer;
+function MotionRectangleConstraints__m_isAreaTooSmall_1__pO__xRectangle(this: Integer; p_rectangle: Integer): Integer;
 var
   l_rectangle: Integer;
 begin
@@ -94,7 +94,7 @@ begin
   end;
   Result := 0;
 end;
-function MotionRectangleConstraints__m_isTooBig_1__pO(this: Integer; p_rectangle: Integer): Integer;
+function MotionRectangleConstraints__m_isTooBig_1__pO__xRectangle(this: Integer; p_rectangle: Integer): Integer;
 var
   l_rectangle: Integer;
 begin
@@ -112,7 +112,7 @@ begin
   end;
   Result := 0;
 end;
-function MotionRectangleConstraints__m_isValid_3__pOOO(this: Integer; p_frame: Integer; p_bufferedImage: Integer; p_rectangle: Integer): Integer;
+function MotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle(this: Integer; p_frame: Integer; p_bufferedImage: Integer; p_rectangle: Integer): Integer;
 var
   l_frame: Integer;
   l_bufferedImage: Integer;
@@ -130,7 +130,7 @@ begin
   end;
   Result := 0;
 end;
-function MotionRectangleConstraints__m_setMinDimension_1__pO(this: Integer; p_minDimension: Integer): Integer;
+function MotionRectangleConstraints__m_setMinDimension_1__pO__xDimension(this: Integer; p_minDimension: Integer): Integer;
 var
   l_minDimension: Integer;
 begin
@@ -139,7 +139,7 @@ begin
   MotionRectangleConstraints__uset_minDimension(this, l_minDimension);
   Result := 0;
 end;
-function MotionRectangleConstraints__m_setMaxDimension_1__pO(this: Integer; p_maxDimension: Integer): Integer;
+function MotionRectangleConstraints__m_setMaxDimension_1__pO__xDimension(this: Integer; p_maxDimension: Integer): Integer;
 var
   l_maxDimension: Integer;
 begin

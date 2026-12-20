@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function ImageRotationUtil__m_createRotatedImage_2__pOI(this: Integer; p_originalImage: Integer; p_rotationInDegrees: Integer): Integer;
+function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this: Integer; p_originalImage: Integer; p_rotationInDegrees: Integer): Integer;
 var
   l_originalImage: Integer;
   l_rotationInDegrees: Integer;

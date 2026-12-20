@@ -84,7 +84,7 @@ begin
   Result := 0;
   Exit;
 end;
-function TableTag__m_setTagHelperFactory_1__pO(this: Integer; p_tagHelperFactoryInterface: Integer): Integer;
+function TableTag__m_setTagHelperFactory_1__pO__xTagHelperFactoryInterface(this: Integer; p_tagHelperFactoryInterface: Integer): Integer;
 var
   l_tagHelperFactoryInterface: Integer;
 begin
@@ -99,7 +99,7 @@ begin
   Result := TableTag__uget_tagHelperFactoryInterface(this);
   Exit;
 end;
-function TableTag__m_setTagRequestHelperFactory_1__pO(this: Integer; p_tagHelperFactoryInterface: Integer): Integer;
+function TableTag__m_setTagRequestHelperFactory_1__pO__xTagHelperFactoryInterface(this: Integer; p_tagHelperFactoryInterface: Integer): Integer;
 var
   l_tagHelperFactoryInterface: Integer;
 begin
@@ -114,7 +114,7 @@ begin
   Result := TableTag__uget_tagRequestHelperFactoryInterface(this);
   Exit;
 end;
-function TableTag__m_setCurrent_1__pO(this: Integer; p_current: Integer): Integer;
+function TableTag__m_setCurrent_1__pO__xInteger(this: Integer; p_current: Integer): Integer;
 var
   l_current: Integer;
 begin
@@ -129,7 +129,7 @@ begin
   Result := TableTag__uget_current(this);
   Exit;
 end;
-function TableTag__m_setTotal_1__pO(this: Integer; p_total: Integer): Integer;
+function TableTag__m_setTotal_1__pO__xInteger(this: Integer; p_total: Integer): Integer;
 var
   l_total: Integer;
 begin
@@ -150,6 +150,7 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N72487: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -161,7 +162,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -176,7 +177,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N72487 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72487;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -209,6 +215,7 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N73002: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -220,7 +227,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -235,7 +242,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N73002 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73002;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -268,6 +280,7 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N73502: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -279,7 +292,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -294,7 +307,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N73502 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73502;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -327,6 +345,7 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N74002: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -338,7 +357,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -353,7 +372,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N74002 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74002;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -385,13 +409,14 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N74433: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_helperClass := jr_classNameOf(TableTag__uget_requestObject(this));
+    l_helperClass := Object__m_getClass_0(TableTag__uget_requestObject(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -406,7 +431,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N74433 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74433;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -438,13 +468,14 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N74876: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_helperClass := jr_classNameOf(TableTag__uget_requestObject(this));
+    l_helperClass := Object__m_getClass_0(TableTag__uget_requestObject(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -459,7 +490,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N74876 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74876;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -491,13 +527,14 @@ var
   l_helperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N75307: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_helperClass := jr_classNameOf(TableTag__uget_requestObject(this));
+    l_helperClass := Object__m_getClass_0(TableTag__uget_requestObject(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -512,7 +549,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N75307 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75307;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -544,6 +586,11 @@ var
   l_request: Integer;
   l_stringBuffer: Integer;
   l_output: Integer;
+  jreturn_N78677: Integer;
+  jreturn_N78506: Integer;
+  jreturn_N78253: Integer;
+  jreturn_N78082: Integer;
+  jreturn_N78698: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -566,7 +613,7 @@ begin
       begin
         Break;
       end;
-      jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getTagHelperFactoryInterface_0(this)));
+      jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(jm_getTagHelperFactoryInterface_0(this))));
       if (jexc <> 0) then
       begin
         Break;
@@ -591,7 +638,7 @@ begin
     begin
       if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
       begin
-        jm_putF_3__hSOS(TableTag__uget_logUtil(this), jr_concat(jr_str(jls_fe95f5a26a1298ba), jr_classNameOf(jm_getTagRequestHelperFactoryInterface_0(this))), this, jgetf_DO_START_TAG(TableTag__uget_tagStrings(this)));
+        jm_putF_3__hSOS(TableTag__uget_logUtil(this), jr_concat(jr_str(jls_fe95f5a26a1298ba), jm_getName_0(Object__m_getClass_0(jm_getTagRequestHelperFactoryInterface_0(this)))), this, jgetf_DO_START_TAG(TableTag__uget_tagStrings(this)));
         if (jexc <> 0) then
         begin
           Break;
@@ -668,7 +715,12 @@ begin
               Break;
             end;
           end;
-          Result := TableTag__uget_SKIP_BODY(this);
+          jreturn_N78677 := TableTag__uget_SKIP_BODY(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N78677;
           Exit;
         end
         else if (jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) = 0) then
@@ -696,7 +748,12 @@ begin
               Break;
             end;
           end;
-          Result := TableTag__uget_SKIP_BODY(this);
+          jreturn_N78506 := TableTag__uget_SKIP_BODY(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N78506;
           Exit;
         end
         else if (jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(TableTag__uget_commonStrings(this))) = 0) then
@@ -714,7 +771,12 @@ begin
               Break;
             end;
           end;
-          Result := TableTag__uget_SKIP_BODY(this);
+          jreturn_N78253 := TableTag__uget_SKIP_BODY(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N78253;
           Exit;
         end
         else if (jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(TableTag__uget_commonStrings(this))) = 0) then
@@ -732,7 +794,12 @@ begin
               Break;
             end;
           end;
-          Result := TableTag__uget_SKIP_BODY(this);
+          jreturn_N78082 := TableTag__uget_SKIP_BODY(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N78082;
           Exit;
         end
         else if (jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(TableTag__uget_commonStrings(this))) = 0) then
@@ -785,7 +852,12 @@ begin
         end;
       end;
     end;
-    Result := TableTag__uget_EVAL_BODY_INCLUDE(this);
+    jreturn_N78698 := TableTag__uget_EVAL_BODY_INCLUDE(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78698;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function LayerPartialCellPositionsUtil__m_getAll_3__pOOO(this: Integer; p_geographicMapInterface: Integer; p_layerInterface: Integer; p_reusableList: Integer): Integer;
+function LayerPartialCellPositionsUtil__m_getAll_3__pOOO__xBasicGeographicMap_AllBinaryLayer_BasicArrayList(this: Integer; p_geographicMapInterface: Integer; p_layerInterface: Integer; p_reusableList: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_layerInterface: Integer;
@@ -142,7 +142,7 @@ begin
   Result := l_reusableList;
   Exit;
 end;
-function LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO(this: Integer; p_geographicMapInterface: Integer; p_layerInterface: Integer; p_dx: Integer; p_dy: Integer; p_reusableList: Integer): Integer;
+function LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList(this: Integer; p_geographicMapInterface: Integer; p_layerInterface: Integer; p_dx: Integer; p_dy: Integer; p_reusableList: Integer): Integer;
 var
   l_geographicMapInterface: Integer;
   l_layerInterface: Integer;

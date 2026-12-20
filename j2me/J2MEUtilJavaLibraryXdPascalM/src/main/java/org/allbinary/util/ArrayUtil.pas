@@ -309,7 +309,7 @@ var
   l_temp: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70715: Boolean;
+  jfirst_N70164: Boolean;
 begin
   Result := 0;
   l_intArray := p_intArray;
@@ -317,14 +317,14 @@ begin
   l_temp := 0;
   l_size := jidiv(l_length, 2);
   l_index := 0;
-  jfirst_N70715 := True;
+  jfirst_N70164 := True;
   while True do
   begin
-    if (not jfirst_N70715) then
+    if (not jfirst_N70164) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70715 := False;
+    jfirst_N70164 := False;
     if (not (l_index <= l_size)) then
     begin
       Break;
@@ -362,9 +362,9 @@ var
   l_index: Integer;
   l_rowIndex: Integer;
   l_y: Integer;
-  jfirst_N71118: Boolean;
+  jfirst_N70567: Boolean;
   l_x: Integer;
-  jfirst_N71126: Boolean;
+  jfirst_N70575: Boolean;
 begin
   Result := 0;
   l_intArray := p_intArray;
@@ -375,27 +375,27 @@ begin
   l_index := 0;
   l_rowIndex := 0;
   l_y := 0;
-  jfirst_N71118 := True;
+  jfirst_N70567 := True;
   while True do
   begin
-    if (not jfirst_N71118) then
+    if (not jfirst_N70567) then
     begin
       l_y := (l_y + 1);
     end;
-    jfirst_N71118 := False;
+    jfirst_N70567 := False;
     if (not (l_y <= jidiv(l_length, 2))) then
     begin
       Break;
     end;
     l_x := 0;
-    jfirst_N71126 := True;
+    jfirst_N70575 := True;
     while True do
     begin
-      if (not jfirst_N71126) then
+      if (not jfirst_N70575) then
       begin
         l_x := (l_x + 1);
       end;
-      jfirst_N71126 := False;
+      jfirst_N70575 := False;
       if (not (l_x < l_width)) then
       begin
         Break;
@@ -438,9 +438,9 @@ var
   l_endIndex: Integer;
   l_endIndex2: Integer;
   l_index: Integer;
-  jfirst_N71838: Boolean;
+  jfirst_N71287: Boolean;
   l_index2: Integer;
-  jfirst_N71885: Boolean;
+  jfirst_N71334: Boolean;
 begin
   Result := 0;
   l_twoDimensionalIntArray := p_twoDimensionalIntArray;
@@ -464,14 +464,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71838 := True;
+  jfirst_N71287 := True;
   while True do
   begin
-    if (not jfirst_N71838) then
+    if (not jfirst_N71287) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71838 := False;
+    jfirst_N71287 := False;
     if (not (l_index < l_endIndex)) then
     begin
       Break;
@@ -482,14 +482,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N71885 := True;
+    jfirst_N71334 := True;
     while True do
     begin
-      if (not jfirst_N71885) then
+      if (not jfirst_N71334) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N71885 := False;
+      jfirst_N71334 := False;
       if (not (l_index2 < l_endIndex2)) then
       begin
         Break;
@@ -534,7 +534,7 @@ var
   l_stringBuffer: Integer;
   l_commonSeps: Integer;
   l_index: Integer;
-  jfirst_N72387: Boolean;
+  jfirst_N71836: Boolean;
 begin
   Result := 0;
   l_objectArray := p_objectArray;
@@ -551,14 +551,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72387 := True;
+  jfirst_N71836 := True;
   while True do
   begin
-    if (not jfirst_N72387) then
+    if (not jfirst_N71836) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72387 := False;
+    jfirst_N71836 := False;
     if (not (l_index < jr_alen(l_objectArray))) then
     begin
       Break;
@@ -588,7 +588,7 @@ var
   l_stringBuffer: Integer;
   l_commonSeps: Integer;
   l_index: Integer;
-  jfirst_N72767: Boolean;
+  jfirst_N72216: Boolean;
 begin
   Result := 0;
   l_byteArray := p_byteArray;
@@ -605,14 +605,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72767 := True;
+  jfirst_N72216 := True;
   while True do
   begin
-    if (not jfirst_N72767) then
+    if (not jfirst_N72216) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72767 := False;
+    jfirst_N72216 := False;
     if (not (l_index < jr_alen(l_byteArray))) then
     begin
       Break;

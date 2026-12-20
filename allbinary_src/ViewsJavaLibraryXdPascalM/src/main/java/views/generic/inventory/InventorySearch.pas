@@ -74,8 +74,10 @@ var
   l_searchParams: Integer;
   l_columnValueHashMap: Integer;
   l_file: Integer;
+  jreturn_N76371: Integer;
   l_stringBuffer: Integer;
   l_filePath: Integer;
+  jreturn_N76352: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -96,14 +98,19 @@ begin
     begin
       Break;
     end;
-    l_file := jm_getFile_2__hSS(StaticPagesEntity__new_0(), jm_getName_0(l_storeFront), jm_all_1__hO(Replace__new_2(jr_str(jls_336d5ebc5436534e), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap, jgetf_KEYWORDS(InventorySearch__uget_basicItemData(this)))));
+    l_file := jm_getFile_2__hSS(StaticPagesEntity__new_0(), jm_getName_0(l_storeFront), jm_all_1__hO__xString(Replace__new_2(jr_str(jls_336d5ebc5436534e), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap, jgetf_KEYWORDS(InventorySearch__uget_basicItemData(this)))));
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_file) <> 0) then
     begin
-      Result := 0;
+      jreturn_N76371 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N76371;
       Exit;
     end
     else
@@ -153,7 +160,12 @@ begin
       begin
         Break;
       end;
-      Result := l_filePath;
+      jreturn_N76352 := l_filePath;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N76352;
       Exit;
     end;
     Break;
@@ -188,6 +200,7 @@ end;
 function InventorySearch__m_searchSingleDynamicPage_0(this: Integer): Integer;
 var
   l_str: Integer;
+  jreturn_N76656: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -198,7 +211,12 @@ begin
     begin
       Break;
     end;
-    Result := jr_aget(l_str, jm_intValue_0(jm_getStartPageInt_0(jm_getParams_0(InventorySearch__uget_searchRequest(this)))));
+    jreturn_N76656 := jr_aget(l_str, jm_intValue_0(jm_getStartPageInt_0(jm_getParams_0(InventorySearch__uget_searchRequest(this)))));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76656;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -253,7 +271,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_search_3__hOOO(l_inventorySearchUtil, l_abeClientInformation, InventorySearch__uget_searchRequest(this), l_vector);
+  Result := jm_search_3__hOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList(l_inventorySearchUtil, l_abeClientInformation, InventorySearch__uget_searchRequest(this), l_vector);
   Exit;
 end;
 function InventorySearch__m_getProduct_1__pS(this: Integer; p_product: Integer): Integer;

@@ -95,14 +95,20 @@ function AddFileValidationView__m_isValid_0(this: Integer): Integer;
 var
   l_command: Integer;
   l_stringBuffer: Integer;
+  jreturn_N77432: Integer;
   l_basicItemValidation: Integer;
+  jreturn_N77679: Integer;
   l_storeFrontInterface: Integer;
   l_fullCategory: Integer;
   l_categoryFile: Integer;
+  jreturn_N78182: Integer;
+  jreturn_N78389: Integer;
   l_imageFileItemObject: Integer;
   l_fileItem: Integer;
   l_fileName: Integer;
   l_size: Integer;
+  jreturn_N78739: Integer;
+  jreturn_N78765: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -158,7 +164,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N77432 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N77432;
       Exit;
     end;
     l_basicItemValidation := BasicItemValidation__new_1(AddFileValidationView__uget_itemInterface(this));
@@ -176,7 +187,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N77679 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N77679;
       Exit;
     end;
     l_storeFrontInterface := StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this)));
@@ -209,7 +225,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N78182 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N78182;
       Exit;
     end;
     if (jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), jm_getId_0(AddFileValidationView__uget_itemInterface(this))) <> 0) then
@@ -222,7 +243,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N78389 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N78389;
       Exit;
     end;
     l_imageFileItemObject := jm_get_1__hS(jm_getRequestHashMap_0(this), jgetf_IMAGE(AddFileValidationView__uget_basicItemData(this)));
@@ -230,7 +256,7 @@ begin
     begin
       Break;
     end;
-    if (jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject) <> 0) then
+    if (jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject) <> 0) then
     begin
       l_fileItem := l_imageFileItemObject;
       l_fileName := jm_getName_0(l_fileItem);
@@ -243,18 +269,28 @@ begin
       begin
         Break;
       end;
-      HttpFileUploadUtil__s_log_1__hO(l_fileItem);
+      HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem);
       if (jexc <> 0) then
       begin
         Break;
       end;
       if (jm_isValid_2__hSL(this, l_fileName, l_size) = 0) then
       begin
-        Result := 0;
+        jreturn_N78739 := 0;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N78739;
         Exit;
       end;
     end;
-    Result := 1;
+    jreturn_N78765 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78765;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -286,7 +322,7 @@ begin
   Result := 0;
   Exit;
 end;
-function AddFileValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function AddFileValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -299,6 +335,7 @@ function AddFileValidationView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_command: Integer;
+  jreturn_N79346: Integer;
   l_basicItemValidation: Integer;
   l_storeFrontInterface: Integer;
   l_fullCategory: Integer;
@@ -309,6 +346,7 @@ var
   l_fileName: Integer;
   l_fileItemFieldName: Integer;
   l_size: Integer;
+  jreturn_N80608: Integer;
 begin
   Result := 0;
   while True do
@@ -325,7 +363,12 @@ begin
     end;
     if ((jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_command) <> 0) or ((jm_compareTo_1__hS(l_command, AddFileValidationView__sget_ADDPRODUCT()) <> 0) and (jm_compareTo_1__hS(l_command, AddFileValidationView__uget_NEXTSTEP(this)) <> 0))) then
     begin
-      Result := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+      jreturn_N79346 := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N79346;
       Exit;
     end;
     l_basicItemValidation := BasicItemValidation__new_1(AddFileValidationView__uget_itemInterface(this));
@@ -335,7 +378,7 @@ begin
     end;
     if (jm_isValid_0(l_basicItemValidation) = 0) then
     begin
-      jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(l_basicItemValidation));
+      jm_append_1__hU__xString(l_stringBuffer, jm_validationInfo_0(l_basicItemValidation));
       if (jexc <> 0) then
       begin
         Break;
@@ -421,7 +464,7 @@ begin
     begin
       Break;
     end;
-    if (jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_anyType) <> 0) then
+    if (jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_anyType) <> 0) then
     begin
       l_fileItem := l_anyType;
       l_fileName := jm_getName_0(l_fileItem);
@@ -439,13 +482,18 @@ begin
       begin
         Break;
       end;
-      jm_validationInfo_4__hOSSL(this, l_stringBuffer, l_fileName, l_fileItemFieldName, l_size);
+      jm_validationInfo_4__hOSSL__xStringMaker_String_String_long(this, l_stringBuffer, l_fileName, l_fileItemFieldName, l_size);
       if (jexc <> 0) then
       begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N80608 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N80608;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -624,7 +672,7 @@ begin
   Result := 1;
   Exit;
 end;
-function AddFileValidationView__m_validationInfo_4__pOSSL(this: Integer; p_stringBuffer: Integer; p_fileName: Integer; p_fileItemFieldName: Integer; p_size: Integer): Integer;
+function AddFileValidationView__m_validationInfo_4__pOSSL__xStringMaker_String_String_long(this: Integer; p_stringBuffer: Integer; p_fileName: Integer; p_fileItemFieldName: Integer; p_size: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_fileName: Integer;

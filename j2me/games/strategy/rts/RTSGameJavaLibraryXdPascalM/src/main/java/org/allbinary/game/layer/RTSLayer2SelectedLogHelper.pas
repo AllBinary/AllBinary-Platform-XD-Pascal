@@ -85,7 +85,7 @@ begin
   Result := RTSLayer2SelectedLogHelper__sget_instanceC();
   Exit;
 end;
-function RTSLayer2SelectedLogHelper__m_steeringUp_1__pO(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
+function RTSLayer2SelectedLogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
 var
   l_pathFindingLayerInterface: Integer;
 begin
@@ -99,7 +99,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
+function RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
 var
   l_pathFindingLayerInterface: Integer;
 begin
@@ -113,7 +113,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
+function RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
 var
   l_pathFindingLayerInterface: Integer;
 begin
@@ -127,7 +127,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI(this: Integer; p_pathFindingLayerInterface: Integer; p_angle: Integer): Integer;
+function RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int(this: Integer; p_pathFindingLayerInterface: Integer; p_angle: Integer): Integer;
 var
   l_pathFindingLayerInterface: Integer;
   l_angle: Integer;
@@ -143,7 +143,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI(this: Integer; p_pathFindingLayerInterface: Integer; p_angle: Integer): Integer;
+function RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int(this: Integer; p_pathFindingLayerInterface: Integer; p_angle: Integer): Integer;
 var
   l_pathFindingLayerInterface: Integer;
   l_angle: Integer;
@@ -159,7 +159,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer2SelectedLogHelper__m_buildingDown_1__pO(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
+function RTSLayer2SelectedLogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
 var
   l_pathFindingLayerInterface: Integer;
 begin
@@ -173,7 +173,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI(this: Integer; p_pathFindingLayerInterface: Integer; p_angle: Integer): Integer;
+function RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int(this: Integer; p_pathFindingLayerInterface: Integer; p_angle: Integer): Integer;
 var
   l_pathFindingLayerInterface: Integer;
   l_angle: Integer;
@@ -189,7 +189,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI(this: Integer; p_pathFindingLayerInterface: Integer; p_angle: Integer): Integer;
+function RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int(this: Integer; p_pathFindingLayerInterface: Integer; p_angle: Integer): Integer;
 var
   l_pathFindingLayerInterface: Integer;
   l_angle: Integer;
@@ -205,7 +205,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
+function RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO__xPathFindingLayerInterface(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
 var
   l_pathFindingLayerInterface: Integer;
 begin
@@ -219,7 +219,7 @@ begin
   end;
   Result := 0;
 end;
-function RTSLayer2SelectedLogHelper__m_buildingRight_1__pO(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
+function RTSLayer2SelectedLogHelper__m_buildingRight_1__pO__xPathFindingLayerInterface(this: Integer; p_pathFindingLayerInterface: Integer): Integer;
 var
   l_pathFindingLayerInterface: Integer;
 begin

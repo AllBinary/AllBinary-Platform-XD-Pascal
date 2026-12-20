@@ -77,7 +77,7 @@ begin
   Result := RaceTrackInfo__uget_id(this);
   Exit;
 end;
-function RaceTrackInfo__m_setId_1__pO(this: Integer; p_id: Integer): Integer;
+function RaceTrackInfo__m_setId_1__pO__xInteger(this: Integer; p_id: Integer): Integer;
 var
   l_id: Integer;
 begin
@@ -152,7 +152,7 @@ begin
   Result := RaceTrackInfo__uget_foregroundBasicColor(this);
   Exit;
 end;
-function RaceTrackInfo__m_setForegroundBasicColor_1__pO(this: Integer; p_foregroundBasicColor: Integer): Integer;
+function RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor(this: Integer; p_foregroundBasicColor: Integer): Integer;
 var
   l_foregroundBasicColor: Integer;
 begin
@@ -167,7 +167,7 @@ begin
   Result := RaceTrackInfo__uget_backgroundBasicColor(this);
   Exit;
 end;
-function RaceTrackInfo__m_setBackgroundBasicColor_1__pO(this: Integer; p_backgroundBasicColor: Integer): Integer;
+function RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor(this: Integer; p_backgroundBasicColor: Integer): Integer;
 var
   l_backgroundBasicColor: Integer;
 begin
@@ -182,7 +182,7 @@ begin
   Result := RaceTrackInfo__uget_raceTrackFrictionProperties(this);
   Exit;
 end;
-function RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO(this: Integer; p_raceTrackFrictionProperties: Integer): Integer;
+function RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties(this: Integer; p_raceTrackFrictionProperties: Integer): Integer;
 var
   l_raceTrackFrictionProperties: Integer;
 begin

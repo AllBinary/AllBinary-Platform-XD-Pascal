@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function Monitor__m_compareTo_1__pO(this: Integer; p_componentInterface: Integer): Integer;
+function Monitor__m_compareTo_1__pO__xHardwareComponentInterface(this: Integer; p_componentInterface: Integer): Integer;
 var
   l_componentInterface: Integer;
 begin

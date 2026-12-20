@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function AllBinaryTiledLayerFactory__m_getInstance_2__pOO(this: Integer; p_raceTrackInfo: Integer; p_raceTrackData: Integer): Integer;
+function AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData(this: Integer; p_raceTrackInfo: Integer; p_raceTrackData: Integer): Integer;
 var
   l_raceTrackInfo: Integer;
   l_raceTrackData: Integer;
@@ -67,7 +67,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCells_1__hU(l_allbinaryTiledLayer, jm_getMapArray_0(l_raceTrackData));
+  jm_setCells_1__hU__xintAA(l_allbinaryTiledLayer, jm_getMapArray_0(l_raceTrackData));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -76,7 +76,7 @@ begin
   Result := l_allbinaryTiledLayer;
   Exit;
 end;
-function AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO(this: Integer; p_raceTrackData: Integer): Integer;
+function AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData(this: Integer; p_raceTrackData: Integer): Integer;
 var
   l_raceTrackData: Integer;
   l_smallIntegerSingletonFactory: Integer;
@@ -103,7 +103,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setCells_1__hU(l_allbinaryTiledLayer, jm_getMapArray_0(l_raceTrackData));
+  jm_setCells_1__hU__xintAA(l_allbinaryTiledLayer, jm_getMapArray_0(l_raceTrackData));
   if (jexc <> 0) then
   begin
     Result := 0;

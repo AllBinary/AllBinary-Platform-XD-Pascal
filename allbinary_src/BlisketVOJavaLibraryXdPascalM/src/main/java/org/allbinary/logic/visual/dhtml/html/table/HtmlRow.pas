@@ -93,13 +93,13 @@ begin
   end;
   Result := this;
 end;
-function HtmlRow__m_addCell_1__pO(this: Integer; p_htmlCell: Integer): Integer;
+function HtmlRow__m_addCell_1__pO__xHtmlCell(this: Integer; p_htmlCell: Integer): Integer;
 var
   l_htmlCell: Integer;
 begin
   Result := 0;
   l_htmlCell := p_htmlCell;
-  jm_add_1__hO(HtmlRow__uget_htmlCellsVector(this), l_htmlCell);
+  jm_add_1__hO__xHtmlCell(HtmlRow__uget_htmlCellsVector(this), l_htmlCell);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -122,10 +122,10 @@ var
   l_attributeSize: Integer;
   l_cellSize: Integer;
   l_i: Integer;
-  jfirst_N68501: Boolean;
+  jfirst_N69148: Boolean;
   l_key: Integer;
   l_value: Integer;
-  jfirst_N68896: Boolean;
+  jfirst_N69543: Boolean;
 begin
   Result := 0;
   l_stringUtil := StringUtil__s_getInstance_0();
@@ -152,14 +152,14 @@ begin
   l_result := jr_concat(l_result, HtmlRow__uget_START(this));
   l_result := jr_concat(l_result, jr_str(jls_7215ee9c7d9dc229));
   l_i := 0;
-  jfirst_N68501 := True;
+  jfirst_N69148 := True;
   while True do
   begin
-    if (not jfirst_N68501) then
+    if (not jfirst_N69148) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N68501 := False;
+    jfirst_N69148 := False;
     if (not (l_i < l_attributeSize)) then
     begin
       Break;
@@ -189,14 +189,14 @@ begin
   end;
   l_result := jr_concat(l_result, HtmlRow__uget_END(this));
   l_i := 0;
-  jfirst_N68896 := True;
+  jfirst_N69543 := True;
   while True do
   begin
-    if (not jfirst_N68896) then
+    if (not jfirst_N69543) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N68896 := False;
+    jfirst_N69543 := False;
     if (not (l_i < l_cellSize)) then
     begin
       Break;

@@ -29,13 +29,13 @@ begin
     Exit;
   end;
   InventoryTag__initFields(this);
-  jm_setTagHelperFactory_1__hO(this, InventoryHelperFactory__new_0());
+  jm_setTagHelperFactory_1__hO__xInventoryHelperFactory(this, InventoryHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTagRequestHelperFactory_1__hO(this, InventoryRequestHelperFactory__new_0());
+  jm_setTagRequestHelperFactory_1__hO__xInventoryRequestHelperFactory(this, InventoryRequestHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -70,6 +70,8 @@ end;
 function InventoryTag__m_doStartTag_0(this: Integer): Integer;
 var
   l_parentTag: Integer;
+  jreturn_N69145: Integer;
+  jreturn_N69166: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -91,7 +93,7 @@ begin
           begin
             Break;
           end;
-          jm_put_2__hSO(jm_getPropertiesHashMap_0(this), AbTagData__sget_PARENT(), l_parentTag);
+          jm_put_2__hSO__xString_Tag(jm_getPropertiesHashMap_0(this), AbTagData__sget_PARENT(), l_parentTag);
           if (jexc <> 0) then
           begin
             Break;
@@ -102,11 +104,21 @@ begin
             Break;
           end;
         end;
-        Result := TableTag__m_doStartTag_0(this);
+        jreturn_N69145 := TableTag__m_doStartTag_0(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N69145;
         Exit;
       end;
     end;
-    Result := InventoryTag__uget_SKIP_BODY(this);
+    jreturn_N69166 := InventoryTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69166;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -95,7 +95,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_put_2__hSO(l_hashtable, l_cellPositionKey, l_cellPositionCanBeNull);
+    jm_put_2__hSO__xString_Any(l_hashtable, l_cellPositionKey, l_cellPositionCanBeNull);
     if (jexc <> 0) then
     begin
       Result := 0;

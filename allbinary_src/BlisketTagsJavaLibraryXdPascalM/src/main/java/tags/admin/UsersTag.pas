@@ -57,6 +57,7 @@ begin
 end;
 function UsersTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N67769: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -90,7 +91,12 @@ begin
           Break;
         end;
       end;
-      Result := StoreValidationTransformTag__m_doStartTag_0(this);
+      jreturn_N67769 := StoreValidationTransformTag__m_doStartTag_0(this);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N67769;
       Exit;
     end;
     jthrow(Exception__new_1(jr_str(jls_9dc8fcc0780ca77c)));

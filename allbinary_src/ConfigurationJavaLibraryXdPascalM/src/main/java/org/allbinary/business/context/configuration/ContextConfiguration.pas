@@ -47,7 +47,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setEmailServerConfigurationInterface_1__hO(this, EmailServerConfiguration__new_0());
+  jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(this, EmailServerConfiguration__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -89,7 +89,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setEmailServerConfigurationInterface_1__hO(this, EmailServerConfiguration__new_1(l_hashMap));
+  jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(this, EmailServerConfiguration__new_1(l_hashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -118,7 +118,7 @@ begin
   Result := ContextConfiguration__uget_emailServerConfigurationInterface(this);
   Exit;
 end;
-function ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO(this: Integer; p_emailServerConfigurationInterface: Integer): Integer;
+function ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface(this: Integer; p_emailServerConfigurationInterface: Integer): Integer;
 var
   l_emailServerConfigurationInterface: Integer;
 begin

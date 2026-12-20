@@ -67,13 +67,19 @@ begin
 end;
 function WorkFlowHelper__m_drop_0(this: Integer): Integer;
 var
+  jreturn_N70804: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jm_dropTable_0(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()));
+    jreturn_N70804 := jm_dropTable_0(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70804;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -102,13 +108,19 @@ begin
 end;
 function WorkFlowHelper__m_create_0(this: Integer): Integer;
 var
+  jreturn_N71092: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jm_createTable_0(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()));
+    jreturn_N71092 := jm_createTable_0(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71092;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -139,6 +151,7 @@ function WorkFlowHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N71602: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -159,7 +172,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N71602 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71602;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -190,6 +208,7 @@ function WorkFlowHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N72077: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -197,7 +216,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_6f3446d8579a0665);
-    l_result := jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()));
+    l_result := jm_backupTable_1__hU__xWorkFlowEntity(AbSqlTableUtil__s_getInstance_0(), jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
@@ -210,7 +229,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N72077 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72077;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function ComparisonImageInputOutput__m_save_1__pO(this: Integer; p_frame: Integer): Integer;
+function ComparisonImageInputOutput__m_save_1__pO__xLong(this: Integer; p_frame: Integer): Integer;
 var
   l_frame: Integer;
   l_commonStrings: Integer;
@@ -84,7 +84,7 @@ begin
   end;
   if (l_frame > 0) then
   begin
-    l_imageComparisonResultFrameCacheable := jm_get_1__hO((ImageComparisonResultCacheSingleton__s_getInstance_0()), l_frame);
+    l_imageComparisonResultFrameCacheable := jm_get_1__hO__xLong((ImageComparisonResultCacheSingleton__s_getInstance_0()), l_frame);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -98,7 +98,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_save_2__hOU(this, l_imageComparisonResult, jm_getFrame_0(l_imageComparisonResultFrameCacheable));
+      jm_save_2__hOU__xImageComparisonResult_Long(this, l_imageComparisonResult, jm_getFrame_0(l_imageComparisonResultFrameCacheable));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -126,7 +126,7 @@ begin
   end;
   Result := 0;
 end;
-function ComparisonImageInputOutput__m_save_2__pOO(this: Integer; p_imageComparisonResult: Integer; p_frame: Integer): Integer;
+function ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long(this: Integer; p_imageComparisonResult: Integer; p_frame: Integer): Integer;
 var
   l_imageComparisonResult: Integer;
   l_frame: Integer;
@@ -233,7 +233,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_bufferedImageCacheables := ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO(l_imageComparisonResult);
+  l_bufferedImageCacheables := ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO__xImageComparisonResult(l_imageComparisonResult);
   if (jexc <> 0) then
   begin
     Result := 0;

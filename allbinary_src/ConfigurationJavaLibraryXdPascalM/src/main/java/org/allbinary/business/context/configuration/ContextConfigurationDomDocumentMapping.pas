@@ -62,13 +62,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_node := jm_toXmlNode_1__hO(ContextConfigurationView__new_1(ContextConfigurationDomDocumentMapping__uget_contextConfigurationInterface(this)), l_document);
+  l_node := jm_toXmlNode_1__hO__xDocument(ContextConfigurationView__new_1(ContextConfigurationDomDocumentMapping__uget_contextConfigurationInterface(this)), l_document);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_document, l_node);
+  jm_appendChild_1__hO__xNode(l_document, l_node);
   if (jexc <> 0) then
   begin
     Result := 0;

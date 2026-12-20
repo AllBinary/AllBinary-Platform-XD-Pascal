@@ -58,7 +58,7 @@ begin
   Result := ImageModifierUtil__new_0();
   Exit;
 end;
-function ImageModifierUtil__m_setColor_4__pOOIO(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
+function ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
 var
   l_unusedOriginalImage: Integer;
   l_image: Integer;
@@ -70,7 +70,7 @@ begin
   l_image := p_image;
   l_imageIndex := p_imageIndex;
   l_basicColor := p_basicColor;
-  jm_setColorFilter_1__hO(ImageModifierUtil__uget_paint(this), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode())));
+  jm_setColorFilter_1__hO__xPorterDuffColorFilter(ImageModifierUtil__uget_paint(this), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -78,7 +78,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_changeColor_4__pOOIO(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
+function ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this: Integer; p_unusedOriginalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_basicColor: Integer): Integer;
 var
   l_unusedOriginalImage: Integer;
   l_image: Integer;
@@ -90,7 +90,7 @@ begin
   l_image := p_image;
   l_imageIndex := p_imageIndex;
   l_basicColor := p_basicColor;
-  jm_setColorFilter_1__hO(ImageModifierUtil__uget_paint(this), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode())));
+  jm_setColorFilter_1__hO__xPorterDuffColorFilter(ImageModifierUtil__uget_paint(this), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -98,7 +98,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_setAlpha_4__pOOII(this: Integer; p_originalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alphaInt: Integer): Integer;
+function ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(this: Integer; p_originalImage: Integer; p_image: Integer; p_imageIndex: Integer; p_alphaInt: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -121,7 +121,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_getImageArray_1__pA(this: Integer; p_originalImageArray: Integer): Integer;
+function ImageModifierUtil__m_getImageArray_1__pA__xImageA(this: Integer; p_originalImageArray: Integer): Integer;
 var
   l_originalImageArray: Integer;
 begin
@@ -130,7 +130,7 @@ begin
   Result := l_originalImageArray;
   Exit;
 end;
-function ImageModifierUtil__m_handleImage_3__pAIO(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer): Integer;
+function ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer): Integer;
 var
   l_imageArray: Integer;
   l_index: Integer;

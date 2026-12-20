@@ -45,16 +45,16 @@ begin
   end;
   Result := this;
 end;
-function DirectoryBooleanFileVisitor__m_visit_1__pO(this: Integer; p_anyType: Integer): Integer;
+function DirectoryBooleanFileVisitor__m_visit_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
   Result := 0;
   l_anyType := p_anyType;
-  Result := jm_visit_1__hO(this, l_anyType);
+  Result := jm_visit_1__hO__xAbFile(this, l_anyType);
   Exit;
 end;
-function DirectoryBooleanFileVisitor__m_visit_1__pO(this: Integer; p_file: Integer): Integer;
+function DirectoryBooleanFileVisitor__m_visit_1__pO__xAbFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
 begin

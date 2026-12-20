@@ -51,7 +51,7 @@ var
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68048: Boolean;
+  jfirst_N68150: Boolean;
   l_genericProfileDataWorkerType: Integer;
 begin
   Result := 0;
@@ -70,14 +70,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68048 := True;
+  jfirst_N68150 := True;
   while True do
   begin
-    if (not jfirst_N68048) then
+    if (not jfirst_N68150) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68048 := False;
+    jfirst_N68150 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

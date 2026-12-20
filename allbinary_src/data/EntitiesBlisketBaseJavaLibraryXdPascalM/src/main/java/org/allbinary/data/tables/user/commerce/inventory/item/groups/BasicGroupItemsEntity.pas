@@ -70,7 +70,7 @@ begin
   end;
   Result := this;
 end;
-function BasicGroupItemsEntity__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function BasicGroupItemsEntity__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
   l_e: Integer;
@@ -79,7 +79,7 @@ begin
   l_values := p_values;
   while True do
   begin
-    AbSqlBean__m_insert_1__hO(this, l_values);
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -186,13 +186,13 @@ begin
   Result := AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
   Exit;
 end;
-function BasicGroupItemsEntity__m_update_1__pO(this: Integer; p_updatedValues: Integer): Integer;
+function BasicGroupItemsEntity__m_update_1__pO__xHashMap(this: Integer; p_updatedValues: Integer): Integer;
 var
   l_updatedValues: Integer;
 begin
   Result := 0;
   l_updatedValues := p_updatedValues;
-  AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this)), jm_get_1__hS(l_updatedValues, jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this))), l_updatedValues);
+  AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this)), jm_get_1__hS(l_updatedValues, jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this))), l_updatedValues);
   if (jexc <> 0) then
   begin
     Result := 0;

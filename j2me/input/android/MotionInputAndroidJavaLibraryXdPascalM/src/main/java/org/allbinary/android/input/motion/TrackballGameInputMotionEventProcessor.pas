@@ -86,7 +86,7 @@ begin
   end;
   Result := this;
 end;
-function TrackballGameInputMotionEventProcessor__m_process_1__pO(this: Integer; p_motionEvent: Integer): Integer;
+function TrackballGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent(this: Integer; p_motionEvent: Integer): Integer;
 var
   l_motionEvent: Integer;
   l_x: Integer;
@@ -109,7 +109,7 @@ begin
     end;
     if (jf(l_x) < jf(0)) then
     begin
-      jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), LeftTrackballInputToGameKeyEventAction__s_getInstance_0());
+      jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), LeftTrackballInputToGameKeyEventAction__s_getInstance_0());
       if (jexc <> 0) then
       begin
         Break;
@@ -117,7 +117,7 @@ begin
     end
     else if (jf(l_x) > jf(0)) then
     begin
-      jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), RightTrackballInputToGameKeyEventAction__s_getInstance_0());
+      jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), RightTrackballInputToGameKeyEventAction__s_getInstance_0());
       if (jexc <> 0) then
       begin
         Break;
@@ -125,7 +125,7 @@ begin
     end;
     if (jf(l_y) < jf(0)) then
     begin
-      jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), UpTrackballInputToGameKeyEventAction__s_getInstance_0());
+      jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), UpTrackballInputToGameKeyEventAction__s_getInstance_0());
       if (jexc <> 0) then
       begin
         Break;
@@ -133,7 +133,7 @@ begin
     end
     else if (jf(l_y) > jf(0)) then
     begin
-      jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), DownTrackballInputToGameKeyEventAction__s_getInstance_0());
+      jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), DownTrackballInputToGameKeyEventAction__s_getInstance_0());
       if (jexc <> 0) then
       begin
         Break;

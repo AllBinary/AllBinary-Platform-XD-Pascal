@@ -112,7 +112,7 @@ begin
   end;
   LogoValidation__initFields(this);
   LogoValidation__uset_isFile(this, 1);
-  jm_getFormData_1__hO(this, l_hashMap);
+  jm_getFormData_1__hO__xHashMap(this, l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -135,7 +135,7 @@ begin
   end;
   Result := this;
 end;
-function LogoValidation__m_getFormData_1__pO(this: Integer; p_hashMap: Integer): Integer;
+function LogoValidation__m_getFormData_1__pO__xHashMap(this: Integer; p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
   l_stringBuffer: Integer;
@@ -208,6 +208,11 @@ function LogoValidation__m_isValid_0(this: Integer): Integer;
 var
   l_valid: Integer;
   l_fileData: Integer;
+  jreturn_N74814: Integer;
+  jreturn_N75050: Integer;
+  jreturn_N75119: Integer;
+  jreturn_N75400: Integer;
+  jreturn_N75557: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -237,7 +242,12 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N74814 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N74814;
       Exit;
     end;
     if (jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), LogoValidation__uget_logoFile(this), jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)) = 0) then
@@ -250,14 +260,24 @@ begin
           Break;
         end;
       end;
-      Result := 0;
+      jreturn_N75050 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N75050;
       Exit;
     end;
     if (LogoValidation__uget_isFile(this) <> 0) then
     begin
       if (LogoValidation__uget_logoFileItem(this) = 0) then
       begin
-        Result := 0;
+        jreturn_N75119 := 0;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N75119;
         Exit;
       end;
       if ((jm_getSize_0(LogoValidation__uget_logoFileItem(this)) > jgetf_MAXIMAGEFILESIZE(l_fileData)) or (jm_getSize_0(LogoValidation__uget_logoFileItem(this)) < jgetf_MINIMAGEFILESIZE(l_fileData))) then
@@ -270,7 +290,12 @@ begin
             Break;
           end;
         end;
-        Result := 0;
+        jreturn_N75400 := 0;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N75400;
         Exit;
       end;
     end;
@@ -282,7 +307,12 @@ begin
         Break;
       end;
     end;
-    Result := l_valid;
+    jreturn_N75557 := l_valid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75557;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -311,6 +341,7 @@ end;
 function LogoValidation__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N75849: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -326,7 +357,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N75849 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75849;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -358,7 +394,7 @@ begin
   Result := 0;
   Exit;
 end;
-function LogoValidation__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function LogoValidation__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -424,7 +460,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function LogoValidation__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function LogoValidation__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_hashMap: Integer;
@@ -437,7 +473,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(LogoData__s_getInstance_0()), l_hashMap);
+  Result := ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(LogoData__s_getInstance_0()), l_hashMap);
   Exit;
 end;
 function LogoValidation__m_processLogoFile_0(this: Integer): Integer;

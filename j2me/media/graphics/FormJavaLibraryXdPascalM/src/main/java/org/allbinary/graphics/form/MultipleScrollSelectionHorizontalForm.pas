@@ -317,7 +317,7 @@ var
   l_dy: Integer;
   l_item: Integer;
   l_index: Integer;
-  jfirst_N80415: Boolean;
+  jfirst_N77580: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -353,14 +353,14 @@ begin
     end;
     l_item := 0;
     l_index := l_start;
-    jfirst_N80415 := True;
+    jfirst_N77580 := True;
     while True do
     begin
-      if (not jfirst_N80415) then
+      if (not jfirst_N77580) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N80415 := False;
+      jfirst_N77580 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

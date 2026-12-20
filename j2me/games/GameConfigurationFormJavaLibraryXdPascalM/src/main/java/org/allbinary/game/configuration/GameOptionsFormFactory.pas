@@ -80,6 +80,7 @@ var
   l_title: Integer;
   l_backgrounBasicColor: Integer;
   l_foregroundBasicColor: Integer;
+  jreturn_N76100: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -90,7 +91,12 @@ begin
   l_foregroundBasicColor := p_foregroundBasicColor;
   while True do
   begin
-    Result := GameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor);
+    jreturn_N76100 := GameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76100;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

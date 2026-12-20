@@ -66,7 +66,7 @@ begin
   Result := LinePathRelativeAnimation__sget_instanceC();
   Exit;
 end;
-function LinePathRelativeAnimation__m_paint_4__pOOOO(this: Integer; p_graphics: Integer; p_point: Integer; p_nextPoint: Integer; p_tiledLayer: Integer): Integer;
+function LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer(this: Integer; p_graphics: Integer; p_point: Integer; p_nextPoint: Integer; p_tiledLayer: Integer): Integer;
 var
   l_graphics: Integer;
   l_point: Integer;

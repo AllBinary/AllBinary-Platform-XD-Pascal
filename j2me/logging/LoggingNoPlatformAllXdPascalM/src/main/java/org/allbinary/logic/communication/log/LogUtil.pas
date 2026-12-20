@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function LogUtil__m_putL_1__pO(this: Integer; p_log: Integer): Integer;
+function LogUtil__m_putL_1__pO__xLog(this: Integer; p_log: Integer): Integer;
 var
   l_log: Integer;
   l_specialMessage: Integer;
@@ -109,7 +109,7 @@ begin
   end;
   Result := 0;
 end;
-function LogUtil__m_putF_3__pSOS(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer): Integer;
+function LogUtil__m_putF_3__pSOS__xString_Any_String(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer): Integer;
 var
   l_specialMessage: Integer;
   l_anyType: Integer;
@@ -145,7 +145,7 @@ begin
   end;
   Result := 0;
 end;
-function LogUtil__m_put_4__pSOSO(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer; p_exception: Integer): Integer;
+function LogUtil__m_put_4__pSOSO__xString_Any_String_Any(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer; p_exception: Integer): Integer;
 var
   l_specialMessage: Integer;
   l_anyType: Integer;

@@ -67,8 +67,9 @@ var
   l_end: Integer;
   l_nextFile: Integer;
   l_index: Integer;
-  jfirst_N70285: Boolean;
+  jfirst_N70293: Boolean;
   l_e: Integer;
+  jreturn_N70600: Integer;
 begin
   Result := 0;
   l_prePath := p_prePath;
@@ -98,12 +99,12 @@ begin
       begin
         Break;
       end;
-      l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_path);
+      l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_fileBasicArrayList := jm_search_2__hOZ(Directory__s_getInstance_0(), l_file, 1);
+      l_fileBasicArrayList := jm_search_2__hOZ__xAbFile_boolean(Directory__s_getInstance_0(), l_file, 1);
       if (jexc <> 0) then
       begin
         Break;
@@ -172,14 +173,14 @@ begin
       end;
       l_nextFile := 0;
       l_index := l_start;
-      jfirst_N70285 := True;
+      jfirst_N70293 := True;
       while True do
       begin
-        if (not jfirst_N70285) then
+        if (not jfirst_N70293) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N70285 := False;
+        jfirst_N70293 := False;
         if (not (l_index < l_end)) then
         begin
           Break;
@@ -221,7 +222,12 @@ begin
         Break;
       end;
     end;
-    Result := 1;
+    jreturn_N70600 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70600;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

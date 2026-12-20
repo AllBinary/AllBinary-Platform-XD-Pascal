@@ -58,13 +58,13 @@ begin
   end;
   Result := this;
 end;
-function LogBuffer__m_add_1__pO(this: Integer; p_log: Integer): Integer;
+function LogBuffer__m_add_1__pO__xLog(this: Integer; p_log: Integer): Integer;
 var
   l_log: Integer;
 begin
   Result := 0;
   l_log := p_log;
-  jm_add_1__hO(LogBuffer__uget_logEntryVector(this), l_log);
+  jm_add_1__hO__xLog(LogBuffer__uget_logEntryVector(this), l_log);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -76,7 +76,7 @@ function LogBuffer__m_logAll_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68526: Boolean;
+  jfirst_N69173: Boolean;
   l_log: Integer;
 begin
   Result := 0;
@@ -87,14 +87,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68526 := True;
+  jfirst_N69173 := True;
   while True do
   begin
-    if (not jfirst_N68526) then
+    if (not jfirst_N69173) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68526 := False;
+    jfirst_N69173 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -104,7 +104,7 @@ begin
     begin
       Break;
     end;
-    jm_putL_1__hO(LogBuffer__uget_logUtil(this), l_log);
+    jm_putL_1__hO__xLog(LogBuffer__uget_logUtil(this), l_log);
     if (jexc <> 0) then
     begin
       Break;

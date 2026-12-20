@@ -134,6 +134,8 @@ end;
 function BasketRequestHelper__m_addItemToBasket_0(this: Integer): Integer;
 var
   l_basket: Integer;
+  jreturn_N73830: Integer;
+  jreturn_N73997: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -148,7 +150,12 @@ begin
       end;
       if (jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), BasketRequestHelper__uget_id(this)) = 0) then
       begin
-        Result := 0;
+        jreturn_N73830 := 0;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N73830;
         Exit;
       end;
       jm_addItem_2__hSS(l_basket, BasketRequestHelper__uget_id(this), BasketRequestHelper__uget_num(this));
@@ -165,7 +172,12 @@ begin
         Break;
       end;
     end;
-    Result := 1;
+    jreturn_N73997 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73997;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -194,6 +206,7 @@ end;
 function BasketRequestHelper__m_removeItemFromBasket_0(this: Integer): Integer;
 var
   l_basket: Integer;
+  jreturn_N74448: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -220,7 +233,12 @@ begin
         Break;
       end;
     end;
-    Result := 1;
+    jreturn_N74448 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74448;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -249,6 +267,7 @@ end;
 function BasketRequestHelper__m_adjustBasket_0(this: Integer): Integer;
 var
   l_basket: Integer;
+  jreturn_N74935: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -275,7 +294,12 @@ begin
         Break;
       end;
     end;
-    Result := 1;
+    jreturn_N74935 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74935;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

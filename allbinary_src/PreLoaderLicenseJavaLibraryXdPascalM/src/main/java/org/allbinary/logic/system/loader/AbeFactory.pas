@@ -80,10 +80,11 @@ begin
   end;
   Result := this;
 end;
-function AbeFactory__m_getInstance_2__pOS(this: Integer; p_abeClientInformation: Integer; p_className: Integer): Integer;
+function AbeFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String(this: Integer; p_abeClientInformation: Integer; p_className: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_className: Integer;
+  jreturn_N70067: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -91,7 +92,12 @@ begin
   l_className := p_className;
   while True do
   begin
-    Result := jm_newInstance_0(jm_getClass_2__hOS(this, l_abeClientInformation, l_className));
+    jreturn_N70067 := jm_newInstance_0(jm_getClass_2__hOS__xAbeClientInformationInterface_String(this, l_abeClientInformation, l_className));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70067;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -137,7 +143,7 @@ begin
   end;
   Result := 0;
 end;
-function AbeFactory__m_getInstance_4__pOSAA(this: Integer; p_abeClientInformation: Integer; p_className: Integer; p_classes: Integer; p_params: Integer): Integer;
+function AbeFactory__m_getInstance_4__pOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(this: Integer; p_abeClientInformation: Integer; p_className: Integer; p_classes: Integer; p_params: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_className: Integer;
@@ -147,6 +153,8 @@ var
   l_parent: Integer;
   l_loader: Integer;
   l_myClass: Integer;
+  jreturn_N70961: Integer;
+  jreturn_N70732: Integer;
   l_e: Integer;
   l_stringBuffer: Integer;
 begin
@@ -165,7 +173,7 @@ begin
     end;
     if (AbeFactory__uget_useCustomLoader(this) <> 0) then
     begin
-      l_loader := AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className));
+      l_loader := AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className));
       if (jexc <> 0) then
       begin
         Break;
@@ -175,12 +183,17 @@ begin
       begin
         Break;
       end;
-      l_constructor := jm_getConstructor_1__hA(l_myClass, l_classes);
+      l_constructor := jm_getConstructor_1__hA__xClassA(l_myClass, l_classes);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jm_newInstance_1__hA(l_constructor, l_params);
+      jreturn_N70961 := jm_newInstance_1__hA__xAnyA(l_constructor, l_params);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N70961;
       Exit;
     end
     else
@@ -190,12 +203,17 @@ begin
       begin
         Break;
       end;
-      l_constructor := jm_getConstructor_1__hA(l_myClass, l_classes);
+      l_constructor := jm_getConstructor_1__hA__xClassA(l_myClass, l_classes);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jm_newInstance_1__hA(l_constructor, l_params);
+      jreturn_N70732 := jm_newInstance_1__hA__xAnyA(l_constructor, l_params);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N70732;
       Exit;
     end;
     Break;
@@ -230,7 +248,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())));
+      jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS__xConstructor_String(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -280,7 +298,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())));
+      jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS__xConstructor_String(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -303,13 +321,15 @@ begin
   end;
   Result := 0;
 end;
-function AbeFactory__m_getClass_2__pOS(this: Integer; p_abeClientInformation: Integer; p_className: Integer): Integer;
+function AbeFactory__m_getClass_2__pOS__xAbeClientInformationInterface_String(this: Integer; p_abeClientInformation: Integer; p_className: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_className: Integer;
   l_parent: Integer;
   l_loader: Integer;
   l_c: Integer;
+  jreturn_N72177: Integer;
+  jreturn_N72011: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -324,7 +344,7 @@ begin
     end;
     if (AbeFactory__uget_useCustomLoader(this) <> 0) then
     begin
-      l_loader := AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className));
+      l_loader := AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className));
       if (jexc <> 0) then
       begin
         Break;
@@ -334,7 +354,12 @@ begin
       begin
         Break;
       end;
-      Result := l_c;
+      jreturn_N72177 := l_c;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72177;
       Exit;
     end
     else
@@ -344,7 +369,12 @@ begin
       begin
         Break;
       end;
-      Result := l_c;
+      jreturn_N72011 := l_c;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72011;
       Exit;
     end;
     Break;

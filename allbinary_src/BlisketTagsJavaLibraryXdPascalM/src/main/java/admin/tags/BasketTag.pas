@@ -75,6 +75,7 @@ var
   l_anyType: Integer;
   l_method: Integer;
   l_emptyBoolean: Integer;
+  jreturn_N72117: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -85,7 +86,7 @@ begin
     begin
       Break;
     end;
-    l_method := jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str(jls_7994ed4ed6cf0887), 0);
+    l_method := jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str(jls_7994ed4ed6cf0887), 0);
     if (jexc <> 0) then
     begin
       Break;
@@ -95,7 +96,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_emptyBoolean);
+    jreturn_N72117 := jm_booleanValue_0(l_emptyBoolean);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72117;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -137,6 +143,7 @@ var
   l_anyType: Integer;
   l_method: Integer;
   l_emptyBoolean: Integer;
+  jreturn_N72588: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -148,7 +155,7 @@ begin
     begin
       Break;
     end;
-    l_method := jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str(jls_d40cfdf25aa4ab89), 0);
+    l_method := jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str(jls_d40cfdf25aa4ab89), 0);
     if (jexc <> 0) then
     begin
       Break;
@@ -158,7 +165,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_emptyBoolean);
+    jreturn_N72588 := jm_booleanValue_0(l_emptyBoolean);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72588;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -201,6 +213,7 @@ var
   l_anyType: Integer;
   l_method: Integer;
   l_emptyBoolean: Integer;
+  jreturn_N73090: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -212,7 +225,7 @@ begin
     begin
       Break;
     end;
-    l_method := jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str(jls_aecccb885e4e7bfe), 0);
+    l_method := jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str(jls_aecccb885e4e7bfe), 0);
     if (jexc <> 0) then
     begin
       Break;
@@ -222,7 +235,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_emptyBoolean);
+    jreturn_N73090 := jm_booleanValue_0(l_emptyBoolean);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73090;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -265,6 +283,7 @@ var
   l_anyType: Integer;
   l_method: Integer;
   l_emptyBoolean: Integer;
+  jreturn_N73592: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -276,7 +295,7 @@ begin
     begin
       Break;
     end;
-    l_method := jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str(jls_a587b6aedd8e53f3), 0);
+    l_method := jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str(jls_a587b6aedd8e53f3), 0);
     if (jexc <> 0) then
     begin
       Break;
@@ -286,7 +305,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_emptyBoolean);
+    jreturn_N73592 := jm_booleanValue_0(l_emptyBoolean);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73592;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -326,6 +350,9 @@ begin
 end;
 function BasketTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N74255: Integer;
+  jreturn_N74243: Integer;
+  jreturn_N74396: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -374,17 +401,32 @@ begin
       begin
         if (jm_isBasketEmpty_0(this) <> 0) then
         begin
-          Result := BasketTag__uget_EVAL_BODY_INCLUDE(this);
+          jreturn_N74255 := BasketTag__uget_EVAL_BODY_INCLUDE(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N74255;
           Exit;
         end
         else
         begin
-          Result := BasketTag__uget_SKIP_BODY(this);
+          jreturn_N74243 := BasketTag__uget_SKIP_BODY(this);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N74243;
           Exit;
         end;
       end;
     end;
-    Result := BasketTag__uget_SKIP_BODY(this);
+    jreturn_N74396 := BasketTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74396;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

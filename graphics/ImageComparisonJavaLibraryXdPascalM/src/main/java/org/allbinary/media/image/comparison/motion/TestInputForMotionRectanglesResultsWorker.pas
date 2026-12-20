@@ -70,13 +70,13 @@ begin
   Result := TestInputForMotionRectanglesResultsWorker__uget_motionRectanglesVector(this);
   Exit;
 end;
-function TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO(this: Integer; p_motionRectanglesImageComparisonResultsEvent: Integer): Integer;
+function TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent(this: Integer; p_motionRectanglesImageComparisonResultsEvent: Integer): Integer;
 var
   l_motionRectanglesImageComparisonResultsEvent: Integer;
 begin
   Result := 0;
   l_motionRectanglesImageComparisonResultsEvent := p_motionRectanglesImageComparisonResultsEvent;
-  jm_add_1__hU(jm_getMotionRectanglesVector_0(this), jm_getMotionRectangles_0(l_motionRectanglesImageComparisonResultsEvent));
+  jm_add_1__hU__xMotionRectangles(jm_getMotionRectanglesVector_0(this), jm_getMotionRectangles_0(l_motionRectanglesImageComparisonResultsEvent));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -90,13 +90,13 @@ begin
   end;
   Result := 0;
 end;
-function TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO(this: Integer; p_allBinaryEventObject: Integer): Integer;
+function TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_allBinaryEventObject: Integer): Integer;
 var
   l_allBinaryEventObject: Integer;
 begin
   Result := 0;
   l_allBinaryEventObject := p_allBinaryEventObject;
-  jm_onMotionRectanglesImageComparisonResultsEvent_1__hO(this, l_allBinaryEventObject);
+  jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent(this, l_allBinaryEventObject);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -129,7 +129,7 @@ var
   l_inputTypeNameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72789: Boolean;
+  jfirst_N73845: Boolean;
   l_inputTypeNameString: Integer;
   l_inputRobotInterface: Integer;
   l_e: Integer;
@@ -186,14 +186,14 @@ begin
       end;
       l_size := jr_alen(l_inputTypeNameArray);
       l_index := 0;
-      jfirst_N72789 := True;
+      jfirst_N73845 := True;
       while True do
       begin
-        if (not jfirst_N72789) then
+        if (not jfirst_N73845) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N72789 := False;
+        jfirst_N73845 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
@@ -208,14 +208,14 @@ begin
         begin
           Break;
         end;
-        jm_mouseMoveToTarget_1__hO(l_inputRobotInterface, l_rectangle);
+        jm_mouseMoveToTarget_1__hO__xRectangle(l_inputRobotInterface, l_rectangle);
         if (jexc <> 0) then
         begin
           Break;
         end;
         if (jm_compareTo_1__hS(jm_getName_0(l_inputRobotInterface), TempInputRobotNames__sget_DX_NAME()) = 0) then
         begin
-          jm_mousePress_1__hU(l_inputRobotInterface, InputEvent__sget_BUTTON1_MASK());
+          jm_mousePress_1__hI(l_inputRobotInterface, InputEvent__sget_BUTTON1_MASK());
           if (jexc <> 0) then
           begin
             Break;
@@ -225,27 +225,12 @@ begin
           begin
             Break;
           end;
-          jm_mouseRelease_1__hU(l_inputRobotInterface, InputEvent__sget_BUTTON1_MASK());
+          jm_mouseRelease_1__hI(l_inputRobotInterface, InputEvent__sget_BUTTON1_MASK());
           if (jexc <> 0) then
           begin
             Break;
           end;
-          jm_mousePress_1__hU(l_inputRobotInterface, InputEvent__sget_BUTTON2_MASK());
-          if (jexc <> 0) then
-          begin
-            Break;
-          end;
-          Thread__s_sleep_1__hI(300);
-          if (jexc <> 0) then
-          begin
-            Break;
-          end;
-          jm_mouseRelease_1__hU(l_inputRobotInterface, InputEvent__sget_BUTTON2_MASK());
-          if (jexc <> 0) then
-          begin
-            Break;
-          end;
-          jm_mousePress_1__hU(l_inputRobotInterface, InputEvent__sget_BUTTON3_MASK());
+          jm_mousePress_1__hI(l_inputRobotInterface, InputEvent__sget_BUTTON2_MASK());
           if (jexc <> 0) then
           begin
             Break;
@@ -255,7 +240,22 @@ begin
           begin
             Break;
           end;
-          jm_mouseRelease_1__hU(l_inputRobotInterface, InputEvent__sget_BUTTON3_MASK());
+          jm_mouseRelease_1__hI(l_inputRobotInterface, InputEvent__sget_BUTTON2_MASK());
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          jm_mousePress_1__hI(l_inputRobotInterface, InputEvent__sget_BUTTON3_MASK());
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Thread__s_sleep_1__hI(300);
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          jm_mouseRelease_1__hI(l_inputRobotInterface, InputEvent__sget_BUTTON3_MASK());
           if (jexc <> 0) then
           begin
             Break;
@@ -343,7 +343,7 @@ begin
       end;
     end;
     TestInputForMotionRectanglesResultsWorker__uset_index(this, (TestInputForMotionRectanglesResultsWorker__uget_index(this) + 1));
-    jm_remove_1__hO(jm_getMotionRectanglesVector_0(this), l_motionRectangles);
+    jm_remove_1__hO__xMotionRectangles(jm_getMotionRectanglesVector_0(this), l_motionRectangles);
     if (jexc <> 0) then
     begin
       Break;

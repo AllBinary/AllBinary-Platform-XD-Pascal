@@ -86,7 +86,7 @@ begin
   end;
   Result := this;
 end;
-function UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO(this: Integer; p_graphics: Integer): Integer;
+function UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
   l_font: Integer;
@@ -183,7 +183,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setAnimationInterface_1__hU(this, jm_getVerticleBuildAnimationInterface_0(l_rtsLayer));
+  jm_setAnimationInterface_1__hU__xAnimation(this, jm_getVerticleBuildAnimationInterface_0(l_rtsLayer));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -240,7 +240,7 @@ begin
   end;
   Result := 0;
 end;
-function UpgradableRTSLayerHudPaintable__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -278,7 +278,7 @@ begin
   end;
   Result := 0;
 end;
-function UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO(this: Integer; p_rtsLayer: Integer): Integer;
+function UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer(this: Integer; p_rtsLayer: Integer): Integer;
 var
   l_rtsLayer: Integer;
 begin

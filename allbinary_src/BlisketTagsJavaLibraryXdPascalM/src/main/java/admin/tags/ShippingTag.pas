@@ -76,6 +76,7 @@ var
   l_addressHelperClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N72582: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -87,7 +88,7 @@ begin
     begin
       Break;
     end;
-    l_addressHelperClass := jr_classNameOf(l_anyType);
+    l_addressHelperClass := Object__m_getClass_0(l_anyType);
     if (jexc <> 0) then
     begin
       Break;
@@ -102,7 +103,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N72582 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72582;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -142,6 +148,7 @@ begin
 end;
 function ShippingTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N73090: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -168,7 +175,12 @@ begin
         end;
       end;
     end;
-    Result := ShippingTag__uget_SKIP_BODY(this);
+    jreturn_N73090 := ShippingTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73090;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

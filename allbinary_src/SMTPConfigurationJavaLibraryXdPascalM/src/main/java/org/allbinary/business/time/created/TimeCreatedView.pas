@@ -32,7 +32,7 @@ begin
     Exit;
   end;
   TimeCreatedView__initFields(this);
-  jm_setTimeCreated_1__hO(this, l_timeCreated);
+  jm_setTimeCreated_1__hO__xTimeCreated(this, l_timeCreated);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -68,7 +68,7 @@ begin
     Exit;
   end;
   TimeCreatedView__initFields(this);
-  jm_setTimeCreated_1__hO(this, TimeCreated__new_1(DomNodeHelper__s_getTextNodeValue_1__hO(l_node)));
+  jm_setTimeCreated_1__hO__xTimeCreated(this, TimeCreated__new_1(DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -91,13 +91,13 @@ begin
   end;
   Result := this;
 end;
-function TimeCreatedView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function TimeCreatedView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
   Result := 0;
   l_document := p_document;
-  Result := ModDomHelper__s_createTextNode_3__hOSS(l_document, jgetf_TIMECREATED(EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeCreated_0(this)));
+  Result := ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, jgetf_TIMECREATED(EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeCreated_0(this)));
   Exit;
 end;
 function TimeCreatedView__m_getTimeCreated_0(this: Integer): Integer;
@@ -106,7 +106,7 @@ begin
   Result := TimeCreatedView__uget_timeCreated(this);
   Exit;
 end;
-function TimeCreatedView__m_setTimeCreated_1__pO(this: Integer; p_timeCreated: Integer): Integer;
+function TimeCreatedView__m_setTimeCreated_1__pO__xTimeCreated(this: Integer; p_timeCreated: Integer): Integer;
 var
   l_timeCreated: Integer;
 begin

@@ -73,14 +73,14 @@ begin
   end;
   Result := this;
 end;
-function CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
+function CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: Integer; p_allBinaryGameLayerManager: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
   l_geographicMapCompositeInterface: Integer;
   l_geographicMapInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N80912: Boolean;
+  jfirst_N81699: Boolean;
 begin
   Result := 0;
   l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
@@ -99,14 +99,14 @@ begin
   end;
   l_size := jr_alen(CompositeRTSFormInput__uget_rtsFormInputArray(this));
   l_index := 0;
-  jfirst_N80912 := True;
+  jfirst_N81699 := True;
   while True do
   begin
-    if (not jfirst_N80912) then
+    if (not jfirst_N81699) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80912 := False;
+    jfirst_N81699 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -124,7 +124,7 @@ begin
   end;
   Result := 0;
 end;
-function CompositeRTSFormInput__m_processAtPoint_4__pOOOO(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_point: Integer): Integer;
+function CompositeRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_point: Integer): Integer;
 var
   l_associatedRtsLayer: Integer;
   l_rtsPlayerLayerInterface: Integer;
@@ -173,7 +173,7 @@ begin
   end;
   Result := 0;
 end;
-function CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_index: Integer): Integer;
+function CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_index: Integer): Integer;
 var
   l_associatedRtsLayer: Integer;
   l_rtsPlayerLayerInterface: Integer;
@@ -223,7 +223,7 @@ begin
   end;
   Result := 0;
 end;
-function CompositeRTSFormInput__m_processSticky_4__pOOOO(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_point: Integer): Integer;
+function CompositeRTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_point: Integer): Integer;
 var
   l_associatedRtsLayer: Integer;
   l_rtsPlayerLayerInterface: Integer;
@@ -238,7 +238,7 @@ begin
   Result := jm_processSticky_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point);
   Exit;
 end;
-function CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_index: Integer): Integer;
+function CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: Integer; p_associatedRtsLayer: Integer; p_rtsPlayerLayerInterface: Integer; p_layerManager: Integer; p_item: Integer; p_index: Integer): Integer;
 var
   l_associatedRtsLayer: Integer;
   l_rtsPlayerLayerInterface: Integer;
@@ -292,7 +292,7 @@ begin
   Result := jm_getSelectedStickyItem_0(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0));
   Exit;
 end;
-function CompositeRTSFormInput__m_setSelectedStickyItem_1__pO(this: Integer; p_selectedStickyItem: Integer): Integer;
+function CompositeRTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem(this: Integer; p_selectedStickyItem: Integer): Integer;
 var
   l_selectedStickyItem: Integer;
 begin

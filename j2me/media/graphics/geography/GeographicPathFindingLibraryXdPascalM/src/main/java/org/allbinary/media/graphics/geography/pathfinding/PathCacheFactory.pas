@@ -86,7 +86,7 @@ begin
   Result := jm_size_0(PathCacheFactory__uget_hashtable(this));
   Exit;
 end;
-function PathCacheFactory__m_add_2__pOO(this: Integer; p_pathId: Integer; p_list: Integer): Integer;
+function PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList(this: Integer; p_pathId: Integer; p_list: Integer): Integer;
 var
   l_pathId: Integer;
   l_list: Integer;
@@ -102,7 +102,7 @@ begin
   end;
   Result := 0;
 end;
-function PathCacheFactory__m_remove_1__pO(this: Integer; p_pathId: Integer): Integer;
+function PathCacheFactory__m_remove_1__pO__xInteger(this: Integer; p_pathId: Integer): Integer;
 var
   l_pathId: Integer;
 begin
@@ -136,7 +136,7 @@ begin
   end;
   Result := 0;
 end;
-function PathCacheFactory__m_getOrCreate_1__pO(this: Integer; p_pathIdInteger: Integer): Integer;
+function PathCacheFactory__m_getOrCreate_1__pO__xInteger(this: Integer; p_pathIdInteger: Integer): Integer;
 var
   l_pathIdInteger: Integer;
   l_listCanBeNull: Integer;

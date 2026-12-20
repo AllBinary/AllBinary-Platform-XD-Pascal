@@ -50,7 +50,7 @@ var
   l_defaultComboBoxModel: Integer;
   l_keyArray: Integer;
   l_index: Integer;
-  jfirst_N66921: Boolean;
+  jfirst_N67372: Boolean;
   l_nextKey: Integer;
   l_keyStroke: Integer;
   l_keyChar: Integer;
@@ -70,14 +70,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N66921 := True;
+  jfirst_N67372 := True;
   while True do
   begin
-    if (not jfirst_N66921) then
+    if (not jfirst_N67372) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66921 := False;
+    jfirst_N67372 := False;
     if (not (l_index < jr_alen(l_keyArray))) then
     begin
       Break;
@@ -92,7 +92,7 @@ begin
     begin
       Break;
     end;
-    l_keyChar := KeyStrokeMap__s_getChar_1__hO(l_keyStroke);
+    l_keyChar := KeyStrokeMap__s_getChar_1__hO__xKeyStroke(l_keyStroke);
     if (jexc <> 0) then
     begin
       Break;

@@ -82,7 +82,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getVendor_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getVendor_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -94,7 +94,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_append_1(l_stringBuffer, jr_strOf(jm_getType_0(this)));
+  jm_append_1__hO(l_stringBuffer, jm_getType_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;

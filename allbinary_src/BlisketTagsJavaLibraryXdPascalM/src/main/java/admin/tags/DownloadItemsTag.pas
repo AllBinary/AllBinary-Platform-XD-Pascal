@@ -28,13 +28,13 @@ begin
     Exit;
   end;
   DownloadItemsTag__initFields(this);
-  jm_setTagHelperFactory_1__hO(this, DownloadItemsHelperFactory__new_0());
+  jm_setTagHelperFactory_1__hO__xDownloadItemsHelperFactory(this, DownloadItemsHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTagRequestHelperFactory_1__hO(this, DownloadItemsRequestHelperFactory__new_0());
+  jm_setTagRequestHelperFactory_1__hO__xDownloadItemsRequestHelperFactory(this, DownloadItemsRequestHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -60,6 +60,8 @@ end;
 function DownloadItemsTag__m_doStartTag_0(this: Integer): Integer;
 var
   l_parentTag: Integer;
+  jreturn_N68737: Integer;
+  jreturn_N68758: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -81,17 +83,27 @@ begin
           begin
             Break;
           end;
-          jm_put_2__hSO(jm_getPropertiesHashMap_0(this), AbTagData__sget_PARENT(), l_parentTag);
+          jm_put_2__hSO__xString_Tag(jm_getPropertiesHashMap_0(this), AbTagData__sget_PARENT(), l_parentTag);
           if (jexc <> 0) then
           begin
             Break;
           end;
         end;
-        Result := TableTag__m_doStartTag_0(this);
+        jreturn_N68737 := TableTag__m_doStartTag_0(this);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N68737;
         Exit;
       end;
     end;
-    Result := DownloadItemsTag__uget_SKIP_BODY(this);
+    jreturn_N68758 := DownloadItemsTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68758;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

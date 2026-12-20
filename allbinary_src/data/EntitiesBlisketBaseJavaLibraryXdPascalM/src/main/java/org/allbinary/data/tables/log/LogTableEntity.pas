@@ -107,13 +107,13 @@ begin
   end;
   Result := 0;
 end;
-function LogTableEntity__m_insert_1__pO(this: Integer; p_values: Integer): Integer;
+function LogTableEntity__m_insert_1__pO__xBasicArrayList(this: Integer; p_values: Integer): Integer;
 var
   l_values: Integer;
 begin
   Result := 0;
   l_values := p_values;
-  AbSqlBean__m_insert_1__hO(this, l_values);
+  AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -92,7 +92,7 @@ begin
   end;
   Result := this;
 end;
-function AllBinaryTiledLayer__m_setCells_1__pA(this: Integer; p_mapTwoDArray: Integer): Integer;
+function AllBinaryTiledLayer__m_setCells_1__pA__xintAA(this: Integer; p_mapTwoDArray: Integer): Integer;
 var
   l_mapTwoDArray: Integer;
   l_stringBuffer: Integer;
@@ -221,7 +221,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryTiledLayer__m_updateCells_3__pAII(this: Integer; p_mapTwoDArray: Integer; p_fromTileId: Integer; p_toTileId: Integer): Integer;
+function AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int(this: Integer; p_mapTwoDArray: Integer; p_fromTileId: Integer; p_toTileId: Integer): Integer;
 var
   l_mapTwoDArray: Integer;
   l_fromTileId: Integer;
@@ -304,10 +304,10 @@ end;
 function AllBinaryTiledLayer__m_getName_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := jr_classNameOf(this);
+  Result := jm_getName_0(Object__m_getClass_0(this));
   Exit;
 end;
-function AllBinaryTiledLayer__m_paint_1__pO(this: Integer; p_graphics: Integer): Integer;
+function AllBinaryTiledLayer__m_paint_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin
@@ -315,7 +315,7 @@ begin
   l_graphics := p_graphics;
   Result := 0;
 end;
-function AllBinaryTiledLayer__m_paintThreed_1__pO(this: Integer; p_graphics: Integer): Integer;
+function AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var
   l_graphics: Integer;
 begin

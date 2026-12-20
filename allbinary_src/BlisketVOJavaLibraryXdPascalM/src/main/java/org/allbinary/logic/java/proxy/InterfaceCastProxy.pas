@@ -57,10 +57,10 @@ begin
   Result := 0;
   InterfaceCastProxy__clinit();
   l_anyType := p_anyType;
-  Result := Proxy__s_newProxyInstance_3__hUUO(jm_getClassLoader_0(jr_classNameOf(l_anyType)), jm_getInterfaces_0(jr_classNameOf(l_anyType)), InterfaceCastProxy__new_1(l_anyType));
+  Result := Proxy__s_newProxyInstance_3__hUUO(jm_getClassLoader_0(Object__m_getClass_0(l_anyType)), jm_getInterfaces_0(Object__m_getClass_0(l_anyType)), InterfaceCastProxy__new_1(l_anyType));
   Exit;
 end;
-function InterfaceCastProxy__m_invoke_3__pOOA(this: Integer; p_proxyObject: Integer; p_proxyMethod: Integer; p_proxyArgs: Integer): Integer;
+function InterfaceCastProxy__m_invoke_3__pOOA__xAny_Method_AnyA(this: Integer; p_proxyObject: Integer; p_proxyMethod: Integer; p_proxyArgs: Integer): Integer;
 var
   l_proxyObject: Integer;
   l_proxyMethod: Integer;
@@ -78,7 +78,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_realMethod := jm_getMethod_2__hSU(jr_classNameOf(InterfaceCastProxy__uget_anyType(this)), l_methodName, jm_getParameterTypes_0(l_proxyMethod));
+  l_realMethod := jm_getMethod_2__hSU__xString_ClassA(Object__m_getClass_0(InterfaceCastProxy__uget_anyType(this)), l_methodName, jm_getParameterTypes_0(l_proxyMethod));
   if (jexc <> 0) then
   begin
     Result := 0;

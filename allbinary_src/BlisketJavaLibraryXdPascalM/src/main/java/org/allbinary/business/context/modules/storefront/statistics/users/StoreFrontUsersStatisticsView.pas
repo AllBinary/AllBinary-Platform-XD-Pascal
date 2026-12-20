@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function StoreFrontUsersStatisticsView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function StoreFrontUsersStatisticsView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_hashMap: Integer;
@@ -64,7 +64,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_node := ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(StoreFrontUsersStatisticsData__s_getInstance_0()), l_hashMap);
+  l_node := ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(StoreFrontUsersStatisticsData__s_getInstance_0()), l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;

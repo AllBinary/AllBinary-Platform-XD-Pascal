@@ -599,7 +599,7 @@ var
   l_commandArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N109898: Boolean;
+  jfirst_N106825: Boolean;
 begin
   Result := 0;
   l_cmdListener := p_cmdListener;
@@ -617,14 +617,14 @@ begin
   end;
   l_size := jr_alen(l_commandArray);
   l_index := 0;
-  jfirst_N109898 := True;
+  jfirst_N106825 := True;
   while True do
   begin
-    if (not jfirst_N109898) then
+    if (not jfirst_N106825) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N109898 := False;
+    jfirst_N106825 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -1961,19 +1961,7 @@ begin
     end
     else
     begin
-      while (jm_isRunning_0(this) <> 0) do
-      begin
-        jm_run3_0(this);
-        if (jexc <> 0) then
-        begin
-          Break;
-        end;
-      end;
-      if (jexc <> 0) then
-      begin
-        Break;
-      end;
-      jm_end_0(this);
+      jm_runCanvasLoop_0(this);
       if (jexc <> 0) then
       begin
         Break;
@@ -1998,6 +1986,30 @@ begin
     Exit;
   end;
   jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(DemoCanvas__uget_commonStrings(this)), this, jgetf_RUN(DemoCanvas__uget_commonStrings(this)));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function DemoCanvas__m_runCanvasLoop_0(this: Integer): Integer;
+begin
+  Result := 0;
+  while (jm_isRunning_0(this) <> 0) do
+  begin
+    jm_run3_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+  end;
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jm_end_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function BasicGeographicMapFactory__m_getInstance_5__pOOOOO(this: Integer; p_raceTrackInfo: Integer; p_raceTrackData: Integer; p_tiledLayerFactoryInterface: Integer; p_geographicMapCellPositionFactoryInterface: Integer; p_geographicMapCellTypeFactory: Integer): Integer;
+function BasicGeographicMapFactory__m_getInstance_5__pOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory(this: Integer; p_raceTrackInfo: Integer; p_raceTrackData: Integer; p_tiledLayerFactoryInterface: Integer; p_geographicMapCellPositionFactoryInterface: Integer; p_geographicMapCellTypeFactory: Integer): Integer;
 var
   l_raceTrackInfo: Integer;
   l_raceTrackData: Integer;

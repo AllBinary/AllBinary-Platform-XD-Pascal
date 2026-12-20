@@ -142,7 +142,7 @@ var
   l_cryptedSchema: Integer;
   l_cryptedServer: Integer;
   l_cryptedPort: Integer;
-  jsave_N73701: Integer;
+  jsave_N74050: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -152,7 +152,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_create_1__hO(DbInitInfo__uget_directory(this), l_PATH);
+  jm_create_1__hO__xAbPath(DbInitInfo__uget_directory(this), l_PATH);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -166,7 +166,7 @@ begin
   end;
   while True do
   begin
-    l_newFile := AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+    l_newFile := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
     if (jexc <> 0) then
     begin
       Break;
@@ -176,7 +176,7 @@ begin
     begin
       Break;
     end;
-    l_dataOutputStream := jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_newFile);
+    l_dataOutputStream := jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_newFile);
     if (jexc <> 0) then
     begin
       Break;
@@ -218,37 +218,37 @@ begin
       begin
         Break;
       end;
-      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedJdbcDriver));
+      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedJdbcDriver));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedName));
+      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedName));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedUserName));
+      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedUserName));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedPassword));
+      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedPassword));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedSchema));
+      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedSchema));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedServer));
+      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedServer));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedPort));
+      jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedPort));
       if (jexc <> 0) then
       begin
         Break;
@@ -256,16 +256,16 @@ begin
       DbInitInfo__uset_hasRead(this, 0);
       Break;
     end;
-    jsave_N73701 := jexc;
+    jsave_N74050 := jexc;
     jexc := 0;
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
+    jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream);
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (jexc = 0) then
     begin
-      jexc := jsave_N73701;
+      jexc := jsave_N74050;
     end;
     if (jexc <> 0) then
     begin
@@ -308,7 +308,7 @@ var
   l_decryptedServer: Integer;
   l_decryptedPort: Integer;
   l_stringUtil: Integer;
-  jsave_N75381: Integer;
+  jsave_N75730: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -320,14 +320,14 @@ begin
   end;
   while True do
   begin
-    l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+    l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (jm_isFile_0(l_file) <> 0) then
     begin
-      l_iFile := AbFileInputStream__s_createFromAbFile_1__hO(l_file);
+      l_iFile := AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
       if (jexc <> 0) then
       begin
         Break;
@@ -374,37 +374,37 @@ begin
         begin
           Break;
         end;
-        jm_setJdbcDriver_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_decryptedJdbcDriver));
+        jm_setJdbcDriver_1__hU__xString(this, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_decryptedJdbcDriver));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_setName_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(2), l_decryptedName));
+        jm_setName_1__hU__xString(this, jm_decrypt_1__hS(WeakCrypt__new_1(2), l_decryptedName));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_setUserName_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(3), l_decryptedUserName));
+        jm_setUserName_1__hU__xString(this, jm_decrypt_1__hS(WeakCrypt__new_1(3), l_decryptedUserName));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_setPassword_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(4), l_decryptedPassword));
+        jm_setPassword_1__hU__xString(this, jm_decrypt_1__hS(WeakCrypt__new_1(4), l_decryptedPassword));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_setSchema_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(5), l_decryptedSchema));
+        jm_setSchema_1__hU__xString(this, jm_decrypt_1__hS(WeakCrypt__new_1(5), l_decryptedSchema));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_setServer_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(6), l_decryptedServer));
+        jm_setServer_1__hU__xString(this, jm_decrypt_1__hS(WeakCrypt__new_1(6), l_decryptedServer));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        jm_setPort_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(7), l_decryptedPort));
+        jm_setPort_1__hU__xString(this, jm_decrypt_1__hS(WeakCrypt__new_1(7), l_decryptedPort));
         if (jexc <> 0) then
         begin
           Break;
@@ -416,16 +416,16 @@ begin
         end;
         Break;
       end;
-      jsave_N75381 := jexc;
+      jsave_N75730 := jexc;
       jexc := 0;
-      jm_close_1__hO(StreamUtil__s_getInstance_0(), l_iData);
+      jm_close_1__hO__xAbDataInputStream(StreamUtil__s_getInstance_0(), l_iData);
       if (jexc <> 0) then
       begin
         Break;
       end;
       if (jexc = 0) then
       begin
-        jexc := jsave_N75381;
+        jexc := jsave_N75730;
       end;
       if (jexc <> 0) then
       begin

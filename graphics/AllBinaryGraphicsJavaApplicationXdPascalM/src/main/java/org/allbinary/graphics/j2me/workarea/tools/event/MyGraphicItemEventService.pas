@@ -142,7 +142,7 @@ begin
   Result := 0;
   MyGraphicItemEventService__clinit();
   l_listener := p_listener;
-  jm_add_2__hOO(MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener);
+  jm_add_2__hOO__xClass_EventListener(MyGraphicItemEventService__sget_listenerList(), Object__m_getClass_0(l_listener), l_listener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -157,7 +157,7 @@ begin
   Result := 0;
   MyGraphicItemEventService__clinit();
   l_listener := p_listener;
-  jm_remove_2__hOO(MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener);
+  jm_remove_2__hOO__xClass_EventListener(MyGraphicItemEventService__sget_listenerList(), Object__m_getClass_0(l_listener), l_listener);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -170,7 +170,7 @@ var
   l_evt: Integer;
   l_listeners: Integer;
   l_i: Integer;
-  jfirst_N67172: Boolean;
+  jfirst_N67277: Boolean;
 begin
   Result := 0;
   MyGraphicItemEventService__clinit();
@@ -182,23 +182,23 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N67172 := True;
+  jfirst_N67277 := True;
   while True do
   begin
-    if (not jfirst_N67172) then
+    if (not jfirst_N67277) then
     begin
       l_i := (l_i + 2);
     end;
-    jfirst_N67172 := False;
+    jfirst_N67277 := False;
     if (not (l_i < jr_alen(l_listeners))) then
     begin
       Break;
     end;
-    if (jr_aget(l_listeners, l_i) = jr_classNameOf(jr_aget(l_listeners, (l_i + 1)))) then
+    if (jr_aget(l_listeners, l_i) = Object__m_getClass_0(jr_aget(l_listeners, (l_i + 1)))) then
     begin
       if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_SELECT()) = 0) then
       begin
-        jm_highlight_1__hO((jr_aget(l_listeners, (l_i + 1))), l_evt);
+        jm_highlight_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, (l_i + 1))), l_evt);
         if (jexc <> 0) then
         begin
           Break;
@@ -206,7 +206,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DESELECT()) = 0) then
       begin
-        jm_deselect_1__hO((jr_aget(l_listeners, (l_i + 1))), l_evt);
+        jm_deselect_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, (l_i + 1))), l_evt);
         if (jexc <> 0) then
         begin
           Break;
@@ -214,7 +214,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DELETE()) = 0) then
       begin
-        jm_delete_1__hO((jr_aget(l_listeners, (l_i + 1))), l_evt);
+        jm_delete_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, (l_i + 1))), l_evt);
         if (jexc <> 0) then
         begin
           Break;
@@ -222,7 +222,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DUPLICATE()) = 0) then
       begin
-        jm_duplicate_1__hO((jr_aget(l_listeners, (l_i + 1))), l_evt);
+        jm_duplicate_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, (l_i + 1))), l_evt);
         if (jexc <> 0) then
         begin
           Break;
@@ -230,7 +230,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_ROTATE()) = 0) then
       begin
-        jm_rotate_1__hO((jr_aget(l_listeners, (l_i + 1))), l_evt);
+        jm_rotate_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, (l_i + 1))), l_evt);
         if (jexc <> 0) then
         begin
           Break;

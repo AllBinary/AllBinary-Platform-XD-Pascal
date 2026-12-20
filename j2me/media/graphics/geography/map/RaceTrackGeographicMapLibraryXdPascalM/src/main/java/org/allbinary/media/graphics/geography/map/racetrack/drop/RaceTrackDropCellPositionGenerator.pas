@@ -93,7 +93,7 @@ begin
   end;
   Result := 0;
 end;
-function RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(this: Integer; p_geographicMapCellPosition: Integer): Integer;
+function RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition(this: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapCellPosition: Integer;
   l_raceTrackGeographicMapCellType: Integer;
@@ -116,7 +116,7 @@ begin
   Result := 0;
   Exit;
 end;
-function RaceTrackDropCellPositionGenerator__m_update_2__pOO(this: Integer; p_allBinaryGameLayerManager: Integer; p_geographicMapInterface: Integer): Integer;
+function RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this: Integer; p_allBinaryGameLayerManager: Integer; p_geographicMapInterface: Integer): Integer;
 var
   l_allBinaryGameLayerManager: Integer;
   l_geographicMapInterface: Integer;
@@ -250,7 +250,7 @@ begin
   end;
   Result := 0;
 end;
-function RaceTrackDropCellPositionGenerator__m_processTick_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_index: Integer;
@@ -274,7 +274,7 @@ begin
   end;
   Result := 0;
 end;
-function RaceTrackDropCellPositionGenerator__m_drop_2__pOI(this: Integer; p_allBinaryLayerManager: Integer; p_index: Integer): Integer;
+function RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(this: Integer; p_allBinaryLayerManager: Integer; p_index: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
   l_index: Integer;

@@ -70,7 +70,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_newValueNode, l_newValueTextNode);
+  jm_appendChild_1__hO__xNode(l_newValueNode, l_newValueTextNode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -88,7 +88,7 @@ begin
   ModDomHelper__clinit();
   l_document := p_document;
   l_text := p_text;
-  Result := ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_VALUE(), l_text);
+  Result := ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, DomData__sget_VALUE(), l_text);
   Exit;
 end;
 function ModDomHelper__s_createNameNode_2__pOS(p_document: Integer; p_text: Integer): Integer;
@@ -100,7 +100,7 @@ begin
   ModDomHelper__clinit();
   l_document := p_document;
   l_text := p_text;
-  Result := ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_NAME(), l_text);
+  Result := ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, DomData__sget_NAME(), l_text);
   Exit;
 end;
 function ModDomHelper__s_createIndexNode_2__pOI(p_document: Integer; p_index: Integer): Integer;
@@ -112,7 +112,7 @@ begin
   ModDomHelper__clinit();
   l_document := p_document;
   l_index := p_index;
-  Result := ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_INDEX(), jm_toString_0(Integer__new_1(l_index)));
+  Result := ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, DomData__sget_INDEX(), jm_toString_0(Integer__new_1(l_index)));
   Exit;
 end;
 function ModDomHelper__s_createNameValueNodes_4__pOSSS(p_document: Integer; p_elementName: Integer; p_nameText: Integer; p_valueText: Integer): Integer;
@@ -135,13 +135,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createNameNode_2__hOS(l_document, l_nameText));
+  jm_appendChild_1__hU__xNode(l_newNode, ModDomHelper__s_createNameNode_2__hOS__xDocument_String(l_document, l_nameText));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createValueNode_2__hOS(l_document, l_valueText));
+  jm_appendChild_1__hU__xNode(l_newNode, ModDomHelper__s_createValueNode_2__hOS__xDocument_String(l_document, l_valueText));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -162,7 +162,7 @@ begin
   l_document := p_document;
   l_elementNameAndNameText := p_elementNameAndNameText;
   l_valueText := p_valueText;
-  l_newNode := ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, l_elementNameAndNameText, l_elementNameAndNameText, l_valueText);
+  l_newNode := ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, l_elementNameAndNameText, l_elementNameAndNameText, l_valueText);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -185,13 +185,13 @@ begin
   l_elementNameAndNameText := p_elementNameAndNameText;
   l_index := p_index;
   l_valueText := p_valueText;
-  l_newNode := ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_elementNameAndNameText, l_valueText);
+  l_newNode := ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_elementNameAndNameText, l_valueText);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createIndexNode_2__hOI(l_document, l_index));
+  jm_appendChild_1__hU__xNode(l_newNode, ModDomHelper__s_createIndexNode_2__hOI__xDocument_int(l_document, l_index));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -218,7 +218,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := ModDomHelper__s_createNameValueNodes_3__hOOO(l_document, l_node, l_hashMap);
+  Result := ModDomHelper__s_createNameValueNodes_3__hOOO__xDocument_Node_HashMap(l_document, l_node, l_hashMap);
   Exit;
 end;
 function ModDomHelper__s_createNameValueNodes_3__pOOO(p_document: Integer; p_node: Integer; p_hashMap: Integer): Integer;
@@ -231,7 +231,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N69600: Boolean;
+  jfirst_N71763: Boolean;
   l_objectKey: Integer;
   l_name: Integer;
   l_anyType: Integer;
@@ -262,14 +262,14 @@ begin
   end;
   l_size := jr_alen(l_keyArray);
   l_i := 0;
-  jfirst_N69600 := True;
+  jfirst_N71763 := True;
   while True do
   begin
-    if (not jfirst_N69600) then
+    if (not jfirst_N71763) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N69600 := False;
+    jfirst_N71763 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -280,7 +280,7 @@ begin
       Break;
     end;
     l_name := l_objectKey;
-    l_anyType := jm_get_1__hO(l_hashMap, l_objectKey);
+    l_anyType := jm_get_1__hO__xAny(l_hashMap, l_objectKey);
     if (jexc <> 0) then
     begin
       Break;
@@ -288,7 +288,7 @@ begin
     if (l_anyType = 0) then
     begin
       l_value := jgetf_EMPTY_STRING(l_stringUtil);
-      jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+      jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
       if (jexc <> 0) then
       begin
         Break;
@@ -296,12 +296,12 @@ begin
     end
     else if jisa(jclass(l_anyType), jcid_String) then
     begin
-      l_value := jm_getNonNull_1__hO(l_stringUtil, l_anyType);
+      l_value := jm_getNonNull_1__hO__xString(l_stringUtil, l_anyType);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+      jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
       if (jexc <> 0) then
       begin
         Break;
@@ -309,7 +309,7 @@ begin
     end
     else if jisa(jclass(l_anyType), jcid_HashMap) then
     begin
-      jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, l_name, l_hashMap));
+      jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, l_name, l_hashMap));
       if (jexc <> 0) then
       begin
         Break;
@@ -317,7 +317,7 @@ begin
     end
     else
     begin
-      jthrow(Exception__new_1(jr_concat(jr_str(jls_95af610cc90d9254), ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))));
+      jthrow(Exception__new_1(jr_concat(jr_str(jls_95af610cc90d9254), ClassUtil__s_viewAll_2__hOS__xAny_String(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))));
       if (jexc <> 0) then
       begin
         Break;
@@ -342,7 +342,7 @@ var
   l_node: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N70579: Boolean;
+  jfirst_N72742: Boolean;
   l_value: Integer;
 begin
   Result := 0;
@@ -370,24 +370,24 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N70579 := True;
+  jfirst_N72742 := True;
   while True do
   begin
-    if (not jfirst_N70579) then
+    if (not jfirst_N72742) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N70579 := False;
+    jfirst_N72742 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
     end;
-    l_value := jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hI(l_valueVector, l_i));
+    l_value := jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hI(l_valueVector, l_i));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_duplicateNodeName, l_value));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_duplicateNodeName, l_value));
     if (jexc <> 0) then
     begin
       Break;
@@ -411,7 +411,7 @@ var
   l_node: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71072: Boolean;
+  jfirst_N73235: Boolean;
   l_value: Integer;
 begin
   Result := 0;
@@ -439,24 +439,24 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71072 := True;
+  jfirst_N73235 := True;
   while True do
   begin
-    if (not jfirst_N71072) then
+    if (not jfirst_N73235) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71072 := False;
+    jfirst_N73235 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
     end;
-    l_value := jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hI(l_valueVector, l_index));
+    l_value := jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hI(l_valueVector, l_index));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS(l_document, l_duplicateNodeName, l_index, l_value));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS__xDocument_String_int_String(l_document, l_duplicateNodeName, l_index, l_value));
     if (jexc <> 0) then
     begin
       Break;
@@ -488,7 +488,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := ModDomHelper__s_createNodeWithValueNodes_3__hOOO(l_document, l_node, l_hashMap);
+  Result := ModDomHelper__s_createNodeWithValueNodes_3__hOOO__xDocument_Node_HashMap(l_document, l_node, l_hashMap);
   Exit;
 end;
 function ModDomHelper__s_createNodeWithValueNodes_3__pOOO(p_document: Integer; p_node: Integer; p_hashMap: Integer): Integer;
@@ -501,7 +501,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N71810: Boolean;
+  jfirst_N73973: Boolean;
   l_name: Integer;
   l_anyType: Integer;
   l_value: Integer;
@@ -531,14 +531,14 @@ begin
   end;
   l_size := jr_alen(l_keyArray);
   l_i := 0;
-  jfirst_N71810 := True;
+  jfirst_N73973 := True;
   while True do
   begin
-    if (not jfirst_N71810) then
+    if (not jfirst_N73973) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N71810 := False;
+    jfirst_N73973 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -553,12 +553,12 @@ begin
     begin
       Break;
     end;
-    l_value := jm_getNonNull_1__hO(l_stringUtil, l_anyType);
+    l_value := jm_getNonNull_1__hO__xString(l_stringUtil, l_anyType);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createTextNode_3__hOSS(l_document, l_name, l_value));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
     if (jexc <> 0) then
     begin
       Break;

@@ -58,7 +58,7 @@ var
   l_actionNode: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N70459: Boolean;
+  jfirst_N76482: Boolean;
   l_childNode: Integer;
   l_booleanString: Integer;
 begin
@@ -92,14 +92,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N70459 := True;
+    jfirst_N76482 := True;
     while True do
     begin
-      if (not jfirst_N70459) then
+      if (not jfirst_N76482) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70459 := False;
+      jfirst_N76482 := False;
       if (not (l_index < jm_getLength_0(l_nodeList))) then
       begin
         Break;
@@ -111,7 +111,7 @@ begin
       end;
       if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_SAVE()) = 0) then
       begin
-        l_booleanString := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_booleanString := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
@@ -124,7 +124,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_DISPLAY()) = 0) then
       begin
-        l_booleanString := DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+        l_booleanString := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode);
         if (jexc <> 0) then
         begin
           Break;
@@ -137,7 +137,7 @@ begin
       end
       else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_TYPES()) = 0) then
       begin
-        jm_setImageTypes_1__hO(this, ImageTypes__new_1(l_childNode));
+        jm_setImageTypes_1__hO__xImageTypes(this, ImageTypes__new_1(l_childNode));
         if (jexc <> 0) then
         begin
           Break;
@@ -206,7 +206,7 @@ begin
     Exit;
   end;
   ImageActionScriptOutput__initFields(this);
-  jm_setImageTypes_1__hO(this, ImageTypes__new_0());
+  jm_setImageTypes_1__hO__xImageTypes(this, ImageTypes__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -279,7 +279,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function ImageActionScriptOutput__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ImageActionScriptOutput__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
@@ -287,7 +287,7 @@ var
 begin
   Result := 0;
   l_document := p_document;
-  l_node := BasicProfileActionScriptOutput__m_toXmlNode_1__hO(this, l_document);
+  l_node := BasicProfileActionScriptOutput__m_toXmlNode_1__hO__xDocument(this, l_document);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -299,13 +299,13 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_newNode, jm_toXmlNode_1__hO(jm_getImageTypes_0(this), l_document));
+  jm_appendChild_1__hU__xNode(l_newNode, jm_toXmlNode_1__hO__xDocument(jm_getImageTypes_0(this), l_document));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hO(l_node, l_newNode);
+  jm_appendChild_1__hO__xNode(l_node, l_newNode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -314,7 +314,7 @@ begin
   Result := l_node;
   Exit;
 end;
-function ImageActionScriptOutput__m_process_1__pO(this: Integer; p_frame: Integer): Integer;
+function ImageActionScriptOutput__m_process_1__pO__xLong(this: Integer; p_frame: Integer): Integer;
 var
   l_frame: Integer;
 begin
@@ -436,7 +436,7 @@ begin
   Result := ImageActionScriptOutput__uget_imageTypes(this);
   Exit;
 end;
-function ImageActionScriptOutput__m_setImageTypes_1__pO(this: Integer; p_imageTypes: Integer): Integer;
+function ImageActionScriptOutput__m_setImageTypes_1__pO__xImageTypes(this: Integer; p_imageTypes: Integer): Integer;
 var
   l_imageTypes: Integer;
 begin

@@ -59,7 +59,7 @@ begin
   Result := VehicleProperties__uget_vehicleFrictionProperties(this);
   Exit;
 end;
-function VehicleProperties__m_setVehicleFrictionProperties_1__pO(this: Integer; p_vehicleFrictionProperties: Integer): Integer;
+function VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties(this: Integer; p_vehicleFrictionProperties: Integer): Integer;
 var
   l_vehicleFrictionProperties: Integer;
 begin

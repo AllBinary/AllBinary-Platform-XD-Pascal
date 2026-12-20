@@ -112,7 +112,7 @@ begin
   end;
   Result := this;
 end;
-function InitDb__m_setHelper_1__pO(this: Integer; p_anyType: Integer): Integer;
+function InitDb__m_setHelper_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
@@ -132,12 +132,13 @@ var
   l_dynamicClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N68522: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_dynamicClass := jr_classNameOf(InitDb__uget_anyType(this));
+    l_dynamicClass := Object__m_getClass_0(InitDb__uget_anyType(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -152,7 +153,12 @@ begin
     begin
       Break;
     end;
-    Result := l_result;
+    jreturn_N68522 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68522;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -174,12 +180,13 @@ var
   l_dynamicClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N68791: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_dynamicClass := jr_classNameOf(InitDb__uget_anyType(this));
+    l_dynamicClass := Object__m_getClass_0(InitDb__uget_anyType(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -194,7 +201,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_result);
+    jreturn_N68791 := jm_booleanValue_0(l_result);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N68791;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -216,12 +228,13 @@ var
   l_dynamicClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N69065: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_dynamicClass := jr_classNameOf(InitDb__uget_anyType(this));
+    l_dynamicClass := Object__m_getClass_0(InitDb__uget_anyType(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -236,7 +249,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_result);
+    jreturn_N69065 := jm_booleanValue_0(l_result);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69065;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -258,12 +276,13 @@ var
   l_dynamicClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N69339: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_dynamicClass := jr_classNameOf(InitDb__uget_anyType(this));
+    l_dynamicClass := Object__m_getClass_0(InitDb__uget_anyType(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -278,7 +297,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_result);
+    jreturn_N69339 := jm_booleanValue_0(l_result);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69339;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -300,12 +324,13 @@ var
   l_dynamicClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N69613: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_dynamicClass := jr_classNameOf(InitDb__uget_anyType(this));
+    l_dynamicClass := Object__m_getClass_0(InitDb__uget_anyType(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -320,7 +345,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_result);
+    jreturn_N69613 := jm_booleanValue_0(l_result);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69613;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -342,12 +372,13 @@ var
   l_dynamicClass: Integer;
   l_method: Integer;
   l_result: Integer;
+  jreturn_N69887: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    l_dynamicClass := jr_classNameOf(InitDb__uget_anyType(this));
+    l_dynamicClass := Object__m_getClass_0(InitDb__uget_anyType(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -362,7 +393,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_booleanValue_0(l_result);
+    jreturn_N69887 := jm_booleanValue_0(l_result);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69887;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

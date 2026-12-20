@@ -150,7 +150,7 @@ begin
   AdvertisementArea__uset_description(this, l_description);
   Result := 0;
 end;
-function AdvertisementArea__m_setConstraints_1__pO(this: Integer; p_advertisementConstraintsInterface: Integer): Integer;
+function AdvertisementArea__m_setConstraints_1__pO__xAdvertisementAreaConstraintsInterface(this: Integer; p_advertisementConstraintsInterface: Integer): Integer;
 var
   l_advertisementConstraintsInterface: Integer;
 begin

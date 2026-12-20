@@ -50,7 +50,7 @@ begin
   MultipartRequestParamForwardHelper__uset_page(this, l_page);
   MultipartRequestParamForwardHelper__uset_command(this, l_command);
   MultipartRequestParamForwardHelper__uset_paramVector(this, l_paramVector);
-  MultipartRequestParamForwardHelper__uset_requestMapInterface(this, jm_getRequestMapInterface_1__hO(InventoryItemViewParentTagHelper__s_getInstance_0(), l_parentHelperTag));
+  MultipartRequestParamForwardHelper__uset_requestMapInterface(this, jm_getRequestMapInterface_1__hO__xHelperTag(InventoryItemViewParentTagHelper__s_getInstance_0(), l_parentHelperTag));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -150,7 +150,7 @@ var
   l_stringBuffer: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71143: Boolean;
+  jfirst_N71790: Boolean;
   l_key: Integer;
   l_value: Integer;
 begin
@@ -183,14 +183,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71143 := True;
+  jfirst_N71790 := True;
   while True do
   begin
-    if (not jfirst_N71143) then
+    if (not jfirst_N71790) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71143 := False;
+    jfirst_N71790 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

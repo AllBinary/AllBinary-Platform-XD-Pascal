@@ -90,7 +90,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jr_aset(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages(this), 1, jm_createImage_1__hO(ImageCopyUtil__s_getInstance_0(), l_image));
+  jr_aset(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages(this), 1, jm_createImage_1__hO__xImage(ImageCopyUtil__s_getInstance_0(), l_image));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -113,7 +113,7 @@ begin
   end;
   Result := this;
 end;
-function AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
   l_changed: Integer;
@@ -131,7 +131,7 @@ begin
     end;
     l_changed := 1;
   end;
-  ImageBaseRotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+  ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -154,13 +154,13 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
   Result := 0;
   l_basicColor := p_basicColor;
-  jm_setBasicColorP_1__hO(this, l_basicColor);
+  jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -337,7 +337,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;

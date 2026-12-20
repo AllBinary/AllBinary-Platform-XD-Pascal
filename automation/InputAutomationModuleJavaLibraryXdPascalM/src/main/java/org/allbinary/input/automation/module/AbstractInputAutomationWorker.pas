@@ -61,7 +61,7 @@ begin
   end;
   Result := this;
 end;
-function AbstractInputAutomationWorker__m_setThread_1__pO(this: Integer; p_thread: Integer): Integer;
+function AbstractInputAutomationWorker__m_setThread_1__pO__xThread(this: Integer; p_thread: Integer): Integer;
 var
   l_thread: Integer;
 begin
@@ -253,7 +253,7 @@ begin
   Result := AbstractInputAutomationWorker__uget_inputAutomationActionInterface(this);
   Exit;
 end;
-function AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO(this: Integer; p_inputAutomationActionInterface: Integer): Integer;
+function AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO__xInputAutomationActionInterface(this: Integer; p_inputAutomationActionInterface: Integer): Integer;
 var
   l_inputAutomationActionInterface: Integer;
 begin
@@ -268,7 +268,7 @@ begin
   Result := AbstractInputAutomationWorker__uget_captureWorkerInterface(this);
   Exit;
 end;
-function AbstractInputAutomationWorker__m_setCaptureWorker_1__pO(this: Integer; p_captureWorkerInterface: Integer): Integer;
+function AbstractInputAutomationWorker__m_setCaptureWorker_1__pO__xCaptureWorkerInterface(this: Integer; p_captureWorkerInterface: Integer): Integer;
 var
   l_captureWorkerInterface: Integer;
 begin
@@ -283,7 +283,7 @@ begin
   Result := AbstractInputAutomationWorker__uget_imageComparisonWorker(this);
   Exit;
 end;
-function AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO(this: Integer; p_imageComparisonWorker: Integer): Integer;
+function AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO__xImageComparisonWorker(this: Integer; p_imageComparisonWorker: Integer): Integer;
 var
   l_imageComparisonWorker: Integer;
 begin
@@ -298,7 +298,7 @@ begin
   Result := AbstractInputAutomationWorker__uget_motionRectanglesWorker(this);
   Exit;
 end;
-function AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO(this: Integer; p_motionRectanglesWorker: Integer): Integer;
+function AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO__xMotionRectanglesWorker(this: Integer; p_motionRectanglesWorker: Integer): Integer;
 var
   l_motionRectanglesWorker: Integer;
 begin

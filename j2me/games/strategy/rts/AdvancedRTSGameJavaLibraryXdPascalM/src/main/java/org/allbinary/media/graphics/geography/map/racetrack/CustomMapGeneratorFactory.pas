@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function CustomMapGeneratorFactory__m_create_1__pO(this: Integer; p_raceTrackGeographicMap: Integer): Integer;
+function CustomMapGeneratorFactory__m_create_1__pO__xRaceTrackGeographicMap(this: Integer; p_raceTrackGeographicMap: Integer): Integer;
 var
   l_raceTrackGeographicMap: Integer;
 begin

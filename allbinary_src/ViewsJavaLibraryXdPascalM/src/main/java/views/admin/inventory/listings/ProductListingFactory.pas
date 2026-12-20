@@ -49,6 +49,7 @@ function ProductListingFactory__s_getInstance_1__pO(p_searchRequest: Integer): I
 var
   l_searchRequest: Integer;
   l_logUtil: Integer;
+  jreturn_N70560: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -63,7 +64,12 @@ begin
   end;
   while True do
   begin
-    Result := ProductListing__new_1(l_searchRequest);
+    jreturn_N70560 := ProductListing__new_1(l_searchRequest);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70560;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -74,7 +74,7 @@ begin
   end;
   Result := this;
 end;
-function GeographicMapEventHandler__m_addListener_1__pO(this: Integer; p_gameLayer: Integer): Integer;
+function GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer(this: Integer; p_gameLayer: Integer): Integer;
 var
   l_gameLayer: Integer;
 begin
@@ -108,7 +108,7 @@ begin
   end;
   Result := 0;
 end;
-function GeographicMapEventHandler__m_removeListener_1__pO(this: Integer; p_eventListenerInterface: Integer): Integer;
+function GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: Integer; p_eventListenerInterface: Integer): Integer;
 var
   l_eventListenerInterface: Integer;
 begin
@@ -131,16 +131,16 @@ end;
 function GeographicMapEventHandler__m_fireEvent_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N69961: Boolean;
+  jfirst_N69984: Boolean;
   l_gameLayer: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_index := jm_size_0(GeographicMapEventHandler__uget_list(this));
-  jfirst_N69961 := True;
+  jfirst_N69984 := True;
   while True do
   begin
-    jfirst_N69961 := False;
+    jfirst_N69984 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

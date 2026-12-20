@@ -51,7 +51,7 @@ begin
   end;
   Result := this;
 end;
-function NoImageComparatorConstraints__m_isColorAllowed_3__pIOO(this: Integer; p_frame: Integer; p_point: Integer; p_color: Integer): Integer;
+function NoImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color(this: Integer; p_frame: Integer; p_point: Integer; p_color: Integer): Integer;
 var
   l_frame: Integer;
   l_point: Integer;
@@ -64,7 +64,7 @@ begin
   Result := 1;
   Exit;
 end;
-function NoImageComparatorConstraints__m_isImageValid_1__pO(this: Integer; p_bufferedImage: Integer): Integer;
+function NoImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage(this: Integer; p_bufferedImage: Integer): Integer;
 var
   l_bufferedImage: Integer;
 begin

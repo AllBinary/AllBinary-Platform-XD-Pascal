@@ -74,12 +74,13 @@ begin
   end;
   Result := this;
 end;
-function TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer; p_objectConfigFileAbPath: Integer): Integer;
+function TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer; p_objectConfigFileAbPath: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_transformInfoInterface: Integer;
   l_objectConfigFileAbPath: Integer;
   l_data: Integer;
+  jreturn_N72580: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -88,12 +89,17 @@ begin
   l_objectConfigFileAbPath := p_objectConfigFileAbPath;
   while True do
   begin
-    l_data := jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_objectConfigFileAbPath);
+    l_data := jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_objectConfigFileAbPath);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jm_getInstance_3__hOOU(this, l_abeClientInformation, l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data));
+    jreturn_N72580 := jm_getInstance_3__hOOU__xAbeClientInformationInterface_TransformInfoInterface_Document(this, l_abeClientInformation, l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72580;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -123,11 +129,13 @@ begin
   end;
   Result := 0;
 end;
-function TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer): Integer;
+function TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_transformInfoInterface: Integer;
   l_stringValidationUtil: Integer;
+  jreturn_N73100: Integer;
+  jreturn_N73054: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -143,12 +151,22 @@ begin
     end;
     if ((l_transformInfoInterface <> 0) and (jm_isEmpty_1__hS(l_stringValidationUtil, jm_getStoreName_0(l_transformInfoInterface)) = 0)) then
     begin
-      Result := GenericStoreTransformInfoObjectConfig__new_2(l_abeClientInformation, l_transformInfoInterface);
+      jreturn_N73100 := GenericStoreTransformInfoObjectConfig__new_2(l_abeClientInformation, l_transformInfoInterface);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73100;
       Exit;
     end
     else
     begin
-      Result := TransformInfoObjectConfig__new_1(l_transformInfoInterface);
+      jreturn_N73054 := TransformInfoObjectConfig__new_1(l_transformInfoInterface);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73054;
       Exit;
     end;
     Break;
@@ -190,12 +208,14 @@ begin
   end;
   Result := 0;
 end;
-function TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer; p_document: Integer): Integer;
+function TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer; p_document: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_transformInfoInterface: Integer;
   l_document: Integer;
   l_stringValidationUtil: Integer;
+  jreturn_N73699: Integer;
+  jreturn_N73645: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -212,12 +232,22 @@ begin
     end;
     if ((l_transformInfoInterface <> 0) and (jm_isEmpty_1__hS(l_stringValidationUtil, jm_getStoreName_0(l_transformInfoInterface)) = 0)) then
     begin
-      Result := GenericStoreTransformInfoObjectConfig__new_3(l_abeClientInformation, l_transformInfoInterface, l_document);
+      jreturn_N73699 := GenericStoreTransformInfoObjectConfig__new_3(l_abeClientInformation, l_transformInfoInterface, l_document);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73699;
       Exit;
     end
     else
     begin
-      Result := TransformInfoObjectConfig__new_2(l_transformInfoInterface, l_document);
+      jreturn_N73645 := TransformInfoObjectConfig__new_2(l_transformInfoInterface, l_document);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73645;
       Exit;
     end;
     Break;

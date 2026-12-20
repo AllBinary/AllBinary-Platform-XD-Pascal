@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO(this: Integer; p_geographicMapInterfaceArray: Integer; p_geographicMapCellTypeArray: Integer; p_geographicMapCellPosition: Integer): Integer;
+function MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(this: Integer; p_geographicMapInterfaceArray: Integer; p_geographicMapCellTypeArray: Integer; p_geographicMapCellPosition: Integer): Integer;
 var
   l_geographicMapInterfaceArray: Integer;
   l_geographicMapCellTypeArray: Integer;

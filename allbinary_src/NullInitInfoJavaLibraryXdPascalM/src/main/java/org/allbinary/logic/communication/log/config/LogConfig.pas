@@ -85,7 +85,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_isEnabledString := DomNodeHelper__s_getTextNodeValue_1__hO(l_enabledValueNode);
+  l_isEnabledString := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_enabledValueNode);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -109,7 +109,7 @@ begin
     Result := 0;
     Exit;
   end;
-  LogConfig__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_nameValueNode));
+  LogConfig__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameValueNode));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -121,7 +121,7 @@ begin
     Result := 0;
     Exit;
   end;
-  LogConfig__uset_description(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode));
+  LogConfig__uset_description(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -133,7 +133,7 @@ begin
     Result := 0;
     Exit;
   end;
-  LogConfig__uset_fileName(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_fileValueNode));
+  LogConfig__uset_fileName(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_fileValueNode));
   if (jexc <> 0) then
   begin
     Result := 0;

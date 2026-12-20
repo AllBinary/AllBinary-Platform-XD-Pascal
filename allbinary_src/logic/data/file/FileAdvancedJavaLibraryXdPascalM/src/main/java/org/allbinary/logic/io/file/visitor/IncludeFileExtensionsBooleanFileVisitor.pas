@@ -48,7 +48,7 @@ begin
   end;
   Result := this;
 end;
-function IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO(this: Integer; p_file: Integer): Integer;
+function IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO__xAbFile(this: Integer; p_file: Integer): Integer;
 var
   l_file: Integer;
 begin
@@ -59,10 +59,10 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := BooleanFileVisitor__m_visit_1__hO(this, l_file);
+  Result := BooleanFileVisitor__m_visit_1__hO__xAbFile(this, l_file);
   Exit;
 end;
-function IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS(this: Integer; p_file: Integer; p_fileNameString: Integer): Integer;
+function IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String(this: Integer; p_file: Integer; p_fileNameString: Integer): Integer;
 var
   l_file: Integer;
   l_fileNameString: Integer;

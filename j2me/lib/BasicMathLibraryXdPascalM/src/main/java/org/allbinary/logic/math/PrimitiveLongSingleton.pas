@@ -187,20 +187,20 @@ var
   l_numberAsChar: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N66499: Boolean;
+  jfirst_N66717: Boolean;
 begin
   Result := 0;
   l_numberAsChar := p_numberAsChar;
   l_size := jr_alen(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this));
   l_index := 0;
-  jfirst_N66499 := True;
+  jfirst_N66717 := True;
   while True do
   begin
-    if (not jfirst_N66499) then
+    if (not jfirst_N66717) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66499 := False;
+    jfirst_N66717 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

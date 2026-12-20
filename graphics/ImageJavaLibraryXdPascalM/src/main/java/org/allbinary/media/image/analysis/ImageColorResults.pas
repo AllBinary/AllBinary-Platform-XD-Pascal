@@ -29,7 +29,7 @@ begin
     Exit;
   end;
   ImageColorResults__initFields(this);
-  jm_setColorRange_1__hO(this, ColorRange__new_0());
+  jm_setColorRange_1__hO__xColorRange(this, ColorRange__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -71,7 +71,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setColorAverage_1__hO(this, ColorAverage__new_0());
+  jm_setColorAverage_1__hO__xColorAverage(this, ColorAverage__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -100,7 +100,7 @@ begin
   Result := ImageColorResults__uget_colorRange(this);
   Exit;
 end;
-function ImageColorResults__m_setColorRange_1__pO(this: Integer; p_colorRange: Integer): Integer;
+function ImageColorResults__m_setColorRange_1__pO__xColorRange(this: Integer; p_colorRange: Integer): Integer;
 var
   l_colorRange: Integer;
 begin
@@ -115,7 +115,7 @@ begin
   Result := ImageColorResults__uget_colorAverage(this);
   Exit;
 end;
-function ImageColorResults__m_setColorAverage_1__pO(this: Integer; p_colorAverage: Integer): Integer;
+function ImageColorResults__m_setColorAverage_1__pO__xColorAverage(this: Integer; p_colorAverage: Integer): Integer;
 var
   l_colorAverage: Integer;
 begin

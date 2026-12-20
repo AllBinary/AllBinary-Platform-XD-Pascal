@@ -145,7 +145,7 @@ begin
       end;
       ImageCache__uset_nextIndex(this, (ImageCache__uget_nextIndex(this) + 1));
     end;
-    jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image);
+    jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -155,7 +155,7 @@ begin
   Result := l_image;
   Exit;
 end;
-function ImageCache__m_get_1__pO(this: Integer; p_key: Integer): Integer;
+function ImageCache__m_get_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
   l_resourceUtil: Integer;
@@ -172,13 +172,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_resourceId := jm_getResourceId_1__hO(l_resourceUtil, l_key);
+  l_resourceId := jm_getResourceId_1__hO__xString(l_resourceUtil, l_key);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_image := jm_getImage_1__hO(this, l_resourceId);
+  l_image := jm_getImage_1__hO__xInteger(this, l_resourceId);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -194,7 +194,7 @@ begin
       begin
         Break;
       end;
-      l_image := jm_createImage_2__hOO(this, l_key, l_inputStream);
+      l_image := jm_createImage_2__hOO__xAny_InputStream(this, l_key, l_inputStream);
       if (jexc <> 0) then
       begin
         Break;
@@ -241,7 +241,7 @@ begin
         Result := 0;
         Exit;
       end;
-      l_image := jm_createImage_2__hOO(this, l_key, l_inputStream);
+      l_image := jm_createImage_2__hOO__xAny_InputStream(this, l_key, l_inputStream);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -253,7 +253,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_put_2__hOO(ImageCache__uget_hashtable(this), l_resourceId, l_image);
+    jm_put_2__hOO__xInteger_Image(ImageCache__uget_hashtable(this), l_resourceId, l_image);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -263,14 +263,14 @@ begin
   Result := l_image;
   Exit;
 end;
-function ImageCache__m_getIndex_1__pO(this: Integer; p_key: Integer): Integer;
+function ImageCache__m_getIndex_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
   l_gdResources: Integer;
   l_resourceStringArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77521: Boolean;
+  jfirst_N77808: Boolean;
 begin
   Result := 0;
   l_key := p_key;
@@ -283,14 +283,14 @@ begin
   l_resourceStringArray := jgetf_resourceStringArray(l_gdResources);
   l_size := jr_alen(l_resourceStringArray);
   l_index := 0;
-  jfirst_N77521 := True;
+  jfirst_N77808 := True;
   while True do
   begin
-    if (not jfirst_N77521) then
+    if (not jfirst_N77808) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77521 := False;
+    jfirst_N77808 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -306,7 +306,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_7f09477b7a02e6f5)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)));
+  jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_7f09477b7a02e6f5)), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -320,7 +320,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageCache__m_createImage_2__pOO(this: Integer; p_key: Integer; p_inputStream: Integer): Integer;
+function ImageCache__m_createImage_2__pOO__xAny_InputStream(this: Integer; p_key: Integer; p_inputStream: Integer): Integer;
 var
   l_key: Integer;
   l_inputStream: Integer;
@@ -328,7 +328,7 @@ begin
   Result := 0;
   l_key := p_key;
   l_inputStream := p_inputStream;
-  Result := Image__s_createImageLater_3__hOII(l_key, ($FFFFFFFF), ($FFFFFFFF));
+  Result := Image__s_createImageLater_3__hOII__xString_int_int(l_key, ($FFFFFFFF), ($FFFFFFFF));
   Exit;
 end;
 function ImageCache__m_isLazy_0(this: Integer): Integer;

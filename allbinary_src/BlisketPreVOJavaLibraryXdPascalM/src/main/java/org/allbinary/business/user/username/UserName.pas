@@ -112,12 +112,18 @@ begin
 end;
 function UserName__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N69743: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jm_isValid_1__hS(this, UserName__uget_userName(this));
+    jreturn_N69743 := jm_isValid_1__hS(this, UserName__uget_userName(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69743;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -155,6 +161,7 @@ var
   l_commonStrings: Integer;
   l_booleanFactory: Integer;
   l_valid: Integer;
+  jreturn_N70502: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -193,7 +200,12 @@ begin
       end;
       l_valid := jgetf_FALSE(l_booleanFactory);
     end;
-    Result := l_valid;
+    jreturn_N70502 := l_valid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70502;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

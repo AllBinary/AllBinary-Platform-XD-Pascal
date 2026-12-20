@@ -39,7 +39,7 @@ var
   l_bundleContext: Integer;
   l_bundleArray: Integer;
   l_index: Integer;
-  jfirst_N67271: Boolean;
+  jfirst_N70960: Boolean;
   l_bundle: Integer;
   l_symbolicName: Integer;
   l_textJDialog: Integer;
@@ -67,14 +67,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N67271 := True;
+    jfirst_N70960 := True;
     while True do
     begin
-      if (not jfirst_N67271) then
+      if (not jfirst_N70960) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N67271 := False;
+      jfirst_N70960 := False;
       if (not (l_index < jr_alen(l_bundleArray))) then
       begin
         Break;

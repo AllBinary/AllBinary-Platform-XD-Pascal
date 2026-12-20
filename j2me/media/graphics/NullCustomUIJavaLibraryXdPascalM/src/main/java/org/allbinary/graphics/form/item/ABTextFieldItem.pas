@@ -110,7 +110,7 @@ begin
   Result := jm_getHeight_0(ABTextFieldItem__uget_font(this));
   Exit;
 end;
-function ABTextFieldItem__m_setBackgroundBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin
@@ -118,7 +118,7 @@ begin
   l_basicColor := p_basicColor;
   Result := 0;
 end;
-function ABTextFieldItem__m_setForegroundBasicColorP_1__pO(this: Integer; p_basicColor: Integer): Integer;
+function ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
 begin

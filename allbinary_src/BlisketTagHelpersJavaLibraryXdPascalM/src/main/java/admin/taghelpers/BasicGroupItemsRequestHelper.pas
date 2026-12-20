@@ -264,6 +264,7 @@ var
   l_time: Integer;
   l_values: Integer;
   l_success: Integer;
+  jreturn_N75328: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -350,7 +351,7 @@ begin
     begin
       Break;
     end;
-    jm_insert_1__hO(jm_getBasicGroupItemsEntityInstance_0(BasicGroupItemsEntityFactory__s_getInstance_0()), l_values);
+    jm_insert_1__hO__xBasicArrayList(jm_getBasicGroupItemsEntityInstance_0(BasicGroupItemsEntityFactory__s_getInstance_0()), l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -364,7 +365,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N75328 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75328;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -394,6 +400,7 @@ end;
 function BasicGroupItemsRequestHelper__m_delete_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N75786: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -414,7 +421,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N75786 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75786;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -445,6 +457,7 @@ function BasicGroupItemsRequestHelper__m_update_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_values: Integer;
+  jreturn_N76342: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -457,7 +470,7 @@ begin
     begin
       Break;
     end;
-    jm_update_1__hO(jm_getBasicGroupItemsEntityInstance_0(BasicGroupItemsEntityFactory__s_getInstance_0()), l_values);
+    jm_update_1__hO__xHashMap(jm_getBasicGroupItemsEntityInstance_0(BasicGroupItemsEntityFactory__s_getInstance_0()), l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -470,7 +483,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N76342 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76342;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

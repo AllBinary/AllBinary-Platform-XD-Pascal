@@ -74,14 +74,14 @@ begin
   end;
   Result := this;
 end;
-function OSGIServiceUtil__m_getServicesObjectVector_2__pOA(this: Integer; p_bundleContext: Integer; p_serviceReferences: Integer): Integer;
+function OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferenceA(this: Integer; p_bundleContext: Integer; p_serviceReferences: Integer): Integer;
 var
   l_bundleContext: Integer;
   l_serviceReferences: Integer;
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68816: Boolean;
+  jfirst_N69478: Boolean;
   l_serviceReference: Integer;
   l_osgiServiceInterface: Integer;
 begin
@@ -104,14 +104,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N68816 := True;
+    jfirst_N69478 := True;
     while True do
     begin
-      if (not jfirst_N68816) then
+      if (not jfirst_N69478) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N68816 := False;
+      jfirst_N69478 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -123,7 +123,7 @@ begin
       end;
       if (l_serviceReference <> 0) then
       begin
-        l_osgiServiceInterface := jm_getService_1__hO(l_bundleContext, l_serviceReference);
+        l_osgiServiceInterface := jm_getService_1__hO__xServiceReference(l_bundleContext, l_serviceReference);
         if (jexc <> 0) then
         begin
           Break;
@@ -136,7 +136,7 @@ begin
             Break;
           end;
         end;
-        jm_add_1__hO(l_vector, l_osgiServiceInterface);
+        jm_add_1__hO__xOSGIServiceInterface(l_vector, l_osgiServiceInterface);
         if (jexc <> 0) then
         begin
           Break;

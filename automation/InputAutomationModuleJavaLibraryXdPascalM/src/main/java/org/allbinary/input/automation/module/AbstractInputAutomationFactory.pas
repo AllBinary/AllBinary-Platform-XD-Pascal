@@ -74,13 +74,13 @@ begin
   AbstractInputAutomationFactory__initFields(this);
   AbstractInputAutomationFactory__uset_name(this, l_name);
   AbstractInputAutomationFactory__uset_jPanel(this, l_jPanel);
-  l_url := jm_getResource_1__hS(jr_classNameOf(this), jr_str(jls_c2e442cfcf67e7fc));
+  l_url := jm_getResource_1__hS(Object__m_getClass_0(this), jr_str(jls_c2e442cfcf67e7fc));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  AbstractInputAutomationFactory__uset_helpSet(this, jm_getHelpSet_1__hO(JavaHelpUtil__s_getInstance_0(), l_url));
+  AbstractInputAutomationFactory__uset_helpSet(this, jm_getHelpSet_1__hO__xURL(JavaHelpUtil__s_getInstance_0(), l_url));
   if (jexc <> 0) then
   begin
     Result := 0;

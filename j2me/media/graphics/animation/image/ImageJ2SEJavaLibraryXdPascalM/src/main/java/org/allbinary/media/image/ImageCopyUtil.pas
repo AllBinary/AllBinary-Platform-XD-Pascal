@@ -92,16 +92,16 @@ begin
   end;
   Result := this;
 end;
-function ImageCopyUtil__m_createImageForRotation_1__pO(this: Integer; p_originalImage: Integer): Integer;
+function ImageCopyUtil__m_createImageForRotation_1__pO__xImage(this: Integer; p_originalImage: Integer): Integer;
 var
   l_originalImage: Integer;
 begin
   Result := 0;
   l_originalImage := p_originalImage;
-  Result := jm_createImage_1__hO(this, l_originalImage);
+  Result := jm_createImage_1__hO__xImage(this, l_originalImage);
   Exit;
 end;
-function ImageCopyUtil__m_createImage_1__pO(this: Integer; p_originalImage: Integer): Integer;
+function ImageCopyUtil__m_createImage_1__pO__xImage(this: Integer; p_originalImage: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -116,7 +116,7 @@ begin
   end;
   if (jm_isMutable_0(l_image) <> 0) then
   begin
-    jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this));
+    jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -136,7 +136,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageCopyUtil__m_createImageScale_3__pODZ(this: Integer; p_originalImage: Integer; p_canvasScale: Integer; p_resize: Integer): Integer;
+function ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this: Integer; p_originalImage: Integer; p_canvasScale: Integer; p_resize: Integer): Integer;
 var
   l_originalImage: Integer;
   l_canvasScale: Integer;
@@ -174,13 +174,13 @@ begin
       l_newHeight := l_newWidth;
     end;
   end;
-  l_originalBufferedImage := jm_getBufferedImage_1__hO(ImageCopyUtil__uget_imageUtil(this), l_originalImage);
+  l_originalBufferedImage := jm_getBufferedImage_1__hO__xImage(ImageCopyUtil__uget_imageUtil(this), l_originalImage);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_bufferedImage := jm_createBufferedImageWithLargerCanvas_3__hOII(ImageCopyUtil__uget_imageUtil(this), l_originalBufferedImage, l_newWidth, l_newHeight);
+  l_bufferedImage := jm_createBufferedImageWithLargerCanvas_3__hOII__xBufferedImage_int_int(ImageCopyUtil__uget_imageUtil(this), l_originalBufferedImage, l_newWidth, l_newHeight);
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -85,7 +85,7 @@ begin
   Result := InventorySearchProductUtil__sget_instance();
   Exit;
 end;
-function InventorySearchProductUtil__m_getProduct_3__pOOS(this: Integer; p_abeClientInformation: Integer; p_searchRequest: Integer; p_product: Integer): Integer;
+function InventorySearchProductUtil__m_getProduct_3__pOOS__xAbeClientInformationInterface_SearchRequest_String(this: Integer; p_abeClientInformation: Integer; p_searchRequest: Integer; p_product: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_searchRequest: Integer;
@@ -95,6 +95,8 @@ var
   l_viewDocumentInterface: Integer;
   l_success: Integer;
   l_outputStr: Integer;
+  jreturn_N76318: Integer;
+  jreturn_N75983: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -115,17 +117,17 @@ begin
     end;
     if (l_itemInterface <> 0) then
     begin
-      l_viewDocumentInterface := TransformStoreDocumentFactory__s_getInstance_1__hO(l_searchRequest);
+      l_viewDocumentInterface := TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_appendChild_1__hU(jm_getBaseNode_0(l_viewDocumentInterface), jm_toXmlNode_1__hU(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), jm_getDoc_0(l_viewDocumentInterface)));
+      jm_appendChild_1__hU__xNode(jm_getBaseNode_0(l_viewDocumentInterface), jm_toXmlNode_1__hU__xDocument(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), jm_getDoc_0(l_viewDocumentInterface)));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      l_success := XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(l_viewDocumentInterface));
+      l_success := XmlDocumentHelper__s_toString_1__hU__xDocument(jm_getDoc_0(l_viewDocumentInterface));
       if (jexc <> 0) then
       begin
         Break;
@@ -135,12 +137,22 @@ begin
       begin
         Break;
       end;
-      Result := l_outputStr;
+      jreturn_N76318 := l_outputStr;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N76318;
       Exit;
     end
     else
     begin
-      Result := InventorySearchProductUtil__uget_ITEM_NOT_FOUND(this);
+      jreturn_N75983 := InventorySearchProductUtil__uget_ITEM_NOT_FOUND(this);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N75983;
       Exit;
     end;
     Break;

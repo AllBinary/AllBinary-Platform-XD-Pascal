@@ -75,6 +75,7 @@ var
   l_transformTemplateInterface: Integer;
   l_componentInterface: Integer;
   l_transformInfoObjectConfigInterface: Integer;
+  jreturn_N73626: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -144,7 +145,7 @@ begin
     end;
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_putF_3__hSOS(OverrideObjectConfigRootContextView__uget_logUtil(this), jr_concat(jr_str(jls_662ef76e7dbac190), XmlDocumentHelper__s_toString_1__hO(l_overrideObjectConfigDocument)), this, jr_str(jls_e7d89f033c027be4));
+      jm_putF_3__hSOS(OverrideObjectConfigRootContextView__uget_logUtil(this), jr_concat(jr_str(jls_662ef76e7dbac190), XmlDocumentHelper__s_toString_1__hO__xDocument(l_overrideObjectConfigDocument)), this, jr_str(jls_e7d89f033c027be4));
       if (jexc <> 0) then
       begin
         Break;
@@ -171,7 +172,7 @@ begin
     begin
       Break;
     end;
-    jm_setObjectConfigInterface_1__hO(jm_getTransformInfoInterface_0(l_componentInterface), l_transformInfoObjectConfigInterface);
+    jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfigInterface(jm_getTransformInfoInterface_0(l_componentInterface), l_transformInfoObjectConfigInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -184,7 +185,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_view_0(l_componentInterface);
+    jreturn_N73626 := jm_view_0(l_componentInterface);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73626;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

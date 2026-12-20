@@ -404,7 +404,7 @@ var
   l_fileOutputStream: Integer;
   l_dataOutputStream: Integer;
   l_e: Integer;
-  jsave_N74402: Integer;
+  jsave_N75544: Integer;
 begin
   Result := 0;
   l_closeable := NullCloseable__sget_NULL_CLOSEABLE();
@@ -485,7 +485,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N74402 := jexc;
+  jsave_N75544 := jexc;
   jexc := 0;
   jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable);
   if (jexc <> 0) then
@@ -495,7 +495,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N74402;
+    jexc := jsave_N75544;
   end;
   if (jexc <> 0) then
   begin

@@ -28,13 +28,13 @@ begin
     Exit;
   end;
   SpecialItemsTag__initFields(this);
-  jm_setTagHelperFactory_1__hO(this, SpecialItemsHelperFactory__new_0());
+  jm_setTagHelperFactory_1__hO__xSpecialItemsHelperFactory(this, SpecialItemsHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setTagRequestHelperFactory_1__hO(this, SpecialItemsRequestHelperFactory__new_0());
+  jm_setTagRequestHelperFactory_1__hO__xSpecialItemsRequestHelperFactory(this, SpecialItemsRequestHelperFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -182,7 +182,7 @@ var
   l_gameConfigurationTextInput: Integer;
   l_textField: Integer;
   l_index: Integer;
-  jfirst_N83255: Boolean;
+  jfirst_N84226: Boolean;
 begin
   Result := 0;
   l_hashtable := GameConfigurationTextInput__s_getHashtable_0();
@@ -206,14 +206,14 @@ begin
   l_gameConfigurationTextInput := 0;
   l_textField := 0;
   l_index := 0;
-  jfirst_N83255 := True;
+  jfirst_N84226 := True;
   while True do
   begin
-    if (not jfirst_N83255) then
+    if (not jfirst_N84226) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83255 := False;
+    jfirst_N84226 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -252,7 +252,7 @@ var
   l_gameConfiguration: Integer;
   l_gauge: Integer;
   l_index: Integer;
-  jfirst_N83893: Boolean;
+  jfirst_N84864: Boolean;
 begin
   Result := 0;
   l_METHOD_NAME := jr_str(jls_edb8be92cd5cbd4c);
@@ -284,14 +284,14 @@ begin
   l_gameConfiguration := 0;
   l_gauge := 0;
   l_index := 0;
-  jfirst_N83893 := True;
+  jfirst_N84864 := True;
   while True do
   begin
-    if (not jfirst_N83893) then
+    if (not jfirst_N84864) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83893 := False;
+    jfirst_N84864 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -384,14 +384,14 @@ var
   l_size: Integer;
   l_item: Integer;
   l_index: Integer;
-  jfirst_N84634: Boolean;
+  jfirst_N85605: Boolean;
   l_hashtable: Integer;
   l_SCALE: Integer;
   l_keyValuePersistance: Integer;
   l_list: Integer;
   l_size2: Integer;
   l_integer: Integer;
-  jfirst_N85411: Boolean;
+  jfirst_N86382: Boolean;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -403,14 +403,14 @@ begin
   end;
   l_item := 0;
   l_index := 0;
-  jfirst_N84634 := True;
+  jfirst_N85605 := True;
   while True do
   begin
-    if (not jfirst_N84634) then
+    if (not jfirst_N85605) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N84634 := False;
+    jfirst_N85605 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -504,14 +504,14 @@ begin
   end;
   l_integer := 0;
   l_index := 0;
-  jfirst_N85411 := True;
+  jfirst_N86382 := True;
   while True do
   begin
-    if (not jfirst_N85411) then
+    if (not jfirst_N86382) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N85411 := False;
+    jfirst_N86382 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;

@@ -67,18 +67,19 @@ begin
   end;
   Result := this;
 end;
-function CustomizersView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function CustomizersView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
   l_unsortedCustomizerViewVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73153: Boolean;
+  jfirst_N76752: Boolean;
   l_viewName: Integer;
   l_objectArray: Integer;
-  jfirst_N73675: Boolean;
+  jfirst_N77274: Boolean;
   l_viewNameNode: Integer;
+  jreturn_N77596: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -101,14 +102,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N73153 := True;
+    jfirst_N76752 := True;
     while True do
     begin
-      if (not jfirst_N73153) then
+      if (not jfirst_N76752) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N73153 := False;
+      jfirst_N76752 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -136,20 +137,20 @@ begin
     begin
       Break;
     end;
-    Arrays__s_sort_2__hAO(l_objectArray, StringComparator__new_0());
+    Arrays__s_sort_2__hAO__xAnyA_StringComparator(l_objectArray, StringComparator__new_0());
     if (jexc <> 0) then
     begin
       Break;
     end;
     l_index := 0;
-    jfirst_N73675 := True;
+    jfirst_N77274 := True;
     while True do
     begin
-      if (not jfirst_N73675) then
+      if (not jfirst_N77274) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N73675 := False;
+      jfirst_N77274 := False;
       if (not (l_index < jr_alen(l_objectArray))) then
       begin
         Break;
@@ -159,12 +160,12 @@ begin
       begin
         Break;
       end;
-      l_viewNameNode := ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, TransformTemplateCustomizerData__sget_NAME(), l_viewName, jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName, jm_getStoreName_0(jm_getWeblisketSession_0(this))));
+      l_viewNameNode := ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, TransformTemplateCustomizerData__sget_NAME(), l_viewName, jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName, jm_getStoreName_0(jm_getWeblisketSession_0(this))));
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jm_appendChild_1__hO(l_node, l_viewNameNode);
+      jm_appendChild_1__hO__xNode(l_node, l_viewNameNode);
       if (jexc <> 0) then
       begin
         Break;
@@ -174,7 +175,12 @@ begin
     begin
       Break;
     end;
-    Result := l_node;
+    jreturn_N77596 := l_node;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77596;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -203,7 +209,7 @@ end;
 function CustomizersView__m_addDomNodeInterfaces_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_addDomNodeInterface_1__hO(this, this);
+  jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -213,6 +219,7 @@ begin
 end;
 function CustomizersView__m_view_0(this: Integer): Integer;
 var
+  jreturn_N77909: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -223,7 +230,12 @@ begin
     begin
       Break;
     end;
-    Result := HttpStoreComponentView__m_view_0(this);
+    jreturn_N77909 := HttpStoreComponentView__m_view_0(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77909;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

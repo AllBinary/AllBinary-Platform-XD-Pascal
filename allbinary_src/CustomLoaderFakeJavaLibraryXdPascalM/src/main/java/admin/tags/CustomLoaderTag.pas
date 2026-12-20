@@ -88,7 +88,7 @@ begin
     begin
       Break;
     end;
-    URLGLOBALS__s_init_1__hO(l_urlGlobals);
+    URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals);
     if (jexc <> 0) then
     begin
       Break;
@@ -118,6 +118,7 @@ begin
 end;
 function CustomLoaderTag__m_doStartTag_0(this: Integer): Integer;
 var
+  jreturn_N69662: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -142,7 +143,12 @@ begin
         end;
       end;
     end;
-    Result := CustomLoaderTag__uget_SKIP_BODY(this);
+    jreturn_N69662 := CustomLoaderTag__uget_SKIP_BODY(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69662;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then

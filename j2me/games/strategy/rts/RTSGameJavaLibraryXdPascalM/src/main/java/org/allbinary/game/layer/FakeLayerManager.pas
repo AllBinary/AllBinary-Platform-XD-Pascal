@@ -67,7 +67,7 @@ begin
   Result := FakeLayerManager__uget_geographicMapInterfaceArray(this);
   Exit;
 end;
-function FakeLayerManager__m_setGeographicMapInterface_1__pA(this: Integer; p_geographicMapInterfaceArray: Integer): Integer;
+function FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA(this: Integer; p_geographicMapInterfaceArray: Integer): Integer;
 var
   l_geographicMapInterfaceArray: Integer;
 begin

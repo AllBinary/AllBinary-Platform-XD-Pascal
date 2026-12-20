@@ -69,7 +69,7 @@ begin
     begin
       Break;
     end;
-    jm_addActionListener_1__hO(l_submitButton, NewWorkAreaJDialog_1__new_1(this));
+    jm_addActionListener_1__hO__xActionListener(l_submitButton, NewWorkAreaJDialog_1__new_1(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -79,22 +79,22 @@ begin
     begin
       Break;
     end;
-    jm_setLayout_1__hO(jm_getContentPane_0(this), GridLayout__new_2(5, 2));
+    jm_setLayout_1__hO__xGridLayout(jm_getContentPane_0(this), GridLayout__new_2(5, 2));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(jls_0260f99ded1a106e)));
+    jm_add_1__hO__xJLabel(jm_getContentPane_0(this), JLabel__new_1(jr_str(jls_0260f99ded1a106e)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(jls_d892b99642680b50)));
+    jm_add_1__hO__xJLabel(jm_getContentPane_0(this), JLabel__new_1(jr_str(jls_d892b99642680b50)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(jls_4e140ba723a03baa)));
+    jm_add_1__hO__xJLabel(jm_getContentPane_0(this), JLabel__new_1(jr_str(jls_4e140ba723a03baa)));
     if (jexc <> 0) then
     begin
       Break;
@@ -104,7 +104,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(jls_3093698e6f5fccab)));
+    jm_add_1__hO__xJLabel(jm_getContentPane_0(this), JLabel__new_1(jr_str(jls_3093698e6f5fccab)));
     if (jexc <> 0) then
     begin
       Break;
@@ -114,7 +114,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(jls_014dca60ad6813bb)));
+    jm_add_1__hO__xJLabel(jm_getContentPane_0(this), JLabel__new_1(jr_str(jls_014dca60ad6813bb)));
     if (jexc <> 0) then
     begin
       Break;
@@ -124,7 +124,7 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO(jm_getContentPane_0(this), l_submitButton);
+    jm_add_1__hO__xJButton(jm_getContentPane_0(this), l_submitButton);
     if (jexc <> 0) then
     begin
       Break;
@@ -208,12 +208,12 @@ begin
     begin
       Break;
     end;
-    jm_setLayout_1__hO(l_workAreaJPanel, GridLayout__new_2(1, 1));
+    jm_setLayout_1__hO__xGridLayout(l_workAreaJPanel, GridLayout__new_2(1, 1));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_add_1__hO(NewWorkAreaJDialog__uget_parent(this), l_workAreaJPanel);
+    jm_add_1__hO__xWorkAreaJPanelInterface(NewWorkAreaJDialog__uget_parent(this), l_workAreaJPanel);
     if (jexc <> 0) then
     begin
       Break;
@@ -246,7 +246,7 @@ end;
 function NewWorkAreaJDialog__m_initComponents_0(this: Integer): Integer;
 begin
   Result := 0;
-  NewWorkAreaJDialog__u_addWindowListener_1__hO(this, NewWorkAreaJDialog_2__new_1(this));
+  NewWorkAreaJDialog__u_addWindowListener_1__hO__xWindowAdapter(this, NewWorkAreaJDialog_2__new_1(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -260,7 +260,7 @@ begin
   end;
   Result := 0;
 end;
-function NewWorkAreaJDialog__m_closeDialog_1__pO(this: Integer; p_evt: Integer): Integer;
+function NewWorkAreaJDialog__m_closeDialog_1__pO__xAwtWindowEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
@@ -343,7 +343,7 @@ begin
   end;
   Result := this;
 end;
-function NewWorkAreaJDialog_1__m_actionPerformed_1__pO(this: Integer; p_evt: Integer): Integer;
+function NewWorkAreaJDialog_1__m_actionPerformed_1__pO__xActionEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
   l_e: Integer;
@@ -405,13 +405,13 @@ begin
   end;
   Result := this;
 end;
-function NewWorkAreaJDialog_2__m_windowClosing_1__pO(this: Integer; p_evt: Integer): Integer;
+function NewWorkAreaJDialog_2__m_windowClosing_1__pO__xAwtWindowEvent(this: Integer; p_evt: Integer): Integer;
 var
   l_evt: Integer;
 begin
   Result := 0;
   l_evt := p_evt;
-  NewWorkAreaJDialog_2__u_closeDialog_1__hU(this, l_evt);
+  NewWorkAreaJDialog_2__u_closeDialog_1__hU__xActionEvent(this, l_evt);
   if (jexc <> 0) then
   begin
     Result := 0;

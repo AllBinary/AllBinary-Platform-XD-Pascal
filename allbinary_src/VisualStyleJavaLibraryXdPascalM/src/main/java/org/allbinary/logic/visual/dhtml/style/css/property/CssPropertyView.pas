@@ -74,7 +74,7 @@ begin
     Exit;
   end;
   CssPropertyView__initFields(this);
-  CssPropertyView__uset_cssProperty(this, CssProperty__new_1(l_node));
+  CssPropertyView__uset_cssProperty(this, CssProperty__new_b_1(l_node));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -134,13 +134,13 @@ begin
   Result := CssPropertyView__uget_cssProperty(this);
   Exit;
 end;
-function CssPropertyView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function CssPropertyView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
   Result := 0;
   l_document := p_document;
-  Result := jm_toXmlNode_1__hO(CssPropertyView__uget_cssProperty(this), l_document);
+  Result := jm_toXmlNode_1__hO__xDocument(CssPropertyView__uget_cssProperty(this), l_document);
   Exit;
 end;
 

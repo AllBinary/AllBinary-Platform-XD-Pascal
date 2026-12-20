@@ -197,7 +197,7 @@ begin
   end;
   Result := this;
 end;
-function HtmlTable__m_addRow_1__pO(this: Integer; p_htmlRow: Integer): Integer;
+function HtmlTable__m_addRow_1__pO__xHtmlRow(this: Integer; p_htmlRow: Integer): Integer;
 var
   l_htmlRow: Integer;
 begin
@@ -212,7 +212,7 @@ begin
       Exit;
     end;
   end;
-  jm_add_1__hO(HtmlTable__uget_htmlRowsVector(this), l_htmlRow);
+  jm_add_1__hO__xHtmlRow(HtmlTable__uget_htmlRowsVector(this), l_htmlRow);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -226,11 +226,11 @@ var
   l_result: Integer;
   l_attributeKeys: Integer;
   l_i: Integer;
-  jfirst_N69551: Boolean;
+  jfirst_N70198: Boolean;
   l_key: Integer;
   l_value: Integer;
   l_size: Integer;
-  jfirst_N70003: Boolean;
+  jfirst_N70650: Boolean;
 begin
   Result := 0;
   l_stringUtil := StringUtil__s_getInstance_0();
@@ -250,14 +250,14 @@ begin
   l_result := jr_concat(l_result, HtmlTable__uget_START(this));
   l_result := jr_concat(l_result, jr_str(jls_7215ee9c7d9dc229));
   l_i := 0;
-  jfirst_N69551 := True;
+  jfirst_N70198 := True;
   while True do
   begin
-    if (not jfirst_N69551) then
+    if (not jfirst_N70198) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N69551 := False;
+    jfirst_N70198 := False;
     if (not (l_i < jr_alen(l_attributeKeys))) then
     begin
       Break;
@@ -293,14 +293,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N70003 := True;
+  jfirst_N70650 := True;
   while True do
   begin
-    if (not jfirst_N70003) then
+    if (not jfirst_N70650) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N70003 := False;
+    jfirst_N70650 := False;
     if (not (l_i < l_size)) then
     begin
       Break;

@@ -1621,7 +1621,7 @@ begin
       begin
         Break;
       end;
-      jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO__xAny(l_currentHashtable, l_key));
+      jm_put_2__hOU__xAny_V(l_hashtable, l_key, jm_get_1__hO__xAny(l_currentHashtable, l_key));
       if (jexc <> 0) then
       begin
         Break;

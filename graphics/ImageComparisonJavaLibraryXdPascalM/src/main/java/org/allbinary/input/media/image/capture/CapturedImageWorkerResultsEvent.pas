@@ -37,7 +37,7 @@ begin
   end;
   CapturedImageWorkerResultsEvent__initFields(this);
   CapturedImageWorkerResultsEvent__uset_frame(this, l_frame);
-  jm_setBufferedImage_1__hO(this, l_bufferedImage);
+  jm_setBufferedImage_1__hO__xBufferedImage(this, l_bufferedImage);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -66,7 +66,7 @@ begin
   Result := CapturedImageWorkerResultsEvent__uget_bufferedImage(this);
   Exit;
 end;
-function CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO(this: Integer; p_bufferedImage: Integer): Integer;
+function CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO__xBufferedImage(this: Integer; p_bufferedImage: Integer): Integer;
 var
   l_bufferedImage: Integer;
 begin

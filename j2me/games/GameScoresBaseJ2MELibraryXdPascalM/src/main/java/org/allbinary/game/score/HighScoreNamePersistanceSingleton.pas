@@ -126,7 +126,7 @@ var
   l_gameInfo: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71998: Boolean;
+  jfirst_N73311: Boolean;
   l_integer: Integer;
 begin
   Result := 0;
@@ -139,14 +139,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71998 := True;
+  jfirst_N73311 := True;
   while True do
   begin
-    if (not jfirst_N71998) then
+    if (not jfirst_N73311) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71998 := False;
+    jfirst_N73311 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -191,7 +191,7 @@ var
   l_deleteId: Integer;
   l_recordStore: Integer;
   l_e: Integer;
-  jsave_N72446: Integer;
+  jsave_N73759: Integer;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -228,7 +228,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N72446 := jexc;
+  jsave_N73759 := jexc;
   jexc := 0;
   if (l_recordStore <> 0) then
   begin
@@ -247,7 +247,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N72446;
+    jexc := jsave_N73759;
   end;
   if (jexc <> 0) then
   begin
@@ -275,7 +275,7 @@ var
   l_inputStream: Integer;
   l_id: Integer;
   l_e: Integer;
-  jsave_N72993: Integer;
+  jsave_N74306: Integer;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -373,7 +373,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N72993 := jexc;
+  jsave_N74306 := jexc;
   jexc := 0;
   while True do
   begin
@@ -410,7 +410,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N72993;
+    jexc := jsave_N74306;
   end;
   if (jexc <> 0) then
   begin
@@ -430,7 +430,7 @@ var
   l_outputStream: Integer;
   l_savedGameBytes: Integer;
   l_e: Integer;
-  jsave_N74402: Integer;
+  jsave_N75715: Integer;
 begin
   Result := 0;
   l_abeClientInformation := p_abeClientInformation;
@@ -488,7 +488,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N74402 := jexc;
+  jsave_N75715 := jexc;
   jexc := 0;
   while True do
   begin
@@ -525,7 +525,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N74402;
+    jexc := jsave_N75715;
   end;
   if (jexc <> 0) then
   begin

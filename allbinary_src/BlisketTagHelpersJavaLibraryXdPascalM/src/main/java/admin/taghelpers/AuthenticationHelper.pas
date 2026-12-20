@@ -66,7 +66,7 @@ begin
     Exit;
   end;
   AuthenticationHelper__initFields(this);
-  AuthenticationHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_httpServletRequest));
+  AuthenticationHelper__uset_weblisketSession(this, WeblisketSession__new_b_2(l_hashMap, l_httpServletRequest));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -141,6 +141,7 @@ begin
 end;
 function AuthenticationHelper__m_invalidateSession_0(this: Integer): Integer;
 var
+  jreturn_N74398: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -151,7 +152,12 @@ begin
     begin
       Break;
     end;
-    Result := Integer__new_1(TagSupport__sget_EVAL_BODY_INCLUDE());
+    jreturn_N74398 := Integer__new_1(TagSupport__sget_EVAL_BODY_INCLUDE());
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74398;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -396,6 +402,7 @@ end;
 function AuthenticationHelper__m_validRole_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N76190: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -412,7 +419,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N76190 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76190;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -442,6 +454,7 @@ end;
 function AuthenticationHelper__m_invalidRole_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N76570: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -468,7 +481,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N76570 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76570;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -510,17 +528,21 @@ begin
   end;
   Result := 0;
 end;
-function AuthenticationHelper__m_isAuthenticationSessionValid_1__pO(this: Integer; p_roles: Integer): Integer;
+function AuthenticationHelper__m_isAuthenticationSessionValid_1__pO__xBasicArrayList(this: Integer; p_roles: Integer): Integer;
 var
   l_roles: Integer;
   l_basicUserRole: Integer;
   l_basicUserRoleArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N76171: Boolean;
+  jfirst_N77262: Boolean;
   l_mustBeOfRole: Integer;
   l_userEntityInterface: Integer;
   l_userInterface: Integer;
+  jreturn_N77552: Integer;
+  jreturn_N77578: Integer;
+  jreturn_N77674: Integer;
+  jreturn_N77700: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -545,14 +567,14 @@ begin
           end;
           l_size := jr_alen(l_basicUserRoleArray);
           l_index := 0;
-          jfirst_N76171 := True;
+          jfirst_N77262 := True;
           while True do
           begin
-            if (not jfirst_N76171) then
+            if (not jfirst_N77262) then
             begin
               l_index := (l_index + 1);
             end;
-            jfirst_N76171 := False;
+            jfirst_N77262 := False;
             if (not (l_index < l_size)) then
             begin
               Break;
@@ -562,7 +584,7 @@ begin
             begin
               Break;
             end;
-            if (jm_equals_1__hO(l_basicUserRole, l_mustBeOfRole) <> 0) then
+            if (jm_equals_1__hO__xBasicUserRole(l_basicUserRole, l_mustBeOfRole) <> 0) then
             begin
               if (jm_equals_1__hU(l_basicUserRole, jgetf_CUSTOMER(UserRoleFactory__s_getInstance_0())) <> 0) then
               begin
@@ -578,11 +600,21 @@ begin
                 end;
                 if (jm_booleanValue_0(jm_isSessionValid_0(l_userInterface)) = 0) then
                 begin
-                  Result := 0;
+                  jreturn_N77552 := 0;
+                  if (jexc <> 0) then
+                  begin
+                    Break;
+                  end;
+                  Result := jreturn_N77552;
                   Exit;
                 end;
               end;
-              Result := 1;
+              jreturn_N77578 := 1;
+              if (jexc <> 0) then
+              begin
+                Break;
+              end;
+              Result := jreturn_N77578;
               Exit;
             end;
           end;
@@ -591,7 +623,12 @@ begin
             Break;
           end;
         end;
-        Result := 0;
+        jreturn_N77674 := 0;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N77674;
         Exit;
       end;
     end
@@ -606,7 +643,12 @@ begin
         end;
       end;
     end;
-    Result := 0;
+    jreturn_N77700 := 0;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N77700;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -637,7 +679,7 @@ begin
   Result := 0;
   if ((AuthenticationHelper__uget_attemptsInteger(this) <> 0) and (jm_intValue_0(AuthenticationHelper__uget_attemptsInteger(this)) > 0)) then
   begin
-    jm_setAttempts_1__hO(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1((jm_intValue_0(AuthenticationHelper__uget_attemptsInteger(this)) + 1)));
+    jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1((jm_intValue_0(AuthenticationHelper__uget_attemptsInteger(this)) + 1)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -646,7 +688,7 @@ begin
   end
   else
   begin
-    jm_setAttempts_1__hO(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(1));
+    jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(1));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -662,6 +704,9 @@ var
   l_login: Integer;
   l_userEntityInterface: Integer;
   l_userInterface: Integer;
+  jreturn_N78743: Integer;
+  jreturn_N78788: Integer;
+  jreturn_N78826: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -699,12 +744,17 @@ begin
         end;
         if (jm_booleanValue_0(jm_isSessionValid_0(l_userInterface)) <> 0) then
         begin
-          jm_setAttempts_1__hO(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(0));
+          jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(0));
           if (jexc <> 0) then
           begin
             Break;
           end;
-          Result := 1;
+          jreturn_N78743 := 1;
+          if (jexc <> 0) then
+          begin
+            Break;
+          end;
+          Result := jreturn_N78743;
           Exit;
         end;
       end;
@@ -713,7 +763,12 @@ begin
       begin
         Break;
       end;
-      Result := 0;
+      jreturn_N78788 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N78788;
       Exit;
     end;
     jm_nextAttempt_0(this);
@@ -721,7 +776,12 @@ begin
     begin
       Break;
     end;
-    Result := 0;
+    jreturn_N78826 := 0;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N78826;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -749,6 +809,8 @@ begin
 end;
 function AuthenticationHelper__m_processInvalidation_0(this: Integer): Integer;
 var
+  jreturn_N79158: Integer;
+  jreturn_N79236: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -761,7 +823,12 @@ begin
       begin
         Break;
       end;
-      Result := 1;
+      jreturn_N79158 := 1;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N79158;
       Exit;
     end;
     jm_setTimeout_1__hS(AuthenticationHelper__uget_weblisketSession(this), jgetf_TRUE_STRING(BooleanFactory__s_getInstance_0()));
@@ -769,7 +836,12 @@ begin
     begin
       Break;
     end;
-    Result := 0;
+    jreturn_N79236 := 0;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N79236;
     Exit;
     Break;
   end;
@@ -802,6 +874,7 @@ var
   l_timeCreated: Integer;
   l_stringBuffer: Integer;
   l_lastAccess: Integer;
+  jreturn_N80328: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -923,7 +996,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N80328 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N80328;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

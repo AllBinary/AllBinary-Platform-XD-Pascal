@@ -74,17 +74,17 @@ begin
   end;
   Result := this;
 end;
-function StylesValidationFactory__m_getInstance_1__pO(this: Integer; p_document: Integer): Integer;
+function StylesValidationFactory__m_getInstance_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_commonStrings: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N70095: Boolean;
+  jfirst_N71892: Boolean;
   l_stylesNode: Integer;
   l_styleNodeList: Integer;
   l_styleNodesIndex: Integer;
-  jfirst_N70379: Boolean;
+  jfirst_N72176: Boolean;
   l_styleNode: Integer;
   l_cssElementStyleNodeList: Integer;
 begin
@@ -104,7 +104,7 @@ begin
   end;
   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
   begin
-    jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_str(jls_3253fa90c85c5453), XmlDocumentHelper__s_toString_1__hO(l_document)), this, jgetf_GET_INSTANCE(l_commonStrings));
+    jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_str(jls_3253fa90c85c5453), XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)), this, jgetf_GET_INSTANCE(l_commonStrings));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -113,7 +113,7 @@ begin
   end;
   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
   begin
-    jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_str(jls_ebd1b3f09968df45), jr_strOf(jm_getLength_0(l_nodeList))), this, jgetf_GET_INSTANCE(l_commonStrings));
+    jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_str(jls_ebd1b3f09968df45), jr_strOfLong(jm_getLength_0(l_nodeList))), this, jgetf_GET_INSTANCE(l_commonStrings));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -121,14 +121,14 @@ begin
     end;
   end;
   l_index := 0;
-  jfirst_N70095 := True;
+  jfirst_N71892 := True;
   while True do
   begin
-    if (not jfirst_N70095) then
+    if (not jfirst_N71892) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70095 := False;
+    jfirst_N71892 := False;
     if (not (l_index < jm_getLength_0(l_nodeList))) then
     begin
       Break;
@@ -152,14 +152,14 @@ begin
       end;
     end;
     l_styleNodesIndex := 0;
-    jfirst_N70379 := True;
+    jfirst_N72176 := True;
     while True do
     begin
-      if (not jfirst_N70379) then
+      if (not jfirst_N72176) then
       begin
         l_styleNodesIndex := (l_styleNodesIndex + 1);
       end;
-      jfirst_N70379 := False;
+      jfirst_N72176 := False;
       if (not (l_styleNodesIndex < jm_size_0(l_styleNodeList))) then
       begin
         Break;
@@ -182,7 +182,7 @@ begin
           Break;
         end;
       end;
-      Result := CssElementsValidationFactory__s_getInstance_1__hO(l_cssElementStyleNodeList);
+      Result := CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList(l_cssElementStyleNodeList);
       Exit;
     end;
     if (jexc <> 0) then
@@ -207,7 +207,7 @@ begin
   Result := BasicArrayListD__new_0();
   Exit;
 end;
-function StylesValidationFactory__s_getInstance_1__pO(p_hashMap: Integer): Integer;
+function StylesValidationFactory__s_getInstance_1__pO__xHashMap(p_hashMap: Integer): Integer;
 var
   l_hashMap: Integer;
   l_stylesDocument: Integer;
@@ -221,7 +221,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Result := jm_getInstance_1__hO(StylesValidationFactory__s_getInstance_0(), l_stylesDocument);
+  Result := jm_getInstance_1__hO__xDocument(StylesValidationFactory__s_getInstance_0(), l_stylesDocument);
   Exit;
 end;
 // jstr jls_1a495aca937253eb "No Style Present"

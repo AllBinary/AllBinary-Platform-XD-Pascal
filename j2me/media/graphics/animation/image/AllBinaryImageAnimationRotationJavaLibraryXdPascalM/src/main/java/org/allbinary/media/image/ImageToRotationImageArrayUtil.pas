@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function ImageToRotationImageArrayUtil__m_generate_3__pOII(this: Integer; p_image: Integer; p_angleIncrement: Integer; p_totalAngle: Integer): Integer;
+function ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int(this: Integer; p_image: Integer; p_angleIncrement: Integer; p_totalAngle: Integer): Integer;
 var
   l_image: Integer;
   l_angleIncrement: Integer;
@@ -76,7 +76,7 @@ var
   l_totalFrames: Integer;
   l_imageArray: Integer;
   l_index: Integer;
-  jfirst_N70815: Boolean;
+  jfirst_N70850: Boolean;
 begin
   Result := 0;
   l_image := p_image;
@@ -102,14 +102,14 @@ begin
     Exit;
   end;
   l_index := 1;
-  jfirst_N70815 := True;
+  jfirst_N70850 := True;
   while True do
   begin
-    if (not jfirst_N70815) then
+    if (not jfirst_N70850) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70815 := False;
+    jfirst_N70850 := False;
     if (not (l_index < l_totalFrames)) then
     begin
       Break;

@@ -213,7 +213,7 @@ var
   l_choiceGroup: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N83948: Boolean;
+  jfirst_N81257: Boolean;
   l_anyType: Integer;
 begin
   Result := 0;
@@ -235,14 +235,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N83948 := True;
+  jfirst_N81257 := True;
   while True do
   begin
-    if (not jfirst_N83948) then
+    if (not jfirst_N81257) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83948 := False;
+    jfirst_N81257 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

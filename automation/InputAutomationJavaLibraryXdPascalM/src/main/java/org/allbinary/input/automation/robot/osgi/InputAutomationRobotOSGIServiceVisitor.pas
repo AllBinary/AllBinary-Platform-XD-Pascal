@@ -58,22 +58,23 @@ begin
   end;
   Result := this;
 end;
-function InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO(this: Integer; p_anyType: Integer): Integer;
+function InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
   l_anyType: Integer;
 begin
   Result := 0;
   l_anyType := p_anyType;
-  Result := jm_visit_1__hO(this, l_anyType);
+  Result := jm_visit_1__hO__xOSGIServiceInterface(this, l_anyType);
   Exit;
 end;
-function InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO(this: Integer; p_osgiServiceInterface: Integer): Integer;
+function InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface(this: Integer; p_osgiServiceInterface: Integer): Integer;
 var
   l_osgiServiceInterface: Integer;
   l_inputAutomationRobotServiceInterface: Integer;
   l_inputRobotInterfaceArray: Integer;
   l_index: Integer;
-  jfirst_N68955: Boolean;
+  jfirst_N68963: Boolean;
+  jreturn_N69166: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -92,14 +93,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N68955 := True;
+    jfirst_N68963 := True;
     while True do
     begin
-      if (not jfirst_N68955) then
+      if (not jfirst_N68963) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N68955 := False;
+      jfirst_N68963 := False;
       if (not (l_index < jr_alen(l_inputRobotInterfaceArray))) then
       begin
         Break;
@@ -119,7 +120,12 @@ begin
     begin
       Break;
     end;
-    Result := 1;
+    jreturn_N69166 := 1;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N69166;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

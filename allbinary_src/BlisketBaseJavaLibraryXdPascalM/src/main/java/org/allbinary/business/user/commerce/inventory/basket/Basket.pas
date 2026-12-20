@@ -160,7 +160,7 @@ var
   l_itemArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73207: Boolean;
+  jfirst_N74234: Boolean;
 begin
   Result := 0;
   l_itemsAndNumberInBasket := jm_getItems_0(this);
@@ -193,14 +193,14 @@ begin
     end;
     l_size := jr_alen(l_itemArray);
     l_index := 0;
-    jfirst_N73207 := True;
+    jfirst_N74234 := True;
     while True do
     begin
-      if (not jfirst_N73207) then
+      if (not jfirst_N74234) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N73207 := False;
+      jfirst_N74234 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -287,7 +287,7 @@ var
   l_itemArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N74283: Boolean;
+  jfirst_N75310: Boolean;
   l_product: Integer;
   l_itemInterface: Integer;
   l_productTotal: Integer;
@@ -333,14 +333,14 @@ begin
     end;
     l_size := jr_alen(l_itemArray);
     l_index := 0;
-    jfirst_N74283 := True;
+    jfirst_N75310 := True;
     while True do
     begin
-      if (not jfirst_N74283) then
+      if (not jfirst_N75310) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N74283 := False;
+      jfirst_N75310 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

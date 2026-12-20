@@ -70,7 +70,7 @@ begin
   end;
   Result := 0;
 end;
-function NullRTSLayer__m_processInput_1__pO(this: Integer; p_layerManager: Integer): Integer;
+function NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager(this: Integer; p_layerManager: Integer): Integer;
 var
   l_layerManager: Integer;
 begin
@@ -117,7 +117,7 @@ begin
   end;
   Result := 0;
 end;
-function NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO(this: Integer; p_currentScrollSelectionForm: Integer): Integer;
+function NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm(this: Integer; p_currentScrollSelectionForm: Integer): Integer;
 var
   l_currentScrollSelectionForm: Integer;
 begin
@@ -153,7 +153,7 @@ begin
   end;
   Result := 0;
 end;
-function NullRTSLayer__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -167,7 +167,7 @@ begin
   end;
   Result := 0;
 end;
-function NullRTSLayer__m_onDestroyed_1__pO(this: Integer; p_destroyedEvent: Integer): Integer;
+function NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent(this: Integer; p_destroyedEvent: Integer): Integer;
 var
   l_destroyedEvent: Integer;
 begin
@@ -181,7 +181,7 @@ begin
   end;
   Result := 0;
 end;
-function NullRTSLayer__m_processTick_1__pO(this: Integer; p_allBinaryLayerManager: Integer): Integer;
+function NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager(this: Integer; p_allBinaryLayerManager: Integer): Integer;
 var
   l_allBinaryLayerManager: Integer;
 begin
@@ -212,7 +212,7 @@ begin
   Result := NullRTSFormInputFactory__s_getInstance_0();
   Exit;
 end;
-function NullRTSLayer__m_add_1__pO(this: Integer; p_sound: Integer): Integer;
+function NullRTSLayer__m_add_1__pO__xSound(this: Integer; p_sound: Integer): Integer;
 var
   l_sound: Integer;
 begin

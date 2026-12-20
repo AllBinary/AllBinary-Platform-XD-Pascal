@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function OpenGLImageUtilBase__m_paint_3__pOOI(this: Integer; p_alphaBitmap: Integer; p_originalBitmap: Integer; p_index: Integer): Integer;
+function OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int(this: Integer; p_alphaBitmap: Integer; p_originalBitmap: Integer; p_index: Integer): Integer;
 var
   l_alphaBitmap: Integer;
   l_originalBitmap: Integer;
@@ -62,7 +62,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLImageUtilBase__m_paint_4__pOOIO(this: Integer; p_colorBitmap: Integer; p_originalBitmap: Integer; p_alpha: Integer; p_basicColor: Integer): Integer;
+function OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor(this: Integer; p_colorBitmap: Integer; p_originalBitmap: Integer; p_alpha: Integer; p_basicColor: Integer): Integer;
 var
   l_colorBitmap: Integer;
   l_originalBitmap: Integer;
@@ -96,7 +96,7 @@ begin
   end;
   Result := 0;
 end;
-function OpenGLImageUtilBase__m_createImageFromInputStream_1__pO(this: Integer; p_inputStream: Integer): Integer;
+function OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream(this: Integer; p_inputStream: Integer): Integer;
 var
   l_inputStream: Integer;
 begin

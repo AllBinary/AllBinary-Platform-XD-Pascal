@@ -74,13 +74,13 @@ begin
   end;
   Result := this;
 end;
-function ProfilingRefreshHelper__m_initView_1__pO(this: Integer; p_view: Integer): Integer;
+function ProfilingRefreshHelper__m_initView_1__pO__xView(this: Integer; p_view: Integer): Integer;
 var
   l_view: Integer;
 begin
   Result := 0;
   l_view := p_view;
-  AndroidGameStatistics__m_initView_1__hO(this, l_view);
+  AndroidGameStatistics__m_initView_1__hO__xView(this, l_view);
   if (jexc <> 0) then
   begin
     Result := 0;

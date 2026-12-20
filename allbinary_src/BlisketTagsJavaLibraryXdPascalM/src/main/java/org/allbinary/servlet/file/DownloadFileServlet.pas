@@ -69,7 +69,7 @@ begin
   end;
   Result := this;
 end;
-function DownloadFileServlet__m_processRequest_2__pOO(this: Integer; p_request: Integer; p_response: Integer): Integer;
+function DownloadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse(this: Integer; p_request: Integer; p_response: Integer): Integer;
 var
   l_request: Integer;
   l_response: Integer;
@@ -83,7 +83,7 @@ var
   l_contentType: Integer;
   l_stringBuffer: Integer;
   l_e: Integer;
-  jsave_N72801: Integer;
+  jsave_N73705: Integer;
 begin
   Result := 0;
   l_request := p_request;
@@ -91,7 +91,7 @@ begin
   l_inputStream := 0;
   while True do
   begin
-    jm_init_1__hO(BlisketServletUtil__s_getInstance_0(), l_request);
+    jm_init_1__hO__xHttpServletRequest(BlisketServletUtil__s_getInstance_0(), l_request);
     if (jexc <> 0) then
     begin
       Break;
@@ -157,16 +157,16 @@ begin
     begin
       Break;
     end;
-    l_authenticationHelper := jm_getInstance_2__hOO(AuthenticationHelperFactory__new_0(), l_hashMap, l_request);
+    l_authenticationHelper := jm_getInstance_2__hOO__xHashMap_HttpServletRequest(AuthenticationHelperFactory__new_0(), l_hashMap, l_request);
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (jm_isAuthenticated_0(l_authenticationHelper) <> 0) then
     begin
-      if (jm_isAuthorized_2__hOS(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath) <> 0) then
+      if (jm_isAuthorized_2__hOS__xAuthenticationHelper_String(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath) <> 0) then
       begin
-        l_inputStream := jm_getFile_1__hO(CloudStreamUtil__s_getInstance_0(), l_file);
+        l_inputStream := jm_getFile_1__hO__xAbFile(CloudStreamUtil__s_getInstance_0(), l_file);
         if (jexc <> 0) then
         begin
           Break;
@@ -270,7 +270,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N72801 := jexc;
+  jsave_N73705 := jexc;
   jexc := 0;
   jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response));
   if (jexc <> 0) then
@@ -278,12 +278,12 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream) = 0) then
+  if (jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream) = 0) then
   begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N72801;
+    jexc := jsave_N73705;
   end;
   if (jexc <> 0) then
   begin
@@ -292,7 +292,7 @@ begin
   end;
   Result := 0;
 end;
-function DownloadFileServlet__m_doGet_2__pOO(this: Integer; p_request: Integer; p_response: Integer): Integer;
+function DownloadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse(this: Integer; p_request: Integer; p_response: Integer): Integer;
 var
   l_request: Integer;
   l_response: Integer;
@@ -300,7 +300,7 @@ begin
   Result := 0;
   l_request := p_request;
   l_response := p_response;
-  jm_processRequest_2__hOO(this, l_request, l_response);
+  jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -308,7 +308,7 @@ begin
   end;
   Result := 0;
 end;
-function DownloadFileServlet__m_doPost_2__pOO(this: Integer; p_request: Integer; p_response: Integer): Integer;
+function DownloadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse(this: Integer; p_request: Integer; p_response: Integer): Integer;
 var
   l_request: Integer;
   l_response: Integer;
@@ -316,7 +316,7 @@ begin
   Result := 0;
   l_request := p_request;
   l_response := p_response;
-  jm_processRequest_2__hOO(this, l_request, l_response);
+  jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response);
   if (jexc <> 0) then
   begin
     Result := 0;

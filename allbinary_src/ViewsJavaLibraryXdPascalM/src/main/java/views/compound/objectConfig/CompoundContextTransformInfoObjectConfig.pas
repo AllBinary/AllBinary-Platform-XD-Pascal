@@ -152,7 +152,7 @@ var
   l_endXMLHeader: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73973: Boolean;
+  jfirst_N75186: Boolean;
   l_objectConfigTransformInfoDomNode: Integer;
   l_templateKey: Integer;
   l_componentInterface: Integer;
@@ -173,7 +173,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_templateNameOverride := jm_getNonNull_1__hO(StringUtil__s_getInstance_0(), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0())));
+  l_templateNameOverride := jm_getNonNull_1__hO__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -245,14 +245,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N73973 := True;
+  jfirst_N75186 := True;
   while True do
   begin
-    if (not jfirst_N73973) then
+    if (not jfirst_N75186) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73973 := False;
+    jfirst_N75186 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

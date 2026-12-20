@@ -52,15 +52,15 @@ var
   l_mediaDataNameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70017: Boolean;
+  jfirst_N71052: Boolean;
   l_mediaDataName: Integer;
   l_mediaData: Integer;
   l_mediaIOUtil: Integer;
   l_RESIZABLE_MEDIA: Integer;
   l_readerFileTypes: Integer;
-  jfirst_N70423: Boolean;
+  jfirst_N71458: Boolean;
   l_writerFileTypes: Integer;
-  jfirst_N70611: Boolean;
+  jfirst_N71646: Boolean;
   l_stringBuffer: Integer;
 begin
   Result := 0;
@@ -103,14 +103,14 @@ begin
   end;
   l_size := jr_alen(l_mediaDataNameArray);
   l_index := 0;
-  jfirst_N70017 := True;
+  jfirst_N71052 := True;
   while True do
   begin
-    if (not jfirst_N70017) then
+    if (not jfirst_N71052) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70017 := False;
+    jfirst_N71052 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -155,14 +155,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70423 := True;
+  jfirst_N71458 := True;
   while True do
   begin
-    if (not jfirst_N70423) then
+    if (not jfirst_N71458) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70423 := False;
+    jfirst_N71458 := False;
     if (not (l_index < jr_alen(l_readerFileTypes))) then
     begin
       Break;
@@ -185,14 +185,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70611 := True;
+  jfirst_N71646 := True;
   while True do
   begin
-    if (not jfirst_N70611) then
+    if (not jfirst_N71646) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70611 := False;
+    jfirst_N71646 := False;
     if (not (l_index < jr_alen(l_writerFileTypes))) then
     begin
       Break;
@@ -340,7 +340,7 @@ begin
   Result := jm_isMedia_3__hSSO(this, l_mediaFileType, l_aMediaType, UploadMediaSingleton__uget_writerFileTypesHashMap(this));
   Exit;
 end;
-function UploadMediaSingleton__m_isMedia_3__pSSO(this: Integer; p_mediaFileType: Integer; p_aMediaType: Integer; p_hashMap: Integer): Integer;
+function UploadMediaSingleton__m_isMedia_3__pSSO__xString_String_HashMap(this: Integer; p_mediaFileType: Integer; p_aMediaType: Integer; p_hashMap: Integer): Integer;
 var
   l_mediaFileType: Integer;
   l_aMediaType: Integer;

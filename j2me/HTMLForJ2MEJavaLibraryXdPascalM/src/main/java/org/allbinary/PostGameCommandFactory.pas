@@ -66,13 +66,13 @@ begin
   Result := PostGameCommandFactory__sget_instance();
   Exit;
 end;
-function PostGameCommandFactory__m_addCommands_1__pO(this: Integer; p_canvas: Integer): Integer;
+function PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas(this: Integer; p_canvas: Integer): Integer;
 var
   l_canvas: Integer;
 begin
   Result := 0;
   l_canvas := p_canvas;
-  jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
+  jm_addCommands_1__hO__xMyCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
   if (jexc <> 0) then
   begin
     Result := 0;

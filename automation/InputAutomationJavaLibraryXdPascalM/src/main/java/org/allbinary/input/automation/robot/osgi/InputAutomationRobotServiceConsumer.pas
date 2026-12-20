@@ -24,7 +24,7 @@ var
 begin
   Result := 0;
   l_bundleContext := p_bundleContext;
-  InputAutomationServiceConsumer__init_3(this, jm_getName_0(jr_str(jls_9c820c5dbeeba962)), l_bundleContext, InputAutomationRobotOSGIServiceVisitor__new_0());
+  InputAutomationServiceConsumer__init_3(this, jm_getName_0(jr_classObject(jcid_InputAutomationRobotServiceInterface)), l_bundleContext, InputAutomationRobotOSGIServiceVisitor__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -48,5 +48,4 @@ begin
   end;
   Result := this;
 end;
-// jstr jls_9c820c5dbeeba962 "InputAutomationRobotServiceInterface"
 

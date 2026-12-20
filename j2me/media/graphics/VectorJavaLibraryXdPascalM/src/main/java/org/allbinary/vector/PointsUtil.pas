@@ -74,10 +74,10 @@ var
   l_size: Integer;
   l_newPoints: Integer;
   l_index: Integer;
-  jfirst_N65863: Boolean;
+  jfirst_N66026: Boolean;
   l_size2: Integer;
   l_index2: Integer;
-  jfirst_N65989: Boolean;
+  jfirst_N66152: Boolean;
 begin
   Result := 0;
   l_points := p_points;
@@ -91,14 +91,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N65863 := True;
+  jfirst_N66026 := True;
   while True do
   begin
-    if (not jfirst_N65863) then
+    if (not jfirst_N66026) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N65863 := False;
+    jfirst_N66026 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -114,14 +114,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N65989 := True;
+    jfirst_N66152 := True;
     while True do
     begin
-      if (not jfirst_N65989) then
+      if (not jfirst_N66152) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N65989 := False;
+      jfirst_N66152 := False;
       if (not (l_index2 < l_size2)) then
       begin
         Break;
@@ -184,7 +184,7 @@ var
   l_y: Integer;
   l_newPoints: Integer;
   l_index2: Integer;
-  jfirst_N66838: Boolean;
+  jfirst_N67001: Boolean;
 begin
   Result := 0;
   l_points := p_points;
@@ -197,14 +197,14 @@ begin
     Exit;
   end;
   l_index2 := 0;
-  jfirst_N66838 := True;
+  jfirst_N67001 := True;
   while True do
   begin
-    if (not jfirst_N66838) then
+    if (not jfirst_N67001) then
     begin
       l_index2 := (l_index2 + 1);
     end;
-    jfirst_N66838 := False;
+    jfirst_N67001 := False;
     if (not (l_index2 < jr_alen(l_points))) then
     begin
       Break;

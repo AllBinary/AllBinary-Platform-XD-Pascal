@@ -46,7 +46,7 @@ begin
   end;
   Result := 0;
 end;
-function AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO(this: Integer; p_completeMotionGestureInputEventListenerInterface: Integer): Integer;
+function AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO__xCompleteMotionGestureInputEventListenerInterface(this: Integer; p_completeMotionGestureInputEventListenerInterface: Integer): Integer;
 var
   l_completeMotionGestureInputEventListenerInterface: Integer;
 begin

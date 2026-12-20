@@ -53,7 +53,7 @@ begin
   end;
   Result := this;
 end;
-function ItemView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function ItemView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_hashMap: Integer;
@@ -64,7 +64,7 @@ var
   l_nameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69586: Boolean;
+  jfirst_N71749: Boolean;
   l_name: Integer;
   l_value: Integer;
   l_shippingAddressNode: Integer;
@@ -95,7 +95,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_basicItemView, l_document));
+  jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_basicItemView, l_document));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -115,14 +115,14 @@ begin
   end;
   l_size := jr_alen(l_nameArray);
   l_index := 0;
-  jfirst_N69586 := True;
+  jfirst_N71749 := True;
   while True do
   begin
-    if (not jfirst_N69586) then
+    if (not jfirst_N71749) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69586 := False;
+    jfirst_N71749 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -142,7 +142,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
     if (jexc <> 0) then
     begin
       Break;
@@ -159,7 +159,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO(jm_getShippingAddress_0(ItemView__uget_itemInterface(this)), l_document));
+  jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO__xDocument(jm_getShippingAddress_0(ItemView__uget_itemInterface(this)), l_document));
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -74,7 +74,7 @@ begin
     Exit;
   end;
   CategoryPropertiesFactory__initFields(this);
-  CategoryPropertiesFactory__uset_categoryPropertiesInterface(this, CategoryProperties__new_1(l_node));
+  CategoryPropertiesFactory__uset_categoryPropertiesInterface(this, CategoryProperties__new_b_1(l_node));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -110,7 +110,7 @@ begin
     Exit;
   end;
   CategoryPropertiesFactory__initFields(this);
-  CategoryPropertiesFactory__uset_categoryPropertiesInterface(this, CategoryProperties__new_1(l_categoryPropertiesHashMap));
+  CategoryPropertiesFactory__uset_categoryPropertiesInterface(this, CategoryProperties__new_c_1(l_categoryPropertiesHashMap));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -135,13 +135,19 @@ begin
 end;
 function CategoryPropertiesFactory__m_getInstance_0(this: Integer): Integer;
 var
+  jreturn_N71378: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := CategoryPropertiesFactory__uget_categoryPropertiesInterface(this);
+    jreturn_N71378 := CategoryPropertiesFactory__uget_categoryPropertiesInterface(this);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71378;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

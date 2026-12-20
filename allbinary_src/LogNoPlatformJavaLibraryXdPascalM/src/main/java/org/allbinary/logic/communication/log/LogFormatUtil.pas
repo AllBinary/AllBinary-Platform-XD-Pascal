@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function LogFormatUtil__m_get_4__pSSSO(this: Integer; p_className: Integer; p_functionName: Integer; p_specialMessage: Integer; p_exception: Integer): Integer;
+function LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(this: Integer; p_className: Integer; p_functionName: Integer; p_specialMessage: Integer; p_exception: Integer): Integer;
 var
   l_className: Integer;
   l_functionName: Integer;
@@ -105,7 +105,7 @@ begin
   end;
   Result := 0;
 end;
-function LogFormatUtil__m_getO_1__pO(this: Integer; p_exception: Integer): Integer;
+function LogFormatUtil__m_getO_1__pO__xAny(this: Integer; p_exception: Integer): Integer;
 var
   l_exception: Integer;
 begin

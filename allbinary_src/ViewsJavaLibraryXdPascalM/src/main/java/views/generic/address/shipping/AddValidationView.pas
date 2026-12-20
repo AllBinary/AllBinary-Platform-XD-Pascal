@@ -77,7 +77,7 @@ begin
   Result := 0;
   Exit;
 end;
-function AddValidationView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function AddValidationView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

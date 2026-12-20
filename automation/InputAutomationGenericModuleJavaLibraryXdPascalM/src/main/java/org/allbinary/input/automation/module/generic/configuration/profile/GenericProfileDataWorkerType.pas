@@ -151,14 +151,14 @@ begin
   GenericProfileDataWorkerType__uset_name(this, l_name);
   Result := 0;
 end;
-function GenericProfileDataWorkerType__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function GenericProfileDataWorkerType__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
 begin
   Result := 0;
   l_document := p_document;
-  l_node := ModDomHelper__s_createTextNode_3__hOSS(l_document, GenericProfileDataWorkerData__sget_NAME(), GenericProfileDataWorkerType__uget_name(this));
+  l_node := ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, GenericProfileDataWorkerData__sget_NAME(), GenericProfileDataWorkerType__uget_name(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -181,7 +181,7 @@ begin
   Result := 0;
   GenericProfileDataWorkerType__clinit();
   l_node := p_node;
-  l_name := DomNodeHelper__s_getTextNodeValue_1__hO(l_node);
+  l_name := DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node);
   if (jexc <> 0) then
   begin
     Result := 0;

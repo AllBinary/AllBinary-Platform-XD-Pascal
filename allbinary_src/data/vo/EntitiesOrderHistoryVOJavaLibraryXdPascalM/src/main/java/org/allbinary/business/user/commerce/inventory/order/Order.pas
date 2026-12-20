@@ -298,7 +298,7 @@ begin
   Result := jr_str(jls_fa4c8f09802968f1);
   Exit;
 end;
-function Order__m_emailOrder_3__pSSO(this: Integer; p_userName: Integer; p_paymentMethod: Integer; p_storeFrontInterface: Integer): Integer;
+function Order__m_emailOrder_3__pSSO__xString_String_StoreFrontInterface(this: Integer; p_userName: Integer; p_paymentMethod: Integer; p_storeFrontInterface: Integer): Integer;
 var
   l_userName: Integer;
   l_paymentMethod: Integer;
@@ -379,7 +379,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function Order__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function Order__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_hashMap: Integer;
@@ -388,7 +388,7 @@ var
   l_size: Integer;
   l_node: Integer;
   l_i: Integer;
-  jfirst_N73811: Boolean;
+  jfirst_N76136: Boolean;
   l_name: Integer;
   l_value: Integer;
 begin
@@ -420,14 +420,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N73811 := True;
+  jfirst_N76136 := True;
   while True do
   begin
-    if (not jfirst_N73811) then
+    if (not jfirst_N76136) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N73811 := False;
+    jfirst_N76136 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -447,7 +447,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value));
     if (jexc <> 0) then
     begin
       Break;

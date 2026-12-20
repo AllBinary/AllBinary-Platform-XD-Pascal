@@ -78,19 +78,19 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(MetasValidation__uget_metaValidationVector(this), l_keywordsMetaValidation);
+  jm_add_1__hO__xMetaValidation(MetasValidation__uget_metaValidationVector(this), l_keywordsMetaValidation);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(MetasValidation__uget_metaValidationVector(this), l_abstractMetaValidation);
+  jm_add_1__hO__xMetaValidation(MetasValidation__uget_metaValidationVector(this), l_abstractMetaValidation);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_add_1__hO(MetasValidation__uget_metaValidationVector(this), l_descriptionMetaValidation);
+  jm_add_1__hO__xMetaValidation(MetasValidation__uget_metaValidationVector(this), l_descriptionMetaValidation);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -152,13 +152,19 @@ end;
 function MetasValidation__m_isValid_0(this: Integer): Integer;
 var
   l_valid: Integer;
+  jreturn_N74442: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
     l_valid := 1;
-    Result := l_valid;
+    jreturn_N74442 := l_valid;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74442;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -187,6 +193,7 @@ end;
 function MetasValidation__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N74715: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -197,7 +204,12 @@ begin
     begin
       Break;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N74715 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74715;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -229,7 +241,7 @@ begin
   Result := 0;
   Exit;
 end;
-function MetasValidation__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function MetasValidation__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin
@@ -238,25 +250,25 @@ begin
   Result := 0;
   Exit;
 end;
-function MetasValidation__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function MetasValidation__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_node: Integer;
   l_metaArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N73285: Boolean;
+  jfirst_N75230: Boolean;
   l_metaValidation: Integer;
 begin
   Result := 0;
   l_document := p_document;
-  l_node := jm_createElement_1__hU(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()));
+  l_node := jm_createElement_1__hS(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_metaArray := jm_toArrayType_1__hA(MetasValidation__uget_metaValidationVector(this), jr_newArray(jm_size_0(MetasValidation__uget_metaValidationVector(this))));
+  l_metaArray := jm_toArrayType_1__hA__xMetaValidationA(MetasValidation__uget_metaValidationVector(this), jr_newArray(jm_size_0(MetasValidation__uget_metaValidationVector(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -264,14 +276,14 @@ begin
   end;
   l_size := jr_alen(l_metaArray);
   l_i := 0;
-  jfirst_N73285 := True;
+  jfirst_N75230 := True;
   while True do
   begin
-    if (not jfirst_N73285) then
+    if (not jfirst_N75230) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N73285 := False;
+    jfirst_N75230 := False;
     if (not (l_i < l_size)) then
     begin
       Break;
@@ -281,7 +293,7 @@ begin
     begin
       Break;
     end;
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_metaValidation, l_document));
+    jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_metaValidation, l_document));
     if (jexc <> 0) then
     begin
       Break;

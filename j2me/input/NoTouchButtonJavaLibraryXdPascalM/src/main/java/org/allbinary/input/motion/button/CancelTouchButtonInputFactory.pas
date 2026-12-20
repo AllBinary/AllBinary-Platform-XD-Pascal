@@ -141,7 +141,7 @@ begin
   end;
   Result := this;
 end;
-function CancelTouchButtonInputFactory__m_getCancel_1__pO(this: Integer; p_touchButtonInput: Integer): Integer;
+function CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput(this: Integer; p_touchButtonInput: Integer): Integer;
 var
   l_touchButtonInput: Integer;
 begin

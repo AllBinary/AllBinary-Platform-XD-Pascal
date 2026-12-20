@@ -81,7 +81,7 @@ begin
     begin
       Break;
     end;
-    jm_put_2__hSO(l_whereHashMap, OrderData__sget_ID(), l_orderNumber);
+    jm_put_2__hSO__xString_String(l_whereHashMap, OrderData__sget_ID(), l_orderNumber);
     if (jexc <> 0) then
     begin
       Break;
@@ -91,7 +91,7 @@ begin
     begin
       Break;
     end;
-    AbSqlBean__m_deleteWhere_1__hO(this, l_whereHashMap);
+    AbSqlBean__m_deleteWhere_1__hO__xHashMap(this, l_whereHashMap);
     if (jexc <> 0) then
     begin
       Break;
@@ -127,7 +127,7 @@ begin
   end;
   Result := 0;
 end;
-function TransactionResultEntity__m_add_3__pSSO(this: Integer; p_userName: Integer; p_orderNumber: Integer; p_transactionResultInterface: Integer): Integer;
+function TransactionResultEntity__m_add_3__pSSO__xString_String_TransactionResultInterface(this: Integer; p_userName: Integer; p_orderNumber: Integer; p_transactionResultInterface: Integer): Integer;
 var
   l_userName: Integer;
   l_orderNumber: Integer;
@@ -158,7 +158,7 @@ begin
     begin
       Break;
     end;
-    jm_addAllList_1__hU(l_values, jm_getValues_0(l_transactionResultInterface));
+    jm_addAllList_1__hU__xBasicArrayList(l_values, jm_getValues_0(l_transactionResultInterface));
     if (jexc <> 0) then
     begin
       Break;
@@ -183,7 +183,7 @@ begin
     begin
       Break;
     end;
-    AbSqlBean__m_insert_1__hO(this, l_values);
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -225,6 +225,8 @@ var
   l_resultHashMap: Integer;
   l_updateKeyAndValue: Integer;
   l_transactionResult: Integer;
+  jreturn_N77054: Integer;
+  jreturn_N76876: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -246,14 +248,14 @@ begin
     begin
       Break;
     end;
-    l_resultHashMap := AbSqlBean__m_getRow_1__hO(this, l_updateKeyAndValue);
+    l_resultHashMap := AbSqlBean__m_getRow_1__hO__xHashMap(this, l_updateKeyAndValue);
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (l_resultHashMap <> 0) then
     begin
-      l_transactionResult := TransactionResult__new_1(l_resultHashMap);
+      l_transactionResult := TransactionResult__new_b_1(l_resultHashMap);
       if (jexc <> 0) then
       begin
         Break;
@@ -266,12 +268,22 @@ begin
           Break;
         end;
       end;
-      Result := l_transactionResult;
+      jreturn_N77054 := l_transactionResult;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N77054;
       Exit;
     end
     else
     begin
-      Result := 0;
+      jreturn_N76876 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N76876;
       Exit;
     end;
     Break;

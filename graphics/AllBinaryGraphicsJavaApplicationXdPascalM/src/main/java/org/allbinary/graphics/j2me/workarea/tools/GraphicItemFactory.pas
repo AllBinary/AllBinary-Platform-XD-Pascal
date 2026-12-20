@@ -63,7 +63,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_put_2__hSO(GraphicItemFactory__uget_graphicItems(this), LinesGraphicItem__s_getStaticName_0(), LinesGraphicItemFactory__new_0());
+  jm_put_2__hSO__xString_LinesGraphicItemFactory(GraphicItemFactory__uget_graphicItems(this), LinesGraphicItem__s_getStaticName_0(), LinesGraphicItemFactory__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -106,13 +106,13 @@ begin
   Result := l_graphicsItemInterfaceFactoryInterface;
   Exit;
 end;
-function GraphicItemFactory__m_getInstance_1__pO(this: Integer; p_graphicItemNodeList: Integer): Integer;
+function GraphicItemFactory__m_getInstance_1__pO__xBasicArrayList(this: Integer; p_graphicItemNodeList: Integer): Integer;
 var
   l_graphicItemNodeList: Integer;
   l_numberOfItems: Integer;
   l_graphicItemHashMap: Integer;
   l_index: Integer;
-  jfirst_N69971: Boolean;
+  jfirst_N71916: Boolean;
   l_graphicItem: Integer;
 begin
   Result := 0;
@@ -133,24 +133,24 @@ begin
   begin
   end;
   l_index := 0;
-  jfirst_N69971 := True;
+  jfirst_N71916 := True;
   while True do
   begin
-    if (not jfirst_N69971) then
+    if (not jfirst_N71916) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69971 := False;
+    jfirst_N71916 := False;
     if (not (l_index < l_numberOfItems)) then
     begin
       Break;
     end;
-    l_graphicItem := GraphicItemBuilder__s_getInstance_1__hO(jm_get_1__hI(l_graphicItemNodeList, l_index));
+    l_graphicItem := GraphicItemBuilder__s_getInstance_1__hO__xNode(jm_get_1__hI(l_graphicItemNodeList, l_index));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_put_2__hUO(l_graphicItemHashMap, jm_getTreeNode_0(l_graphicItem), l_graphicItem);
+    jm_put_2__hUO__xMutableTreeNode_GraphicItemInterface(l_graphicItemHashMap, jm_getTreeNode_0(l_graphicItem), l_graphicItem);
     if (jexc <> 0) then
     begin
       Break;

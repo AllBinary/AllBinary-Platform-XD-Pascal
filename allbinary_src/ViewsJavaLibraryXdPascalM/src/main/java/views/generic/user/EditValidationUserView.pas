@@ -63,6 +63,9 @@ begin
 end;
 function EditValidationUserView__m_isValid_0(this: Integer): Integer;
 var
+  jreturn_N72683: Integer;
+  jreturn_N72573: Integer;
+  jreturn_N72709: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -77,16 +80,31 @@ begin
       end;
       if (EditValidationUserView__uget_user(this) = 0) then
       begin
-        Result := 0;
+        jreturn_N72683 := 0;
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N72683;
         Exit;
       end;
     end
     else
     begin
-      Result := 0;
+      jreturn_N72573 := 0;
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N72573;
       Exit;
     end;
-    Result := jm_isValid_0(EditValidationUserView__uget_user(this));
+    jreturn_N72709 := jm_isValid_0(EditValidationUserView__uget_user(this));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72709;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -115,6 +133,9 @@ end;
 function EditValidationUserView__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
+  jreturn_N73304: Integer;
+  jreturn_N73066: Integer;
+  jreturn_N73549: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -147,7 +168,12 @@ begin
         begin
           Break;
         end;
-        Result := jm_toString_0(l_stringBuffer);
+        jreturn_N73304 := jm_toString_0(l_stringBuffer);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
+        Result := jreturn_N73304;
         Exit;
       end;
     end
@@ -158,7 +184,12 @@ begin
       begin
         Break;
       end;
-      Result := jm_toString_0(l_stringBuffer);
+      jreturn_N73066 := jm_toString_0(l_stringBuffer);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Result := jreturn_N73066;
       Exit;
     end;
     if (jm_isValid_0(EditValidationUserView__uget_user(this)) = 0) then
@@ -182,7 +213,12 @@ begin
         Break;
       end;
     end;
-    Result := jm_toString_0(l_stringBuffer);
+    jreturn_N73549 := jm_toString_0(l_stringBuffer);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N73549;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -214,7 +250,7 @@ begin
   Result := 0;
   Exit;
 end;
-function EditValidationUserView__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function EditValidationUserView__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

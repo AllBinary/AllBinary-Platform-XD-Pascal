@@ -80,7 +80,7 @@ begin
   end;
   Result := this;
 end;
-function TransformFactory__m_getInstance_3__pOSO(this: Integer; p_abeClientInformation: Integer; p_viewName: Integer; p_ownerTransformInfoInterface: Integer): Integer;
+function TransformFactory__m_getInstance_3__pOSO__xAbeClientInformationInterface_String_TransformInfoInterface(this: Integer; p_abeClientInformation: Integer; p_viewName: Integer; p_ownerTransformInfoInterface: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_viewName: Integer;
@@ -89,6 +89,7 @@ var
   l_transformInfoEntity: Integer;
   l_transformInfoInterface: Integer;
   l_anyType: Integer;
+  jreturn_N74743: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -111,7 +112,7 @@ begin
     begin
       Break;
     end;
-    l_transformInfoInterface := jm_get_3__hSUU(l_transformInfoEntity, l_viewName, jm_getPropertiesHashMap_0(l_ownerTransformInfoHttpInterface), jm_getPageContext_0(l_ownerTransformInfoHttpInterface));
+    l_transformInfoInterface := jm_get_3__hSUU__xString_HashMap_PageContext(l_transformInfoEntity, l_viewName, jm_getPropertiesHashMap_0(l_ownerTransformInfoHttpInterface), jm_getPageContext_0(l_ownerTransformInfoHttpInterface));
     if (jexc <> 0) then
     begin
       Break;
@@ -129,7 +130,7 @@ begin
     begin
       Break;
     end;
-    l_anyType := jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface);
+    l_anyType := jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -142,7 +143,12 @@ begin
         Break;
       end;
     end;
-    Result := l_anyType;
+    jreturn_N74743 := l_anyType;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N74743;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -172,7 +178,7 @@ begin
   end;
   Result := 0;
 end;
-function TransformFactory__m_getInstance_3__pOOO(this: Integer; p_abeClientInformation: Integer; p_propertiesHashMap: Integer; p_pageContext: Integer): Integer;
+function TransformFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext(this: Integer; p_abeClientInformation: Integer; p_propertiesHashMap: Integer; p_pageContext: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_propertiesHashMap: Integer;
@@ -181,6 +187,7 @@ var
   l_transformInfoEntity: Integer;
   l_transformInfoInterface: Integer;
   l_anyType: Integer;
+  jreturn_N75806: Integer;
   l_e: Integer;
   l_stringBuffer: Integer;
 begin
@@ -208,14 +215,14 @@ begin
     begin
       Break;
     end;
-    l_transformInfoInterface := jm_get_3__hOOO(l_transformInfoEntity, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)), l_propertiesHashMap, l_pageContext);
+    l_transformInfoInterface := jm_get_3__hOOO__xString_HashMap_PageContext(l_transformInfoEntity, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)), l_propertiesHashMap, l_pageContext);
     if (jexc <> 0) then
     begin
       Break;
     end;
     if (l_transformInfoInterface <> 0) then
     begin
-      jm_override_1__hO(l_transformInfoInterface, l_propertiesHashMap);
+      jm_override_1__hO__xHashMap(l_transformInfoInterface, l_propertiesHashMap);
       if (jexc <> 0) then
       begin
         Break;
@@ -223,13 +230,13 @@ begin
     end
     else
     begin
-      l_transformInfoInterface := TransformInfoHttpFactory__s_getInstance_2__hOO(l_propertiesHashMap, l_pageContext);
+      l_transformInfoInterface := TransformInfoHttpFactory__s_getInstance_2__hOO__xHashMap_PageContext(l_propertiesHashMap, l_pageContext);
       if (jexc <> 0) then
       begin
         Break;
       end;
     end;
-    l_anyType := jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface);
+    l_anyType := jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -242,7 +249,12 @@ begin
         Break;
       end;
     end;
-    Result := l_anyType;
+    jreturn_N75806 := l_anyType;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N75806;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -263,7 +275,7 @@ begin
         Result := 0;
         Exit;
       end;
-      jm_append_1(l_stringBuffer, jr_strOf(jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(TransformInfoData__s_getInstance_0()))));
+      jm_append_1__hO__xString(l_stringBuffer, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(TransformInfoData__s_getInstance_0())));
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -296,11 +308,12 @@ begin
   end;
   Result := 0;
 end;
-function TransformFactory__m_getInstance_2__pOO(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer): Integer;
+function TransformFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(this: Integer; p_abeClientInformation: Integer; p_transformInfoInterface: Integer): Integer;
 var
   l_abeClientInformation: Integer;
   l_transformInfoInterface: Integer;
   l_anyType: Integer;
+  jreturn_N76630: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -316,7 +329,7 @@ begin
         Break;
       end;
     end;
-    l_anyType := jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface);
+    l_anyType := jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface);
     if (jexc <> 0) then
     begin
       Break;
@@ -329,7 +342,12 @@ begin
         Break;
       end;
     end;
-    Result := l_anyType;
+    jreturn_N76630 := l_anyType;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N76630;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

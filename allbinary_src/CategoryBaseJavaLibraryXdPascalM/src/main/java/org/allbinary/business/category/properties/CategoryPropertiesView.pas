@@ -50,7 +50,7 @@ begin
   end;
   Result := this;
 end;
-function CategoryPropertiesView__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function CategoryPropertiesView__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_categoryNode: Integer;

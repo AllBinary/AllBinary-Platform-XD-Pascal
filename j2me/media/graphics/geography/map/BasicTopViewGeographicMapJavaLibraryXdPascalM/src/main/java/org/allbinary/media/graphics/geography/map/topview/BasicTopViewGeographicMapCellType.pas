@@ -154,7 +154,7 @@ begin
   end;
   Result := this;
 end;
-function BasicTopViewGeographicMapCellType__m_isType_1__pO(this: Integer; p_type: Integer): Integer;
+function BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType(this: Integer; p_type: Integer): Integer;
 var
   l_type: Integer;
 begin

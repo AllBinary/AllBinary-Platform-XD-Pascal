@@ -44,7 +44,7 @@ begin
   end;
   Result := this;
 end;
-function MidletActivityBase__m_onGameFeatureChange_1__pO(this: Integer; p_gameFeatureEvent: Integer): Integer;
+function MidletActivityBase__m_onGameFeatureChange_1__pO__xGameFeatureEvent(this: Integer; p_gameFeatureEvent: Integer): Integer;
 var
   l_gameFeatureEvent: Integer;
 begin
@@ -52,7 +52,7 @@ begin
   l_gameFeatureEvent := p_gameFeatureEvent;
   Result := 0;
 end;
-function MidletActivityBase__m_onEvent_1__pO(this: Integer; p_eventObject: Integer): Integer;
+function MidletActivityBase__m_onEvent_1__pO__xAllBinaryEventObject(this: Integer; p_eventObject: Integer): Integer;
 var
   l_eventObject: Integer;
 begin
@@ -60,7 +60,7 @@ begin
   l_eventObject := p_eventObject;
   Result := 0;
 end;
-function MidletActivityBase__m_onGameInitialized_1__pO(this: Integer; p_gameInitializedEvent: Integer): Integer;
+function MidletActivityBase__m_onGameInitialized_1__pO__xGameInitializedEvent(this: Integer; p_gameInitializedEvent: Integer): Integer;
 var
   l_gameInitializedEvent: Integer;
 begin
@@ -78,7 +78,7 @@ begin
   l_text := p_text;
   Result := 0;
 end;
-function MidletActivityBase__m_onDismissProgress_1__pA(this: Integer; p_animationSequence: Integer): Integer;
+function MidletActivityBase__m_onDismissProgress_1__pA__xintA(this: Integer; p_animationSequence: Integer): Integer;
 var
   l_animationSequence: Integer;
 begin
@@ -86,7 +86,7 @@ begin
   l_animationSequence := p_animationSequence;
   Result := 0;
 end;
-function MidletActivityBase__m_onShowProgress_2__pZA(this: Integer; p_indeterminate: Integer; p_animationSequence: Integer): Integer;
+function MidletActivityBase__m_onShowProgress_2__pZA__xboolean_intA(this: Integer; p_indeterminate: Integer; p_animationSequence: Integer): Integer;
 var
   l_indeterminate: Integer;
   l_animationSequence: Integer;
@@ -118,7 +118,7 @@ begin
   end;
   Result := 0;
 end;
-function MidletActivityBase__m_setKeyInputView_1__pO(this: Integer; p_keyInputView: Integer): Integer;
+function MidletActivityBase__m_setKeyInputView_1__pO__xView(this: Integer; p_keyInputView: Integer): Integer;
 var
   l_keyInputView: Integer;
 begin
@@ -126,7 +126,7 @@ begin
   l_keyInputView := p_keyInputView;
   Result := 0;
 end;
-function MidletActivityBase__m_onGenericMotionEvent_1__pO(this: Integer; p_event: Integer): Integer;
+function MidletActivityBase__m_onGenericMotionEvent_1__pO__xMotionEvent(this: Integer; p_event: Integer): Integer;
 var
   l_event: Integer;
 begin

@@ -60,7 +60,7 @@ begin
   end;
   Result := this;
 end;
-function TileLayerItem__m_setOwner_1__pO(this: Integer; p_owner: Integer): Integer;
+function TileLayerItem__m_setOwner_1__pO__xScreen(this: Integer; p_owner: Integer): Integer;
 var
   l_owner: Integer;
 begin
@@ -110,7 +110,7 @@ begin
   Result := jm_getWidth_0(TileLayerItem__uget_tiledLayer(this));
   Exit;
 end;
-function TileLayerItem__m_paintXY_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
@@ -134,7 +134,7 @@ begin
   end;
   Result := 0;
 end;
-function TileLayerItem__m_paintUnselected_3__pOII(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+function TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;

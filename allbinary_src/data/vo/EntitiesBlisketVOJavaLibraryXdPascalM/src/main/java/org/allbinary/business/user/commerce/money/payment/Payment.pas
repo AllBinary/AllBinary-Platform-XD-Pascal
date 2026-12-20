@@ -63,7 +63,7 @@ begin
     Result := 0;
     Exit;
   end;
-  Payment__uset_number(this, jm_decrypt_1__hO(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(Payment__uget_encryption(this)))), jm_get_1__hS(l_payment, PaymentData__sget_NUMBER())));
+  Payment__uset_number(this, jm_decrypt_1__hO__xString(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(Payment__uget_encryption(this)))), jm_get_1__hS(l_payment, PaymentData__sget_NUMBER())));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -692,7 +692,7 @@ begin
   Result := l_hashMap;
   Exit;
 end;
-function Payment__m_toXmlNode_1__pO(this: Integer; p_document: Integer): Integer;
+function Payment__m_toXmlNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
   l_hashMap: Integer;
@@ -706,7 +706,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_node := ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, PaymentData__sget_PAYMENT(), l_hashMap);
+  l_node := ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, PaymentData__sget_PAYMENT(), l_hashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -733,7 +733,7 @@ begin
   Result := 0;
   Exit;
 end;
-function Payment__m_toValidationInfoNode_1__pO(this: Integer; p_document: Integer): Integer;
+function Payment__m_toValidationInfoNode_1__pO__xDocument(this: Integer; p_document: Integer): Integer;
 var
   l_document: Integer;
 begin

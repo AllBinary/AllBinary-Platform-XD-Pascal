@@ -73,7 +73,7 @@ begin
   end;
   Result := 0;
 end;
-function AbstractArrayListPool__m_remove_1__pO(this: Integer; p_key: Integer): Integer;
+function AbstractArrayListPool__m_remove_1__pO__xAny(this: Integer; p_key: Integer): Integer;
 var
   l_key: Integer;
 begin
@@ -87,7 +87,7 @@ begin
   end;
   Result := 0;
 end;
-function AbstractArrayListPool__m_add_1__pO(this: Integer; p_cacheableInterface: Integer): Integer;
+function AbstractArrayListPool__m_add_1__pO__xCacheableInterface(this: Integer; p_cacheableInterface: Integer): Integer;
 var
   l_cacheableInterface: Integer;
 begin
@@ -101,7 +101,7 @@ begin
   end;
   Result := 0;
 end;
-function AbstractArrayListPool__m_addArray_1__pA(this: Integer; p_cacheableInterfaces: Integer): Integer;
+function AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA(this: Integer; p_cacheableInterfaces: Integer): Integer;
 var
   l_cacheableInterfaces: Integer;
   l_index: Integer;

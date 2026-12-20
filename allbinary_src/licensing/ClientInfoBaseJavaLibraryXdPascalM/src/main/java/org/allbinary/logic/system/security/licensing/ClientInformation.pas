@@ -276,10 +276,10 @@ var
   l_size: Integer;
   l_currentSize: Integer;
   l_index: Integer;
-  jfirst_N91239: Boolean;
+  jfirst_N90625: Boolean;
   l_newServerName: Integer;
   l_index2: Integer;
-  jfirst_N91321: Boolean;
+  jfirst_N90707: Boolean;
   l_nextOldServerName: Integer;
 begin
   Result := 0;
@@ -302,14 +302,14 @@ begin
     Exit;
   end;
   l_index := l_size;
-  jfirst_N91239 := True;
+  jfirst_N90625 := True;
   while True do
   begin
-    if (not jfirst_N91239) then
+    if (not jfirst_N90625) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N91239 := False;
+    jfirst_N90625 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -320,14 +320,14 @@ begin
       Break;
     end;
     l_index2 := l_currentSize;
-    jfirst_N91321 := True;
+    jfirst_N90707 := True;
     while True do
     begin
-      if (not jfirst_N91321) then
+      if (not jfirst_N90707) then
       begin
         l_index2 := (l_index2 - 1);
       end;
-      jfirst_N91321 := False;
+      jfirst_N90707 := False;
       if (not (l_index2 >= 0)) then
       begin
         Break;

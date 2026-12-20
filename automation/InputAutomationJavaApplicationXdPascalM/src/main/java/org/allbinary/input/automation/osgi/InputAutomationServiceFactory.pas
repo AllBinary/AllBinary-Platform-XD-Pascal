@@ -80,7 +80,7 @@ begin
   Result := InputAutomationServiceFactory__sget_inputAutomationServiceFactory();
   Exit;
 end;
-function InputAutomationServiceFactory__m_getService_2__pOO(this: Integer; p_bundle: Integer; p_registration: Integer): Integer;
+function InputAutomationServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration(this: Integer; p_bundle: Integer; p_registration: Integer): Integer;
 var
   l_bundle: Integer;
   l_registration: Integer;
@@ -97,7 +97,7 @@ begin
   Result := InputAutomationJFrame__s_getInstance_0();
   Exit;
 end;
-function InputAutomationServiceFactory__m_ungetService_3__pOOO(this: Integer; p_bundle: Integer; p_registration: Integer; p_service: Integer): Integer;
+function InputAutomationServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any(this: Integer; p_bundle: Integer; p_registration: Integer; p_service: Integer): Integer;
 var
   l_bundle: Integer;
   l_registration: Integer;

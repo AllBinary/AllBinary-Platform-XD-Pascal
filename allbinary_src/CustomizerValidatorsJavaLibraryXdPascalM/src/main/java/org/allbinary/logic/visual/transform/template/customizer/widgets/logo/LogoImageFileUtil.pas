@@ -59,7 +59,7 @@ begin
   end;
   Result := this;
 end;
-function LogoImageFileUtil__m_saveFiles_1__pO(this: Integer; p_fileItem: Integer): Integer;
+function LogoImageFileUtil__m_saveFiles_1__pO__xFileItem(this: Integer; p_fileItem: Integer): Integer;
 var
   l_fileItem: Integer;
   l_originalImageFile: Integer;
@@ -96,7 +96,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_write_2__hOO(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(jm_get_0(l_fileItem)), l_originalImageFile);
+  jm_write_2__hOO__xByteArrayInputStream_AbFile(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(jm_get_0(l_fileItem)), l_originalImageFile);
   if (jexc <> 0) then
   begin
     Result := 0;

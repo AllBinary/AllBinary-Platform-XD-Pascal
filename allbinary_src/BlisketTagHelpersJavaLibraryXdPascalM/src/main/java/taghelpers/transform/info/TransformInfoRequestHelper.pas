@@ -67,6 +67,7 @@ function TransformInfoRequestHelper__m_update_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_hashMapData: Integer;
+  jreturn_N71733: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -79,7 +80,7 @@ begin
     begin
       Break;
     end;
-    jm_update_1__hO(TransformInfoEntityBuilder__s_getInstance_0(), l_hashMapData);
+    jm_update_1__hO__xHashMap(TransformInfoEntityBuilder__s_getInstance_0(), l_hashMapData);
     if (jexc <> 0) then
     begin
       Break;
@@ -92,7 +93,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N71733 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71733;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -123,6 +129,7 @@ function TransformInfoRequestHelper__m_insert_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_values: Integer;
+  jreturn_N72201: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -135,7 +142,7 @@ begin
     begin
       Break;
     end;
-    jm_insert_1__hO(TransformInfoEntityBuilder__s_getInstance_0(), l_values);
+    jm_insert_1__hO__xBasicArrayList(TransformInfoEntityBuilder__s_getInstance_0(), l_values);
     if (jexc <> 0) then
     begin
       Break;
@@ -148,7 +155,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N72201 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72201;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -178,6 +190,7 @@ end;
 function TransformInfoRequestHelper__m_delete_0(this: Integer): Integer;
 var
   l_success: Integer;
+  jreturn_N72646: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -185,7 +198,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_868903fa7bc939d9);
-    jm_delete_1__hO(TransformInfoEntityBuilder__s_getInstance_0(), jm_getKey_0(TransformInfoRequestHelper__uget_transformInfoInterface(this)));
+    jm_delete_1__hO__xString(TransformInfoEntityBuilder__s_getInstance_0(), jm_getKey_0(TransformInfoRequestHelper__uget_transformInfoInterface(this)));
     if (jexc <> 0) then
     begin
       Break;
@@ -198,7 +211,12 @@ begin
         Break;
       end;
     end;
-    Result := l_success;
+    jreturn_N72646 := l_success;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72646;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

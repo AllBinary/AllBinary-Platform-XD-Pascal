@@ -65,13 +65,19 @@ begin
 end;
 function TransformInfoHelper__m_drop_0(this: Integer): Integer;
 var
+  jreturn_N70687: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jm_dropTable_0(TransformInfoEntityBuilder__s_getInstance_0());
+    jreturn_N70687 := jm_dropTable_0(TransformInfoEntityBuilder__s_getInstance_0());
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70687;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -100,13 +106,19 @@ begin
 end;
 function TransformInfoHelper__m_create_0(this: Integer): Integer;
 var
+  jreturn_N70967: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jm_createTable_0(TransformInfoEntityBuilder__s_getInstance_0());
+    jreturn_N70967 := jm_createTable_0(TransformInfoEntityBuilder__s_getInstance_0());
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N70967;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -137,6 +149,7 @@ function TransformInfoHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N71461: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -157,7 +170,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N71461 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71461;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -188,6 +206,7 @@ function TransformInfoHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
+  jreturn_N71928: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -195,7 +214,7 @@ begin
   while True do
   begin
     l_success := jr_str(jls_af662664efcc2c53);
-    l_result := jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), TransformInfoEntityBuilder__s_getInstance_0());
+    l_result := jm_backupTable_1__hU__xTransformInfoEntity(AbSqlTableUtil__s_getInstance_0(), TransformInfoEntityBuilder__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Break;
@@ -208,7 +227,12 @@ begin
         Break;
       end;
     end;
-    Result := l_result;
+    jreturn_N71928 := l_result;
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N71928;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

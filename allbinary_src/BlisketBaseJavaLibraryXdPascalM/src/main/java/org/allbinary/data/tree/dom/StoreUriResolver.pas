@@ -72,6 +72,7 @@ var
   l_stringBuffer: Integer;
   l_transformInfoHttpStoreInterface: Integer;
   l_fileAbPath: Integer;
+  jreturn_N72011: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -163,7 +164,12 @@ begin
         Break;
       end;
     end;
-    Result := StreamSource__new_1(jm_getInputStream_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath));
+    jreturn_N72011 := StreamSource__new_1(jm_getInputStream_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72011;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_TransformerException))) then
@@ -197,12 +203,18 @@ begin
 end;
 function StoreUriResolver__m_toString_0(this: Integer): Integer;
 var
+  jreturn_N72299: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    Result := jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jr_str(jls_eca9a3f387d1c6cf));
+    jreturn_N72299 := jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jr_str(jls_eca9a3f387d1c6cf));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    Result := jreturn_N72299;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

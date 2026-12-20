@@ -66,7 +66,7 @@ begin
   Result := PolygonRasterizer__sget_instance();
   Exit;
 end;
-function PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this: Integer; p_svgPath: Integer; p_pathX: Integer; p_pathY: Integer; p_pixelBuffer: Integer; p_width: Integer; p_height: Integer): Integer;
+function PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int(this: Integer; p_svgPath: Integer; p_pathX: Integer; p_pathY: Integer; p_pixelBuffer: Integer; p_width: Integer; p_height: Integer): Integer;
 var
   l_svgPath: Integer;
   l_pathX: Integer;
@@ -85,7 +85,7 @@ begin
   l_pixelBuffer := p_pixelBuffer;
   l_width := p_width;
   l_height := p_height;
-  l_pointCount := PathParser__s_parsePath_4__hSAAI(l_svgPath, l_pathX, l_pathY, jr_alen(l_pathX));
+  l_pointCount := PathParser__s_parsePath_4__hSAAI__xString_intA_intA_int(l_svgPath, l_pathX, l_pathY, jr_alen(l_pathX));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -115,7 +115,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_fillPolygon_7__hAAIAIII(PolygonRasterizer__s_getInstance_0(), l_pathX, l_pathY, l_pointCount, l_pixelBuffer, l_width, l_height, $FFFF00FF);
+  jm_fillPolygon_7__hAAIAIII__xintA_intA_int_intA_int_int_int(PolygonRasterizer__s_getInstance_0(), l_pathX, l_pathY, l_pointCount, l_pixelBuffer, l_width, l_height, $FFFF00FF);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -124,7 +124,7 @@ begin
   Result := l_pixelBuffer;
   Exit;
 end;
-function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: Integer; p_polyX: Integer; p_polyY: Integer; p_numPoints: Integer; p_buffer: Integer; p_width: Integer; p_height: Integer; p_colorRGB: Integer): Integer;
+function PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int(this: Integer; p_polyX: Integer; p_polyY: Integer; p_numPoints: Integer; p_buffer: Integer; p_width: Integer; p_height: Integer; p_colorRGB: Integer): Integer;
 var
   l_polyX: Integer;
   l_polyY: Integer;
@@ -442,7 +442,7 @@ begin
   end;
   Result := 0;
 end;
-function PolygonRasterizer__m_main_1__pA(this: Integer; p_args: Integer): Integer;
+function PolygonRasterizer__m_main_1__pA__xStringA(this: Integer; p_args: Integer): Integer;
 var
   l_args: Integer;
   l_width: Integer;
@@ -475,7 +475,7 @@ begin
     Exit;
   end;
   l_svgPath := jr_str(jls_5f27d491244b4897);
-  jm_getPixelBuffer_6__hSAAAII(PolygonRasterizer__s_getInstance_0(), l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height);
+  jm_getPixelBuffer_6__hSAAAII__xString_intA_intA_intA_int_int(PolygonRasterizer__s_getInstance_0(), l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height);
   if (jexc <> 0) then
   begin
     Result := 0;

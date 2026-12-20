@@ -67,7 +67,7 @@ begin
   end;
   Result := this;
 end;
-function ImageRotationUtil__m_createRotatedImage_2__pOI(this: Integer; p_originalImage: Integer; p_rotationInDegrees: Integer): Integer;
+function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this: Integer; p_originalImage: Integer; p_rotationInDegrees: Integer): Integer;
 var
   l_originalImage: Integer;
   l_rotationInDegrees: Integer;
@@ -117,7 +117,7 @@ begin
       Result := 0;
       Exit;
     end;
-    l_canvasSurface := jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage);
+    l_canvasSurface := jm_getCanvasSurface_1__hO__xCanvasImage(l_htmlImage, l_canvasImage);
     if (jexc <> 0) then
     begin
       Result := 0;
