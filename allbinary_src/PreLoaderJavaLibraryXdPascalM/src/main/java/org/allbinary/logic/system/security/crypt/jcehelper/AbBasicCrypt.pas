@@ -277,14 +277,15 @@ var
   l_array: Integer;
   l_ivArray: Integer;
   l_index: Integer;
-  jfirst_N70097: Boolean;
+  jfirst_N70099: Boolean;
   l_result: Integer;
-  jfirst_N70359: Boolean;
+  jfirst_N70361: Boolean;
   l_decrypted: Integer;
-  jreturn_N70581: Integer;
+  jreturn_N70583: Integer;
   l_e: Integer;
 begin
   Result := 0;
+  l_ivArray := 0;
   l_array := p_array;
   while True do
   begin
@@ -293,20 +294,21 @@ begin
     begin
       Break;
     end;
+    jr_freeArray(l_ivArray);
     l_ivArray := jr_newArray(8);
     if (jexc <> 0) then
     begin
       Break;
     end;
     l_index := 0;
-    jfirst_N70097 := True;
+    jfirst_N70099 := True;
     while True do
     begin
-      if (not jfirst_N70097) then
+      if (not jfirst_N70099) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70097 := False;
+      jfirst_N70099 := False;
       if (not (l_index < 8)) then
       begin
         Break;
@@ -332,14 +334,14 @@ begin
       Break;
     end;
     l_index := jr_alen(l_ivArray);
-    jfirst_N70359 := True;
+    jfirst_N70361 := True;
     while True do
     begin
-      if (not jfirst_N70359) then
+      if (not jfirst_N70361) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70359 := False;
+      jfirst_N70361 := False;
       if (not (l_index < jr_alen(l_array))) then
       begin
         Break;
@@ -359,12 +361,13 @@ begin
     begin
       Break;
     end;
-    jreturn_N70581 := l_result;
+    jreturn_N70583 := l_result;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N70581;
+    Result := jreturn_N70583;
+    jr_freeArray(l_ivArray);
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -375,17 +378,21 @@ begin
     if (jexc <> 0) then
     begin
       Result := 0;
+      jr_freeArray(l_ivArray);
       Exit;
     end;
     Result := 0;
+    jr_freeArray(l_ivArray);
     Exit;
   end;
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_ivArray);
     Exit;
   end;
   Result := 0;
+  jr_freeArray(l_ivArray);
 end;
 // jstr jls_0d588d742dfa58ee "AbCrypt(alg,key)"
 // jstr jls_1684857cc76e7747 "init Failed"

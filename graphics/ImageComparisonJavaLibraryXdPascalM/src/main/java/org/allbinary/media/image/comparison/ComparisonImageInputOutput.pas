@@ -141,153 +141,180 @@ var
   l_imagePersistanceUtil: Integer;
 begin
   Result := 0;
+  l_bufferedImageArray := 0;
   l_imageComparisonResult := p_imageComparisonResult;
   l_frame := p_frame;
   l_commonStrings := CommonStrings__s_getInstance_0();
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   l_filePathStringBuffer := StringMaker__new_0();
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   jm_append_1__hS(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH());
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   jm_append_1__hS(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS(jm_toString_0(l_frame)));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   jm_append_1__hS(l_filePathStringBuffer, ComparisonImageInputOutput__sget_ROOT_NAME());
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   l_filePathStringBuffer1 := StringMaker__new_0();
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   jm_append_1__hS(l_filePathStringBuffer1, jm_toString_0(l_filePathStringBuffer));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   jm_append_1__hS(l_filePathStringBuffer1, jr_str(jls_5d98ec0427152056));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   jm_append_1__hS(l_filePathStringBuffer1, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   l_filePath1 := jm_toString_0(l_filePathStringBuffer1);
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   l_filePathStringBuffer2 := StringMaker__new_0();
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   jm_append_1__hS(l_filePathStringBuffer2, jm_toString_0(l_filePathStringBuffer));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   jm_append_1__hS(l_filePathStringBuffer2, jr_str(jls_26e3d8bac39f9313));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   jm_append_1__hS(l_filePathStringBuffer2, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0())));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   l_filePath2 := jm_toString_0(l_filePathStringBuffer2);
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   l_bufferedImageCacheables := ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO__xImageComparisonResult(l_imageComparisonResult);
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   jm_putF_3__hSOS(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jls_33aee54be4fa0340), l_filePath1), this, jgetf_SAVE(l_commonStrings));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   jm_putF_3__hSOS(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jls_f8b9f78fe5097a48), l_filePath2), this, jgetf_SAVE(l_commonStrings));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
+  jr_freeArray(l_bufferedImageArray);
   l_bufferedImageArray := jr_newArray(2);
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   jr_aset(l_bufferedImageArray, 0, jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 0)));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   jr_aset(l_bufferedImageArray, 1, jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 1)));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   l_imagePersistanceUtil := ImagePersistanceUtil__s_getInstance_0();
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil, l_filePath1, jr_aget(l_bufferedImageArray, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil, l_filePath2, jr_aget(l_bufferedImageArray, 1));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_bufferedImageArray);
     Exit;
   end;
   Result := 0;
+  jr_freeArray(l_bufferedImageArray);
 end;
 // jstr jls_26e3d8bac39f9313 "_2"
 // jstr jls_33aee54be4fa0340 "Comparison Image File Path 1: "

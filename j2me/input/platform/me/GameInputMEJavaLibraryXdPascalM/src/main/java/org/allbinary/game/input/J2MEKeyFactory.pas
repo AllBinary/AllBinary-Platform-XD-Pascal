@@ -80,9 +80,10 @@ var
   l_gameKeyArray: Integer;
   l_inputFactory: Integer;
   l_index: Integer;
-  jfirst_N67387: Boolean;
+  jfirst_N67389: Boolean;
 begin
   Result := 0;
+  l_gameKeyArray := 0;
   jt_0 := jr_newArray(24);
   jr_aput(jt_0, 0, jgetf_DOWN(J2MEKeyFactory__uget_gameKeyFactory(this)));
   jr_aput(jt_0, 1, jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this)));
@@ -108,18 +109,20 @@ begin
   jr_aput(jt_0, 21, jgetf_NONE(J2MEKeyFactory__uget_gameKeyFactory(this)));
   jr_aput(jt_0, 22, jgetf_RIGHT(J2MEKeyFactory__uget_gameKeyFactory(this)));
   jr_aput(jt_0, 23, jgetf_UP(J2MEKeyFactory__uget_gameKeyFactory(this)));
+  jr_freeArray(l_gameKeyArray);
   l_gameKeyArray := jt_0;
   l_inputFactory := InputFactory__s_getInstance_0();
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_gameKeyArray);
     Exit;
   end;
   l_index := jr_alen(l_gameKeyArray);
-  jfirst_N67387 := True;
+  jfirst_N67389 := True;
   while True do
   begin
-    jfirst_N67387 := False;
+    jfirst_N67389 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -134,9 +137,11 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_gameKeyArray);
     Exit;
   end;
   Result := 0;
+  jr_freeArray(l_gameKeyArray);
 end;
 function J2MEKeyFactory__m_isSubmission_1__pO__xInput(this: Integer; p_input: Integer): Integer;
 var

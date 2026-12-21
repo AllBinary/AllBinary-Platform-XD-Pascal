@@ -137,6 +137,7 @@ var
   l_e: Integer;
 begin
   Result := 0;
+  l_capturedImageWorkerResultsEvent := 0;
   while True do
   begin
     jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this), jgetf_START(ImageComparisonWorker__uget_commonStrings(this)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)));
@@ -161,6 +162,7 @@ begin
     end;
     if (jm_isFrameAllowed_1__hI(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), ImageComparisonWorker__uget_index2(this)) <> 0) then
     begin
+      jr_freeArray(l_capturedImageWorkerResultsEvent);
       l_capturedImageWorkerResultsEvent := jr_newArray(2);
       if (jexc <> 0) then
       begin
@@ -254,15 +256,18 @@ begin
     if (jexc <> 0) then
     begin
       Result := 0;
+      jr_freeArray(l_capturedImageWorkerResultsEvent);
       Exit;
     end;
   end;
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_capturedImageWorkerResultsEvent);
     Exit;
   end;
   Result := 0;
+  jr_freeArray(l_capturedImageWorkerResultsEvent);
 end;
 // jstr jls_027c59e4070d137d "Frame: "
 // jstr jls_1126a43eedeeefd0 "An Image Was Not Valid: Image Worker Event Processing terminated"

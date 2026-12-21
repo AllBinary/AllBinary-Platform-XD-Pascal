@@ -92,9 +92,10 @@ var
   l_size: Integer;
   l_bufferedImage: Integer;
   l_index: Integer;
-  jfirst_N68583: Boolean;
+  jfirst_N68585: Boolean;
 begin
   Result := 0;
+  l_subBufferedImageArray := 0;
   l_imageProcessorInput := p_imageProcessorInput;
   l_cutCanvasFromLeftReduction := p_cutCanvasFromLeftReduction;
   l_cutCanvasFromTopReduction := p_cutCanvasFromTopReduction;
@@ -105,25 +106,28 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_subBufferedImageArray);
     Exit;
   end;
+  jr_freeArray(l_subBufferedImageArray);
   l_subBufferedImageArray := jr_newArray(jr_alen(l_bufferedImageArray));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_subBufferedImageArray);
     Exit;
   end;
   l_size := jr_alen(l_bufferedImageArray);
   l_bufferedImage := 0;
   l_index := 0;
-  jfirst_N68583 := True;
+  jfirst_N68585 := True;
   while True do
   begin
-    if (not jfirst_N68583) then
+    if (not jfirst_N68585) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68583 := False;
+    jfirst_N68585 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -147,8 +151,10 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_subBufferedImageArray);
     Exit;
   end;
   Result := 0;
+  jr_freeArray(l_subBufferedImageArray);
 end;
 

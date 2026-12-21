@@ -91,9 +91,10 @@ var
   l_size: Integer;
   l_bufferedImage: Integer;
   l_index: Integer;
-  jfirst_N70438: Boolean;
+  jfirst_N70440: Boolean;
 begin
   Result := 0;
+  l_subBufferedImageArray := 0;
   l_imageProcessorInput := p_imageProcessorInput;
   l_increaseX := p_increaseX;
   l_increaseY := p_increaseY;
@@ -102,31 +103,35 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_subBufferedImageArray);
     Exit;
   end;
   l_bufferedImageArray := jm_getBufferedImageArray_0(l_imageProcessorInput);
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_subBufferedImageArray);
     Exit;
   end;
+  jr_freeArray(l_subBufferedImageArray);
   l_subBufferedImageArray := jr_newArray(jr_alen(l_bufferedImageArray));
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_subBufferedImageArray);
     Exit;
   end;
   l_size := jr_alen(l_bufferedImageArray);
   l_bufferedImage := 0;
   l_index := 0;
-  jfirst_N70438 := True;
+  jfirst_N70440 := True;
   while True do
   begin
-    if (not jfirst_N70438) then
+    if (not jfirst_N70440) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70438 := False;
+    jfirst_N70440 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -150,8 +155,10 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
+    jr_freeArray(l_subBufferedImageArray);
     Exit;
   end;
   Result := 0;
+  jr_freeArray(l_subBufferedImageArray);
 end;
 
