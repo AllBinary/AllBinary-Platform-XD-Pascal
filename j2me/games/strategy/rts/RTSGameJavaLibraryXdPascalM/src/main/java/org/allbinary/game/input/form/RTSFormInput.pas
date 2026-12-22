@@ -60,7 +60,7 @@ var
   l_groupInterfaceArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N85096: Boolean;
+  jfirst_N85102: Boolean;
 begin
   Result := 0;
   l_groupInterfaceArray := p_groupInterfaceArray;
@@ -73,14 +73,14 @@ begin
   RTSFormInput__initFields(this);
   l_size := jr_alen(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this));
   l_index := 0;
-  jfirst_N85096 := True;
+  jfirst_N85102 := True;
   while True do
   begin
-    if (not jfirst_N85096) then
+    if (not jfirst_N85102) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N85096 := False;
+    jfirst_N85102 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

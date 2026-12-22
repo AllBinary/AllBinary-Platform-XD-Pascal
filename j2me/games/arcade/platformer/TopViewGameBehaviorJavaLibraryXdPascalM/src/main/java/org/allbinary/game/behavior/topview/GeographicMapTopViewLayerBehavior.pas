@@ -189,7 +189,7 @@ var
   l_size: Integer;
   l_basicTopViewGeographicMapCellTypeFactory: Integer;
   l_index: Integer;
-  jfirst_N72580: Boolean;
+  jfirst_N72586: Boolean;
 begin
   Result := 0;
   l_geographicMapInterfaceArray := p_geographicMapInterfaceArray;
@@ -197,14 +197,14 @@ begin
   l_size := jr_alen(l_geographicMapInterfaceArray);
   l_basicTopViewGeographicMapCellTypeFactory := 0;
   l_index := 0;
-  jfirst_N72580 := True;
+  jfirst_N72586 := True;
   while True do
   begin
-    if (not jfirst_N72580) then
+    if (not jfirst_N72586) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72580 := False;
+    jfirst_N72586 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -235,7 +235,7 @@ var
   l_size: Integer;
   l_basicTopViewGeographicMapCellTypeFactory: Integer;
   l_index: Integer;
-  jfirst_N72945: Boolean;
+  jfirst_N72951: Boolean;
 begin
   Result := 0;
   l_geographicMapInterfaceArray := p_geographicMapInterfaceArray;
@@ -243,14 +243,14 @@ begin
   l_size := jr_alen(l_geographicMapInterfaceArray);
   l_basicTopViewGeographicMapCellTypeFactory := 0;
   l_index := 0;
-  jfirst_N72945 := True;
+  jfirst_N72951 := True;
   while True do
   begin
-    if (not jfirst_N72945) then
+    if (not jfirst_N72951) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72945 := False;
+    jfirst_N72951 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

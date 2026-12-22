@@ -398,7 +398,7 @@ var
   l_raceTrackGeographicMapCellTypeFactory: Integer;
   l_geographicMapCellType: Integer;
   l_index: Integer;
-  jfirst_N93689: Boolean;
+  jfirst_N93695: Boolean;
   l_cost: Integer;
   l_capital: Integer;
   l_stringBuffer: Integer;
@@ -472,10 +472,10 @@ begin
   end;
   l_geographicMapCellType := 0;
   l_index := jm_size_0(l_list);
-  jfirst_N93689 := True;
+  jfirst_N93695 := True;
   while True do
   begin
-    jfirst_N93689 := False;
+    jfirst_N93695 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

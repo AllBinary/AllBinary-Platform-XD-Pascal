@@ -58,7 +58,7 @@ var
   l_artificialIntelligenceInterfaceArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70267: Boolean;
+  jfirst_N70273: Boolean;
 begin
   Result := 0;
   l_allBinaryLayerManager := p_allBinaryLayerManager;
@@ -70,14 +70,14 @@ begin
   end;
   l_size := jr_alen(l_artificialIntelligenceInterfaceArray);
   l_index := 0;
-  jfirst_N70267 := True;
+  jfirst_N70273 := True;
   while True do
   begin
-    if (not jfirst_N70267) then
+    if (not jfirst_N70273) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70267 := False;
+    jfirst_N70273 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

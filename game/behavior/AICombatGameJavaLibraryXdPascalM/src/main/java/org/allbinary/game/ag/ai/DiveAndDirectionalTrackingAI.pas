@@ -732,6 +732,12 @@ begin
       Result := 0;
       Exit;
     end;
+    jm_clear_0(DiveAndDirectionalTrackingAI__uget_list(this));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
   end;
   Result := 0;
 end;

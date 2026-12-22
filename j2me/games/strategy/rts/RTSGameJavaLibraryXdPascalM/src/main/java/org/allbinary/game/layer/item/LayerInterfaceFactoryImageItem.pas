@@ -75,7 +75,7 @@ var
   l_x: Integer;
   l_y: Integer;
   l_index: Integer;
-  jfirst_N76049: Boolean;
+  jfirst_N76096: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -88,10 +88,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this));
-  jfirst_N76049 := True;
+  jfirst_N76096 := True;
   while True do
   begin
-    jfirst_N76049 := False;
+    jfirst_N76096 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

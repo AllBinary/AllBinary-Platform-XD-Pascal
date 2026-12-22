@@ -136,27 +136,27 @@ end;
 function Waypoint__m_releaseCachedPaths_0(this: Integer): Integer;
 var
   l_columnIndex: Integer;
-  jfirst_N80685: Boolean;
+  jfirst_N80691: Boolean;
   l_rowIndex: Integer;
-  jfirst_N80693: Boolean;
+  jfirst_N80699: Boolean;
   l_pathsList: Integer;
 begin
   Result := 0;
   l_columnIndex := jr_alen(Waypoint__uget_paths(this));
-  jfirst_N80685 := True;
+  jfirst_N80691 := True;
   while True do
   begin
-    jfirst_N80685 := False;
+    jfirst_N80691 := False;
     l_columnIndex := l_columnIndex - 1;
     if (not (l_columnIndex >= 0)) then
     begin
       Break;
     end;
     l_rowIndex := jr_alen(Waypoint__uget_paths(this));
-    jfirst_N80693 := True;
+    jfirst_N80699 := True;
     while True do
     begin
-      jfirst_N80693 := False;
+      jfirst_N80699 := False;
       l_rowIndex := l_rowIndex - 1;
       if (not (l_rowIndex >= 0)) then
       begin
@@ -233,7 +233,7 @@ var
   l_startGeographicMapCellPosition: Integer;
   l_endGeographicMapCellPosition: Integer;
   l_index: Integer;
-  jfirst_N81563: Boolean;
+  jfirst_N81569: Boolean;
 begin
   Result := 0;
   l_startGeographicMapCellPosition := p_startGeographicMapCellPosition;
@@ -246,14 +246,14 @@ begin
   if (l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) then
   begin
     l_index := (jm_size_0(Waypoint__uget_endList(this)) - 1);
-    jfirst_N81563 := True;
+    jfirst_N81569 := True;
     while True do
     begin
-      if (not jfirst_N81563) then
+      if (not jfirst_N81569) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N81563 := False;
+      jfirst_N81569 := False;
       if (not (l_index >= 0)) then
       begin
         Break;
@@ -424,26 +424,26 @@ end;
 function Waypoint__m_clearPaths_0(this: Integer): Integer;
 var
   l_columnIndex: Integer;
-  jfirst_N83184: Boolean;
+  jfirst_N83190: Boolean;
   l_rowIndex: Integer;
-  jfirst_N83192: Boolean;
+  jfirst_N83198: Boolean;
 begin
   Result := 0;
   l_columnIndex := jr_alen(Waypoint__uget_paths(this));
-  jfirst_N83184 := True;
+  jfirst_N83190 := True;
   while True do
   begin
-    jfirst_N83184 := False;
+    jfirst_N83190 := False;
     l_columnIndex := l_columnIndex - 1;
     if (not (l_columnIndex >= 0)) then
     begin
       Break;
     end;
     l_rowIndex := jr_alen(Waypoint__uget_paths(this));
-    jfirst_N83192 := True;
+    jfirst_N83198 := True;
     while True do
     begin
-      jfirst_N83192 := False;
+      jfirst_N83198 := False;
       l_rowIndex := l_rowIndex - 1;
       if (not (l_rowIndex >= 0)) then
       begin

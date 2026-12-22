@@ -109,7 +109,7 @@ var
   l_foregroundBasicColor: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N86691: Boolean;
+  jfirst_N86732: Boolean;
 begin
   Result := 0;
   l_title := p_title;
@@ -136,14 +136,14 @@ begin
   end;
   l_size := jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this));
   l_index := 0;
-  jfirst_N86691 := True;
+  jfirst_N86732 := True;
   while True do
   begin
-    if (not jfirst_N86691) then
+    if (not jfirst_N86732) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N86691 := False;
+    jfirst_N86732 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -830,7 +830,7 @@ var
   l_preResourceImageUtil: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N92017: Boolean;
+  jfirst_N92058: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -854,14 +854,14 @@ begin
   end;
   l_size := jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this));
   l_index := 0;
-  jfirst_N92017 := True;
+  jfirst_N92058 := True;
   while True do
   begin
-    if (not jfirst_N92017) then
+    if (not jfirst_N92058) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N92017 := False;
+    jfirst_N92058 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -894,7 +894,7 @@ var
   l_preResourceImageUtil: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N92532: Boolean;
+  jfirst_N92573: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -924,14 +924,14 @@ begin
   end;
   l_size := jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this));
   l_index := 0;
-  jfirst_N92532 := True;
+  jfirst_N92573 := True;
   while True do
   begin
-    if (not jfirst_N92532) then
+    if (not jfirst_N92573) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N92532 := False;
+    jfirst_N92573 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -100,18 +100,18 @@ end;
 function WeaponLayerArrayLayerCircularStaticPool__m_init_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N72140: Boolean;
+  jfirst_N72146: Boolean;
 begin
   Result := 0;
   l_index := 0;
-  jfirst_N72140 := True;
+  jfirst_N72146 := True;
   while True do
   begin
-    if (not jfirst_N72140) then
+    if (not jfirst_N72146) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72140 := False;
+    jfirst_N72146 := False;
     if (not (l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))) then
     begin
       Break;

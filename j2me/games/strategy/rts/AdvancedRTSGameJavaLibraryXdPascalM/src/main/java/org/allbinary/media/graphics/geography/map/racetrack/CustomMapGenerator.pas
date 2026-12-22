@@ -96,9 +96,9 @@ var
   l_mapArray: Integer;
   l_startIndex2: Integer;
   l_index: Integer;
-  jfirst_N77461: Boolean;
+  jfirst_N77467: Boolean;
   l_index2: Integer;
-  jfirst_N77469: Boolean;
+  jfirst_N77475: Boolean;
 begin
   Result := 0;
   l_mapArray := jm_getMapArray_0(jm_getRaceTrackData_0(CustomMapGenerator__uget_raceTrackGeographicMap(this)));
@@ -114,27 +114,27 @@ begin
     Exit;
   end;
   l_index := (jr_alen(l_mapArray) - 1);
-  jfirst_N77461 := True;
+  jfirst_N77467 := True;
   while True do
   begin
-    if (not jfirst_N77461) then
+    if (not jfirst_N77467) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N77461 := False;
+    jfirst_N77467 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
     end;
     l_index2 := l_startIndex2;
-    jfirst_N77469 := True;
+    jfirst_N77475 := True;
     while True do
     begin
-      if (not jfirst_N77469) then
+      if (not jfirst_N77475) then
       begin
         l_index2 := (l_index2 - 1);
       end;
-      jfirst_N77469 := False;
+      jfirst_N77475 := False;
       if (not (l_index2 >= 0)) then
       begin
         Break;

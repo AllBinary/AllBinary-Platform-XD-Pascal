@@ -340,8 +340,8 @@ var
   l_FONT_ATLAS_1024: Integer;
   l_image: Integer;
   l_FONT_ATLAS_512: Integer;
-  jreturn_N81156: Integer;
-  jreturn_N80253: Integer;
+  jreturn_N81197: Integer;
+  jreturn_N80294: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -421,22 +421,22 @@ begin
           Break;
         end;
       end;
-      jreturn_N81156 := TrueTypeFontUtil__uget_fontImage(this);
+      jreturn_N81197 := TrueTypeFontUtil__uget_fontImage(this);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N81156;
+      Result := jreturn_N81197;
       Exit;
     end
     else
     begin
-      jreturn_N80253 := TrueTypeFontUtil__uget_fontImage(this);
+      jreturn_N80294 := TrueTypeFontUtil__uget_fontImage(this);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N80253;
+      Result := jreturn_N80294;
       Exit;
     end;
     Break;
@@ -480,9 +480,9 @@ var
   l_pixels: Integer;
   l_imageData: Integer;
   l_index: Integer;
-  jfirst_N81928: Boolean;
+  jfirst_N81969: Boolean;
   l_row: Integer;
-  jfirst_N82043: Boolean;
+  jfirst_N82084: Boolean;
   jt_0: Integer;
   jt_1: Integer;
 begin
@@ -530,14 +530,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N81928 := True;
+  jfirst_N81969 := True;
   while True do
   begin
-    if (not jfirst_N81928) then
+    if (not jfirst_N81969) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81928 := False;
+    jfirst_N81969 := False;
     if (not (l_index < jr_alen(l_pixels))) then
     begin
       Break;
@@ -554,14 +554,14 @@ begin
     Exit;
   end;
   l_row := 0;
-  jfirst_N82043 := True;
+  jfirst_N82084 := True;
   while True do
   begin
-    if (not jfirst_N82043) then
+    if (not jfirst_N82084) then
     begin
       l_row := (l_row + 1);
     end;
-    jfirst_N82043 := False;
+    jfirst_N82084 := False;
     if (not (l_row < l_height)) then
     begin
       Break;
@@ -618,7 +618,7 @@ var
   l_x: Integer;
   l_y: Integer;
   l_index: Integer;
-  jfirst_N83063: Boolean;
+  jfirst_N83104: Boolean;
 begin
   Result := 0;
   l_filename := p_filename;
@@ -658,14 +658,14 @@ begin
   l_x := 0;
   l_y := 0;
   l_index := 0;
-  jfirst_N83063 := True;
+  jfirst_N83104 := True;
   while True do
   begin
-    if (not jfirst_N83063) then
+    if (not jfirst_N83104) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83063 := False;
+    jfirst_N83104 := False;
     if (not (l_index < TrueTypeFontUtil__uget_size(this))) then
     begin
       Break;
@@ -746,7 +746,7 @@ var
   l_fontSize: Integer;
   l_commonStrings: Integer;
   l_index: Integer;
-  jfirst_N84211: Boolean;
+  jfirst_N84252: Boolean;
   l_shortPatternIndex: Integer;
   l_w: Integer;
 begin
@@ -760,14 +760,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N84211 := True;
+  jfirst_N84252 := True;
   while True do
   begin
-    if (not jfirst_N84211) then
+    if (not jfirst_N84252) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N84211 := False;
+    jfirst_N84252 := False;
     if (not (l_index < TrueTypeFontUtil__uget_size(this))) then
     begin
       Break;

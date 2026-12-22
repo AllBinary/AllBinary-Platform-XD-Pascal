@@ -88,7 +88,7 @@ var
   l_size: Integer;
   l_name: Integer;
   l_index: Integer;
-  jfirst_N70770: Boolean;
+  jfirst_N70811: Boolean;
 begin
   Result := 0;
   l_image := p_image;
@@ -119,14 +119,14 @@ begin
     end;
     l_name := 0;
     l_index := 0;
-    jfirst_N70770 := True;
+    jfirst_N70811 := True;
     while True do
     begin
-      if (not jfirst_N70770) then
+      if (not jfirst_N70811) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70770 := False;
+      jfirst_N70811 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

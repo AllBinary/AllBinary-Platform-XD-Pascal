@@ -114,7 +114,7 @@ var
   l_point: Integer;
   l_start: Integer;
   l_index: Integer;
-  jfirst_N76946: Boolean;
+  jfirst_N76952: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -163,14 +163,14 @@ begin
         l_point := 0;
         l_start := (l_size - 2);
         l_index := 0;
-        jfirst_N76946 := True;
+        jfirst_N76952 := True;
         while True do
         begin
-          if (not jfirst_N76946) then
+          if (not jfirst_N76952) then
           begin
             l_index := (l_index + 1);
           end;
-          jfirst_N76946 := False;
+          jfirst_N76952 := False;
           if (not (l_index < (l_size - 1))) then
           begin
             Break;

@@ -517,9 +517,9 @@ var
   l_firstColumn: Integer;
   l_firstRow: Integer;
   l_index: Integer;
-  jfirst_N106926: Boolean;
+  jfirst_N106932: Boolean;
   l_index2: Integer;
-  jfirst_N106934: Boolean;
+  jfirst_N106940: Boolean;
   l_geographicMapCellPosition: Integer;
 begin
   Result := 0;
@@ -612,27 +612,27 @@ begin
       l_firstRow := 0;
     end;
     l_index := (l_lastColumn - 1);
-    jfirst_N106926 := True;
+    jfirst_N106932 := True;
     while True do
     begin
-      if (not jfirst_N106926) then
+      if (not jfirst_N106932) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N106926 := False;
+      jfirst_N106932 := False;
       if (not (l_index >= l_firstColumn)) then
       begin
         Break;
       end;
       l_index2 := (l_lastRow - 1);
-      jfirst_N106934 := True;
+      jfirst_N106940 := True;
       while True do
       begin
-        if (not jfirst_N106934) then
+        if (not jfirst_N106940) then
         begin
           l_index2 := (l_index2 - 1);
         end;
-        jfirst_N106934 := False;
+        jfirst_N106940 := False;
         if (not (l_index2 >= l_firstRow)) then
         begin
           Break;
@@ -756,7 +756,7 @@ var
   l_shortestDistance: Integer;
   l_currentDistance: Integer;
   l_index: Integer;
-  jfirst_N107960: Boolean;
+  jfirst_N107966: Boolean;
   l_geographicMapCellPositionBasicArrayList: Integer;
   l_geographicMapCellPosition: Integer;
 begin
@@ -772,14 +772,14 @@ begin
   l_shortestDistance := Integer__sget_MAX_VALUE();
   l_currentDistance := Integer__sget_MAX_VALUE();
   l_index := (jm_size_0(l_pathsList) - 1);
-  jfirst_N107960 := True;
+  jfirst_N107966 := True;
   while True do
   begin
-    if (not jfirst_N107960) then
+    if (not jfirst_N107966) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N107960 := False;
+    jfirst_N107966 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -1302,7 +1302,7 @@ var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N112425: Boolean;
+  jfirst_N112431: Boolean;
   l_anyType: Integer;
   l_key: Integer;
 begin
@@ -1321,14 +1321,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N112425 := True;
+  jfirst_N112431 := True;
   while True do
   begin
-    if (not jfirst_N112425) then
+    if (not jfirst_N112431) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N112425 := False;
+    jfirst_N112431 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -1855,7 +1855,7 @@ var
   l_targetAngle: Integer;
   l_list: Integer;
   l_index: Integer;
-  jfirst_N117390: Boolean;
+  jfirst_N117396: Boolean;
   l_steeringVisitor: Integer;
   l_anyType: Integer;
 begin
@@ -1872,14 +1872,14 @@ begin
   if (jm_size_0(l_list) > 0) then
   begin
     l_index := (jm_size_0(l_list) - 1);
-    jfirst_N117390 := True;
+    jfirst_N117396 := True;
     while True do
     begin
-      if (not jfirst_N117390) then
+      if (not jfirst_N117396) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N117390 := False;
+      jfirst_N117396 := False;
       if (not (l_index >= 0)) then
       begin
         Break;

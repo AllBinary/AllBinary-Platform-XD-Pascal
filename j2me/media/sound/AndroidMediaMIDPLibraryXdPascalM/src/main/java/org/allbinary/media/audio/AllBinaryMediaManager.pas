@@ -167,7 +167,7 @@ var
   l_player2: Integer;
   l_androidMediaPlayerWrapper: Integer;
   l_i: Integer;
-  jfirst_N76459: Boolean;
+  jfirst_N76470: Boolean;
 begin
   Result := 0;
   AllBinaryMediaManager__clinit();
@@ -208,14 +208,14 @@ begin
     l_player2 := 0;
     l_androidMediaPlayerWrapper := 0;
     l_i := 0;
-    jfirst_N76459 := True;
+    jfirst_N76470 := True;
     while True do
     begin
-      if (not jfirst_N76459) then
+      if (not jfirst_N76470) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N76459 := False;
+      jfirst_N76470 := False;
       if (not (l_i < jr_alen(l_soundInterfaceArray))) then
       begin
         Break;
@@ -291,7 +291,7 @@ function AllBinaryMediaManager__s_createPlayer_1__pS(p_resource: Integer): Integ
 var
   l_resource: Integer;
   l_logUtil: Integer;
-  jreturn_N77292: Integer;
+  jreturn_N77303: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -308,12 +308,12 @@ begin
   begin
     while True do
     begin
-      jreturn_N77292 := AndroidMediaPlayerWrapper__new_1(l_resource);
+      jreturn_N77303 := AndroidMediaPlayerWrapper__new_1(l_resource);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N77292;
+      Result := jreturn_N77303;
       Exit;
     end;
     if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -144,7 +144,7 @@ var
   l_layerInterface: Integer;
   l_charArray: Integer;
   l_index: Integer;
-  jfirst_N73093: Boolean;
+  jfirst_N73099: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -169,14 +169,14 @@ begin
   l_layerInterface := 0;
   l_charArray := 0;
   l_index := CountedLayersHudPaintable__uget_startIndex(this);
-  jfirst_N73093 := True;
+  jfirst_N73099 := True;
   while True do
   begin
-    if (not jfirst_N73093) then
+    if (not jfirst_N73099) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73093 := False;
+    jfirst_N73099 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -248,7 +248,7 @@ var
   l_size: Integer;
   l_imageArray: Integer;
   l_index: Integer;
-  jfirst_N79856: Boolean;
+  jfirst_N79897: Boolean;
 begin
   Result := 0;
   l_originalImageArray := p_originalImageArray;
@@ -266,14 +266,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N79856 := True;
+  jfirst_N79897 := True;
   while True do
   begin
-    if (not jfirst_N79856) then
+    if (not jfirst_N79897) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79856 := False;
+    jfirst_N79897 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -414,19 +414,19 @@ function ImageModifierUtil__m_reset_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N81734: Boolean;
+  jfirst_N81775: Boolean;
 begin
   Result := 0;
   l_size := jr_alen(ImageModifierUtil__uget_alphaArray(this));
   l_index := 0;
-  jfirst_N81734 := True;
+  jfirst_N81775 := True;
   while True do
   begin
-    if (not jfirst_N81734) then
+    if (not jfirst_N81775) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81734 := False;
+    jfirst_N81775 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

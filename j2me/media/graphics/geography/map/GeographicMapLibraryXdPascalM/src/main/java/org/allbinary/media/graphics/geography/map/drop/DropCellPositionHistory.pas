@@ -112,20 +112,20 @@ var
   l_list: Integer;
   l_layerInterface: Integer;
   l_index: Integer;
-  jfirst_N69171: Boolean;
+  jfirst_N69177: Boolean;
 begin
   Result := 0;
   l_list := p_list;
   l_layerInterface := p_layerInterface;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N69171 := True;
+  jfirst_N69177 := True;
   while True do
   begin
-    if (not jfirst_N69171) then
+    if (not jfirst_N69177) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N69171 := False;
+    jfirst_N69177 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -239,19 +239,19 @@ function DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayLi
 var
   l_list: Integer;
   l_index: Integer;
-  jfirst_N70017: Boolean;
+  jfirst_N70023: Boolean;
 begin
   Result := 0;
   l_list := p_list;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N70017 := True;
+  jfirst_N70023 := True;
   while True do
   begin
-    if (not jfirst_N70017) then
+    if (not jfirst_N70023) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N70017 := False;
+    jfirst_N70023 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -275,20 +275,20 @@ var
   l_list: Integer;
   l_cellPosition: Integer;
   l_index: Integer;
-  jfirst_N70268: Boolean;
+  jfirst_N70274: Boolean;
 begin
   Result := 0;
   l_list := p_list;
   l_cellPosition := 0;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N70268 := True;
+  jfirst_N70274 := True;
   while True do
   begin
-    if (not jfirst_N70268) then
+    if (not jfirst_N70274) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N70268 := False;
+    jfirst_N70274 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

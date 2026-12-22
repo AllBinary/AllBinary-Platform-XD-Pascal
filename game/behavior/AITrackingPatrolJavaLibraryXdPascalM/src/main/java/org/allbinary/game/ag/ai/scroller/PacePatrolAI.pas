@@ -160,7 +160,7 @@ var
   l_directionCompositeInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79449: Boolean;
+  jfirst_N79455: Boolean;
   l_x: Integer;
   l_y: Integer;
   l_yDistance: Integer;
@@ -192,14 +192,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N79449 := True;
+  jfirst_N79455 := True;
   while True do
   begin
-    if (not jfirst_N79449) then
+    if (not jfirst_N79455) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79449 := False;
+    jfirst_N79455 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -86,7 +86,7 @@ var
   l_list: Integer;
   l_unitWaypointBehavior: Integer;
   l_index: Integer;
-  jfirst_N79166: Boolean;
+  jfirst_N79172: Boolean;
   l_ownedWaypointLayer: Integer;
   l_waypointLayer: Integer;
   l_e: Integer;
@@ -108,14 +108,14 @@ begin
       Break;
     end;
     l_index := (jm_size_0(l_list) - 1);
-    jfirst_N79166 := True;
+    jfirst_N79172 := True;
     while True do
     begin
-      if (not jfirst_N79166) then
+      if (not jfirst_N79172) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N79166 := False;
+      jfirst_N79172 := False;
       if (not (l_index >= 0)) then
       begin
         Break;

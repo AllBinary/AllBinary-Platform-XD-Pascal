@@ -127,7 +127,7 @@ var
   l_size: Integer;
   l_partInterface: Integer;
   l_index: Integer;
-  jfirst_N81492: Boolean;
+  jfirst_N81498: Boolean;
 begin
   Result := 0;
   l_rtsLayer := p_rtsLayer;
@@ -146,10 +146,10 @@ begin
   l_size := jr_alen(l_partInterfaceArray);
   l_partInterface := 0;
   l_index := l_size;
-  jfirst_N81492 := True;
+  jfirst_N81498 := True;
   while True do
   begin
-    jfirst_N81492 := False;
+    jfirst_N81498 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -186,7 +186,7 @@ var
   l_size: Integer;
   l_partInterface: Integer;
   l_index: Integer;
-  jfirst_N81946: Boolean;
+  jfirst_N81952: Boolean;
 begin
   Result := 0;
   l_rtsLayer := p_rtsLayer;
@@ -205,10 +205,10 @@ begin
   l_size := jr_alen(l_partInterfaceArray);
   l_partInterface := 0;
   l_index := l_size;
-  jfirst_N81946 := True;
+  jfirst_N81952 := True;
   while True do
   begin
-    jfirst_N81946 := False;
+    jfirst_N81952 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -278,7 +278,7 @@ var
   l_partInterface: Integer;
   l_weaponProperties: Integer;
   l_index: Integer;
-  jfirst_N82836: Boolean;
+  jfirst_N82842: Boolean;
 begin
   Result := 0;
   l_rtsLayer := p_rtsLayer;
@@ -293,14 +293,14 @@ begin
   l_partInterface := 0;
   l_weaponProperties := 0;
   l_index := (l_size - 1);
-  jfirst_N82836 := True;
+  jfirst_N82842 := True;
   while True do
   begin
-    if (not jfirst_N82836) then
+    if (not jfirst_N82842) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N82836 := False;
+    jfirst_N82842 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -340,7 +340,7 @@ var
   l_downgradeWeaponCost: Integer;
   l_currentWeaponCost: Integer;
   l_index: Integer;
-  jfirst_N83326: Boolean;
+  jfirst_N83332: Boolean;
 begin
   Result := 0;
   l_rtsLayer := p_rtsLayer;
@@ -357,14 +357,14 @@ begin
   l_downgradeWeaponCost := 0;
   l_currentWeaponCost := 0;
   l_index := (l_size - 1);
-  jfirst_N83326 := True;
+  jfirst_N83332 := True;
   while True do
   begin
-    if (not jfirst_N83326) then
+    if (not jfirst_N83332) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N83326 := False;
+    jfirst_N83332 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -417,7 +417,7 @@ var
   l_upgradedWeaponCost: Integer;
   l_currentWeaponCost: Integer;
   l_index: Integer;
-  jfirst_N84089: Boolean;
+  jfirst_N84095: Boolean;
 begin
   Result := 0;
   l_rtsLayer := p_rtsLayer;
@@ -434,14 +434,14 @@ begin
   l_upgradedWeaponCost := 0;
   l_currentWeaponCost := 0;
   l_index := (l_size - 1);
-  jfirst_N84089 := True;
+  jfirst_N84095 := True;
   while True do
   begin
-    if (not jfirst_N84089) then
+    if (not jfirst_N84095) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N84089 := False;
+    jfirst_N84095 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -487,20 +487,20 @@ var
   l_list: Integer;
   l_rtsLayer: Integer;
   l_index: Integer;
-  jfirst_N84608: Boolean;
+  jfirst_N84614: Boolean;
 begin
   Result := 0;
   l_list := p_list;
   l_rtsLayer := 0;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N84608 := True;
+  jfirst_N84614 := True;
   while True do
   begin
-    if (not jfirst_N84608) then
+    if (not jfirst_N84614) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N84608 := False;
+    jfirst_N84614 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

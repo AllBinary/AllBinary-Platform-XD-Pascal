@@ -95,7 +95,7 @@ var
   l_endList: Integer;
   l_endGeographicMapCellPosition: Integer;
   l_index: Integer;
-  jfirst_N79741: Boolean;
+  jfirst_N79747: Boolean;
 begin
   Result := 0;
   l_startGeographicMapCellPosition := p_startGeographicMapCellPosition;
@@ -114,14 +114,14 @@ begin
   if (l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) then
   begin
     l_index := (jm_size_0(l_endList) - 1);
-    jfirst_N79741 := True;
+    jfirst_N79747 := True;
     while True do
     begin
-      if (not jfirst_N79741) then
+      if (not jfirst_N79747) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N79741 := False;
+      jfirst_N79747 := False;
       if (not (l_index >= 0)) then
       begin
         Break;

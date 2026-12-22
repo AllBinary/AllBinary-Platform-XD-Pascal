@@ -155,7 +155,7 @@ var
   l_objectArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N74025: Boolean;
+  jfirst_N74066: Boolean;
 begin
   Result := 0;
   jm_setStartTimeTNT_0(ImageWaitCompleteUtil__uget_allTimeDelayHelper(this));
@@ -184,14 +184,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N74025 := True;
+  jfirst_N74066 := True;
   while True do
   begin
-    if (not jfirst_N74025) then
+    if (not jfirst_N74066) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74025 := False;
+    jfirst_N74066 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

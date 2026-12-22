@@ -179,12 +179,12 @@ var
   l_geographicMapCellPosition: Integer;
   l_pathFindingInfo: Integer;
   l_multipassState: Integer;
-  jreturn_N81164: Integer;
+  jreturn_N81170: Integer;
   l_geographicMapCompositeInterface: Integer;
   l_geographicMapInterface: Integer;
   l_list: Integer;
-  jreturn_N81536: Integer;
-  jreturn_N81551: Integer;
+  jreturn_N81542: Integer;
+  jreturn_N81557: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -201,12 +201,12 @@ begin
       begin
         Break;
       end;
-      jreturn_N81164 := jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
+      jreturn_N81170 := jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N81164;
+      Result := jreturn_N81170;
       Exit;
     end;
     l_geographicMapCompositeInterface := MultipassNoCacheWaypoint__uget_allBinaryGameLayerManagerP(this);
@@ -230,20 +230,20 @@ begin
           Break;
         end;
       end;
-      jreturn_N81536 := l_list;
+      jreturn_N81542 := l_list;
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N81536;
+      Result := jreturn_N81542;
       Exit;
     end;
-    jreturn_N81551 := jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
+    jreturn_N81557 := jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N81551;
+    Result := jreturn_N81557;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -278,7 +278,7 @@ var
   l_endList: Integer;
   l_endGeographicMapCellPosition: Integer;
   l_index: Integer;
-  jfirst_N82035: Boolean;
+  jfirst_N82041: Boolean;
 begin
   Result := 0;
   l_startGeographicMapCellPosition := p_startGeographicMapCellPosition;
@@ -297,14 +297,14 @@ begin
   if (l_startGeographicMapCellPosition = l_endGeographicMapCellPosition) then
   begin
     l_index := (jm_size_0(l_endList) - 1);
-    jfirst_N82035 := True;
+    jfirst_N82041 := True;
     while True do
     begin
-      if (not jfirst_N82035) then
+      if (not jfirst_N82041) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N82035 := False;
+      jfirst_N82041 := False;
       if (not (l_index >= 0)) then
       begin
         Break;

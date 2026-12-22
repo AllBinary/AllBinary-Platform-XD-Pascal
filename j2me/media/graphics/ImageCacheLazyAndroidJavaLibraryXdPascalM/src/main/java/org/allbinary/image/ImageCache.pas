@@ -270,7 +270,7 @@ var
   l_resourceStringArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77808: Boolean;
+  jfirst_N77849: Boolean;
 begin
   Result := 0;
   l_key := p_key;
@@ -283,14 +283,14 @@ begin
   l_resourceStringArray := jgetf_resourceStringArray(l_gdResources);
   l_size := jr_alen(l_resourceStringArray);
   l_index := 0;
-  jfirst_N77808 := True;
+  jfirst_N77849 := True;
   while True do
   begin
-    if (not jfirst_N77808) then
+    if (not jfirst_N77849) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77808 := False;
+    jfirst_N77849 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

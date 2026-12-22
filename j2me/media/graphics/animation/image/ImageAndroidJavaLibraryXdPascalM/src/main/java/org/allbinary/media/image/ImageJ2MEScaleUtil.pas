@@ -73,7 +73,7 @@ var
   l_width: Integer;
   l_height: Integer;
   l_index: Integer;
-  jfirst_N71869: Boolean;
+  jfirst_N71910: Boolean;
   l_image: Integer;
 begin
   Result := 0;
@@ -81,14 +81,14 @@ begin
   l_width := p_width;
   l_height := p_height;
   l_index := 0;
-  jfirst_N71869 := True;
+  jfirst_N71910 := True;
   while True do
   begin
-    if (not jfirst_N71869) then
+    if (not jfirst_N71910) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71869 := False;
+    jfirst_N71910 := False;
     if (not (l_index < jr_alen(l_images))) then
     begin
       Break;

@@ -132,17 +132,17 @@ function ViewPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this
 var
   l_eventObject: Integer;
   l_index: Integer;
-  jfirst_N69709: Boolean;
+  jfirst_N69715: Boolean;
   l_layerInterface: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_index := jm_size_0(ViewPositionEventHandler__uget_list(this));
-  jfirst_N69709 := True;
+  jfirst_N69715 := True;
   while True do
   begin
-    jfirst_N69709 := False;
+    jfirst_N69715 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

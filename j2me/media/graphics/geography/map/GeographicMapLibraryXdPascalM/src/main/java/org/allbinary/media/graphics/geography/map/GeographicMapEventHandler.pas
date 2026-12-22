@@ -131,16 +131,16 @@ end;
 function GeographicMapEventHandler__m_fireEvent_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N69984: Boolean;
+  jfirst_N69990: Boolean;
   l_gameLayer: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_index := jm_size_0(GeographicMapEventHandler__uget_list(this));
-  jfirst_N69984 := True;
+  jfirst_N69990 := True;
   while True do
   begin
-    jfirst_N69984 := False;
+    jfirst_N69990 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

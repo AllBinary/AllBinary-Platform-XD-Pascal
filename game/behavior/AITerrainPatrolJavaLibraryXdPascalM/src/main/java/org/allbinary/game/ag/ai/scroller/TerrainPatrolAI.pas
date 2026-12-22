@@ -105,7 +105,7 @@ var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71688: Boolean;
+  jfirst_N71694: Boolean;
   l_terrainEvent: Integer;
   l_basicTerrainInfo: Integer;
   l_angle: Integer;
@@ -124,14 +124,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71688 := True;
+  jfirst_N71694 := True;
   while True do
   begin
-    if (not jfirst_N71688) then
+    if (not jfirst_N71694) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71688 := False;
+    jfirst_N71694 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

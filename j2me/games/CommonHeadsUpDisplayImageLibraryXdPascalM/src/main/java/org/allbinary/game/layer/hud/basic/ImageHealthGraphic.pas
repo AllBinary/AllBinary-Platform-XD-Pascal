@@ -27,10 +27,10 @@ var
   l_direction: Integer;
   l_imageCacheFactory: Integer;
   l_numOfHealth: Integer;
-  jfirst_N71214: Boolean;
-  jfirst_N71372: Boolean;
+  jfirst_N71255: Boolean;
+  jfirst_N71413: Boolean;
   l_index: Integer;
-  jfirst_N71380: Boolean;
+  jfirst_N71421: Boolean;
 begin
   Result := 0;
   l_animationInterface := p_animationInterface;
@@ -57,14 +57,14 @@ begin
     Exit;
   end;
   l_numOfHealth := 0;
-  jfirst_N71214 := True;
+  jfirst_N71255 := True;
   while True do
   begin
-    if (not jfirst_N71214) then
+    if (not jfirst_N71255) then
     begin
       l_numOfHealth := (l_numOfHealth + 1);
     end;
-    jfirst_N71214 := False;
+    jfirst_N71255 := False;
     if (not (l_numOfHealth <= ImageHealthGraphic__uget_max(this))) then
     begin
       Break;
@@ -81,27 +81,27 @@ begin
     Exit;
   end;
   l_numOfHealth := 0;
-  jfirst_N71372 := True;
+  jfirst_N71413 := True;
   while True do
   begin
-    if (not jfirst_N71372) then
+    if (not jfirst_N71413) then
     begin
       l_numOfHealth := (l_numOfHealth + 1);
     end;
-    jfirst_N71372 := False;
+    jfirst_N71413 := False;
     if (not (l_numOfHealth <= ImageHealthGraphic__uget_max(this))) then
     begin
       Break;
     end;
     l_index := 0;
-    jfirst_N71380 := True;
+    jfirst_N71421 := True;
     while True do
     begin
-      if (not jfirst_N71380) then
+      if (not jfirst_N71421) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71380 := False;
+      jfirst_N71421 := False;
       if (not (l_index < l_numOfHealth)) then
       begin
         Break;

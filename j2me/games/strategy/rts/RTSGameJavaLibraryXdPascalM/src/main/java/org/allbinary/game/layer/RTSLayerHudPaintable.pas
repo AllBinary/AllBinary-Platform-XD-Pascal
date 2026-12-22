@@ -147,7 +147,7 @@ var
   l_graphics: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77881: Boolean;
+  jfirst_N77887: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -159,14 +159,14 @@ begin
   end;
   l_size := jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this));
   l_index := 0;
-  jfirst_N77881 := True;
+  jfirst_N77887 := True;
   while True do
   begin
-    if (not jfirst_N77881) then
+    if (not jfirst_N77887) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77881 := False;
+    jfirst_N77887 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

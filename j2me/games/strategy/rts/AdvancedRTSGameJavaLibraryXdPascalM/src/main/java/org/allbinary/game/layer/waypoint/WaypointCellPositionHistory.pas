@@ -106,20 +106,20 @@ var
   l_list: Integer;
   l_layerInterface: Integer;
   l_index: Integer;
-  jfirst_N68984: Boolean;
+  jfirst_N68990: Boolean;
 begin
   Result := 0;
   l_list := p_list;
   l_layerInterface := p_layerInterface;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N68984 := True;
+  jfirst_N68990 := True;
   while True do
   begin
-    if (not jfirst_N68984) then
+    if (not jfirst_N68990) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N68984 := False;
+    jfirst_N68990 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -233,19 +233,19 @@ function WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArr
 var
   l_list: Integer;
   l_index: Integer;
-  jfirst_N69795: Boolean;
+  jfirst_N69801: Boolean;
 begin
   Result := 0;
   l_list := p_list;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N69795 := True;
+  jfirst_N69801 := True;
   while True do
   begin
-    if (not jfirst_N69795) then
+    if (not jfirst_N69801) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N69795 := False;
+    jfirst_N69801 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

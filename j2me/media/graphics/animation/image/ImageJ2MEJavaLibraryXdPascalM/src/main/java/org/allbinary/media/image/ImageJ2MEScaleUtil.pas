@@ -74,7 +74,7 @@ var
   l_height: Integer;
   l_scaledImages: Integer;
   l_index: Integer;
-  jfirst_N70350: Boolean;
+  jfirst_N70391: Boolean;
 begin
   Result := 0;
   l_images := p_images;
@@ -87,10 +87,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(l_images);
-  jfirst_N70350 := True;
+  jfirst_N70391 := True;
   while True do
   begin
-    jfirst_N70350 := False;
+    jfirst_N70391 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -125,9 +125,9 @@ var
   l_dx: Integer;
   l_dy: Integer;
   l_index: Integer;
-  jfirst_N71193: Boolean;
+  jfirst_N71234: Boolean;
   l_index2: Integer;
-  jfirst_N71252: Boolean;
+  jfirst_N71293: Boolean;
   jt_0: Integer;
   jt_1: Integer;
   l_scaledImage: Integer;
@@ -172,10 +172,10 @@ begin
   l_dx := 0;
   l_dy := 0;
   l_index := l_height;
-  jfirst_N71193 := True;
+  jfirst_N71234 := True;
   while True do
   begin
-    jfirst_N71193 := False;
+    jfirst_N71234 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -183,10 +183,10 @@ begin
     end;
     l_dy := jishr(((l_index * l_heightRatioFactor)), 3);
     l_index2 := l_width;
-    jfirst_N71252 := True;
+    jfirst_N71293 := True;
     while True do
     begin
-      jfirst_N71252 := False;
+      jfirst_N71293 := False;
       l_index2 := l_index2 - 1;
       if (not (l_index2 >= 0)) then
       begin

@@ -169,19 +169,19 @@ function UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources(this: Intege
 var
   l_basicGameResources: Integer;
   l_index: Integer;
-  jfirst_N79056: Boolean;
+  jfirst_N79103: Boolean;
 begin
   Result := 0;
   l_basicGameResources := p_basicGameResources;
   l_index := (jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1);
-  jfirst_N79056 := True;
+  jfirst_N79103 := True;
   while True do
   begin
-    if (not jfirst_N79056) then
+    if (not jfirst_N79103) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N79056 := False;
+    jfirst_N79103 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

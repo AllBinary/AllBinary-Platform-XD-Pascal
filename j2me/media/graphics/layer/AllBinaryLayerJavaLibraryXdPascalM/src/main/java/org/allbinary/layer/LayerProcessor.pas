@@ -100,7 +100,7 @@ var
   l_layerManager: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69948: Boolean;
+  jfirst_N69954: Boolean;
 begin
   Result := 0;
   l_allBinaryLayerManager := p_allBinaryLayerManager;
@@ -117,14 +117,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69948 := True;
+  jfirst_N69954 := True;
   while True do
   begin
-    if (not jfirst_N69948) then
+    if (not jfirst_N69954) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69948 := False;
+    jfirst_N69954 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -74,7 +74,7 @@ var
   l_startIndex: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69986: Boolean;
+  jfirst_N69992: Boolean;
   l_collidableInterfaceCompositeInterface2: Integer;
 begin
   Result := 0;
@@ -88,14 +88,14 @@ begin
     Exit;
   end;
   l_index := (l_startIndex + 1);
-  jfirst_N69986 := True;
+  jfirst_N69992 := True;
   while True do
   begin
-    if (not jfirst_N69986) then
+    if (not jfirst_N69992) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69986 := False;
+    jfirst_N69992 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

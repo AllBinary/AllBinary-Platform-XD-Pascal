@@ -470,9 +470,9 @@ var
   l_ownerLayer: Integer;
   l_allbinaryLayer: Integer;
   l_clear: Integer;
-  jreturn_N87306: Integer;
-  jreturn_N87337: Integer;
-  jreturn_N87368: Integer;
+  jreturn_N87312: Integer;
+  jreturn_N87343: Integer;
+  jreturn_N87374: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -506,28 +506,28 @@ begin
         begin
           Break;
         end;
-        jreturn_N87306 := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+        jreturn_N87312 := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
         if (jexc <> 0) then
         begin
           Break;
         end;
-        Result := jreturn_N87306;
+        Result := jreturn_N87312;
         Exit;
       end;
-      jreturn_N87337 := jgetf_TRUE(BooleanFactory__s_getInstance_0());
+      jreturn_N87343 := jgetf_TRUE(BooleanFactory__s_getInstance_0());
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N87337;
+      Result := jreturn_N87343;
       Exit;
     end;
-    jreturn_N87368 := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    jreturn_N87374 := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N87368;
+    Result := jreturn_N87374;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

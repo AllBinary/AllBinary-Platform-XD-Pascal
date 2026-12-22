@@ -80,7 +80,7 @@ var
   l_geographicMapInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N81699: Boolean;
+  jfirst_N81705: Boolean;
 begin
   Result := 0;
   l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
@@ -99,14 +99,14 @@ begin
   end;
   l_size := jr_alen(CompositeRTSFormInput__uget_rtsFormInputArray(this));
   l_index := 0;
-  jfirst_N81699 := True;
+  jfirst_N81705 := True;
   while True do
   begin
-    if (not jfirst_N81699) then
+    if (not jfirst_N81705) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81699 := False;
+    jfirst_N81705 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

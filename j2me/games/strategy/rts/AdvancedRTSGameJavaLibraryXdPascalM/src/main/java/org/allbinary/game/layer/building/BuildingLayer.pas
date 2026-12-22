@@ -550,9 +550,9 @@ var
   l_surroundGeographicMapCellPosition: Integer;
   l_list: Integer;
   l_index2: Integer;
-  jfirst_N91613: Boolean;
+  jfirst_N91619: Boolean;
   l_index: Integer;
-  jfirst_N91706: Boolean;
+  jfirst_N91712: Boolean;
 begin
   Result := 0;
   l_occupyList := jm_getOccupyingGeographicMapCellPositionList_0(BuildingLayer__uget_geographicMapCellPositionAreaBase(this));
@@ -584,14 +584,14 @@ begin
   l_surroundGeographicMapCellPosition := 0;
   l_list := 0;
   l_index2 := (jm_size_0(l_occupyList) - 1);
-  jfirst_N91613 := True;
+  jfirst_N91619 := True;
   while True do
   begin
-    if (not jfirst_N91613) then
+    if (not jfirst_N91619) then
     begin
       l_index2 := (l_index2 - 1);
     end;
-    jfirst_N91613 := False;
+    jfirst_N91619 := False;
     if (not (l_index2 >= 0)) then
     begin
       Break;
@@ -607,14 +607,14 @@ begin
       Break;
     end;
     l_index := (jm_size_0(l_surroundList) - 1);
-    jfirst_N91706 := True;
+    jfirst_N91712 := True;
     while True do
     begin
-      if (not jfirst_N91706) then
+      if (not jfirst_N91712) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N91706 := False;
+      jfirst_N91712 := False;
       if (not (l_index >= 0)) then
       begin
         Break;

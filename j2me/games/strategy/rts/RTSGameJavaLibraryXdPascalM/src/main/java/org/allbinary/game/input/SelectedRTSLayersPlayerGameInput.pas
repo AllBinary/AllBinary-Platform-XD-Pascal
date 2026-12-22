@@ -190,7 +190,7 @@ function SelectedRTSLayersPlayerGameInput__m_upgrade_0(this: Integer): Integer;
 var
   l_anyChanged: Integer;
   l_index: Integer;
-  jfirst_N90890: Boolean;
+  jfirst_N90896: Boolean;
   l_rtsLayer: Integer;
   l_capital: Integer;
   l_upgradeCost: Integer;
@@ -199,14 +199,14 @@ begin
   Result := 0;
   l_anyChanged := 0;
   l_index := (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1);
-  jfirst_N90890 := True;
+  jfirst_N90896 := True;
   while True do
   begin
-    if (not jfirst_N90890) then
+    if (not jfirst_N90896) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N90890 := False;
+    jfirst_N90896 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -299,7 +299,7 @@ function SelectedRTSLayersPlayerGameInput__m_downgrade_0(this: Integer): Integer
 var
   l_anyChanged: Integer;
   l_index: Integer;
-  jfirst_N91705: Boolean;
+  jfirst_N91711: Boolean;
   l_rtsLayer: Integer;
   l_downgradeCost: Integer;
   l_capital: Integer;
@@ -308,10 +308,10 @@ begin
   Result := 0;
   l_anyChanged := 0;
   l_index := jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this));
-  jfirst_N91705 := True;
+  jfirst_N91711 := True;
   while True do
   begin
-    jfirst_N91705 := False;
+    jfirst_N91711 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -428,7 +428,7 @@ var
   l_size: Integer;
   l_key: Integer;
   l_index: Integer;
-  jfirst_N92707: Boolean;
+  jfirst_N92713: Boolean;
   l_gameKeyEvent: Integer;
   l_e: Integer;
 begin
@@ -443,14 +443,14 @@ begin
     end;
     l_key := 0;
     l_index := 0;
-    jfirst_N92707 := True;
+    jfirst_N92713 := True;
     while True do
     begin
-      if (not jfirst_N92707) then
+      if (not jfirst_N92713) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N92707 := False;
+      jfirst_N92713 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -666,7 +666,7 @@ function SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this: Intege
 var
   l_stringBuffer: Integer;
   l_index: Integer;
-  jfirst_N94483: Boolean;
+  jfirst_N94489: Boolean;
   l_rtsLayer: Integer;
 begin
   Result := 0;
@@ -695,14 +695,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1);
-  jfirst_N94483 := True;
+  jfirst_N94489 := True;
   while True do
   begin
-    if (not jfirst_N94483) then
+    if (not jfirst_N94489) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N94483 := False;
+    jfirst_N94489 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -729,7 +729,7 @@ function SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this: Inte
 var
   l_stringBuffer: Integer;
   l_index: Integer;
-  jfirst_N94855: Boolean;
+  jfirst_N94861: Boolean;
   l_rtsLayer: Integer;
 begin
   Result := 0;
@@ -758,14 +758,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1);
-  jfirst_N94855 := True;
+  jfirst_N94861 := True;
   while True do
   begin
-    if (not jfirst_N94855) then
+    if (not jfirst_N94861) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N94855 := False;
+    jfirst_N94861 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -797,19 +797,19 @@ end;
 function SelectedRTSLayersPlayerGameInput__m_deselectAll_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N95086: Boolean;
+  jfirst_N95092: Boolean;
   l_rtsLayer: Integer;
 begin
   Result := 0;
   l_index := (jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1);
-  jfirst_N95086 := True;
+  jfirst_N95092 := True;
   while True do
   begin
-    if (not jfirst_N95086) then
+    if (not jfirst_N95092) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N95086 := False;
+    jfirst_N95092 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

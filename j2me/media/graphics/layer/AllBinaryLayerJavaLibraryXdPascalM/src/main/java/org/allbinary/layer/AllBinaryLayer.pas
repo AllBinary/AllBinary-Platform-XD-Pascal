@@ -252,6 +252,11 @@ begin
   l_graphics := p_graphics;
   Result := 0;
 end;
+function AllBinaryLayer__m_release_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := 0;
+end;
 function AllBinaryLayer__m_getX2_0(this: Integer): Integer;
 begin
   Result := 0;

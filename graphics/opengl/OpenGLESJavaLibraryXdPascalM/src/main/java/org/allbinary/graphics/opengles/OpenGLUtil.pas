@@ -341,7 +341,7 @@ var
   l_runnable: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N88954: Boolean;
+  jfirst_N88995: Boolean;
 begin
   Result := 0;
   l_runnable := 0;
@@ -352,14 +352,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N88954 := True;
+  jfirst_N88995 := True;
   while True do
   begin
-    if (not jfirst_N88954) then
+    if (not jfirst_N88995) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N88954 := False;
+    jfirst_N88995 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -394,7 +394,7 @@ var
   l_size: Integer;
   l_image: Integer;
   l_index2: Integer;
-  jfirst_N89253: Boolean;
+  jfirst_N89294: Boolean;
 begin
   Result := 0;
   l_gl := p_gl;
@@ -406,14 +406,14 @@ begin
   end;
   l_image := 0;
   l_index2 := 0;
-  jfirst_N89253 := True;
+  jfirst_N89294 := True;
   while True do
   begin
-    if (not jfirst_N89253) then
+    if (not jfirst_N89294) then
     begin
       l_index2 := (l_index2 + 1);
     end;
-    jfirst_N89253 := False;
+    jfirst_N89294 := False;
     if (not (l_index2 < l_size)) then
     begin
       Break;

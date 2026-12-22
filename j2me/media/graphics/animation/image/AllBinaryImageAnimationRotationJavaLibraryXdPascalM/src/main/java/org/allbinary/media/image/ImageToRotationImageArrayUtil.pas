@@ -76,7 +76,7 @@ var
   l_totalFrames: Integer;
   l_imageArray: Integer;
   l_index: Integer;
-  jfirst_N70850: Boolean;
+  jfirst_N70891: Boolean;
 begin
   Result := 0;
   l_image := p_image;
@@ -102,14 +102,14 @@ begin
     Exit;
   end;
   l_index := 1;
-  jfirst_N70850 := True;
+  jfirst_N70891 := True;
   while True do
   begin
-    if (not jfirst_N70850) then
+    if (not jfirst_N70891) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70850 := False;
+    jfirst_N70891 := False;
     if (not (l_index < l_totalFrames)) then
     begin
       Break;

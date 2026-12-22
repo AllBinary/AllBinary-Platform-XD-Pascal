@@ -65,7 +65,7 @@ var
   l_size: Integer;
   l_layerPlacementInterface: Integer;
   l_index: Integer;
-  jfirst_N70112: Boolean;
+  jfirst_N70118: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -77,14 +77,14 @@ begin
   end;
   l_layerPlacementInterface := 0;
   l_index := 0;
-  jfirst_N70112 := True;
+  jfirst_N70118 := True;
   while True do
   begin
-    if (not jfirst_N70112) then
+    if (not jfirst_N70118) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70112 := False;
+    jfirst_N70118 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

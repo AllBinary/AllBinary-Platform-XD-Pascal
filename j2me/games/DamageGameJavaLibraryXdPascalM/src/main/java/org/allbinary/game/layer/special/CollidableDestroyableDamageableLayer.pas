@@ -503,7 +503,7 @@ var
   l_groupInterfaceArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N82098: Boolean;
+  jfirst_N82104: Boolean;
   l_pickupBehavior: Integer;
 begin
   Result := 0;
@@ -540,14 +540,14 @@ begin
   end;
   l_size := jr_alen(l_groupInterfaceArray);
   l_index := 0;
-  jfirst_N82098 := True;
+  jfirst_N82104 := True;
   while True do
   begin
-    if (not jfirst_N82098) then
+    if (not jfirst_N82104) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N82098 := False;
+    jfirst_N82104 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

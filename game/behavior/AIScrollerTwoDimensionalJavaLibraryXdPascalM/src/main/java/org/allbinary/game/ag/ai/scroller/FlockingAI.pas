@@ -77,7 +77,7 @@ var
   l_allBinaryLayer: Integer;
   l_ownerLayerInterface: Integer;
   l_index: Integer;
-  jfirst_N80944: Boolean;
+  jfirst_N80950: Boolean;
   l_distance: Integer;
 begin
   Result := 0;
@@ -105,14 +105,14 @@ begin
   l_allBinaryLayer := 0;
   l_ownerLayerInterface := 0;
   l_index := 0;
-  jfirst_N80944 := True;
+  jfirst_N80950 := True;
   while True do
   begin
-    if (not jfirst_N80944) then
+    if (not jfirst_N80950) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80944 := False;
+    jfirst_N80950 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

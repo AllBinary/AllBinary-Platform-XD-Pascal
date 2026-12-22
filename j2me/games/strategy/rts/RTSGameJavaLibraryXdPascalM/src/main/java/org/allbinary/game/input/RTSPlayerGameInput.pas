@@ -310,7 +310,7 @@ var
   l_size: Integer;
   l_key: Integer;
   l_index: Integer;
-  jfirst_N97840: Boolean;
+  jfirst_N97846: Boolean;
   l_gameKeyEvent: Integer;
   l_e: Integer;
 begin
@@ -330,14 +330,14 @@ begin
     end;
     l_key := 0;
     l_index := 0;
-    jfirst_N97840 := True;
+    jfirst_N97846 := True;
     while True do
     begin
-      if (not jfirst_N97840) then
+      if (not jfirst_N97846) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N97840 := False;
+      jfirst_N97846 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -563,7 +563,7 @@ var
   l_width: Integer;
   l_height: Integer;
   l_index: Integer;
-  jfirst_N100369: Boolean;
+  jfirst_N100375: Boolean;
   l_rtsLayer: Integer;
   l_point: Integer;
 begin
@@ -610,14 +610,14 @@ begin
   if (jm_size_0(l_list) > 0) then
   begin
     l_index := (jm_size_0(l_list) - 1);
-    jfirst_N100369 := True;
+    jfirst_N100375 := True;
     while True do
     begin
-      if (not jfirst_N100369) then
+      if (not jfirst_N100375) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N100369 := False;
+      jfirst_N100375 := False;
       if (not (l_index >= 0)) then
       begin
         Break;

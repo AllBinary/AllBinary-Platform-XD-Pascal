@@ -60,12 +60,12 @@ var
   l_integerArray: Integer;
   l_list: Integer;
   l_index: Integer;
-  jfirst_N71315: Boolean;
+  jfirst_N71321: Boolean;
   l_integerCanBeNull: Integer;
   l_stringBuffer: Integer;
   l_commonStrings: Integer;
   l_numberOnSameTeam: Integer;
-  jfirst_N72079: Boolean;
+  jfirst_N72085: Boolean;
 begin
   Result := 0;
   l_hashtable := p_hashtable;
@@ -85,14 +85,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71315 := True;
+  jfirst_N71321 := True;
   while True do
   begin
-    if (not jfirst_N71315) then
+    if (not jfirst_N71321) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71315 := False;
+    jfirst_N71321 := False;
     if (not (l_index < jr_alen(l_integerArray))) then
     begin
       Break;
@@ -190,14 +190,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72079 := True;
+  jfirst_N72085 := True;
   while True do
   begin
-    if (not jfirst_N72079) then
+    if (not jfirst_N72085) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72079 := False;
+    jfirst_N72085 := False;
     if (not (l_index < jr_alen(l_numberOnSameTeam))) then
     begin
       Break;

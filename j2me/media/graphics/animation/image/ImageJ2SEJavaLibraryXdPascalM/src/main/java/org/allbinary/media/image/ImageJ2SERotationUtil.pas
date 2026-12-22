@@ -209,7 +209,7 @@ var
   l_arc: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73769: Boolean;
+  jfirst_N73810: Boolean;
   l_radians: Integer;
 begin
   Result := 0;
@@ -225,14 +225,14 @@ begin
   l_arc := jd((jf(jd((jf((ImageJ2SERotationUtil__uget_TWO_PIE(this))) * jf(jl2d(l_totalAngle))))) / jf(1135869952)));
   l_size := jr_alen(l_bufferedImageArray);
   l_index := 0;
-  jfirst_N73769 := True;
+  jfirst_N73810 := True;
   while True do
   begin
-    if (not jfirst_N73769) then
+    if (not jfirst_N73810) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73769 := False;
+    jfirst_N73810 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -265,7 +265,7 @@ var
   l_rowIndex: Integer;
   l_nextBufferedImage: Integer;
   l_index: Integer;
-  jfirst_N74656: Boolean;
+  jfirst_N74697: Boolean;
 begin
   Result := 0;
   l_bufferedImageArray := p_bufferedImageArray;
@@ -303,14 +303,14 @@ begin
   l_rowIndex := 0;
   l_nextBufferedImage := 0;
   l_index := 0;
-  jfirst_N74656 := True;
+  jfirst_N74697 := True;
   while True do
   begin
-    if (not jfirst_N74656) then
+    if (not jfirst_N74697) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74656 := False;
+    jfirst_N74697 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

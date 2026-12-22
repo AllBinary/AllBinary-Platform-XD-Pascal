@@ -96,7 +96,7 @@ var
   l_size: Integer;
   l_likelyhoodIntegerKeyArray: Integer;
   l_index: Integer;
-  jfirst_N78317: Boolean;
+  jfirst_N78323: Boolean;
   l_key: Integer;
 begin
   Result := 0;
@@ -137,14 +137,14 @@ begin
       l_size := jr_alen(BasicRandomAI__uget_keyArray(this));
       l_likelyhoodIntegerKeyArray := 0;
       l_index := 0;
-      jfirst_N78317 := True;
+      jfirst_N78323 := True;
       while True do
       begin
-        if (not jfirst_N78317) then
+        if (not jfirst_N78323) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N78317 := False;
+        jfirst_N78323 := False;
         if (not (l_index < l_size)) then
         begin
           Break;

@@ -81,7 +81,7 @@ var
   l_next: Integer;
   l_weaponLayer: Integer;
   l_index: Integer;
-  jfirst_N73870: Boolean;
+  jfirst_N73876: Boolean;
 begin
   Result := 0;
   l_allbinaryLayerManager := p_allbinaryLayerManager;
@@ -94,14 +94,14 @@ begin
   l_next := 0;
   l_weaponLayer := 0;
   l_index := 0;
-  jfirst_N73870 := True;
+  jfirst_N73876 := True;
   while True do
   begin
-    if (not jfirst_N73870) then
+    if (not jfirst_N73876) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73870 := False;
+    jfirst_N73876 := False;
     if (not (l_index < ArcedMultiBeamWeaponPart__uget_total(this))) then
     begin
       Break;

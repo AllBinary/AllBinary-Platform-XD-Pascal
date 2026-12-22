@@ -132,17 +132,17 @@ function GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEve
 var
   l_eventObject: Integer;
   l_index: Integer;
-  jfirst_N70535: Boolean;
+  jfirst_N70541: Boolean;
   l_miniMapLayer: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_index := jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this));
-  jfirst_N70535 := True;
+  jfirst_N70541 := True;
   while True do
   begin
-    jfirst_N70535 := False;
+    jfirst_N70541 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -195,22 +195,22 @@ var
   l_eventObject: Integer;
   l_list: Integer;
   l_index: Integer;
-  jfirst_N70974: Boolean;
+  jfirst_N70980: Boolean;
   l_miniMapLayer: Integer;
   l_e: Integer;
   l_eventListenerInterface: Integer;
   l_geographicMapCellPositionEventListenerInterface: Integer;
   l_size: Integer;
-  jfirst_N71382: Boolean;
+  jfirst_N71388: Boolean;
 begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_list := GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList(this);
   l_index := jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this));
-  jfirst_N70974 := True;
+  jfirst_N70980 := True;
   while True do
   begin
-    jfirst_N70974 := False;
+    jfirst_N70980 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -259,14 +259,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71382 := True;
+  jfirst_N71388 := True;
   while True do
   begin
-    if (not jfirst_N71382) then
+    if (not jfirst_N71388) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71382 := False;
+    jfirst_N71388 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

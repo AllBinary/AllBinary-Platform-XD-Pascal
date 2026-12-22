@@ -83,7 +83,7 @@ var
   l_userName: Integer;
   l_stringBuffer: Integer;
   l_success: Integer;
-  jreturn_N91311: Integer;
+  jreturn_N91702: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -148,12 +148,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N91311 := l_success;
+    jreturn_N91702 := l_success;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N91311;
+    Result := jreturn_N91702;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -186,7 +186,7 @@ var
   l_enable: Integer;
   l_values: Integer;
   l_success: Integer;
-  jreturn_N92042: Integer;
+  jreturn_N92433: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -230,12 +230,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N92042 := l_success;
+    jreturn_N92433 := l_success;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N92042;
+    Result := jreturn_N92433;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -267,7 +267,7 @@ var
   l_user: Integer;
   l_values: Integer;
   l_success: Integer;
-  jreturn_N92599: Integer;
+  jreturn_N92990: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -298,12 +298,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N92599 := l_success;
+    jreturn_N92990 := l_success;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N92599;
+    Result := jreturn_N92990;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -333,7 +333,7 @@ end;
 function UserHelper__m_drop_0(this: Integer): Integer;
 var
   l_success: Integer;
-  jreturn_N93017: Integer;
+  jreturn_N93408: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -353,12 +353,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N93017 := l_success;
+    jreturn_N93408 := l_success;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N93017;
+    Result := jreturn_N93408;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -388,7 +388,7 @@ end;
 function UserHelper__m_create_0(this: Integer): Integer;
 var
   l_success: Integer;
-  jreturn_N93435: Integer;
+  jreturn_N93826: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -408,12 +408,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N93435 := l_success;
+    jreturn_N93826 := l_success;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N93435;
+    Result := jreturn_N93826;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -444,7 +444,7 @@ function UserHelper__m_restore_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
-  jreturn_N93913: Integer;
+  jreturn_N94304: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -465,12 +465,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N93913 := l_result;
+    jreturn_N94304 := l_result;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N93913;
+    Result := jreturn_N94304;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -501,7 +501,7 @@ function UserHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
-  jreturn_N94380: Integer;
+  jreturn_N94771: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -522,12 +522,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N94380 := l_result;
+    jreturn_N94771 := l_result;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N94380;
+    Result := jreturn_N94771;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

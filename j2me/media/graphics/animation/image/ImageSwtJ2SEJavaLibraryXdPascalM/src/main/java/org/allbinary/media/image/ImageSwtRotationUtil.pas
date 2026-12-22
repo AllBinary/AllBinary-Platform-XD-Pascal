@@ -191,7 +191,7 @@ var
   l_angle: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N76656: Boolean;
+  jfirst_N76830: Boolean;
 begin
   Result := 0;
   l_bufferedImage := p_bufferedImage;
@@ -206,14 +206,14 @@ begin
   l_angle := 0;
   l_size := jr_alen(l_bufferedImageArray);
   l_index := 0;
-  jfirst_N76656 := True;
+  jfirst_N76830 := True;
   while True do
   begin
-    if (not jfirst_N76656) then
+    if (not jfirst_N76830) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76656 := False;
+    jfirst_N76830 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -247,7 +247,7 @@ var
   l_rowIndex: Integer;
   l_nextBufferedImage: Integer;
   l_index: Integer;
-  jfirst_N77646: Boolean;
+  jfirst_N77820: Boolean;
 begin
   Result := 0;
   l_bufferedImageArray := p_bufferedImageArray;
@@ -303,14 +303,14 @@ begin
   l_rowIndex := 0;
   l_nextBufferedImage := 0;
   l_index := 0;
-  jfirst_N77646 := True;
+  jfirst_N77820 := True;
   while True do
   begin
-    if (not jfirst_N77646) then
+    if (not jfirst_N77820) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77646 := False;
+    jfirst_N77820 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

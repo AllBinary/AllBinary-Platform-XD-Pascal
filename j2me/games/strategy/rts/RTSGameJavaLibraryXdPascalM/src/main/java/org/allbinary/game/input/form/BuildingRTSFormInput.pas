@@ -471,7 +471,7 @@ var
   l_occupyList: Integer;
   l_geographicMapCellType: Integer;
   l_index: Integer;
-  jfirst_N93353: Boolean;
+  jfirst_N93359: Boolean;
   l_geographicMapCompositeInterface: Integer;
   l_geographicMapInterface: Integer;
   l_raceTrackGeographicMapCellTypeFactory: Integer;
@@ -504,14 +504,14 @@ begin
   end;
   l_geographicMapCellType := 0;
   l_index := (jm_size_0(l_occupyList) - 1);
-  jfirst_N93353 := True;
+  jfirst_N93359 := True;
   while True do
   begin
-    if (not jfirst_N93353) then
+    if (not jfirst_N93359) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N93353 := False;
+    jfirst_N93359 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

@@ -647,15 +647,15 @@ var
   l_width: Integer;
   l_height: Integer;
   l_i: Integer;
-  jfirst_N91904: Boolean;
+  jfirst_N92513: Boolean;
   l_index: Integer;
-  jfirst_N92054: Boolean;
+  jfirst_N92663: Boolean;
   l_index2: Integer;
-  jfirst_N92062: Boolean;
+  jfirst_N92671: Boolean;
   l_originalImmutableImage: Integer;
-  jfirst_N90750: Boolean;
-  jfirst_N90900: Boolean;
-  jfirst_N90908: Boolean;
+  jfirst_N91359: Boolean;
+  jfirst_N91509: Boolean;
+  jfirst_N91517: Boolean;
 begin
   Result := 0;
   l_originalImage := p_originalImage;
@@ -747,14 +747,14 @@ begin
       Exit;
     end;
     l_i := 0;
-    jfirst_N91904 := True;
+    jfirst_N92513 := True;
     while True do
     begin
-      if (not jfirst_N91904) then
+      if (not jfirst_N92513) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N91904 := False;
+      jfirst_N92513 := False;
       if (not (l_i < l_height)) then
       begin
         Break;
@@ -771,27 +771,27 @@ begin
       Exit;
     end;
     l_index := l_halfWidthDelta;
-    jfirst_N92054 := True;
+    jfirst_N92663 := True;
     while True do
     begin
-      if (not jfirst_N92054) then
+      if (not jfirst_N92663) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N92054 := False;
+      jfirst_N92663 := False;
       if (not (l_index < l_width)) then
       begin
         Break;
       end;
       l_index2 := l_halfHeightDelta;
-      jfirst_N92062 := True;
+      jfirst_N92671 := True;
       while True do
       begin
-        if (not jfirst_N92062) then
+        if (not jfirst_N92671) then
         begin
           l_index2 := (l_index2 + 1);
         end;
-        jfirst_N92062 := False;
+        jfirst_N92671 := False;
         if (not (l_index2 < l_height)) then
         begin
           Break;
@@ -867,14 +867,14 @@ begin
       Exit;
     end;
     l_i := 0;
-    jfirst_N90750 := True;
+    jfirst_N91359 := True;
     while True do
     begin
-      if (not jfirst_N90750) then
+      if (not jfirst_N91359) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N90750 := False;
+      jfirst_N91359 := False;
       if (not (l_i < l_height)) then
       begin
         Break;
@@ -891,27 +891,27 @@ begin
       Exit;
     end;
     l_index := l_halfWidthDelta;
-    jfirst_N90900 := True;
+    jfirst_N91509 := True;
     while True do
     begin
-      if (not jfirst_N90900) then
+      if (not jfirst_N91509) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N90900 := False;
+      jfirst_N91509 := False;
       if (not (l_index < l_width)) then
       begin
         Break;
       end;
       l_index2 := l_halfHeightDelta;
-      jfirst_N90908 := True;
+      jfirst_N91517 := True;
       while True do
       begin
-        if (not jfirst_N90908) then
+        if (not jfirst_N91517) then
         begin
           l_index2 := (l_index2 + 1);
         end;
-        jfirst_N90908 := False;
+        jfirst_N91517 := False;
         if (not (l_index2 < l_height)) then
         begin
           Break;

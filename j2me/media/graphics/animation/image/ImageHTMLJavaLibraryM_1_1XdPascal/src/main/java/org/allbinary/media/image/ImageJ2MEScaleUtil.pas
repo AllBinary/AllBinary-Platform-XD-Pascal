@@ -81,7 +81,7 @@ var
   l_height: Integer;
   l_scaledImages: Integer;
   l_index: Integer;
-  jfirst_N72034: Boolean;
+  jfirst_N72075: Boolean;
 begin
   Result := 0;
   l_images := p_images;
@@ -94,10 +94,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(l_images);
-  jfirst_N72034 := True;
+  jfirst_N72075 := True;
   while True do
   begin
-    jfirst_N72034 := False;
+    jfirst_N72075 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

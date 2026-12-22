@@ -158,7 +158,7 @@ var
   l_size: Integer;
   l_image: Integer;
   l_index: Integer;
-  jfirst_N74426: Boolean;
+  jfirst_N74467: Boolean;
 begin
   Result := 0;
   l_instanceId := p_instanceId;
@@ -176,14 +176,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N74426 := True;
+  jfirst_N74467 := True;
   while True do
   begin
-    if (not jfirst_N74426) then
+    if (not jfirst_N74467) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74426 := False;
+    jfirst_N74467 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

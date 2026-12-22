@@ -116,7 +116,7 @@ end;
 function BillingAddressHelper__m_drop_0(this: Integer): Integer;
 var
   l_success: Integer;
-  jreturn_N92600: Integer;
+  jreturn_N92991: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -136,12 +136,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N92600 := l_success;
+    jreturn_N92991 := l_success;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N92600;
+    Result := jreturn_N92991;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -171,7 +171,7 @@ end;
 function BillingAddressHelper__m_create_0(this: Integer): Integer;
 var
   l_success: Integer;
-  jreturn_N93036: Integer;
+  jreturn_N93427: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -191,12 +191,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N93036 := l_success;
+    jreturn_N93427 := l_success;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N93036;
+    Result := jreturn_N93427;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -228,7 +228,7 @@ var
   l_success: Integer;
   l_billingAddressesEntity: Integer;
   l_result: Integer;
-  jreturn_N93579: Integer;
+  jreturn_N93970: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -254,12 +254,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N93579 := l_result;
+    jreturn_N93970 := l_result;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N93579;
+    Result := jreturn_N93970;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -290,7 +290,7 @@ function BillingAddressHelper__m_backup_0(this: Integer): Integer;
 var
   l_success: Integer;
   l_result: Integer;
-  jreturn_N94069: Integer;
+  jreturn_N94460: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -311,12 +311,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N94069 := l_result;
+    jreturn_N94460 := l_result;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N94069;
+    Result := jreturn_N94460;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -346,7 +346,7 @@ end;
 function BillingAddressHelper__m_insert_0(this: Integer): Integer;
 var
   l_success: Integer;
-  jreturn_N94524: Integer;
+  jreturn_N94915: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -367,12 +367,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N94524 := l_success;
+    jreturn_N94915 := l_success;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N94524;
+    Result := jreturn_N94915;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -402,7 +402,7 @@ end;
 function BillingAddressHelper__m_update_0(this: Integer): Integer;
 var
   l_success: Integer;
-  jreturn_N94975: Integer;
+  jreturn_N95366: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -423,12 +423,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N94975 := l_success;
+    jreturn_N95366 := l_success;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N94975;
+    Result := jreturn_N95366;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -459,8 +459,8 @@ function BillingAddressHelper__m_setToShippingAddress_0(this: Integer): Integer;
 var
   l_shippingAddressesEntityFactory: Integer;
   l_streetAddress: Integer;
-  jreturn_N95364: Integer;
-  jreturn_N95443: Integer;
+  jreturn_N95755: Integer;
+  jreturn_N95834: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -487,20 +487,20 @@ begin
     end
     else
     begin
-      jreturn_N95364 := jr_str(jls_300b5efd294068a4);
+      jreturn_N95755 := jr_str(jls_300b5efd294068a4);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N95364;
+      Result := jreturn_N95755;
       Exit;
     end;
-    jreturn_N95443 := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    jreturn_N95834 := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N95443;
+    Result := jreturn_N95834;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -530,7 +530,7 @@ end;
 function BillingAddressHelper__m_delete_0(this: Integer): Integer;
 var
   l_success: Integer;
-  jreturn_N95937: Integer;
+  jreturn_N96328: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -551,12 +551,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N95937 := l_success;
+    jreturn_N96328 := l_success;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N95937;
+    Result := jreturn_N96328;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -586,7 +586,7 @@ end;
 function BillingAddressHelper__m_set_0(this: Integer): Integer;
 var
   l_success: Integer;
-  jreturn_N96400: Integer;
+  jreturn_N96791: Integer;
   l_e: Integer;
   l_error: Integer;
 begin
@@ -607,12 +607,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N96400 := l_success;
+    jreturn_N96791 := l_success;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N96400;
+    Result := jreturn_N96791;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

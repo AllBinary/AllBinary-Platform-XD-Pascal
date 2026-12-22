@@ -114,11 +114,11 @@ var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77827: Boolean;
+  jfirst_N77833: Boolean;
   l_rtsLayer: Integer;
   l_COMMA_SEP: Integer;
   l_stringBuffer: Integer;
-  jfirst_N78184: Boolean;
+  jfirst_N78190: Boolean;
   l_rootName: Integer;
 begin
   Result := 0;
@@ -142,14 +142,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N77827 := True;
+  jfirst_N77833 := True;
   while True do
   begin
-    if (not jfirst_N77827) then
+    if (not jfirst_N77833) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N77827 := False;
+    jfirst_N77833 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -186,14 +186,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) - 1);
-  jfirst_N78184 := True;
+  jfirst_N78190 := True;
   while True do
   begin
-    if (not jfirst_N78184) then
+    if (not jfirst_N78190) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N78184 := False;
+    jfirst_N78190 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

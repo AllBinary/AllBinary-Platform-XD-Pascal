@@ -252,19 +252,19 @@ end;
 function PlayerComposite__m_setMediaTime_1__pL(this: Integer; p_now: Integer): Integer;
 var
   l_now: Integer;
-  jreturn_N81094: Integer;
+  jreturn_N81222: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_now := p_now;
   while True do
   begin
-    jreturn_N81094 := jm_setMediaTime_1__hL(PlayerComposite__uget_player(this), l_now);
+    jreturn_N81222 := jm_setMediaTime_1__hL(PlayerComposite__uget_player(this), l_now);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N81094;
+    Result := jreturn_N81222;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

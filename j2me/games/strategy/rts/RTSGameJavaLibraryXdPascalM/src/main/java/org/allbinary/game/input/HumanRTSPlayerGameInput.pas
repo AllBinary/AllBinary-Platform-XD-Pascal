@@ -331,7 +331,7 @@ var
   l_stringBuffer: Integer;
   l_rtsLayer: Integer;
   l_index: Integer;
-  jfirst_N101048: Boolean;
+  jfirst_N101054: Boolean;
   l_viewPosition: Integer;
   l_gameLayer: Integer;
   l_lastRTSLayer: Integer;
@@ -449,14 +449,14 @@ begin
   end;
   l_rtsLayer := 0;
   l_index := (jm_size_0(l_rtsLayerList) - 1);
-  jfirst_N101048 := True;
+  jfirst_N101054 := True;
   while True do
   begin
-    if (not jfirst_N101048) then
+    if (not jfirst_N101054) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N101048 := False;
+    jfirst_N101054 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -577,7 +577,7 @@ function HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBi
 var
   l_layerManager: Integer;
   l_index: Integer;
-  jfirst_N102264: Boolean;
+  jfirst_N102270: Boolean;
   l_motionGestureEvent: Integer;
   l_motionGestureInput: Integer;
   l_point: Integer;
@@ -585,14 +585,14 @@ begin
   Result := 0;
   l_layerManager := p_layerManager;
   l_index := (jm_size_0(jm_getMotionGestureInputList_0(this)) - 1);
-  jfirst_N102264 := True;
+  jfirst_N102270 := True;
   while True do
   begin
-    if (not jfirst_N102264) then
+    if (not jfirst_N102270) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N102264 := False;
+    jfirst_N102270 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

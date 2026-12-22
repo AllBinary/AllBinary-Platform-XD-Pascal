@@ -187,7 +187,7 @@ var
   l_x: Integer;
   l_y: Integer;
   l_index: Integer;
-  jfirst_N85143: Boolean;
+  jfirst_N85184: Boolean;
   l_image: Integer;
 begin
   Result := 0;
@@ -262,14 +262,14 @@ begin
     l_x := 0;
     l_y := 0;
     l_index := 0;
-    jfirst_N85143 := True;
+    jfirst_N85184 := True;
     while True do
     begin
-      if (not jfirst_N85143) then
+      if (not jfirst_N85184) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N85143 := False;
+      jfirst_N85184 := False;
       if (not (l_index < TrueTypeFontUtil__uget_size(this))) then
       begin
         Break;
@@ -378,7 +378,7 @@ var
   l_paint: Integer;
   l_bounds: Integer;
   l_index: Integer;
-  jfirst_N86771: Boolean;
+  jfirst_N86812: Boolean;
 begin
   Result := 0;
   l_filename := p_filename;
@@ -415,14 +415,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N86771 := True;
+  jfirst_N86812 := True;
   while True do
   begin
-    if (not jfirst_N86771) then
+    if (not jfirst_N86812) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N86771 := False;
+    jfirst_N86812 := False;
     if (not (l_index < TrueTypeFontUtil__uget_size(this))) then
     begin
       Break;

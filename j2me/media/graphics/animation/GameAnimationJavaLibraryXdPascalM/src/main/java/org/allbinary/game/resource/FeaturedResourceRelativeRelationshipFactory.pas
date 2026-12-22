@@ -81,7 +81,7 @@ var
   l_featureReleaseList: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69867: Boolean;
+  jfirst_N69873: Boolean;
   l_featureInterface: Integer;
   l_list: Integer;
 begin
@@ -101,14 +101,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69867 := True;
+  jfirst_N69873 := True;
   while True do
   begin
-    if (not jfirst_N69867) then
+    if (not jfirst_N69873) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69867 := False;
+    jfirst_N69873 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -153,7 +153,7 @@ var
   l_newList: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70459: Boolean;
+  jfirst_N70465: Boolean;
   l_relativeRelationship: Integer;
 begin
   Result := 0;
@@ -178,14 +178,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N70459 := True;
+  jfirst_N70465 := True;
   while True do
   begin
-    if (not jfirst_N70459) then
+    if (not jfirst_N70465) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70459 := False;
+    jfirst_N70465 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

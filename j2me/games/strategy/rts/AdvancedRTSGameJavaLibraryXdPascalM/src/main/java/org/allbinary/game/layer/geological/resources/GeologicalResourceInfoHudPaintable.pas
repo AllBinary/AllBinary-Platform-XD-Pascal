@@ -106,7 +106,7 @@ var
   l_list: Integer;
   l_total: Integer;
   l_index: Integer;
-  jfirst_N77146: Boolean;
+  jfirst_N77152: Boolean;
   l_geographicMapCellPosition: Integer;
 begin
   Result := 0;
@@ -125,10 +125,10 @@ begin
   end;
   l_total := 0;
   l_index := jm_size_0(l_list);
-  jfirst_N77146 := True;
+  jfirst_N77152 := True;
   while True do
   begin
-    jfirst_N77146 := False;
+    jfirst_N77152 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

@@ -862,7 +862,7 @@ var
   l_resourceStringArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N99571: Boolean;
+  jfirst_N99612: Boolean;
 begin
   Result := 0;
   l_key := p_key;
@@ -875,14 +875,14 @@ begin
   l_resourceStringArray := jgetf_resourceStringArray(l_gdResources);
   l_size := jr_alen(l_resourceStringArray);
   l_index := 0;
-  jfirst_N99571 := True;
+  jfirst_N99612 := True;
   while True do
   begin
-    if (not jfirst_N99571) then
+    if (not jfirst_N99612) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N99571 := False;
+    jfirst_N99612 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -920,7 +920,7 @@ var
   l_resourceStringArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N100043: Boolean;
+  jfirst_N100084: Boolean;
   l_width: Integer;
   l_height: Integer;
   l_image: Integer;
@@ -937,14 +937,14 @@ begin
   l_resourceStringArray := jgetf_requiredResourcesBeforeLoadingArray(l_gdLazyResources);
   l_size := jr_alen(l_resourceStringArray);
   l_index := 0;
-  jfirst_N100043 := True;
+  jfirst_N100084 := True;
   while True do
   begin
-    if (not jfirst_N100043) then
+    if (not jfirst_N100084) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N100043 := False;
+    jfirst_N100084 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -1019,9 +1019,9 @@ var
   l_lazyImageRotationAnimation2: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N100937: Boolean;
+  jfirst_N100978: Boolean;
   l_size2: Integer;
-  jfirst_N101195: Boolean;
+  jfirst_N101236: Boolean;
 begin
   Result := 0;
   l_lazyImageRotationAnimation := p_lazyImageRotationAnimation;
@@ -1039,14 +1039,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N100937 := True;
+  jfirst_N100978 := True;
   while True do
   begin
-    if (not jfirst_N100937) then
+    if (not jfirst_N100978) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N100937 := False;
+    jfirst_N100978 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -1077,14 +1077,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N101195 := True;
+  jfirst_N101236 := True;
   while True do
   begin
-    if (not jfirst_N101195) then
+    if (not jfirst_N101236) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N101195 := False;
+    jfirst_N101236 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;

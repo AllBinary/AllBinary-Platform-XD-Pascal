@@ -72,7 +72,7 @@ var
   l_geologicalGeographicMapCellPosition: Integer;
   l_geologicalResource: Integer;
   l_index: Integer;
-  jfirst_N79354: Boolean;
+  jfirst_N79360: Boolean;
   l_maxResourceLoad: Integer;
   l_waypointInfoHudPaintable: Integer;
   l_unitWaypointBehavior: Integer;
@@ -103,10 +103,10 @@ begin
     l_geologicalGeographicMapCellPosition := 0;
     l_geologicalResource := 0;
     l_index := jm_size_0(l_occupyList);
-    jfirst_N79354 := True;
+    jfirst_N79360 := True;
     while True do
     begin
-      jfirst_N79354 := False;
+      jfirst_N79360 := False;
       l_index := l_index - 1;
       if (not (l_index >= 0)) then
       begin

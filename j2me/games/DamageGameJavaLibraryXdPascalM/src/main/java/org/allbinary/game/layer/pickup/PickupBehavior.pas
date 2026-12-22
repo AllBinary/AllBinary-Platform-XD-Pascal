@@ -281,9 +281,9 @@ var
   l_nextCountedLayerInterfaceFactory: Integer;
   l_countedPickedUpLayerInterfaceFactory: Integer;
   l_index: Integer;
-  jfirst_N74700: Boolean;
+  jfirst_N74706: Boolean;
   l_index2: Integer;
-  jfirst_N74798: Boolean;
+  jfirst_N74804: Boolean;
 begin
   Result := 0;
   l_pickedUpLayerTypeArray := p_pickedUpLayerTypeArray;
@@ -298,14 +298,14 @@ begin
   l_nextCountedLayerInterfaceFactory := 0;
   l_countedPickedUpLayerInterfaceFactory := 0;
   l_index := PickupBehavior__uget_countedIndex(this);
-  jfirst_N74700 := True;
+  jfirst_N74706 := True;
   while True do
   begin
-    if (not jfirst_N74700) then
+    if (not jfirst_N74706) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74700 := False;
+    jfirst_N74706 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -321,10 +321,10 @@ begin
       Break;
     end;
     l_index2 := jr_alen(l_pickedUpLayerTypeArray);
-    jfirst_N74798 := True;
+    jfirst_N74804 := True;
     while True do
     begin
-      jfirst_N74798 := False;
+      jfirst_N74804 := False;
       l_index2 := l_index2 - 1;
       if (not (l_index2 >= 0)) then
       begin
@@ -361,7 +361,7 @@ var
   l_size: Integer;
   l_nextCountedLayerInterfaceFactory: Integer;
   l_index: Integer;
-  jfirst_N75333: Boolean;
+  jfirst_N75339: Boolean;
 begin
   Result := 0;
   l_slotIndex := p_slotIndex;
@@ -376,14 +376,14 @@ begin
   l_size := jr_alen(l_partInterfaceArray);
   l_nextCountedLayerInterfaceFactory := 0;
   l_index := PickupBehavior__uget_countedIndex(this);
-  jfirst_N75333 := True;
+  jfirst_N75339 := True;
   while True do
   begin
-    if (not jfirst_N75333) then
+    if (not jfirst_N75339) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75333 := False;
+    jfirst_N75339 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

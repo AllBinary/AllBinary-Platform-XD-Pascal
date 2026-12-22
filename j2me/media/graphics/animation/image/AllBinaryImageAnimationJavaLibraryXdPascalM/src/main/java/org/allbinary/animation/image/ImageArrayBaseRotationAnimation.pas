@@ -274,9 +274,9 @@ var
   l_disposalUtil: Integer;
   l_size2: Integer;
   l_index: Integer;
-  jfirst_N75190: Boolean;
+  jfirst_N75231: Boolean;
   l_size: Integer;
-  jfirst_N75359: Boolean;
+  jfirst_N75400: Boolean;
 begin
   Result := 0;
   l_disposalUtil := DisposalUtil__s_getInstance_0();
@@ -287,14 +287,14 @@ begin
   end;
   l_size2 := jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this));
   l_index := 0;
-  jfirst_N75190 := True;
+  jfirst_N75231 := True;
   while True do
   begin
-    if (not jfirst_N75190) then
+    if (not jfirst_N75231) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75190 := False;
+    jfirst_N75231 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;
@@ -312,14 +312,14 @@ begin
   end;
   l_size := jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this));
   l_index := 0;
-  jfirst_N75359 := True;
+  jfirst_N75400 := True;
   while True do
   begin
-    if (not jfirst_N75359) then
+    if (not jfirst_N75400) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75359 := False;
+    jfirst_N75400 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -348,9 +348,9 @@ var
   l_disposalUtil: Integer;
   l_size2: Integer;
   l_index: Integer;
-  jfirst_N75648: Boolean;
+  jfirst_N75689: Boolean;
   l_size: Integer;
-  jfirst_N75817: Boolean;
+  jfirst_N75858: Boolean;
 begin
   Result := 0;
   l_disposalUtil := DisposalUtil__s_getInstance_0();
@@ -361,14 +361,14 @@ begin
   end;
   l_size2 := jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this));
   l_index := 0;
-  jfirst_N75648 := True;
+  jfirst_N75689 := True;
   while True do
   begin
-    if (not jfirst_N75648) then
+    if (not jfirst_N75689) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75648 := False;
+    jfirst_N75689 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;
@@ -386,14 +386,14 @@ begin
   end;
   l_size := jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this));
   l_index := 0;
-  jfirst_N75817 := True;
+  jfirst_N75858 := True;
   while True do
   begin
-    if (not jfirst_N75817) then
+    if (not jfirst_N75858) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75817 := False;
+    jfirst_N75858 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

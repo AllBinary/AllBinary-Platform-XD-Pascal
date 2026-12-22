@@ -60,7 +60,7 @@ var
   l_currentRTSLayer: Integer;
   l_unitLayer: Integer;
   l_index: Integer;
-  jfirst_N78945: Boolean;
+  jfirst_N78951: Boolean;
 begin
   Result := 0;
   l_anyType := p_anyType;
@@ -83,14 +83,14 @@ begin
     l_currentRTSLayer := 0;
     l_unitLayer := 0;
     l_index := (jm_size_0(l_list) - 1);
-    jfirst_N78945 := True;
+    jfirst_N78951 := True;
     while True do
     begin
-      if (not jfirst_N78945) then
+      if (not jfirst_N78951) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N78945 := False;
+      jfirst_N78951 := False;
       if (not (l_index >= 0)) then
       begin
         Break;

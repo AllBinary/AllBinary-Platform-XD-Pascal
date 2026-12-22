@@ -901,7 +901,7 @@ end;
 function UnitWaypointBehavior2__m_processTargetList_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N88537: Boolean;
+  jfirst_N88543: Boolean;
   l_layerInterface: Integer;
 begin
   Result := 0;
@@ -912,14 +912,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(jm_getPossibleTargetList_0(this)) - 1);
-  jfirst_N88537 := True;
+  jfirst_N88543 := True;
   while True do
   begin
-    if (not jfirst_N88537) then
+    if (not jfirst_N88543) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N88537 := False;
+    jfirst_N88543 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -1324,7 +1324,7 @@ function UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0(this: Integ
 var
   l_list: Integer;
   l_index: Integer;
-  jfirst_N91957: Boolean;
+  jfirst_N91963: Boolean;
   l_layerInterface: Integer;
 begin
   Result := 0;
@@ -1335,14 +1335,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N91957 := True;
+  jfirst_N91963 := True;
   while True do
   begin
-    if (not jfirst_N91957) then
+    if (not jfirst_N91963) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N91957 := False;
+    jfirst_N91963 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -1594,9 +1594,9 @@ var
   l_allbinaryLayer: Integer;
   l_cellPosition: Integer;
   l_clear: Integer;
-  jreturn_N93669: Integer;
-  jreturn_N93700: Integer;
-  jreturn_N93731: Integer;
+  jreturn_N93675: Integer;
+  jreturn_N93706: Integer;
+  jreturn_N93737: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -1639,28 +1639,28 @@ begin
         begin
           Break;
         end;
-        jreturn_N93669 := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+        jreturn_N93675 := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
         if (jexc <> 0) then
         begin
           Break;
         end;
-        Result := jreturn_N93669;
+        Result := jreturn_N93675;
         Exit;
       end;
-      jreturn_N93700 := jgetf_FALSE(BooleanFactory__s_getInstance_0());
+      jreturn_N93706 := jgetf_FALSE(BooleanFactory__s_getInstance_0());
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N93700;
+      Result := jreturn_N93706;
       Exit;
     end;
-    jreturn_N93731 := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    jreturn_N93737 := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N93731;
+    Result := jreturn_N93737;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

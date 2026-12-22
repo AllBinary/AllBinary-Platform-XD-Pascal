@@ -175,7 +175,7 @@ var
   l_size: Integer;
   l_nextColorCompositeInterface: Integer;
   l_index: Integer;
-  jfirst_N73874: Boolean;
+  jfirst_N73880: Boolean;
   l_geographicMapCellPosition: Integer;
   l_point: Integer;
   l_basicColor: Integer;
@@ -197,14 +197,14 @@ begin
   end;
   l_nextColorCompositeInterface := 0;
   l_index := 0;
-  jfirst_N73874 := True;
+  jfirst_N73880 := True;
   while True do
   begin
-    if (not jfirst_N73874) then
+    if (not jfirst_N73880) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73874 := False;
+    jfirst_N73880 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -290,7 +290,7 @@ var
   l_point: Integer;
   l_basicColor: Integer;
   l_index: Integer;
-  jfirst_N74730: Boolean;
+  jfirst_N74736: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -305,10 +305,10 @@ begin
   l_point := 0;
   l_basicColor := 0;
   l_index := l_length;
-  jfirst_N74730 := True;
+  jfirst_N74736 := True;
   while True do
   begin
-    jfirst_N74730 := False;
+    jfirst_N74736 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

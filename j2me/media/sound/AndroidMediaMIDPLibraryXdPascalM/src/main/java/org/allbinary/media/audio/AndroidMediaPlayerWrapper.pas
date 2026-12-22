@@ -48,19 +48,19 @@ begin
 end;
 function AndroidMediaPlayerWrapper__s_createPlayerWrapper_0: Integer;
 var
-  jreturn_N73337: Integer;
+  jreturn_N73348: Integer;
   l_e: Integer;
 begin
   Result := 0;
   AndroidMediaPlayerWrapper__clinit();
   while True do
   begin
-    jreturn_N73337 := AndroidMediaPlayerWrapper__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    jreturn_N73348 := AndroidMediaPlayerWrapper__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N73337;
+    Result := jreturn_N73348;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -376,7 +376,7 @@ var
   l_event: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N75565: Boolean;
+  jfirst_N75576: Boolean;
   l_listener: Integer;
 begin
   Result := 0;
@@ -394,14 +394,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N75565 := True;
+  jfirst_N75576 := True;
   while True do
   begin
-    if (not jfirst_N75565) then
+    if (not jfirst_N75576) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75565 := False;
+    jfirst_N75576 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

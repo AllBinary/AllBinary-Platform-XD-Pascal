@@ -144,17 +144,17 @@ function LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this
 var
   l_eventObject: Integer;
   l_index: Integer;
-  jfirst_N68378: Boolean;
+  jfirst_N68384: Boolean;
   l_layerManagerEventListener: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_index := jm_size_0(LayerManagerEventHandler__uget_list(this));
-  jfirst_N68378 := True;
+  jfirst_N68384 := True;
   while True do
   begin
-    jfirst_N68378 := False;
+    jfirst_N68384 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -206,7 +206,7 @@ function LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObjec
 var
   l_eventObject: Integer;
   l_index: Integer;
-  jfirst_N68870: Boolean;
+  jfirst_N68876: Boolean;
   l_layerManagerEventListener: Integer;
   l_e: Integer;
   l_eventListenerInterfaceList: Integer;
@@ -217,10 +217,10 @@ begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_index := jm_size_0(LayerManagerEventHandler__uget_list(this));
-  jfirst_N68870 := True;
+  jfirst_N68876 := True;
   while True do
   begin
-    jfirst_N68870 := False;
+    jfirst_N68876 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
