@@ -1,6 +1,6 @@
 // jpackage org.allbinary.business.user.modules.admin.configuration
 // jclass AdminConfiguration extends Object implements AdminConfigurationInterface
-// jfield AdminConfiguration logUtil commonStrings contextConfigurationInterface
+// jfield AdminConfiguration lockObject logUtil commonStrings contextConfigurationInterface
 var AdminConfiguration__sinit: Integer = 0;
 function AdminConfiguration__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function AdminConfiguration__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  AdminConfiguration__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   AdminConfiguration__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin

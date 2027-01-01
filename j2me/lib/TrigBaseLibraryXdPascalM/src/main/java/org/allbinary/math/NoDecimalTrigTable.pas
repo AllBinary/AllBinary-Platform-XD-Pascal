@@ -74,15 +74,15 @@ begin
   end;
   if jexc = 0 then
   begin
-    NoDecimalTrigTable__uset_noDecimalSin(this, jr_newArray(l_TOTAL_ANGLE));
+    NoDecimalTrigTable__uset_noDecimalSin(this, jr_newWords(l_TOTAL_ANGLE));
   end;
   if jexc = 0 then
   begin
-    NoDecimalTrigTable__uset_noDecimalCos(this, jr_newArray(l_TOTAL_ANGLE));
+    NoDecimalTrigTable__uset_noDecimalCos(this, jr_newWords(l_TOTAL_ANGLE));
   end;
   if jexc = 0 then
   begin
-    NoDecimalTrigTable__uset_noDecimalTan(this, jr_newArray((l_TOTAL_ANGLE + 1)));
+    NoDecimalTrigTable__uset_noDecimalTan(this, jr_newWords((l_TOTAL_ANGLE + 1)));
   end;
   if jexc = 0 then
   begin
@@ -4695,13 +4695,11 @@ var
   l_angleFactory: Integer;
   l_angle: Integer;
   l_index: Integer;
-  jfirst_N108497: Boolean;
+  jfirst_N108493: Boolean;
   l_index2: Integer;
-  jfirst_N108505: Boolean;
+  jfirst_N108501: Boolean;
 begin
   Result := 0;
-  l_dx := 0;
-  l_dy := 0;
   l_screenX := p_screenX;
   l_screenY := p_screenY;
   l_targetX := p_targetX;
@@ -4712,90 +4710,76 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_dx); jr_freeArray(l_dy);
     Exit;
   end;
   PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, jr_str(jls_bfc8233a642f4d77)), l_screenX), jr_str(jls_5b0ee26aea6c08c0)), l_screenY), jr_str(jls_4b2f35a74976159f)), l_targetX), jr_str(jls_666332194a01184f)), l_targetY)), this, l_METHOD_NAME);
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_dx); jr_freeArray(l_dy);
     Exit;
   end;
   l_targetX2 := (0 - l_targetX);
   l_targetY2 := (0 - l_targetY);
   l_screenX2 := (0 - l_screenX);
   l_screenY2 := (0 - l_screenY);
-  jr_freeArray(l_dx);
-  l_dx := jr_newArray(4);
+  l_dx := jr_newWords(4);
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_dx); jr_freeArray(l_dy);
     Exit;
   end;
   jr_aset(l_dx, 0, ((l_screenX - l_targetX)));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_dx); jr_freeArray(l_dy);
     Exit;
   end;
   jr_aset(l_dx, 1, ((l_screenX - l_targetX2)));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_dx); jr_freeArray(l_dy);
     Exit;
   end;
   jr_aset(l_dx, 2, ((l_screenX2 - l_targetX)));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_dx); jr_freeArray(l_dy);
     Exit;
   end;
   jr_aset(l_dx, 3, ((l_screenX2 - l_targetX2)));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_dx); jr_freeArray(l_dy);
     Exit;
   end;
-  jr_freeArray(l_dy);
-  l_dy := jr_newArray(4);
+  l_dy := jr_newWords(4);
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_dx); jr_freeArray(l_dy);
     Exit;
   end;
   jr_aset(l_dy, 0, ((l_screenY - l_targetY)));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_dx); jr_freeArray(l_dy);
     Exit;
   end;
   jr_aset(l_dy, 1, ((l_screenY - l_targetY2)));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_dx); jr_freeArray(l_dy);
     Exit;
   end;
   jr_aset(l_dy, 2, ((l_screenY2 - l_targetY)));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_dx); jr_freeArray(l_dy);
     Exit;
   end;
   jr_aset(l_dy, 3, ((l_screenY2 - l_targetY2)));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_dx); jr_freeArray(l_dy);
     Exit;
   end;
   l_angleOfTarget := 0;
@@ -4803,32 +4787,31 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_dx); jr_freeArray(l_dy);
     Exit;
   end;
   l_angle := 0;
   l_index := 0;
-  jfirst_N108497 := True;
+  jfirst_N108493 := True;
   while True do
   begin
-    if (not jfirst_N108497) then
+    if (not jfirst_N108493) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N108497 := False;
+    jfirst_N108493 := False;
     if (not (l_index < jr_alen(l_dx))) then
     begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N108505 := True;
+    jfirst_N108501 := True;
     while True do
     begin
-      if (not jfirst_N108505) then
+      if (not jfirst_N108501) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N108505 := False;
+      jfirst_N108501 := False;
       if (not (l_index2 < jr_alen(l_dy))) then
       begin
         Break;
@@ -4862,20 +4845,16 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_dx); jr_freeArray(l_dy);
     Exit;
   end;
   l_angleOfTarget := jm_antiTan_2__hII(this, jr_aget(l_dx, 0), jr_aget(l_dy, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_dx); jr_freeArray(l_dy);
     Exit;
   end;
   Result := l_angleOfTarget;
-  jr_freeArray(l_dx); jr_freeArray(l_dy);
   Exit;
-  jr_freeArray(l_dx); jr_freeArray(l_dy);
 end;
 // jstr jls_46da97fbe1d75494 " index2: "
 // jstr jls_4b2f35a74976159f " targetX: "

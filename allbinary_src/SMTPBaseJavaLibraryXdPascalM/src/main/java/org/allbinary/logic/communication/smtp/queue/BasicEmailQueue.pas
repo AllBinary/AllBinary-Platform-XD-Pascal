@@ -2,6 +2,20 @@
 // jclass BasicEmailQueue extends BasicQueue implements EmailQueueInterface
 // jfield BasicEmailQueue logUtil
 var BasicEmailQueue__sinit: Integer = 0;
+var BasicEmailQueue__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function BasicEmailQueue__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  BasicEmailQueue__clinit();
+  Result := BasicEmailQueue__sv_CLASS_LOCK_OBJECT;
+end;
+function BasicEmailQueue__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  BasicEmailQueue__clinit();
+  BasicEmailQueue__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var BasicEmailQueue__sv_instance: Integer = 0;
 function BasicEmailQueue__sget_instance: Integer;
 begin
@@ -40,6 +54,7 @@ begin
   end;
   BasicEmailQueue__sinit := 1;
   BasicQueue__clinit();
+  BasicEmailQueue__sv_CLASS_LOCK_OBJECT := SynchObject__new_0();
   BasicEmailQueue__sv_instance := BasicEmailQueue__new_0();
   Result := 0;
 end;
@@ -96,6 +111,7 @@ begin
   end;
   Result := BasicEmailQueue__sget_basicEmailQueue();
   Exit;
+  Result := 0;
 end;
 function BasicEmailQueue__m_offer_1__pO__xEmailInterface(this: Integer; p_emailInterface: Integer): Integer;
 var
@@ -117,6 +133,7 @@ begin
   end;
   Result := 1;
   Exit;
+  Result := 0;
 end;
 function BasicEmailQueue__m_remove_1__pO__xEmailInterface(this: Integer; p_emailInterface: Integer): Integer;
 var
@@ -137,6 +154,7 @@ begin
   Result := 0;
   Result := 0;
   Exit;
+  Result := 0;
 end;
 function BasicEmailQueue__m_post_1__pO__xEmailInterface(this: Integer; p_emailInterface: Integer): Integer;
 var
@@ -165,7 +183,7 @@ function BasicEmailQueue__m_processAllUnsent_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69207: Boolean;
+  jfirst_N69408: Boolean;
   l_emailInterface: Integer;
 begin
   Result := 0;
@@ -176,14 +194,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69207 := True;
+  jfirst_N69408 := True;
   while True do
   begin
-    if (not jfirst_N69207) then
+    if (not jfirst_N69408) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69207 := False;
+    jfirst_N69408 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -217,7 +235,7 @@ end;
 function BasicEmailQueue__m_send_1__pO__xEmailInterface(this: Integer; p_emailInterface: Integer): Integer;
 var
   l_emailInterface: Integer;
-  jreturn_N69756: Integer;
+  jreturn_N69975: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -245,12 +263,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N69756 := 1;
+    jreturn_N69975 := 1;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N69756;
+    Result := jreturn_N69975;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

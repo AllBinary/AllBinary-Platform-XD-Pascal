@@ -71,7 +71,7 @@ end;
 function GeographicMapCellHistoryProgress__m_init_0(this: Integer): Integer;
 begin
   Result := 0;
-  GeographicMapCellHistoryProgress__uset_totalVisitedArray(this, jr_newArray(jr_alen(GeographicMapCellHistoryProgress__uget_geographicMapCellHistoryArray(this))));
+  GeographicMapCellHistoryProgress__uset_totalVisitedArray(this, jr_newWords(jr_alen(GeographicMapCellHistoryProgress__uget_geographicMapCellHistoryArray(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -86,7 +86,7 @@ var
   l_currentTotalVisited: Integer;
   l_totalVisited: Integer;
   l_index: Integer;
-  jfirst_N67496: Boolean;
+  jfirst_N67513: Boolean;
 begin
   Result := 0;
   l_isProgressing := 0;
@@ -94,14 +94,14 @@ begin
   l_currentTotalVisited := 0;
   l_totalVisited := 0;
   l_index := 0;
-  jfirst_N67496 := True;
+  jfirst_N67513 := True;
   while True do
   begin
-    if (not jfirst_N67496) then
+    if (not jfirst_N67513) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67496 := False;
+    jfirst_N67513 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

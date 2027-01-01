@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.system.security.licensing.client
 // jclass AbeLicenseClient extends Object
-// jfield AbeLicenseClient logUtil commonStrings MINSERVERS
+// jfield AbeLicenseClient lockObject logUtil commonStrings MINSERVERS
 var AbeLicenseClient__sinit: Integer = 0;
 function AbeLicenseClient__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function AbeLicenseClient__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  AbeLicenseClient__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   AbeLicenseClient__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -75,7 +81,7 @@ var
   l_isBetterServerList: Integer;
   l_stringValidationUtil: Integer;
   l_initInfo: Integer;
-  jreturn_N70257: Integer;
+  jreturn_N70354: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -155,12 +161,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N70257 := l_abeLicenseInterface;
+    jreturn_N70354 := l_abeLicenseInterface;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N70257;
+    Result := jreturn_N70354;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

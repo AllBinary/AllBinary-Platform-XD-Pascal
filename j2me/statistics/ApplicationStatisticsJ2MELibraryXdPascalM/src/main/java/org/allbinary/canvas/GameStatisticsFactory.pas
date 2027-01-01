@@ -1,6 +1,6 @@
 // jpackage org.allbinary.canvas
 // jclass GameStatisticsFactory extends BaseGameStatistics
-// jfield GameStatisticsFactory stringBuffer
+// jfield GameStatisticsFactory stringBuffer lockObject
 var GameStatisticsFactory__sinit: Integer = 0;
 var GameStatisticsFactory__sv_instance: Integer = 0;
 function GameStatisticsFactory__sget_instance: Integer;
@@ -33,6 +33,12 @@ function GameStatisticsFactory__initFields(this: Integer): Integer;
 begin
   Result := 0;
   GameStatisticsFactory__uset_stringBuffer(this, StringMaker__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  GameStatisticsFactory__uset_lockObject(this, Object__new_0());
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -107,6 +113,7 @@ begin
   Result := 0;
   Result := jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BaseGameStatistics__m_toString_0(this)), jm_toString_0(GameStatisticsFactory__uget_stringBuffer(this))));
   Exit;
+  Result := 0;
 end;
 // jstr jls_23e75e48b029efa7 "Old Stats Cleared"
 

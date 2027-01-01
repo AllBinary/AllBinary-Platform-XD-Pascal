@@ -188,7 +188,7 @@ begin
       Result := 0;
       Exit;
     end;
-    l_textures := jr_newArray(1);
+    l_textures := jr_newWords(1);
     if (jexc <> 0) then
     begin
       Result := 0;

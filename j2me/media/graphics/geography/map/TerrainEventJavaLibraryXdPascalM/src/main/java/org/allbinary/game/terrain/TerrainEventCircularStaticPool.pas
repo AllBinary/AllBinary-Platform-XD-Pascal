@@ -1,6 +1,6 @@
 // jpackage org.allbinary.game.terrain
 // jclass TerrainEventCircularStaticPool extends Object
-// jfield TerrainEventCircularStaticPool EVENT_POOL
+// jfield TerrainEventCircularStaticPool lockObject EVENT_POOL
 var TerrainEventCircularStaticPool__sinit: Integer = 0;
 var TerrainEventCircularStaticPool__sv_instance: Integer = 0;
 function TerrainEventCircularStaticPool__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function TerrainEventCircularStaticPool__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  TerrainEventCircularStaticPool__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   TerrainEventCircularStaticPool__uset_EVENT_POOL(this, AllBinaryEventCircularPool__new_1(20));
   if (jexc <> 0) then
   begin
@@ -105,5 +111,6 @@ begin
   end;
   Result := l_trackingEvent;
   Exit;
+  Result := 0;
 end;
 

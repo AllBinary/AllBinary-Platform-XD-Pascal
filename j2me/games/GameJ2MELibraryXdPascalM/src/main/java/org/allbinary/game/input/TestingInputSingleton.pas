@@ -1,6 +1,6 @@
 // jpackage org.allbinary.game.input
 // jclass TestingInputSingleton extends AllBinaryGameLayer implements GameInputInterface
-// jfield TestingInputSingleton inputProcessorArray testInputPaintable
+// jfield TestingInputSingleton lockObject inputProcessorArray testInputPaintable
 var TestingInputSingleton__sinit: Integer = 0;
 var TestingInputSingleton__sv_instance: Integer = 0;
 function TestingInputSingleton__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function TestingInputSingleton__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  TestingInputSingleton__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   TestingInputSingleton__uset_inputProcessorArray(this, jr_newArray(jgetf_MAX(InputFactory__s_getInstance_0())));
   if (jexc <> 0) then
   begin
@@ -152,7 +158,7 @@ var
   l_gameKeyEvent: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79249: Boolean;
+  jfirst_N79379: Boolean;
 begin
   Result := 0;
   l_allbinaryLayerManager := p_allbinaryLayerManager;
@@ -166,14 +172,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N79249 := True;
+  jfirst_N79379 := True;
   while True do
   begin
-    if (not jfirst_N79249) then
+    if (not jfirst_N79379) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79249 := False;
+    jfirst_N79379 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

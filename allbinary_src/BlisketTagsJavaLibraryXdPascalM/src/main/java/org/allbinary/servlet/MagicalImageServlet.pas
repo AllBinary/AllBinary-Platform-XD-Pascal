@@ -67,7 +67,7 @@ var
   l_outputStream: Integer;
   l_byteArray: Integer;
   l_e: Integer;
-  jsave_N71570: Integer;
+  jsave_N71575: Integer;
 begin
   Result := 0;
   l_request := p_request;
@@ -100,7 +100,7 @@ begin
     begin
       Break;
     end;
-    l_byteArray := jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_outputStream, jr_newArray(16384));
+    l_byteArray := jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_outputStream, jr_newWords(16384));
     if (jexc <> 0) then
     begin
       Break;
@@ -131,7 +131,7 @@ begin
       end;
     end;
   end;
-  jsave_N71570 := jexc;
+  jsave_N71575 := jexc;
   jexc := 0;
   jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response));
   if (jexc <> 0) then
@@ -150,7 +150,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N71570;
+    jexc := jsave_N71575;
   end;
   if (jexc <> 0) then
   begin

@@ -1,6 +1,6 @@
 // jpackage org.allbinary.input.automation.module
 // jclass AbstractInputAutomationWorker extends Object implements RunnableInterface
-// jfield AbstractInputAutomationWorker logUtil commonStrings index running inputAutomationActionInterface captureWorkerInterface imageComparisonWorker motionRectanglesWorker captureThread
+// jfield AbstractInputAutomationWorker lockObject logUtil commonStrings index running inputAutomationActionInterface captureWorkerInterface imageComparisonWorker motionRectanglesWorker captureThread
 var AbstractInputAutomationWorker__sinit: Integer = 0;
 function AbstractInputAutomationWorker__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function AbstractInputAutomationWorker__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  AbstractInputAutomationWorker__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   AbstractInputAutomationWorker__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -74,6 +80,7 @@ begin
   Result := 0;
   Result := AbstractInputAutomationWorker__uget_running(this);
   Exit;
+  Result := 0;
 end;
 function AbstractInputAutomationWorker__m_setRunning_1__pZ(this: Integer; p_running: Integer): Integer;
 var
@@ -94,6 +101,7 @@ begin
   end;
   Result := 0;
   Exit;
+  Result := 0;
 end;
 function AbstractInputAutomationWorker__m_startDataWorkers_0(this: Integer): Integer;
 begin

@@ -1,6 +1,6 @@
 // jpackage org.allbinary.graphics.color
 // jclass BasicColorCacheFactory extends Object
-// jfield BasicColorCacheFactory hashtable
+// jfield BasicColorCacheFactory lockObject hashtable
 var BasicColorCacheFactory__sinit: Integer = 0;
 var BasicColorCacheFactory__sv_instance: Integer = 0;
 function BasicColorCacheFactory__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function BasicColorCacheFactory__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  BasicColorCacheFactory__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   BasicColorCacheFactory__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
   if (jexc <> 0) then
   begin
@@ -118,5 +124,6 @@ begin
   end;
   Result := l_basicColor;
   Exit;
+  Result := 0;
 end;
 

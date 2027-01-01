@@ -2,6 +2,34 @@
 // jclass ResourceUtil extends Object
 // jfield ResourceUtil logUtil context resources hashMap
 var ResourceUtil__sinit: Integer = 0;
+var ResourceUtil__sv_RAW_FIRST: Integer = 0;
+function ResourceUtil__sget_RAW_FIRST: Integer;
+begin
+  Result := 0;
+  ResourceUtil__clinit();
+  Result := ResourceUtil__sv_RAW_FIRST;
+end;
+function ResourceUtil__sset_RAW_FIRST(v: Integer): Integer;
+begin
+  Result := 0;
+  ResourceUtil__clinit();
+  ResourceUtil__sv_RAW_FIRST := v;
+  Result := v;
+end;
+var ResourceUtil__sv_DRAWABLE_FIRST: Integer = 0;
+function ResourceUtil__sget_DRAWABLE_FIRST: Integer;
+begin
+  Result := 0;
+  ResourceUtil__clinit();
+  Result := ResourceUtil__sv_DRAWABLE_FIRST;
+end;
+function ResourceUtil__sset_DRAWABLE_FIRST(v: Integer): Integer;
+begin
+  Result := 0;
+  ResourceUtil__clinit();
+  ResourceUtil__sv_DRAWABLE_FIRST := v;
+  Result := v;
+end;
 var ResourceUtil__sv_instance: Integer = 0;
 function ResourceUtil__sget_instance: Integer;
 begin
@@ -17,6 +45,9 @@ begin
   Result := v;
 end;
 function ResourceUtil__clinit: Integer;
+var
+  jt_0: Integer;
+  jt_1: Integer;
 begin
   Result := 0;
   if (ResourceUtil__sinit <> 0) then
@@ -26,6 +57,14 @@ begin
   end;
   ResourceUtil__sinit := 1;
   Object__clinit();
+  jt_0 := jr_newArray(2);
+  jr_aput(jt_0, 0, jr_str(jls_bdd166af3a63f7be));
+  jr_aput(jt_0, 1, jr_str(jls_c571a3227368b17e));
+  ResourceUtil__sv_RAW_FIRST := jt_0;
+  jt_1 := jr_newArray(2);
+  jr_aput(jt_1, 0, jr_str(jls_c571a3227368b17e));
+  jr_aput(jt_1, 1, jr_str(jls_bdd166af3a63f7be));
+  ResourceUtil__sv_DRAWABLE_FIRST := jt_1;
   ResourceUtil__sv_instance := ResourceUtil__new_0();
   Result := 0;
 end;
@@ -197,7 +236,7 @@ var
   l_value: Integer;
   l_objectArray: Integer;
   l_index: Integer;
-  jfirst_N74658: Boolean;
+  jfirst_N74947: Boolean;
   l_integer: Integer;
 begin
   Result := 0;
@@ -210,10 +249,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(l_objectArray);
-  jfirst_N74658 := True;
+  jfirst_N74947 := True;
   while True do
   begin
-    jfirst_N74658 := False;
+    jfirst_N74947 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -259,23 +298,105 @@ begin
   ResourceUtil__uset_resources(this, l_resources);
   Result := 0;
 end;
+function ResourceUtil__m_getId_1__pS(this: Integer; p_resource: Integer): Integer;
+var
+  l_resource: Integer;
+  l_start: Integer;
+  l_dot: Integer;
+  jt_0: Integer;
+  l_name: Integer;
+  l_resources: Integer;
+  l_packageName: Integer;
+  jt_1: Integer;
+  l_typeArray: Integer;
+  l_id: Integer;
+begin
+  Result := 0;
+  l_resource := p_resource;
+  if (jm_containsKey_1__hS(ResourceUtil__uget_hashMap(this), l_resource) <> 0) then
+  begin
+    Result := jm_intValue_0((jm_get_1__hS(ResourceUtil__uget_hashMap(this), l_resource)));
+    Exit;
+  end;
+  l_start := (String__m_lastIndexOfChar_1(l_resource, 47) + 1);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_dot := String__m_indexOfChar_2(l_resource, 46, l_start);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  if (l_dot < 0) then
+  begin
+    jt_0 := jm_substring_1__hI(l_resource, l_start);
+  end
+  else
+  begin
+    jt_0 := jm_substring_2__hII(l_resource, l_start, l_dot);
+  end;
+  l_name := jt_0;
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_resources := (ResourceUtil__uget_resources(this));
+  l_packageName := jm_getPackageName_0(jm_getContext_0(this));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  if (l_dot < 0) then
+  begin
+    jt_1 := ResourceUtil__uget_RAW_FIRST(this);
+  end
+  else
+  begin
+    jt_1 := ResourceUtil__uget_DRAWABLE_FIRST(this);
+  end;
+  l_typeArray := jt_1;
+  l_id := jm_getIdentifier_3__hSSS(l_resources, l_name, jr_aget(l_typeArray, 0), l_packageName);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  if (l_id = 0) then
+  begin
+    l_id := jm_getIdentifier_3__hSSS(l_resources, l_name, jr_aget(l_typeArray, 1), l_packageName);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  if (l_id = 0) then
+  begin
+    jthrow(IOException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jls_e18123029df78fd5)), l_resource))));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  Result := l_id;
+  Exit;
+end;
 function ResourceUtil__m_getResourceAsStream_1__pS(this: Integer; p_resource: Integer): Integer;
 var
   l_resource: Integer;
-  l_integer: Integer;
   l_id: Integer;
   l_resources: Integer;
   l_inputStream: Integer;
 begin
   Result := 0;
   l_resource := p_resource;
-  l_integer := jm_get_1__hS(ResourceUtil__uget_hashMap(this), l_resource);
-  if (jexc <> 0) then
-  begin
-    Result := 0;
-    Exit;
-  end;
-  l_id := jm_intValue_0(l_integer);
+  l_id := jm_getId_1__hS(this, l_resource);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -300,6 +421,9 @@ end;
 // jstr jls_79cab2efa9df4c5b "getResourceId"
 // jstr jls_8b80d90ff56e2af4 "addResource"
 // jstr jls_986e2fa346344272 "Resource Loader: "
+// jstr jls_bdd166af3a63f7be "raw"
+// jstr jls_c571a3227368b17e "drawable"
 // jstr jls_d585e31cc2722a3c "setResources"
+// jstr jls_e18123029df78fd5 "No resource: "
 // jstr jls_f598a948d2a92704 "setLoadingPaths"
 

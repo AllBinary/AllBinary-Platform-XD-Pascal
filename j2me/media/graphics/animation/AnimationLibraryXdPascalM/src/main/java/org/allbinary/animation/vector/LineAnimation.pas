@@ -17,7 +17,7 @@ end;
 function LineAnimation__initFields(this: Integer): Integer;
 begin
   Result := 0;
-  LineAnimation__uset_newLine(this, jr_newArray2(2, 2));
+  LineAnimation__uset_newLine(this, jr_newWords2(2, 2));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -29,7 +29,7 @@ begin
     Result := 0;
     Exit;
   end;
-  LineAnimation__uset_line(this, jr_newArray2(2, 2));
+  LineAnimation__uset_line(this, jr_newWords2(2, 2));
   if (jexc <> 0) then
   begin
     Result := 0;

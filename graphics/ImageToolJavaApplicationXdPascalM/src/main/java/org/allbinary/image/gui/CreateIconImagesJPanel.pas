@@ -36,17 +36,15 @@ var
   l_imageProcessorInput: Integer;
   l_numberStringArray: Integer;
   l_index: Integer;
-  jfirst_N79694: Boolean;
+  jfirst_N79692: Boolean;
   l_araster: Integer;
 begin
   Result := 0;
-  l_numberStringArray := 0;
   l_imageProcessorInput := p_imageProcessorInput;
   JPanel__init_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_numberStringArray);
     Exit;
   end;
   CreateIconImagesJPanel__initFields(this);
@@ -54,34 +52,30 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_numberStringArray);
     Exit;
   end;
   CreateIconImagesJPanel__uset_imageProcessorInput(this, l_imageProcessorInput);
-  jr_freeArray(l_numberStringArray);
   l_numberStringArray := jr_newArray(101);
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_numberStringArray);
     Exit;
   end;
   jr_aset(l_numberStringArray, 0, jr_strOfLong(($FFFFFFFF)));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_numberStringArray);
     Exit;
   end;
   l_index := 1;
-  jfirst_N79694 := True;
+  jfirst_N79692 := True;
   while True do
   begin
-    if (not jfirst_N79694) then
+    if (not jfirst_N79692) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79694 := False;
+    jfirst_N79692 := False;
     if (not (l_index < 100)) then
     begin
       Break;
@@ -95,14 +89,12 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_numberStringArray);
     Exit;
   end;
   l_araster := jm_getAlphaRaster_0(jr_aget(jm_getBufferedImageArray_0(CreateIconImagesJPanel__uget_imageProcessorInput(this)), 0));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_numberStringArray);
     Exit;
   end;
   if (l_araster = 0) then
@@ -111,7 +103,6 @@ begin
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_numberStringArray);
       Exit;
     end;
   end
@@ -121,12 +112,10 @@ begin
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_numberStringArray);
       Exit;
     end;
   end;
   Result := 0;
-  jr_freeArray(l_numberStringArray);
 end;
 function CreateIconImagesJPanel__new_1(p_imageProcessorInput: Integer): Integer;
 var
@@ -281,11 +270,11 @@ var
   l_width: Integer;
   l_height: Integer;
   l_index2: Integer;
-  jfirst_N80673: Boolean;
+  jfirst_N80671: Boolean;
   l_generatedBufferedImageArray: Integer;
   l_imagePersistanceUtil: Integer;
   l_index: Integer;
-  jfirst_N80954: Boolean;
+  jfirst_N80952: Boolean;
   l_filePath: Integer;
   l_endIndex: Integer;
   l_path: Integer;
@@ -351,14 +340,14 @@ begin
     l_width := 0;
     l_height := 0;
     l_index2 := 0;
-    jfirst_N80673 := True;
+    jfirst_N80671 := True;
     while True do
     begin
-      if (not jfirst_N80673) then
+      if (not jfirst_N80671) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N80673 := False;
+      jfirst_N80671 := False;
       if (not (l_index2 < l_size)) then
       begin
         Break;
@@ -384,14 +373,14 @@ begin
         Break;
       end;
       l_index := 0;
-      jfirst_N80954 := True;
+      jfirst_N80952 := True;
       while True do
       begin
-        if (not jfirst_N80954) then
+        if (not jfirst_N80952) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N80954 := False;
+        jfirst_N80952 := False;
         if (not (l_index < jr_alen(l_generatedBufferedImageArray))) then
         begin
           Break;

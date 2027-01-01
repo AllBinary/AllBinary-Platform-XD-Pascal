@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.communication.sql.connection.pool
 // jclass SqlConnectionPool extends Object
-// jfield SqlConnectionPool logUtil stdUtil connectionHashMap FIRST_NEW_CONNECTION_CREATED FIRST NEW_CONNECTION_FOR CREATED NUMBER_OF_SQL_CONNECTIONS_FOR NUMBER_OF_SQL_CONNECTION_VECTORS IS CONNECTION_ALLREADY_CLOSED METHOD_GET METHOD_ADD
+// jfield SqlConnectionPool lockObject logUtil stdUtil connectionHashMap FIRST_NEW_CONNECTION_CREATED FIRST NEW_CONNECTION_FOR CREATED NUMBER_OF_SQL_CONNECTIONS_FOR NUMBER_OF_SQL_CONNECTION_VECTORS IS CONNECTION_ALLREADY_CLOSED METHOD_GET METHOD_ADD
 var SqlConnectionPool__sinit: Integer = 0;
 var SqlConnectionPool__sv_instance: Integer = 0;
 function SqlConnectionPool__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function SqlConnectionPool__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  SqlConnectionPool__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   SqlConnectionPool__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -153,7 +159,7 @@ var
   l_stringBuffer: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N75156: Boolean;
+  jfirst_N75313: Boolean;
   l_sqlConnection: Integer;
 begin
   Result := 0;
@@ -265,14 +271,14 @@ begin
         Exit;
       end;
       l_i := 0;
-      jfirst_N75156 := True;
+      jfirst_N75313 := True;
       while True do
       begin
-        if (not jfirst_N75156) then
+        if (not jfirst_N75313) then
         begin
           l_i := (l_i + 1);
         end;
-        jfirst_N75156 := False;
+        jfirst_N75313 := False;
         if (not (l_i < l_size)) then
         begin
           Break;
@@ -378,6 +384,7 @@ begin
   end;
   Result := DriverManager__s_getConnection_1__hS(l_url);
   Exit;
+  Result := 0;
 end;
 function SqlConnectionPool__m_add_2__pSO__xString_Connection(this: Integer; p_url: Integer; p_sqlConnection: Integer): Integer;
 var

@@ -166,7 +166,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N75338: Boolean;
+  jfirst_N75379: Boolean;
   l_columnName: Integer;
   l_columnValue: Integer;
   l_sqlStatement: Integer;
@@ -209,14 +209,14 @@ begin
     end;
     l_size := jr_alen(l_keyArray);
     l_i := 0;
-    jfirst_N75338 := True;
+    jfirst_N75379 := True;
     while True do
     begin
-      if (not jfirst_N75338) then
+      if (not jfirst_N75379) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N75338 := False;
+      jfirst_N75379 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -332,7 +332,7 @@ begin
     jexc := 0;
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), (AbSqlRow__uget_FAILED_SQL_STATEMENT(this) + l_stringBuffer), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this), l_e);
+      jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jr_add(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this), l_e);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -355,13 +355,13 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N76922: Boolean;
+  jfirst_N76981: Boolean;
   l_columnName: Integer;
   l_columnValue: Integer;
   l_set: Integer;
   l_keyArray2: Integer;
   l_size2: Integer;
-  jfirst_N77871: Boolean;
+  jfirst_N77930: Boolean;
   l_key: Integer;
   l_value: Integer;
   l_sqlStatement: Integer;
@@ -403,14 +403,14 @@ begin
     end;
     l_size := jr_alen(l_keyArray);
     l_i := 0;
-    jfirst_N76922 := True;
+    jfirst_N76981 := True;
     while True do
     begin
-      if (not jfirst_N76922) then
+      if (not jfirst_N76981) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N76922 := False;
+      jfirst_N76981 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -500,14 +500,14 @@ begin
     end;
     l_size2 := jr_alen(l_keyArray2);
     l_i := 0;
-    jfirst_N77871 := True;
+    jfirst_N77930 := True;
     while True do
     begin
-      if (not jfirst_N77871) then
+      if (not jfirst_N77930) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N77871 := False;
+      jfirst_N77930 := False;
       if (not (l_i < l_size2)) then
       begin
         Break;
@@ -581,7 +581,7 @@ begin
     jexc := 0;
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), (AbSqlRow__uget_FAILED_SQL_STATEMENT(this) + l_stringBuffer), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this), l_e);
+      jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jr_add(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this), l_e);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -718,7 +718,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N79991: Boolean;
+  jfirst_N80086: Boolean;
   l_key: Integer;
   l_value: Integer;
   l_sqlStatement: Integer;
@@ -770,14 +770,14 @@ begin
     end;
     l_size := jr_alen(l_keyArray);
     l_i := 0;
-    jfirst_N79991 := True;
+    jfirst_N80086 := True;
     while True do
     begin
-      if (not jfirst_N79991) then
+      if (not jfirst_N80086) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N79991 := False;
+      jfirst_N80086 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -871,7 +871,7 @@ var
   l_values: Integer;
   l_stringBuffer: Integer;
   l_i: Integer;
-  jfirst_N81054: Boolean;
+  jfirst_N81159: Boolean;
   l_value: Integer;
   l_sqlStatement: Integer;
   l_e: Integer;
@@ -905,14 +905,14 @@ begin
   while True do
   begin
     l_i := 0;
-    jfirst_N81054 := True;
+    jfirst_N81159 := True;
     while True do
     begin
-      if (not jfirst_N81054) then
+      if (not jfirst_N81159) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N81054 := False;
+      jfirst_N81159 := False;
       if (not (l_i < (jm_size_0(l_values) - 1))) then
       begin
         Break;
@@ -1012,18 +1012,18 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N82411: Boolean;
+  jfirst_N82516: Boolean;
   l_key: Integer;
   l_value: Integer;
   l_sqlStatement: Integer;
   l_rset: Integer;
   l_resultSetMetaData: Integer;
   l_columnCount: Integer;
-  jfirst_N83259: Boolean;
+  jfirst_N83364: Boolean;
   l_columnName: Integer;
   l_field: Integer;
-  jreturn_N83614: Integer;
-  jreturn_N83758: Integer;
+  jreturn_N83719: Integer;
+  jreturn_N83863: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -1067,14 +1067,14 @@ begin
     end;
     l_size := jr_alen(l_keyArray);
     l_index := 0;
-    jfirst_N82411 := True;
+    jfirst_N82516 := True;
     while True do
     begin
-      if (not jfirst_N82411) then
+      if (not jfirst_N82516) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N82411 := False;
+      jfirst_N82516 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -1158,14 +1158,14 @@ begin
         Break;
       end;
       l_index := 1;
-      jfirst_N83259 := True;
+      jfirst_N83364 := True;
       while True do
       begin
-        if (not jfirst_N83259) then
+        if (not jfirst_N83364) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N83259 := False;
+        jfirst_N83364 := False;
         if (not (l_index <= l_columnCount)) then
         begin
           Break;
@@ -1198,12 +1198,12 @@ begin
           Break;
         end;
       end;
-      jreturn_N83614 := l_result;
+      jreturn_N83719 := l_result;
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N83614;
+      Result := jreturn_N83719;
       Exit;
     end;
     if (jexc <> 0) then
@@ -1218,12 +1218,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N83758 := 0;
+    jreturn_N83863 := 0;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N83758;
+    Result := jreturn_N83863;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -1232,7 +1232,7 @@ begin
     jexc := 0;
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), (AbSqlRow__uget_FAILED_SQL_STATEMENT(this) + l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROW(this), l_e);
+      jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jr_add(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROW(this), l_e);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -1268,7 +1268,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N84473: Boolean;
+  jfirst_N84578: Boolean;
   l_key: Integer;
   l_value: Integer;
   l_sqlStatement: Integer;
@@ -1276,11 +1276,11 @@ var
   l_resultSetMetaData: Integer;
   l_result: Integer;
   l_columnCount: Integer;
-  jfirst_N85376: Boolean;
+  jfirst_N85481: Boolean;
   l_columnName: Integer;
   l_field: Integer;
   l_resultAsString: Integer;
-  jreturn_N85841: Integer;
+  jreturn_N85946: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -1329,14 +1329,14 @@ begin
     end;
     l_size := jr_alen(l_keyArray);
     l_index := 0;
-    jfirst_N84473 := True;
+    jfirst_N84578 := True;
     while True do
     begin
-      if (not jfirst_N84473) then
+      if (not jfirst_N84578) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N84473 := False;
+      jfirst_N84578 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -1425,14 +1425,14 @@ begin
         Break;
       end;
       l_index := 1;
-      jfirst_N85376 := True;
+      jfirst_N85481 := True;
       while True do
       begin
-        if (not jfirst_N85376) then
+        if (not jfirst_N85481) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N85376 := False;
+        jfirst_N85481 := False;
         if (not (l_index <= l_columnCount)) then
         begin
           Break;
@@ -1480,12 +1480,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N85841 := l_rows;
+    jreturn_N85946 := l_rows;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N85841;
+    Result := jreturn_N85946;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -1494,7 +1494,7 @@ begin
     jexc := 0;
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), (AbSqlRow__uget_FAILED_SQL_STATEMENT(this) + l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROWS(this), l_e);
+      jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jr_add(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROWS(this), l_e);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -1521,10 +1521,10 @@ var
   l_result: Integer;
   l_columnCount: Integer;
   l_index: Integer;
-  jfirst_N86679: Boolean;
+  jfirst_N86784: Boolean;
   l_columnName: Integer;
   l_field: Integer;
-  jreturn_N87098: Integer;
+  jreturn_N87203: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -1589,14 +1589,14 @@ begin
         Break;
       end;
       l_index := 1;
-      jfirst_N86679 := True;
+      jfirst_N86784 := True;
       while True do
       begin
-        if (not jfirst_N86679) then
+        if (not jfirst_N86784) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N86679 := False;
+        jfirst_N86784 := False;
         if (not (l_index <= l_columnCount)) then
         begin
           Break;
@@ -1639,12 +1639,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N87098 := l_rows;
+    jreturn_N87203 := l_rows;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N87098;
+    Result := jreturn_N87203;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -1653,7 +1653,7 @@ begin
     jexc := 0;
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), (AbSqlRow__uget_FAILED_SQL_STATEMENT(this) + l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ALL_ROWS(this), l_e);
+      jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jr_add(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ALL_ROWS(this), l_e);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -1684,7 +1684,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N87738: Boolean;
+  jfirst_N87843: Boolean;
   l_sqlStatement: Integer;
   l_rset: Integer;
   l_resultSetMetaData: Integer;
@@ -1693,8 +1693,8 @@ var
   l_columnCount: Integer;
   l_columnName: Integer;
   l_field: Integer;
-  jfirst_N88980: Boolean;
-  jreturn_N89365: Integer;
+  jfirst_N89085: Boolean;
+  jreturn_N89470: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -1746,14 +1746,14 @@ begin
     end;
     l_size := jr_alen(l_keyArray);
     l_index := 0;
-    jfirst_N87738 := True;
+    jfirst_N87843 := True;
     while True do
     begin
-      if (not jfirst_N87738) then
+      if (not jfirst_N87843) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N87738 := False;
+      jfirst_N87843 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -1889,14 +1889,14 @@ begin
         Break;
       end;
       l_index := 1;
-      jfirst_N88980 := True;
+      jfirst_N89085 := True;
       while True do
       begin
-        if (not jfirst_N88980) then
+        if (not jfirst_N89085) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N88980 := False;
+        jfirst_N89085 := False;
         if (not (l_index <= l_columnCount)) then
         begin
           Break;
@@ -1939,12 +1939,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N89365 := l_rows;
+    jreturn_N89470 := l_rows;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N89365;
+    Result := jreturn_N89470;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -1953,7 +1953,7 @@ begin
     jexc := 0;
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), (AbSqlRow__uget_FAILED_SQL_STATEMENT(this) + l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this), l_e);
+      jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jr_add(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this), l_e);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -1986,8 +1986,8 @@ var
   l_columnNames: Integer;
   l_columnCount: Integer;
   l_index: Integer;
-  jfirst_N90761: Boolean;
-  jreturn_N91146: Integer;
+  jfirst_N90866: Boolean;
+  jreturn_N91251: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -2115,14 +2115,14 @@ begin
         Break;
       end;
       l_index := 1;
-      jfirst_N90761 := True;
+      jfirst_N90866 := True;
       while True do
       begin
-        if (not jfirst_N90761) then
+        if (not jfirst_N90866) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N90761 := False;
+        jfirst_N90866 := False;
         if (not (l_index <= l_columnCount)) then
         begin
           Break;
@@ -2165,12 +2165,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N91146 := l_rows;
+    jreturn_N91251 := l_rows;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N91146;
+    Result := jreturn_N91251;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -2179,7 +2179,7 @@ begin
     jexc := 0;
     if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
     begin
-      jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), (AbSqlRow__uget_FAILED_SQL_STATEMENT(this) + l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this), l_e);
+      jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jr_add(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this), l_e);
       if (jexc <> 0) then
       begin
         Result := 0;

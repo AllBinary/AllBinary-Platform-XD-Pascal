@@ -1,7 +1,21 @@
 // jpackage org.allbinary.logic.communication.smtp.event
 // jclass UserEmailEventNameData extends Object
-// jfield UserEmailEventNameData eventNameId eventHandlerName
+// jfield UserEmailEventNameData lockObject eventNameId eventHandlerName
 var UserEmailEventNameData__sinit: Integer = 0;
+var UserEmailEventNameData__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function UserEmailEventNameData__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  UserEmailEventNameData__clinit();
+  Result := UserEmailEventNameData__sv_CLASS_LOCK_OBJECT;
+end;
+function UserEmailEventNameData__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  UserEmailEventNameData__clinit();
+  UserEmailEventNameData__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var UserEmailEventNameData__sv_userNameEvenNameHashMap: Integer = 0;
 function UserEmailEventNameData__sget_userNameEvenNameHashMap: Integer;
 begin
@@ -376,6 +390,7 @@ begin
   end;
   UserEmailEventNameData__sinit := 1;
   Object__clinit();
+  UserEmailEventNameData__sv_CLASS_LOCK_OBJECT := Object__new_0();
   UserEmailEventNameData__sv_userNameEvenNameHashMap := jm_createHashMap_0(StdUtil__s_getInstance_0());
   UserEmailEventNameData__sv_nextId := 0;
   UserEmailEventNameData__sv_INSTALLER := UserEmailEventNameData__new_1(jr_str(jls_d1be377656960ed0));
@@ -407,6 +422,12 @@ end;
 function UserEmailEventNameData__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  UserEmailEventNameData__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   Result := 0;
 end;
 function UserEmailEventNameData__init_1(this: Integer; p_eventHandlerName: Integer): Integer;

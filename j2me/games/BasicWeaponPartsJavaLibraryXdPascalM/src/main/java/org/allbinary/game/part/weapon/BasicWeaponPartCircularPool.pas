@@ -1,6 +1,6 @@
 // jpackage org.allbinary.game.part.weapon
 // jclass BasicWeaponPartCircularPool extends Object
-// jfield BasicWeaponPartCircularPool basicWeaponPart
+// jfield BasicWeaponPartCircularPool lockObject basicWeaponPart
 var BasicWeaponPartCircularPool__sinit: Integer = 0;
 var BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL: Integer = 0;
 function BasicWeaponPartCircularPool__sget_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL: Integer;
@@ -32,6 +32,12 @@ end;
 function BasicWeaponPartCircularPool__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  BasicWeaponPartCircularPool__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   BasicWeaponPartCircularPool__uset_basicWeaponPart(this, BasicWeaponPart__sget_NULL_BASIC_WEAPON_PART());
   if (jexc <> 0) then
   begin
@@ -100,5 +106,6 @@ begin
   end;
   Result := BasicWeaponPartCircularPool__uget_basicWeaponPart(this);
   Exit;
+  Result := 0;
 end;
 

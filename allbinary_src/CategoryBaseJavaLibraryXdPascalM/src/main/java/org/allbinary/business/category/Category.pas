@@ -1,6 +1,6 @@
 // jpackage org.allbinary.business.category
 // jclass Category extends Object implements CategoryInterface
-// jfield Category logUtil commonStrings categoryHierarchyInterface categoryPropertiesInterface childCategoryVector typeVector PROPERTIES CATEGORY
+// jfield Category lockObject logUtil commonStrings categoryHierarchyInterface categoryPropertiesInterface childCategoryVector typeVector PROPERTIES CATEGORY
 var Category__sinit: Integer = 0;
 var Category__sv_NOT_ROOT: Integer = 0;
 function Category__sget_NOT_ROOT: Integer;
@@ -32,6 +32,12 @@ end;
 function Category__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  Category__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   Category__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -312,6 +318,7 @@ begin
   end;
   Result := jm_add_1__hO__xCategoryPropertiesInterface(Category__uget_childCategoryVector(this), l_categoryPropertiesInterface);
   Exit;
+  Result := 0;
 end;
 function Category__m_addChild_1__pO__xCategoryInterface(this: Integer; p_categoryInterface: Integer): Integer;
 var
@@ -367,6 +374,7 @@ begin
   end;
   Result := jm_add_1__hO__xCategoryInterface(Category__uget_childCategoryVector(this), l_categoryInterface);
   Exit;
+  Result := 0;
 end;
 function Category__m_getChildNodes_0(this: Integer): Integer;
 begin
@@ -381,7 +389,7 @@ var
   l_bool_return: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N75770: Boolean;
+  jfirst_N75925: Boolean;
   l_anyType: Integer;
   l_currentCategoryInterface: Integer;
 begin
@@ -401,14 +409,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N75770 := True;
+  jfirst_N75925 := True;
   while True do
   begin
-    if (not jfirst_N75770) then
+    if (not jfirst_N75925) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75770 := False;
+    jfirst_N75925 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -445,13 +453,14 @@ begin
   end;
   Result := l_bool_return;
   Exit;
+  Result := 0;
 end;
 function Category__m_removal_1__pO__xBasicArrayList(this: Integer; p_removalVector: Integer): Integer;
 var
   l_removalVector: Integer;
   l_removalSize: Integer;
   l_index: Integer;
-  jfirst_N76274: Boolean;
+  jfirst_N76439: Boolean;
   l_anyType: Integer;
   l_objectIndex: Integer;
 begin
@@ -464,14 +473,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N76274 := True;
+  jfirst_N76439 := True;
   while True do
   begin
-    if (not jfirst_N76274) then
+    if (not jfirst_N76439) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76274 := False;
+    jfirst_N76439 := False;
     if (not (l_index < l_removalSize)) then
     begin
       Break;
@@ -511,7 +520,7 @@ var
   l_bool_return: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N76694: Boolean;
+  jfirst_N76867: Boolean;
   l_anyType: Integer;
   l_categoryPropertiesInterface: Integer;
   l_existingCategoryInterface: Integer;
@@ -532,14 +541,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N76694 := True;
+  jfirst_N76867 := True;
   while True do
   begin
-    if (not jfirst_N76694) then
+    if (not jfirst_N76867) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76694 := False;
+    jfirst_N76867 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -596,6 +605,7 @@ begin
   end;
   Result := l_bool_return;
   Exit;
+  Result := 0;
 end;
 function Category__m_isLeaf_0(this: Integer): Integer;
 begin
@@ -655,7 +665,7 @@ function Category__m_isValid_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77916: Boolean;
+  jfirst_N78107: Boolean;
   l_anyType: Integer;
   l_categoryPropertiesInterface: Integer;
   l_categoryInterface: Integer;
@@ -673,14 +683,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N77916 := True;
+  jfirst_N78107 := True;
   while True do
   begin
-    if (not jfirst_N77916) then
+    if (not jfirst_N78107) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77916 := False;
+    jfirst_N78107 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -716,6 +726,7 @@ begin
   end;
   Result := 1;
   Exit;
+  Result := 0;
 end;
 function Category__m_toValidationInfoDoc_0(this: Integer): Integer;
 begin

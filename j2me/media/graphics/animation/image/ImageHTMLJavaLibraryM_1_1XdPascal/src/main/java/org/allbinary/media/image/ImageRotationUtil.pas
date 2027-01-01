@@ -229,7 +229,7 @@ begin
       Exit;
     end;
   end;
-  jm_drawImage_3__hOII__xImage_int_int(l_canvasSurface, l_originalPlayNImage, jidiv((0 - jm_getWidth_0(l_originalImage)), 2), jidiv((0 - jm_getHeight_0(l_originalImage)), 2));
+  jm_drawImage_3__hOII__xCoreImage_int_int(l_canvasSurface, l_originalPlayNImage, jidiv((0 - jm_getWidth_0(l_originalImage)), 2), jidiv((0 - jm_getHeight_0(l_originalImage)), 2));
   if (jexc <> 0) then
   begin
     Result := 0;

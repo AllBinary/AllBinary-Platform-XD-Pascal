@@ -1,6 +1,6 @@
 // jpackage org.allbinary.graphics.displayable
 // jclass MyCanvas extends Canvas implements DisplayableInterface MyCommandInterface
-// jfield MyCanvas logUtil commonStrings canvasStrings stringUtil displayInfo name childNameList commandStack commandListener paused touchME
+// jfield MyCanvas lockObject logUtil commonStrings canvasStrings stringUtil displayInfo name childNameList commandStack commandListener paused touchME
 var MyCanvas__sinit: Integer = 0;
 function MyCanvas__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function MyCanvas__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  MyCanvas__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   MyCanvas__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -175,6 +181,7 @@ begin
   l_command := p_command;
   Result := jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command);
   Exit;
+  Result := 0;
 end;
 function MyCanvas__m_addCommand_1__pO__xCommand(this: Integer; p_command: Integer): Integer;
 var
@@ -223,7 +230,7 @@ function MyCanvas__m_removeAllCommands_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N81370: Boolean;
+  jfirst_N81574: Boolean;
 begin
   Result := 0;
   l_size := jm_size_0(MyCanvas__uget_commandStack(this));
@@ -233,14 +240,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N81370 := True;
+  jfirst_N81574 := True;
   while True do
   begin
-    if (not jfirst_N81370) then
+    if (not jfirst_N81574) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81370 := False;
+    jfirst_N81574 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -284,6 +291,7 @@ begin
   Result := 0;
   Result := MyCanvas__uget_paused(this);
   Exit;
+  Result := 0;
 end;
 function MyCanvas__m_removePauseCommand_0(this: Integer): Integer;
 begin

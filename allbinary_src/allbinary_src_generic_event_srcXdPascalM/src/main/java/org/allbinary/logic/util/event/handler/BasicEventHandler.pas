@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.util.event.handler
 // jclass BasicEventHandler extends Object implements BasicEventHandlerInterface
-// jfield BasicEventHandler logUtil eventListenerInterfaceList
+// jfield BasicEventHandler lockObject logUtil eventListenerInterfaceList
 var BasicEventHandler__sinit: Integer = 0;
 var BasicEventHandler__sv_PERFORMANCE_MESSAGE: Integer = 0;
 function BasicEventHandler__sget_PERFORMANCE_MESSAGE: Integer;
@@ -32,6 +32,12 @@ end;
 function BasicEventHandler__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  BasicEventHandler__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   BasicEventHandler__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin

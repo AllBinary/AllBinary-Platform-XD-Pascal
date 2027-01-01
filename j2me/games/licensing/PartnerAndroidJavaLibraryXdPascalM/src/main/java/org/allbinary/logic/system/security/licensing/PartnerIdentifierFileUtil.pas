@@ -87,7 +87,7 @@ var
   l_chars: Integer;
   l_size: Integer;
   l_partnerString: Integer;
-  jreturn_N71899: Integer;
+  jreturn_N71915: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -109,7 +109,7 @@ begin
     begin
       Break;
     end;
-    l_chars := jr_newArray(30);
+    l_chars := jr_newWords(30);
     if (jexc <> 0) then
     begin
       Break;
@@ -137,12 +137,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N71899 := l_partnerString;
+    jreturn_N71915 := l_partnerString;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N71899;
+    Result := jreturn_N71915;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

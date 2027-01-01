@@ -1,5 +1,6 @@
 // jpackage org.allbinary.graphics
 // jclass ResizableListenerHandler extends Object
+// jfield ResizableListenerHandler lockObject
 var ResizableListenerHandler__sinit: Integer = 0;
 var ResizableListenerHandler__sv_instance: Integer = 0;
 function ResizableListenerHandler__sget_instance: Integer;
@@ -31,6 +32,12 @@ end;
 function ResizableListenerHandler__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  ResizableListenerHandler__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   Result := 0;
 end;
 function ResizableListenerHandler__init_0(this: Integer): Integer;

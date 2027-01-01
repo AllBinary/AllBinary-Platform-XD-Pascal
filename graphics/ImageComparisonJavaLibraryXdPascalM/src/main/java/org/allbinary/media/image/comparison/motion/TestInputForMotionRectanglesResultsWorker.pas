@@ -1,6 +1,6 @@
 // jpackage org.allbinary.media.image.comparison.motion
 // jclass TestInputForMotionRectanglesResultsWorker extends Object implements MotionRectanglesResultsListener
-// jfield TestInputForMotionRectanglesResultsWorker logUtil commonStrings index running motionRectanglesVector
+// jfield TestInputForMotionRectanglesResultsWorker lockObject logUtil commonStrings index running motionRectanglesVector
 var TestInputForMotionRectanglesResultsWorker__sinit: Integer = 0;
 function TestInputForMotionRectanglesResultsWorker__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function TestInputForMotionRectanglesResultsWorker__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  TestInputForMotionRectanglesResultsWorker__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   TestInputForMotionRectanglesResultsWorker__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -109,6 +115,7 @@ begin
   Result := 0;
   Result := TestInputForMotionRectanglesResultsWorker__uget_running(this);
   Exit;
+  Result := 0;
 end;
 function TestInputForMotionRectanglesResultsWorker__m_setRunning_1__pZ(this: Integer; p_running: Integer): Integer;
 var
@@ -129,7 +136,7 @@ var
   l_inputTypeNameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73845: Boolean;
+  jfirst_N73965: Boolean;
   l_inputTypeNameString: Integer;
   l_inputRobotInterface: Integer;
   l_e: Integer;
@@ -186,14 +193,14 @@ begin
       end;
       l_size := jr_alen(l_inputTypeNameArray);
       l_index := 0;
-      jfirst_N73845 := True;
+      jfirst_N73965 := True;
       while True do
       begin
-        if (not jfirst_N73845) then
+        if (not jfirst_N73965) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N73845 := False;
+        jfirst_N73965 := False;
         if (not (l_index < l_size)) then
         begin
           Break;

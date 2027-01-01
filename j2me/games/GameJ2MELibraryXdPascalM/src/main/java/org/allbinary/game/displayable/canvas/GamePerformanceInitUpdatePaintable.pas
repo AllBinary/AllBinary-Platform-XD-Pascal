@@ -48,7 +48,7 @@ begin
     Result := 0;
     Exit;
   end;
-  GamePerformanceInitUpdatePaintable__uset_baseRefreshHelperCharArray(this, jr_newArray2(0, 0));
+  GamePerformanceInitUpdatePaintable__uset_baseRefreshHelperCharArray(this, jr_newWords2(0, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -140,7 +140,7 @@ var
   l_size3: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71248: Boolean;
+  jfirst_N71398: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -162,14 +162,14 @@ begin
   l_size3 := 0;
   l_size := (jr_alen(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this)) - 2);
   l_index := l_size;
-  jfirst_N71248 := True;
+  jfirst_N71398 := True;
   while True do
   begin
-    if (not jfirst_N71248) then
+    if (not jfirst_N71398) then
     begin
       l_index := (l_index - 2);
     end;
-    jfirst_N71248 := False;
+    jfirst_N71398 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

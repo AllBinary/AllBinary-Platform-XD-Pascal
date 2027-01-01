@@ -189,42 +189,36 @@ var
   l_firstColumnBufferedImage: Integer;
   l_lastColumnBufferedImage: Integer;
   l_index: Integer;
-  jfirst_N71860: Boolean;
+  jfirst_N71859: Boolean;
   l_firstRowBufferedImage: Integer;
   l_lastRowBufferedImage: Integer;
-  jfirst_N72301: Boolean;
+  jfirst_N72300: Boolean;
 begin
   Result := 0;
-  l_point := 0;
   l_bufferedImage := p_bufferedImage;
   l_ratio := p_ratio;
   l_imageRatio := (jd((jf(jl2d(jm_getWidth_0(l_bufferedImage))) / jf(jl2d(jm_getHeight_0(l_bufferedImage))))));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_point);
     Exit;
   end;
-  jr_free(l_point);
   l_point := Point__new_0();
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_point);
     Exit;
   end;
   l_newHeight := jm_getHeight_0(l_bufferedImage);
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_point);
     Exit;
   end;
   l_newWidth := jm_getWidth_0(l_bufferedImage);
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_point);
     Exit;
   end;
   if (jf(l_ratio) > jf(l_imageRatio)) then
@@ -233,14 +227,12 @@ begin
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_free(l_point);
       Exit;
     end;
     jsetf_x(l_point, jidiv(((l_newWidth - jm_getWidth_0(l_bufferedImage))), 2));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_free(l_point);
       Exit;
     end;
   end
@@ -250,14 +242,12 @@ begin
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_free(l_point);
       Exit;
     end;
     jsetf_y(l_point, jidiv(((l_newHeight - jm_getHeight_0(l_bufferedImage))), 2));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_free(l_point);
       Exit;
     end;
   end;
@@ -265,28 +255,24 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_point);
     Exit;
   end;
   jm_putF_3__hSOS(ImagesRatioUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jgetf_WIDTH_LABEL(l_commonLabels), jr_strOfLong(jm_getWidth_0(l_bufferedImage))), jr_str(jls_8412c690cd51d723)), jr_strOfLong(l_newWidth)), jgetf_HEIGHT_LABEL(l_commonLabels)), jr_strOfLong(jm_getHeight_0(l_bufferedImage))), jr_str(jls_db45dd4de3632c6a)), jr_strOfLong(l_newHeight)), jr_str(jls_682551fcefc3d62b)), jr_strOfDouble((jd((jf(jl2d(l_newWidth)) / jf(jl2d(l_newHeight))))))), this, jr_str(jls_7921903964212cc3));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_point);
     Exit;
   end;
   l_newBufferedImage := jm_create_2__hII(ImagesRatioUtil__uget_imageUtil(this), l_newWidth, l_newHeight);
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_point);
     Exit;
   end;
   l_g := jm_createGraphics_0(l_newBufferedImage);
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_point);
     Exit;
   end;
   if (jgetf_x(l_point) > 0) then
@@ -295,32 +281,29 @@ begin
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_free(l_point);
       Exit;
     end;
     l_lastColumnBufferedImage := jm_getSubimage_4__hIIII(l_bufferedImage, (jm_getWidth_0(l_bufferedImage) - 1), 0, 1, jm_getHeight_0(l_bufferedImage));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_free(l_point);
       Exit;
     end;
     jm_putF_3__hSOS(ImagesRatioUtil__uget_logUtil(this), jr_str(jls_21faca69a68cf55e), this, jr_str(jls_7921903964212cc3));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_free(l_point);
       Exit;
     end;
     l_index := 0;
-    jfirst_N71860 := True;
+    jfirst_N71859 := True;
     while True do
     begin
-      if (not jfirst_N71860) then
+      if (not jfirst_N71859) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71860 := False;
+      jfirst_N71859 := False;
       if (not (l_index < jgetf_x(l_point))) then
       begin
         Break;
@@ -339,7 +322,6 @@ begin
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_free(l_point);
       Exit;
     end;
   end;
@@ -349,32 +331,29 @@ begin
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_free(l_point);
       Exit;
     end;
     l_lastRowBufferedImage := jm_getSubimage_4__hIIII(l_bufferedImage, 0, (jm_getHeight_0(l_bufferedImage) - 1), jm_getWidth_0(l_bufferedImage), 1);
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_free(l_point);
       Exit;
     end;
     jm_putF_3__hSOS(ImagesRatioUtil__uget_logUtil(this), jr_str(jls_fd81c402d8561b1f), this, jr_str(jls_7921903964212cc3));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_free(l_point);
       Exit;
     end;
     l_index := 0;
-    jfirst_N72301 := True;
+    jfirst_N72300 := True;
     while True do
     begin
-      if (not jfirst_N72301) then
+      if (not jfirst_N72300) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N72301 := False;
+      jfirst_N72300 := False;
       if (not (l_index < jgetf_y(l_point))) then
       begin
         Break;
@@ -393,7 +372,6 @@ begin
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_free(l_point);
       Exit;
     end;
   end;
@@ -401,13 +379,10 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_point);
     Exit;
   end;
   Result := l_newBufferedImage;
-  jr_free(l_point);
   Exit;
-  jr_free(l_point);
 end;
 function ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double(this: Integer; p_bufferedImageArray: Integer; p_totalImages: Integer; p_ratio: Integer): Integer;
 var
@@ -417,7 +392,7 @@ var
   l_end: Integer;
   l_fudgedBufferedImageArray: Integer;
   l_index: Integer;
-  jfirst_N72846: Boolean;
+  jfirst_N72845: Boolean;
 begin
   Result := 0;
   l_bufferedImageArray := p_bufferedImageArray;
@@ -435,14 +410,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72846 := True;
+  jfirst_N72845 := True;
   while True do
   begin
-    if (not jfirst_N72846) then
+    if (not jfirst_N72845) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72846 := False;
+    jfirst_N72845 := False;
     if (not (l_index < l_end)) then
     begin
       Break;

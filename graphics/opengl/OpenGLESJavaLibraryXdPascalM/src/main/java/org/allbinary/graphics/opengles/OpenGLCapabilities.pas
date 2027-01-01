@@ -232,6 +232,9 @@ var
   l_openGLImageSpecificFactory: Integer;
   l_stringBuffer: Integer;
   l_GL_SHADING_LANGUAGE_VERSION: Integer;
+  l_fixedES: Integer;
+  jt_0: Integer;
+  jt_1: Integer;
   l_startIndex: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
@@ -269,7 +272,21 @@ begin
       Break;
     end;
     l_GL_SHADING_LANGUAGE_VERSION := 35724;
-    OpenGLCapabilities__uset_glShaderVersionString(this, jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION));
+    l_fixedES := Ord(((OpenGLCapabilities__uget_glVersionString(this) <> 0) and (((jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_e46cdbc6a13ba540)) <> 0) or (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_fd52ca6cf759c88c)) <> 0)) or (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_513eab06add22c9e)) <> 0))));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    jt_1 := this;
+    if (l_fixedES <> 0) then
+    begin
+      jt_0 := 0;
+    end
+    else
+    begin
+      jt_0 := jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION);
+    end;
+    OpenGLCapabilities__uset_glShaderVersionString(jt_1, jt_0);
     if (jexc <> 0) then
     begin
       Break;
@@ -380,6 +397,22 @@ begin
     else if (jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_40d0fdf6805052b3)) >= 0) then
     begin
       OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_1(this));
+    end
+    else if (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_77be9435cb4daf36)) <> 0) then
+    begin
+      OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_2_0(this));
+    end
+    else if (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_fb30af6ba7e58ded)) <> 0) then
+    begin
+      OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_0(this));
+    end
+    else if (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_5f4251cae7b9a1ac)) <> 0) then
+    begin
+      OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_1(this));
+    end
+    else if (jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jls_1db36e4e58e91821)) <> 0) then
+    begin
+      OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_2(this));
     end
     else
     begin
@@ -495,7 +528,7 @@ begin
         Break;
       end;
     end;
-    l_maxTextureSizeArray := jr_newArray(1);
+    l_maxTextureSizeArray := jr_newWords(1);
     if (jexc <> 0) then
     begin
       Break;
@@ -692,7 +725,7 @@ var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N80335: Boolean;
+  jfirst_N80772: Boolean;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -841,14 +874,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N80335 := True;
+    jfirst_N80772 := True;
     while True do
     begin
-      if (not jfirst_N80335) then
+      if (not jfirst_N80772) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N80335 := False;
+      jfirst_N80772 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -895,20 +928,24 @@ begin
   Result := jm_toString_0(l_stringBuffer);
   Exit;
 end;
+// jstr jls_1db36e4e58e91821 "OpenGL ES 3.2"
 // jstr jls_3eac68ac7312d1c4 "VBO implementation was detected, but disabled for now"
 // jstr jls_40d0fdf6805052b3 " 1.1"
 // jstr jls_4117059db66402b2 " was not available"
 // jstr jls_488df53765636748 "pixelflinger"
 // jstr jls_4ace502d8f52d8dd "GL_EXT_gpu_shader4"
 // jstr jls_4afadba848dd3fda "Probably for "
+// jstr jls_513eab06add22c9e "OpenGL ES 1."
 // jstr jls_55c82b601deae028 "3.0"
 // jstr jls_5806b2f68e8bfeb4 "Probably Not for "
 // jstr jls_5a3a3b2e0b77fb69 "GL_ARB_shading_language_100"
 // jstr jls_5b068a95442c7d55 "3.1"
+// jstr jls_5f4251cae7b9a1ac "OpenGL ES 3.1"
 // jstr jls_6c35e0f75bc02b90 " Is Accelerated: "
 // jstr jls_7239569d64c8522b " GL_SHADING_LANGUAGE_VERSION: "
 // jstr jls_7478a5f7e9d71dd7 "VBO:?"
 // jstr jls_777d45bbbcdf50d4 "1.1"
+// jstr jls_77be9435cb4daf36 "OpenGL ES 2.0"
 // jstr jls_7d010443693eec25 "||"
 // jstr jls_7dfba30ff7a805c1 "initGLCapabilities"
 // jstr jls_82f5ff3fde141d54 " VBO Support: "
@@ -924,6 +961,9 @@ end;
 // jstr jls_d58a4cfaebf57f80 "OpenGL is on but "
 // jstr jls_d6104af2d6a23fc7 " is not on"
 // jstr jls_de23ce8e646892d3 "GL_VERSION: "
+// jstr jls_e46cdbc6a13ba540 "OpenGL ES-CM 1."
 // jstr jls_e4c2e8edac362aca "1.0"
+// jstr jls_fb30af6ba7e58ded "OpenGL ES 3.0"
 // jstr jls_fd1f8ca572bba2d9 " Max Texture Size: "
+// jstr jls_fd52ca6cf759c88c "OpenGL ES-CL 1."
 

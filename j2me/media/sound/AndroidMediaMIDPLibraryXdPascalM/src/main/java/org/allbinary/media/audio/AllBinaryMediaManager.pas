@@ -1,6 +1,20 @@
 // jpackage org.allbinary.media.audio
 // jclass AllBinaryMediaManager extends Object
 var AllBinaryMediaManager__sinit: Integer = 0;
+var AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function AllBinaryMediaManager__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  AllBinaryMediaManager__clinit();
+  Result := AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT;
+end;
+function AllBinaryMediaManager__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  AllBinaryMediaManager__clinit();
+  AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var AllBinaryMediaManager__sv_THIS: Integer = 0;
 function AllBinaryMediaManager__sget_THIS: Integer;
 begin
@@ -39,6 +53,7 @@ begin
   end;
   AllBinaryMediaManager__sinit := 1;
   Object__clinit();
+  AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT := SynchObject__new_0();
   AllBinaryMediaManager__sv_THIS := jr_str(jls_29d886fa85a2600a);
   AllBinaryMediaManager__sv_mostUsedTotal := 0;
   Result := 0;
@@ -167,7 +182,7 @@ var
   l_player2: Integer;
   l_androidMediaPlayerWrapper: Integer;
   l_i: Integer;
-  jfirst_N76470: Boolean;
+  jfirst_N76573: Boolean;
 begin
   Result := 0;
   AllBinaryMediaManager__clinit();
@@ -208,14 +223,14 @@ begin
     l_player2 := 0;
     l_androidMediaPlayerWrapper := 0;
     l_i := 0;
-    jfirst_N76470 := True;
+    jfirst_N76573 := True;
     while True do
     begin
-      if (not jfirst_N76470) then
+      if (not jfirst_N76573) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N76470 := False;
+      jfirst_N76573 := False;
       if (not (l_i < jr_alen(l_soundInterfaceArray))) then
       begin
         Break;
@@ -291,7 +306,7 @@ function AllBinaryMediaManager__s_createPlayer_1__pS(p_resource: Integer): Integ
 var
   l_resource: Integer;
   l_logUtil: Integer;
-  jreturn_N77303: Integer;
+  jreturn_N77406: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -308,12 +323,12 @@ begin
   begin
     while True do
     begin
-      jreturn_N77303 := AndroidMediaPlayerWrapper__new_1(l_resource);
+      jreturn_N77406 := AndroidMediaPlayerWrapper__new_1(l_resource);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N77303;
+      Result := jreturn_N77406;
       Exit;
     end;
     if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

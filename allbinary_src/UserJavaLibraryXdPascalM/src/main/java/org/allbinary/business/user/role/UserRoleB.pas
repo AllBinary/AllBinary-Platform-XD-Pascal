@@ -1,6 +1,20 @@
 // jpackage org.allbinary.business.user.role
 // jclass UserRoleB extends UserRole
 var UserRoleB__sinit: Integer = 0;
+var UserRoleB__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function UserRoleB__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  UserRoleB__clinit();
+  Result := UserRoleB__sv_CLASS_LOCK_OBJECT;
+end;
+function UserRoleB__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  UserRoleB__clinit();
+  UserRoleB__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var UserRoleB__sv_roleVector: Integer = 0;
 function UserRoleB__sget_roleVector: Integer;
 begin
@@ -25,6 +39,7 @@ begin
   end;
   UserRoleB__sinit := 1;
   UserRole__clinit();
+  UserRoleB__sv_CLASS_LOCK_OBJECT := SynchObject__new_0();
   UserRoleB__sv_roleVector := BasicArrayListD__new_0();
   Result := 0;
 end;
@@ -77,7 +92,7 @@ var
   l_roleVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69382: Boolean;
+  jfirst_N69500: Boolean;
   l_userRole: Integer;
 begin
   Result := 0;
@@ -104,14 +119,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N69382 := True;
+    jfirst_N69500 := True;
     while True do
     begin
-      if (not jfirst_N69382) then
+      if (not jfirst_N69500) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N69382 := False;
+      jfirst_N69500 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

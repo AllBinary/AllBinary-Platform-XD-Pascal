@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.communication.smtp.event.handler
 // jclass UserEmailEventHandler extends Object
-// jfield UserEmailEventHandler emailVector emailInfo userEmailEventNameData
+// jfield UserEmailEventHandler lockObject emailVector emailInfo userEmailEventNameData
 var UserEmailEventHandler__sinit: Integer = 0;
 function UserEmailEventHandler__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function UserEmailEventHandler__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  UserEmailEventHandler__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   Result := 0;
 end;
 function UserEmailEventHandler__init_0(this: Integer): Integer;
@@ -75,7 +81,7 @@ var
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69007: Boolean;
+  jfirst_N69149: Boolean;
   l_userEmailEventListenerInterface: Integer;
 begin
   Result := 0;
@@ -87,14 +93,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69007 := True;
+  jfirst_N69149 := True;
   while True do
   begin
-    if (not jfirst_N69007) then
+    if (not jfirst_N69149) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69007 := False;
+    jfirst_N69149 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -150,7 +156,7 @@ var
   l_emailEvent: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69508: Boolean;
+  jfirst_N69704: Boolean;
   l_emailEventListenerInterface: Integer;
 begin
   Result := 0;
@@ -167,14 +173,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N69508 := True;
+  jfirst_N69704 := True;
   while True do
   begin
-    if (not jfirst_N69508) then
+    if (not jfirst_N69704) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69508 := False;
+    jfirst_N69704 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

@@ -49,7 +49,7 @@ function PrimitiveFloatUtil__s_getArrayInstance_0: Integer;
 begin
   Result := 0;
   PrimitiveFloatUtil__clinit();
-  Result := jr_newArray(0);
+  Result := jr_newWords(0);
   Exit;
 end;
 

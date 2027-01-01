@@ -91,11 +91,12 @@ var
   l_string: Integer;
   l_openGLFeatureUtil: Integer;
   l_font: Integer;
+  l_isExact: Integer;
   l_size: Integer;
   l_aChar: Integer;
   l_offsetXArray: Integer;
   l_index: Integer;
-  jfirst_N69189: Boolean;
+  jfirst_N70719: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -119,7 +120,16 @@ begin
     Exit;
   end;
   DrawVerticalStringUtil__uset_offsetY(this, 0);
-  if (J2MEUtil__s_isHTML_0() <> 0) then
+  l_isExact := Ord((TextAnimation__s_isFontTextureOffset_0() = 0));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  if (l_isExact <> 0) then
+  begin
+  end
+  else if (J2MEUtil__s_isHTML_0() <> 0) then
   begin
     DrawVerticalStringUtil__uset_charHeight(this, (DrawVerticalStringUtil__uget_charHeight(this) + 1));
   end
@@ -141,21 +151,21 @@ begin
     Exit;
   end;
   l_aChar := 0;
-  l_offsetXArray := jr_newArray(l_size);
+  l_offsetXArray := jr_newWords(l_size);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
   l_index := (l_size - 1);
-  jfirst_N69189 := True;
+  jfirst_N70719 := True;
   while True do
   begin
-    if (not jfirst_N69189) then
+    if (not jfirst_N70719) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N69189 := False;
+    jfirst_N70719 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -165,7 +175,15 @@ begin
     begin
       Break;
     end;
-    if (jm_isAnyThreed_0(l_openGLFeatureUtil) <> 0) then
+    if (l_isExact <> 0) then
+    begin
+      jr_aset(l_offsetXArray, l_index, (0 - (jishr(jm_charWidth_1__hC(l_font, l_aChar), 1))));
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+    end
+    else if (jm_isAnyThreed_0(l_openGLFeatureUtil) <> 0) then
     begin
       jr_aset(l_offsetXArray, l_index, jidiv(jm_charWidth_1__hC(l_font, l_aChar), 2));
       if (jexc <> 0) then
@@ -192,7 +210,7 @@ var
   l_size: Integer;
   l_aChar: Integer;
   l_index: Integer;
-  jfirst_N69581: Boolean;
+  jfirst_N71208: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -208,14 +226,14 @@ begin
   end;
   l_aChar := 0;
   l_index := (l_size - 1);
-  jfirst_N69581 := True;
+  jfirst_N71208 := True;
   while True do
   begin
-    if (not jfirst_N69581) then
+    if (not jfirst_N71208) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N69581 := False;
+    jfirst_N71208 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -298,7 +316,7 @@ var
   l_y: Integer;
   l_extraLines: Integer;
   l_index: Integer;
-  jfirst_N70525: Boolean;
+  jfirst_N72152: Boolean;
   l_string: Integer;
   l_width: Integer;
   l_minTotalLines: Integer;
@@ -324,14 +342,14 @@ begin
   l_y := p_y;
   l_extraLines := 0;
   l_index := 0;
-  jfirst_N70525 := True;
+  jfirst_N72152 := True;
   while True do
   begin
-    if (not jfirst_N70525) then
+    if (not jfirst_N72152) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70525 := False;
+    jfirst_N72152 := False;
     if (not (l_index < jr_alen(l_stringArray))) then
     begin
       Break;

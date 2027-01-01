@@ -1,7 +1,21 @@
 // jpackage org.allbinary.business.init
 // jclass InstallerInfo extends Object
-// jfield InstallerInfo logUtil
+// jfield InstallerInfo lockObject logUtil
 var InstallerInfo__sinit: Integer = 0;
+var InstallerInfo__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function InstallerInfo__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  InstallerInfo__clinit();
+  Result := InstallerInfo__sv_CLASS_LOCK_OBJECT;
+end;
+function InstallerInfo__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  InstallerInfo__clinit();
+  InstallerInfo__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var InstallerInfo__sv_instance: Integer = 0;
 function InstallerInfo__sget_instance: Integer;
 begin
@@ -96,6 +110,7 @@ begin
   end;
   InstallerInfo__sinit := 1;
   Object__clinit();
+  InstallerInfo__sv_CLASS_LOCK_OBJECT := Object__new_0();
   InstallerInfo__sv_instance := InstallerInfo__new_0();
   InstallerInfo__sv_INITFILENAME := jr_str(jls_d924b3aacae02034);
   InstallerInfo__sv_PACKAGE := jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0());
@@ -107,6 +122,12 @@ end;
 function InstallerInfo__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  InstallerInfo__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   InstallerInfo__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin

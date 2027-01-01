@@ -311,13 +311,13 @@ var
   l_document: Integer;
   l_nameNodeList: Integer;
   l_index: Integer;
-  jfirst_N81278: Boolean;
+  jfirst_N81305: Boolean;
   l_node: Integer;
   l_nodeList: Integer;
 begin
   Result := 0;
   l_fileInputStream := p_fileInputStream;
-  l_bytes := jr_newArray(100000);
+  l_bytes := jr_newWords(100000);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -360,14 +360,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N81278 := True;
+  jfirst_N81305 := True;
   while True do
   begin
-    if (not jfirst_N81278) then
+    if (not jfirst_N81305) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81278 := False;
+    jfirst_N81305 := False;
     if (not (l_index < jm_getLength_0(l_nameNodeList))) then
     begin
       Break;
@@ -422,21 +422,21 @@ function GenericProfileActions__m_initActions_1__pO__xNodeList(this: Integer; p_
 var
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N81710: Boolean;
+  jfirst_N81737: Boolean;
   l_actionNode: Integer;
   l_genericConfigurationProfileAction: Integer;
 begin
   Result := 0;
   l_nodeList := p_nodeList;
   l_index := 0;
-  jfirst_N81710 := True;
+  jfirst_N81737 := True;
   while True do
   begin
-    if (not jfirst_N81710) then
+    if (not jfirst_N81737) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81710 := False;
+    jfirst_N81737 := False;
     if (not (l_index < jm_getLength_0(l_nodeList))) then
     begin
       Break;
@@ -594,7 +594,7 @@ var
   l_actionNameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N83044: Boolean;
+  jfirst_N83071: Boolean;
   l_nextActionName: Integer;
   l_nextGenericProfileAction: Integer;
 begin
@@ -620,14 +620,14 @@ begin
   end;
   l_size := jr_alen(l_actionNameArray);
   l_index := 0;
-  jfirst_N83044 := True;
+  jfirst_N83071 := True;
   while True do
   begin
-    if (not jfirst_N83044) then
+    if (not jfirst_N83071) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83044 := False;
+    jfirst_N83071 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

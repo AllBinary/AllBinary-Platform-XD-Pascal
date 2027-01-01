@@ -50,19 +50,19 @@ begin
     Result := 0;
     Exit;
   end;
-  LocalPlayerInputIdFactory__uset_deviceIdToplayerId(this, jr_newArray(LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID(this)));
+  LocalPlayerInputIdFactory__uset_deviceIdToplayerId(this, jr_newWords(LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  LocalPlayerInputIdFactory__uset_playerIdToDeviceId(this, jr_newArray(LocalPlayerInputIdFactory__uget_MAX_NUMBER_OF_PLAYERS(this)));
+  LocalPlayerInputIdFactory__uset_playerIdToDeviceId(this, jr_newWords(LocalPlayerInputIdFactory__uget_MAX_NUMBER_OF_PLAYERS(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  LocalPlayerInputIdFactory__uset_playersInPlay(this, jr_newArray(LocalPlayerInputIdFactory__uget_MAX_NUMBER_OF_PLAYERS(this)));
+  LocalPlayerInputIdFactory__uset_playersInPlay(this, jr_newWords(LocalPlayerInputIdFactory__uget_MAX_NUMBER_OF_PLAYERS(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

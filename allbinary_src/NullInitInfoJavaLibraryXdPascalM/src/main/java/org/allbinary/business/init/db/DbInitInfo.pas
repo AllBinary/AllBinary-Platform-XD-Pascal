@@ -1,5 +1,6 @@
 // jpackage org.allbinary.business.init.db
 // jclass DbInitInfo extends DbConnectionInfo
+// jfield DbInitInfo lockObject
 var DbInitInfo__sinit: Integer = 0;
 function DbInitInfo__clinit: Integer;
 begin
@@ -16,6 +17,12 @@ end;
 function DbInitInfo__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  DbInitInfo__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   Result := 0;
 end;
 function DbInitInfo__init_2(this: Integer; p_initFileName: Integer; p_read: Integer): Integer;

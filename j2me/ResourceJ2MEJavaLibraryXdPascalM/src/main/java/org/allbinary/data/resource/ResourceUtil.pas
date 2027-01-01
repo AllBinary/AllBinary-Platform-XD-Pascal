@@ -325,48 +325,39 @@ var
   l_inputStream: Integer;
 begin
   Result := 0;
-  l_stringMaker := 0;
   l_resource := p_resource;
   l_startIndex := p_startIndex;
-  jr_free(l_stringMaker);
   l_stringMaker := StringMaker__new_0();
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_stringMaker);
     Exit;
   end;
   l_index := jm_indexOf_1__hS(l_resource, jgetf_COLON(CommonSeps__s_getInstance_0()));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_stringMaker);
     Exit;
   end;
   l_resourcePath := jm_substring_1__hI(l_resource, (l_index + l_startIndex));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_stringMaker);
     Exit;
   end;
   l_inputStream := jm_getResourceAsStream_1__hS(Object__m_getClass_0(l_resource), l_resourcePath);
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_stringMaker);
     Exit;
   end;
   if (l_inputStream <> 0) then
   begin
     Result := l_inputStream;
-    jr_free(l_stringMaker);
     Exit;
   end;
   Result := l_inputStream;
-  jr_free(l_stringMaker);
   Exit;
-  jr_free(l_stringMaker);
 end;
 function ResourceUtil__m_addResource_2__pSO__xString_Integer(this: Integer; p_resource: Integer; p_value: Integer): Integer;
 var

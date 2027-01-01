@@ -387,13 +387,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_intArray := jr_newArray(52);
+  l_intArray := jr_newWords(52);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_intArray2 := jr_newArray(52);
+  l_intArray2 := jr_newWords(52);
   if (jexc <> 0) then
   begin
     Result := 0;

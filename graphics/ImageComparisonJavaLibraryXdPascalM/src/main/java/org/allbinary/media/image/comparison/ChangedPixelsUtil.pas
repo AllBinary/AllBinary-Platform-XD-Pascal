@@ -85,7 +85,7 @@ begin
   ChangedPixelsUtil__sv_START_Y := 0;
   ChangedPixelsUtil__sv_OFFSET := 0;
   ChangedPixelsUtil__sv_SCAN_SIZE := 0;
-  ChangedPixelsUtil__sv_CLEAR_INT_ARRAY := jr_newArray((1800 * 1600));
+  ChangedPixelsUtil__sv_CLEAR_INT_ARRAY := jr_newWords((1800 * 1600));
   Result := 0;
 end;
 function ChangedPixelsUtil__initFields(this: Integer): Integer;

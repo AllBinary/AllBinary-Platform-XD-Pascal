@@ -123,7 +123,7 @@ begin
     Result := 0;
     Exit;
   end;
-  if ((jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()) <> 0) and (l_isOpenGL <> 0)) then
+  if (((jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()) <> 0) and (l_isOpenGL <> 0)) or (jm_isFontLoaded_0(MyFontProcessor__s_getInstance_0()) <> 0)) then
   begin
     jt_0 := 2;
   end

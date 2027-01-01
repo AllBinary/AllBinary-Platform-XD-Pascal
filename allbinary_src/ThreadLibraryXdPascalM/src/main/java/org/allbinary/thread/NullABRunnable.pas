@@ -71,5 +71,6 @@ begin
   Result := 0;
   Result := 0;
   Exit;
+  Result := 0;
 end;
 

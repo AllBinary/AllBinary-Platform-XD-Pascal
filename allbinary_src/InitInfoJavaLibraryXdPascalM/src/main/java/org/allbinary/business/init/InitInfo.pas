@@ -1,6 +1,6 @@
 // jpackage org.allbinary.business.init
 // jclass InitInfo extends Object
-// jfield InitInfo TESTING MAINPATH TESTHTMLPATH testing mainPath testHtmlPath hasRead
+// jfield InitInfo lockObject TESTING MAINPATH TESTHTMLPATH testing mainPath testHtmlPath hasRead
 var InitInfo__sinit: Integer = 0;
 var InitInfo__sv_instance: Integer = 0;
 function InitInfo__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function InitInfo__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  InitInfo__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   InitInfo__uset_TESTING(this, jr_str(jls_907953dcbd01ad68));
   if (jexc <> 0) then
   begin
@@ -332,7 +338,7 @@ begin
 end;
 function InitInfo__m_isTesting_0(this: Integer): Integer;
 var
-  jreturn_N74248: Integer;
+  jreturn_N74554: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -343,12 +349,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N74248 := jm_getFromString_1__hS(BooleanUtil__s_getInstance_0(), InitInfo__uget_testing(this));
+    jreturn_N74554 := jm_getFromString_1__hS(BooleanUtil__s_getInstance_0(), InitInfo__uget_testing(this));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N74248;
+    Result := jreturn_N74554;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

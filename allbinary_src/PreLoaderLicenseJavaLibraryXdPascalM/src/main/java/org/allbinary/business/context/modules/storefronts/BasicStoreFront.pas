@@ -254,7 +254,7 @@ end;
 function BasicStoreFront__m_getTestHtmlPath_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := (URLGLOBALS__s_getTestHtmlPath_0() + jm_getCurrentHostNamePath_0(this));
+  Result := jr_add(URLGLOBALS__s_getTestHtmlPath_0(), jm_getCurrentHostNamePath_0(this));
   Exit;
 end;
 function BasicStoreFront__m_getCurrentHostName_0(this: Integer): Integer;

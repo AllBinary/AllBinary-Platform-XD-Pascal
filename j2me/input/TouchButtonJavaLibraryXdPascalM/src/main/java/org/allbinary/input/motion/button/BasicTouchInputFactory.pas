@@ -1,6 +1,6 @@
 // jpackage org.allbinary.input.motion.button
 // jclass BasicTouchInputFactory extends Object
-// jfield BasicTouchInputFactory logUtil SPECIAL_BUTTON_SEVEN_TESTING_ONLY SPECIAL_BUTTON_EIGHT_TESTING_ONLY SPECIAL_BUTTON_SIX SPECIAL_BUTTON_FIVE SPECIAL_BUTTON_FOUR SPECIAL_BUTTON_THREE SPECIAL_BUTTON_TWO SPECIAL_BUTTON_ONE UP LEFT RIGHT DOWN NONE initialized list
+// jfield BasicTouchInputFactory lockObject logUtil SPECIAL_BUTTON_SEVEN_TESTING_ONLY SPECIAL_BUTTON_EIGHT_TESTING_ONLY SPECIAL_BUTTON_SIX SPECIAL_BUTTON_FIVE SPECIAL_BUTTON_FOUR SPECIAL_BUTTON_THREE SPECIAL_BUTTON_TWO SPECIAL_BUTTON_ONE UP LEFT RIGHT DOWN NONE initialized list
 var BasicTouchInputFactory__sinit: Integer = 0;
 var BasicTouchInputFactory__sv_instance: Integer = 0;
 function BasicTouchInputFactory__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function BasicTouchInputFactory__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  BasicTouchInputFactory__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   BasicTouchInputFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -297,7 +303,7 @@ var
   l_inputToGameKeyMapping: Integer;
   l_touchButtonInput: Integer;
   l_index: Integer;
-  jfirst_N71630: Boolean;
+  jfirst_N71732: Boolean;
 begin
   Result := 0;
   l_list := p_list;
@@ -310,14 +316,14 @@ begin
   end;
   l_touchButtonInput := 0;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N71630 := True;
+  jfirst_N71732 := True;
   while True do
   begin
-    if (not jfirst_N71630) then
+    if (not jfirst_N71732) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N71630 := False;
+    jfirst_N71732 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

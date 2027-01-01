@@ -79,7 +79,7 @@ var
   l_decrypted: Integer;
   l_e: Integer;
   l_stringBuffer: Integer;
-  jsave_N73881: Integer;
+  jsave_N73904: Integer;
 begin
   Result := 0;
   l_file := p_file;
@@ -97,7 +97,7 @@ begin
     begin
       Break;
     end;
-    l_outputStream := jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384));
+    l_outputStream := jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newWords(16384));
     if (jexc <> 0) then
     begin
       Break;
@@ -182,7 +182,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N73881 := jexc;
+  jsave_N73904 := jexc;
   jexc := 0;
   jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this), l_outputStream);
   if (jexc <> 0) then
@@ -198,7 +198,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N73881;
+    jexc := jsave_N73904;
   end;
   if (jexc <> 0) then
   begin
@@ -214,7 +214,7 @@ var
   l_abCrypt: Integer;
   l_decrypted: Integer;
   l_e: Integer;
-  jsave_N75024: Integer;
+  jsave_N75047: Integer;
 begin
   Result := 0;
   l_outputStream := 0;
@@ -231,7 +231,7 @@ begin
     begin
       Break;
     end;
-    l_outputStream := jm_get_3__hOOA__xByteArrayInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384));
+    l_outputStream := jm_get_3__hOOA__xByteArrayInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newWords(16384));
     if (jexc <> 0) then
     begin
       Break;
@@ -286,7 +286,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N75024 := jexc;
+  jsave_N75047 := jexc;
   jexc := 0;
   jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this), l_outputStream);
   if (jexc <> 0) then
@@ -302,7 +302,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N75024;
+    jexc := jsave_N75047;
   end;
   if (jexc <> 0) then
   begin
@@ -323,7 +323,7 @@ var
   l_encFile: Integer;
   l_file: Integer;
   l_e: Integer;
-  jsave_N75988: Integer;
+  jsave_N76011: Integer;
 begin
   Result := 0;
   l_inputStream := 0;
@@ -481,7 +481,7 @@ begin
             begin
               Break;
             end;
-            l_outputStream := jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384));
+            l_outputStream := jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newWords(16384));
             if (jexc <> 0) then
             begin
               Break;
@@ -584,7 +584,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N75988 := jexc;
+  jsave_N76011 := jexc;
   jexc := 0;
   jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this), l_outputStream);
   if (jexc <> 0) then
@@ -600,7 +600,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N75988;
+    jexc := jsave_N76011;
   end;
   if (jexc <> 0) then
   begin

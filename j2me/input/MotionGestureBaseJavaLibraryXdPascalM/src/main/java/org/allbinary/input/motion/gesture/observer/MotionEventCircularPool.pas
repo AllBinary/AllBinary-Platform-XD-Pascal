@@ -1,6 +1,6 @@
 // jpackage org.allbinary.input.motion.gesture.observer
 // jclass MotionEventCircularPool extends Object
-// jfield MotionEventCircularPool MIN eventPool
+// jfield MotionEventCircularPool lockObject MIN eventPool
 var MotionEventCircularPool__sinit: Integer = 0;
 function MotionEventCircularPool__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function MotionEventCircularPool__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  MotionEventCircularPool__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   MotionEventCircularPool__uset_MIN(this, jm_getId_0(jgetf_LAST_MOTION(TouchMotionGestureFactory__s_getInstance_0())));
   if (jexc <> 0) then
   begin
@@ -85,5 +91,6 @@ begin
   l_motionGestureInput := p_motionGestureInput;
   Result := jm_getInstance_1__hI(MotionEventCircularPool__uget_eventPool(this), (jm_getId_0(l_motionGestureInput) - MotionEventCircularPool__uget_MIN(this)));
   Exit;
+  Result := 0;
 end;
 

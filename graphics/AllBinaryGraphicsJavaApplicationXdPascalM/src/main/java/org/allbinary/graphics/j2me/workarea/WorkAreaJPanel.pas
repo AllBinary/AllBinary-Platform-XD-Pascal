@@ -1,6 +1,6 @@
 // jpackage org.allbinary.graphics.j2me.workarea
 // jclass WorkAreaJPanel extends JPanel implements WorkAreaJPanelInterface MyCanvasEventListener EventListener Runnable
-// jfield WorkAreaJPanel logUtil canvasJPanelList canvasHolderJPanel name selectedFrame propertiesJPanel workAreaJTreeJPanel isPlaying innerJPanel
+// jfield WorkAreaJPanel lockObject logUtil canvasJPanelList canvasHolderJPanel name selectedFrame propertiesJPanel workAreaJTreeJPanel isPlaying innerJPanel
 var WorkAreaJPanel__sinit: Integer = 0;
 var WorkAreaJPanel__sv_document: Integer = 0;
 function WorkAreaJPanel__sget_document: Integer;
@@ -31,6 +31,12 @@ end;
 function WorkAreaJPanel__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  WorkAreaJPanel__uset_lockObject(this, jr_newArray(0));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   WorkAreaJPanel__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -147,7 +153,7 @@ var
   l_canvasNodeList: Integer;
   l_numberOfFrames: Integer;
   l_index: Integer;
-  jfirst_N81164: Boolean;
+  jfirst_N81337: Boolean;
   l_node: Integer;
   l_canvasJPanel: Integer;
   l_e: Integer;
@@ -190,14 +196,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N81164 := True;
+    jfirst_N81337 := True;
     while True do
     begin
-      if (not jfirst_N81164) then
+      if (not jfirst_N81337) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N81164 := False;
+      jfirst_N81337 := False;
       if (not (l_index < l_numberOfFrames)) then
       begin
         Break;
@@ -431,7 +437,7 @@ var
   l_canvasJPanelHashMap: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N83213: Boolean;
+  jfirst_N83386: Boolean;
   l_canvasJPanel: Integer;
 begin
   Result := 0;
@@ -448,14 +454,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N83213 := True;
+  jfirst_N83386 := True;
   while True do
   begin
-    if (not jfirst_N83213) then
+    if (not jfirst_N83386) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83213 := False;
+    jfirst_N83386 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -496,6 +502,7 @@ begin
   Result := 0;
   Result := WorkAreaJPanel__uget_isPlaying(this);
   Exit;
+  Result := 0;
 end;
 function WorkAreaJPanel__m_getName_0(this: Integer): Integer;
 begin
@@ -581,7 +588,7 @@ var
   l_factor: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N84151: Boolean;
+  jfirst_N84378: Boolean;
   l_canvasJPanel: Integer;
 begin
   Result := 0;
@@ -593,14 +600,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N84151 := True;
+  jfirst_N84378 := True;
   while True do
   begin
-    if (not jfirst_N84151) then
+    if (not jfirst_N84378) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N84151 := False;
+    jfirst_N84378 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -696,7 +703,7 @@ var
   l_totalAngle: Integer;
   l_incrementAngle: Integer;
   l_index: Integer;
-  jfirst_N85003: Boolean;
+  jfirst_N85230: Boolean;
   l_canvasJPanel: Integer;
   l_newCanvasJPanel: Integer;
 begin
@@ -705,14 +712,14 @@ begin
   l_totalAngle := p_totalAngle;
   l_incrementAngle := (jidiv(l_totalAngle, l_increments));
   l_index := 1;
-  jfirst_N85003 := True;
+  jfirst_N85230 := True;
   while True do
   begin
-    if (not jfirst_N85003) then
+    if (not jfirst_N85230) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N85003 := False;
+    jfirst_N85230 := False;
     if (not (l_index < l_increments)) then
     begin
       Break;
@@ -769,7 +776,7 @@ var
   l_numberOfFrames: Integer;
   l_explodeType: Integer;
   l_index: Integer;
-  jfirst_N85404: Boolean;
+  jfirst_N85631: Boolean;
   l_canvasJPanel: Integer;
   l_newCanvasJPanel: Integer;
 begin
@@ -777,14 +784,14 @@ begin
   l_numberOfFrames := p_numberOfFrames;
   l_explodeType := p_explodeType;
   l_index := 1;
-  jfirst_N85404 := True;
+  jfirst_N85631 := True;
   while True do
   begin
-    if (not jfirst_N85404) then
+    if (not jfirst_N85631) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N85404 := False;
+    jfirst_N85631 := False;
     if (not (l_index < l_numberOfFrames)) then
     begin
       Break;
@@ -947,7 +954,7 @@ var
   l_framesNode: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N86889: Boolean;
+  jfirst_N87134: Boolean;
   l_canvasJPanel: Integer;
 begin
   Result := 0;
@@ -994,14 +1001,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N86889 := True;
+  jfirst_N87134 := True;
   while True do
   begin
-    if (not jfirst_N86889) then
+    if (not jfirst_N87134) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N86889 := False;
+    jfirst_N87134 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -1343,7 +1350,7 @@ function WorkAreaJPanel__m_run_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N89427: Boolean;
+  jfirst_N89672: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -1359,14 +1366,14 @@ begin
           Break;
         end;
         l_index := 0;
-        jfirst_N89427 := True;
+        jfirst_N89672 := True;
         while True do
         begin
-          if (not jfirst_N89427) then
+          if (not jfirst_N89672) then
           begin
             l_index := (l_index + 1);
           end;
-          jfirst_N89427 := False;
+          jfirst_N89672 := False;
           if (not (l_index < l_size)) then
           begin
             Break;

@@ -1,6 +1,6 @@
 // jpackage org.allbinary.media.audio
 // jclass PlayerComposite extends Object implements Controllable Player
-// jfield PlayerComposite logUtil commonStrings player timeElapsedHelper gameTickTimeDelayHelper
+// jfield PlayerComposite lockObject logUtil commonStrings player timeElapsedHelper gameTickTimeDelayHelper
 var PlayerComposite__sinit: Integer = 0;
 function PlayerComposite__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function PlayerComposite__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  PlayerComposite__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   PlayerComposite__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -252,19 +258,19 @@ end;
 function PlayerComposite__m_setMediaTime_1__pL(this: Integer; p_now: Integer): Integer;
 var
   l_now: Integer;
-  jreturn_N81222: Integer;
+  jreturn_N81391: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_now := p_now;
   while True do
   begin
-    jreturn_N81222 := jm_setMediaTime_1__hL(PlayerComposite__uget_player(this), l_now);
+    jreturn_N81391 := jm_setMediaTime_1__hL(PlayerComposite__uget_player(this), l_now);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N81222;
+    Result := jreturn_N81391;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

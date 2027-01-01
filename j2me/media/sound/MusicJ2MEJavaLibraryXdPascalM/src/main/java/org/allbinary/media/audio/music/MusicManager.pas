@@ -273,6 +273,11 @@ begin
         Break;
       end;
       jsetf_delay(MusicManager__uget_timeDelayHelper(this), l_duration);
+      jm_setStartTime_1__hL(MusicManager__uget_timeDelayHelper(this), jgetf_startTime(MusicManager__uget_gameTickTimeDelayHelper(this)));
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
       if (l_duration <= 0) then
       begin
         l_NO_DURATION_FOR := jr_str(jls_886081938f312471);

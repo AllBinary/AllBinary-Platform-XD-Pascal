@@ -97,7 +97,7 @@ var
   l_font: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70499: Boolean;
+  jfirst_N70582: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -121,14 +121,14 @@ begin
   end;
   l_size := jr_alen(HelpPaintable__uget_inputInfo(this));
   l_index := 0;
-  jfirst_N70499 := True;
+  jfirst_N70582 := True;
   while True do
   begin
-    if (not jfirst_N70499) then
+    if (not jfirst_N70582) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70499 := False;
+    jfirst_N70582 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -159,7 +159,7 @@ begin
   Result := 0;
   l_inputInfo := p_inputInfo;
   HelpPaintable__uset_inputInfo(this, l_inputInfo);
-  HelpPaintable__uset_beginWidthArray(this, jr_newArray(jr_alen(HelpPaintable__uget_inputInfo(this))));
+  HelpPaintable__uset_beginWidthArray(this, jr_newWords(jr_alen(HelpPaintable__uget_inputInfo(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -174,7 +174,7 @@ var
   l_halfWidth: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71187: Boolean;
+  jfirst_N71270: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -204,14 +204,14 @@ begin
   end;
   l_size := jr_alen(HelpPaintable__uget_inputInfo(this));
   l_index := 0;
-  jfirst_N71187 := True;
+  jfirst_N71270 := True;
   while True do
   begin
-    if (not jfirst_N71187) then
+    if (not jfirst_N71270) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71187 := False;
+    jfirst_N71270 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

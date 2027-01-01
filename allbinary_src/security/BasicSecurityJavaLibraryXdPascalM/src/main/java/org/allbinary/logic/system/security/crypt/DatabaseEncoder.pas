@@ -166,7 +166,7 @@ begin
     begin
       Break;
     end;
-    l_decode := jr_newArray(l_size);
+    l_decode := jr_newWords(l_size);
     if (jexc <> 0) then
     begin
       Break;

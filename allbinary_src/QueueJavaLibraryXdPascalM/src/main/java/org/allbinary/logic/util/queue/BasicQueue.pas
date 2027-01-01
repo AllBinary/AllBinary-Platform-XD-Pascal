@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.util.queue
 // jclass BasicQueue extends Object
-// jfield BasicQueue queueVector
+// jfield BasicQueue lockObject queueVector
 var BasicQueue__sinit: Integer = 0;
 function BasicQueue__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function BasicQueue__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  BasicQueue__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   BasicQueue__uset_queueVector(this, BasicArrayListD__new_0());
   if (jexc <> 0) then
   begin
@@ -66,6 +72,7 @@ begin
   end;
   Result := 1;
   Exit;
+  Result := 0;
 end;
 function BasicQueue__m_remove_1__pO__xAny(this: Integer; p_anyType: Integer): Integer;
 var
@@ -100,5 +107,6 @@ begin
   end;
   Result := l_anyType;
   Exit;
+  Result := 0;
 end;
 

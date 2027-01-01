@@ -25,7 +25,7 @@ begin
   end;
   AndroidNumberKeyToJ2MECanvasNumberKey__sinit := 1;
   Object__clinit();
-  AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap := jr_newArray(17);
+  AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap := jr_newWords(17);
   Result := 0;
 end;
 function AndroidNumberKeyToJ2MECanvasNumberKey__initFields(this: Integer): Integer;

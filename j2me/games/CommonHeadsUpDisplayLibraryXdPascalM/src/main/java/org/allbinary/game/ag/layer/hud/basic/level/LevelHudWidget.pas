@@ -109,13 +109,13 @@ begin
     Result := 0;
     Exit;
   end;
-  LevelHudWidget__uset_updateMaxWidth(this, (jm_getSize_0(l_font) * 4));
+  LevelHudWidget__uset_offset(this, (jm_charsWidth_3__hAII(l_font, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this))) + jm_getSize_0(l_font)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  LevelHudWidget__uset_offset(this, (jm_charsWidth_3__hAII(l_font, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this))) + jm_getSize_0(l_font)));
+  LevelHudWidget__uset_updateMaxWidth(this, jr_lmax((jm_getSize_0(l_font) * 4), (LevelHudWidget__uget_offset(this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2))));
   if (jexc <> 0) then
   begin
     Result := 0;

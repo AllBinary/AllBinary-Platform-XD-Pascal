@@ -1,6 +1,6 @@
 // jpackage org.allbinary.input.motion.button
 // jclass TouchButtonRecognizer extends Object
-// jfield TouchButtonRecognizer logUtil rectangleCollisionUtil upGameKeyEventHandler downGameKeyEventHandler lastPressedTouchButtonInput currentlyPressedTouchButtonSingleton releaseHelper
+// jfield TouchButtonRecognizer lockObject logUtil rectangleCollisionUtil upGameKeyEventHandler downGameKeyEventHandler lastPressedTouchButtonInput currentlyPressedTouchButtonSingleton releaseHelper
 var TouchButtonRecognizer__sinit: Integer = 0;
 function TouchButtonRecognizer__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function TouchButtonRecognizer__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  TouchButtonRecognizer__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   TouchButtonRecognizer__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -152,7 +158,7 @@ var
   l_point: Integer;
   l_touchButton: Integer;
   l_index: Integer;
-  jfirst_N70833: Boolean;
+  jfirst_N70940: Boolean;
 begin
   Result := 0;
   l_x := p_x;
@@ -188,14 +194,14 @@ begin
     l_point := 0;
     l_touchButton := 0;
     l_index := (jm_size_0(l_list) - 1);
-    jfirst_N70833 := True;
+    jfirst_N70940 := True;
     while True do
     begin
-      if (not jfirst_N70833) then
+      if (not jfirst_N70940) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N70833 := False;
+      jfirst_N70940 := False;
       if (not (l_index >= 0)) then
       begin
         Break;
@@ -239,6 +245,7 @@ begin
   end;
   Result := 0;
   Exit;
+  Result := 0;
 end;
 function TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII(this: Integer; p_x: Integer; p_y: Integer; p_deviceId: Integer): Integer;
 var
@@ -252,7 +259,7 @@ var
   l_touchButtonInput: Integer;
   l_gameKeyEvent: Integer;
   l_index: Integer;
-  jfirst_N71631: Boolean;
+  jfirst_N71756: Boolean;
 begin
   Result := 0;
   l_x := p_x;
@@ -270,14 +277,14 @@ begin
   l_touchButtonInput := 0;
   l_gameKeyEvent := 0;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N71631 := True;
+  jfirst_N71756 := True;
   while True do
   begin
-    if (not jfirst_N71631) then
+    if (not jfirst_N71756) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N71631 := False;
+    jfirst_N71756 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -344,5 +351,6 @@ begin
   end;
   Result := 0;
   Exit;
+  Result := 0;
 end;
 

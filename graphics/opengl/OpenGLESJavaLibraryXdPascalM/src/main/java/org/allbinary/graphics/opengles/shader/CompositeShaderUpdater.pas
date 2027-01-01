@@ -73,14 +73,14 @@ begin
   end;
   CompositeShaderUpdater__initFields(this);
   CompositeShaderUpdater__uset_uniformBlockArray(this, l_uniformBlockArray);
-  CompositeShaderUpdater__uset_uniformBlockHandleArray(this, jr_newArray(jr_alen(CompositeShaderUpdater__uget_uniformBlockArray(this))));
+  CompositeShaderUpdater__uset_uniformBlockHandleArray(this, jr_newWords(jr_alen(CompositeShaderUpdater__uget_uniformBlockArray(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
   CompositeShaderUpdater__uset_uniformArray(this, l_uniformArray);
-  CompositeShaderUpdater__uset_uniformHandleArray(this, jr_newArray(jr_alen(CompositeShaderUpdater__uget_uniformArray(this))));
+  CompositeShaderUpdater__uset_uniformHandleArray(this, jr_newWords(jr_alen(CompositeShaderUpdater__uget_uniformArray(this))));
   if (jexc <> 0) then
   begin
     Result := 0;

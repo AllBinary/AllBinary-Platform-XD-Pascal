@@ -719,7 +719,7 @@ begin
   end;
   if (l_image = NullImage__sget_NULL_IMAGE()) then
   begin
-    ImageCache__uset_volume(this, (ImageCache__uget_volume(this) + (l_width * l_height)));
+    ImageCache__uset_volume(this, jr_add(ImageCache__uget_volume(this), (l_width * l_height)));
     if (ImageCache__uget_volume(this) > 32000) then
     begin
       jm_gc_0(ImageCache__uget_tsUtil(this));
@@ -862,7 +862,7 @@ var
   l_resourceStringArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N99612: Boolean;
+  jfirst_N99727: Boolean;
 begin
   Result := 0;
   l_key := p_key;
@@ -875,14 +875,14 @@ begin
   l_resourceStringArray := jgetf_resourceStringArray(l_gdResources);
   l_size := jr_alen(l_resourceStringArray);
   l_index := 0;
-  jfirst_N99612 := True;
+  jfirst_N99727 := True;
   while True do
   begin
-    if (not jfirst_N99612) then
+    if (not jfirst_N99727) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N99612 := False;
+    jfirst_N99727 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -920,7 +920,7 @@ var
   l_resourceStringArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N100084: Boolean;
+  jfirst_N100199: Boolean;
   l_width: Integer;
   l_height: Integer;
   l_image: Integer;
@@ -937,14 +937,14 @@ begin
   l_resourceStringArray := jgetf_requiredResourcesBeforeLoadingArray(l_gdLazyResources);
   l_size := jr_alen(l_resourceStringArray);
   l_index := 0;
-  jfirst_N100084 := True;
+  jfirst_N100199 := True;
   while True do
   begin
-    if (not jfirst_N100084) then
+    if (not jfirst_N100199) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N100084 := False;
+    jfirst_N100199 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -1019,9 +1019,9 @@ var
   l_lazyImageRotationAnimation2: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N100978: Boolean;
+  jfirst_N101093: Boolean;
   l_size2: Integer;
-  jfirst_N101236: Boolean;
+  jfirst_N101351: Boolean;
 begin
   Result := 0;
   l_lazyImageRotationAnimation := p_lazyImageRotationAnimation;
@@ -1039,14 +1039,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N100978 := True;
+  jfirst_N101093 := True;
   while True do
   begin
-    if (not jfirst_N100978) then
+    if (not jfirst_N101093) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N100978 := False;
+    jfirst_N101093 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -1077,14 +1077,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N101236 := True;
+  jfirst_N101351 := True;
   while True do
   begin
-    if (not jfirst_N101236) then
+    if (not jfirst_N101351) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N101236 := False;
+    jfirst_N101351 := False;
     if (not (l_index < l_size2)) then
     begin
       Break;

@@ -109,7 +109,7 @@ begin
     Result := 0;
     Exit;
   end;
-  if ((jm_isReady_0(l_playnCoreImage) = 0) or ((jm_width_0(l_playnCoreImage) + jm_height_0(l_playnCoreImage)) <= 0)) then
+  if ((jm_isReady_0(l_playnCoreImage) = 0) or (jr_add(jm_width_0(l_playnCoreImage), jm_height_0(l_playnCoreImage)) <= 0)) then
   begin
     jm_handleTimeout_1__hS(this, l_name);
     if (jexc <> 0) then

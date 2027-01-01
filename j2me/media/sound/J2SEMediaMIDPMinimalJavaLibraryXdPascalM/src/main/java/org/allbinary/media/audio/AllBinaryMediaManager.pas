@@ -1,6 +1,20 @@
 // jpackage org.allbinary.media.audio
 // jclass AllBinaryMediaManager extends Object
 var AllBinaryMediaManager__sinit: Integer = 0;
+var AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function AllBinaryMediaManager__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  AllBinaryMediaManager__clinit();
+  Result := AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT;
+end;
+function AllBinaryMediaManager__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  AllBinaryMediaManager__clinit();
+  AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var AllBinaryMediaManager__sv_THIS: Integer = 0;
 function AllBinaryMediaManager__sget_THIS: Integer;
 begin
@@ -39,6 +53,7 @@ begin
   end;
   AllBinaryMediaManager__sinit := 1;
   Object__clinit();
+  AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT := SynchObject__new_0();
   AllBinaryMediaManager__sv_THIS := jr_str(jls_519b55ba4b53c6a5);
   AllBinaryMediaManager__sv_CREATE_PLAYER := jr_str(jls_f2cd41e098f5f736);
   Result := 0;
@@ -171,7 +186,7 @@ var
   l_resource: Integer;
   l_inputStream: Integer;
   l_bufferedInputStream: Integer;
-  jreturn_N77589: Integer;
+  jreturn_N87792: Integer;
   l_e: Integer;
   l_logUtil: Integer;
   l_commonString: Integer;
@@ -198,12 +213,12 @@ begin
       begin
         Break;
       end;
-      jreturn_N77589 := PCClipWavPlayer__new_1(l_bufferedInputStream);
+      jreturn_N87792 := PCClipWavPlayer__new_1(l_bufferedInputStream);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N77589;
+      Result := jreturn_N87792;
       Exit;
     end;
     if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

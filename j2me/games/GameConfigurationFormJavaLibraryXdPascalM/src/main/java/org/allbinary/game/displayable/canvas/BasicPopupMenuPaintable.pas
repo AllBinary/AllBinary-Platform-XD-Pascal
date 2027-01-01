@@ -151,7 +151,7 @@ begin
     Exit;
   end;
   l_BORDER := 0;
-  if ((J2MEUtil__s_isHTML_0() <> 0) or (l_isOpenGL <> 0)) then
+  if (((J2MEUtil__s_isHTML_0() <> 0) or (l_isOpenGL <> 0)) or (jm_isFontLoaded_0(MyFontProcessor__s_getInstance_0()) <> 0)) then
   begin
     l_BORDER := jidiv(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font), 2);
     if (jexc <> 0) then
@@ -227,6 +227,21 @@ begin
   begin
     Result := 0;
     Exit;
+  end;
+  if (TextAnimation__s_isFontTextureOffset_0() = 0) then
+  begin
+    BasicPopupMenuPaintable__uset_BORDER(this, jishr(jm_getWidth_0(BasicPopupMenuPaintable__uget_rectangle(this)), 1));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    BasicPopupMenuPaintable__uset_offset(this, jishr(((jm_getHeight_0(BasicPopupMenuPaintable__uget_rectangle(this)) - ((jm_getHeight_0(l_font) * jm_length_0(BasicPopupMenuPaintable__uget_label(this)))))), 1));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
   end;
   BasicPopupMenuPaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
   if (jexc <> 0) then

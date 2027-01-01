@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.communication.log
 // jclass GuiLog extends Object
-// jfield GuiLog logFormatUtil commonStrings
+// jfield GuiLog lockObject logFormatUtil commonStrings
 var GuiLog__sinit: Integer = 0;
 var GuiLog__sv_instance: Integer = 0;
 function GuiLog__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function GuiLog__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  GuiLog__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   GuiLog__uset_logFormatUtil(this, LogFormatUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -165,6 +171,7 @@ begin
   l_functionName := p_functionName;
   Result := jm_put_4__hSOSN(this, l_specialMessage, l_anyType, l_functionName, 0);
   Exit;
+  Result := 0;
 end;
 function GuiLog__m_put_4__pSOSO__xString_Any_String_Exception(this: Integer; p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer; p_exception: Integer): Integer;
 var
@@ -173,7 +180,7 @@ var
   l_functionName: Integer;
   l_exception: Integer;
   l_data: Integer;
-  jreturn_N75509: Integer;
+  jreturn_N75604: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -198,12 +205,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N75509 := l_data;
+    jreturn_N75604 := l_data;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N75509;
+    Result := jreturn_N75604;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -238,6 +245,7 @@ begin
   l_functionName := p_functionName;
   Result := jm_put_4__hSSSN(this, l_specialMessage, l_className, l_functionName, 0);
   Exit;
+  Result := 0;
 end;
 function GuiLog__m_put_4__pSSSO__xString_String_String_Exception(this: Integer; p_specialMessage: Integer; p_className: Integer; p_functionName: Integer; p_exception: Integer): Integer;
 var
@@ -246,7 +254,7 @@ var
   l_functionName: Integer;
   l_exception: Integer;
   l_data: Integer;
-  jreturn_N76012: Integer;
+  jreturn_N76143: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -271,12 +279,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N76012 := l_data;
+    jreturn_N76143 := l_data;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N76012;
+    Result := jreturn_N76143;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

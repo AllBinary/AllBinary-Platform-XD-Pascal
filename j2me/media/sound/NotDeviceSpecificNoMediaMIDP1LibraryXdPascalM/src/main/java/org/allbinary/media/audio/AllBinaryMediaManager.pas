@@ -1,6 +1,20 @@
 // jpackage org.allbinary.media.audio
 // jclass AllBinaryMediaManager extends Object
 var AllBinaryMediaManager__sinit: Integer = 0;
+var AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function AllBinaryMediaManager__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  AllBinaryMediaManager__clinit();
+  Result := AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT;
+end;
+function AllBinaryMediaManager__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  AllBinaryMediaManager__clinit();
+  AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var AllBinaryMediaManager__sv_THIS: Integer = 0;
 function AllBinaryMediaManager__sget_THIS: Integer;
 begin
@@ -25,6 +39,7 @@ begin
   end;
   AllBinaryMediaManager__sinit := 1;
   Object__clinit();
+  AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT := SynchObject__new_0();
   AllBinaryMediaManager__sv_THIS := jr_str(jls_9e6609c7836b44aa);
   Result := 0;
 end;

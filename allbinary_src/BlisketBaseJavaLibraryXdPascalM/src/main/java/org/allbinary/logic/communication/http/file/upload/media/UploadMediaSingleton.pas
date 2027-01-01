@@ -2,6 +2,20 @@
 // jclass UploadMediaSingleton extends Object
 // jfield UploadMediaSingleton logUtil commonStrings readerFileTypesHashMap writerFileTypesHashMap
 var UploadMediaSingleton__sinit: Integer = 0;
+var UploadMediaSingleton__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function UploadMediaSingleton__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  UploadMediaSingleton__clinit();
+  Result := UploadMediaSingleton__sv_CLASS_LOCK_OBJECT;
+end;
+function UploadMediaSingleton__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  UploadMediaSingleton__clinit();
+  UploadMediaSingleton__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var UploadMediaSingleton__sv_uploadMedia: Integer = 0;
 function UploadMediaSingleton__sget_uploadMedia: Integer;
 begin
@@ -26,6 +40,7 @@ begin
   end;
   UploadMediaSingleton__sinit := 1;
   Object__clinit();
+  UploadMediaSingleton__sv_CLASS_LOCK_OBJECT := SynchObject__new_0();
   Result := 0;
 end;
 function UploadMediaSingleton__initFields(this: Integer): Integer;
@@ -52,15 +67,15 @@ var
   l_mediaDataNameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71052: Boolean;
+  jfirst_N71167: Boolean;
   l_mediaDataName: Integer;
   l_mediaData: Integer;
   l_mediaIOUtil: Integer;
   l_RESIZABLE_MEDIA: Integer;
   l_readerFileTypes: Integer;
-  jfirst_N71458: Boolean;
+  jfirst_N71573: Boolean;
   l_writerFileTypes: Integer;
-  jfirst_N71646: Boolean;
+  jfirst_N71761: Boolean;
   l_stringBuffer: Integer;
 begin
   Result := 0;
@@ -103,14 +118,14 @@ begin
   end;
   l_size := jr_alen(l_mediaDataNameArray);
   l_index := 0;
-  jfirst_N71052 := True;
+  jfirst_N71167 := True;
   while True do
   begin
-    if (not jfirst_N71052) then
+    if (not jfirst_N71167) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71052 := False;
+    jfirst_N71167 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -155,14 +170,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71458 := True;
+  jfirst_N71573 := True;
   while True do
   begin
-    if (not jfirst_N71458) then
+    if (not jfirst_N71573) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71458 := False;
+    jfirst_N71573 := False;
     if (not (l_index < jr_alen(l_readerFileTypes))) then
     begin
       Break;
@@ -185,14 +200,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71646 := True;
+  jfirst_N71761 := True;
   while True do
   begin
-    if (not jfirst_N71646) then
+    if (not jfirst_N71761) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71646 := False;
+    jfirst_N71761 := False;
     if (not (l_index < jr_alen(l_writerFileTypes))) then
     begin
       Break;
@@ -279,6 +294,7 @@ begin
   end;
   Result := UploadMediaSingleton__sget_uploadMedia();
   Exit;
+  Result := 0;
 end;
 function UploadMediaSingleton__m_isReaderSupported_1__pS(this: Integer; p_mediaFileType: Integer): Integer;
 var

@@ -1,6 +1,6 @@
 // jpackage org.allbinary.globals
 // jclass WebAppUrlGlobals extends UrlGlobalsInterface
-// jfield WebAppUrlGlobals path isWebappPathSet
+// jfield WebAppUrlGlobals lockObject path isWebappPathSet
 var WebAppUrlGlobals__sinit: Integer = 0;
 function WebAppUrlGlobals__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function WebAppUrlGlobals__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  WebAppUrlGlobals__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   WebAppUrlGlobals__uset_isWebappPathSet(this, 0);
   if (jexc <> 0) then
   begin

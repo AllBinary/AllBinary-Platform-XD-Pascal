@@ -116,6 +116,9 @@ end;
 function LazyImageRotationAnimation__m_setRealAnimation_0(this: Integer): Integer;
 var
   l_animation: Integer;
+  l_loaded: Integer;
+  l_frame: Integer;
+  l_size: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -127,16 +130,48 @@ begin
     begin
       Break;
     end;
-    LazyImageRotationAnimation__uset_animation(this, jm_getInstance_1__hI(LazyImageRotationAnimation__uget_animationInterfaceFactoryInterface(this), LazyImageRotationAnimation__uget_instanceId(this)));
+    l_loaded := jm_getInstance_1__hI(LazyImageRotationAnimation__uget_animationInterfaceFactoryInterface(this), LazyImageRotationAnimation__uget_instanceId(this));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    jm_setState_1__hO__xIndexedAnimation(LazyImageRotationAnimation__uget_animation(this), l_animation);
+    l_frame := jm_getFrame_0(l_animation);
     if (jexc <> 0) then
     begin
       Break;
     end;
+    l_size := jm_getSize_0(l_loaded);
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    if ((l_size > 0) and (l_frame >= l_size)) then
+    begin
+      jm_setFrame_1__hI(l_loaded, jirem(l_frame, l_size));
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      jm_setDx_1__hU(l_loaded, jm_getDx_0(l_animation));
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      jm_setDy_1__hU(l_loaded, jm_getDy_0(l_animation));
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+    end
+    else
+    begin
+      jm_setState_1__hO__xIndexedAnimation(l_loaded, l_animation);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+    end;
+    LazyImageRotationAnimation__uset_animation(this, l_loaded);
     Break;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

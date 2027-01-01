@@ -1,6 +1,20 @@
 // jpackage org.allbinary.media.graphics.geography.map.racetrack
 // jclass FinalPositionRaceTrackFactory extends Object
 var FinalPositionRaceTrackFactory__sinit: Integer = 0;
+var FinalPositionRaceTrackFactory__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function FinalPositionRaceTrackFactory__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  FinalPositionRaceTrackFactory__clinit();
+  Result := FinalPositionRaceTrackFactory__sv_CLASS_LOCK_OBJECT;
+end;
+function FinalPositionRaceTrackFactory__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  FinalPositionRaceTrackFactory__clinit();
+  FinalPositionRaceTrackFactory__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var FinalPositionRaceTrackFactory__sv_FIRST_POSITION: Integer = 0;
 function FinalPositionRaceTrackFactory__sget_FIRST_POSITION: Integer;
 begin
@@ -39,6 +53,7 @@ begin
   end;
   FinalPositionRaceTrackFactory__sinit := 1;
   Object__clinit();
+  FinalPositionRaceTrackFactory__sv_CLASS_LOCK_OBJECT := SynchObject__new_0();
   FinalPositionRaceTrackFactory__sv_FIRST_POSITION := 1;
   FinalPositionRaceTrackFactory__sv_index := FinalPositionRaceTrackFactory__sget_FIRST_POSITION();
   Result := 0;
@@ -81,6 +96,7 @@ begin
   FinalPositionRaceTrackFactory__clinit();
   Result := (FinalPositionRaceTrackFactory__sset_index((FinalPositionRaceTrackFactory__sget_index() + 1)) - 1);
   Exit;
+  Result := 0;
 end;
 function FinalPositionRaceTrackFactory__s_reset_0: Integer;
 begin

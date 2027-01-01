@@ -1,6 +1,20 @@
 // jpackage org.allbinary.business.category
 // jclass CategoryUtil extends Object
 var CategoryUtil__sinit: Integer = 0;
+var CategoryUtil__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function CategoryUtil__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  CategoryUtil__clinit();
+  Result := CategoryUtil__sv_CLASS_LOCK_OBJECT;
+end;
+function CategoryUtil__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  CategoryUtil__clinit();
+  CategoryUtil__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 function CategoryUtil__clinit: Integer;
 begin
   Result := 0;
@@ -11,6 +25,7 @@ begin
   end;
   CategoryUtil__sinit := 1;
   Object__clinit();
+  CategoryUtil__sv_CLASS_LOCK_OBJECT := SynchObject__new_0();
   Result := 0;
 end;
 function CategoryUtil__initFields(this: Integer): Integer;
@@ -61,6 +76,7 @@ begin
   end;
   Result := l_count;
   Exit;
+  Result := 0;
 end;
 function CategoryUtil__s_getNameFromNode_1__pO(p_node: Integer): Integer;
 var
@@ -105,5 +121,6 @@ begin
   end;
   Result := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
   Exit;
+  Result := 0;
 end;
 

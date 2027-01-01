@@ -41,13 +41,13 @@ begin
     Result := 0;
     Exit;
   end;
-  ImageCacheBase__uset_widths(this, jr_newArray(ImageCacheBase__uget_SIZE(this)));
+  ImageCacheBase__uset_widths(this, jr_newWords(ImageCacheBase__uget_SIZE(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  ImageCacheBase__uset_heights(this, jr_newArray(ImageCacheBase__uget_SIZE(this)));
+  ImageCacheBase__uset_heights(this, jr_newWords(ImageCacheBase__uget_SIZE(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -82,8 +82,8 @@ end;
 function ImageCacheBase__init_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N75665: Boolean;
-  jfirst_N75807: Boolean;
+  jfirst_N75692: Boolean;
+  jfirst_N75834: Boolean;
 begin
   Result := 0;
   Object__init_0(this);
@@ -94,14 +94,14 @@ begin
   end;
   ImageCacheBase__initFields(this);
   l_index := (jr_alen(ImageCacheBase__uget_listOfList(this)) - 1);
-  jfirst_N75665 := True;
+  jfirst_N75692 := True;
   while True do
   begin
-    if (not jfirst_N75665) then
+    if (not jfirst_N75692) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N75665 := False;
+    jfirst_N75692 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -118,14 +118,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1);
-  jfirst_N75807 := True;
+  jfirst_N75834 := True;
   while True do
   begin
-    if (not jfirst_N75807) then
+    if (not jfirst_N75834) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N75807 := False;
+    jfirst_N75834 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -182,18 +182,18 @@ end;
 function ImageCacheBase__m_releaseAll_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N76163: Boolean;
+  jfirst_N76190: Boolean;
 begin
   Result := 0;
   l_index := (jr_alen(ImageCacheBase__uget_listOfList(this)) - 1);
-  jfirst_N76163 := True;
+  jfirst_N76190 := True;
   while True do
   begin
-    if (not jfirst_N76163) then
+    if (not jfirst_N76190) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N76163 := False;
+    jfirst_N76190 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -229,7 +229,7 @@ var
   l_foundIndex: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N76542: Boolean;
+  jfirst_N76569: Boolean;
 begin
   Result := 0;
   l_width := p_width;
@@ -237,14 +237,14 @@ begin
   l_foundIndex := ($FFFFFFFF);
   l_size := jr_alen(ImageCacheBase__uget_widths(this));
   l_index := 0;
-  jfirst_N76542 := True;
+  jfirst_N76569 := True;
   while True do
   begin
-    if (not jfirst_N76542) then
+    if (not jfirst_N76569) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76542 := False;
+    jfirst_N76569 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -352,7 +352,7 @@ function ImageCacheBase__m_toString_0(this: Integer): Integer;
 var
   l_stringBuffer: Integer;
   l_index: Integer;
-  jfirst_N77683: Boolean;
+  jfirst_N77710: Boolean;
   l_width: Integer;
   l_height: Integer;
   l_total: Integer;
@@ -366,14 +366,14 @@ begin
     Exit;
   end;
   l_index := (ImageCacheBase__uget_nextIndex(this) - 1);
-  jfirst_N77683 := True;
+  jfirst_N77710 := True;
   while True do
   begin
-    if (not jfirst_N77683) then
+    if (not jfirst_N77710) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N77683 := False;
+    jfirst_N77710 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

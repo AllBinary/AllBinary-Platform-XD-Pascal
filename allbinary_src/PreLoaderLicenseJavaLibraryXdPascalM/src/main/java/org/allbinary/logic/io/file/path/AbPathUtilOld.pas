@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.io.file.path
 // jclass AbPathUtilOld extends Object
-// jfield AbPathUtilOld logUtil abPathData filePathData
+// jfield AbPathUtilOld lockObject logUtil abPathData filePathData
 var AbPathUtilOld__sinit: Integer = 0;
 var AbPathUtilOld__sv_instance: Integer = 0;
 function AbPathUtilOld__sget_instance: Integer;
@@ -47,6 +47,12 @@ end;
 function AbPathUtilOld__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  AbPathUtilOld__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   AbPathUtilOld__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin

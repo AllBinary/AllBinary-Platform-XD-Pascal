@@ -109,7 +109,7 @@ var
   l_geographicMapCellPosition: Integer;
   l_raceTrackGeographicMapCellType: Integer;
   l_index: Integer;
-  jfirst_N76210: Boolean;
+  jfirst_N76254: Boolean;
 begin
   Result := 0;
   l_column := p_column;
@@ -155,10 +155,10 @@ begin
   l_geographicMapCellPosition := 0;
   l_raceTrackGeographicMapCellType := 0;
   l_index := jr_alen(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this));
-  jfirst_N76210 := True;
+  jfirst_N76254 := True;
   while True do
   begin
-    jfirst_N76210 := False;
+    jfirst_N76254 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -228,7 +228,7 @@ var
   l_list: Integer;
   l_geographicMapCellType: Integer;
   l_index2: Integer;
-  jfirst_N77966: Boolean;
+  jfirst_N78048: Boolean;
 begin
   Result := 0;
   l_allBinaryLayerManager := p_allBinaryLayerManager;
@@ -245,7 +245,7 @@ begin
     Result := 0;
     Exit;
   end;
-  if (l_randomGeographicMapCellPosition = 0) then
+  if ((l_randomGeographicMapCellPosition = 0) or (l_randomGeographicMapCellPosition = SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())) then
   begin
     Result := 0;
     Exit;
@@ -332,10 +332,10 @@ begin
     end;
     l_geographicMapCellType := 0;
     l_index2 := jm_size_0(l_list);
-    jfirst_N77966 := True;
+    jfirst_N78048 := True;
     while True do
     begin
-      jfirst_N77966 := False;
+      jfirst_N78048 := False;
       l_index2 := l_index2 - 1;
       if (not (l_index2 >= 0)) then
       begin

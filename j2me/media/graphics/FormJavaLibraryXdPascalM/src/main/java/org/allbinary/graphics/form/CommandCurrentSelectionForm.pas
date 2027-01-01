@@ -1,7 +1,21 @@
 // jpackage org.allbinary.graphics.form
 // jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
-// jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
+// jfield CommandCurrentSelectionForm commandFormColors selectedAnimationArray unSelectedAnimationArray
 var CommandCurrentSelectionForm__sinit: Integer = 0;
+var CommandCurrentSelectionForm__sv_BUTTON_GAP: Integer = 0;
+function CommandCurrentSelectionForm__sget_BUTTON_GAP: Integer;
+begin
+  Result := 0;
+  CommandCurrentSelectionForm__clinit();
+  Result := CommandCurrentSelectionForm__sv_BUTTON_GAP;
+end;
+function CommandCurrentSelectionForm__sset_BUTTON_GAP(v: Integer): Integer;
+begin
+  Result := 0;
+  CommandCurrentSelectionForm__clinit();
+  CommandCurrentSelectionForm__sv_BUTTON_GAP := v;
+  Result := v;
+end;
 function CommandCurrentSelectionForm__clinit: Integer;
 begin
   Result := 0;
@@ -12,11 +26,18 @@ begin
   end;
   CommandCurrentSelectionForm__sinit := 1;
   ScrollCurrentSelectionForm__clinit();
+  CommandCurrentSelectionForm__sv_BUTTON_GAP := 3;
   Result := 0;
 end;
 function CommandCurrentSelectionForm__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  CommandCurrentSelectionForm__uset_commandFormColors(this, CommandFormColors__s_getInstance_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   CommandCurrentSelectionForm__uset_selectedAnimationArray(this, jr_newArray(16));
   if (jexc <> 0) then
   begin
@@ -30,6 +51,52 @@ begin
     Exit;
   end;
   Result := 0;
+end;
+function CommandCurrentSelectionForm__m_centeredLeft_1__pI(this: Integer; p_width: Integer): Integer;
+var
+  l_width: Integer;
+begin
+  Result := 0;
+  l_width := p_width;
+  Result := jidiv(((jm_getMaxX_0(CommandCurrentSelectionForm__uget_rectangle(this)) - l_width)), 2);
+  Exit;
+end;
+function CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
+var
+  l_index: Integer;
+  l_item: Integer;
+  l_dx: Integer;
+  l_dy: Integer;
+  l_buttonWidth: Integer;
+begin
+  Result := 0;
+  l_index := p_index;
+  l_item := p_item;
+  l_dx := p_dx;
+  l_dy := p_dy;
+  l_buttonWidth := ((jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this)) - CommandCurrentSelectionForm__sget_BUTTON_GAP());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := (((jm_centeredLeft_1__hI(this, l_buttonWidth) - l_dx) + CommandCurrentSelectionForm__uget_halfBorder(this)) + CommandCurrentSelectionForm__sget_BUTTON_GAP());
+  Exit;
+end;
+function CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int(this: Integer; p_index: Integer; p_item: Integer; p_dx: Integer; p_dy: Integer): Integer;
+var
+  l_index: Integer;
+  l_item: Integer;
+  l_dx: Integer;
+  l_dy: Integer;
+begin
+  Result := 0;
+  l_index := p_index;
+  l_item := p_item;
+  l_dx := p_dx;
+  l_dy := p_dy;
+  Result := jm_centeredLeft_1__hU(this, (jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this)));
+  Exit;
 end;
 function CommandCurrentSelectionForm__init_6(this: Integer; p_title: Integer; p_items: Integer; p_border: Integer; p_moveForSmallScreen: Integer; p_backgroundBasicColor: Integer; p_foregroundBasicColor: Integer): Integer;
 var
@@ -107,8 +174,8 @@ function CommandCurrentSelectionForm__m_initAnimations_0(this: Integer): Integer
 var
   l_nullAnimation: Integer;
   l_index: Integer;
-  jfirst_N75460: Boolean;
-  jfirst_N75574: Boolean;
+  jfirst_N76238: Boolean;
+  jfirst_N76352: Boolean;
 begin
   Result := 0;
   l_nullAnimation := jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
@@ -118,10 +185,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this));
-  jfirst_N75460 := True;
+  jfirst_N76238 := True;
   while True do
   begin
-    jfirst_N75460 := False;
+    jfirst_N76238 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -139,10 +206,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this));
-  jfirst_N75574 := True;
+  jfirst_N76352 := True;
   while True do
   begin
-    jfirst_N75574 := False;
+    jfirst_N76352 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -165,15 +232,15 @@ function CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(this: Integ
 var
   l_items: Integer;
   l_index: Integer;
-  jfirst_N75713: Boolean;
+  jfirst_N76491: Boolean;
 begin
   Result := 0;
   l_items := p_items;
   l_index := jr_alen(l_items);
-  jfirst_N75713 := True;
+  jfirst_N76491 := True;
   while True do
   begin
-    jfirst_N75713 := False;
+    jfirst_N76491 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -229,7 +296,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_adjustedBorder := 3;
+  l_adjustedBorder := CommandCurrentSelectionForm__sget_BUTTON_GAP();
   l_offset := (0 - ((CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder)));
   l_rectWidth := ((l_width + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder);
   l_rectHeight := ((l_height + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder);
@@ -277,16 +344,16 @@ var
   l_graphics: Integer;
   l_items: Integer;
   l_index: Integer;
-  jfirst_N76898: Boolean;
+  jfirst_N77688: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
   l_items := p_items;
   l_index := jr_alen(l_items);
-  jfirst_N76898 := True;
+  jfirst_N77688 := True;
   while True do
   begin
-    jfirst_N76898 := False;
+    jfirst_N77688 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -348,7 +415,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_adjustedBorder := 3;
+  l_adjustedBorder := CommandCurrentSelectionForm__sget_BUTTON_GAP();
   l_offset := (0 - ((CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder)));
   l_rectWidth := ((l_width + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder);
   l_rectHeight := ((l_height + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder);
@@ -637,6 +704,71 @@ begin
   end;
   Result := 0;
 end;
+function CommandCurrentSelectionForm__m_paintButton_6__pOIOIIO__xGraphics_int_ABCustomItem_int_int_BasicColor(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer; p_buttonBasicColor: Integer): Integer;
+var
+  l_graphics: Integer;
+  l_index: Integer;
+  l_item: Integer;
+  l_x: Integer;
+  l_y: Integer;
+  l_buttonBasicColor: Integer;
+  l_offset: Integer;
+  l_width: Integer;
+  l_height: Integer;
+begin
+  Result := 0;
+  l_graphics := p_graphics;
+  l_index := p_index;
+  l_item := p_item;
+  l_x := p_x;
+  l_y := p_y;
+  l_buttonBasicColor := p_buttonBasicColor;
+  l_offset := (CommandCurrentSelectionForm__uget_halfBorder(this) + CommandCurrentSelectionForm__sget_BUTTON_GAP());
+  l_width := ((jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this)) - CommandCurrentSelectionForm__sget_BUTTON_GAP());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_height := ((jm_getMinimumHeight_0(l_item) + CommandCurrentSelectionForm__uget_border(this)) - CommandCurrentSelectionForm__sget_BUTTON_GAP());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jm_setColor_1__hI(l_graphics, jm_intValue_0(l_buttonBasicColor));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jm_fillRect_4__hIIII(l_graphics, (l_x - l_offset), (l_y - l_offset), l_width, l_height);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getTextBasicColor_0(CommandCurrentSelectionForm__uget_commandFormColors(this))));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jm_drawRect_4__hIIII(l_graphics, (l_x - l_offset), (l_y - l_offset), l_width, l_height);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  jm_paintUnselected_3__hOII__xGraphics_int_int(l_item, l_graphics, ((l_x - l_offset) + (jishr(((l_width - jm_stringWidth_1__hS(jm_getFont_0(l_graphics), jm_getLabel_0(l_item)))), 1))), ((l_y - l_offset) + (jishr(((l_height - jm_getMinimumHeight_0(l_item))), 1))));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(CommandCurrentSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y);
+  Exit;
+end;
 function CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: Integer; p_graphics: Integer; p_index: Integer; p_item: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
@@ -651,6 +783,11 @@ begin
   l_item := p_item;
   l_x := p_x;
   l_y := p_y;
+  if (jm_isSet_0(CommandCurrentSelectionForm__uget_commandFormColors(this)) <> 0) then
+  begin
+    Result := jm_paintButton_6__hOIOIIU__xGraphics_int_ABCustomItem_int_int_BasicColor(this, l_graphics, l_index, l_item, l_x, l_y, jm_getSelectedButtonBasicColor_0(CommandCurrentSelectionForm__uget_commandFormColors(this)));
+    Exit;
+  end;
   jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
   if (jexc <> 0) then
   begin
@@ -674,6 +811,11 @@ begin
   l_item := p_item;
   l_x := p_x;
   l_y := p_y;
+  if (jm_isSet_0(CommandCurrentSelectionForm__uget_commandFormColors(this)) <> 0) then
+  begin
+    Result := jm_paintButton_6__hOIOIIU__xGraphics_int_ABCustomItem_int_int_BasicColor(this, l_graphics, l_index, l_item, l_x, l_y, jm_getButtonBasicColor_0(CommandCurrentSelectionForm__uget_commandFormColors(this)));
+    Exit;
+  end;
   jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
   if (jexc <> 0) then
   begin

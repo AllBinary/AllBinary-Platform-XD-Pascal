@@ -1,5 +1,6 @@
 // jpackage org.allbinary.input.automation.module.generic
 // jclass GenericModuleFactory extends AbstractInputAutomationFactory
+// jfield GenericModuleFactory lockObject
 var GenericModuleFactory__sinit: Integer = 0;
 var GenericModuleFactory__sv_NAME: Integer = 0;
 function GenericModuleFactory__sget_NAME: Integer;
@@ -31,6 +32,12 @@ end;
 function GenericModuleFactory__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  GenericModuleFactory__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   Result := 0;
 end;
 function GenericModuleFactory__init_0(this: Integer): Integer;
@@ -80,6 +87,7 @@ begin
   end;
   Result := GenericInputAutomationWorker__new_4(l_inputAutomationActionInterface, l_genericProfile, NoMotionRectangleConstraints__new_0(), NoImageComparatorConstraints__new_0());
   Exit;
+  Result := 0;
 end;
 // jstr jls_8045a0a6c688b063 "Generic"
 

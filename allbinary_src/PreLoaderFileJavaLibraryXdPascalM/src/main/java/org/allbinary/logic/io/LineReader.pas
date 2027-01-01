@@ -54,7 +54,7 @@ begin
   LineReader__initFields(this);
   while True do
   begin
-    l_bytes := jr_newArray(100000);
+    l_bytes := jr_newWords(100000);
     if (jexc <> 0) then
     begin
       Break;
@@ -113,8 +113,8 @@ end;
 function LineReader__m_hasNext_0(this: Integer): Integer;
 var
   l_nextIndex: Integer;
-  jreturn_N70100: Integer;
-  jreturn_N70111: Integer;
+  jreturn_N70167: Integer;
+  jreturn_N70178: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -127,20 +127,20 @@ begin
     end;
     if (l_nextIndex = ($FFFFFFFF)) then
     begin
-      jreturn_N70100 := 0;
+      jreturn_N70167 := 0;
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N70100;
+      Result := jreturn_N70167;
       Exit;
     end;
-    jreturn_N70111 := 1;
+    jreturn_N70178 := 1;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N70111;
+    Result := jreturn_N70178;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -167,7 +167,7 @@ function LineReader__m_next_0(this: Integer): Integer;
 var
   l_nextIndex: Integer;
   l_temp: Integer;
-  jreturn_N70506: Integer;
+  jreturn_N70573: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -192,12 +192,12 @@ begin
       Break;
     end;
     LineReader__uset_index(this, (l_nextIndex + 1));
-    jreturn_N70506 := l_temp;
+    jreturn_N70573 := l_temp;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N70506;
+    Result := jreturn_N70573;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

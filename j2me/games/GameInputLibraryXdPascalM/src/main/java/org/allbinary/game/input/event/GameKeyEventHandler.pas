@@ -1,6 +1,6 @@
 // jpackage org.allbinary.game.input.event
 // jclass GameKeyEventHandler extends Object
-// jfield GameKeyEventHandler logUtil commonStrings pressGameKeyEventHandler upGameKeyEventHandler downGameKeyEventHandler
+// jfield GameKeyEventHandler lockObject logUtil commonStrings pressGameKeyEventHandler upGameKeyEventHandler downGameKeyEventHandler
 var GameKeyEventHandler__sinit: Integer = 0;
 var GameKeyEventHandler__sv_instance: Integer = 0;
 function GameKeyEventHandler__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function GameKeyEventHandler__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  GameKeyEventHandler__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   GameKeyEventHandler__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin

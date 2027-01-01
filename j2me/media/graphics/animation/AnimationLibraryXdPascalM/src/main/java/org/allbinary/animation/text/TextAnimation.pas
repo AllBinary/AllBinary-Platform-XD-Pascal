@@ -1,7 +1,21 @@
 // jpackage org.allbinary.animation.text
 // jclass TextAnimation extends IndexedAnimation implements UpdateMyFontInterface
-// jfield TextAnimation updateMyFontProcessor myFontProcessor textArrayP anchor fontHeight offsetY textChangeListener
+// jfield TextAnimation updateMyFontProcessor myFontProcessor textArrayP anchor fontHeight offsetY textChangeListener hasTextAlpha
 var TextAnimation__sinit: Integer = 0;
+var TextAnimation__sv_fontTextureOffset: Integer = 0;
+function TextAnimation__sget_fontTextureOffset: Integer;
+begin
+  Result := 0;
+  TextAnimation__clinit();
+  Result := TextAnimation__sv_fontTextureOffset;
+end;
+function TextAnimation__sset_fontTextureOffset(v: Integer): Integer;
+begin
+  Result := 0;
+  TextAnimation__clinit();
+  TextAnimation__sv_fontTextureOffset := v;
+  Result := v;
+end;
 function TextAnimation__clinit: Integer;
 begin
   Result := 0;
@@ -12,6 +26,7 @@ begin
   end;
   TextAnimation__sinit := 1;
   IndexedAnimation__clinit();
+  TextAnimation__sv_fontTextureOffset := 1;
   Result := 0;
 end;
 function TextAnimation__initFields(this: Integer): Integer;
@@ -59,6 +74,23 @@ begin
     Result := 0;
     Exit;
   end;
+  Result := 0;
+end;
+function TextAnimation__s_isFontTextureOffset_0: Integer;
+begin
+  Result := 0;
+  TextAnimation__clinit();
+  Result := TextAnimation__sget_fontTextureOffset();
+  Exit;
+end;
+function TextAnimation__s_setFontTextureOffset_1__pZ(p_fontTextureOffset: Integer): Integer;
+var
+  l_fontTextureOffset: Integer;
+begin
+  Result := 0;
+  TextAnimation__clinit();
+  l_fontTextureOffset := p_fontTextureOffset;
+  TextAnimation__sset_fontTextureOffset(l_fontTextureOffset);
   Result := 0;
 end;
 function TextAnimation__init_2(this: Integer; p_text: Integer; p_animationBehavior: Integer): Integer;
@@ -123,7 +155,7 @@ begin
   end;
   l_adjustedFontHeight := jr_d2i(jd((0.0 - jf((jd((jf(jl2d(TextAnimation__uget_fontHeight(this))) * jf(1073741824))))))));
   jt_1 := this;
-  if (jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()) <> 0) then
+  if ((TextAnimation__sget_fontTextureOffset() <> 0) and (jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()) <> 0)) then
   begin
     jt_0 := l_adjustedFontHeight;
   end
@@ -186,35 +218,119 @@ begin
   end;
   Result := 0;
 end;
+function TextAnimation__m_setAlpha_1__pI(this: Integer; p_alpha: Integer): Integer;
+var
+  l_alpha: Integer;
+begin
+  Result := 0;
+  l_alpha := p_alpha;
+  IndexedAnimation__m_setAlpha_1__hI(this, l_alpha);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  TextAnimation__uset_hasTextAlpha(this, 1);
+  Result := 0;
+end;
 function TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+var
+  l_graphics: Integer;
+  l_x: Integer;
+  l_y: Integer;
+  l_previousColor: Integer;
+  l_color: Integer;
+  jsave_N77940: Integer;
+begin
+  Result := 0;
+  l_graphics := p_graphics;
+  l_x := p_x;
+  l_y := p_y;
+  if ((TextAnimation__uget_hasTextAlpha(this) = 0) or (TextAnimation__uget_alphaP(this) >= 255)) then
+  begin
+    jm_setBasicColorP3_3__hOUI(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    jm_drawLines_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end
+  else if (TextAnimation__uget_alphaP(this) > 0) then
+  begin
+    l_previousColor := jm_getColor_0(l_graphics);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    while True do
+    begin
+      l_color := (((jishl(TextAnimation__uget_alphaP(this), 24)) or (((jm_getColor_0(this) and 16777215)))));
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      jm_setBasicColorP3_3__hOUI(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), l_color);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      jm_drawLines_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
+      Break;
+    end;
+    jsave_N77940 := jexc;
+    jexc := 0;
+    jm_setColor_1__hI(l_graphics, l_previousColor);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    if (jexc = 0) then
+    begin
+      jexc := jsave_N77940;
+    end;
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end;
+  Result := 0;
+end;
+function TextAnimation__m_drawLines_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
 var
   l_graphics: Integer;
   l_x: Integer;
   l_y: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77477: Boolean;
+  jfirst_N78417: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
   l_x := p_x;
   l_y := p_y;
-  jm_setBasicColorP3_3__hOUI(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this));
-  if (jexc <> 0) then
-  begin
-    Result := 0;
-    Exit;
-  end;
   l_size := jr_alen(TextAnimation__uget_textArrayP(this));
   l_index := 0;
-  jfirst_N77477 := True;
+  jfirst_N78417 := True;
   while True do
   begin
-    if (not jfirst_N77477) then
+    if (not jfirst_N78417) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77477 := False;
+    jfirst_N78417 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -258,7 +374,7 @@ var
   l_endIndex: Integer;
   l_textArray: Integer;
   l_size: Integer;
-  jfirst_N78550: Boolean;
+  jfirst_N79511: Boolean;
 begin
   Result := 0;
   l_text := p_text;
@@ -322,14 +438,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N78550 := True;
+    jfirst_N79511 := True;
     while True do
     begin
-      if (not jfirst_N78550) then
+      if (not jfirst_N79511) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N78550 := False;
+      jfirst_N79511 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

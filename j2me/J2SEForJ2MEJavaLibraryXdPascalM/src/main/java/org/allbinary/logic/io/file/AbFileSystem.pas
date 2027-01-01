@@ -136,7 +136,7 @@ var
 begin
   Result := 0;
   l_fileName := p_fileName;
-  l_bytes := jr_newArray(1000000);
+  l_bytes := jr_newWords(1000000);
   if (jexc <> 0) then
   begin
     Result := 0;

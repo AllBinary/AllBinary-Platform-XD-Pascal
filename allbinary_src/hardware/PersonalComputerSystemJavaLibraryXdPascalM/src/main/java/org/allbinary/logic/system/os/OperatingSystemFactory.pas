@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.system.os
 // jclass OperatingSystemFactory extends Object
-// jfield OperatingSystemFactory logUtil commonStrings genericOperatingSystem hasDetected
+// jfield OperatingSystemFactory lockObject logUtil commonStrings genericOperatingSystem hasDetected
 var OperatingSystemFactory__sinit: Integer = 0;
 var OperatingSystemFactory__sv_instance: Integer = 0;
 function OperatingSystemFactory__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function OperatingSystemFactory__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  OperatingSystemFactory__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   OperatingSystemFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -100,7 +106,7 @@ var
   l_osArch: Integer;
   l_osVersion: Integer;
   l_log: Integer;
-  jreturn_N71439: Integer;
+  jreturn_N71621: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -211,12 +217,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N71439 := OperatingSystemFactory__uget_genericOperatingSystem(this);
+    jreturn_N71621 := OperatingSystemFactory__uget_genericOperatingSystem(this);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N71439;
+    Result := jreturn_N71621;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

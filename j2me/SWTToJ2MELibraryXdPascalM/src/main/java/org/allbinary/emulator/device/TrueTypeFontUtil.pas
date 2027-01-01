@@ -340,8 +340,8 @@ var
   l_FONT_ATLAS_1024: Integer;
   l_image: Integer;
   l_FONT_ATLAS_512: Integer;
-  jreturn_N81197: Integer;
-  jreturn_N80294: Integer;
+  jreturn_N81229: Integer;
+  jreturn_N80326: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -421,22 +421,22 @@ begin
           Break;
         end;
       end;
-      jreturn_N81197 := TrueTypeFontUtil__uget_fontImage(this);
+      jreturn_N81229 := TrueTypeFontUtil__uget_fontImage(this);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N81197;
+      Result := jreturn_N81229;
       Exit;
     end
     else
     begin
-      jreturn_N80294 := TrueTypeFontUtil__uget_fontImage(this);
+      jreturn_N80326 := TrueTypeFontUtil__uget_fontImage(this);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N80294;
+      Result := jreturn_N80326;
       Exit;
     end;
     Break;
@@ -480,9 +480,9 @@ var
   l_pixels: Integer;
   l_imageData: Integer;
   l_index: Integer;
-  jfirst_N81969: Boolean;
+  jfirst_N82001: Boolean;
   l_row: Integer;
-  jfirst_N82084: Boolean;
+  jfirst_N82116: Boolean;
   jt_0: Integer;
   jt_1: Integer;
 begin
@@ -511,7 +511,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_pixels := jr_newArray((l_width * l_height));
+  l_pixels := jr_newWords((l_width * l_height));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -530,14 +530,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N81969 := True;
+  jfirst_N82001 := True;
   while True do
   begin
-    if (not jfirst_N81969) then
+    if (not jfirst_N82001) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81969 := False;
+    jfirst_N82001 := False;
     if (not (l_index < jr_alen(l_pixels))) then
     begin
       Break;
@@ -554,14 +554,14 @@ begin
     Exit;
   end;
   l_row := 0;
-  jfirst_N82084 := True;
+  jfirst_N82116 := True;
   while True do
   begin
-    if (not jfirst_N82084) then
+    if (not jfirst_N82116) then
     begin
       l_row := (l_row + 1);
     end;
-    jfirst_N82084 := False;
+    jfirst_N82116 := False;
     if (not (l_row < l_height)) then
     begin
       Break;
@@ -618,7 +618,7 @@ var
   l_x: Integer;
   l_y: Integer;
   l_index: Integer;
-  jfirst_N83104: Boolean;
+  jfirst_N83136: Boolean;
 begin
   Result := 0;
   l_filename := p_filename;
@@ -658,14 +658,14 @@ begin
   l_x := 0;
   l_y := 0;
   l_index := 0;
-  jfirst_N83104 := True;
+  jfirst_N83136 := True;
   while True do
   begin
-    if (not jfirst_N83104) then
+    if (not jfirst_N83136) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83104 := False;
+    jfirst_N83136 := False;
     if (not (l_index < TrueTypeFontUtil__uget_size(this))) then
     begin
       Break;
@@ -746,7 +746,7 @@ var
   l_fontSize: Integer;
   l_commonStrings: Integer;
   l_index: Integer;
-  jfirst_N84252: Boolean;
+  jfirst_N84284: Boolean;
   l_shortPatternIndex: Integer;
   l_w: Integer;
 begin
@@ -760,14 +760,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N84252 := True;
+  jfirst_N84284 := True;
   while True do
   begin
-    if (not jfirst_N84252) then
+    if (not jfirst_N84284) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N84252 := False;
+    jfirst_N84284 := False;
     if (not (l_index < TrueTypeFontUtil__uget_size(this))) then
     begin
       Break;
@@ -804,7 +804,7 @@ begin
       end;
       if ((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) = 46) or (jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) = 49)) then
       begin
-        jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, (jr_aget(TrueTypeFontUtil__uget__characterWidth(this), l_index) + 4));
+        jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, jr_add(jr_aget(TrueTypeFontUtil__uget__characterWidth(this), l_index), 4));
         if (jexc <> 0) then
         begin
           Break;

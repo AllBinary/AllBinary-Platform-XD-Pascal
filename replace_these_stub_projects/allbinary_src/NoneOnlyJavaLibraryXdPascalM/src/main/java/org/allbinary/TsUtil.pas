@@ -101,7 +101,7 @@ begin
   Result := 0;
   l_anyType := p_anyType;
   l_recordId := p_recordId;
-  Result := jr_newArray(0);
+  Result := jr_newWords(0);
   Exit;
 end;
 function TsUtil__m_compareTo_2__pSS(this: Integer; p_a: Integer; p_b: Integer): Integer;

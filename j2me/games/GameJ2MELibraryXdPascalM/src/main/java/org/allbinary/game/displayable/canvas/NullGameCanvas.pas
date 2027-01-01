@@ -72,19 +72,19 @@ begin
 end;
 function NullGameCanvas__s_createNull_0: Integer;
 var
-  jreturn_N83407: Integer;
+  jreturn_N83512: Integer;
   l_e: Integer;
 begin
   Result := 0;
   NullGameCanvas__clinit();
   while True do
   begin
-    jreturn_N83407 := NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0());
+    jreturn_N83512 := NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0());
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N83407;
+    Result := jreturn_N83512;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -197,6 +197,7 @@ begin
   Result := 0;
   Result := 0;
   Exit;
+  Result := 0;
 end;
 function NullGameCanvas__m_setRunning_1__pZ(this: Integer; p_running: Integer): Integer;
 var
@@ -212,6 +213,7 @@ begin
   Result := 0;
   Result := NullGameCanvas__uget_runningNull(this);
   Exit;
+  Result := 0;
 end;
 function NullGameCanvas__m_pause_0(this: Integer): Integer;
 begin

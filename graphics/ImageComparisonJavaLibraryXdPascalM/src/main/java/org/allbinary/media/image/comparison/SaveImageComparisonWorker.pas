@@ -1,6 +1,6 @@
 // jpackage org.allbinary.media.image.comparison
 // jclass SaveImageComparisonWorker extends Object implements ImageComparisonResultsListener
-// jfield SaveImageComparisonWorker logUtil commonStrings running imageComparisonInfoVector
+// jfield SaveImageComparisonWorker lockObject logUtil commonStrings running imageComparisonInfoVector
 var SaveImageComparisonWorker__sinit: Integer = 0;
 function SaveImageComparisonWorker__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function SaveImageComparisonWorker__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  SaveImageComparisonWorker__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   SaveImageComparisonWorker__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -103,6 +109,7 @@ begin
   Result := 0;
   Result := SaveImageComparisonWorker__uget_running(this);
   Exit;
+  Result := 0;
 end;
 function SaveImageComparisonWorker__m_setRunning_1__pZ(this: Integer; p_running: Integer): Integer;
 var

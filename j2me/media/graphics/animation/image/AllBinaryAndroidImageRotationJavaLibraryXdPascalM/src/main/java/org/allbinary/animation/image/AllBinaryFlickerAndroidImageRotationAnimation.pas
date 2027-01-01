@@ -1,6 +1,6 @@
 // jpackage org.allbinary.animation.image
 // jclass AllBinaryFlickerAndroidImageRotationAnimation extends ImageBaseRotationAnimation
-// jfield AllBinaryFlickerAndroidImageRotationAnimation imageModifierUtil androidImageUtil matrix halfWidth halfHeight increment originalImage
+// jfield AllBinaryFlickerAndroidImageRotationAnimation lockObject imageModifierUtil androidImageUtil matrix halfWidth halfHeight increment originalImage paintedFrame paintChanged
 var AllBinaryFlickerAndroidImageRotationAnimation__sinit: Integer = 0;
 function AllBinaryFlickerAndroidImageRotationAnimation__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function AllBinaryFlickerAndroidImageRotationAnimation__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  AllBinaryFlickerAndroidImageRotationAnimation__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   AllBinaryFlickerAndroidImageRotationAnimation__uset_imageModifierUtil(this, ImageModifierUtil__s_getInstanceOrCreate_0());
   if (jexc <> 0) then
   begin
@@ -97,11 +103,9 @@ end;
 function AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this: Integer; p_basicColor: Integer): Integer;
 var
   l_basicColor: Integer;
-  l_changed: Integer;
 begin
   Result := 0;
   l_basicColor := p_basicColor;
-  l_changed := 0;
   if ((jm_getBasicColorP_0(this) = 0) or (jm_intValue_0(jm_getBasicColorP_0(this)) <> jm_intValue_0(l_basicColor))) then
   begin
     jm_setColor_4__hOUIO(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), jm_getImage_0(this), 0, l_basicColor);
@@ -110,28 +114,13 @@ begin
       Result := 0;
       Exit;
     end;
-    l_changed := 1;
+    AllBinaryFlickerAndroidImageRotationAnimation__uset_paintChanged(this, 1);
   end;
   ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
-  end;
-  if (l_changed <> 0) then
-  begin
-    jm_setRotate_3__hDDD(AllBinaryFlickerAndroidImageRotationAnimation__uget_matrix(this), 0, jl2d(AllBinaryFlickerAndroidImageRotationAnimation__uget_halfWidth(this)), jl2d(AllBinaryFlickerAndroidImageRotationAnimation__uget_halfHeight(this)));
-    if (jexc <> 0) then
-    begin
-      Result := 0;
-      Exit;
-    end;
-    jm_updateImage_0(this);
-    if (jexc <> 0) then
-    begin
-      Result := 0;
-      Exit;
-    end;
   end;
   Result := 0;
 end;
@@ -152,14 +141,12 @@ end;
 function AllBinaryFlickerAndroidImageRotationAnimation__m_setAlpha_1__pI(this: Integer; p_alpha: Integer): Integer;
 var
   l_alpha: Integer;
-  l_changed: Integer;
 begin
   Result := 0;
   l_alpha := p_alpha;
-  l_changed := 0;
   if (AllBinaryFlickerAndroidImageRotationAnimation__uget_alphaP(this) <> l_alpha) then
   begin
-    l_changed := 1;
+    AllBinaryFlickerAndroidImageRotationAnimation__uset_paintChanged(this, 1);
   end;
   ImageBaseRotationAnimation__m_setAlpha_1__hI(this, l_alpha);
   if (jexc <> 0) then
@@ -173,39 +160,12 @@ begin
     Result := 0;
     Exit;
   end;
-  if (l_changed <> 0) then
-  begin
-    jm_setRotate_3__hDDD(AllBinaryFlickerAndroidImageRotationAnimation__uget_matrix(this), 0, jl2d(AllBinaryFlickerAndroidImageRotationAnimation__uget_halfWidth(this)), jl2d(AllBinaryFlickerAndroidImageRotationAnimation__uget_halfHeight(this)));
-    if (jexc <> 0) then
-    begin
-      Result := 0;
-      Exit;
-    end;
-    jm_updateImage_0(this);
-    if (jexc <> 0) then
-    begin
-      Result := 0;
-      Exit;
-    end;
-  end;
   Result := 0;
 end;
 function AllBinaryFlickerAndroidImageRotationAnimation__m_nextRotation_0(this: Integer): Integer;
 begin
   Result := 0;
   ImageBaseRotationAnimation__m_nextRotation_0(this);
-  if (jexc <> 0) then
-  begin
-    Result := 0;
-    Exit;
-  end;
-  jm_setRotate_3__hDDD(AllBinaryFlickerAndroidImageRotationAnimation__uget_matrix(this), jl2d(AllBinaryFlickerAndroidImageRotationAnimation__uget_increment(this)), jl2d(AllBinaryFlickerAndroidImageRotationAnimation__uget_halfWidth(this)), jl2d(AllBinaryFlickerAndroidImageRotationAnimation__uget_halfHeight(this)));
-  if (jexc <> 0) then
-  begin
-    Result := 0;
-    Exit;
-  end;
-  jm_updateImage_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -222,70 +182,57 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_setRotate_3__hDDD(AllBinaryFlickerAndroidImageRotationAnimation__uget_matrix(this), jl2d((0 - AllBinaryFlickerAndroidImageRotationAnimation__uget_increment(this))), jl2d(AllBinaryFlickerAndroidImageRotationAnimation__uget_halfWidth(this)), jl2d(AllBinaryFlickerAndroidImageRotationAnimation__uget_halfHeight(this)));
-  if (jexc <> 0) then
-  begin
-    Result := 0;
-    Exit;
-  end;
-  jm_updateImage_0(this);
-  if (jexc <> 0) then
-  begin
-    Result := 0;
-    Exit;
-  end;
-  Result := 0;
-end;
-function AllBinaryFlickerAndroidImageRotationAnimation__m_updateImage_0(this: Integer): Integer;
-begin
-  Result := 0;
-  jm_rotate_4__hUOOU(AllBinaryFlickerAndroidImageRotationAnimation__uget_androidImageUtil(this), jm_getImage_0(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_matrix(this), jgetf_paint(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this)));
-  if (jexc <> 0) then
-  begin
-    Result := 0;
-    Exit;
-  end;
   Result := 0;
 end;
 function AllBinaryFlickerAndroidImageRotationAnimation__m_setFrame_1__pI(this: Integer; p_index: Integer): Integer;
 var
   l_index: Integer;
-  l_currentFrame: Integer;
-  l_newFrame: Integer;
 begin
   Result := 0;
   l_index := p_index;
-  l_currentFrame := jm_getIndex_0(AllBinaryFlickerAndroidImageRotationAnimation__uget_circularIndexUtil(this));
+  ImageBaseRotationAnimation__m_setFrame_1__hI(this, l_index);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jm_setIndex_1__hI(AllBinaryFlickerAndroidImageRotationAnimation__uget_circularIndexUtil(this), l_index);
+  Result := 0;
+end;
+function AllBinaryFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: Integer; p_graphics: Integer; p_x: Integer; p_y: Integer): Integer;
+var
+  l_graphics: Integer;
+  l_x: Integer;
+  l_y: Integer;
+  l_frame: Integer;
+begin
+  Result := 0;
+  l_graphics := p_graphics;
+  l_x := p_x;
+  l_y := p_y;
+  l_frame := jm_getFrame_0(this);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_newFrame := jm_getIndex_0(AllBinaryFlickerAndroidImageRotationAnimation__uget_circularIndexUtil(this));
-  if (jexc <> 0) then
+  if ((AllBinaryFlickerAndroidImageRotationAnimation__uget_paintChanged(this) <> 0) or (l_frame <> AllBinaryFlickerAndroidImageRotationAnimation__uget_paintedFrame(this))) then
   begin
-    Result := 0;
-    Exit;
+    jm_setRotate_3__hIII(AllBinaryFlickerAndroidImageRotationAnimation__uget_matrix(this), (((l_frame - AllBinaryFlickerAndroidImageRotationAnimation__uget_paintedFrame(this))) * AllBinaryFlickerAndroidImageRotationAnimation__uget_increment(this)), AllBinaryFlickerAndroidImageRotationAnimation__uget_halfWidth(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_halfHeight(this));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    jm_rotate_4__hUOOU(AllBinaryFlickerAndroidImageRotationAnimation__uget_androidImageUtil(this), jm_getImage_0(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_matrix(this), jgetf_paint(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this)));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    AllBinaryFlickerAndroidImageRotationAnimation__uset_paintedFrame(this, l_frame);
+    AllBinaryFlickerAndroidImageRotationAnimation__uset_paintChanged(this, 0);
   end;
-  jm_adjustAngle_1__hI(AllBinaryFlickerAndroidImageRotationAnimation__uget_angleInfo(this), l_newFrame);
-  if (jexc <> 0) then
-  begin
-    Result := 0;
-    Exit;
-  end;
-  jm_setRotate_3__hDDD(AllBinaryFlickerAndroidImageRotationAnimation__uget_matrix(this), jd((jf(jl2d(((l_newFrame - l_currentFrame)))) * jf(jl2d(AllBinaryFlickerAndroidImageRotationAnimation__uget_increment(this))))), jl2d(AllBinaryFlickerAndroidImageRotationAnimation__uget_halfWidth(this)), jl2d(AllBinaryFlickerAndroidImageRotationAnimation__uget_halfHeight(this)));
-  if (jexc <> 0) then
-  begin
-    Result := 0;
-    Exit;
-  end;
-  jm_updateImage_0(this);
+  ImageBaseRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
   if (jexc <> 0) then
   begin
     Result := 0;

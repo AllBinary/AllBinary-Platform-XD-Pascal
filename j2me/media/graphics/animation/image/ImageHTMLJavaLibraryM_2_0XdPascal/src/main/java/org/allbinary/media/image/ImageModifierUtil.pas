@@ -254,12 +254,12 @@ var
   l_size: Integer;
   l_imageArray: Integer;
   l_index: Integer;
-  jfirst_N80026: Boolean;
+  jfirst_N74954: Boolean;
 begin
   Result := 0;
   l_originalImageArray := p_originalImageArray;
   l_size := jr_alen(l_originalImageArray);
-  ImageModifierUtil__uset_alphaArray(this, jr_newArray(l_size));
+  ImageModifierUtil__uset_alphaArray(this, jr_newWords(l_size));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -272,14 +272,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N80026 := True;
+  jfirst_N74954 := True;
   while True do
   begin
-    if (not jfirst_N80026) then
+    if (not jfirst_N74954) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80026 := False;
+    jfirst_N74954 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -323,7 +323,7 @@ begin
   end;
   if (l_image3 <> 0) then
   begin
-    if (((jm_isReady_0(l_image3) <> 0) or ((jm_width_0(l_image3) + jm_height_0(l_image3)) <= 0)) or (jm_getName_0(l_image) = jgetf_FROM_DATA(ImageModifierUtil__uget_resourceCallbackStrings(this)))) then
+    if (((jm_isReady_0(l_image3) <> 0) or (jr_add(jm_width_0(l_image3), jm_height_0(l_image3)) <= 0)) or (jm_getName_0(l_image) = jgetf_FROM_DATA(ImageModifierUtil__uget_resourceCallbackStrings(this)))) then
     begin
       jm_copy_4__hAIOO__xImageA_int_Image_CoreImage(this, l_imageArray, l_index, l_image, l_image3);
       if (jexc <> 0) then
@@ -420,19 +420,19 @@ function ImageModifierUtil__m_reset_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N82538: Boolean;
+  jfirst_N77466: Boolean;
 begin
   Result := 0;
   l_size := jr_alen(ImageModifierUtil__uget_alphaArray(this));
   l_index := 0;
-  jfirst_N82538 := True;
+  jfirst_N77466 := True;
   while True do
   begin
-    if (not jfirst_N82538) then
+    if (not jfirst_N77466) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N82538 := False;
+    jfirst_N77466 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

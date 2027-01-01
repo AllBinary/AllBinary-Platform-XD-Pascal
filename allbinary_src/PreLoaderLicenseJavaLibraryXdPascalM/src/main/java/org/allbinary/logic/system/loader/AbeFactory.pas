@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.system.loader
 // jclass AbeFactory extends Object
-// jfield AbeFactory logUtil useCustomLoader
+// jfield AbeFactory lockObject logUtil useCustomLoader
 var AbeFactory__sinit: Integer = 0;
 var AbeFactory__sv_instance: Integer = 0;
 function AbeFactory__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function AbeFactory__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  AbeFactory__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   AbeFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -84,7 +90,7 @@ function AbeFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String
 var
   l_abeClientInformation: Integer;
   l_className: Integer;
-  jreturn_N70067: Integer;
+  jreturn_N70174: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -92,12 +98,12 @@ begin
   l_className := p_className;
   while True do
   begin
-    jreturn_N70067 := jm_newInstance_0(jm_getClass_2__hOS__xAbeClientInformationInterface_String(this, l_abeClientInformation, l_className));
+    jreturn_N70174 := jm_newInstance_0(jm_getClass_2__hOS__xAbeClientInformationInterface_String(this, l_abeClientInformation, l_className));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N70067;
+    Result := jreturn_N70174;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_LicensingException))) then
@@ -153,8 +159,8 @@ var
   l_parent: Integer;
   l_loader: Integer;
   l_myClass: Integer;
-  jreturn_N70961: Integer;
-  jreturn_N70732: Integer;
+  jreturn_N71086: Integer;
+  jreturn_N70857: Integer;
   l_e: Integer;
   l_stringBuffer: Integer;
 begin
@@ -188,12 +194,12 @@ begin
       begin
         Break;
       end;
-      jreturn_N70961 := jm_newInstance_1__hA__xAnyA(l_constructor, l_params);
+      jreturn_N71086 := jm_newInstance_1__hA__xAnyA(l_constructor, l_params);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N70961;
+      Result := jreturn_N71086;
       Exit;
     end
     else
@@ -208,12 +214,12 @@ begin
       begin
         Break;
       end;
-      jreturn_N70732 := jm_newInstance_1__hA__xAnyA(l_constructor, l_params);
+      jreturn_N70857 := jm_newInstance_1__hA__xAnyA(l_constructor, l_params);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N70732;
+      Result := jreturn_N70857;
       Exit;
     end;
     Break;
@@ -328,8 +334,8 @@ var
   l_parent: Integer;
   l_loader: Integer;
   l_c: Integer;
-  jreturn_N72177: Integer;
-  jreturn_N72011: Integer;
+  jreturn_N72320: Integer;
+  jreturn_N72154: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -354,12 +360,12 @@ begin
       begin
         Break;
       end;
-      jreturn_N72177 := l_c;
+      jreturn_N72320 := l_c;
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N72177;
+      Result := jreturn_N72320;
       Exit;
     end
     else
@@ -369,12 +375,12 @@ begin
       begin
         Break;
       end;
-      jreturn_N72011 := l_c;
+      jreturn_N72154 := l_c;
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N72011;
+      Result := jreturn_N72154;
       Exit;
     end;
     Break;

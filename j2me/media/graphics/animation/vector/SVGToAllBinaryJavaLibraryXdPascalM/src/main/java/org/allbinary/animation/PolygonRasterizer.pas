@@ -139,12 +139,12 @@ var
   l_minY: Integer;
   l_maxY: Integer;
   l_i: Integer;
-  jfirst_N66771: Boolean;
+  jfirst_N66767: Boolean;
   l_scanlineX: Integer;
   l_scanY: Integer;
-  jfirst_N67291: Boolean;
+  jfirst_N67285: Boolean;
   l_intersectCount: Integer;
-  jfirst_N67326: Boolean;
+  jfirst_N67320: Boolean;
   l_next: Integer;
   l_x1: Integer;
   l_y1: Integer;
@@ -153,21 +153,18 @@ var
   l_interX: Integer;
   jt_0: Integer;
   jt_1: Integer;
-  jfirst_N67928: Boolean;
+  jfirst_N67922: Boolean;
   l_j: Integer;
-  jfirst_N67936: Boolean;
+  jfirst_N67930: Boolean;
   l_temp: Integer;
-  jfirst_N68287: Boolean;
+  jfirst_N68281: Boolean;
   l_startX: Integer;
   l_endX: Integer;
   l_rowOffset: Integer;
   l_pixelX: Integer;
-  jfirst_N68572: Boolean;
+  jfirst_N68566: Boolean;
 begin
   Result := 0;
-  l_scanlineX := 0;
-  l_x := 0;
-  l_y := 0;
   l_polyX := p_polyX;
   l_polyY := p_polyY;
   l_numPoints := p_numPoints;
@@ -178,43 +175,37 @@ begin
   if (l_numPoints < 3) then
   begin
     Result := 0;
-    jr_freeArray(l_scanlineX); jr_freeArray(l_x); jr_freeArray(l_y);
     Exit;
   end;
   l_fixedPoint := FixedPoint__s_getInstance_0();
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_scanlineX); jr_freeArray(l_x); jr_freeArray(l_y);
     Exit;
   end;
-  jr_freeArray(l_x);
-  l_x := jr_newArray(l_numPoints);
+  l_x := jr_newWords(l_numPoints);
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_scanlineX); jr_freeArray(l_x); jr_freeArray(l_y);
     Exit;
   end;
-  jr_freeArray(l_y);
-  l_y := jr_newArray(l_numPoints);
+  l_y := jr_newWords(l_numPoints);
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_scanlineX); jr_freeArray(l_x); jr_freeArray(l_y);
     Exit;
   end;
   l_minY := l_height;
   l_maxY := 0;
   l_i := 0;
-  jfirst_N66771 := True;
+  jfirst_N66767 := True;
   while True do
   begin
-    if (not jfirst_N66771) then
+    if (not jfirst_N66767) then
     begin
       l_i := (l_i + 1);
     end;
-    jfirst_N66771 := False;
+    jfirst_N66767 := False;
     if (not (l_i < l_numPoints)) then
     begin
       Break;
@@ -249,7 +240,6 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_scanlineX); jr_freeArray(l_x); jr_freeArray(l_y);
     Exit;
   end;
   if (l_minY < 0) then
@@ -260,37 +250,35 @@ begin
   begin
     l_maxY := (l_height - 1);
   end;
-  jr_freeArray(l_scanlineX);
-  l_scanlineX := jr_newArray(l_numPoints);
+  l_scanlineX := jr_newWords(l_numPoints);
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_scanlineX); jr_freeArray(l_x); jr_freeArray(l_y);
     Exit;
   end;
   l_scanY := l_minY;
-  jfirst_N67291 := True;
+  jfirst_N67285 := True;
   while True do
   begin
-    if (not jfirst_N67291) then
+    if (not jfirst_N67285) then
     begin
       l_scanY := (l_scanY + 1);
     end;
-    jfirst_N67291 := False;
+    jfirst_N67285 := False;
     if (not (l_scanY <= l_maxY)) then
     begin
       Break;
     end;
     l_intersectCount := 0;
     l_i := 0;
-    jfirst_N67326 := True;
+    jfirst_N67320 := True;
     while True do
     begin
-      if (not jfirst_N67326) then
+      if (not jfirst_N67320) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N67326 := False;
+      jfirst_N67320 := False;
       if (not (l_i < l_numPoints)) then
       begin
         Break;
@@ -329,27 +317,27 @@ begin
       Break;
     end;
     l_i := 0;
-    jfirst_N67928 := True;
+    jfirst_N67922 := True;
     while True do
     begin
-      if (not jfirst_N67928) then
+      if (not jfirst_N67922) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N67928 := False;
+      jfirst_N67922 := False;
       if (not (l_i < (l_intersectCount - 1))) then
       begin
         Break;
       end;
       l_j := (l_i + 1);
-      jfirst_N67936 := True;
+      jfirst_N67930 := True;
       while True do
       begin
-        if (not jfirst_N67936) then
+        if (not jfirst_N67930) then
         begin
           l_j := (l_j + 1);
         end;
-        jfirst_N67936 := False;
+        jfirst_N67930 := False;
         if (not (l_j < l_intersectCount)) then
         begin
           Break;
@@ -383,14 +371,14 @@ begin
       Break;
     end;
     l_i := 0;
-    jfirst_N68287 := True;
+    jfirst_N68281 := True;
     while True do
     begin
-      if (not jfirst_N68287) then
+      if (not jfirst_N68281) then
       begin
         l_i := (l_i + 2);
       end;
-      jfirst_N68287 := False;
+      jfirst_N68281 := False;
       if (not (l_i < l_intersectCount)) then
       begin
         Break;
@@ -419,14 +407,14 @@ begin
       end;
       l_rowOffset := (l_scanY * l_width);
       l_pixelX := l_startX;
-      jfirst_N68572 := True;
+      jfirst_N68566 := True;
       while True do
       begin
-        if (not jfirst_N68572) then
+        if (not jfirst_N68566) then
         begin
           l_pixelX := (l_pixelX + 1);
         end;
-        jfirst_N68572 := False;
+        jfirst_N68566 := False;
         if (not (l_pixelX <= l_endX)) then
         begin
           Break;
@@ -450,11 +438,9 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_scanlineX); jr_freeArray(l_x); jr_freeArray(l_y);
     Exit;
   end;
   Result := 0;
-  jr_freeArray(l_scanlineX); jr_freeArray(l_x); jr_freeArray(l_y);
 end;
 function PolygonRasterizer__m_main_1__pA__xStringA(this: Integer; p_args: Integer): Integer;
 var
@@ -470,19 +456,19 @@ begin
   l_args := p_args;
   l_width := 100;
   l_height := 100;
-  l_pathX := jr_newArray(200);
+  l_pathX := jr_newWords(200);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_pathY := jr_newArray(200);
+  l_pathY := jr_newWords(200);
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_pixelBuffer := jr_newArray((l_width * l_height));
+  l_pixelBuffer := jr_newWords((l_width * l_height));
   if (jexc <> 0) then
   begin
     Result := 0;

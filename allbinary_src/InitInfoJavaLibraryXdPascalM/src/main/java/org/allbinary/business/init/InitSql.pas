@@ -1,6 +1,6 @@
 // jpackage org.allbinary.business.init
 // jclass InitSql extends Object
-// jfield InitSql stringUtil commonSeps sqlTypeStrings sqlStrings stdUtil INSERT UPDATE databaseConnectionInfoInterface userid password tableName conn useridAndPassword SUCCESS_SQL_STATEMENT FAILED_SQL_STATEMENT INIT_SQL commonStrings EQUAL_QUOTE METHOD_GET_ROW METHOD_UPDATE_WHERE ROW_VALUE_LABEL NO_RESULTS_IN_RESULT_SET INSERT_END
+// jfield InitSql lockObject stringUtil commonSeps sqlTypeStrings sqlStrings stdUtil INSERT UPDATE databaseConnectionInfoInterface userid password tableName conn useridAndPassword SUCCESS_SQL_STATEMENT FAILED_SQL_STATEMENT INIT_SQL commonStrings EQUAL_QUOTE METHOD_GET_ROW METHOD_UPDATE_WHERE ROW_VALUE_LABEL NO_RESULTS_IN_RESULT_SET INSERT_END
 var InitSql__sinit: Integer = 0;
 function InitSql__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function InitSql__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  InitSql__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   InitSql__uset_stringUtil(this, StringUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -179,7 +185,7 @@ function InitSql__m_createTable_1__pS(this: Integer; p_tableData: Integer): Inte
 var
   l_tableData: Integer;
   l_stringBuffer: Integer;
-  jreturn_N79079: Integer;
+  jreturn_N79157: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -211,12 +217,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N79079 := 1;
+    jreturn_N79157 := 1;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N79079;
+    Result := jreturn_N79157;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -245,7 +251,7 @@ end;
 function InitSql__m_dropTable_0(this: Integer): Integer;
 var
   l_sqlStatement: Integer;
-  jreturn_N79395: Integer;
+  jreturn_N79473: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -257,12 +263,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N79395 := 1;
+    jreturn_N79473 := 1;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N79395;
+    Result := jreturn_N79473;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -297,7 +303,7 @@ var
   l_keyArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N79920: Boolean;
+  jfirst_N79998: Boolean;
   l_key: Integer;
   l_value: Integer;
   l_sqlStatement: Integer;
@@ -305,11 +311,11 @@ var
   l_resultSetMetaData: Integer;
   l_columnCount: Integer;
   l_index: Integer;
-  jfirst_N80735: Boolean;
+  jfirst_N80813: Boolean;
   l_columnName: Integer;
   l_field: Integer;
-  jreturn_N81095: Integer;
-  jreturn_N81244: Integer;
+  jreturn_N81173: Integer;
+  jreturn_N81322: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -353,14 +359,14 @@ begin
     end;
     l_size := jr_alen(l_keyArray);
     l_i := 0;
-    jfirst_N79920 := True;
+    jfirst_N79998 := True;
     while True do
     begin
-      if (not jfirst_N79920) then
+      if (not jfirst_N79998) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N79920 := False;
+      jfirst_N79998 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -444,14 +450,14 @@ begin
         Break;
       end;
       l_index := 1;
-      jfirst_N80735 := True;
+      jfirst_N80813 := True;
       while True do
       begin
-        if (not jfirst_N80735) then
+        if (not jfirst_N80813) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N80735 := False;
+        jfirst_N80813 := False;
         if (not (l_index <= l_columnCount)) then
         begin
           Break;
@@ -484,12 +490,12 @@ begin
           Break;
         end;
       end;
-      jreturn_N81095 := l_result;
+      jreturn_N81173 := l_result;
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N81095;
+      Result := jreturn_N81173;
       Exit;
     end;
     if (jexc <> 0) then
@@ -504,12 +510,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N81244 := 0;
+    jreturn_N81322 := 0;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N81244;
+    Result := jreturn_N81322;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -544,7 +550,7 @@ var
   l_columnArray: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N81741: Boolean;
+  jfirst_N81827: Boolean;
   l_columnName: Integer;
   l_columnValue: Integer;
   l_sqlStatement: Integer;
@@ -587,14 +593,14 @@ begin
     end;
     l_size := jr_alen(l_columnArray);
     l_i := 0;
-    jfirst_N81741 := True;
+    jfirst_N81827 := True;
     while True do
     begin
-      if (not jfirst_N81741) then
+      if (not jfirst_N81827) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N81741 := False;
+      jfirst_N81827 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -726,7 +732,7 @@ var
   l_stringBuffer: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N83149: Boolean;
+  jfirst_N83245: Boolean;
   l_value: Integer;
   l_sqlStatement: Integer;
   l_e: Integer;
@@ -765,14 +771,14 @@ begin
       Break;
     end;
     l_i := 0;
-    jfirst_N83149 := True;
+    jfirst_N83245 := True;
     while True do
     begin
-      if (not jfirst_N83149) then
+      if (not jfirst_N83245) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N83149 := False;
+      jfirst_N83245 := False;
       if (not (l_i < (l_size - 1))) then
       begin
         Break;
@@ -876,7 +882,7 @@ var
   l_statement: Integer;
   l_stmt: Integer;
   l_rset: Integer;
-  jreturn_N84328: Integer;
+  jreturn_N84442: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -911,12 +917,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N84328 := l_rset;
+    jreturn_N84442 := l_rset;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N84328;
+    Result := jreturn_N84442;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_SQLException))) then

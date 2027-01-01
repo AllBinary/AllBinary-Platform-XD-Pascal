@@ -193,9 +193,9 @@ var
   l_input: Integer;
   l_size2: Integer;
   l_index: Integer;
-  jfirst_N73821: Boolean;
+  jfirst_N73904: Boolean;
   l_index2: Integer;
-  jfirst_N74616: Boolean;
+  jfirst_N74699: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -231,19 +231,19 @@ begin
     Result := 0;
     Exit;
   end;
-  jsetf_keymappingBeginWidthArray(l_updateMyFontProperties, jr_newArray(l_size));
+  jsetf_keymappingBeginWidthArray(l_updateMyFontProperties, jr_newWords(l_size));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jsetf_actionStringDeltaXArray(l_updateMyFontProperties, jr_newArray(l_size));
+  jsetf_actionStringDeltaXArray(l_updateMyFontProperties, jr_newWords(l_size));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  jsetf_inputDeltaXArray(l_updateMyFontProperties, jr_newArray2(l_size, 0));
+  jsetf_inputDeltaXArray(l_updateMyFontProperties, jr_newWords2(l_size, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -255,7 +255,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jsetf_sepWidthArray(l_updateMyFontProperties, jr_newArray2(l_size, 0));
+  jsetf_sepWidthArray(l_updateMyFontProperties, jr_newWords2(l_size, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -267,14 +267,14 @@ begin
   l_input := 0;
   l_size2 := 0;
   l_index := 0;
-  jfirst_N73821 := True;
+  jfirst_N73904 := True;
   while True do
   begin
-    if (not jfirst_N73821) then
+    if (not jfirst_N73904) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73821 := False;
+    jfirst_N73904 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -324,7 +324,7 @@ begin
     begin
       Break;
     end;
-    jr_aset(jgetf_inputDeltaXArray(l_updateMyFontProperties), l_index, jr_newArray(l_size2));
+    jr_aset(jgetf_inputDeltaXArray(l_updateMyFontProperties), l_index, jr_newWords(l_size2));
     if (jexc <> 0) then
     begin
       Break;
@@ -334,20 +334,20 @@ begin
     begin
       Break;
     end;
-    jr_aset(jgetf_sepWidthArray(l_updateMyFontProperties), l_index, jr_newArray(l_size2));
+    jr_aset(jgetf_sepWidthArray(l_updateMyFontProperties), l_index, jr_newWords(l_size2));
     if (jexc <> 0) then
     begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N74616 := True;
+    jfirst_N74699 := True;
     while True do
     begin
-      if (not jfirst_N74616) then
+      if (not jfirst_N74699) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N74616 := False;
+      jfirst_N74699 := False;
       if (not (l_index2 < l_size2)) then
       begin
         Break;
@@ -440,10 +440,10 @@ var
   l_gameKey: Integer;
   l_list: Integer;
   l_index: Integer;
-  jfirst_N76303: Boolean;
+  jfirst_N76386: Boolean;
   l_size2: Integer;
   l_index2: Integer;
-  jfirst_N76531: Boolean;
+  jfirst_N76614: Boolean;
   l_indexOfSelectedInput: Integer;
 begin
   Result := 0;
@@ -496,14 +496,14 @@ begin
   l_gameKey := 0;
   l_list := 0;
   l_index := 0;
-  jfirst_N76303 := True;
+  jfirst_N76386 := True;
   while True do
   begin
-    if (not jfirst_N76303) then
+    if (not jfirst_N76386) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76303 := False;
+    jfirst_N76386 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -534,14 +534,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N76531 := True;
+    jfirst_N76614 := True;
     while True do
     begin
-      if (not jfirst_N76531) then
+      if (not jfirst_N76614) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N76531 := False;
+      jfirst_N76614 := False;
       if (not (l_index2 < l_size2)) then
       begin
         Break;
@@ -640,7 +640,7 @@ var
   l_key: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N77720: Boolean;
+  jfirst_N77803: Boolean;
 begin
   Result := 0;
   l_keyList := p_keyList;
@@ -658,14 +658,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N77720 := True;
+  jfirst_N77803 := True;
   while True do
   begin
-    if (not jfirst_N77720) then
+    if (not jfirst_N77803) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77720 := False;
+    jfirst_N77803 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -734,9 +734,9 @@ var
   l_sep: Integer;
   l_beginWidth: Integer;
   l_index: Integer;
-  jfirst_N78754: Boolean;
+  jfirst_N78837: Boolean;
   l_index2: Integer;
-  jfirst_N79216: Boolean;
+  jfirst_N79299: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -775,14 +775,14 @@ begin
   l_sep := 0;
   l_beginWidth := 0;
   l_index := 0;
-  jfirst_N78754 := True;
+  jfirst_N78837 := True;
   while True do
   begin
-    if (not jfirst_N78754) then
+    if (not jfirst_N78837) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N78754 := False;
+    jfirst_N78837 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -825,14 +825,14 @@ begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N79216 := True;
+    jfirst_N79299 := True;
     while True do
     begin
-      if (not jfirst_N79216) then
+      if (not jfirst_N79299) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N79216 := False;
+      jfirst_N79299 := False;
       if (not (l_index2 < l_size2)) then
       begin
         Break;

@@ -2,6 +2,20 @@
 // jclass RemoteHighScores extends HighScores
 // jfield RemoteHighScores logUtil enumerationUtil abeClientInformation softwareInformation ascending ASCENDING
 var RemoteHighScores__sinit: Integer = 0;
+var RemoteHighScores__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function RemoteHighScores__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  RemoteHighScores__clinit();
+  Result := RemoteHighScores__sv_CLASS_LOCK_OBJECT;
+end;
+function RemoteHighScores__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  RemoteHighScores__clinit();
+  RemoteHighScores__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var RemoteHighScores__sv_hashTable: Integer = 0;
 function RemoteHighScores__sget_hashTable: Integer;
 begin
@@ -26,6 +40,7 @@ begin
   end;
   RemoteHighScores__sinit := 1;
   HighScores__clinit();
+  RemoteHighScores__sv_CLASS_LOCK_OBJECT := SynchObject__new_0();
   RemoteHighScores__sv_hashTable := jm_createHashtable_0(StdUtil__s_getInstance_0());
   Result := 0;
 end;
@@ -130,6 +145,7 @@ begin
   l_isAscending := p_isAscending;
   Result := RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ__xAbeClientInformationInterface_SoftwareInformation_GameInfo_String_String_Boolean_boolean(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1);
   Exit;
+  Result := 0;
 end;
 function RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ(p_abeClientInformation: Integer; p_softwareInformation: Integer; p_gameInfo: Integer; p_heading: Integer; p_columnTwoHeading: Integer; p_isAscending: Integer; p_preload: Integer): Integer;
 var
@@ -142,7 +158,7 @@ var
   l_preload: Integer;
   l_logUtil: Integer;
   l_highScores: Integer;
-  jreturn_N72450: Integer;
+  jreturn_N72591: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -181,12 +197,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N72450 := l_highScores;
+    jreturn_N72591 := l_highScores;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N72450;
+    Result := jreturn_N72591;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -235,7 +251,7 @@ var
   l_vector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73545: Boolean;
+  jfirst_N73701: Boolean;
   l_highScoreVector: Integer;
   l_displayName: Integer;
   l_score: Integer;
@@ -269,14 +285,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N73545 := True;
+    jfirst_N73701 := True;
     while True do
     begin
-      if (not jfirst_N73545) then
+      if (not jfirst_N73701) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N73545 := False;
+      jfirst_N73701 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

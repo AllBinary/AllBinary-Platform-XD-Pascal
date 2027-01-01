@@ -1,6 +1,6 @@
 // jpackage org.allbinary.business.init
 // jclass LicenseInitInfoUtil extends Object
-// jfield LicenseInitInfoUtil logUtil stringUtil INITFILENAME ABOUT PRIVACY_POLICY filePath
+// jfield LicenseInitInfoUtil lockObject logUtil stringUtil INITFILENAME ABOUT PRIVACY_POLICY filePath
 var LicenseInitInfoUtil__sinit: Integer = 0;
 var LicenseInitInfoUtil__sv_instance: Integer = 0;
 function LicenseInitInfoUtil__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function LicenseInitInfoUtil__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  LicenseInitInfoUtil__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   LicenseInitInfoUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -121,7 +127,7 @@ var
   l_numberOfLicenseServers: Integer;
   l_licenseServerCrypted: Integer;
   l_index: Integer;
-  jfirst_N72039: Boolean;
+  jfirst_N72154: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -169,14 +175,14 @@ begin
     end;
     l_licenseServerCrypted := 0;
     l_index := 0;
-    jfirst_N72039 := True;
+    jfirst_N72154 := True;
     while True do
     begin
-      if (not jfirst_N72039) then
+      if (not jfirst_N72154) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N72039 := False;
+      jfirst_N72154 := False;
       if (not (l_index < l_numberOfLicenseServers)) then
       begin
         Break;
@@ -233,6 +239,7 @@ begin
   Result := 0;
   Result := jm_readAgain_1__hI(this, 0);
   Exit;
+  Result := 0;
 end;
 function LicenseInitInfoUtil__m_readAgain_1__pI(this: Integer; p_initializeCounter: Integer): Integer;
 var
@@ -248,8 +255,8 @@ var
   l_NEXT_FILE: Integer;
   l_licenseServerDecoded: Integer;
   l_index: Integer;
-  jfirst_N73422: Boolean;
-  jreturn_N73738: Integer;
+  jfirst_N73573: Boolean;
+  jreturn_N73889: Integer;
   l_e: Integer;
   l_e2: Integer;
 begin
@@ -321,14 +328,14 @@ begin
       end;
       l_licenseServerDecoded := 0;
       l_index := 0;
-      jfirst_N73422 := True;
+      jfirst_N73573 := True;
       while True do
       begin
-        if (not jfirst_N73422) then
+        if (not jfirst_N73573) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N73422 := False;
+        jfirst_N73573 := False;
         if (not (l_index < l_numberOfLicenseServers)) then
         begin
           Break;
@@ -358,12 +365,12 @@ begin
       begin
         Break;
       end;
-      jreturn_N73738 := l_initInfo;
+      jreturn_N73889 := l_initInfo;
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N73738;
+      Result := jreturn_N73889;
       Exit;
     end
     else

@@ -1,6 +1,20 @@
 // jpackage org.allbinary.logic.communication.log.config
 // jclass LoggingInitInfo extends Object
 var LoggingInitInfo__sinit: Integer = 0;
+var LoggingInitInfo__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function LoggingInitInfo__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  LoggingInitInfo__clinit();
+  Result := LoggingInitInfo__sv_CLASS_LOCK_OBJECT;
+end;
+function LoggingInitInfo__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  LoggingInitInfo__clinit();
+  LoggingInitInfo__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var LoggingInitInfo__sv_logConfigInfoList: Integer = 0;
 function LoggingInitInfo__sget_logConfigInfoList: Integer;
 begin
@@ -39,6 +53,7 @@ begin
   end;
   LoggingInitInfo__sinit := 1;
   Object__clinit();
+  LoggingInitInfo__sv_CLASS_LOCK_OBJECT := Object__new_0();
   LoggingInitInfo__sv_logConfigInfoList := 0;
   LoggingInitInfo__sv_hasRead := 0;
   Result := 0;
@@ -169,18 +184,18 @@ begin
 end;
 function LoggingInitInfo__m_isValid_0(this: Integer): Integer;
 var
-  jreturn_N67436: Integer;
+  jreturn_N67654: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    jreturn_N67436 := 1;
+    jreturn_N67654 := 1;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N67436;
+    Result := jreturn_N67654;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -220,7 +235,7 @@ var
   l_allLogTypeVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67803: Boolean;
+  jfirst_N68044: Boolean;
   l_logConfigInfo: Integer;
   l_logTypeVector: Integer;
 begin
@@ -245,14 +260,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N67803 := True;
+  jfirst_N68044 := True;
   while True do
   begin
-    if (not jfirst_N67803) then
+    if (not jfirst_N68044) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67803 := False;
+    jfirst_N68044 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -292,18 +307,18 @@ begin
 end;
 function LoggingInitInfo__m_toString_0(this: Integer): Integer;
 var
-  jreturn_N68201: Integer;
+  jreturn_N68442: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    jreturn_N68201 := 0;
+    jreturn_N68442 := 0;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N68201;
+    Result := jreturn_N68442;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

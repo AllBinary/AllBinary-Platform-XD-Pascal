@@ -1,6 +1,6 @@
 // jpackage org.allbinary.thread
 // jclass ABRunnable extends Object implements RunnableInterface
-// jfield ABRunnable running
+// jfield ABRunnable lockObject running
 var ABRunnable__sinit: Integer = 0;
 function ABRunnable__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function ABRunnable__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  ABRunnable__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   ABRunnable__uset_running(this, 0);
   if (jexc <> 0) then
   begin
@@ -64,6 +70,7 @@ begin
   Result := 0;
   Result := ABRunnable__uget_running(this);
   Exit;
+  Result := 0;
 end;
 function ABRunnable__m_setRunning_1__pZ(this: Integer; p_running: Integer): Integer;
 var

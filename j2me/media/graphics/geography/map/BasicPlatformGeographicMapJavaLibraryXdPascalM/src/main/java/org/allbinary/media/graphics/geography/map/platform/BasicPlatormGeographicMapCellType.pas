@@ -57,7 +57,7 @@ var
   l_typeAsInteger: Integer;
   l_type: Integer;
   l_index: Integer;
-  jfirst_N67208: Boolean;
+  jfirst_N67325: Boolean;
 begin
   Result := 0;
   l_types := p_types;
@@ -74,7 +74,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_typeArray := jr_newArray(l_size);
+  l_typeArray := jr_newWords(l_size);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -83,14 +83,14 @@ begin
   l_typeAsInteger := 0;
   l_type := 0;
   l_index := 0;
-  jfirst_N67208 := True;
+  jfirst_N67325 := True;
   while True do
   begin
-    if (not jfirst_N67208) then
+    if (not jfirst_N67325) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67208 := False;
+    jfirst_N67325 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -105,7 +105,7 @@ begin
     begin
       Break;
     end;
-    GeographicMapCellType__new_2(l_type, 0);
+    GeographicMapCellTypeFactory__s_getOrCreate_1__hI(l_type);
     if (jexc <> 0) then
     begin
       Break;
@@ -153,20 +153,20 @@ var
   l_type: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N67657: Boolean;
+  jfirst_N67774: Boolean;
 begin
   Result := 0;
   l_type := p_type;
   l_size := jr_alen(BasicPlatormGeographicMapCellType__uget_types(this));
   l_index := 0;
-  jfirst_N67657 := True;
+  jfirst_N67774 := True;
   while True do
   begin
-    if (not jfirst_N67657) then
+    if (not jfirst_N67774) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N67657 := False;
+    jfirst_N67774 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

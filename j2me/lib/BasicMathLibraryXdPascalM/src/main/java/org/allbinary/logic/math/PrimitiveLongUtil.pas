@@ -94,7 +94,7 @@ begin
   end;
   PrimitiveLongUtil__uset_powerOfTen(this, l_powerOfTen);
   PrimitiveLongUtil__uset_maxValue(this, (((l_powerOfTen * 10)) - 1));
-  PrimitiveLongUtil__uset_charArray(this, jr_newArray(PrimitiveLongUtil__uget_maxDigits(this)));
+  PrimitiveLongUtil__uset_charArray(this, jr_newWords(PrimitiveLongUtil__uget_maxDigits(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

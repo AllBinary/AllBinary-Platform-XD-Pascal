@@ -909,7 +909,7 @@ function StoreFront__m_validationInfo_0(this: Integer): Integer;
 var
   l_stringValidationUtil: Integer;
   l_stringBuffer: Integer;
-  jreturn_N89710: Integer;
+  jreturn_N89742: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -1172,12 +1172,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N89710 := jm_toString_0(l_stringBuffer);
+    jreturn_N89742 := jm_toString_0(l_stringBuffer);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N89710;
+    Result := jreturn_N89742;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -1206,7 +1206,7 @@ end;
 function StoreFront__m_getTestHtmlPath_0(this: Integer): Integer;
 begin
   Result := 0;
-  Result := (URLGLOBALS__s_getTestHtmlPath_0() + jm_getCurrentHostNamePath_0(this));
+  Result := jr_add(URLGLOBALS__s_getTestHtmlPath_0(), jm_getCurrentHostNamePath_0(this));
   Exit;
 end;
 function StoreFront__m_getCurrentHostName_0(this: Integer): Integer;
@@ -1399,7 +1399,7 @@ function StoreFront__m_getSubStores_0(this: Integer): Integer;
 var
   l_tokenizer: Integer;
   l_subStoreVector: Integer;
-  jreturn_N91481: Integer;
+  jreturn_N91513: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -1415,12 +1415,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N91481 := l_subStoreVector;
+    jreturn_N91513 := l_subStoreVector;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N91481;
+    Result := jreturn_N91513;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -1826,12 +1826,12 @@ begin
     Result := 0;
     Exit;
   end;
-  if (jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), AbPath__new_2((l_storeAbPath + jm_getCategoryPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) = 0) then
+  if (jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), AbPath__new_2(jr_add(l_storeAbPath, jm_getCategoryPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) = 0) then
   begin
     Result := 0;
     Exit;
   end;
-  if (jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), AbPath__new_2((l_storeAbPath + jm_getStaticPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) = 0) then
+  if (jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), AbPath__new_2(jr_add(l_storeAbPath, jm_getStaticPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) = 0) then
   begin
     Result := 0;
     Exit;

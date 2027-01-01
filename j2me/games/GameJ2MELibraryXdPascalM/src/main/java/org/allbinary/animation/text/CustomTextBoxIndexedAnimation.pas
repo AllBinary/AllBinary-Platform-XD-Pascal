@@ -146,11 +146,17 @@ var
 begin
   Result := 0;
   l_text := p_text;
-  if (CustomTextBoxIndexedAnimation__uget_lastText(this) <> l_text) then
+  if ((CustomTextBoxIndexedAnimation__uget_lastText(this) <> l_text) or ((l_text <> 0) and (jm_equals_1__hO(l_text, jm_getText_0(this)) = 0))) then
   begin
     CustomTextBoxIndexedAnimation__uset_hasChanged(this, 1);
     CustomTextBoxIndexedAnimation__uset_lastText(this, l_text);
     jm_setString_1__hS(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_text);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    jm_setCaretPosition_1__hI(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), ($FFFFFFFF));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -163,6 +169,35 @@ function CustomTextBoxIndexedAnimation__m_getText_0(this: Integer): Integer;
 begin
   Result := 0;
   Result := jm_getString_0(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)));
+  Exit;
+end;
+function CustomTextBoxIndexedAnimation__m_getCaretPosition_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := jm_getCaretPosition_0(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)));
+  Exit;
+end;
+function CustomTextBoxIndexedAnimation__m_setCaretPosition_1__pI(this: Integer; p_position: Integer): Integer;
+var
+  l_position: Integer;
+begin
+  Result := 0;
+  l_position := p_position;
+  jm_setCaretPosition_1__hI(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_position);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := 0;
+end;
+function CustomTextBoxIndexedAnimation__m_getCaretPositionAt_1__pI(this: Integer; p_x: Integer): Integer;
+var
+  l_x: Integer;
+begin
+  Result := 0;
+  l_x := p_x;
+  Result := jm_getCaretPositionAt_1__hI(CustomTextBoxIndexedAnimation__uget_customTextBox(this), (l_x - 2));
   Exit;
 end;
 function CustomTextBoxIndexedAnimation__m_onEventRaw_3__pIIZ(this: Integer; p_keyCode: Integer; p_deviceId: Integer; p_repeated: Integer): Integer;

@@ -62,7 +62,7 @@ var
   l_typeAsInteger: Integer;
   l_type: Integer;
   l_index: Integer;
-  jfirst_N68323: Boolean;
+  jfirst_N68335: Boolean;
 begin
   Result := 0;
   l_name := p_name;
@@ -81,7 +81,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_typeArray := jr_newArray(l_size);
+  l_typeArray := jr_newWords(l_size);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -90,14 +90,14 @@ begin
   l_typeAsInteger := 0;
   l_type := 0;
   l_index := 0;
-  jfirst_N68323 := True;
+  jfirst_N68335 := True;
   while True do
   begin
-    if (not jfirst_N68323) then
+    if (not jfirst_N68335) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68323 := False;
+    jfirst_N68335 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -168,20 +168,20 @@ var
   l_type: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68949: Boolean;
+  jfirst_N68961: Boolean;
 begin
   Result := 0;
   l_type := p_type;
   l_size := jr_alen(BasicTopViewGeographicMapCellType__uget_types(this));
   l_index := 0;
-  jfirst_N68949 := True;
+  jfirst_N68961 := True;
   while True do
   begin
-    if (not jfirst_N68949) then
+    if (not jfirst_N68961) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68949 := False;
+    jfirst_N68961 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -211,7 +211,7 @@ var
   l_stringMaker: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N69276: Boolean;
+  jfirst_N69288: Boolean;
 begin
   Result := 0;
   l_stringMaker := StringMaker__new_0();
@@ -222,14 +222,14 @@ begin
   end;
   l_size := jr_alen(BasicTopViewGeographicMapCellType__uget_types(this));
   l_index := 0;
-  jfirst_N69276 := True;
+  jfirst_N69288 := True;
   while True do
   begin
-    if (not jfirst_N69276) then
+    if (not jfirst_N69288) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N69276 := False;
+    jfirst_N69288 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

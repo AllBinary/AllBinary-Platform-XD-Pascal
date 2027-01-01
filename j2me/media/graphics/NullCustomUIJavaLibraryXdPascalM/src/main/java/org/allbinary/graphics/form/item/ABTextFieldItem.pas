@@ -96,6 +96,20 @@ begin
   l_string := p_string;
   Result := 0;
 end;
+function ABTextFieldItem__m_getCaretPosition_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := 0;
+  Exit;
+end;
+function ABTextFieldItem__m_setCaretPosition_1__pI(this: Integer; p_position: Integer): Integer;
+var
+  l_position: Integer;
+begin
+  Result := 0;
+  l_position := p_position;
+  Result := 0;
+end;
 function ABTextFieldItem__m_setFocus_1__pZ(this: Integer; p_state: Integer): Integer;
 var
   l_state: Integer;

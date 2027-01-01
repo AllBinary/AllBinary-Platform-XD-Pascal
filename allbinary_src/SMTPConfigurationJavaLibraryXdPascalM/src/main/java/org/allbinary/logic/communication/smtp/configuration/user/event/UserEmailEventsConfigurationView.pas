@@ -38,7 +38,7 @@ var
   l_emailEventConfigurationNodeVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72080: Boolean;
+  jfirst_N72085: Boolean;
   l_userEmailConfigurationNode: Integer;
   l_userEmailEventConfigurationView: Integer;
 begin
@@ -76,14 +76,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N72080 := True;
+  jfirst_N72085 := True;
   while True do
   begin
-    if (not jfirst_N72080) then
+    if (not jfirst_N72085) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72080 := False;
+    jfirst_N72085 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -173,41 +173,35 @@ var
   l_eventNameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N72925: Boolean;
+  jfirst_N72929: Boolean;
   l_eventName: Integer;
   l_userEmailEventsConfigurationInterface: Integer;
   l_userEmailEventConfigurationView: Integer;
 begin
   Result := 0;
-  l_userEmailConfigurationMapping := 0;
   l_document := p_document;
-  jr_free(l_userEmailConfigurationMapping);
   l_userEmailConfigurationMapping := UserEmailEventsConfigurationMapping__new_1(UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_userEmailConfigurationMapping);
     Exit;
   end;
   l_node := jm_createElement_1__hS(l_document, UserEmailEventsConfigurationData__sget_NAME());
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_userEmailConfigurationMapping);
     Exit;
   end;
   l_emailEventHashMap := jm_getEventConfigurationHashMap_0(jm_getUserEmailEventsConfigurationInterface_0(this));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_userEmailConfigurationMapping);
     Exit;
   end;
   l_set := jm_keySet_0(l_emailEventHashMap);
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_userEmailConfigurationMapping);
     Exit;
   end;
   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) <> 0) then
@@ -216,7 +210,6 @@ begin
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_free(l_userEmailConfigurationMapping);
       Exit;
     end;
   end;
@@ -224,19 +217,18 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_userEmailConfigurationMapping);
     Exit;
   end;
   l_size := jr_alen(l_eventNameArray);
   l_index := 0;
-  jfirst_N72925 := True;
+  jfirst_N72929 := True;
   while True do
   begin
-    if (not jfirst_N72925) then
+    if (not jfirst_N72929) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N72925 := False;
+    jfirst_N72929 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -265,13 +257,10 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_free(l_userEmailConfigurationMapping);
     Exit;
   end;
   Result := l_node;
-  jr_free(l_userEmailConfigurationMapping);
   Exit;
-  jr_free(l_userEmailConfigurationMapping);
 end;
 // jstr jls_47f2957b87076a87 "Number Of Email Events Specified in file: "
 

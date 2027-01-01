@@ -111,7 +111,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_selectedArray := jr_newArray(jm_size_0(l_vector));
+  l_selectedArray := jr_newWords(jm_size_0(l_vector));
   if (jexc <> 0) then
   begin
     Result := 0;

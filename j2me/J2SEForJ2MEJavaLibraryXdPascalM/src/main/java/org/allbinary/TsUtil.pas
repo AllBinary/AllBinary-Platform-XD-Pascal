@@ -124,7 +124,7 @@ begin
   l_recordId := p_recordId;
   l_recordStore := l_anyType;
   l_data := 0;
-  l_data := jr_newArray(jm_getRecordSize_1__hI(l_recordStore, l_recordId));
+  l_data := jr_newWords(jm_getRecordSize_1__hI(l_recordStore, l_recordId));
   if (jexc <> 0) then
   begin
     Result := 0;

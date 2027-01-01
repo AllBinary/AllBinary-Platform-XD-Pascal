@@ -1,6 +1,6 @@
 // jpackage org.allbinary.media.audio
 // jclass BasicPlayer extends Object implements Player Controllable2
-// jfield BasicPlayer commonStrings listenersList stateP loopCountP
+// jfield BasicPlayer lockObject commonStrings listenersList stateP loopCountP
 var BasicPlayer__sinit: Integer = 0;
 var BasicPlayer__sv_CONTROL_TYPE: Integer = 0;
 function BasicPlayer__sget_CONTROL_TYPE: Integer;
@@ -32,6 +32,12 @@ end;
 function BasicPlayer__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  BasicPlayer__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   BasicPlayer__uset_commonStrings(this, CommonStrings__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -207,6 +213,7 @@ begin
   l_now := p_now;
   Result := 0;
   Exit;
+  Result := 0;
 end;
 function BasicPlayer__m_start_0(this: Integer): Integer;
 begin

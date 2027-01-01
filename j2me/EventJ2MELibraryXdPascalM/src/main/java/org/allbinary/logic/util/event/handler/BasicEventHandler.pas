@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.util.event.handler
 // jclass BasicEventHandler extends Object implements BasicEventHandlerInterface
-// jfield BasicEventHandler logUtil commonStrings eventStrings eventListenerInterfaceList
+// jfield BasicEventHandler lockObject logUtil commonStrings eventStrings eventListenerInterfaceList
 var BasicEventHandler__sinit: Integer = 0;
 function BasicEventHandler__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function BasicEventHandler__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  BasicEventHandler__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   BasicEventHandler__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -87,7 +93,7 @@ var
   l_eventListenerInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68515: Boolean;
+  jfirst_N68637: Boolean;
 begin
   Result := 0;
   l_vector := p_vector;
@@ -99,14 +105,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68515 := True;
+  jfirst_N68637 := True;
   while True do
   begin
-    if (not jfirst_N68515) then
+    if (not jfirst_N68637) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68515 := False;
+    jfirst_N68637 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -135,7 +141,7 @@ var
   l_eventListenerInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N68815: Boolean;
+  jfirst_N68937: Boolean;
 begin
   Result := 0;
   l_vector := p_vector;
@@ -147,14 +153,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N68815 := True;
+  jfirst_N68937 := True;
   while True do
   begin
-    if (not jfirst_N68815) then
+    if (not jfirst_N68937) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N68815 := False;
+    jfirst_N68937 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

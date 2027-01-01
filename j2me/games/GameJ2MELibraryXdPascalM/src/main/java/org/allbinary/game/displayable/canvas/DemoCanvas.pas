@@ -1,6 +1,6 @@
 // jpackage org.allbinary.game.displayable.canvas
 // jclass DemoCanvas extends RunnableCanvas implements GameCanvasRunnableInterface MenuListener DisplayChangeEventListener DemoPaintableInterface
-// jfield DemoCanvas basicColorFactory myCommandsFactory gameAdStateFactory gameInputStrings gameStateFactory threadFactoryUtil formUtil fullscreenPaintable basicGameDemoPaintable specialAnimationInterface paintedSpecialAnimationInterface fullScreenUtil gameCanvas highScoresHelper realHighScoresPaintable highScoresPaintable state canvasThread timeDelayHelper basicColor abeClientInformation highScoresFactoryInterface menuInputProcessor menuForm gameInitializationInterfaceFactoryInterface initialized demoGameRunnable defaultPaintableInterface paintableInterface overlayPaintable progressPaintable tempWait inputToGameKeyMapping gameRunnable isSingleKeyRepeatableProcessing NONE gameKeyEventFactory lastKeyNotMapped SET_STATE baseGameStatistics
+// jfield DemoCanvas basicColorFactory myCommandsFactory gameAdStateFactory gameInputStrings gameStateFactory threadFactoryUtil formUtil fullscreenPaintable basicGameDemoPaintable specialAnimationInterface paintedSpecialAnimationInterface fullScreenUtil gameCanvas demoEnded highScoresHelper realHighScoresPaintable highScoresPaintable state canvasThread timeDelayHelper basicColor abeClientInformation highScoresFactoryInterface menuInputProcessor menuForm gameInitializationInterfaceFactoryInterface initialized demoGameRunnable defaultPaintableInterface paintableInterface overlayPaintable progressPaintable tempWait inputToGameKeyMapping gameRunnable isSingleKeyRepeatableProcessing NONE gameKeyEventFactory lastKeyNotMapped SET_STATE baseGameStatistics
 var DemoCanvas__sinit: Integer = 0;
 var DemoCanvas__sv_id: Integer = 0;
 function DemoCanvas__sget_id: Integer;
@@ -599,7 +599,7 @@ var
   l_commandArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N106825: Boolean;
+  jfirst_N107013: Boolean;
 begin
   Result := 0;
   l_cmdListener := p_cmdListener;
@@ -617,14 +617,14 @@ begin
   end;
   l_size := jr_alen(l_commandArray);
   l_index := 0;
-  jfirst_N106825 := True;
+  jfirst_N107013 := True;
   while True do
   begin
-    if (not jfirst_N106825) then
+    if (not jfirst_N107013) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N106825 := False;
+    jfirst_N107013 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -2050,6 +2050,10 @@ var
 begin
   Result := 0;
   l_running := p_running;
+  if (l_running <> 0) then
+  begin
+    DemoCanvas__uset_demoEnded(this, 0);
+  end;
   RunnableCanvas__m_setRunning_1__hZ(this, l_running);
   if (jexc <> 0) then
   begin
@@ -2118,6 +2122,12 @@ var
   l_features: Integer;
 begin
   Result := 0;
+  if (DemoCanvas__uget_demoEnded(this) <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  DemoCanvas__uset_demoEnded(this, 1);
   l_progressCanvas := ProgressCanvasFactory__s_getInstance_0();
   if (jexc <> 0) then
   begin

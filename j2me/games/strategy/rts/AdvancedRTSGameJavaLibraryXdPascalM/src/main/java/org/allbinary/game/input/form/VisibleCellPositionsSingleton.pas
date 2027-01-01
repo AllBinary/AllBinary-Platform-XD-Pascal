@@ -138,19 +138,19 @@ begin
     Result := 0;
     Exit;
   end;
-  VisibleCellPositionsSingleton__uset_stationaryVisibleCellPositions(this, jr_newArray2(l_rows, l_columns));
+  VisibleCellPositionsSingleton__uset_stationaryVisibleCellPositions(this, jr_newWords2(l_rows, l_columns));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  VisibleCellPositionsSingleton__uset_visibleCellPositions(this, jr_newArray2(l_rows, l_columns));
+  VisibleCellPositionsSingleton__uset_visibleCellPositions(this, jr_newWords2(l_rows, l_columns));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  VisibleCellPositionsSingleton__uset_currentlyVisibleCellPositions(this, jr_newArray2(l_rows, l_columns));
+  VisibleCellPositionsSingleton__uset_currentlyVisibleCellPositions(this, jr_newWords2(l_rows, l_columns));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -205,20 +205,20 @@ function VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBas
 var
   l_list: Integer;
   l_index: Integer;
-  jfirst_N71092: Boolean;
+  jfirst_N71113: Boolean;
   l_cellPosition: Integer;
 begin
   Result := 0;
   l_list := p_list;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N71092 := True;
+  jfirst_N71113 := True;
   while True do
   begin
-    if (not jfirst_N71092) then
+    if (not jfirst_N71113) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N71092 := False;
+    jfirst_N71113 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -245,20 +245,20 @@ function VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__x
 var
   l_list: Integer;
   l_index: Integer;
-  jfirst_N71354: Boolean;
+  jfirst_N71375: Boolean;
   l_cellPosition: Integer;
 begin
   Result := 0;
   l_list := p_list;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N71354 := True;
+  jfirst_N71375 := True;
   while True do
   begin
-    if (not jfirst_N71354) then
+    if (not jfirst_N71375) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N71354 := False;
+    jfirst_N71375 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -285,9 +285,9 @@ function VisibleCellPositionsSingleton__m_update_0(this: Integer): Integer;
 var
   l_temp: Integer;
   l_index: Integer;
-  jfirst_N71754: Boolean;
+  jfirst_N71775: Boolean;
   l_index2: Integer;
-  jfirst_N71762: Boolean;
+  jfirst_N71783: Boolean;
 begin
   Result := 0;
   if (VisibleCellPositionsSingleton__uget_currentIndex(this) = 0) then
@@ -296,27 +296,27 @@ begin
     VisibleCellPositionsSingleton__uset_currentlyVisibleCellPositions(this, VisibleCellPositionsSingleton__uget_visibleCellPositions(this));
     VisibleCellPositionsSingleton__uset_visibleCellPositions(this, l_temp);
     l_index := (jr_alen(VisibleCellPositionsSingleton__uget_visibleCellPositions(this)) - 1);
-    jfirst_N71754 := True;
+    jfirst_N71775 := True;
     while True do
     begin
-      if (not jfirst_N71754) then
+      if (not jfirst_N71775) then
       begin
         l_index := (l_index - 1);
       end;
-      jfirst_N71754 := False;
+      jfirst_N71775 := False;
       if (not (l_index >= 0)) then
       begin
         Break;
       end;
       l_index2 := (jr_alen(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), 0)) - 1);
-      jfirst_N71762 := True;
+      jfirst_N71783 := True;
       while True do
       begin
-        if (not jfirst_N71762) then
+        if (not jfirst_N71783) then
         begin
           l_index2 := (l_index2 - 1);
         end;
-        jfirst_N71762 := False;
+        jfirst_N71783 := False;
         if (not (l_index2 >= 0)) then
         begin
           Break;
@@ -364,20 +364,20 @@ function VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayLis
 var
   l_list: Integer;
   l_index: Integer;
-  jfirst_N72216: Boolean;
+  jfirst_N72237: Boolean;
   l_cellPosition: Integer;
 begin
   Result := 0;
   l_list := p_list;
   l_index := (jm_size_0(l_list) - 1);
-  jfirst_N72216 := True;
+  jfirst_N72237 := True;
   while True do
   begin
-    if (not jfirst_N72216) then
+    if (not jfirst_N72237) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N72216 := False;
+    jfirst_N72237 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

@@ -170,7 +170,7 @@ begin
         Break;
       end;
     end;
-    l_outputStream := jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384));
+    l_outputStream := jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(l_streamUtil, l_inputStream, l_outputStream, jr_newWords(16384));
     if (jexc <> 0) then
     begin
       Break;

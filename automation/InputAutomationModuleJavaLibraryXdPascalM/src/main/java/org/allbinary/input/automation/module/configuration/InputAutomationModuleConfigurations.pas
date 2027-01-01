@@ -38,7 +38,7 @@ var
   l_nodeList: Integer;
   l_nameNodeList: Integer;
   l_index: Integer;
-  jfirst_N79592: Boolean;
+  jfirst_N79628: Boolean;
   l_node: Integer;
 begin
   Result := 0;
@@ -57,7 +57,7 @@ begin
     Result := 0;
     Exit;
   end;
-  l_bytes := jr_newArray(100000);
+  l_bytes := jr_newWords(100000);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -114,14 +114,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N79592 := True;
+    jfirst_N79628 := True;
     while True do
     begin
-      if (not jfirst_N79592) then
+      if (not jfirst_N79628) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N79592 := False;
+      jfirst_N79628 := False;
       if (not (l_index < jm_getLength_0(l_nameNodeList))) then
       begin
         Break;
@@ -166,7 +166,7 @@ var
   l_document: Integer;
   l_nameNodeList: Integer;
   l_index: Integer;
-  jfirst_N80028: Boolean;
+  jfirst_N80064: Boolean;
   l_node: Integer;
 begin
   Result := 0;
@@ -198,14 +198,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N80028 := True;
+  jfirst_N80064 := True;
   while True do
   begin
-    if (not jfirst_N80028) then
+    if (not jfirst_N80064) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80028 := False;
+    jfirst_N80064 := False;
     if (not (l_index < jm_getLength_0(l_nameNodeList))) then
     begin
       Break;
@@ -249,7 +249,7 @@ var
   l_size: Integer;
   l_inputAutomationModuleConfiguration: Integer;
   l_index: Integer;
-  jfirst_N80400: Boolean;
+  jfirst_N80436: Boolean;
 begin
   Result := 0;
   l_inputAutomationModuleConfigurationList := p_inputAutomationModuleConfigurationList;
@@ -274,14 +274,14 @@ begin
   end;
   l_inputAutomationModuleConfiguration := 0;
   l_index := 0;
-  jfirst_N80400 := True;
+  jfirst_N80436 := True;
   while True do
   begin
-    if (not jfirst_N80400) then
+    if (not jfirst_N80436) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80400 := False;
+    jfirst_N80436 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

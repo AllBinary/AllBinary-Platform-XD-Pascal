@@ -158,7 +158,7 @@ begin
   end;
   if (l_inputStream <> 0) then
   begin
-    l_byteArray := jr_newArray(jm_available_0(l_inputStream));
+    l_byteArray := jr_newWords(jm_available_0(l_inputStream));
     if (jexc <> 0) then
     begin
       Result := 0;

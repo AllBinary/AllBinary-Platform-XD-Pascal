@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.communication.sql
 // jclass AbSqlTable extends AbSqlBasic
-// jfield AbSqlTable logUtil tableName METHOD_CREATED_TABLE METHOD_DROP_TABLE TABLE_CREATION_SUCCESS DROPPED_SUCCESS
+// jfield AbSqlTable lockObject logUtil tableName METHOD_CREATED_TABLE METHOD_DROP_TABLE TABLE_CREATION_SUCCESS DROPPED_SUCCESS
 var AbSqlTable__sinit: Integer = 0;
 function AbSqlTable__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function AbSqlTable__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  AbSqlTable__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   AbSqlTable__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -97,7 +103,7 @@ end;
 function AbSqlTable__m_createTable_1__pS(this: Integer; p_data: Integer): Integer;
 var
   l_data: Integer;
-  jreturn_N71161: Integer;
+  jreturn_N71363: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -117,12 +123,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N71161 := jr_concat(AbSqlTable__uget_tableName(this), jgetf_CREATE_RETURN(AbSqlTable__uget_sqlStrings(this)));
+    jreturn_N71363 := jr_concat(AbSqlTable__uget_tableName(this), jgetf_CREATE_RETURN(AbSqlTable__uget_sqlStrings(this)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N71161;
+    Result := jreturn_N71363;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -151,7 +157,7 @@ end;
 function AbSqlTable__m_dropTable_0(this: Integer): Integer;
 var
   l_sqlStatement: Integer;
-  jreturn_N71695: Integer;
+  jreturn_N71915: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -171,12 +177,12 @@ begin
         Break;
       end;
     end;
-    jreturn_N71695 := jr_concat(AbSqlTable__uget_tableName(this), AbSqlTable__uget_DROPPED_SUCCESS(this));
+    jreturn_N71915 := jr_concat(AbSqlTable__uget_tableName(this), AbSqlTable__uget_DROPPED_SUCCESS(this));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N71695;
+    Result := jreturn_N71915;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

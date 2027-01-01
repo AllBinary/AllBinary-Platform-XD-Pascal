@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.communication.sql
 // jclass AbSqlTableUtil extends Object
-// jfield AbSqlTableUtil TABLE_LABEL stringUtil commonStrings commonSeps sqlStrings
+// jfield AbSqlTableUtil lockObject TABLE_LABEL stringUtil commonStrings commonSeps sqlStrings
 var AbSqlTableUtil__sinit: Integer = 0;
 var AbSqlTableUtil__sv_instance: Integer = 0;
 function AbSqlTableUtil__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function AbSqlTableUtil__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  AbSqlTableUtil__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   AbSqlTableUtil__uset_TABLE_LABEL(this, jr_str(jls_852d4379b1cf6a37));
   if (jexc <> 0) then
   begin
@@ -112,6 +118,7 @@ begin
   end;
   Result := jr_concat(jr_concat(AbSqlTableUtil__uget_TABLE_LABEL(this), l_tableName), jr_str(jls_4cb6f4c108a65e12));
   Exit;
+  Result := 0;
 end;
 function AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion(this: Integer; p_abSqlTable: Integer; p_portion: Integer): Integer;
 var
@@ -155,6 +162,7 @@ begin
   end;
   Result := jm_toString_0(l_stringBuffer);
   Exit;
+  Result := 0;
 end;
 // jstr jls_4cb6f4c108a65e12 " Backup Failed"
 // jstr jls_852d4379b1cf6a37 "Table: "

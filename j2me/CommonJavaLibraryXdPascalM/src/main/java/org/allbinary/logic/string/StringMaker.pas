@@ -29,7 +29,7 @@ begin
     Exit;
   end;
   StringMaker__initFields(this);
-  StringMaker__uset_charArray(this, jr_newArray(20));
+  StringMaker__uset_charArray(this, jr_newWords(20));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -321,7 +321,7 @@ begin
     begin
       l_newCapacity := l_minSize;
     end;
-    l_copy := jr_newArray(l_newCapacity);
+    l_copy := jr_newWords(l_newCapacity);
     if (jexc <> 0) then
     begin
       Result := 0;

@@ -121,13 +121,13 @@ begin
       Result := 0;
       Exit;
     end;
-    l_image2 := jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_Canvas_int(this, l_originalImage, l_image, l_canvas, l_totalAngle);
+    l_image2 := jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CoreCanvas_int(this, l_originalImage, l_image, l_canvas, l_totalAngle);
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    jm_drawImage_3__hOOO__xImage_Image_Canvas(this, l_originalImage, l_image, l_canvas);
+    jm_drawImage_3__hOOO__xImage_Image_CoreCanvas(this, l_originalImage, l_image, l_canvas);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -149,7 +149,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_Canvas_int(this: Integer; p_originalImage: Integer; p_image: Integer; p_canvasSurface: Integer; p_totalAngle: Integer): Integer;
+function ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_CoreCanvas_int(this: Integer; p_originalImage: Integer; p_image: Integer; p_canvasSurface: Integer; p_totalAngle: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -181,7 +181,7 @@ begin
       Result := 0;
       Exit;
     end;
-    Result := jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_Canvas_int(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle);
+    Result := jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CoreCanvas_int(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle);
     Exit;
   end
   else
@@ -191,7 +191,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_Canvas_int(this: Integer; p_originalImage: Integer; p_image: Integer; p_canvasSurface: Integer; p_totalAngle: Integer): Integer;
+function ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_CoreCanvas_int(this: Integer; p_originalImage: Integer; p_image: Integer; p_canvasSurface: Integer; p_totalAngle: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;
@@ -221,7 +221,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_Canvas(this: Integer; p_originalImage: Integer; p_image: Integer; p_canvasSurface: Integer): Integer;
+function ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_CoreCanvas(this: Integer; p_originalImage: Integer; p_image: Integer; p_canvasSurface: Integer): Integer;
 var
   l_originalImage: Integer;
   l_image: Integer;

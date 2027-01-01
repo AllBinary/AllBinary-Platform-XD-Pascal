@@ -1,6 +1,20 @@
 // jpackage org.allbinary.logic.system.security.licensing.registration
 // jclass LicenseRegistrationUtil extends Object
 var LicenseRegistrationUtil__sinit: Integer = 0;
+var LicenseRegistrationUtil__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function LicenseRegistrationUtil__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  LicenseRegistrationUtil__clinit();
+  Result := LicenseRegistrationUtil__sv_CLASS_LOCK_OBJECT;
+end;
+function LicenseRegistrationUtil__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  LicenseRegistrationUtil__clinit();
+  LicenseRegistrationUtil__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 function LicenseRegistrationUtil__clinit: Integer;
 begin
   Result := 0;
@@ -11,6 +25,7 @@ begin
   end;
   LicenseRegistrationUtil__sinit := 1;
   Object__clinit();
+  LicenseRegistrationUtil__sv_CLASS_LOCK_OBJECT := SynchObject__new_0();
   Result := 0;
 end;
 function LicenseRegistrationUtil__initFields(this: Integer): Integer;

@@ -1,6 +1,6 @@
 // jpackage org.allbinary.input.automation.module.game.test
 // jclass TestModuleFactory extends AbstractInputAutomationFactory
-// jfield TestModuleFactory blankModuleConfigurationJPanel
+// jfield TestModuleFactory lockObject blankModuleConfigurationJPanel
 var TestModuleFactory__sinit: Integer = 0;
 var TestModuleFactory__sv_NAME: Integer = 0;
 function TestModuleFactory__sget_NAME: Integer;
@@ -32,6 +32,12 @@ end;
 function TestModuleFactory__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  TestModuleFactory__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   Result := 0;
 end;
 function TestModuleFactory__init_0(this: Integer): Integer;
@@ -78,6 +84,7 @@ begin
   Result := 0;
   Result := 0;
   Exit;
+  Result := 0;
 end;
 // jstr jls_3e070d2e006b95a0 "Test New Game"
 

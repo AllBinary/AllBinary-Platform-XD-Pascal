@@ -647,15 +647,15 @@ var
   l_width: Integer;
   l_height: Integer;
   l_i: Integer;
-  jfirst_N92513: Boolean;
+  jfirst_N92577: Boolean;
   l_index: Integer;
-  jfirst_N92663: Boolean;
+  jfirst_N92727: Boolean;
   l_index2: Integer;
-  jfirst_N92671: Boolean;
+  jfirst_N92735: Boolean;
   l_originalImmutableImage: Integer;
-  jfirst_N91359: Boolean;
-  jfirst_N91509: Boolean;
-  jfirst_N91517: Boolean;
+  jfirst_N91423: Boolean;
+  jfirst_N91573: Boolean;
+  jfirst_N91581: Boolean;
 begin
   Result := 0;
   l_originalImage := p_originalImage;
@@ -722,13 +722,13 @@ begin
       Result := 0;
       Exit;
     end;
-    l_originalPixelArray := jr_newArray((jm_getWidth_0(l_originalImage) * jm_getHeight_0(l_originalImage)));
+    l_originalPixelArray := jr_newWords((jm_getWidth_0(l_originalImage) * jm_getHeight_0(l_originalImage)));
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    l_newPixelArray := jr_newArray((jm_getWidth_0(l_image) * jm_getHeight_0(l_image)));
+    l_newPixelArray := jr_newWords((jm_getWidth_0(l_image) * jm_getHeight_0(l_image)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -747,14 +747,14 @@ begin
       Exit;
     end;
     l_i := 0;
-    jfirst_N92513 := True;
+    jfirst_N92577 := True;
     while True do
     begin
-      if (not jfirst_N92513) then
+      if (not jfirst_N92577) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N92513 := False;
+      jfirst_N92577 := False;
       if (not (l_i < l_height)) then
       begin
         Break;
@@ -771,27 +771,27 @@ begin
       Exit;
     end;
     l_index := l_halfWidthDelta;
-    jfirst_N92663 := True;
+    jfirst_N92727 := True;
     while True do
     begin
-      if (not jfirst_N92663) then
+      if (not jfirst_N92727) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N92663 := False;
+      jfirst_N92727 := False;
       if (not (l_index < l_width)) then
       begin
         Break;
       end;
       l_index2 := l_halfHeightDelta;
-      jfirst_N92671 := True;
+      jfirst_N92735 := True;
       while True do
       begin
-        if (not jfirst_N92671) then
+        if (not jfirst_N92735) then
         begin
           l_index2 := (l_index2 + 1);
         end;
-        jfirst_N92671 := False;
+        jfirst_N92735 := False;
         if (not (l_index2 < l_height)) then
         begin
           Break;
@@ -842,13 +842,13 @@ begin
       Result := 0;
       Exit;
     end;
-    l_originalPixelArray := jr_newArray((jm_getWidth_0(l_originalImage) * jm_getHeight_0(l_originalImage)));
+    l_originalPixelArray := jr_newWords((jm_getWidth_0(l_originalImage) * jm_getHeight_0(l_originalImage)));
     if (jexc <> 0) then
     begin
       Result := 0;
       Exit;
     end;
-    l_newPixelArray := jr_newArray((jm_getWidth_0(l_image) * jm_getHeight_0(l_image)));
+    l_newPixelArray := jr_newWords((jm_getWidth_0(l_image) * jm_getHeight_0(l_image)));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -867,14 +867,14 @@ begin
       Exit;
     end;
     l_i := 0;
-    jfirst_N91359 := True;
+    jfirst_N91423 := True;
     while True do
     begin
-      if (not jfirst_N91359) then
+      if (not jfirst_N91423) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N91359 := False;
+      jfirst_N91423 := False;
       if (not (l_i < l_height)) then
       begin
         Break;
@@ -891,27 +891,27 @@ begin
       Exit;
     end;
     l_index := l_halfWidthDelta;
-    jfirst_N91509 := True;
+    jfirst_N91573 := True;
     while True do
     begin
-      if (not jfirst_N91509) then
+      if (not jfirst_N91573) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N91509 := False;
+      jfirst_N91573 := False;
       if (not (l_index < l_width)) then
       begin
         Break;
       end;
       l_index2 := l_halfHeightDelta;
-      jfirst_N91517 := True;
+      jfirst_N91581 := True;
       while True do
       begin
-        if (not jfirst_N91517) then
+        if (not jfirst_N91581) then
         begin
           l_index2 := (l_index2 + 1);
         end;
-        jfirst_N91517 := False;
+        jfirst_N91581 := False;
         if (not (l_index2 < l_height)) then
         begin
           Break;

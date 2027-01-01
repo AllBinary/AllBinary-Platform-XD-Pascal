@@ -50,31 +50,31 @@ begin
     Result := 0;
     Exit;
   end;
-  NullUtil__uset_NULL_CHAR_ARRAY(this, jr_newArray(0));
+  NullUtil__uset_NULL_CHAR_ARRAY(this, jr_newWords(0));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  NullUtil__uset_NULL_BYTE_ARRAY(this, jr_newArray(0));
+  NullUtil__uset_NULL_BYTE_ARRAY(this, jr_newWords(0));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  NullUtil__uset_NULL_SHORT_ARRAY_ARRAY(this, jr_newArray2(0, 0));
+  NullUtil__uset_NULL_SHORT_ARRAY_ARRAY(this, jr_newWords2(0, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  NullUtil__uset_NULL_INT_ARRAY(this, jr_newArray(0));
+  NullUtil__uset_NULL_INT_ARRAY(this, jr_newWords(0));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  NullUtil__uset_NULL_INT_ARRAY_ARRAY(this, jr_newArray2(0, 0));
+  NullUtil__uset_NULL_INT_ARRAY_ARRAY(this, jr_newWords2(0, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -86,7 +86,7 @@ begin
     Result := 0;
     Exit;
   end;
-  NullUtil__uset_NULL_FLOAT_ARRAY(this, jr_newArray(0));
+  NullUtil__uset_NULL_FLOAT_ARRAY(this, jr_newWords(0));
   if (jexc <> 0) then
   begin
     Result := 0;

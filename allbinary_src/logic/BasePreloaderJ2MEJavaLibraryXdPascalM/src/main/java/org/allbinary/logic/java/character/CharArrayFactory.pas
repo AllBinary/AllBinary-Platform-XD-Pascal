@@ -32,7 +32,7 @@ end;
 function CharArrayFactory__initFields(this: Integer): Integer;
 begin
   Result := 0;
-  CharArrayFactory__uset_zeroCharArray(this, jr_newArray(0));
+  CharArrayFactory__uset_zeroCharArray(this, jr_newWords(0));
   if (jexc <> 0) then
   begin
     Result := 0;

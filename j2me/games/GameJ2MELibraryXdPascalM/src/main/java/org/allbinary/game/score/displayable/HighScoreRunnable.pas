@@ -86,6 +86,11 @@ begin
     begin
       while (jgetf_hasPainted(l_highScoresCanvas) = 0) do
       begin
+        jr_spin(1);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
       end;
       jsetf_hasPainted(l_highScoresCanvas, 0);
     end;
@@ -118,6 +123,11 @@ begin
     begin
       while (jgetf_hasPainted(l_highScoresCanvas) = 0) do
       begin
+        jr_spin(1);
+        if (jexc <> 0) then
+        begin
+          Break;
+        end;
       end;
     end;
     jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));

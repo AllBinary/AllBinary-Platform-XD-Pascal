@@ -108,7 +108,7 @@ var
   l_total: Integer;
   l_features: Integer;
   l_index: Integer;
-  jfirst_N75319: Boolean;
+  jfirst_N75330: Boolean;
   l_isSelected: Integer;
   l_selectedChoiceLabel: Integer;
   l_gameFeature: Integer;
@@ -124,7 +124,7 @@ begin
   l_METHOD_NAME := jr_str(jls_d16b26f218cfb8cd);
   l_SELECTED_ARRAY_RETURN := jr_str(jls_7fc14b42e869feba);
   l_SELECTED_SEP := jr_str(jls_c2f23c359105ac30);
-  l_selectedArray_return := jr_newArray(jm_size_0(l_choiceGroup));
+  l_selectedArray_return := jr_newWords(jm_size_0(l_choiceGroup));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -161,14 +161,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N75319 := True;
+  jfirst_N75330 := True;
   while True do
   begin
-    if (not jfirst_N75319) then
+    if (not jfirst_N75330) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75319 := False;
+    jfirst_N75330 := False;
     if (not (l_index < jr_alen(l_selectedArray_return))) then
     begin
       Break;
@@ -263,7 +263,7 @@ var
   l_total: Integer;
   l_features: Integer;
   l_index: Integer;
-  jfirst_N76421: Boolean;
+  jfirst_N76432: Boolean;
   l_isSelected: Integer;
   l_selectedChoiceLabel: Integer;
   l_gameFeature: Integer;
@@ -279,7 +279,7 @@ begin
   l_METHOD_NAME := jr_str(jls_e09df37815a13d91);
   l_SELECTED_ARRAY_RETURN := jr_str(jls_7fc14b42e869feba);
   l_SELECTED_SEP := jr_str(jls_c2f23c359105ac30);
-  l_selectedArray_return := jr_newArray(jm_size_0(l_choiceGroup));
+  l_selectedArray_return := jr_newWords(jm_size_0(l_choiceGroup));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -316,14 +316,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N76421 := True;
+  jfirst_N76432 := True;
   while True do
   begin
-    if (not jfirst_N76421) then
+    if (not jfirst_N76432) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76421 := False;
+    jfirst_N76432 := False;
     if (not (l_index < jr_alen(l_selectedArray_return))) then
     begin
       Break;
@@ -407,7 +407,7 @@ var
   l_selectedArray_return: Integer;
   l_total: Integer;
   l_index: Integer;
-  jfirst_N77477: Boolean;
+  jfirst_N77488: Boolean;
   l_isSelected: Integer;
   l_selectedChoiceLabel: Integer;
 begin
@@ -422,7 +422,7 @@ begin
   l_METHOD_NAME := jr_str(jls_a40b0f2a7e2bf625);
   l_SELECTED_ARRAY_RETURN := jr_str(jls_7fc14b42e869feba);
   l_SELECTED_SEP := jr_str(jls_c2f23c359105ac30);
-  l_selectedArray_return := jr_newArray(jm_size_0(l_choiceGroup));
+  l_selectedArray_return := jr_newWords(jm_size_0(l_choiceGroup));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -453,14 +453,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N77477 := True;
+  jfirst_N77488 := True;
   while True do
   begin
-    if (not jfirst_N77477) then
+    if (not jfirst_N77488) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N77477 := False;
+    jfirst_N77488 := False;
     if (not (l_index < jr_alen(l_selectedArray_return))) then
     begin
       Break;
@@ -567,7 +567,7 @@ var
   l_anyType: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N78702: Boolean;
+  jfirst_N78713: Boolean;
 begin
   Result := 0;
   l_selectedChoiceLabel := p_selectedChoiceLabel;
@@ -599,14 +599,14 @@ begin
   l_anyType := 0;
   l_size := jr_alen(l_objectArray);
   l_index := 0;
-  jfirst_N78702 := True;
+  jfirst_N78713 := True;
   while True do
   begin
-    if (not jfirst_N78702) then
+    if (not jfirst_N78713) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N78702 := False;
+    jfirst_N78713 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -642,7 +642,7 @@ var
   l_addIndex: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79145: Boolean;
+  jfirst_N79156: Boolean;
 begin
   Result := 0;
   l_gameFeature := p_gameFeature;
@@ -668,14 +668,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N79145 := True;
+    jfirst_N79156 := True;
     while True do
     begin
-      if (not jfirst_N79145) then
+      if (not jfirst_N79156) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N79145 := False;
+      jfirst_N79156 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

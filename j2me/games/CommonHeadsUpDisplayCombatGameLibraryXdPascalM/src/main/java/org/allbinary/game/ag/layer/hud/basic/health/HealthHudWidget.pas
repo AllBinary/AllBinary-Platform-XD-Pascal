@@ -95,7 +95,7 @@ begin
     Exit;
   end;
   HealthHudWidget__uset_updateMaxHeight(this, 16);
-  HealthHudWidget__uset_xArray(this, jr_newArray(30));
+  HealthHudWidget__uset_xArray(this, jr_newWords(30));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -127,20 +127,20 @@ end;
 function HealthHudWidget__m_update_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N70183: Boolean;
+  jfirst_N70278: Boolean;
 begin
   Result := 0;
   if (HealthHudWidget__uget_xArray(this) <> 0) then
   begin
     l_index := 0;
-    jfirst_N70183 := True;
+    jfirst_N70278 := True;
     while True do
     begin
-      if (not jfirst_N70183) then
+      if (not jfirst_N70278) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70183 := False;
+      jfirst_N70278 := False;
       if (not (l_index < jr_alen(HealthHudWidget__uget_xArray(this)))) then
       begin
         Break;
@@ -211,7 +211,7 @@ function HealthHudWidget__m_paint_1__pO__xGraphics(this: Integer; p_graphics: In
 var
   l_graphics: Integer;
   l_index: Integer;
-  jfirst_N71174: Boolean;
+  jfirst_N71269: Boolean;
 begin
   Result := 0;
   l_graphics := p_graphics;
@@ -222,14 +222,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71174 := True;
+  jfirst_N71269 := True;
   while True do
   begin
-    if (not jfirst_N71174) then
+    if (not jfirst_N71269) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71174 := False;
+    jfirst_N71269 := False;
     if (not (l_index < HealthHudWidget__uget_max(this))) then
     begin
       Break;

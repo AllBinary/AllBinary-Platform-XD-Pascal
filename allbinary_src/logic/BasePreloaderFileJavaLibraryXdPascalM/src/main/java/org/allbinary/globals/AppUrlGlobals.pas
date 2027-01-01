@@ -1,6 +1,6 @@
 // jpackage org.allbinary.globals
 // jclass AppUrlGlobals extends UrlGlobalsInterface
-// jfield AppUrlGlobals path
+// jfield AppUrlGlobals lockObject path
 var AppUrlGlobals__sinit: Integer = 0;
 var AppUrlGlobals__sv_NULL_APP_URL_GLOBALS: Integer = 0;
 function AppUrlGlobals__sget_NULL_APP_URL_GLOBALS: Integer;
@@ -32,6 +32,12 @@ end;
 function AppUrlGlobals__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  AppUrlGlobals__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   AppUrlGlobals__uset_path(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
   if (jexc <> 0) then
   begin

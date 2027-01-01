@@ -1,5 +1,6 @@
 // jpackage org.allbinary.logic.system.security.licensing
 // jclass LicenseUtil extends Object
+// jfield LicenseUtil lockObject
 var LicenseUtil__sinit: Integer = 0;
 var LicenseUtil__sv_instance: Integer = 0;
 function LicenseUtil__sget_instance: Integer;
@@ -31,6 +32,12 @@ end;
 function LicenseUtil__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  LicenseUtil__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   Result := 0;
 end;
 function LicenseUtil__init_0(this: Integer): Integer;
@@ -76,6 +83,7 @@ begin
   Result := 0;
   Result := 0;
   Exit;
+  Result := 0;
 end;
 function LicenseUtil__m_setRunning_1__pZ(this: Integer; p_running: Integer): Integer;
 var

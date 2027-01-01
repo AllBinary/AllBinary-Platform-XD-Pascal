@@ -95,11 +95,14 @@ var
 begin
   Result := 0;
   l_e := p_e;
-  jm_printStackTrace_0(l_e);
-  if (jexc <> 0) then
+  if (l_e <> 0) then
   begin
-    Result := 0;
-    Exit;
+    jm_printStackTrace_0(l_e);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
   end;
   Result := ExceptionUtil__uget_NONE(this);
   Exit;

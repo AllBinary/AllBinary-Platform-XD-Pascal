@@ -52,23 +52,19 @@ var
   l_RESOURCE_STRING_ARRAY: Integer;
   l_RESOURCE_ARRAY: Integer;
   l_index: Integer;
-  jfirst_N70461: Boolean;
+  jfirst_N70478: Boolean;
 begin
   Result := 0;
-  l_RESOURCE_ARRAY := 0;
-  l_RESOURCE_STRING_ARRAY := 0;
   l_resourceUtil := ResourceUtil__s_getInstance_0();
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
     Exit;
   end;
   l_androidResources := AndroidResources__s_getInstance_0();
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
     Exit;
   end;
   jt_0 := jr_newArray(9);
@@ -81,20 +77,16 @@ begin
   jr_aput(jt_0, 6, TouchButtonTurnRightResource__s_getInstance_0());
   jr_aput(jt_0, 7, TouchButtonStrafeLeftResource__s_getInstance_0());
   jr_aput(jt_0, 8, TouchButtonStrafeRightResource__s_getInstance_0());
-  jr_freeArray(l_RESOURCE_STRING_ARRAY);
   l_RESOURCE_STRING_ARRAY := jt_0;
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
     Exit;
   end;
-  jr_freeArray(l_RESOURCE_ARRAY);
-  l_RESOURCE_ARRAY := jr_newArray(jr_alen(l_RESOURCE_STRING_ARRAY));
+  l_RESOURCE_ARRAY := jr_newWords(jr_alen(l_RESOURCE_STRING_ARRAY));
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
     Exit;
   end;
   if (jgetf_STANDARD_BUTTON_SIZE(CommonButtons__s_getInstance_0()) = 128) then
@@ -103,63 +95,54 @@ begin
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 1, jgetf_touch_button_generic_action_128_by_128(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 2, jgetf_touch_button_start_128_by_128(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 3, jgetf_touch_button_up_arrow_128_by_128(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 4, jgetf_touch_button_down_arrow_128_by_128(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 5, jgetf_touch_button_turn_left_arrow_128_by_128(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 6, jgetf_touch_button_turn_right_arrow_128_by_128(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 7, jgetf_touch_button_strafe_left_arrow_128_by_128(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 8, jgetf_touch_button_strafe_right_arrow_128_by_128(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     if (jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())) <> 0) then
@@ -168,7 +151,6 @@ begin
       if (jexc <> 0) then
       begin
         Result := 0;
-        jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
         Exit;
       end;
     end;
@@ -179,75 +161,66 @@ begin
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 1, jgetf_touch_button_generic_action_64_by_64(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 2, jgetf_touch_button_start_64_by_64(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 3, jgetf_touch_button_up_arrow_64_by_64(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 4, jgetf_touch_button_down_arrow_64_by_64(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 5, jgetf_touch_button_turn_left_arrow_64_by_64(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 6, jgetf_touch_button_turn_right_arrow_64_by_64(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 7, jgetf_touch_button_strafe_left_arrow_64_by_64(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
     jr_aset(l_RESOURCE_ARRAY, 8, jgetf_touch_button_strafe_right_arrow_64_by_64(jgetf_raw(l_androidResources)));
     if (jexc <> 0) then
     begin
       Result := 0;
-      jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
       Exit;
     end;
   end;
   l_index := 0;
-  jfirst_N70461 := True;
+  jfirst_N70478 := True;
   while True do
   begin
-    if (not jfirst_N70461) then
+    if (not jfirst_N70478) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70461 := False;
+    jfirst_N70478 := False;
     if (not (l_index < jr_alen(l_RESOURCE_ARRAY))) then
     begin
       Break;
@@ -261,10 +234,8 @@ begin
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
     Exit;
   end;
   Result := 0;
-  jr_freeArray(l_RESOURCE_ARRAY); jr_freeArray(l_RESOURCE_STRING_ARRAY);
 end;
 

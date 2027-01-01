@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.util.cache
 // jclass BaseCircularPool extends Object
-// jfield BaseCircularPool circularIndexUtil OBJECT_ARRAY
+// jfield BaseCircularPool lockObject circularIndexUtil OBJECT_ARRAY
 var BaseCircularPool__sinit: Integer = 0;
 function BaseCircularPool__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function BaseCircularPool__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  BaseCircularPool__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   BaseCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__sget_NULL_CIRCULAR_INDEX_UTIL());
   if (jexc <> 0) then
   begin
@@ -76,13 +82,14 @@ begin
   end;
   Result := l_anyType;
   Exit;
+  Result := 0;
 end;
 function BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface(this: Integer; p_allBinaryObjectFactoryInterface: Integer): Integer;
 var
   l_allBinaryObjectFactoryInterface: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N66710: Boolean;
+  jfirst_N66779: Boolean;
 begin
   Result := 0;
   l_allBinaryObjectFactoryInterface := p_allBinaryObjectFactoryInterface;
@@ -99,14 +106,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N66710 := True;
+  jfirst_N66779 := True;
   while True do
   begin
-    if (not jfirst_N66710) then
+    if (not jfirst_N66779) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N66710 := False;
+    jfirst_N66779 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

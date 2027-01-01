@@ -107,7 +107,7 @@ var
   l_streamResult: Integer;
   l_transformerFactory: Integer;
   l_transformer: Integer;
-  jreturn_N73705: Integer;
+  jreturn_N73850: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -131,12 +131,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N73705 := jm_getOutputStream_0(l_streamResult);
+    jreturn_N73850 := jm_getOutputStream_0(l_streamResult);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N73705;
+    Result := jreturn_N73850;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -165,7 +165,7 @@ var
   l_streamResult: Integer;
   l_tFactory: Integer;
   l_transformer: Integer;
-  jreturn_N74079: Integer;
+  jreturn_N74224: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -195,12 +195,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N74079 := jm_getOutputStream_0(l_streamResult);
+    jreturn_N74224 := jm_getOutputStream_0(l_streamResult);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N74079;
+    Result := jreturn_N74224;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -227,7 +227,7 @@ var
   l_xmlStreamSource: Integer;
   l_outputStream: Integer;
   l_streamResult: Integer;
-  jreturn_N74443: Integer;
+  jreturn_N74588: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -250,12 +250,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N74443 := jm_toString_0(jm_getOutputStream_0(l_streamResult));
+    jreturn_N74588 := jm_toString_0(jm_getOutputStream_0(l_streamResult));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N74443;
+    Result := jreturn_N74588;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -281,7 +281,7 @@ var
   l_xsltStreamSource: Integer;
   l_xmlDocument: Integer;
   l_outputStream: Integer;
-  jreturn_N74663: Integer;
+  jreturn_N74808: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -294,12 +294,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N74663 := jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(this, l_xsltStreamSource, StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO__xDocument(l_xmlDocument))), StreamResult__new_1(l_outputStream)));
+    jreturn_N74808 := jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(this, l_xsltStreamSource, StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO__xDocument(l_xmlDocument))), StreamResult__new_1(l_outputStream)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N74663;
+    Result := jreturn_N74808;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -325,7 +325,7 @@ var
   l_xsltStreamSource: Integer;
   l_xmlStreamSource: Integer;
   l_outputStream: Integer;
-  jreturn_N74969: Integer;
+  jreturn_N75114: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -338,12 +338,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N74969 := jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(this, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream)));
+    jreturn_N75114 := jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(this, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N74969;
+    Result := jreturn_N75114;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -370,7 +370,7 @@ var
   l_xsltStreamSource: Integer;
   l_xmlStreamSource: Integer;
   l_outputStream: Integer;
-  jreturn_N75226: Integer;
+  jreturn_N75371: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -384,12 +384,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N75226 := jm_toString_0(jm_translate_4__hOOOO__xURIResolver_StreamSource_StreamSource_StreamResult(this, l_resolver, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream)));
+    jreturn_N75371 := jm_toString_0(jm_translate_4__hOOOO__xURIResolver_StreamSource_StreamSource_StreamResult(this, l_resolver, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream)));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N75226;
+    Result := jreturn_N75371;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -672,7 +672,7 @@ begin
   Exit;
 end;
 // jclass TemplatesCache extends Object
-// jfield TemplatesCache resolver processor templates
+// jfield TemplatesCache lockObject resolver processor templates
 // jouter TemplatesCache XslHelper
 var TemplatesCache__sinit: Integer = 0;
 function TemplatesCache__clinit: Integer;
@@ -690,6 +690,12 @@ end;
 function TemplatesCache__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  TemplatesCache__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   Result := 0;
 end;
 function TemplatesCache__init_1(this: Integer; p_resolver: Integer): Integer;
@@ -761,6 +767,7 @@ begin
   end;
   Result := TemplatesCache__uget_templates(this);
   Exit;
+  Result := 0;
 end;
 // jstr jls_0144f97db3e5ecbb "allbinary.xslt.quixslt.factory"
 // jstr jls_2cb973e695ed61a6 "QuiXSLT requires a JAXP adapter on the classpath. Set "

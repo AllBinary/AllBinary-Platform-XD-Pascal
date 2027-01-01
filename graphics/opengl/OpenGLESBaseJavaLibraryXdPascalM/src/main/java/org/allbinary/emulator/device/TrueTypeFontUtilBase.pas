@@ -431,13 +431,13 @@ begin
     Result := 0;
     Exit;
   end;
-  TrueTypeFontUtilBase__uset__characterWidth(this, jr_newArray(jm_length_0(TrueTypeFontUtilBase__uget_pattern(this))));
+  TrueTypeFontUtilBase__uset__characterWidth(this, jr_newWords(jm_length_0(TrueTypeFontUtilBase__uget_pattern(this))));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  TrueTypeFontUtilBase__uset_characterArray(this, jr_newArray(1));
+  TrueTypeFontUtilBase__uset_characterArray(this, jr_newWords(1));
   if (jexc <> 0) then
   begin
     Result := 0;

@@ -83,7 +83,7 @@ var
   l_contentType: Integer;
   l_stringBuffer: Integer;
   l_e: Integer;
-  jsave_N73705: Integer;
+  jsave_N73732: Integer;
 begin
   Result := 0;
   l_request := p_request;
@@ -225,7 +225,7 @@ begin
         begin
           Break;
         end;
-        jm_get_3__hOUA(StreamUtil__s_getInstance_0(), l_inputStream, jm_getOutputStream_0(l_response), jr_newArray(16348));
+        jm_get_3__hOUA(StreamUtil__s_getInstance_0(), l_inputStream, jm_getOutputStream_0(l_response), jr_newWords(16348));
         if (jexc <> 0) then
         begin
           Break;
@@ -270,7 +270,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N73705 := jexc;
+  jsave_N73732 := jexc;
   jexc := 0;
   jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response));
   if (jexc <> 0) then
@@ -283,7 +283,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N73705;
+    jexc := jsave_N73732;
   end;
   if (jexc <> 0) then
   begin

@@ -45,19 +45,19 @@ begin
     Result := 0;
     Exit;
   end;
-  PtsDamageFloaters__uset_lastDamage(this, jr_newArray(5));
+  PtsDamageFloaters__uset_lastDamage(this, jr_newWords(5));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  PtsDamageFloaters__uset_lastDamageString(this, jr_newArray2(5, 0));
+  PtsDamageFloaters__uset_lastDamageString(this, jr_newWords2(5, 0));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  PtsDamageFloaters__uset_lastDamageStringSizeArray(this, jr_newArray(5));
+  PtsDamageFloaters__uset_lastDamageStringSizeArray(this, jr_newWords(5));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -82,7 +82,7 @@ var
   l_layerInterface: Integer;
   l_CHAR_ARRAY: Integer;
   l_index: Integer;
-  jfirst_N70685: Boolean;
+  jfirst_N70763: Boolean;
 begin
   Result := 0;
   l_layerInterface := p_layerInterface;
@@ -107,14 +107,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(PtsDamageFloaters__uget_lastDamageString(this)) - 1);
-  jfirst_N70685 := True;
+  jfirst_N70763 := True;
   while True do
   begin
-    if (not jfirst_N70685) then
+    if (not jfirst_N70763) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N70685 := False;
+    jfirst_N70763 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -193,7 +193,7 @@ var
   l_x: Integer;
   l_y: Integer;
   l_index: Integer;
-  jfirst_N71345: Boolean;
+  jfirst_N71423: Boolean;
   l_delta: Integer;
 begin
   Result := 0;
@@ -217,14 +217,14 @@ begin
     Exit;
   end;
   l_index := (jr_alen(PtsDamageFloaters__uget_lastDamage(this)) - 1);
-  jfirst_N71345 := True;
+  jfirst_N71423 := True;
   while True do
   begin
-    if (not jfirst_N71345) then
+    if (not jfirst_N71423) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N71345 := False;
+    jfirst_N71423 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

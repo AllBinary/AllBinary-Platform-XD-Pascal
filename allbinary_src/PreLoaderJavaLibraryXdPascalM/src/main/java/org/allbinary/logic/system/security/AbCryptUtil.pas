@@ -89,7 +89,7 @@ begin
   l_outputStream := 0;
   while True do
   begin
-    l_outputStream := jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(AbCryptUtil__uget_streamUtil(this), l_inputStream, ByteArrayOutputStream__new_0(), jr_newArray(16384));
+    l_outputStream := jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(AbCryptUtil__uget_streamUtil(this), l_inputStream, ByteArrayOutputStream__new_0(), jr_newWords(16384));
     if (jexc <> 0) then
     begin
       Break;

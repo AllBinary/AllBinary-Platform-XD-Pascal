@@ -64,7 +64,7 @@ begin
     Exit;
   end;
   BasicPlatormGeographicMapCellTypeFactory__uset_maxTileId(this, l_maxTileId);
-  GeographicMapCellType__new_2(0, 0);
+  GeographicMapCellTypeFactory__s_getOrCreate_1__hI(0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -133,17 +133,23 @@ begin
   BasicPlatormGeographicMapCellTypeFactory__uset_BLOCK_CELL_TYPE(this, l_BLOCK_CELL_TYPE);
   BasicPlatormGeographicMapCellTypeFactory__uset_JUMP_THRU_CELL_TYPE(this, l_JUMP_THRU_CELL_TYPE);
   BasicPlatormGeographicMapCellTypeFactory__uset_LADDER_CELL_TYPE(this, l_LADDER_CELL_TYPE);
-  GeographicMapCellType__new_2((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 1), 0);
-  if (jexc <> 0) then
+  if (BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) >= 1) then
   begin
-    Result := 0;
-    Exit;
+    GeographicMapCellTypeFactory__s_getOrCreate_1__hI((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 1));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
   end;
-  GeographicMapCellType__new_2((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 2), 0);
-  if (jexc <> 0) then
+  if (BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) >= 2) then
   begin
-    Result := 0;
-    Exit;
+    GeographicMapCellTypeFactory__s_getOrCreate_1__hI((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 2));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
   end;
   Result := 0;
 end;

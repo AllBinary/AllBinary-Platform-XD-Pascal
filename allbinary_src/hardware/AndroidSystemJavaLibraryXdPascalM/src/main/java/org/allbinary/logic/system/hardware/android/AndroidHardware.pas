@@ -110,7 +110,7 @@ var
   l_filePath: Integer;
   l_lineNumberReader: Integer;
   l_e: Integer;
-  jsave_N71007: Integer;
+  jsave_N71029: Integer;
 begin
   Result := 0;
   l_filePath := p_filePath;
@@ -141,7 +141,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N71007 := jexc;
+  jsave_N71029 := jexc;
   jexc := 0;
   if (l_lineNumberReader <> 0) then
   begin
@@ -154,7 +154,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N71007;
+    jexc := jsave_N71029;
   end;
   if (jexc <> 0) then
   begin
@@ -209,10 +209,13 @@ begin
     begin
       Break;
     end;
-    jm_add_1__hO__xUnknownHardware(AndroidHardware__uget_componentInterfaceVector(this), UnknownHardware__new_1(l_nextLine));
-    if (jexc <> 0) then
+    if (l_nextLine <> 0) then
     begin
-      Break;
+      jm_add_1__hO__xUnknownHardware(AndroidHardware__uget_componentInterfaceVector(this), UnknownHardware__new_1(l_nextLine));
+      if (jexc <> 0) then
+      begin
+        Break;
+      end;
     end;
   end;
   if (jexc <> 0) then
@@ -237,7 +240,7 @@ var
   l_stringBuilder: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N71941: Boolean;
+  jfirst_N71990: Boolean;
   l_componentInterface: Integer;
 begin
   Result := 0;
@@ -254,14 +257,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N71941 := True;
+  jfirst_N71990 := True;
   while True do
   begin
-    if (not jfirst_N71941) then
+    if (not jfirst_N71990) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N71941 := False;
+    jfirst_N71990 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

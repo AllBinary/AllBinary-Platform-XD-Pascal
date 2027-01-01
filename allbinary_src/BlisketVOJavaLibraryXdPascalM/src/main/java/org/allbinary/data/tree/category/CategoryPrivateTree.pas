@@ -1,6 +1,6 @@
 // jpackage org.allbinary.data.tree.category
 // jclass CategoryPrivateTree extends Object
-// jfield CategoryPrivateTree logUtil categoryFactoryInterface
+// jfield CategoryPrivateTree lockObject logUtil categoryFactoryInterface
 var CategoryPrivateTree__sinit: Integer = 0;
 function CategoryPrivateTree__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function CategoryPrivateTree__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  CategoryPrivateTree__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   CategoryPrivateTree__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin

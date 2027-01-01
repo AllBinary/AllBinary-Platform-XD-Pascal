@@ -1,6 +1,20 @@
 // jpackage org.allbinary.log
 // jclass FileLog extends Object
 var FileLog__sinit: Integer = 0;
+var FileLog__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function FileLog__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  FileLog__clinit();
+  Result := FileLog__sv_CLASS_LOCK_OBJECT;
+end;
+function FileLog__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  FileLog__clinit();
+  FileLog__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var FileLog__sv_stringUtil: Integer = 0;
 function FileLog__sget_stringUtil: Integer;
 begin
@@ -179,6 +193,7 @@ begin
   end;
   FileLog__sinit := 1;
   Object__clinit();
+  FileLog__sv_CLASS_LOCK_OBJECT := Object__new_0();
   FileLog__sv_stringUtil := StringUtil__s_getInstance_0();
   FileLog__sv_logLength := 33000000;
   FileLog__sv_logPath := jr_str(jls_d545e5ab23dd25bb);
@@ -226,7 +241,7 @@ function FileLog__s_createLogFile_0: Integer;
 var
   l_raFile: Integer;
   l_canWrite: Integer;
-  jreturn_N70326: Integer;
+  jreturn_N70389: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -270,12 +285,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N70326 := l_canWrite;
+    jreturn_N70389 := l_canWrite;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N70326;
+    Result := jreturn_N70389;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -304,7 +319,7 @@ var
   l_line: Integer;
   l_tmpOut: Integer;
   l_tmpIn: Integer;
-  jreturn_N71293: Integer;
+  jreturn_N71379: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -396,12 +411,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N71293 := 1;
+    jreturn_N71379 := 1;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N71293;
+    Result := jreturn_N71379;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -437,6 +452,7 @@ begin
   l_functionName := p_functionName;
   Result := FileLog__s_put_4__hSOSN(l_specialMessage, l_anyType, l_functionName, 0);
   Exit;
+  Result := 0;
 end;
 function FileLog__s_put_4__pSOSO(p_specialMessage: Integer; p_anyType: Integer; p_functionName: Integer; p_exception: Integer): Integer;
 var
@@ -444,12 +460,12 @@ var
   l_anyType: Integer;
   l_functionName: Integer;
   l_exception: Integer;
-  jreturn_N71653: Integer;
+  jreturn_N71785: Integer;
   l_length: Integer;
-  jreturn_N71813: Integer;
+  jreturn_N71945: Integer;
   l_className: Integer;
   l_message: Integer;
-  jreturn_N72352: Integer;
+  jreturn_N72484: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -469,12 +485,12 @@ begin
       end;
       if (FileLog__s_createLogFile_0() = 0) then
       begin
-        jreturn_N71653 := jr_newString1(jr_str(jls_a35302b787752d6f));
+        jreturn_N71785 := jr_newString1(jr_str(jls_a35302b787752d6f));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        Result := jreturn_N71653;
+        Result := jreturn_N71785;
         Exit;
       end;
     end;
@@ -487,12 +503,12 @@ begin
     begin
       if (((FileLog__s_createLogFileBackup_0()) = 0) or (FileLog__s_createLogFile_0() = 0)) then
       begin
-        jreturn_N71813 := jr_newString1(jr_str(jls_75a00af466bc6685));
+        jreturn_N71945 := jr_newString1(jr_str(jls_75a00af466bc6685));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        Result := jreturn_N71813;
+        Result := jreturn_N71945;
         Exit;
       end;
     end;
@@ -545,12 +561,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N72352 := jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message));
+    jreturn_N72484 := jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N72352;
+    Result := jreturn_N72484;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -580,6 +596,7 @@ begin
   l_functionName := p_functionName;
   Result := FileLog__s_put_4__hSSSN(l_specialMessage, l_className, l_functionName, 0);
   Exit;
+  Result := 0;
 end;
 function FileLog__s_put_4__pSSSO(p_specialMessage: Integer; p_className: Integer; p_functionName: Integer; p_exception: Integer): Integer;
 var
@@ -587,11 +604,11 @@ var
   l_className: Integer;
   l_functionName: Integer;
   l_exception: Integer;
-  jreturn_N72828: Integer;
+  jreturn_N73006: Integer;
   l_length: Integer;
-  jreturn_N72988: Integer;
+  jreturn_N73166: Integer;
   l_message: Integer;
-  jreturn_N73377: Integer;
+  jreturn_N73555: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -611,12 +628,12 @@ begin
       end;
       if (FileLog__s_createLogFile_0() = 0) then
       begin
-        jreturn_N72828 := jr_newString1(jr_str(jls_a35302b787752d6f));
+        jreturn_N73006 := jr_newString1(jr_str(jls_a35302b787752d6f));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        Result := jreturn_N72828;
+        Result := jreturn_N73006;
         Exit;
       end;
     end;
@@ -629,12 +646,12 @@ begin
     begin
       if (((FileLog__s_createLogFileBackup_0()) = 0) or (FileLog__s_createLogFile_0() = 0)) then
       begin
-        jreturn_N72988 := jr_newString1(jr_str(jls_75a00af466bc6685));
+        jreturn_N73166 := jr_newString1(jr_str(jls_75a00af466bc6685));
         if (jexc <> 0) then
         begin
           Break;
         end;
-        Result := jreturn_N72988;
+        Result := jreturn_N73166;
         Exit;
       end;
     end;
@@ -674,12 +691,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N73377 := jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message));
+    jreturn_N73555 := jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message));
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N73377;
+    Result := jreturn_N73555;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -101,7 +101,7 @@ var
   l_subStoreVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N79854: Boolean;
+  jfirst_N79874: Boolean;
   l_subStore: Integer;
   l_substoreIdColumn: Integer;
 begin
@@ -153,14 +153,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N79854 := True;
+  jfirst_N79874 := True;
   while True do
   begin
-    if (not jfirst_N79854) then
+    if (not jfirst_N79874) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79854 := False;
+    jfirst_N79874 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -250,7 +250,7 @@ var
   l_savedPagesInRange: Integer;
   l_columnValueHashMap: Integer;
   l_keyword: Integer;
-  jreturn_N81238: Integer;
+  jreturn_N81258: Integer;
   l_stringBuffer: Integer;
   l_MAXPAGES: Integer;
   l_productListingPages: Integer;
@@ -264,24 +264,22 @@ var
   l_currentPage: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N82189: Boolean;
+  jfirst_N82205: Boolean;
   l_product: Integer;
   l_itemInterface: Integer;
   l_keywords: Integer;
   l_itemNode: Integer;
-  jfirst_N84151: Boolean;
+  jfirst_N84167: Boolean;
   l_tempDocument: Integer;
   l_pageIndex: Integer;
-  jfirst_N84466: Boolean;
+  jfirst_N84482: Boolean;
   l_success: Integer;
   l_result: Integer;
-  jreturn_N85409: Integer;
-  jreturn_N81312: Integer;
+  jreturn_N85425: Integer;
+  jreturn_N81332: Integer;
   l_e: Integer;
 begin
   Result := 0;
-  l_documents := 0;
-  l_inventoryNodes := 0;
   l_abeClientInformation := p_abeClientInformation;
   l_searchRequest := p_searchRequest;
   l_column := p_column;
@@ -325,13 +323,12 @@ begin
     end;
     if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_keyword) <> 0) then
     begin
-      jreturn_N81238 := 0;
+      jreturn_N81258 := 0;
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N81238;
-      jr_freeArray(l_documents); jr_freeArray(l_inventoryNodes);
+      Result := jreturn_N81258;
       Exit;
     end;
     l_stringBuffer := StringMaker__new_0();
@@ -351,13 +348,11 @@ begin
       begin
         Break;
       end;
-      jr_freeArray(l_documents);
       l_documents := jr_newArray(l_MAXPAGES);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      jr_freeArray(l_inventoryNodes);
       l_inventoryNodes := jr_newArray(l_MAXPAGES);
       if (jexc <> 0) then
       begin
@@ -406,14 +401,14 @@ begin
         Break;
       end;
       l_index := 0;
-      jfirst_N82189 := True;
+      jfirst_N82205 := True;
       while True do
       begin
-        if (not jfirst_N82189) then
+        if (not jfirst_N82205) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N82189 := False;
+        jfirst_N82205 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
@@ -551,14 +546,14 @@ begin
         l_endPage := (l_MAXPAGES - 1);
       end;
       l_index := l_startPage;
-      jfirst_N84151 := True;
+      jfirst_N84167 := True;
       while True do
       begin
-        if (not jfirst_N84151) then
+        if (not jfirst_N84167) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N84151 := False;
+        jfirst_N84167 := False;
         if (not (l_index <= l_endPage)) then
         begin
           Break;
@@ -581,14 +576,14 @@ begin
             Break;
           end;
           l_pageIndex := 0;
-          jfirst_N84466 := True;
+          jfirst_N84482 := True;
           while True do
           begin
-            if (not jfirst_N84466) then
+            if (not jfirst_N84482) then
             begin
               l_pageIndex := (l_pageIndex + 1);
             end;
-            jfirst_N84466 := False;
+            jfirst_N84482 := False;
             if (not (l_pageIndex <= l_lastPage)) then
             begin
               Break;
@@ -661,24 +656,22 @@ begin
           Break;
         end;
       end;
-      jreturn_N85409 := l_productListingPages;
+      jreturn_N85425 := l_productListingPages;
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N85409;
-      jr_freeArray(l_documents); jr_freeArray(l_inventoryNodes);
+      Result := jreturn_N85425;
       Exit;
     end
     else
     begin
-      jreturn_N81312 := 0;
+      jreturn_N81332 := 0;
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N81312;
-      jr_freeArray(l_documents); jr_freeArray(l_inventoryNodes);
+      Result := jreturn_N81332;
       Exit;
     end;
     Break;
@@ -693,22 +686,18 @@ begin
       if (jexc <> 0) then
       begin
         Result := 0;
-        jr_freeArray(l_documents); jr_freeArray(l_inventoryNodes);
         Exit;
       end;
     end;
     Result := 0;
-    jr_freeArray(l_documents); jr_freeArray(l_inventoryNodes);
     Exit;
   end;
   if (jexc <> 0) then
   begin
     Result := 0;
-    jr_freeArray(l_documents); jr_freeArray(l_inventoryNodes);
     Exit;
   end;
   Result := 0;
-  jr_freeArray(l_documents); jr_freeArray(l_inventoryNodes);
 end;
 // jstr jls_06a943c59f33a34b "search"
 // jstr jls_0c3811d952c486cb "Number Of Items Found Including SubStores: "

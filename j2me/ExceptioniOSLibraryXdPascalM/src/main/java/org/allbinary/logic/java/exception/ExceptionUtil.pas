@@ -88,28 +88,31 @@ var
 begin
   Result := 0;
   l_e := p_e;
-  l_bs := ByteArrayOutputStream__new_0();
-  if (jexc <> 0) then
+  if (l_e <> 0) then
   begin
-    Result := 0;
-    Exit;
-  end;
-  jm_printStackTrace_0(l_e);
-  if (jexc <> 0) then
-  begin
-    Result := 0;
-    Exit;
-  end;
-  l_output := jm_toString_0(l_bs);
-  if (jexc <> 0) then
-  begin
-    Result := 0;
-    Exit;
-  end;
-  if (l_output <> 0) then
-  begin
-    Result := jr_newString1(l_output);
-    Exit;
+    l_bs := ByteArrayOutputStream__new_0();
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    jm_printStackTrace_0(l_e);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    l_output := jm_toString_0(l_bs);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    if (l_output <> 0) then
+    begin
+      Result := jr_newString1(l_output);
+      Exit;
+    end;
   end;
   Result := ExceptionUtil__uget_NONE(this);
   Exit;

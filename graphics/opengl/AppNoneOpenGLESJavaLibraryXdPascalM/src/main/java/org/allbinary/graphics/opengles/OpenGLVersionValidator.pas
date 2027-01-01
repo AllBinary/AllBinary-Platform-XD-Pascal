@@ -73,6 +73,17 @@ begin
   Result := OpenGLVersionValidator__sget_instance();
   Exit;
 end;
+function OpenGLVersionValidator__m_record_2__pSI(this: Integer; p_version: Integer; p_selected: Integer): Integer;
+var
+  l_version: Integer;
+  l_selected: Integer;
+begin
+  Result := 0;
+  l_version := p_version;
+  l_selected := p_selected;
+  OpenGLVersionValidator__uset_EGL_CONTEXT_CLIENT_VERSION_VALUE(this, l_selected);
+  Result := 0;
+end;
 function OpenGLVersionValidator__m_isGL31OrHigher_0(this: Integer): Integer;
 begin
   Result := 0;

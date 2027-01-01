@@ -2,6 +2,20 @@
 // jclass DestroyedEventHandler extends BasicEventHandler
 // jfield DestroyedEventHandler list
 var DestroyedEventHandler__sinit: Integer = 0;
+var DestroyedEventHandler__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function DestroyedEventHandler__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  DestroyedEventHandler__clinit();
+  Result := DestroyedEventHandler__sv_CLASS_LOCK_OBJECT;
+end;
+function DestroyedEventHandler__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  DestroyedEventHandler__clinit();
+  DestroyedEventHandler__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var DestroyedEventHandler__sv_instance: Integer = 0;
 function DestroyedEventHandler__sget_instance: Integer;
 begin
@@ -26,6 +40,7 @@ begin
   end;
   DestroyedEventHandler__sinit := 1;
   BasicEventHandler__clinit();
+  DestroyedEventHandler__sv_CLASS_LOCK_OBJECT := SynchObject__new_0();
   DestroyedEventHandler__sv_instance := DestroyedEventHandler__new_0();
   Result := 0;
 end;
@@ -46,6 +61,7 @@ begin
   DestroyedEventHandler__clinit();
   Result := DestroyedEventHandler__sget_instance();
   Exit;
+  Result := 0;
 end;
 function DestroyedEventHandler__init_0(this: Integer): Integer;
 begin
@@ -132,17 +148,17 @@ function DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this: I
 var
   l_eventObject: Integer;
   l_index: Integer;
-  jfirst_N74367: Boolean;
+  jfirst_N74529: Boolean;
   l_collidableDestroyableDamageableLayer: Integer;
   l_e: Integer;
 begin
   Result := 0;
   l_eventObject := p_eventObject;
   l_index := jm_size_0(DestroyedEventHandler__uget_list(this));
-  jfirst_N74367 := True;
+  jfirst_N74529 := True;
   while True do
   begin
-    jfirst_N74367 := False;
+    jfirst_N74529 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin

@@ -128,6 +128,7 @@ begin
   l_name := p_name;
   Result := jm_loadClass_2__hSZ(this, l_name, 0);
   Exit;
+  Result := 0;
 end;
 function AbeClassLoader__m_loadClass_2__pSZ(this: Integer; p_name: Integer; p_resolve: Integer): Integer;
 var
@@ -137,10 +138,10 @@ var
   l_logBuffer: Integer;
   l_myClass: Integer;
   l_normalClass: Integer;
-  jreturn_N72447: Integer;
+  jreturn_N72492: Integer;
   l_e: Integer;
   l_classBytes: Integer;
-  jreturn_N73218: Integer;
+  jreturn_N73263: Integer;
 begin
   Result := 0;
   l_name := p_name;
@@ -171,12 +172,12 @@ begin
         end;
         if (l_normalClass <> 0) then
         begin
-          jreturn_N72447 := l_normalClass;
+          jreturn_N72492 := l_normalClass;
           if (jexc <> 0) then
           begin
             Break;
           end;
-          Result := jreturn_N72447;
+          Result := jreturn_N72492;
           Exit;
         end;
         Break;
@@ -260,12 +261,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N73218 := l_myClass;
+    jreturn_N73263 := l_myClass;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N73218;
+    Result := jreturn_N73263;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -303,7 +304,7 @@ var
   l_in: Integer;
   l_cname: Integer;
   l_decrypted: Integer;
-  jreturn_N73832: Integer;
+  jreturn_N73879: Integer;
   l_e: Integer;
   l_loadedWith: Integer;
 begin
@@ -333,12 +334,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N73832 := l_decrypted;
+    jreturn_N73879 := l_decrypted;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N73832;
+    Result := jreturn_N73879;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_IOException))) then
@@ -406,10 +407,10 @@ var
   l_loadedWith: Integer;
   l_myClass: Integer;
   l_normalClass: Integer;
-  jreturn_N74948: Integer;
+  jreturn_N75003: Integer;
   l_e: Integer;
   l_classBytes: Integer;
-  jreturn_N75834: Integer;
+  jreturn_N75889: Integer;
 begin
   Result := 0;
   l_name := p_name;
@@ -434,12 +435,12 @@ begin
         end;
         if (l_normalClass <> 0) then
         begin
-          jreturn_N74948 := l_normalClass;
+          jreturn_N75003 := l_normalClass;
           if (jexc <> 0) then
           begin
             Break;
           end;
-          Result := jreturn_N74948;
+          Result := jreturn_N75003;
           Exit;
         end;
         Break;
@@ -536,12 +537,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N75834 := l_myClass;
+    jreturn_N75889 := l_myClass;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N75834;
+    Result := jreturn_N75889;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -1,6 +1,6 @@
 // jpackage org.allbinary.input.automation.module.osgi
 // jclass InputAutomationNewBundleRunnable extends Object implements RunnableInterface
-// jfield InputAutomationNewBundleRunnable logUtil commonStrings inputAutomationBundleActivator running fileBasicArrayList
+// jfield InputAutomationNewBundleRunnable lockObject logUtil commonStrings inputAutomationBundleActivator running fileBasicArrayList
 var InputAutomationNewBundleRunnable__sinit: Integer = 0;
 var InputAutomationNewBundleRunnable__sv_FILE: Integer = 0;
 function InputAutomationNewBundleRunnable__sget_FILE: Integer;
@@ -77,6 +77,12 @@ end;
 function InputAutomationNewBundleRunnable__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  InputAutomationNewBundleRunnable__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   InputAutomationNewBundleRunnable__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -141,6 +147,7 @@ begin
   Result := 0;
   Result := InputAutomationNewBundleRunnable__uget_running(this);
   Exit;
+  Result := 0;
 end;
 function InputAutomationNewBundleRunnable__m_setRunning_1__pZ(this: Integer; p_running: Integer): Integer;
 var
@@ -157,7 +164,7 @@ var
   l_size: Integer;
   l_bundle: Integer;
   l_index: Integer;
-  jfirst_N75898: Boolean;
+  jfirst_N76040: Boolean;
 begin
   Result := 0;
   jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str(jls_c2b17852c3466535));
@@ -180,14 +187,14 @@ begin
   end;
   l_bundle := 0;
   l_index := 0;
-  jfirst_N75898 := True;
+  jfirst_N76040 := True;
   while True do
   begin
-    if (not jfirst_N75898) then
+    if (not jfirst_N76040) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75898 := False;
+    jfirst_N76040 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -220,7 +227,7 @@ var
   l_size: Integer;
   l_file: Integer;
   l_index: Integer;
-  jfirst_N76426: Boolean;
+  jfirst_N76568: Boolean;
   l_fileInputStream: Integer;
   l_jarInputStream: Integer;
   l_manifest: Integer;
@@ -259,14 +266,14 @@ begin
   end;
   l_file := 0;
   l_index := 0;
-  jfirst_N76426 := True;
+  jfirst_N76568 := True;
   while True do
   begin
-    if (not jfirst_N76426) then
+    if (not jfirst_N76568) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76426 := False;
+    jfirst_N76568 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -385,7 +392,7 @@ var
   l_bundleContext: Integer;
   l_bundleArray: Integer;
   l_index: Integer;
-  jfirst_N77874: Boolean;
+  jfirst_N78016: Boolean;
   l_bundle: Integer;
 begin
   Result := 0;
@@ -422,14 +429,14 @@ begin
       Exit;
     end;
     l_index := 0;
-    jfirst_N77874 := True;
+    jfirst_N78016 := True;
     while True do
     begin
-      if (not jfirst_N77874) then
+      if (not jfirst_N78016) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N77874 := False;
+      jfirst_N78016 := False;
       if (not (l_index < jr_alen(l_bundleArray))) then
       begin
         Break;
@@ -461,7 +468,7 @@ var
   l_size: Integer;
   l_nextSymbolicName: Integer;
   l_index: Integer;
-  jfirst_N78286: Boolean;
+  jfirst_N78428: Boolean;
 begin
   Result := 0;
   l_symbolicName := p_symbolicName;
@@ -485,14 +492,14 @@ begin
   end;
   l_nextSymbolicName := 0;
   l_index := 0;
-  jfirst_N78286 := True;
+  jfirst_N78428 := True;
   while True do
   begin
-    if (not jfirst_N78286) then
+    if (not jfirst_N78428) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N78286 := False;
+    jfirst_N78428 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -524,7 +531,7 @@ var
   l_symbolicNameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N78859: Boolean;
+  jfirst_N79001: Boolean;
   l_symbolicName: Integer;
 begin
   Result := 0;
@@ -566,14 +573,14 @@ begin
   end;
   l_size := jr_alen(l_symbolicNameArray);
   l_index := 0;
-  jfirst_N78859 := True;
+  jfirst_N79001 := True;
   while True do
   begin
-    if (not jfirst_N78859) then
+    if (not jfirst_N79001) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N78859 := False;
+    jfirst_N79001 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

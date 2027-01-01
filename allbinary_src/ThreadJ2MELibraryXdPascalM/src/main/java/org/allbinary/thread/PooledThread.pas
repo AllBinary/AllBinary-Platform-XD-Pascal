@@ -104,6 +104,11 @@ begin
       begin
         Break;
       end;
+      if (l_task2 = jgetf_NULL_RUNNABLE(PooledThread__uget_threadPool(this))) then
+      begin
+        Result := 0;
+        Exit;
+      end;
       jsetf_runningTask(PooledThread__uget_threadPool(this), 1);
       jm_startTask_1__hO__xRunnable(PooledThread__uget_threadPool(this), l_task2);
       if (jexc <> 0) then

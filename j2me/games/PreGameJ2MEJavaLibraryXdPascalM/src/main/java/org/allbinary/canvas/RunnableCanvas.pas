@@ -251,7 +251,7 @@ begin
   if (RunnableCanvas__uget_running(this) = 0) then
   begin
     RunnableCanvas__uset_thread(this, NullThread__sget_NULL_THREAD());
-    jm_notifyObject_1__hO(RunnableCanvas__uget_threadObjectUtil(this), this);
+    jm_notifyObject_1__hU(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -406,7 +406,7 @@ function RunnableCanvas__m_stopWaiting_0(this: Integer): Integer;
 begin
   Result := 0;
   RunnableCanvas__uset_notified(this, 1);
-  jm_notifyObject_1__hO(RunnableCanvas__uget_threadObjectUtil(this), this);
+  jm_notifyObject_1__hU(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -430,7 +430,7 @@ begin
   begin
     if (l_wait > 0) then
     begin
-      jm_waitObjectFor_2__hOL(RunnableCanvas__uget_threadObjectUtil(this), this, l_wait);
+      jm_waitObjectFor_2__hUL(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this), l_wait);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -439,7 +439,7 @@ begin
     end
     else
     begin
-      jm_waitObject_1__hO(RunnableCanvas__uget_threadObjectUtil(this), this);
+      jm_waitObject_1__hU(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this));
       if (jexc <> 0) then
       begin
         Result := 0;

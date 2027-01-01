@@ -1,6 +1,6 @@
 // jpackage org.allbinary.thread
 // jclass ThreadPool extends Object
-// jfield ThreadPool logUtil commonStrings NULL_RUNNABLE threadPoolStrings threadObjectUtil poolName priority isAlive taskQueue threadID numThreads runningTask
+// jfield ThreadPool lockObject logUtil commonStrings NULL_RUNNABLE threadPoolStrings threadObjectUtil poolName priority isAlive taskQueue threadID numThreads runningTask
 var ThreadPool__sinit: Integer = 0;
 var ThreadPool__sv_ROOT_NAME: Integer = 0;
 function ThreadPool__sget_ROOT_NAME: Integer;
@@ -47,6 +47,12 @@ end;
 function ThreadPool__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  ThreadPool__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   ThreadPool__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -132,7 +138,7 @@ function ThreadPool__m_init_0(this: Integer): Integer;
 var
   l_pooledThread: Integer;
   l_i: Integer;
-  jfirst_N70721: Boolean;
+  jfirst_N70843: Boolean;
 begin
   Result := 0;
   if (ThreadPool__uget_isAlive(this) = 0) then
@@ -146,14 +152,14 @@ begin
     end;
     l_pooledThread := 0;
     l_i := 0;
-    jfirst_N70721 := True;
+    jfirst_N70843 := True;
     while True do
     begin
-      if (not jfirst_N70721) then
+      if (not jfirst_N70843) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N70721 := False;
+      jfirst_N70843 := False;
       if (not (l_i < ThreadPool__uget_numThreads(this))) then
       begin
         Break;
@@ -200,7 +206,7 @@ var
   l_runnable: Integer;
   l_lowerPriorityRunnable: Integer;
   l_index: Integer;
-  jfirst_N71167: Boolean;
+  jfirst_N71289: Boolean;
 begin
   Result := 0;
   l_task := p_task;
@@ -224,14 +230,14 @@ begin
     l_runnable := 0;
     l_lowerPriorityRunnable := jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this));
     l_index := 0;
-    jfirst_N71167 := True;
+    jfirst_N71289 := True;
     while True do
     begin
-      if (not jfirst_N71167) then
+      if (not jfirst_N71289) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N71167 := False;
+      jfirst_N71289 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -276,7 +282,7 @@ begin
         Exit;
       end;
     end;
-    jm_notify_0(this);
+    jm_notify_0(ThreadPool__uget_lockObject(this));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -308,7 +314,7 @@ begin
       Result := 0;
       Exit;
     end;
-    jm_notify_0(this);
+    jm_notify_0(ThreadPool__uget_lockObject(this));
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -329,7 +335,7 @@ begin
       Result := ThreadPool__uget_NULL_RUNNABLE(this);
       Exit;
     end;
-    jm_wait_0(this);
+    jm_wait_0(ThreadPool__uget_lockObject(this));
     if (jexc <> 0) then
     begin
       Break;
@@ -376,6 +382,12 @@ begin
       Result := 0;
       Exit;
     end;
+    jm_notifyAll_0(ThreadPool__uget_lockObject(this));
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
   end;
   Result := 0;
 end;
@@ -389,7 +401,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_notifyAll_0(this);
+  jm_notifyAll_0(ThreadPool__uget_lockObject(this));
   if (jexc <> 0) then
   begin
     Result := 0;

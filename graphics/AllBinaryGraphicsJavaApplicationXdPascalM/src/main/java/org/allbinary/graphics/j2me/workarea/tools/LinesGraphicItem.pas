@@ -1,6 +1,6 @@
 // jpackage org.allbinary.graphics.j2me.workarea.tools
 // jclass LinesGraphicItem extends Object implements GraphicItemInterface
-// jfield LinesGraphicItem logUtil commonStrings gameInputStrings treeNode pointTreeNodeVector currentMousePoint fulcrumPoint active theta color points
+// jfield LinesGraphicItem lockObject logUtil commonStrings gameInputStrings treeNode pointTreeNodeVector currentMousePoint fulcrumPoint active theta color points
 var LinesGraphicItem__sinit: Integer = 0;
 var LinesGraphicItem__sv_RECT: Integer = 0;
 function LinesGraphicItem__sget_RECT: Integer;
@@ -122,6 +122,12 @@ end;
 function LinesGraphicItem__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  LinesGraphicItem__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   LinesGraphicItem__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -227,7 +233,7 @@ var
   l_lineNodes: Integer;
   l_numberOfLines: Integer;
   l_index: Integer;
-  jfirst_N80237: Boolean;
+  jfirst_N80343: Boolean;
   l_lineNode: Integer;
   l_pointNodes: Integer;
   l_pointOneNode: Integer;
@@ -268,14 +274,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N80237 := True;
+  jfirst_N80343 := True;
   while True do
   begin
-    if (not jfirst_N80237) then
+    if (not jfirst_N80343) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80237 := False;
+    jfirst_N80343 := False;
     if (not (l_index < l_numberOfLines)) then
     begin
       Break;
@@ -642,6 +648,7 @@ begin
   end;
   Result := l_point;
   Exit;
+  Result := 0;
 end;
 function LinesGraphicItem__m_isActive_0(this: Integer): Integer;
 begin
@@ -666,7 +673,7 @@ var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N83570: Boolean;
+  jfirst_N83730: Boolean;
   l_point: Integer;
 begin
   Result := 0;
@@ -678,14 +685,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N83570 := True;
+  jfirst_N83730 := True;
   while True do
   begin
-    if (not jfirst_N83570) then
+    if (not jfirst_N83730) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N83570 := False;
+    jfirst_N83730 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -774,7 +781,7 @@ var
   l_size: Integer;
   l_firstPoint: Integer;
   l_index: Integer;
-  jfirst_N84966: Boolean;
+  jfirst_N85126: Boolean;
   l_secondPoint: Integer;
   l_e: Integer;
 begin
@@ -833,14 +840,14 @@ begin
       end;
     end;
     l_index := 1;
-    jfirst_N84966 := True;
+    jfirst_N85126 := True;
     while True do
     begin
-      if (not jfirst_N84966) then
+      if (not jfirst_N85126) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N84966 := False;
+      jfirst_N85126 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

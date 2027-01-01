@@ -128,7 +128,7 @@ begin
         Result := 0;
         Exit;
       end;
-      l_maxTextureSize := jr_newArray(1);
+      l_maxTextureSize := jr_newWords(1);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -213,7 +213,7 @@ begin
         Result := 0;
         Exit;
       end;
-      l_maxTextureSize := jr_newArray(1);
+      l_maxTextureSize := jr_newWords(1);
       if (jexc <> 0) then
       begin
         Result := 0;

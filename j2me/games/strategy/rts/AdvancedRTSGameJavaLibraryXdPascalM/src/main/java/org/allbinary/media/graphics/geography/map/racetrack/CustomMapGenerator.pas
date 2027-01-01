@@ -59,7 +59,7 @@ begin
     Result := 0;
     Exit;
   end;
-  CustomMapGenerator__uset_customMapArray(this, jr_newArray2(jr_alen(l_mapArray), l_size2));
+  CustomMapGenerator__uset_customMapArray(this, jr_newWords2(jr_alen(l_mapArray), l_size2));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -96,9 +96,9 @@ var
   l_mapArray: Integer;
   l_startIndex2: Integer;
   l_index: Integer;
-  jfirst_N77467: Boolean;
+  jfirst_N77484: Boolean;
   l_index2: Integer;
-  jfirst_N77475: Boolean;
+  jfirst_N77492: Boolean;
 begin
   Result := 0;
   l_mapArray := jm_getMapArray_0(jm_getRaceTrackData_0(CustomMapGenerator__uget_raceTrackGeographicMap(this)));
@@ -114,27 +114,27 @@ begin
     Exit;
   end;
   l_index := (jr_alen(l_mapArray) - 1);
-  jfirst_N77467 := True;
+  jfirst_N77484 := True;
   while True do
   begin
-    if (not jfirst_N77467) then
+    if (not jfirst_N77484) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N77467 := False;
+    jfirst_N77484 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
     end;
     l_index2 := l_startIndex2;
-    jfirst_N77475 := True;
+    jfirst_N77492 := True;
     while True do
     begin
-      if (not jfirst_N77475) then
+      if (not jfirst_N77492) then
       begin
         l_index2 := (l_index2 - 1);
       end;
-      jfirst_N77475 := False;
+      jfirst_N77492 := False;
       if (not (l_index2 >= 0)) then
       begin
         Break;

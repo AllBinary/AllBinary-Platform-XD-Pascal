@@ -1,6 +1,6 @@
 // jpackage org.allbinary.data.tree.dom.document
 // jclass XmlDocumentHelper extends Object
-// jfield XmlDocumentHelper logUtil INDENT_NUMBER indent ignoreDeclaration
+// jfield XmlDocumentHelper lockObject logUtil INDENT_NUMBER indent ignoreDeclaration
 var XmlDocumentHelper__sinit: Integer = 0;
 var XmlDocumentHelper__sv_instance: Integer = 0;
 function XmlDocumentHelper__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function XmlDocumentHelper__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  XmlDocumentHelper__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   XmlDocumentHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -249,7 +255,7 @@ var
   l_streamResult: Integer;
   l_copyTransformerFactory: Integer;
   l_copyTransformer: Integer;
-  jreturn_N73359: Integer;
+  jreturn_N73507: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -287,12 +293,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N73359 := jm_toString_0(l_byteArrayOutputStream);
+    jreturn_N73507 := jm_toString_0(l_byteArrayOutputStream);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N73359;
+    Result := jreturn_N73507;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

@@ -1,7 +1,21 @@
 // jpackage org.allbinary.game.score
 // jclass RecordStoreHighScores extends HighScores
-// jfield RecordStoreHighScores logUtil commonStrings platformRecordIdUtil tsUtil RECORD_ID MAXHIGHSCORES gameInfo abeClientInformation recordComparatorInterface
+// jfield RecordStoreHighScores lockObject logUtil commonStrings platformRecordIdUtil tsUtil RECORD_ID MAXHIGHSCORES gameInfo abeClientInformation recordComparatorInterface
 var RecordStoreHighScores__sinit: Integer = 0;
+var RecordStoreHighScores__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function RecordStoreHighScores__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  RecordStoreHighScores__clinit();
+  Result := RecordStoreHighScores__sv_CLASS_LOCK_OBJECT;
+end;
+function RecordStoreHighScores__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  RecordStoreHighScores__clinit();
+  RecordStoreHighScores__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var RecordStoreHighScores__sv_hashTable: Integer = 0;
 function RecordStoreHighScores__sget_hashTable: Integer;
 begin
@@ -26,12 +40,19 @@ begin
   end;
   RecordStoreHighScores__sinit := 1;
   HighScores__clinit();
+  RecordStoreHighScores__sv_CLASS_LOCK_OBJECT := SynchObject__new_0();
   RecordStoreHighScores__sv_hashTable := jm_createHashtable_0(StdUtil__s_getInstance_0());
   Result := 0;
 end;
 function RecordStoreHighScores__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  RecordStoreHighScores__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   RecordStoreHighScores__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -163,6 +184,7 @@ begin
   end;
   Result := l_highScoresCanBeNull;
   Exit;
+  Result := 0;
 end;
 function RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface(this: Integer; p_abeClientInformation: Integer): Integer;
 var
@@ -180,7 +202,7 @@ var
   l_highScoreBytes: Integer;
   l_recordId: Integer;
   l_e: Integer;
-  jsave_N75307: Integer;
+  jsave_N75499: Integer;
 begin
   Result := 0;
   l_newHighScore := p_newHighScore;
@@ -260,7 +282,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N75307 := jexc;
+  jsave_N75499 := jexc;
   jexc := 0;
   while True do
   begin
@@ -297,7 +319,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N75307;
+    jexc := jsave_N75499;
   end;
   if (jexc <> 0) then
   begin
@@ -320,7 +342,7 @@ var
   l_nextScore: Integer;
   l_nextCurrentHighScore: Integer;
   l_e: Integer;
-  jsave_N76389: Integer;
+  jsave_N76591: Integer;
 begin
   Result := 0;
   l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
@@ -431,7 +453,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N76389 := jexc;
+  jsave_N76591 := jexc;
   jexc := 0;
   while True do
   begin
@@ -468,7 +490,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N76389;
+    jexc := jsave_N76591;
   end;
   if (jexc <> 0) then
   begin
@@ -492,10 +514,10 @@ var
   l_size: Integer;
   l_lastIndex: Integer;
   l_index: Integer;
-  jfirst_N78983: Boolean;
+  jfirst_N79185: Boolean;
   l_highScore: Integer;
   l_e: Integer;
-  jsave_N77952: Integer;
+  jsave_N78154: Integer;
 begin
   Result := 0;
   l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
@@ -572,14 +594,14 @@ begin
           end;
           l_lastIndex := l_size;
           l_index := 0;
-          jfirst_N78983 := True;
+          jfirst_N79185 := True;
           while True do
           begin
-            if (not jfirst_N78983) then
+            if (not jfirst_N79185) then
             begin
               l_index := (l_index + 1);
             end;
-            jfirst_N78983 := False;
+            jfirst_N79185 := False;
             if (not (l_index < l_size)) then
             begin
               Break;
@@ -677,7 +699,7 @@ begin
       Exit;
     end;
   end;
-  jsave_N77952 := jexc;
+  jsave_N78154 := jexc;
   jexc := 0;
   while True do
   begin
@@ -714,7 +736,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N77952;
+    jexc := jsave_N78154;
   end;
   if (jexc <> 0) then
   begin
@@ -747,14 +769,14 @@ end;
 function RecordStoreHighScores__m_isBestScore_1__pO__xHighScore(this: Integer; p_newHighScore: Integer): Integer;
 var
   l_newHighScore: Integer;
-  jreturn_N80533: Integer;
+  jreturn_N80743: Integer;
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N80206: Boolean;
+  jfirst_N80416: Boolean;
   l_highScore: Integer;
-  jreturn_N80412: Integer;
-  jreturn_N80585: Integer;
+  jreturn_N80622: Integer;
+  jreturn_N80795: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -768,12 +790,12 @@ begin
       begin
         Break;
       end;
-      jreturn_N80533 := 1;
+      jreturn_N80743 := 1;
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N80533;
+      Result := jreturn_N80743;
       Exit;
     end
     else
@@ -789,14 +811,14 @@ begin
         Break;
       end;
       l_index := 0;
-      jfirst_N80206 := True;
+      jfirst_N80416 := True;
       while True do
       begin
-        if (not jfirst_N80206) then
+        if (not jfirst_N80416) then
         begin
           l_index := (l_index + 1);
         end;
-        jfirst_N80206 := False;
+        jfirst_N80416 := False;
         if (not (l_index < l_size)) then
         begin
           Break;
@@ -813,12 +835,12 @@ begin
           begin
             Break;
           end;
-          jreturn_N80412 := 1;
+          jreturn_N80622 := 1;
           if (jexc <> 0) then
           begin
             Break;
           end;
-          Result := jreturn_N80412;
+          Result := jreturn_N80622;
           Exit;
         end;
       end;
@@ -832,12 +854,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N80585 := 0;
+    jreturn_N80795 := 0;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N80585;
+    Result := jreturn_N80795;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -870,7 +892,7 @@ var
   l_list: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N80957: Boolean;
+  jfirst_N81177: Boolean;
   l_highScore: Integer;
 begin
   Result := 0;
@@ -899,14 +921,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N80957 := True;
+  jfirst_N81177 := True;
   while True do
   begin
-    if (not jfirst_N80957) then
+    if (not jfirst_N81177) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N80957 := False;
+    jfirst_N81177 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

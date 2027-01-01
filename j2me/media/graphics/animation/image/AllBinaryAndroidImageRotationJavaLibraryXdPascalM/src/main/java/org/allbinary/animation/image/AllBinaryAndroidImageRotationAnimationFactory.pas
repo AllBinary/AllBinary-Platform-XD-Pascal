@@ -200,51 +200,38 @@ begin
   end;
   Result := this;
 end;
-function AllBinaryAndroidImageRotationAnimationFactory__m_getCanvasImage_0(this: Integer): Integer;
-var
-  l_features: Integer;
-begin
-  Result := 0;
-  l_features := Features__s_getInstance_0();
-  if (jexc <> 0) then
-  begin
-    Result := 0;
-    Exit;
-  end;
-  if ((AllBinaryAndroidImageRotationAnimationFactory__uget_resizeCanvasForRotation(this) <> 0) and (jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) = 0)) then
-  begin
-    Result := jm_createImageScale_3__hUDZ(ImageCopyUtil__s_getInstance_0(), jm_getImage_0(this), 1069044204, 0);
-    Exit;
-  end
-  else
-  begin
-    Result := jm_getImage_0(this);
-    Exit;
-  end;
-  Result := 0;
-end;
 function AllBinaryAndroidImageRotationAnimationFactory__m_getInstance_1__pI(this: Integer; p_instanceId: Integer): Integer;
 var
   l_instanceId: Integer;
-  l_canvasImage: Integer;
-  l_scaledImage: Integer;
-  l_copyOfScaledImage: Integer;
+  l_sprite: Integer;
+  l_canvas: Integer;
+  l_copy: Integer;
+  l_dx: Integer;
+  l_dy: Integer;
 begin
   Result := 0;
   l_instanceId := p_instanceId;
-  l_canvasImage := jm_getCanvasImage_0(this);
+  l_sprite := jm_createImage_5__hUIIII(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), jm_getImage_0(this), jgetf_width(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties(this)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_scaledImage := jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_canvasImage, jgetf_width(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties(this)));
-  if (jexc <> 0) then
+  l_canvas := 0;
+  if ((AllBinaryAndroidImageRotationAnimationFactory__uget_resizeCanvasForRotation(this) <> 0) and (jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) = 0)) then
   begin
-    Result := 0;
-    Exit;
+    l_canvas := jm_createImageScale_3__hODZ__xImage_float_boolean(ImageCopyUtil__s_getInstance_0(), l_sprite, 1069044204, 0);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+  end
+  else
+  begin
+    l_canvas := l_sprite;
   end;
-  l_copyOfScaledImage := jm_createImage_1__hO__xImage(ImageCopyUtil__s_getInstance_0(), l_scaledImage);
+  l_copy := jm_createImage_1__hO__xImage(ImageCopyUtil__s_getInstance_0(), l_canvas);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -258,14 +245,25 @@ begin
       Result := 0;
       Exit;
     end;
-    Result := AllBinaryAdjustedAndroidImageRotationAnimation__new_7(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI(AllBinaryAndroidImageRotationAnimationFactory__uget_angleIncrement(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(AllBinaryAndroidImageRotationAnimationFactory__uget_animationBehaviorFactory(this)));
-    Exit;
-  end
-  else
+  end;
+  l_dx := (jgetf_dx(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) - jidiv(((jm_getWidth_0(l_canvas) - jm_getWidth_0(l_sprite))), 2));
+  if (jexc <> 0) then
   begin
-    Result := AllBinaryFlickerAndroidImageRotationAnimation__new_5(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI(AllBinaryAndroidImageRotationAnimationFactory__uget_angleIncrement(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(AllBinaryAndroidImageRotationAnimationFactory__uget_animationBehaviorFactory(this)));
+    Result := 0;
     Exit;
   end;
-  Result := 0;
+  l_dy := (jgetf_dy(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) - jidiv(((jm_getHeight_0(l_canvas) - jm_getHeight_0(l_sprite))), 2));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  if ((l_dx <> 0) or (l_dy <> 0)) then
+  begin
+    Result := AllBinaryAdjustedAndroidImageRotationAnimation__new_7(l_canvas, l_copy, AngleInfo__s_getInstance_1__hI(AllBinaryAndroidImageRotationAnimationFactory__uget_angleIncrement(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), l_dx, l_dy, jm_getOrCreateInstance_0(AllBinaryAndroidImageRotationAnimationFactory__uget_animationBehaviorFactory(this)));
+    Exit;
+  end;
+  Result := AllBinaryFlickerAndroidImageRotationAnimation__new_5(l_canvas, l_copy, AngleInfo__s_getInstance_1__hI(AllBinaryAndroidImageRotationAnimationFactory__uget_angleIncrement(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(AllBinaryAndroidImageRotationAnimationFactory__uget_animationBehaviorFactory(this)));
+  Exit;
 end;
 

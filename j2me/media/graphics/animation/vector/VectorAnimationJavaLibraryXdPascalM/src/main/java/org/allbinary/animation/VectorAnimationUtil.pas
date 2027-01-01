@@ -208,7 +208,7 @@ begin
     begin
       Break;
     end;
-    jr_aset(l_points, l_index, jr_newArray2(jr_alen(l_framePoints), 2));
+    jr_aset(l_points, l_index, jr_newWords2(jr_alen(l_framePoints), 2));
     if (jexc <> 0) then
     begin
       Break;
@@ -261,7 +261,7 @@ var
 begin
   Result := 0;
   l_list := p_list;
-  l_points := jr_newArray2(jm_size_0(l_list), 2);
+  l_points := jr_newWords2(jm_size_0(l_list), 2);
   if (jexc <> 0) then
   begin
     Result := 0;

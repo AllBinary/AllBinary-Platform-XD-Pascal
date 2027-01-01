@@ -1,6 +1,6 @@
 // jpackage org.allbinary.game.score.remote
 // jclass RemoteHighScoresSubmissionProcessor extends Object implements RemoteHighScoresSubmissionProcessorInterface
-// jfield RemoteHighScoresSubmissionProcessor logUtil commonStrings noCrypt
+// jfield RemoteHighScoresSubmissionProcessor lockObject logUtil commonStrings noCrypt
 var RemoteHighScoresSubmissionProcessor__sinit: Integer = 0;
 function RemoteHighScoresSubmissionProcessor__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function RemoteHighScoresSubmissionProcessor__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  RemoteHighScoresSubmissionProcessor__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   RemoteHighScoresSubmissionProcessor__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin

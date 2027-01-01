@@ -107,6 +107,7 @@ begin
   Result := 0;
   Result := MotionRectanglesWorker__uget_running(this);
   Exit;
+  Result := 0;
 end;
 function MotionRectanglesWorker__m_setRunning_1__pZ(this: Integer; p_running: Integer): Integer;
 var

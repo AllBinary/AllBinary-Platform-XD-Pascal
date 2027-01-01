@@ -1,6 +1,20 @@
 // jpackage org.allbinary.logic.communication.log.config.type
 // jclass LogConfigTypes extends Object
 var LogConfigTypes__sinit: Integer = 0;
+var LogConfigTypes__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function LogConfigTypes__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  LogConfigTypes__clinit();
+  Result := LogConfigTypes__sv_CLASS_LOCK_OBJECT;
+end;
+function LogConfigTypes__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  LogConfigTypes__clinit();
+  LogConfigTypes__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION: Integer = 0;
 function LogConfigTypes__sget_JSP_ERROR_NO_FUNCTION: Integer;
 begin
@@ -39,6 +53,7 @@ begin
   end;
   LogConfigTypes__sinit := 1;
   Object__clinit();
+  LogConfigTypes__sv_CLASS_LOCK_OBJECT := Object__new_0();
   LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION := jr_str(jls_81686c719f8642a1);
   LogConfigTypes__sv_LOGGING := BasicArrayListD__new_0();
   LogConfigTypes__s_init_0();
@@ -162,7 +177,7 @@ var
   l_size: Integer;
   l_logConfigType: Integer;
   l_index: Integer;
-  jfirst_N70397: Boolean;
+  jfirst_N70551: Boolean;
 begin
   Result := 0;
   LogConfigTypes__clinit();
@@ -203,14 +218,14 @@ begin
   end;
   l_logConfigType := 0;
   l_index := 0;
-  jfirst_N70397 := True;
+  jfirst_N70551 := True;
   while True do
   begin
-    if (not jfirst_N70397) then
+    if (not jfirst_N70551) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70397 := False;
+    jfirst_N70551 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

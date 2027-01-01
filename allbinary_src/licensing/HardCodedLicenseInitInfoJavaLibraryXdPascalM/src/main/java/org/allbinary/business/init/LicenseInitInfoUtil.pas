@@ -1,6 +1,6 @@
 // jpackage org.allbinary.business.init
 // jclass LicenseInitInfoUtil extends Object
-// jfield LicenseInitInfoUtil INITFILENAME ABOUT PRIVACY_POLICY OFFICIAL_ALLBINARY_SERVICES_SERVER
+// jfield LicenseInitInfoUtil lockObject INITFILENAME ABOUT PRIVACY_POLICY OFFICIAL_ALLBINARY_SERVICES_SERVER
 var LicenseInitInfoUtil__sinit: Integer = 0;
 var LicenseInitInfoUtil__sv_instance: Integer = 0;
 function LicenseInitInfoUtil__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function LicenseInitInfoUtil__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  LicenseInitInfoUtil__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   LicenseInitInfoUtil__uset_INITFILENAME(this, jr_str(jls_243c1fd5a0a688e9));
   if (jexc <> 0) then
   begin
@@ -113,6 +119,7 @@ begin
   Result := 0;
   Result := jm_readAgain_1__hI(this, 0);
   Exit;
+  Result := 0;
 end;
 function LicenseInitInfoUtil__m_readAgain_1__pI(this: Integer; p_initializeCounter: Integer): Integer;
 var
@@ -141,6 +148,7 @@ begin
   end;
   Result := l_licenseInitInfo;
   Exit;
+  Result := 0;
 end;
 // jstr jls_243c1fd5a0a688e9 "licenseinitdata.dat"
 // jstr jls_46b3931b9959c927 "about"

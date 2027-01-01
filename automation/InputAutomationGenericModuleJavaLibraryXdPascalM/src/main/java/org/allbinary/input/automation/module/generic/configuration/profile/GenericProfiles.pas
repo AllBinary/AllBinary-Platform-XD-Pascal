@@ -105,7 +105,7 @@ begin
   end;
   if (jm_isFile_0(File__new_1(l_fileName)) <> 0) then
   begin
-    l_bytes := jr_newArray(100000);
+    l_bytes := jr_newWords(100000);
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -215,7 +215,7 @@ var
   l_node: Integer;
   l_nodeList: Integer;
   l_index: Integer;
-  jfirst_N74869: Boolean;
+  jfirst_N74896: Boolean;
   l_profileNameNode: Integer;
   l_genericProfile: Integer;
 begin
@@ -228,14 +228,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N74869 := True;
+  jfirst_N74896 := True;
   while True do
   begin
-    if (not jfirst_N74869) then
+    if (not jfirst_N74896) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74869 := False;
+    jfirst_N74896 := False;
     if (not (l_index < jm_getLength_0(l_nodeList))) then
     begin
       Break;
@@ -381,7 +381,7 @@ var
   l_nameArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N76173: Boolean;
+  jfirst_N76200: Boolean;
   l_genericProfile: Integer;
 begin
   Result := 0;
@@ -406,14 +406,14 @@ begin
   end;
   l_size := jr_alen(l_nameArray);
   l_index := 0;
-  jfirst_N76173 := True;
+  jfirst_N76200 := True;
   while True do
   begin
-    if (not jfirst_N76173) then
+    if (not jfirst_N76200) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76173 := False;
+    jfirst_N76200 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

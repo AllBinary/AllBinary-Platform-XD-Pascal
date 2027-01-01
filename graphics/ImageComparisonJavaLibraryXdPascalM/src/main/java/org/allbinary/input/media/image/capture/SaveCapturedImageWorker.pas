@@ -69,6 +69,7 @@ begin
   Result := 0;
   Result := SaveCapturedImageWorker__uget_running(this);
   Exit;
+  Result := 0;
 end;
 function SaveCapturedImageWorker__m_setRunning_1__pZ(this: Integer; p_running: Integer): Integer;
 var

@@ -1,0 +1,22 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameFontSwtJavaLibraryXdPascal</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <packaging>jar</packaging>
+    <!-- The desktop linker resolves the SWT and MicroEmulator providers for this module. -->
+    <build>
+        <resources>
+            <resource>
+                <directory>src/main/java</directory>
+                <targetPath>META-INF/xdpascal/src</targetPath>
+                <includes><include>**/*.pas</include></includes>
+            </resource>
+            <resource>
+                <directory>src/main/java</directory>
+                <targetPath>META-INF/xdpascal/modules/${project.artifactId}</targetPath>
+                <includes><include>**/*.pas</include></includes>
+            </resource>
+        </resources>
+    </build>
+</project>

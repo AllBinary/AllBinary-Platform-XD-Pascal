@@ -1,6 +1,20 @@
 // jpackage org.allbinary.logic.communication.log.config
 // jclass LoggingInitInfo extends Object
 var LoggingInitInfo__sinit: Integer = 0;
+var LoggingInitInfo__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function LoggingInitInfo__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  LoggingInitInfo__clinit();
+  Result := LoggingInitInfo__sv_CLASS_LOCK_OBJECT;
+end;
+function LoggingInitInfo__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  LoggingInitInfo__clinit();
+  LoggingInitInfo__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var LoggingInitInfo__sv_INITFILENAME: Integer = 0;
 function LoggingInitInfo__sget_INITFILENAME: Integer;
 begin
@@ -67,6 +81,7 @@ begin
   end;
   LoggingInitInfo__sinit := 1;
   Object__clinit();
+  LoggingInitInfo__sv_CLASS_LOCK_OBJECT := Object__new_0();
   LoggingInitInfo__sv_INITFILENAME := jr_str(jls_20bb7edb0043ab35);
   LoggingInitInfo__sv_PACKAGE := jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0());
   LoggingInitInfo__sv_logConfigInfoList := 0;
@@ -140,6 +155,7 @@ begin
   end;
   Result := l_document;
   Exit;
+  Result := 0;
 end;
 function LoggingInitInfo__s_write_0: Integer;
 var
@@ -178,7 +194,7 @@ var
   l_logConfigNodeVector: Integer;
   l_size: Integer;
   l_i: Integer;
-  jfirst_N73374: Boolean;
+  jfirst_N73564: Boolean;
   l_node: Integer;
   l_logConfigInfo: Integer;
   l_e: Integer;
@@ -218,14 +234,14 @@ begin
       Break;
     end;
     l_i := 0;
-    jfirst_N73374 := True;
+    jfirst_N73564 := True;
     while True do
     begin
-      if (not jfirst_N73374) then
+      if (not jfirst_N73564) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N73374 := False;
+      jfirst_N73564 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -307,18 +323,18 @@ begin
 end;
 function LoggingInitInfo__m_isValid_0(this: Integer): Integer;
 var
-  jreturn_N73973: Integer;
+  jreturn_N74224: Integer;
   l_e: Integer;
 begin
   Result := 0;
   while True do
   begin
-    jreturn_N73973 := 1;
+    jreturn_N74224 := 1;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N73973;
+    Result := jreturn_N74224;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -358,7 +374,7 @@ var
   l_allLogTypeVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N74333: Boolean;
+  jfirst_N74607: Boolean;
   l_logConfigInfo: Integer;
   l_logTypeVector: Integer;
 begin
@@ -383,14 +399,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N74333 := True;
+  jfirst_N74607 := True;
   while True do
   begin
-    if (not jfirst_N74333) then
+    if (not jfirst_N74607) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74333 := False;
+    jfirst_N74607 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -427,7 +443,7 @@ var
   l_allLogTypeVector: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N74767: Boolean;
+  jfirst_N75041: Boolean;
   l_logConfigInfo: Integer;
   l_logTypeVector: Integer;
 begin
@@ -452,14 +468,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N74767 := True;
+  jfirst_N75041 := True;
   while True do
   begin
-    if (not jfirst_N74767) then
+    if (not jfirst_N75041) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74767 := False;
+    jfirst_N75041 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -500,7 +516,7 @@ end;
 function LoggingInitInfo__m_toString_0(this: Integer): Integer;
 var
   l_document: Integer;
-  jreturn_N75211: Integer;
+  jreturn_N75485: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -511,12 +527,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N75211 := XmlDocumentHelper__s_toString_1__hO__xDocument(l_document);
+    jreturn_N75485 := XmlDocumentHelper__s_toString_1__hO__xDocument(l_document);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N75211;
+    Result := jreturn_N75485;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

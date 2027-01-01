@@ -92,7 +92,7 @@ var
   l_size: Integer;
   l_current: Integer;
   l_i: Integer;
-  jfirst_N73762: Boolean;
+  jfirst_N73772: Boolean;
   l_file: Integer;
   l_e: Integer;
 begin
@@ -134,7 +134,7 @@ begin
     begin
       Break;
     end;
-    l_byteArray := jr_newArray(16384);
+    l_byteArray := jr_newWords(16384);
     if (jexc <> 0) then
     begin
       Break;
@@ -147,14 +147,14 @@ begin
     end;
     l_current := 0;
     l_i := 0;
-    jfirst_N73762 := True;
+    jfirst_N73772 := True;
     while True do
     begin
-      if (not jfirst_N73762) then
+      if (not jfirst_N73772) then
       begin
         l_i := (l_i + 1);
       end;
-      jfirst_N73762 := False;
+      jfirst_N73772 := False;
       if (not (l_i < l_size)) then
       begin
         Break;
@@ -282,13 +282,13 @@ var
   l_entryName: Integer;
   l_entryFile: Integer;
   l_dataOutputStream: Integer;
-  jsave_N74718: Integer;
+  jsave_N74728: Integer;
 begin
   Result := 0;
   l_path := p_path;
   l_zipFile := p_zipFile;
   l_fileName := p_fileName;
-  l_buffer := jr_newArray(16384);
+  l_buffer := jr_newWords(16384);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -405,7 +405,7 @@ begin
     end;
     Break;
   end;
-  jsave_N74718 := jexc;
+  jsave_N74728 := jexc;
   jexc := 0;
   jm_close_1__hO__xZipInputStream(StreamUtil__s_getInstance_0(), l_inputStream);
   if (jexc <> 0) then
@@ -415,7 +415,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N74718;
+    jexc := jsave_N74728;
   end;
   if (jexc <> 0) then
   begin

@@ -1018,7 +1018,7 @@ var
   l_items: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N112591: Boolean;
+  jfirst_N112816: Boolean;
   l_formType: Integer;
   l_rectangle: Integer;
 begin
@@ -1055,14 +1055,14 @@ begin
   end;
   l_size := jr_alen(l_items);
   l_index := 0;
-  jfirst_N112591 := True;
+  jfirst_N112816 := True;
   while True do
   begin
-    if (not jfirst_N112591) then
+    if (not jfirst_N112816) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N112591 := False;
+    jfirst_N112816 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -1340,6 +1340,8 @@ begin
   Result := 0;
 end;
 function AllBinaryGameCanvas__m_close_0(this: Integer): Integer;
+var
+  l_popupMenuInputProcessor: Integer;
 begin
   Result := 0;
   jm_removeListener_1__hO(AllBinaryGameCanvas__uget_basicMotionGesturesHandler(this), AllBinaryGameCanvas__uget_menuInputProcessor(this));
@@ -1353,6 +1355,27 @@ begin
   begin
     Result := 0;
     Exit;
+  end;
+  l_popupMenuInputProcessor := jm_getPopupMenuInputProcessor_0(this);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  if (l_popupMenuInputProcessor <> AllBinaryGameCanvas__uget_menuInputProcessor(this)) then
+  begin
+    jm_removeListener_1__hO__xBasicMenuInputProcessor(AllBinaryGameCanvas__uget_basicMotionGesturesHandler(this), l_popupMenuInputProcessor);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
+    jm_removeListener_1__hO__xBasicMenuInputProcessor(AllBinaryGameCanvas__uget_gameKeyEventHandler(this), l_popupMenuInputProcessor);
+    if (jexc <> 0) then
+    begin
+      Result := 0;
+      Exit;
+    end;
   end;
   jm_clear_0(AllBinaryGameCanvas__uget_primaryPlayerQueue(this));
   if (jexc <> 0) then
@@ -2148,6 +2171,7 @@ begin
   Result := 0;
   Result := AllBinaryGameCanvas__uget_gameOver(this);
   Exit;
+  Result := 0;
 end;
 function AllBinaryGameCanvas__m_setGameOver_1__pZ(this: Integer; p_gameOver: Integer): Integer;
 var
@@ -2332,7 +2356,7 @@ end;
 function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this: Integer): Integer;
 var
   l_index: Integer;
-  jfirst_N121432: Boolean;
+  jfirst_N121899: Boolean;
   l_playerGameInput: Integer;
 begin
   Result := 0;
@@ -2343,14 +2367,14 @@ begin
     Exit;
   end;
   l_index := (jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1);
-  jfirst_N121432 := True;
+  jfirst_N121899 := True;
   while True do
   begin
-    if (not jfirst_N121432) then
+    if (not jfirst_N121899) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N121432 := False;
+    jfirst_N121899 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -2729,7 +2753,7 @@ function AllBinaryGameCanvas__m_buildGame2_0(this: Integer): Integer;
 var
   l_playerGameInput: Integer;
   l_index: Integer;
-  jfirst_N124028: Boolean;
+  jfirst_N124495: Boolean;
 begin
   Result := 0;
   PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUTS(AllBinaryGameCanvas__uget_gameInputStrings(this))), jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)))), this, AllBinaryGameCanvas__uget_BUILD_GAME(this));
@@ -2740,14 +2764,14 @@ begin
   end;
   l_playerGameInput := 0;
   l_index := (jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1);
-  jfirst_N124028 := True;
+  jfirst_N124495 := True;
   while True do
   begin
-    if (not jfirst_N124028) then
+    if (not jfirst_N124495) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N124028 := False;
+    jfirst_N124495 := False;
     if (not (l_index >= 0)) then
     begin
       Break;
@@ -3293,7 +3317,7 @@ end;
 function AllBinaryGameCanvas__m_notifyDonePainting_0(this: Integer): Integer;
 begin
   Result := 0;
-  jm_notifyObject_1__hO(AllBinaryGameCanvas__uget_threadObjectUtil(this), this);
+  jm_notifyObject_1__hU(AllBinaryGameCanvas__uget_threadObjectUtil(this), AllBinaryGameCanvas__uget_lockObject(this));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -3963,19 +3987,19 @@ function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this: Integer): Integ
 var
   l_playerGameInput: Integer;
   l_index: Integer;
-  jfirst_N133427: Boolean;
+  jfirst_N133910: Boolean;
 begin
   Result := 0;
   l_playerGameInput := 0;
   l_index := (jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1);
-  jfirst_N133427 := True;
+  jfirst_N133910 := True;
   while True do
   begin
-    if (not jfirst_N133427) then
+    if (not jfirst_N133910) then
     begin
       l_index := (l_index - 1);
     end;
-    jfirst_N133427 := False;
+    jfirst_N133910 := False;
     if (not (l_index >= 0)) then
     begin
       Break;

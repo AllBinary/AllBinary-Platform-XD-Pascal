@@ -1,6 +1,6 @@
 // jpackage org.allbinary.business.user.commerce.money.payment.gateway.processor
 // jclass PaymentProcessorInterfaceFactory extends Object
-// jfield PaymentProcessorInterfaceFactory logUtil
+// jfield PaymentProcessorInterfaceFactory lockObject logUtil
 var PaymentProcessorInterfaceFactory__sinit: Integer = 0;
 var PaymentProcessorInterfaceFactory__sv_instance: Integer = 0;
 function PaymentProcessorInterfaceFactory__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function PaymentProcessorInterfaceFactory__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  PaymentProcessorInterfaceFactory__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   PaymentProcessorInterfaceFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -81,7 +87,7 @@ var
   l_gatewayName: Integer;
   l_paymentType: Integer;
   l_paymentProcessorInterfaceFactoryInterface: Integer;
-  jreturn_N71060: Integer;
+  jreturn_N71157: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -111,12 +117,12 @@ begin
       begin
         Break;
       end;
-      jreturn_N71060 := jm_getInstance_2__hOO__xTransformInfoInterface_PaymentTransactionInterface(l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface);
+      jreturn_N71157 := jm_getInstance_2__hOO__xTransformInfoInterface_PaymentTransactionInterface(l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface);
       if (jexc <> 0) then
       begin
         Break;
       end;
-      Result := jreturn_N71060;
+      Result := jreturn_N71157;
       Exit;
     end;
     jthrow(Exception__new_1(jr_str(jls_8b204309396ea536)));

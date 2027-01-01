@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.system.security.licensing
 // jclass LicenseClientAndServerTest extends Object
-// jfield LicenseClientAndServerTest logUtil vector
+// jfield LicenseClientAndServerTest lockObject logUtil vector
 var LicenseClientAndServerTest__sinit: Integer = 0;
 function LicenseClientAndServerTest__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function LicenseClientAndServerTest__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  LicenseClientAndServerTest__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   LicenseClientAndServerTest__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -35,7 +41,7 @@ function LicenseClientAndServerTest__init_1(this: Integer; p_options: Integer): 
 var
   l_options: Integer;
   l_index: Integer;
-  jfirst_N70232: Boolean;
+  jfirst_N70321: Boolean;
   l_file: Integer;
   l_reader: Integer;
   l_lineNumberReader: Integer;
@@ -56,14 +62,14 @@ begin
     Exit;
   end;
   l_index := 1;
-  jfirst_N70232 := True;
+  jfirst_N70321 := True;
   while True do
   begin
-    if (not jfirst_N70232) then
+    if (not jfirst_N70321) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N70232 := False;
+    jfirst_N70321 := False;
     if (not (l_index < jr_alen(l_options))) then
     begin
       Break;
@@ -140,7 +146,7 @@ var
   l_RESULT: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N70981: Boolean;
+  jfirst_N71078: Boolean;
   l_serverName: Integer;
   l_licenseInitInfo: Integer;
   l_abeClientInformation: Integer;
@@ -172,14 +178,14 @@ begin
       Break;
     end;
     l_index := 0;
-    jfirst_N70981 := True;
+    jfirst_N71078 := True;
     while True do
     begin
-      if (not jfirst_N70981) then
+      if (not jfirst_N71078) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N70981 := False;
+      jfirst_N71078 := False;
       if (not (l_index < l_size)) then
       begin
         Break;

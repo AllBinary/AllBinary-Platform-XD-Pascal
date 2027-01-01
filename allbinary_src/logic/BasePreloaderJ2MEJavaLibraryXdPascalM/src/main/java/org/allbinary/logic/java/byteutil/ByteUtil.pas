@@ -79,7 +79,7 @@ begin
   Result := 0;
   l_array := p_array;
   l_mask := p_mask;
-  l_bytes := jr_newArray(jr_alen(l_array));
+  l_bytes := jr_newWords(jr_alen(l_array));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -119,7 +119,7 @@ var
 begin
   Result := 0;
   l_array := p_array;
-  l_bytes := jr_newArray(jr_alen(l_array));
+  l_bytes := jr_newWords(jr_alen(l_array));
   if (jexc <> 0) then
   begin
     Result := 0;

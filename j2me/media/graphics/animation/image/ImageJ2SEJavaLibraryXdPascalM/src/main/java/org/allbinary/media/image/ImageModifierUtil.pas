@@ -38,7 +38,7 @@ begin
     Result := 0;
     Exit;
   end;
-  ImageModifierUtil__uset_colorArray(this, jr_newArray(1));
+  ImageModifierUtil__uset_colorArray(this, jr_newWords(1));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -106,9 +106,9 @@ var
   l_gx: Integer;
   l_bx: Integer;
   l_index: Integer;
-  jfirst_N74013: Boolean;
+  jfirst_N74012: Boolean;
   l_index2: Integer;
-  jfirst_N74021: Boolean;
+  jfirst_N74020: Boolean;
 begin
   Result := 0;
   l_unusedOriginalImage := p_unusedOriginalImage;
@@ -143,27 +143,27 @@ begin
   l_gx := 0;
   l_bx := 0;
   l_index := 0;
-  jfirst_N74013 := True;
+  jfirst_N74012 := True;
   while True do
   begin
-    if (not jfirst_N74013) then
+    if (not jfirst_N74012) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N74013 := False;
+    jfirst_N74012 := False;
     if (not (l_index < l_width)) then
     begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N74021 := True;
+    jfirst_N74020 := True;
     while True do
     begin
-      if (not jfirst_N74021) then
+      if (not jfirst_N74020) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N74021 := False;
+      jfirst_N74020 := False;
       if (not (l_index2 < l_height)) then
       begin
         Break;
@@ -239,9 +239,9 @@ var
   l_gx: Integer;
   l_bx: Integer;
   l_index: Integer;
-  jfirst_N75307: Boolean;
+  jfirst_N75306: Boolean;
   l_index2: Integer;
-  jfirst_N75315: Boolean;
+  jfirst_N75314: Boolean;
 begin
   Result := 0;
   l_unusedOriginalImage := p_unusedOriginalImage;
@@ -277,27 +277,27 @@ begin
   l_gx := 0;
   l_bx := 0;
   l_index := 0;
-  jfirst_N75307 := True;
+  jfirst_N75306 := True;
   while True do
   begin
-    if (not jfirst_N75307) then
+    if (not jfirst_N75306) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75307 := False;
+    jfirst_N75306 := False;
     if (not (l_index < l_width)) then
     begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N75315 := True;
+    jfirst_N75314 := True;
     while True do
     begin
-      if (not jfirst_N75315) then
+      if (not jfirst_N75314) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N75315 := False;
+      jfirst_N75314 := False;
       if (not (l_index2 < l_height)) then
       begin
         Break;
@@ -365,9 +365,9 @@ var
   l_height: Integer;
   l_raster: Integer;
   l_index: Integer;
-  jfirst_N76304: Boolean;
+  jfirst_N76303: Boolean;
   l_index2: Integer;
-  jfirst_N76312: Boolean;
+  jfirst_N76311: Boolean;
 begin
   Result := 0;
   l_unusedOriginalImage := p_unusedOriginalImage;
@@ -400,27 +400,27 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N76304 := True;
+  jfirst_N76303 := True;
   while True do
   begin
-    if (not jfirst_N76304) then
+    if (not jfirst_N76303) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N76304 := False;
+    jfirst_N76303 := False;
     if (not (l_index < l_width)) then
     begin
       Break;
     end;
     l_index2 := 0;
-    jfirst_N76312 := True;
+    jfirst_N76311 := True;
     while True do
     begin
-      if (not jfirst_N76312) then
+      if (not jfirst_N76311) then
       begin
         l_index2 := (l_index2 + 1);
       end;
-      jfirst_N76312 := False;
+      jfirst_N76311 := False;
       if (not (l_index2 < l_height)) then
       begin
         Break;
@@ -460,9 +460,9 @@ var
   l_size: Integer;
   l_originalImage: Integer;
   l_index: Integer;
-  jfirst_N76887: Boolean;
+  jfirst_N76886: Boolean;
   l_image: Integer;
-  jreturn_N77191: Integer;
+  jreturn_N77190: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -478,14 +478,14 @@ begin
     l_size := jr_alen(l_newImageArray);
     l_originalImage := 0;
     l_index := 0;
-    jfirst_N76887 := True;
+    jfirst_N76886 := True;
     while True do
     begin
-      if (not jfirst_N76887) then
+      if (not jfirst_N76886) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N76887 := False;
+      jfirst_N76886 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -515,12 +515,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N77191 := l_newImageArray;
+    jreturn_N77190 := l_newImageArray;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N77191;
+    Result := jreturn_N77190;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

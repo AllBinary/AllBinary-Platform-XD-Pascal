@@ -38,7 +38,7 @@ begin
     Result := 0;
     Exit;
   end;
-  SmallBasicColorCacheFactory__uset_INDEX_TO_COLOR(this, jr_newArray(SmallBasicColorCacheFactory__uget_SIZE(this)));
+  SmallBasicColorCacheFactory__uset_INDEX_TO_COLOR(this, jr_newWords(SmallBasicColorCacheFactory__uget_SIZE(this)));
   if (jexc <> 0) then
   begin
     Result := 0;

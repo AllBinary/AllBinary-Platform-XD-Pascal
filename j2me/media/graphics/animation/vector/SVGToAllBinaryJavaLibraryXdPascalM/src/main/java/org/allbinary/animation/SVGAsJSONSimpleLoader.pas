@@ -794,7 +794,7 @@ begin
     Result := SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this);
     Exit;
   end;
-  l_points := jr_newArray2(jm_size_0(l_pointVector), 2);
+  l_points := jr_newWords2(jm_size_0(l_pointVector), 2);
   if (jexc <> 0) then
   begin
     Result := 0;

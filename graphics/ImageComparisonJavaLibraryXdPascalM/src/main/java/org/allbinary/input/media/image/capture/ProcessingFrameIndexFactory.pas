@@ -1,6 +1,20 @@
 // jpackage org.allbinary.input.media.image.capture
 // jclass ProcessingFrameIndexFactory extends Object
 var ProcessingFrameIndexFactory__sinit: Integer = 0;
+var ProcessingFrameIndexFactory__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function ProcessingFrameIndexFactory__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  ProcessingFrameIndexFactory__clinit();
+  Result := ProcessingFrameIndexFactory__sv_CLASS_LOCK_OBJECT;
+end;
+function ProcessingFrameIndexFactory__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  ProcessingFrameIndexFactory__clinit();
+  ProcessingFrameIndexFactory__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var ProcessingFrameIndexFactory__sv_currentFrame: Integer = 0;
 function ProcessingFrameIndexFactory__sget_currentFrame: Integer;
 begin
@@ -25,6 +39,7 @@ begin
   end;
   ProcessingFrameIndexFactory__sinit := 1;
   Object__clinit();
+  ProcessingFrameIndexFactory__sv_CLASS_LOCK_OBJECT := SynchObject__new_0();
   ProcessingFrameIndexFactory__sv_currentFrame := 0;
   Result := 0;
 end;
@@ -66,5 +81,6 @@ begin
   ProcessingFrameIndexFactory__clinit();
   Result := (ProcessingFrameIndexFactory__sset_currentFrame((ProcessingFrameIndexFactory__sget_currentFrame() + 1)) - 1);
   Exit;
+  Result := 0;
 end;
 

@@ -58,7 +58,7 @@ begin
     Result := 0;
     Exit;
   end;
-  OpenGLESGL11VBOImage__uset_regionTextureRectangleFloatArray(this, jr_newArray(8));
+  OpenGLESGL11VBOImage__uset_regionTextureRectangleFloatArray(this, jr_newWords(8));
   if (jexc <> 0) then
   begin
     Result := 0;

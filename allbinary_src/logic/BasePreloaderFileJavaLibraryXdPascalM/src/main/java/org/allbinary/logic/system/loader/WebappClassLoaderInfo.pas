@@ -1,6 +1,20 @@
 // jpackage org.allbinary.logic.system.loader
 // jclass WebappClassLoaderInfo extends Object
 var WebappClassLoaderInfo__sinit: Integer = 0;
+var WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function WebappClassLoaderInfo__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  WebappClassLoaderInfo__clinit();
+  Result := WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT;
+end;
+function WebappClassLoaderInfo__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  WebappClassLoaderInfo__clinit();
+  WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var WebappClassLoaderInfo__sv_classLoader: Integer = 0;
 function WebappClassLoaderInfo__sget_classLoader: Integer;
 begin
@@ -25,6 +39,7 @@ begin
   end;
   WebappClassLoaderInfo__sinit := 1;
   Object__clinit();
+  WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT := SynchObject__new_0();
   WebappClassLoaderInfo__sv_classLoader := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
   Result := 0;
 end;
@@ -76,5 +91,6 @@ begin
   WebappClassLoaderInfo__clinit();
   Result := WebappClassLoaderInfo__sget_classLoader();
   Exit;
+  Result := 0;
 end;
 

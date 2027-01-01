@@ -1,6 +1,20 @@
 // jpackage org.allbinary.graphics.j2me.workarea.canvas.event
 // jclass MyCanvasEventService extends Object
 var MyCanvasEventService__sinit: Integer = 0;
+var MyCanvasEventService__sv_CLASS_LOCK_OBJECT: Integer = 0;
+function MyCanvasEventService__sget_CLASS_LOCK_OBJECT: Integer;
+begin
+  Result := 0;
+  MyCanvasEventService__clinit();
+  Result := MyCanvasEventService__sv_CLASS_LOCK_OBJECT;
+end;
+function MyCanvasEventService__sset_CLASS_LOCK_OBJECT(v: Integer): Integer;
+begin
+  Result := 0;
+  MyCanvasEventService__clinit();
+  MyCanvasEventService__sv_CLASS_LOCK_OBJECT := v;
+  Result := v;
+end;
 var MyCanvasEventService__sv_listenerList: Integer = 0;
 function MyCanvasEventService__sget_listenerList: Integer;
 begin
@@ -123,6 +137,7 @@ begin
   end;
   MyCanvasEventService__sinit := 1;
   Object__clinit();
+  MyCanvasEventService__sv_CLASS_LOCK_OBJECT := SynchObject__new_0();
   MyCanvasEventService__sv_listenerList := EventListenerList__new_0();
   MyCanvasEventService__sv_DELETE := jr_str(jls_099af53f601532db);
   MyCanvasEventService__sv_DUPLICATE := jr_str(jls_24f1b0a79473250c);
@@ -200,7 +215,7 @@ var
   l_evt: Integer;
   l_listeners: Integer;
   l_i: Integer;
-  jfirst_N67367: Boolean;
+  jfirst_N67509: Boolean;
 begin
   Result := 0;
   MyCanvasEventService__clinit();
@@ -212,14 +227,14 @@ begin
     Exit;
   end;
   l_i := 0;
-  jfirst_N67367 := True;
+  jfirst_N67509 := True;
   while True do
   begin
-    if (not jfirst_N67367) then
+    if (not jfirst_N67509) then
     begin
       l_i := (l_i + 2);
     end;
-    jfirst_N67367 := False;
+    jfirst_N67509 := False;
     if (not (l_i < jr_alen(l_listeners))) then
     begin
       Break;

@@ -1,6 +1,6 @@
 // jpackage org.allbinary.input.motion.button
 // jclass TouchButtonFactory extends Object
-// jfield TouchButtonFactory LIST list savedList saved
+// jfield TouchButtonFactory lockObject LIST list savedList saved
 var TouchButtonFactory__sinit: Integer = 0;
 var TouchButtonFactory__sv_SINGLETON: Integer = 0;
 function TouchButtonFactory__sget_SINGLETON: Integer;
@@ -32,6 +32,12 @@ end;
 function TouchButtonFactory__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  TouchButtonFactory__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   TouchButtonFactory__uset_LIST(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
   if (jexc <> 0) then
   begin

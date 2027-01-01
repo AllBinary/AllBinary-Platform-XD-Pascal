@@ -63,7 +63,7 @@ var
   l_ex: Integer;
 begin
   Result := 0;
-  l_cache := jr_newArray(1024);
+  l_cache := jr_newWords(1024);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -101,7 +101,7 @@ begin
             l_offset := (l_offset + l_i);
             if (l_offset >= jr_alen(l_cache)) then
             begin
-              l_newcache := jr_newArray((jr_alen(l_cache) + 1024));
+              l_newcache := jr_newWords((jr_alen(l_cache) + 1024));
               if (jexc <> 0) then
               begin
                 Break;
@@ -118,7 +118,7 @@ begin
           begin
             Break;
           end;
-          l_tmp := jr_newArray(l_offset);
+          l_tmp := jr_newWords(l_offset);
           if (jexc <> 0) then
           begin
             Break;

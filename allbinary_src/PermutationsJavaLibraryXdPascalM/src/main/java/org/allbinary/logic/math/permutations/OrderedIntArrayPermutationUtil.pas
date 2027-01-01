@@ -277,7 +277,7 @@ begin
   OrderedIntArrayPermutationUtil__clinit();
   l_args := p_args;
   l_TOTAL := 3;
-  l_data := jr_newArray(l_TOTAL);
+  l_data := jr_newWords(l_TOTAL);
   if (jexc <> 0) then
   begin
     Result := 0;

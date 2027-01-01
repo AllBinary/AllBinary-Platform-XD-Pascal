@@ -198,7 +198,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_drawImage_3__hOII__xImage_int_int(l_canvas, l_originalPlaynImage, 0, 0);
+  jm_drawImage_3__hOII__xCoreImage_int_int(l_canvas, l_originalPlaynImage, 0, 0);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -248,12 +248,12 @@ var
   l_size: Integer;
   l_imageArray: Integer;
   l_index: Integer;
-  jfirst_N79897: Boolean;
+  jfirst_N74813: Boolean;
 begin
   Result := 0;
   l_originalImageArray := p_originalImageArray;
   l_size := jr_alen(l_originalImageArray);
-  ImageModifierUtil__uset_alphaArray(this, jr_newArray(l_size));
+  ImageModifierUtil__uset_alphaArray(this, jr_newWords(l_size));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -266,14 +266,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N79897 := True;
+  jfirst_N74813 := True;
   while True do
   begin
-    if (not jfirst_N79897) then
+    if (not jfirst_N74813) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N79897 := False;
+    jfirst_N74813 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -317,9 +317,9 @@ begin
   end;
   if (l_image3 <> 0) then
   begin
-    if (((jm_isReady_0(l_image3) <> 0) or ((jm_width_0(l_image3) + jm_height_0(l_image3)) <= 0)) or (jm_getName_0(l_image) = jgetf_FROM_DATA(ImageModifierUtil__uget_resourceCallbackStrings(this)))) then
+    if (((jm_isReady_0(l_image3) <> 0) or (jr_add(jm_width_0(l_image3), jm_height_0(l_image3)) <= 0)) or (jm_getName_0(l_image) = jgetf_FROM_DATA(ImageModifierUtil__uget_resourceCallbackStrings(this)))) then
     begin
-      jm_copy_4__hAIOO__xImageA_int_Image_Image(this, l_imageArray, l_index, l_image, l_image3);
+      jm_copy_4__hAIOO__xImageA_int_Image_CoreImage(this, l_imageArray, l_index, l_image, l_image3);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -353,7 +353,7 @@ begin
   end;
   Result := 0;
 end;
-function ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_playn_core_Image(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer; p_image3: Integer): Integer;
+function ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_CoreImage(this: Integer; p_imageArray: Integer; p_index: Integer; p_image: Integer; p_image3: Integer): Integer;
 var
   l_imageArray: Integer;
   l_index: Integer;
@@ -414,19 +414,19 @@ function ImageModifierUtil__m_reset_0(this: Integer): Integer;
 var
   l_size: Integer;
   l_index: Integer;
-  jfirst_N81775: Boolean;
+  jfirst_N76643: Boolean;
 begin
   Result := 0;
   l_size := jr_alen(ImageModifierUtil__uget_alphaArray(this));
   l_index := 0;
-  jfirst_N81775 := True;
+  jfirst_N76643 := True;
   while True do
   begin
-    if (not jfirst_N81775) then
+    if (not jfirst_N76643) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81775 := False;
+    jfirst_N76643 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -501,7 +501,7 @@ begin
     Result := 0;
     Exit;
   end;
-  ImageModifierUtil_1__u_copy_4__hAIOO__xImageA_int_Image_Image(this, ImageModifierUtil_1__uget_c_imageArray(this), ImageModifierUtil_1__uget_c_index(this), ImageModifierUtil_1__uget_c_image(this), ImageModifierUtil_1__uget_c_image3(this));
+  ImageModifierUtil_1__u_copy_4__hAIOO__xImageA_int_Image_CoreImage(this, ImageModifierUtil_1__uget_c_imageArray(this), ImageModifierUtil_1__uget_c_index(this), ImageModifierUtil_1__uget_c_image(this), ImageModifierUtil_1__uget_c_image3(this));
   if (jexc <> 0) then
   begin
     Result := 0;

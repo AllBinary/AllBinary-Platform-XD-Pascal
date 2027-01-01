@@ -44,7 +44,7 @@ begin
     Result := 0;
     Exit;
   end;
-  PCKeyFactory__uset_ENTER(this, PCGameKey__new_2(5, jr_str(jls_f1851d5600eae616)));
+  PCKeyFactory__uset_ENTER(this, PCGameKey__new_2(jgetf_VK_ENTER(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jls_f1851d5600eae616)));
   if (jexc <> 0) then
   begin
     Result := 0;

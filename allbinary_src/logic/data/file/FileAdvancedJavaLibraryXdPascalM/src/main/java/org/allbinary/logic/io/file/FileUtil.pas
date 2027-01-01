@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.io.file
 // jclass FileUtil extends Object
-// jfield FileUtil logUtil directory logConfigTypeFactory commonStrings streamUtil WRITE_LABEL DATA_LABEL WRITE_METHOD
+// jfield FileUtil lockObject logUtil directory logConfigTypeFactory commonStrings streamUtil WRITE_LABEL DATA_LABEL WRITE_METHOD
 var FileUtil__sinit: Integer = 0;
 var FileUtil__sv_instance: Integer = 0;
 function FileUtil__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function FileUtil__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  FileUtil__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   FileUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -143,14 +149,14 @@ function FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream(this: Integer
 var
   l_inputStream: Integer;
   l_dataOutputStream: Integer;
-  jsave_N73929: Integer;
+  jsave_N74061: Integer;
 begin
   Result := 0;
   l_inputStream := p_inputStream;
   l_dataOutputStream := p_dataOutputStream;
   while True do
   begin
-    l_dataOutputStream := jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, jr_newArray(16384));
+    l_dataOutputStream := jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, jr_newWords(16384));
     if (jexc <> 0) then
     begin
       Break;
@@ -162,7 +168,7 @@ begin
     end;
     Break;
   end;
-  jsave_N73929 := jexc;
+  jsave_N74061 := jexc;
   jexc := 0;
   jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream);
   if (jexc <> 0) then
@@ -172,7 +178,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N73929;
+    jexc := jsave_N74061;
   end;
   if (jexc <> 0) then
   begin
@@ -186,7 +192,7 @@ var
   l_inputStream: Integer;
   l_dataOutputStream: Integer;
   l_buffer: Integer;
-  jsave_N74170: Integer;
+  jsave_N74302: Integer;
 begin
   Result := 0;
   l_inputStream := p_inputStream;
@@ -206,7 +212,7 @@ begin
     end;
     Break;
   end;
-  jsave_N74170 := jexc;
+  jsave_N74302 := jexc;
   jexc := 0;
   jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream);
   if (jexc <> 0) then
@@ -216,7 +222,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N74170;
+    jexc := jsave_N74302;
   end;
   if (jexc <> 0) then
   begin
@@ -229,14 +235,14 @@ function FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream(this: In
 var
   l_dataInputStream: Integer;
   l_dataOutputStream: Integer;
-  jsave_N74418: Integer;
+  jsave_N74550: Integer;
 begin
   Result := 0;
   l_dataInputStream := p_dataInputStream;
   l_dataOutputStream := p_dataOutputStream;
   while True do
   begin
-    l_dataOutputStream := jm_get_3__hOOA__xAbFileInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_dataInputStream, l_dataOutputStream, jr_newArray(16384));
+    l_dataOutputStream := jm_get_3__hOOA__xAbFileInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_dataInputStream, l_dataOutputStream, jr_newWords(16384));
     if (jexc <> 0) then
     begin
       Break;
@@ -248,7 +254,7 @@ begin
     end;
     Break;
   end;
-  jsave_N74418 := jexc;
+  jsave_N74550 := jexc;
   jexc := 0;
   jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream);
   if (jexc <> 0) then
@@ -264,7 +270,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N74418;
+    jexc := jsave_N74550;
   end;
   if (jexc <> 0) then
   begin
@@ -1086,7 +1092,7 @@ var
   l_end: Integer;
   l_nextFile: Integer;
   l_index: Integer;
-  jfirst_N81543: Boolean;
+  jfirst_N81675: Boolean;
   l_path: Integer;
   l_beginIndex: Integer;
   l_newPath: Integer;
@@ -1198,14 +1204,14 @@ begin
   end;
   l_nextFile := 0;
   l_index := l_start;
-  jfirst_N81543 := True;
+  jfirst_N81675 := True;
   while True do
   begin
-    if (not jfirst_N81543) then
+    if (not jfirst_N81675) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N81543 := False;
+    jfirst_N81675 := False;
     if (not (l_index < l_end)) then
     begin
       Break;
@@ -1273,7 +1279,7 @@ var
   l_size: Integer;
   l_file: Integer;
   l_index: Integer;
-  jfirst_N83461: Boolean;
+  jfirst_N83593: Boolean;
   l_e: Integer;
 begin
   Result := 0;
@@ -1383,14 +1389,14 @@ begin
     end;
     l_file := 0;
     l_index := 0;
-    jfirst_N83461 := True;
+    jfirst_N83593 := True;
     while True do
     begin
-      if (not jfirst_N83461) then
+      if (not jfirst_N83593) then
       begin
         l_index := (l_index + 1);
       end;
-      jfirst_N83461 := False;
+      jfirst_N83593 := False;
       if (not (l_index < l_size)) then
       begin
         Break;
@@ -1499,9 +1505,9 @@ var
   l_file: Integer;
   l_fileArray: Integer;
   l_index: Integer;
-  jfirst_N85351: Boolean;
+  jfirst_N85491: Boolean;
   l_aFile: Integer;
-  jreturn_N86676: Integer;
+  jreturn_N86816: Integer;
   l_e: Integer;
 begin
   Result := 0;
@@ -1692,14 +1698,14 @@ begin
           Break;
         end;
         l_index := 0;
-        jfirst_N85351 := True;
+        jfirst_N85491 := True;
         while True do
         begin
-          if (not jfirst_N85351) then
+          if (not jfirst_N85491) then
           begin
             l_index := (l_index + 1);
           end;
-          jfirst_N85351 := False;
+          jfirst_N85491 := False;
           if (not (l_index < jr_alen(l_fileArray))) then
           begin
             Break;
@@ -1777,12 +1783,12 @@ begin
         end;
       end;
     end;
-    jreturn_N86676 := 1;
+    jreturn_N86816 := 1;
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N86676;
+    Result := jreturn_N86816;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then
@@ -1849,7 +1855,7 @@ var
   l_size: Integer;
   l_skipFile: Integer;
   l_index: Integer;
-  jfirst_N87200: Boolean;
+  jfirst_N87350: Boolean;
 begin
   Result := 0;
   l_file := p_file;
@@ -1857,14 +1863,14 @@ begin
   l_size := jr_alen(l_skipFiles);
   l_skipFile := 0;
   l_index := 0;
-  jfirst_N87200 := True;
+  jfirst_N87350 := True;
   while True do
   begin
-    if (not jfirst_N87200) then
+    if (not jfirst_N87350) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N87200 := False;
+    jfirst_N87350 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -1895,7 +1901,7 @@ var
   l_dataOutputStream: Integer;
   l_fileInputStreamFactory: Integer;
   l_fileOutputStream: Integer;
-  jsave_N87612: Integer;
+  jsave_N87762: Integer;
 begin
   Result := 0;
   l_filePath := p_filePath;
@@ -1935,7 +1941,7 @@ begin
     end;
     Break;
   end;
-  jsave_N87612 := jexc;
+  jsave_N87762 := jexc;
   jexc := 0;
   jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream);
   if (jexc <> 0) then
@@ -1945,7 +1951,7 @@ begin
   end;
   if (jexc = 0) then
   begin
-    jexc := jsave_N87612;
+    jexc := jsave_N87762;
   end;
   if (jexc <> 0) then
   begin

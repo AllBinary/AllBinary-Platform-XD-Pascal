@@ -1,5 +1,6 @@
 // jpackage org.allbinary.graphics.font
 // jclass MyFontProcessor extends Object
+// jfield MyFontProcessor fontLoaded
 var MyFontProcessor__sinit: Integer = 0;
 var MyFontProcessor__sv_instance: Integer = 0;
 function MyFontProcessor__sget_instance: Integer;
@@ -31,6 +32,12 @@ end;
 function MyFontProcessor__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  MyFontProcessor__uset_fontLoaded(this, 0);
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   Result := 0;
 end;
 function MyFontProcessor__init_0(this: Integer): Integer;
@@ -87,6 +94,21 @@ begin
   MyFontProcessor__clinit();
   Result := MyFontProcessor__sget_instance();
   Exit;
+end;
+function MyFontProcessor__m_isFontLoaded_0(this: Integer): Integer;
+begin
+  Result := 0;
+  Result := MyFontProcessor__uget_fontLoaded(this);
+  Exit;
+end;
+function MyFontProcessor__m_setFontLoaded_1__pZ(this: Integer; p_fontLoaded: Integer): Integer;
+var
+  l_fontLoaded: Integer;
+begin
+  Result := 0;
+  l_fontLoaded := p_fontLoaded;
+  MyFontProcessor__uset_fontLoaded(this, l_fontLoaded);
+  Result := 0;
 end;
 function MyFontProcessor__m_process_1__pO__xGraphics(this: Integer; p_graphics: Integer): Integer;
 var

@@ -81,7 +81,7 @@ var
   l_height: Integer;
   l_scaledImages: Integer;
   l_index: Integer;
-  jfirst_N72075: Boolean;
+  jfirst_N72094: Boolean;
 begin
   Result := 0;
   l_images := p_images;
@@ -94,10 +94,10 @@ begin
     Exit;
   end;
   l_index := jr_alen(l_images);
-  jfirst_N72075 := True;
+  jfirst_N72094 := True;
   while True do
   begin
-    jfirst_N72075 := False;
+    jfirst_N72094 := False;
     l_index := l_index - 1;
     if (not (l_index >= 0)) then
     begin
@@ -173,7 +173,7 @@ begin
     Result := 0;
     Exit;
   end;
-  jm_drawImage_9__hOIIIIIIII__xImage_int_int_int_int_int_int_int_int(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_scaledImage), jm_getHeight_0(l_scaledImage), 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image));
+  jm_drawImage_9__hOIIIIIIII__xCoreImage_int_int_int_int_int_int_int_int(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_scaledImage), jm_getHeight_0(l_scaledImage), 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image));
   if (jexc <> 0) then
   begin
     Result := 0;

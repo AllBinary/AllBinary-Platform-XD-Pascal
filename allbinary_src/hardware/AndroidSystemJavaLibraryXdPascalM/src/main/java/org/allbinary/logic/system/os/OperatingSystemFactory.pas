@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.system.os
 // jclass OperatingSystemFactory extends Object
-// jfield OperatingSystemFactory logUtil genericOperatingSystem hasDetected
+// jfield OperatingSystemFactory lockObject logUtil genericOperatingSystem hasDetected
 var OperatingSystemFactory__sinit: Integer = 0;
 var OperatingSystemFactory__sv_instance: Integer = 0;
 function OperatingSystemFactory__sget_instance: Integer;
@@ -32,6 +32,12 @@ end;
 function OperatingSystemFactory__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  OperatingSystemFactory__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   OperatingSystemFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -181,6 +187,7 @@ begin
   end;
   Result := OperatingSystemFactory__uget_genericOperatingSystem(this);
   Exit;
+  Result := 0;
 end;
 // jstr jls_34fefd23771bbd9b "OS Not Supported: "
 // jstr jls_8ec41bf0daaba9e0 "Found a Harmony OS"

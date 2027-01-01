@@ -250,7 +250,7 @@ begin
     Result := 0;
     Exit;
   end;
-  OpenGLESGL10Image_1__uset_regionTextureRectangleFloatArray(this, jr_newArray(8));
+  OpenGLESGL10Image_1__uset_regionTextureRectangleFloatArray(this, jr_newWords(8));
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -440,13 +440,13 @@ begin
     Result := 0;
     Exit;
   end;
-  l_u_center := jd((jf(((jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 0) + jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 2)))) / jf(1073741824)));
+  l_u_center := jd((jf((jr_add(jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 0), jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 2)))) / jf(1073741824)));
   if (jexc <> 0) then
   begin
     Result := 0;
     Exit;
   end;
-  l_v_center := jd((jf(((jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 5) + jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 1)))) / jf(1073741824)));
+  l_v_center := jd((jf((jr_add(jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 5), jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 1)))) / jf(1073741824)));
   if (jexc <> 0) then
   begin
     Result := 0;

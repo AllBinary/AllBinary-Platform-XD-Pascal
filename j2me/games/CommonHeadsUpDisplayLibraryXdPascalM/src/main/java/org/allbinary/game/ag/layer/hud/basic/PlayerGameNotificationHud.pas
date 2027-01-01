@@ -360,6 +360,7 @@ begin
     Exit;
   end;
   PlayerGameNotificationHud__uset_processor(this, PlayerGameNotificationHud__uget_setAndRemoveProcessor(this));
+  PlayerGameNotificationHud__uset_myFontProcessor(this, PlayerGameNotificationHud__uget_updateMyFontProcessor(this));
   Result := 0;
 end;
 function PlayerGameNotificationHud__m_setAndRemoveProcess_0(this: Integer): Integer;
@@ -429,6 +430,7 @@ begin
     Exit;
   end;
   PlayerGameNotificationHud__uset_processor(this, PlayerGameNotificationHud__uget_nextUnremoveableProcessor(this));
+  PlayerGameNotificationHud__uset_myFontProcessor(this, PlayerGameNotificationHud__uget_updateMyFontProcessor(this));
   Result := 0;
 end;
 function PlayerGameNotificationHud__m_setNextUnremoveableProcess_0(this: Integer): Integer;

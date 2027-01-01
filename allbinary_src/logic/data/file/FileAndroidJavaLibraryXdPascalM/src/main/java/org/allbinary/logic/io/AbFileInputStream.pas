@@ -1,6 +1,6 @@
 // jpackage org.allbinary.logic.io
 // jclass AbFileInputStream extends InputStream
-// jfield AbFileInputStream fileInputStream
+// jfield AbFileInputStream lockObject fileInputStream
 var AbFileInputStream__sinit: Integer = 0;
 function AbFileInputStream__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function AbFileInputStream__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  AbFileInputStream__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   Result := 0;
 end;
 function AbFileInputStream__init_1(this: Integer; p_fileInputStream: Integer): Integer;

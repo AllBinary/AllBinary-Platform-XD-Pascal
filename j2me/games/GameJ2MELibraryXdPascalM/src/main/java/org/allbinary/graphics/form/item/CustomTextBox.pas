@@ -1,6 +1,6 @@
 // jpackage org.allbinary.graphics.form.item
 // jclass CustomTextBox extends GameCommandCanvas implements RawKeyEventListener
-// jfield CustomTextBox textFieldItem inputFactory
+// jfield CustomTextBox textFieldItem textFont inputFactory
 var CustomTextBox__sinit: Integer = 0;
 function CustomTextBox__clinit: Integer;
 begin
@@ -73,6 +73,7 @@ begin
     Exit;
   end;
   CustomTextBox__uset_textFieldItem(this, l_textFieldItem);
+  CustomTextBox__uset_textFont(this, l_font);
   jm_setTitle_1__hS(this, l_label);
   if (jexc <> 0) then
   begin
@@ -305,6 +306,57 @@ begin
     Exit;
   end;
   Result := 0;
+end;
+function CustomTextBox__m_getCaretPositionAt_1__pI(this: Integer; p_x: Integer): Integer;
+var
+  l_x: Integer;
+  l_text: Integer;
+  l_width: Integer;
+  l_index: Integer;
+  jfirst_N86051: Boolean;
+  l_nextWidth: Integer;
+begin
+  Result := 0;
+  l_x := p_x;
+  l_text := jm_getString_0(CustomTextBox__uget_textFieldItem(this));
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  l_width := 0;
+  l_index := 1;
+  jfirst_N86051 := True;
+  while True do
+  begin
+    if (not jfirst_N86051) then
+    begin
+      l_index := (l_index + 1);
+    end;
+    jfirst_N86051 := False;
+    if (not (l_index <= jm_length_0(l_text))) then
+    begin
+      Break;
+    end;
+    l_nextWidth := jm_stringWidth_1__hS(CustomTextBox__uget_textFont(this), jm_substring_2__hII(l_text, 0, l_index));
+    if (jexc <> 0) then
+    begin
+      Break;
+    end;
+    if (l_x < jidiv(((l_width + l_nextWidth)), 2)) then
+    begin
+      Result := (l_index - 1);
+      Exit;
+    end;
+    l_width := l_nextWidth;
+  end;
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
+  Result := jm_length_0(l_text);
+  Exit;
 end;
 function CustomTextBox__m_getTextFieldItem_0(this: Integer): Integer;
 begin

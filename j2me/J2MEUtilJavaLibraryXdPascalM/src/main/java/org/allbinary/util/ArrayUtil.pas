@@ -119,7 +119,7 @@ begin
   Result := 0;
   l_original := p_original;
   l_newLength := p_newLength;
-  l_copy := jr_newArray(l_newLength);
+  l_copy := jr_newWords(l_newLength);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -143,7 +143,7 @@ begin
   Result := 0;
   l_original := p_original;
   l_newLength := p_newLength;
-  l_copy := jr_newArray(l_newLength);
+  l_copy := jr_newWords(l_newLength);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -167,7 +167,7 @@ begin
   Result := 0;
   l_original := p_original;
   l_newLength := p_newLength;
-  l_copy := jr_newArray(l_newLength);
+  l_copy := jr_newWords(l_newLength);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -191,7 +191,7 @@ begin
   Result := 0;
   l_original := p_original;
   l_newLength := p_newLength;
-  l_copy := jr_newArray(l_newLength);
+  l_copy := jr_newWords(l_newLength);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -215,7 +215,7 @@ begin
   Result := 0;
   l_original := p_original;
   l_newLength := p_newLength;
-  l_copy := jr_newArray(l_newLength);
+  l_copy := jr_newWords(l_newLength);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -239,7 +239,7 @@ begin
   Result := 0;
   l_original := p_original;
   l_newLength := p_newLength;
-  l_copy := jr_newArray(l_newLength);
+  l_copy := jr_newWords(l_newLength);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -263,7 +263,7 @@ begin
   Result := 0;
   l_original := p_original;
   l_newLength := p_newLength;
-  l_copy := jr_newArray(l_newLength);
+  l_copy := jr_newWords(l_newLength);
   if (jexc <> 0) then
   begin
     Result := 0;
@@ -287,7 +287,7 @@ begin
   Result := 0;
   l_original := p_original;
   l_newLength := p_newLength;
-  l_copy := jr_newArray(l_newLength);
+  l_copy := jr_newWords(l_newLength);
   if (jexc <> 0) then
   begin
     Result := 0;

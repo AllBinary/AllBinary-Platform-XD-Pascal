@@ -1,6 +1,6 @@
 // jpackage org.allbinary.media.image.comparison.motion
 // jclass SaveMotionRectanglesResultsWorker extends Object implements MotionRectanglesResultsListener
-// jfield SaveMotionRectanglesResultsWorker logUtil commonStrings running motionRectanglesVector
+// jfield SaveMotionRectanglesResultsWorker lockObject logUtil commonStrings running motionRectanglesVector
 var SaveMotionRectanglesResultsWorker__sinit: Integer = 0;
 function SaveMotionRectanglesResultsWorker__clinit: Integer;
 begin
@@ -17,6 +17,12 @@ end;
 function SaveMotionRectanglesResultsWorker__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  SaveMotionRectanglesResultsWorker__uset_lockObject(this, SynchObject__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   SaveMotionRectanglesResultsWorker__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -109,6 +115,7 @@ begin
   Result := 0;
   Result := SaveMotionRectanglesResultsWorker__uget_running(this);
   Exit;
+  Result := 0;
 end;
 function SaveMotionRectanglesResultsWorker__m_setRunning_1__pZ(this: Integer; p_running: Integer): Integer;
 var

@@ -113,7 +113,7 @@ begin
   l_name := p_name;
   l_timeDelayHelper := p_timeDelayHelper;
   l_playnImage := l_image;
-  if ((jm_isReady_0(jm_getImage_0(l_playnImage)) = 0) and ((jm_width_0(jm_getImage_0(l_playnImage)) + jm_height_0(jm_getImage_0(l_playnImage))) = 0)) then
+  if ((jm_isReady_0(jm_getImage_0(l_playnImage)) = 0) and (jr_add(jm_width_0(jm_getImage_0(l_playnImage)), jm_height_0(jm_getImage_0(l_playnImage))) = 0)) then
   begin
     if (jm_isTime_0(l_timeDelayHelper) <> 0) then
     begin
@@ -142,7 +142,7 @@ begin
   l_name := p_name;
   l_timeDelayHelper := p_timeDelayHelper;
   l_playnImage := l_image;
-  while ((jm_isReady_0(jm_getImage_0(l_playnImage)) = 0) and ((jm_width_0(jm_getImage_0(l_playnImage)) + jm_height_0(jm_getImage_0(l_playnImage))) = 0)) do
+  while ((jm_isReady_0(jm_getImage_0(l_playnImage)) = 0) and (jr_add(jm_width_0(jm_getImage_0(l_playnImage)), jm_height_0(jm_getImage_0(l_playnImage))) = 0)) do
   begin
     if (jm_isTime_0(l_timeDelayHelper) <> 0) then
     begin
@@ -166,7 +166,7 @@ var
   l_objectArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N73039: Boolean;
+  jfirst_N73044: Boolean;
 begin
   Result := 0;
   jm_setStartTime_0(ImageCompleteUtil__uget_allTimeDelayHelper(this));
@@ -195,14 +195,14 @@ begin
     Exit;
   end;
   l_index := 0;
-  jfirst_N73039 := True;
+  jfirst_N73044 := True;
   while True do
   begin
-    if (not jfirst_N73039) then
+    if (not jfirst_N73044) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N73039 := False;
+    jfirst_N73044 := False;
     if (not (l_index < l_size)) then
     begin
       Break;

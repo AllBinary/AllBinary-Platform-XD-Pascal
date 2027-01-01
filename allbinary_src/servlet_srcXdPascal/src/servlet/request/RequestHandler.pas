@@ -131,7 +131,7 @@ begin
         Exit;
       end;
     end;
-    jm_sendRedirect_1__hU(l_response, jgetf_LICENSEERRORPAGE(jgetf_URLGLOBALS(jgetf_globals(RequestHandler__uget_abcs(this)))));
+    jm_sendRedirect_1__hU(l_response, URLGLOBALS__sget_LICENSEERRORPAGE());
     if (jexc <> 0) then
     begin
       Result := 0;
@@ -151,7 +151,7 @@ begin
         Exit;
       end;
     end;
-    jm_sendRedirect_1__hU(l_response, jgetf_ERRORPAGE(jgetf_URLGLOBALS(jgetf_globals(RequestHandler__uget_abcs(this)))));
+    jm_sendRedirect_1__hU(l_response, URLGLOBALS__sget_ERRORPAGE());
     if (jexc <> 0) then
     begin
       Result := 0;

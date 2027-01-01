@@ -1,6 +1,6 @@
 // jpackage org.allbinary.data.generator
 // jclass UniqueIdGenerator extends Object implements IdGeneratorInterface
-// jfield UniqueIdGenerator logUtil idGeneratorEntity name
+// jfield UniqueIdGenerator lockObject logUtil idGeneratorEntity name
 var UniqueIdGenerator__sinit: Integer = 0;
 var UniqueIdGenerator__sv_EXT: Integer = 0;
 function UniqueIdGenerator__sget_EXT: Integer;
@@ -32,6 +32,12 @@ end;
 function UniqueIdGenerator__initFields(this: Integer): Integer;
 begin
   Result := 0;
+  UniqueIdGenerator__uset_lockObject(this, Object__new_0());
+  if (jexc <> 0) then
+  begin
+    Result := 0;
+    Exit;
+  end;
   UniqueIdGenerator__uset_logUtil(this, LogUtil__s_getInstance_0());
   if (jexc <> 0) then
   begin
@@ -148,7 +154,7 @@ function UniqueIdGenerator__m_getNext_0(this: Integer): Integer;
 var
   l_idLong: Integer;
   l_newValue: Integer;
-  jreturn_N74702: Integer;
+  jreturn_N74887: Integer;
   l_e: Integer;
   l_commonStrings: Integer;
 begin
@@ -170,12 +176,12 @@ begin
     begin
       Break;
     end;
-    jreturn_N74702 := jm_toString_0(l_idLong);
+    jreturn_N74887 := jm_toString_0(l_idLong);
     if (jexc <> 0) then
     begin
       Break;
     end;
-    Result := jreturn_N74702;
+    Result := jreturn_N74887;
     Exit;
   end;
   if ((jexc <> 0) and (jr_catch(jcid_Exception))) then

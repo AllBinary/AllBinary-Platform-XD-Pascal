@@ -94,7 +94,7 @@ var
   l_resourceStringArray: Integer;
   l_size: Integer;
   l_index: Integer;
-  jfirst_N75652: Boolean;
+  jfirst_N75673: Boolean;
 begin
   Result := 0;
   l_key := p_key;
@@ -107,14 +107,14 @@ begin
   l_resourceStringArray := jgetf_resourceStringArray(l_gdResources);
   l_size := jr_alen(l_resourceStringArray);
   l_index := 0;
-  jfirst_N75652 := True;
+  jfirst_N75673 := True;
   while True do
   begin
-    if (not jfirst_N75652) then
+    if (not jfirst_N75673) then
     begin
       l_index := (l_index + 1);
     end;
-    jfirst_N75652 := False;
+    jfirst_N75673 := False;
     if (not (l_index < l_size)) then
     begin
       Break;
@@ -170,7 +170,7 @@ begin
   end;
   if (l_image = NullImage__sget_NULL_IMAGE()) then
   begin
-    ImageCache__uset_volume(this, (ImageCache__uget_volume(this) + (l_width * l_height)));
+    ImageCache__uset_volume(this, jr_add(ImageCache__uget_volume(this), (l_width * l_height)));
     if (ImageCache__uget_volume(this) > 32000) then
     begin
       jm_gc_0(ImageCache__uget_tsUtil(this));
@@ -187,16 +187,16 @@ begin
       Result := 0;
       Exit;
     end;
-    if (l_foundIndex = ($FFFFFFFF)) then
+    if ((l_foundIndex = ($FFFFFFFF)) and (ImageCache__uget_nextIndex(this) < jr_alen(ImageCache__uget_widths(this)))) then
     begin
       l_foundIndex := ImageCache__uget_nextIndex(this);
-      jr_aset(ImageCache__uget_widths(this), ImageCache__uget_nextIndex(this), l_width);
+      jr_aset(ImageCache__uget_widths(this), l_foundIndex, l_width);
       if (jexc <> 0) then
       begin
         Result := 0;
         Exit;
       end;
-      jr_aset(ImageCache__uget_heights(this), ImageCache__uget_nextIndex(this), l_height);
+      jr_aset(ImageCache__uget_heights(this), l_foundIndex, l_height);
       if (jexc <> 0) then
       begin
         Result := 0;
@@ -204,11 +204,14 @@ begin
       end;
       ImageCache__uset_nextIndex(this, (ImageCache__uget_nextIndex(this) + 1));
     end;
-    jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image);
-    if (jexc <> 0) then
+    if (l_foundIndex >= 0) then
     begin
-      Result := 0;
-      Exit;
+      jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image);
+      if (jexc <> 0) then
+      begin
+        Result := 0;
+        Exit;
+      end;
     end;
   end;
   Result := l_image;
